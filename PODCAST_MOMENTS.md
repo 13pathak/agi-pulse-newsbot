@@ -1,0 +1,58 @@
+# Podcast moments (stage 1 of podcast clips)
+
+Send the Telegram bot a YouTube link to an AI podcast or interview. A few minutes
+later you get 3–5 moments of 30–90 seconds that would work as clips on X. Each one has:
+
+- a clickable start–end time that opens the video at that point;
+- the speaker and the key quote;
+- a one-line reason it was picked, and a 1–10 score;
+- a draft post with its own **✅ Post on X** button.
+
+This stage doesn't download or cut anything yet. It shows whether the moments are
+worth clipping. Later stages add a watchlist of channels, cut clips with subtitles,
+and the PC fallback.
+
+## How it works
+
+- **Gemini watches the video from its YouTube link.** Google fetches the video, so
+  YouTube never sees a download from GitHub's servers. This is why it works where the
+  old caption-reading feature was blocked.
+- **The YouTube Data API** (the `YOUTUBE_API_KEY` secret) supplies the title,
+  channel, description and true length. Live, private and age-restricted videos are
+  refused with a message.
+- **Long episodes are watched in 45-minute parts.** Each part is a separate Gemini
+  call at low resolution and one frame every 5 seconds, because talk shows need the
+  sound, not the pixels. Episodes over 4 hours are watched only up to 4 hours.
+- **Only Gemini models are used.** A text-only fallback such as Cerebras can't see
+  the video. The model is `VIDEO_GEMINI_MODEL` (repo variable) if it is set, then
+  `podcast_model` in `config.yaml`, then the usual Gemini models.
+- **Moments with unbelievable times are dropped, not fixed.** That covers times past
+  the end, outside the part watched, or shorter than 25 or longer than 100 seconds.
+  Overlapping moments keep the higher score.
+
+**Times and quotes are Gemini's reading of the video.** Tap a time to check it before
+you clip. Credit the show and link the full episode.
+
+## Running it by hand
+
+Go to **Actions → Telegram requests → Run workflow** and paste a YouTube link. The
+optional `mode` setting:
+
+- (empty): sends the moments to Telegram;
+- `print`: prints them in the Actions log instead;
+- `probe`: watches only the first part and logs Gemini's raw reply, the model used
+  and how long it took. Use this to test a new model.
+
+Locally, with `GEMINI_API_KEY` and `YOUTUBE_API_KEY` set:
+
+```bash
+python podcast_moments.py --url "https://www.youtube.com/watch?v=VIDEO_ID" --print
+python -m pytest tests/test_podcast_moments.py -q
+```
+
+## Removing the feature
+
+1. Delete `podcast_moments.py`, `PODCAST_MOMENTS.md` and `tests/test_podcast_moments.py`.
+2. In `.github/workflows/telegram.yml`, make the step run only
+   `python article_details.py --url "$DETAILS_URL"`.
+3. Optionally, remove the YouTube reply text from `relay/worker.js`.

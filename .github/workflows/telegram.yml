@@ -7,7 +7,11 @@ on:
   workflow_dispatch:
     inputs:
       url:
-        description: "Article link: sends a detail pack to Telegram"
+        description: "Article link: sends a detail pack. YouTube link: sends podcast moments"
+        required: false
+        default: ""
+      mode:
+        description: "YouTube only: 'print' logs the moments instead of sending, 'probe' watches the first part and logs Gemini's raw reply"
         required: false
         default: ""
 
@@ -18,7 +22,7 @@ jobs:
   details:
     if: ${{ inputs.url != '' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 45   # a long podcast is watched in several parts
     steps:
       - uses: actions/checkout@v4
 
@@ -29,12 +33,21 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Send detail pack
+      - name: Send detail pack or podcast moments
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}   # optional: fallback when Gemini is busy
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}     # podcast moments: episode length and title
+          VIDEO_GEMINI_MODEL: ${{ vars.VIDEO_GEMINI_MODEL }}  # optional: model that watches podcasts
           DETAILS_URL: ${{ inputs.url }}
-        run: python article_details.py --url "$DETAILS_URL"
+          MODE: ${{ inputs.mode }}
+        run: |
+          case "$DETAILS_URL" in
+            *youtube.com/*|*youtu.be/*)
+              python podcast_moments.py --url "$DETAILS_URL" ${MODE:+--$MODE} ;;
+            *)
+              python article_details.py --url "$DETAILS_URL" ;;
+          esac

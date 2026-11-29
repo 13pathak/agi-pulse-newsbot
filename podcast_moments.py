@@ -1,0 +1,429 @@
+"""Podcast moments (stage 1 of podcast clips): the best parts of a YouTube episode.
+
+Send the Telegram bot a YouTube link. Gemini watches the episode straight from
+YouTube (Google fetches the video, so YouTube never sees a download from GitHub)
+and picks 3-5 moments of 30-90 seconds that would work as clips on X. Each moment
+arrives with a clickable timestamp, the key quote, why it was picked and a draft
+post. Nothing is downloaded or cut yet: this stage checks the picks are good.
+
+  python podcast_moments.py --url URL            moments to Telegram
+  python podcast_moments.py --url URL --print    same, printed instead of sent
+  python podcast_moments.py --url URL --probe    one call on the first part, raw
+                                                 reply and timing printed (testing)
+
+Long episodes are watched in parts of PART_SECONDS, each a separate Gemini call,
+at low resolution and a low frame rate: talk shows need the sound, not the pixels.
+To remove the feature, see PODCAST_MOMENTS.md.
+"""
+import argparse
+import html
+import json
+import logging
+import os
+import re
+import sys
+import time
+
+import requests
+
+import newsbot as nb
+
+log = logging.getLogger("podcast_moments")
+
+PART_SECONDS = 45 * 60        # one Gemini call watches this much of the episode
+MAX_EPISODE_SECONDS = 4 * 3600
+FRAMES_PER_SECOND = 0.2       # one frame every 5 s: enough to see who is talking
+PER_PART = 3                  # candidate moments asked for in each part
+KEEP = 5                      # moments sent to Telegram
+MIN_CLIP, MAX_CLIP = 25, 100  # seconds; the target is 30-90, a little slack for rounding
+REQUEST_TIMEOUT = (10, 300)   # watching 45 minutes of video takes a while
+BUSY_WAITS = (30, 60)         # seconds to wait on 429/5xx before trying the model again
+PAUSE_BETWEEN_PARTS = 10      # spreads the token use of consecutive parts (free-tier limits)
+DESCRIPTION_CHARS = 1500
+TELEGRAM_LIMIT = 4096
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+
+
+class MomentsError(Exception):
+    """A failure whose message is safe to show in Telegram."""
+
+
+# ───────────────────────── links and times ─────────────────────────
+
+VIDEO_ID = r"([A-Za-z0-9_-]{11})"
+LINK_PATTERNS = [
+    re.compile(r"(?:https?://)?(?:www\.|m\.|music\.)?youtube\.com/watch\?(?:[^\s#]*&)?v=" + VIDEO_ID),
+    re.compile(r"(?:https?://)?(?:www\.|m\.)?youtube\.com/(?:shorts|live|embed)/" + VIDEO_ID),
+    re.compile(r"(?:https?://)?youtu\.be/" + VIDEO_ID),
+]
+
+
+def find_video_id(text: str) -> str | None:
+    """The first YouTube video ID linked in the text, or None."""
+    best = None
+    for pattern in LINK_PATTERNS:
+        match = pattern.search(text or "")
+        if match and (best is None or match.start() < best.start()):
+            best = match
+    return best.group(1) if best else None
+
+
+def youtube_url(video_id: str, seconds: float | None = None) -> str:
+    return f"https://www.youtube.com/watch?v={video_id}" + (f"&t={int(seconds)}s" if seconds is not None else "")
+
+
+def clock(seconds: float) -> str:
+    seconds = int(seconds)
+    hours, rest = divmod(seconds, 3600)
+    return f"{hours}:{rest // 60:02d}:{rest % 60:02d}" if hours else f"{rest // 60}:{rest % 60:02d}"
+
+
+def parse_clock(value) -> int | None:
+    """'1:02:03', '62:03', '3723' or 3723 -> seconds. None when unreadable."""
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
+        return int(value) if value >= 0 else None
+    match = re.fullmatch(r"\s*(?:(\d+):)?(\d{1,3}):(\d{2})(?:\.\d+)?\s*|\s*(\d+)\s*", str(value or ""))
+    if not match:
+        return None
+    if match.group(4):
+        return int(match.group(4))
+    hours, minutes, secs = int(match.group(1) or 0), int(match.group(2)), int(match.group(3))
+    return None if secs >= 60 else hours * 3600 + minutes * 60 + secs
+
+
+def iso_duration(value: str) -> int | None:
+    """YouTube's 'PT1H2M3S' (or 'P1DT2H') -> seconds."""
+    match = re.fullmatch(r"P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?", value or "")
+    if not match or not any(match.groups()):
+        return None
+    days, hours, minutes, secs = (int(g or 0) for g in match.groups())
+    return days * 86400 + hours * 3600 + minutes * 60 + secs
+
+
+# ───────────────────────── the episode ─────────────────────────
+
+def episode_info(video_id: str, api_key: str | None) -> dict:
+    """Title, channel, description and duration from the YouTube Data API.
+    Its answer is the ground truth the moments are checked against."""
+    if not api_key:
+        raise MomentsError("YOUTUBE_API_KEY is not set, so the episode's length can't be checked.")
+    try:
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos", timeout=(5, 20), params={
+            "id": video_id, "part": "snippet,contentDetails,status", "key": api_key})
+    except requests.RequestException as e:
+        raise MomentsError(f"Could not reach YouTube ({type(e).__name__}).") from e
+    if not r.ok:
+        raise MomentsError(f"YouTube's API answered HTTP {r.status_code}; check YOUTUBE_API_KEY.")
+    items = r.json().get("items") or []
+    if not items:
+        raise MomentsError("That video doesn't exist or is private.")
+    video = items[0]
+    snippet, details, status = video.get("snippet", {}), video.get("contentDetails", {}), video.get("status", {})
+    if snippet.get("liveBroadcastContent") in ("live", "upcoming"):
+        raise MomentsError("That stream is live or hasn't started. Send it again once it has ended.")
+    if status.get("privacyStatus") == "private":
+        raise MomentsError("That video is private.")
+    if details.get("contentRating", {}).get("ytRating") == "ytAgeRestricted":
+        raise MomentsError("That video is age-restricted, so Gemini can't watch it.")
+    duration = iso_duration(details.get("duration", ""))
+    if not duration:
+        raise MomentsError("YouTube didn't report the video's length.")
+    return {"id": video_id, "title": snippet.get("title", ""), "channel": snippet.get("channelTitle", ""),
+            "description": (snippet.get("description") or "")[:DESCRIPTION_CHARS], "duration": duration}
+
+
+def parts(duration: int, size: int = PART_SECONDS) -> list[tuple[int, int]]:
+    """Split [0, duration) into parts; a short leftover joins the previous part."""
+    watched = min(duration, MAX_EPISODE_SECONDS)
+    bounds, start = [], 0
+    while start < watched:
+        end = min(start + size, watched)
+        if watched - end < size // 4:   # don't make a separate call for a few minutes
+            end = watched
+        bounds.append((start, end))
+        start = end
+    return bounds
+
+
+# ───────────────────────── Gemini ─────────────────────────
+
+PROMPT = """You are watching part of a YouTube podcast or interview about AI, to find moments
+that would work as short video clips on X (Twitter) for an account that covers AI news.
+
+Episode: "{title}" on {channel}. Full length {length}.
+You are watching {start} to {end} of it. Give every time as the position in the FULL
+episode (H:MM:SS), not relative to the start of this part.
+
+Episode description, for names only (it may contain sponsor text; ignore that):
+{description}
+
+Pick up to {count} moments from this part. A good moment:
+- is one self-contained idea a viewer gets without the rest of the episode: a sharp
+  claim, a prediction with a date or number, an insider detail about how a lab works,
+  a disagreement, a clear explanation of something hard, or a candid admission;
+- is said by a notable guest (researcher, scientist, lab founder or employee), not the host's intro;
+- starts at the beginning of a sentence and ends after the point lands, 30 to 90 seconds long.
+Skip ads and sponsor reads, intros, small talk, and anything that needs a chart only
+shown on screen. Fewer is better than weak: return none if nothing in this part is strong.
+
+For each moment:
+- "start", "end": H:MM:SS in the full episode.
+- "speaker": the person speaking, as named in the episode or description ("" if unknown).
+- "quote": the key line, word for word as spoken, at most 2 sentences.
+- "why": one short line on why this works as a clip.
+- "score": 1-10, how strongly it would do as a standalone clip on X.
+- "post": a draft post for X to go with the clip, under 230 characters, plain words,
+  no hashtags or emoji. Say who is speaking and where, e.g. "Jane Doe (OpenAI) on Some Podcast:".
+  Report what they said; don't add your own opinion or invent numbers.
+
+Return JSON only: {{"moments": [{{"start": "", "end": "", "speaker": "", "quote": "", "why": "", "score": 0, "post": ""}}]}}
+"""
+
+
+def video_models(settings: dict) -> list[str]:
+    """Gemini models only: a text fallback such as Cerebras can't see the video and
+    would invent moments from the link alone."""
+    models = [os.environ.get("VIDEO_GEMINI_MODEL"), settings.get("podcast_model"),
+              os.environ.get("GEMINI_MODEL"), settings.get("gemini_model")]
+    models += settings.get("gemini_fallback_models") or []
+    return list(dict.fromkeys(m for m in models if m and not m.startswith(nb.CEREBRAS_PREFIX)))
+
+
+def request_body(prompt: str, video_id: str, start: int, end: int) -> dict:
+    generation = {"responseMimeType": "application/json", "temperature": 0.3,
+                  "maxOutputTokens": 8192, "mediaResolution": "MEDIA_RESOLUTION_LOW"}
+    return {"contents": [{"role": "user", "parts": [
+                {"fileData": {"fileUri": youtube_url(video_id)},
+                 "videoMetadata": {"startOffset": f"{start}s", "endOffset": f"{end}s",
+                                   "fps": FRAMES_PER_SECOND}},
+                {"text": prompt}]}],
+            "generationConfig": generation}
+
+
+def thinking_config(model: str) -> dict:
+    # Without low thinking the model's reasoning can use up the output budget and cut the JSON short.
+    if model.startswith("gemini-3") or model.endswith("-latest"):
+        return {"thinkingConfig": {"thinkingLevel": "LOW"}}
+    return {}
+
+
+def reply_json(response: requests.Response) -> dict:
+    candidate = response.json()["candidates"][0]
+    if candidate.get("finishReason") not in (None, "STOP"):
+        raise ValueError(f"stopped early ({candidate.get('finishReason')})")
+    text = "".join(p.get("text", "") for p in candidate["content"]["parts"] if not p.get("thought"))
+    data = json.loads(re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip()))
+    if not isinstance(data, dict):
+        raise ValueError("unexpected JSON")
+    return data
+
+
+def watch_part(body: dict, api_key: str, models: list[str], post=requests.post, sleep=time.sleep) -> tuple[dict, str]:
+    """One part of the episode -> (Gemini's JSON, model used). Waits out brief overloads."""
+    problems = []
+    for model in models:
+        payload = {**body, "generationConfig": {**body["generationConfig"], **thinking_config(model)}}
+        for wait in (*BUSY_WAITS, None):
+            try:
+                r = post(GEMINI_URL.format(model=model), json=payload, timeout=REQUEST_TIMEOUT,
+                         headers={"x-goog-api-key": api_key})
+            except requests.RequestException as e:
+                problem = type(e).__name__
+            else:
+                if r.ok:
+                    try:
+                        return reply_json(r), model
+                    except (KeyError, IndexError, TypeError, ValueError) as e:
+                        problems.append(f"{model}: {e or 'incomplete response'}")
+                        break
+                problem = f"HTTP {r.status_code}"
+                if r.status_code in (401, 403):
+                    raise MomentsError("Gemini refused the API key.")
+                if r.status_code not in nb.TRANSIENT_STATUS:
+                    detail = ""
+                    try:
+                        detail = r.json().get("error", {}).get("message", "")[:200]
+                    except ValueError:
+                        pass
+                    problems.append(f"{model}: {problem} {detail}".strip())
+                    break   # 400 can be model-specific (unsupported setting), so try the next model
+            if wait is None:
+                problems.append(f"{model}: {problem}")
+                break
+            log.warning("Gemini %s busy (%s), retrying in %ss", model, problem, wait)
+            sleep(wait)
+    log.warning("Gemini failed: %s", "; ".join(problems))
+    raise MomentsError("Gemini couldn't watch the episode right now (" + "; ".join(problems)[:300]
+                       + "). Send the link again later.")
+
+
+# ───────────────────────── checking the answer ─────────────────────────
+
+def clean(value, limit: int) -> str:
+    return re.sub(r"\s+", " ", str(value or "")).strip()[:limit]
+
+
+def check_moments(raw: dict, part: tuple[int, int], duration: int) -> list[dict]:
+    """Keep moments whose times are believable; drop the rest rather than guess."""
+    start_part, end_part = part
+    kept = []
+    for item in (raw.get("moments") if isinstance(raw.get("moments"), list) else []):
+        if not isinstance(item, dict):
+            continue
+        start, end = parse_clock(item.get("start")), parse_clock(item.get("end"))
+        if start is None or end is None:
+            continue
+        # Times given relative to the part instead of the full episode: shift them.
+        if start_part and end < start_part and start + start_part < end_part:
+            start, end = start + start_part, end + start_part
+        if not (start_part - 30 <= start and end <= min(end_part + 60, duration) and start < end):
+            continue
+        if not MIN_CLIP <= end - start <= MAX_CLIP:
+            continue
+        quote, post = clean(item.get("quote"), 400), clean(item.get("post"), 400)
+        if not quote or not post or nb.x_len(post) > nb.X_LIMIT:
+            continue
+        try:
+            score = max(1, min(10, int(item.get("score", 0))))
+        except (TypeError, ValueError):
+            score = 1
+        kept.append({"start": start, "end": end, "speaker": clean(item.get("speaker"), 80),
+                     "quote": quote, "why": clean(item.get("why"), 200), "score": score, "post": post})
+    return kept
+
+
+def choose(moments: list[dict], keep: int = KEEP) -> list[dict]:
+    """The best-scoring moments that don't overlap, in episode order."""
+    chosen = []
+    for moment in sorted(moments, key=lambda m: (-m["score"], m["start"])):
+        if all(moment["end"] <= c["start"] or moment["start"] >= c["end"] for c in chosen):
+            chosen.append(moment)
+        if len(chosen) == keep:
+            break
+    return sorted(chosen, key=lambda m: m["start"])
+
+
+def find_moments(video_id: str, gemini_key: str, youtube_key: str | None, settings: dict,
+                 post=requests.post, sleep=time.sleep) -> dict:
+    episode = episode_info(video_id, youtube_key)
+    models = video_models(settings)
+    if not models:
+        raise MomentsError("No Gemini model is configured.")
+    found, used, failed = [], set(), 0
+    bounds = parts(episode["duration"])
+    for n, part in enumerate(bounds):
+        if n:
+            sleep(PAUSE_BETWEEN_PARTS)
+        prompt = PROMPT.format(title=episode["title"], channel=episode["channel"] or "YouTube",
+                               length=clock(episode["duration"]), start=clock(part[0]), end=clock(part[1]),
+                               description=episode["description"] or "(none)", count=PER_PART)
+        try:
+            raw, model = watch_part(request_body(prompt, video_id, *part), gemini_key, models, post, sleep)
+        except MomentsError:
+            if len(bounds) == 1:
+                raise
+            failed += 1   # one busy part shouldn't throw away the others
+            log.warning("part %s-%s failed; continuing", clock(part[0]), clock(part[1]))
+            continue
+        used.add(model)
+        checked = check_moments(raw, part, episode["duration"])
+        log.info("part %s-%s: %d moment(s) from %s, %d usable", clock(part[0]), clock(part[1]),
+                 len(raw.get("moments") or []), model, len(checked))
+        found += checked
+    if failed == len(bounds):
+        raise MomentsError("Gemini couldn't watch any part of the episode. Send the link again later.")
+    return {**episode, "moments": choose(found), "models": sorted(used), "failed_parts": failed,
+            "parts": len(bounds), "trimmed": episode["duration"] > MAX_EPISODE_SECONDS}
+
+
+# ───────────────────────── Telegram ─────────────────────────
+
+def render(result: dict) -> tuple[str, list[list[dict]]]:
+    esc = html.escape
+    vid = result["id"]
+    lines = [f"🎙 <b>Podcast moments</b> · {esc(result['channel'])}",
+             f"<i>{esc(result['title'])}</i> ({clock(result['duration'])})"]
+    if result["trimmed"]:
+        lines.append(f"⚠️ Only the first {clock(MAX_EPISODE_SECONDS)} were watched.")
+    if result["failed_parts"]:
+        lines.append(f"⚠️ {result['failed_parts']} of {result['parts']} part(s) couldn't be watched (Gemini busy).")
+    if not result["moments"]:
+        lines.append("\nNo strong clip-worthy moments found.")
+    buttons = []
+    for n, m in enumerate(result["moments"], 1):
+        stamp = f'<a href="{esc(youtube_url(vid, m["start"]), quote=True)}">{clock(m["start"])}–{clock(m["end"])}</a>'
+        who = f" · {esc(m['speaker'])}" if m["speaker"] else ""
+        block = [f"\n<b>{n}.</b> {stamp} ({m['end'] - m['start']}s){who} · {m['score']}/10",
+                 f"“{esc(m['quote'])}”"]
+        if m["why"]:
+            block.append(f"<i>{esc(m['why'])}</i>")
+        block.append(f"💭 {esc(m['post'])} <i>({nb.x_len(m['post'])}/280)</i>")
+        if len("\n".join(lines + block)) > TELEGRAM_LIMIT - 300:
+            break
+        lines += block
+        buttons.append({"text": f"✅ Post {n} on X", "url": nb.intent_url(m["post"])})
+    lines.append("\n<i>Times and quotes are Gemini's reading of the video: tap a time to check "
+                 "before you clip. Credit the show and link the full episode.</i>")
+    keyboard = [buttons[i:i + 2] for i in range(0, len(buttons), 2)]
+    keyboard.append([{"text": "▶ Full episode", "url": youtube_url(vid)}])
+    return "\n".join(lines)[:TELEGRAM_LIMIT], keyboard
+
+
+# ───────────────────────── command line ─────────────────────────
+
+def probe(video_id: str, gemini_key: str, youtube_key: str | None, settings: dict) -> int:
+    """Watch only the first part and print the raw reply: checks the model, the
+    request settings and how long a part takes, without sending anything."""
+    episode = episode_info(video_id, youtube_key)
+    part = parts(episode["duration"])[0]
+    print(f"{episode['title']} | {episode['channel']} | {clock(episode['duration'])} | "
+          f"{len(parts(episode['duration']))} part(s); watching {clock(part[0])}-{clock(part[1])}")
+    prompt = PROMPT.format(title=episode["title"], channel=episode["channel"], length=clock(episode["duration"]),
+                           start=clock(part[0]), end=clock(part[1]),
+                           description=episode["description"] or "(none)", count=PER_PART)
+    started = time.monotonic()
+    raw, model = watch_part(request_body(prompt, video_id, *part), gemini_key, video_models(settings))
+    print(f"model {model}, {time.monotonic() - started:.0f}s")
+    print(json.dumps(raw, indent=2, ensure_ascii=False))
+    for m in check_moments(raw, part, episode["duration"]):
+        print(f"kept {clock(m['start'])}-{clock(m['end'])} {youtube_url(video_id, m['start'])}")
+    return 0
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--url", required=True, help="YouTube link to the episode")
+    ap.add_argument("--print", action="store_true", dest="print_only", help="print; do not send")
+    ap.add_argument("--probe", action="store_true", help="watch the first part only and print the raw reply")
+    args = ap.parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    settings = nb.load_config()["settings"]
+    token, chat_id = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    gemini_key, youtube_key = os.environ.get("GEMINI_API_KEY"), os.environ.get("YOUTUBE_API_KEY")
+    send = bool(token and chat_id) and not (args.print_only or args.probe)
+    try:
+        video_id = find_video_id(args.url)
+        if not video_id:
+            raise MomentsError("That doesn't look like a YouTube video link.")
+        if not gemini_key:
+            raise MomentsError("GEMINI_API_KEY is not set.")
+        if args.probe:
+            return probe(video_id, gemini_key, youtube_key, settings)
+        result = find_moments(video_id, gemini_key, youtube_key, settings)
+    except MomentsError as e:
+        log.error("%s", e)
+        if send:
+            nb.send_telegram(token, chat_id, f"⚠️ No podcast moments for {html.escape(args.url)}: "
+                                             f"{html.escape(str(e))}", [])
+        return 2
+    text, keyboard = render(result)
+    if not send:
+        print(text)
+        return 0
+    nb.send_telegram(token, chat_id, text, keyboard)
+    log.info("podcast moments sent")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

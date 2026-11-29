@@ -9,7 +9,9 @@
 // GITHUB_REPO ("owner/name"), TELEGRAM_CHAT_ID, WEBHOOK_SECRET.
 // Optional: GITHUB_REF (default "main").
 
-const HELP = "Send me an article link and I'll reply with a detail pack: facts, figures and draft posts.";
+const HELP = "Send me an article link and I'll reply with a detail pack: facts, figures and draft posts. "
+  + "Send a YouTube podcast link and I'll pick its best clip-worthy moments.";
+const YOUTUBE = /^https?:\/\/(?:[\w-]+\.)?(?:youtube\.com|youtu\.be)\//i;
 
 const answer = (payload) => Response.json(payload);
 const nothing = () => new Response("ok");
@@ -52,8 +54,11 @@ async function onMessage(message, env) {
   if (!link) return reply(HELP);
   if (link.length > 2000) return reply("⚠️ That link is too long to process.");
   const status = await startWorkflow(env, { url: link }).catch(() => 0);
+  const started = YOUTUBE.test(link)
+    ? "⏳ Watching the episode. The best moments will arrive here in a few minutes (longer for long episodes)."
+    : "⏳ Reading the article. The detail pack will arrive here in a minute or two.";
   return reply(status === 204
-    ? "⏳ Reading the article. The detail pack will arrive here in a minute or two."
+    ? started
     : `⚠️ Could not start the run (GitHub answered ${status || "nothing"}). Check the relay's GitHub token.`);
 }
 
