@@ -336,9 +336,13 @@ def confirm(moment: dict, episode: dict, gemini_key: str, models: list[str], pos
                                  speaker=moment["speaker"] or "the guest", quote=moment["quote"])
     raw, _ = watch_part(request_body(prompt, episode["id"], *window, fps=CHECK_FPS), gemini_key, models, post, sleep)
     if raw.get("found") is not True:
+        log.info("closer look at %s: not found (%s)", clock(moment["start"]), json.dumps(raw, ensure_ascii=False)[:300])
         return None
     checked = check_moments({"moments": [{**raw, "why": moment["why"], "score": moment["score"],
                                           "post": moment["post"]}]}, window, episode["duration"])
+    if not checked:
+        log.info("closer look at %s: unusable answer for window %s-%s (%s)", clock(moment["start"]),
+                 clock(window[0]), clock(window[1]), json.dumps(raw, ensure_ascii=False)[:300])
     return checked[0] if checked else None
 
 
@@ -385,7 +389,8 @@ def find_moments(video_id: str, gemini_key: str, youtube_key: str | None, settin
             confirmed.append(checked)
         else:
             dropped += 1
-            log.info("dropped %s-%s: not confirmed on a closer look", clock(moment["start"]), clock(moment["end"]))
+            log.info("dropped %s-%s (%s): not confirmed on a closer look", clock(moment["start"]),
+                     clock(moment["end"]), moment["quote"][:120])
     return {**episode, "moments": sorted(confirmed, key=lambda m: m["start"]), "models": sorted(used),
             "failed_parts": failed, "unconfirmed": dropped,
             "parts": len(bounds), "trimmed": episode["duration"] > MAX_EPISODE_SECONDS}
