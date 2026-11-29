@@ -1,7 +1,5 @@
 {
  "seen": {
-  "26e2979e9c83fed2": "2026-11-22T02:07:23.828239+00:00",
-  "534ca835ca9bcd27": "2026-11-22T02:07:23.828239+00:00",
   "9c9b240362969946": "2026-11-22T03:07:25.355608+00:00",
   "f279c1c48e3df72d": "2026-11-22T03:07:25.355608+00:00",
   "637aa570c21ebdd0": "2026-11-22T03:37:20.588151+00:00",
@@ -1487,13 +1485,11 @@
   "764072436f890222": "2026-11-29T01:07:30.190842+00:00",
   "73f44d865de34c8b": "2026-11-29T01:07:30.190842+00:00",
   "53ed084752fdeb33": "2026-11-29T01:07:30.190842+00:00",
-  "acfd315ac0206c55": "2026-11-29T01:37:20.992445+00:00"
+  "acfd315ac0206c55": "2026-11-29T01:37:20.992445+00:00",
+  "b12238a4708e3f49": "2026-11-29T02:07:22.123211+00:00",
+  "a514e36656a8903c": "2026-11-29T02:07:22.123211+00:00"
  },
  "covered": [
-  {
-   "headline": "Embodied AI startup Zerith Robot raises hundreds of millions of yuan",
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
   {
    "headline": "Qianshu Technology raises over 200 million yuan in funding",
    "ts": "2026-11-27T02:37:20.843733+00:00"
@@ -1657,11 +1653,15 @@
   {
    "headline": "Henan launches first quantum-supercomputing-AI hybrid system",
    "ts": "2026-11-29T01:37:20.992445+00:00"
+  },
+  {
+   "headline": "Tencent releases OmniEVIE-4B multimodal retrieval model",
+   "ts": "2026-11-29T02:07:22.123211+00:00"
   }
  ],
  "daily": {
   "date": "2026-11-29",
-  "count": 2
+  "count": 3
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4190,41 +4190,9 @@
    "card": "Evidence lives in the details — a single cell in a dense table, a fleeting gesture in a two-minute clip, a buried clause across pages. One model. Every modality. Milliseconds at million scale. --- OmniEVIE-4B is a 4.5B-parameter unified multi-modal, multi-vector retrieval model by Tencent IMA Product Center and Tencent Youtu Lab , ranking 1 on the MMEB-Leaderboard (excluding audio) across 190 tasks (also 1 overall in Visual Doc 84.70 , Text 52.97 , and Agent 54.14 ). Built on Qwen3.5 with bidirectional full-attention layers, Prefix-MRL projection, spatio-temporal Ward clustering ( ST-HAC ), and a learned query saliency gate ( query gate.safetensors ), a single checkpoint serves two retrieval modes: Full retains every token at uncompressed 2048D precision ( 60.68 ), while Compressed distills each document into at most 128 × 64D int8 vectors ( ≤ 9,472 bytes/record , 8.82 GiB per 1M records ) — holding 60.06 while sweeping a million records in 54.2 ms on one CPU thread and tracing every hit straight back to its page region or video second. - Code & CLI : github.com/Tencent/OmniEVIE - Technical Report : arXiv:2611.32203 - Leaderboard : TIGER-Lab/MMEB-Leaderboard ( Top 1 excluding audio…"
   }
  },
- "pending": [
-  {
-   "id": "a514e36656a8903c",
-   "item": {
-    "id": "a514e36656a8903c",
-    "title": "tencent releases OmniEVIE-4B on Hugging Face",
-    "url": "https://huggingface.co/tencent/OmniEVIE-4B",
-    "source": "Hugging Face Models",
-    "kind": "model",
-    "snippet": "Open model tencent/OmniEVIE-4B by tencent. Task: feature-extraction. Likes: 31. Model card: Evidence lives in the details — a single cell in a dense table, a fleeting gesture in a two-minute clip, a buried clause across pages. One model. Every modality. Milliseconds at million scale. --- OmniEVIE-4B is a 4.5B-parameter unified multi-modal, multi-vector retrieval model by Tencent IMA Product Center and Tencent Youtu Lab , ranking 1 on the MMEB-Leaderboard (excluding audio) across 190 tasks (also 1 overall in Visual Doc 84.70 , Text 52.97 , and Agent 54.14 ). Built on Qwen3.5 with bidirectional full-attention layers, Prefix-MRL projection, spatio-temporal Ward clustering ( ST-HAC ), and a learned query saliency gate ( query gate.safetensors ), a single checkpoint serves two retrieval modes: Full retains every token at uncompressed 2048D precision ( 60.68 ), while Compressed distills each document into at most 128 × 64D int8 vectors ( ≤ 9,472 bytes/record , 8.82 GiB per 1M records ) — holding 60.06 while sweeping a million records in 54.2 ms on one CPU thread and tracing every hit straight back to its page region or video second. - Code & CLI : github.com/Tencent/OmniEVIE - Technical Report : arXiv:2611.32203 - Leaderboard : TIGER-Lab/MMEB-Leaderboard ( Top 1 excluding audio…",
-    "published": "2026-11-24T03:16:57+00:00",
-    "trend": 30,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/OmniEVIE-4B.png",
-    "images": true,
-    "category": "model",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Tencent releases OmniEVIE-4B multimodal retrieval model",
-   "post": "Tencent's IMA Product Center and Youtu Lab released OmniEVIE-4B, a 4.5-billion parameter multimodal retrieval model based on Qwen3.5. Tencent reports it ranked first overall on the MMEB benchmark, excluding audio tasks.",
-   "editor_note": "Verify MMEB leaderboard placement and usage license on Hugging Face.",
-   "support": 0.94,
-   "published_at": "2026-11-24T03:16:57+00:00",
-   "first_seen_at": "2026-11-29T01:07:30.190842+00:00",
-   "expires_at": "2026-12-01T03:16:57+00:00",
-   "decision": 1.29,
-   "priority": 6.256686,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
-  "https://www.theinformation.com/briefings/thousands-nvidia-staff-sign-petition-bring-back-huang": "2026-11-15T01:38:04.078335+00:00",
   "https://www.ft.com/content/d5adde7e-68cc-455b-ba78-b39cc3676b7a?syn-25a6b1a6=1": "2026-11-15T06:37:53.036384+00:00",
   "https://yourstory.com/2026/11/sebi-issue-ai-usage-guidelines-investor-protection": "2026-11-15T10:11:59.963854+00:00",
   "https://the-decoder.com/meituan-releases-a-1-6-trillion-parameter-agent-model-that-never-touched-an-nvidia-gpu": "2026-11-15T10:40:51.927368+00:00",
@@ -4546,29 +4514,15 @@
   "https://www.livemint.com/technology/ai-may-shrink-traditional-it-maintenance-call-centre-markets-nasscom-11795871264677.html": "2026-11-28T13:39:23.600478+00:00",
   "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence": "2026-11-28T14:07:56.077561+00:00",
   "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check": "2026-11-29T01:10:04.039421+00:00",
-  "https://36kr.com/newsflashes/4090142517950850?f=rss": "2026-11-29T01:37:45.796476+00:00"
+  "https://36kr.com/newsflashes/4090142517950850?f=rss": "2026-11-29T01:37:45.796476+00:00",
+  "https://huggingface.co/tencent/OmniEVIE-4B": "2026-11-29T02:07:48.477594+00:00"
  },
  "details_daily": {
   "date": "2026-11-29",
   "count": 0,
-  "takes": 2
+  "takes": 3
  },
  "triage": {
-  "00671516f85a5963": {
-   "imp": 1.83,
-   "ai": 0.93,
-   "ts": "2026-11-21T02:07:24.087565+00:00"
-  },
-  "f88e0e8daf3f0676": {
-   "imp": 0.12,
-   "ai": 0.06,
-   "ts": "2026-11-21T02:07:24.087565+00:00"
-  },
-  "901ce9fec654a9aa": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-11-21T02:07:24.087565+00:00"
-  },
   "644cd1ad26525bf3": {
    "imp": 1.42,
    "ai": 0.91,
@@ -22133,6 +22087,16 @@
    "imp": 1.22,
    "ai": 0.83,
    "ts": "2026-11-29T01:37:20.992445+00:00"
+  },
+  "4a086d8eb3eba2e4": {
+   "imp": 0.44,
+   "ai": 0.03,
+   "ts": "2026-11-29T02:07:22.123211+00:00"
+  },
+  "b12238a4708e3f49": {
+   "imp": 2.13,
+   "ai": 0.98,
+   "ts": "2026-11-29T02:07:22.123211+00:00"
   }
  }
 }
