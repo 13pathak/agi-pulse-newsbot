@@ -209,3 +209,19 @@ def test_render_says_when_nothing_was_found():
     text, keyboard = pm.render({**EPISODE, "moments": [], "failed_parts": 1, "parts": 3, "trimmed": True})
     assert "No strong" in text and "1 of 3" in text and "Only the first" in text
     assert len(keyboard) == 1
+
+
+def test_fit_length_widens_a_bare_line_and_caps_a_long_passage():
+    assert pm.fit_length(3093, 3106, (3034, 3199)) == (3088, 3088 + pm.TARGET_CLIP)   # 13 s line -> clip opening on it
+    assert pm.fit_length(3180, 3190, (3034, 3199)) == (3199 - pm.TARGET_CLIP, 3199)   # near the window's end
+    assert pm.fit_length(100, 400, (0, 500)) == (100, 100 + pm.MAX_CLIP - 10)
+    assert pm.fit_length(100, 160, (0, 500)) == (100, 160)
+
+
+def test_confirm_keeps_a_moment_when_only_the_key_line_is_returned():
+    episode = dict(EPISODE)
+    m = pm.check_moments({"moments": [moment("0:51:34", "0:52:19")]}, (2700, 5400), episode["duration"])[0]
+    post, _ = scripted({(3034, 3199): check_reply(start="0:51:33", end="0:51:46", speaker="", quote="Gradient pressure.")})
+    checked = pm.confirm(m, episode, "key", ["a"], post, lambda s: None)
+    assert (checked["start"], checked["end"]) == (3088, 3088 + pm.TARGET_CLIP)
+    assert checked["speaker"] == "Jane Doe" and checked["quote"] == "Gradient pressure."

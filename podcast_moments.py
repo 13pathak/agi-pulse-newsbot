@@ -44,6 +44,7 @@ BUSY_WAITS = (30, 60)         # seconds to wait on 429/5xx before trying the mod
 PAUSE_BETWEEN_PARTS = 4       # spreads the token use of consecutive parts (free-tier limits)
 CHECK_MARGIN = 60             # seconds rewatched either side of a moment to confirm it
 CHECK_FPS = 1
+TARGET_CLIP = 45              # a confirmed line shorter than MIN_CLIP is widened to about this
 MAX_CHECKS = 8                # finalists checked before giving up on filling KEEP
 DESCRIPTION_CHARS = 1500
 TELEGRAM_LIMIT = 4096
@@ -213,8 +214,9 @@ def video_models(settings: dict) -> list[str]:
     return list(dict.fromkeys(m for m in models if m and not m.startswith(nb.CEREBRAS_PREFIX)))
 
 
-def request_body(prompt: str, video_id: str, start: int, end: int, fps: float = FRAMES_PER_SECOND) -> dict:
-    generation = {"responseMimeType": "application/json", "temperature": 0.3,
+def request_body(prompt: str, video_id: str, start: int, end: int, fps: float = FRAMES_PER_SECOND,
+                 temperature: float = 0.3) -> dict:
+    generation = {"responseMimeType": "application/json", "temperature": temperature,
                   "maxOutputTokens": 8192, "mediaResolution": "MEDIA_RESOLUTION_LOW"}
     return {"contents": [{"role": "user", "parts": [
                 {"fileData": {"fileUri": youtube_url(video_id)},
@@ -287,7 +289,8 @@ def clean(value, limit: int) -> str:
     return re.sub(r"\s+", " ", str(value or "")).strip()[:limit]
 
 
-def check_moments(raw: dict, part: tuple[int, int], duration: int) -> list[dict]:
+def check_moments(raw: dict, part: tuple[int, int], duration: int,
+                  min_clip: int = MIN_CLIP, max_clip: int = MAX_CLIP) -> list[dict]:
     """Keep moments whose times are believable; drop the rest rather than guess."""
     start_part, end_part = part
     kept = []
@@ -302,7 +305,7 @@ def check_moments(raw: dict, part: tuple[int, int], duration: int) -> list[dict]
             start, end = start + start_part, end + start_part
         if not (start_part - 30 <= start and end <= min(end_part + 60, duration) and start < end):
             continue
-        if not MIN_CLIP <= end - start <= MAX_CLIP:
+        if not min_clip <= end - start <= max_clip:
             continue
         quote, post = clean(item.get("quote"), 400), clean(item.get("post"), 400)
         if not quote or not post or nb.x_len(post) > nb.X_LIMIT:
@@ -327,6 +330,19 @@ def choose(moments: list[dict], keep: int = KEEP, in_order: bool = True) -> list
     return sorted(chosen, key=lambda m: m["start"]) if in_order else chosen
 
 
+def fit_length(start: int, end: int, window: tuple[int, int]) -> tuple[int, int]:
+    """Widen a short passage (often just the key line) to a clip of about TARGET_CLIP seconds,
+    mostly after the line so the clip opens on it; cap a long one at MAX_CLIP - 10."""
+    if end - start < MIN_CLIP:
+        lead = 5
+        start = max(window[0], start - lead)
+        end = min(window[1], max(end, start + TARGET_CLIP))
+        start = max(window[0], min(start, end - TARGET_CLIP))
+    if end - start > MAX_CLIP - 10:
+        end = start + MAX_CLIP - 10
+    return start, end
+
+
 def confirm(moment: dict, episode: dict, gemini_key: str, models: list[str], post, sleep) -> dict | None:
     """Rewatch a short window around the moment. The moment survives only if Gemini finds
     the point there, said by the guest; its times and quote are replaced by the closer look."""
@@ -334,12 +350,18 @@ def confirm(moment: dict, episode: dict, gemini_key: str, models: list[str], pos
     prompt = CHECK_PROMPT.format(title=episode["title"], channel=episode["channel"] or "YouTube",
                                  start=clock(window[0]), end=clock(window[1]),
                                  speaker=moment["speaker"] or "the guest", quote=moment["quote"])
-    raw, _ = watch_part(request_body(prompt, episode["id"], *window, fps=CHECK_FPS), gemini_key, models, post, sleep)
+    raw, _ = watch_part(request_body(prompt, episode["id"], *window, fps=CHECK_FPS, temperature=0),
+                        gemini_key, models, post, sleep)
     if raw.get("found") is not True:
         log.info("closer look at %s: not found (%s)", clock(moment["start"]), json.dumps(raw, ensure_ascii=False)[:300])
         return None
-    checked = check_moments({"moments": [{**raw, "why": moment["why"], "score": moment["score"],
-                                          "post": moment["post"]}]}, window, episode["duration"])
+    found = check_moments({"moments": [{**raw, "speaker": raw.get("speaker") or moment["speaker"],
+                                        "score": moment["score"], "post": moment["post"]}]},
+                          window, episode["duration"], min_clip=1, max_clip=10**6)
+    checked = []
+    if found:
+        start, end = fit_length(found[0]["start"], found[0]["end"], (window[0], min(window[1], episode["duration"])))
+        checked = [{**found[0], "start": start, "end": end, "why": moment["why"]}] if end - start >= MIN_CLIP else []
     if not checked:
         log.info("closer look at %s: unusable answer for window %s-%s (%s)", clock(moment["start"]),
                  clock(window[0]), clock(window[1]), json.dumps(raw, ensure_ascii=False)[:300])
