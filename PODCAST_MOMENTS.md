@@ -31,7 +31,7 @@ and the PC fallback.
   how many were.
 - **Only Gemini models are used.** A text-only fallback such as Cerebras can't see
   the video. The model is `VIDEO_GEMINI_MODEL` (repo variable) if it is set, then
-  `podcast_model` in `config.yaml`, then the usual Gemini models.
+  `podcast_model` in `config.yaml`, then the Gemini fallbacks. The news bot's main model comes last, because both features share one Gemini quota.
 - **First-pass moments with unbelievable times are dropped.** That covers times past
   the end, outside the part watched, or shorter than 25 or longer than 100 seconds.
   Overlapping moments keep the higher score.

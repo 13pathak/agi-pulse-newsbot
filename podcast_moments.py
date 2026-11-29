@@ -213,9 +213,10 @@ Return JSON only: {{"found": true, "host": false, "start": "", "end": "", "speak
 def video_models(settings: dict) -> list[str]:
     """Gemini models only: a text fallback such as Cerebras can't see the video and
     would invent moments from the link alone."""
-    models = [os.environ.get("VIDEO_GEMINI_MODEL"), settings.get("podcast_model"),
-              os.environ.get("GEMINI_MODEL"), settings.get("gemini_model")]
+    # The news bot's own model goes last, so a long episode doesn't use up its quota.
+    models = [os.environ.get("VIDEO_GEMINI_MODEL"), settings.get("podcast_model")]
     models += settings.get("gemini_fallback_models") or []
+    models += [os.environ.get("GEMINI_MODEL"), settings.get("gemini_model")]
     return list(dict.fromkeys(m for m in models if m and not m.startswith(nb.CEREBRAS_PREFIX)))
 
 

@@ -92,7 +92,7 @@ def test_video_models_never_include_text_only_fallbacks(monkeypatch):
     monkeypatch.delenv("GEMINI_MODEL", raising=False)
     models = pm.video_models({"gemini_model": "gemini-flash-latest",
                               "gemini_fallback_models": ["gemini-x", "cerebras:gpt-oss-120b"]})
-    assert models == ["gemini-video", "gemini-flash-latest", "gemini-x"]
+    assert models == ["gemini-video", "gemini-x", "gemini-flash-latest"]
 
 
 def test_request_body_watches_one_part_at_low_cost():
