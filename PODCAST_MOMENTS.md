@@ -1,4 +1,4 @@
-# Podcast moments (stage 1 of podcast clips)
+# Podcast moments and clips
 
 Send the Telegram bot a YouTube link to an AI podcast or interview. A few minutes
 later you get 3–5 moments of 30–90 seconds that would work as clips on X. Each one has:
@@ -60,6 +60,43 @@ and the PC fallback.
 **Times and quotes are Gemini's reading of the video.** Tap a time to check it before
 you clip. Credit the show and link the full episode.
 
+## Video clips (stage 2)
+
+After the moments message, the bot sends one MP4 per moment, ready to upload to X:
+
+- It downloads only that part of the video, plus 15 seconds either side
+  (`podcast_clips.py`, using yt-dlp).
+- It transcribes the part with word timings (faster-whisper, `base.en`) and moves
+  each edge to the nearest sentence boundary within 10 seconds.
+- It burns in short subtitles and outputs 720p H.264 under Telegram's 50 MB limit.
+- The caption carries the draft post, credits the show, and has **✅ Post on X** and
+  **▶ At this point** buttons.
+- If the quote isn't clearly heard in the clip's own transcript, the caption says so.
+  Every caption also says to check who is speaking, because the host is sometimes
+  mistaken for the guest.
+
+### YouTube cookies (needed on GitHub)
+
+YouTube refuses downloads from GitHub's servers ("Sign in to confirm you're not a
+bot") unless the request carries cookies from a signed-in account. **Use a spare
+Google account, never your main one:** heavy downloading can get an account flagged.
+
+1. In Brave, open a **new private window** and sign in to YouTube with the spare account.
+2. In the same tab, go to `https://www.youtube.com/robots.txt`.
+3. Export the cookies for youtube.com with the **"Get cookies.txt LOCALLY"**
+   extension. Avoid the similarly named "Get cookies.txt", which was removed from the
+   Chrome Web Store as malware. The file must start with `# Netscape HTTP Cookie File`.
+4. **Close the private window without signing out.** Using that session in a browser
+   again makes YouTube rotate the cookies, and the export stops working.
+5. On GitHub, go to the repo's **Settings → Secrets and variables → Actions → New
+   repository secret**. Name it `YT_COOKIES` and paste the whole file.
+
+The workflow writes the cookies to a private temporary file that is never printed,
+uploaded or committed. When they expire, the bot says "No video clips: YouTube asked
+to sign in" under the moments. Repeat the steps above to refresh them.
+
+Without working cookies, the moments still arrive. Only the clips are skipped.
+
 ## Running it by hand
 
 Go to **Actions → Telegram requests → Run workflow** and paste a YouTube link. The
@@ -79,7 +116,11 @@ python -m pytest tests/test_podcast_moments.py -q
 
 ## Removing the feature
 
-1. Delete `podcast_moments.py`, `PODCAST_MOMENTS.md` and `tests/test_podcast_moments.py`.
-2. In `.github/workflows/telegram.yml`, make the step run only
+1. Delete `podcast_moments.py`, `podcast_clips.py`, `requirements-clips.txt`,
+   `PODCAST_MOMENTS.md`, `tests/test_podcast_moments.py` and `tests/test_podcast_clips.py`,
+   and the `YT_COOKIES` secret.
+   To keep the moments but drop the clips, delete only the clip files and remove the
+   three clip steps and `--clips` from the workflow.
+2. In `.github/workflows/telegram.yml`, remove the three clip steps and make the step run only
    `python article_details.py --url "$DETAILS_URL"`.
 3. Optionally, remove the YouTube reply text from `relay/worker.js`.

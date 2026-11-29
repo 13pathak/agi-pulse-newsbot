@@ -33,6 +33,34 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      # Podcast clips only: ffmpeg, yt-dlp and the speech-to-text model for subtitles.
+      - name: Install clip tools
+        if: ${{ contains(inputs.url, 'youtube.com/') || contains(inputs.url, 'youtu.be/') }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -r requirements-clips.txt
+
+      - name: Cache speech model
+        if: ${{ contains(inputs.url, 'youtube.com/') || contains(inputs.url, 'youtu.be/') }}
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-base.en-v1
+
+      # The cookies stay in a private temp file: never printed, uploaded or committed.
+      - name: Write YouTube cookies
+        if: ${{ contains(inputs.url, 'youtube.com/') || contains(inputs.url, 'youtu.be/') }}
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          if [ -n "$YT_COOKIES" ]; then
+            umask 077
+            printf '%s\n' "$YT_COOKIES" > "$RUNNER_TEMP/yt-cookies.txt"
+            echo "YT_COOKIES_FILE=$RUNNER_TEMP/yt-cookies.txt" >> "$GITHUB_ENV"
+          else
+            echo "No YT_COOKIES secret: YouTube will likely refuse the clip downloads."
+          fi
+
       - name: Send detail pack or podcast moments
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -47,7 +75,7 @@ jobs:
         run: |
           case "$DETAILS_URL" in
             *youtube.com/*|*youtu.be/*)
-              python podcast_moments.py --url "$DETAILS_URL" ${MODE:+--$MODE} ;;
+              python podcast_moments.py --url "$DETAILS_URL" ${MODE:+--$MODE} $([ -z "$MODE" ] && echo --clips) ;;
             *)
               python article_details.py --url "$DETAILS_URL" ;;
           esac

@@ -10,6 +10,8 @@ post. Nothing is downloaded or cut yet: this stage checks the picks are good.
   python podcast_moments.py --url URL --print    same, printed instead of sent
   python podcast_moments.py --url URL --probe    one call on the first part, raw
                                                  reply and timing printed (testing)
+  python podcast_moments.py --url URL --clips    moments, then a subtitled video clip
+                                                 per moment (podcast_clips.py)
 
 Long episodes are watched in parts of PART_SECONDS, each a separate Gemini call,
 at low resolution and a low frame rate: talk shows need the sound, not the pixels.
@@ -473,7 +475,7 @@ def find_moments(video_id: str, gemini_key: str, youtube_key: str | None, settin
             log.warning("part %s-%s failed; continuing", clock(part[0]), clock(part[1]))
             continue
         used.add(model)
-        checked = check_moments(raw, part, episode["duration"])
+        checked = check_moments(raw, part, episode["duration"], min_clip=15)   # the closer look widens short ones
         log.info("part %s-%s: %d moment(s) from %s, %d usable", clock(part[0]), clock(part[1]),
                  len(raw.get("moments") or []), model, len(checked))
         found += checked
@@ -567,6 +569,7 @@ def main(argv=None) -> int:
     ap.add_argument("--url", required=True, help="YouTube link to the episode")
     ap.add_argument("--print", action="store_true", dest="print_only", help="print; do not send")
     ap.add_argument("--probe", action="store_true", help="watch the first part only and print the raw reply")
+    ap.add_argument("--clips", action="store_true", help="also cut and send a video clip per moment (stage 2)")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     settings = nb.load_config()["settings"]
@@ -594,6 +597,15 @@ def main(argv=None) -> int:
         return 0
     nb.send_telegram(token, chat_id, text, keyboard)
     log.info("podcast moments sent")
+    if args.clips and result["moments"]:
+        import podcast_clips as pc
+        notify = lambda message: nb.send_telegram(token, chat_id, html.escape(message), [])
+        if missing := pc.tools_ready():
+            log.warning("no clips: missing %s", missing)
+            notify(f"⚠️ No video clips: this machine is missing {missing}.")
+        else:
+            sent = pc.send_clips(result, token, chat_id, os.environ.get("YT_COOKIES_FILE"), notify)
+            log.info("%d of %d clip(s) sent", sent, len(result["moments"]))
     return 0
 
 
