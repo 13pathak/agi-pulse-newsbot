@@ -199,14 +199,20 @@ FULL episode (H:MM:SS), not relative to the start of this window.
 The candidate: {speaker} says something like:
 "{quote}"
 
-Is that point actually made in this window, by that speaker (not by the host asking about it)?
-If yes, give the self-contained passage that makes it: start at the beginning of the
-sentence that opens the point, end after the point lands, 30 to 90 seconds long, and the
-key line word for word, and the speaker's name. If it isn't in this window, set "found" to false.
-Set "host" to true if the person making the point is the show's host or interviewer
-(for example, it is part of a question), false if it is the guest.
+Is that point actually made in this window? If yes, give the self-contained passage that
+makes it: start at the beginning of the sentence that opens the point, end after the point
+lands, 30 to 90 seconds long, the key line word for word, and the speaker's name.
+If it isn't in this window, set "found" to false.
 
-Return JSON only: {{"found": true, "host": false, "start": "", "end": "", "speaker": "", "quote": ""}}
+Then answer two questions honestly; the answer is often "yes":
+- "host": is the person making the point the show's host or interviewer? {host_hint}
+  Hosts often talk for a minute or more, stating a view or a worry, to set up a question.
+  Signs it is the host: the passage ends in a question to the guest, it says "as you were
+  saying" or "a concern I have is", or the other person then replies to it.
+- "ad": is the passage a sponsor read or advertisement (a product pitch, "try it at", a
+  discount code, "this episode is brought to you by")?
+
+Return JSON only: {{"found": true, "host": false, "ad": false, "start": "", "end": "", "speaker": "", "quote": ""}}
 """
 
 
@@ -325,6 +331,9 @@ def check_moments(raw: dict, part: tuple[int, int], duration: int,
         if not quote or not post or nb.x_len(post) > nb.X_LIMIT:
             reject("missing quote or post, or post too long", item)
             continue
+        if looks_like_ad(quote):
+            reject("sponsor read", item)
+            continue
         try:
             score = max(1, min(10, int(item.get("score", 0))))
         except (TypeError, ValueError):
@@ -349,6 +358,33 @@ def credits(post: str, speaker: str) -> bool:
     """Does the draft name the person who actually speaks? (Surname match; unknown speaker passes.)"""
     surname = speaker.split()[-1].lower() if speaker.split() else ""
     return not surname or surname in GENERIC_SPEAKERS or surname in post.lower()
+
+
+AD_WORDS = re.compile(r"\b(?:sponsor\w*|brought to you by|promo code|discount code|use code|"
+                      r"try (?:it|\w+(?: \w+)?) (?:at|for free)|sign up at|free trial)\b"
+                      r"|\b[a-z0-9-]+\.(?:com|ai|io|co)/[a-z0-9/-]*", re.I)
+
+
+def looks_like_ad(text: str) -> bool:
+    return bool(AD_WORDS.search(text))
+
+
+def host_hint(episode: dict) -> str:
+    """For a channel that looks like a person's name, tell Gemini that person is the host."""
+    channel = episode.get("channel", "")
+    words = channel.split()
+    if 2 <= len(words) <= 3 and all(w[:1].isupper() for w in words) and not re.search(
+            r"podcast|show|tv|media|news|space|labs?\b|ai\b|deepmind|research", channel, re.I):
+        return f"The channel is named after its host, {channel}: what {words[0]} says is the host."
+    return ""
+
+
+def speaker_listed(speaker: str, episode: dict) -> bool:
+    """Is the speaker's surname in the title or description? Unknown speakers pass."""
+    surname = speaker.split()[-1].lower() if speaker.split() else ""
+    if not surname or surname in GENERIC_SPEAKERS:
+        return True
+    return surname in (episode.get("title", "") + " " + episode.get("description", "")).lower()
 
 
 def is_host(speaker: str, episode: dict) -> bool:
@@ -377,7 +413,8 @@ def confirm(moment: dict, episode: dict, gemini_key: str, models: list[str], pos
     window = (max(0, moment["start"] - CHECK_MARGIN), min(episode["duration"], moment["end"] + CHECK_MARGIN))
     prompt = CHECK_PROMPT.format(title=episode["title"], channel=episode["channel"] or "YouTube",
                                  start=clock(window[0]), end=clock(window[1]),
-                                 speaker=moment["speaker"] or "the guest", quote=moment["quote"])
+                                 speaker=moment["speaker"] or "the guest", quote=moment["quote"],
+                                 host_hint=host_hint(episode))
     raw, _ = watch_part(request_body(prompt, episode["id"], *window, fps=CHECK_FPS, temperature=0),
                         gemini_key, models, post, sleep)
     if raw.get("found") is not True:
@@ -386,6 +423,9 @@ def confirm(moment: dict, episode: dict, gemini_key: str, models: list[str], pos
     speaker = clean(raw.get("speaker"), 80)
     if speaker.lower() in GENERIC_SPEAKERS:
         speaker = moment["speaker"]
+    if raw.get("ad") is True or looks_like_ad(str(raw.get("quote", "")) + " " + moment["quote"]):
+        log.info("closer look at %s: a sponsor read", clock(moment["start"]))
+        return None
     if raw.get("host") is True or is_host(speaker, episode) or is_host(moment["speaker"], episode):
         log.info("closer look at %s: said by the host (%s)", clock(moment["start"]), speaker or "unnamed")
         return None
@@ -397,7 +437,9 @@ def confirm(moment: dict, episode: dict, gemini_key: str, models: list[str], pos
         start, end = fit_length(found[0]["start"], found[0]["end"], (window[0], min(window[1], episode["duration"])))
         padded = (start, end) != (found[0]["start"], found[0]["end"])
         checked = [{**found[0], "start": start, "end": end, "why": moment["why"], "padded": padded,
-                    "credit_mismatch": not credits(moment["post"], found[0]["speaker"])}]             if end - start >= MIN_CLIP else []
+                    "credit_mismatch": not credits(moment["post"], found[0]["speaker"]),
+                    "unlisted_speaker": not speaker_listed(found[0]["speaker"], episode)}] \
+            if end - start >= MIN_CLIP else []
     if not checked:
         log.info("closer look at %s: unusable answer for window %s-%s (%s)", clock(moment["start"]),
                  clock(window[0]), clock(window[1]), json.dumps(raw, ensure_ascii=False)[:300])
@@ -479,6 +521,8 @@ def render(result: dict) -> tuple[str, list[list[dict]]]:
             block.append(f"<i>{esc(m['why'])}</i>")
         if m.get("padded"):
             block.append("<i>Clip edges padded around the line: trim when you cut.</i>")
+        if m.get("unlisted_speaker"):
+            block.append(f"⚠️ <i>{esc(m['speaker'])} isn't named in the title or description; check who is speaking.</i>")
         if m.get("credit_mismatch"):
             block.append(f"⚠️ <i>The draft doesn't name {esc(m['speaker'])}; check who it credits.</i>")
         block.append(f"💭 {esc(m['post'])} <i>({nb.x_len(m['post'])}/280)</i>")

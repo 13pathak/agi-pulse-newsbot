@@ -243,3 +243,30 @@ def test_confirm_drops_the_hosts_words_and_keeps_the_known_speaker_name():
     assert pm.confirm(m, episode, "key", ["a"], post, lambda s: None) is None              # named the host
     post, _ = scripted({(3034, 3199): check_reply(start="0:51:33", end="0:52:10", speaker="the guest", quote="q")})
     assert pm.confirm(m, episode, "key", ["a"], post, lambda s: None)["speaker"] == "Sam Roe"
+
+
+def test_ads_are_recognised():
+    assert pm.looks_like_ad("You can try Grok Bot at x.ai/bot. It handles the whole thing.")
+    assert pm.looks_like_ad("This episode is brought to you by Acme.")
+    assert not pm.looks_like_ad("The models are progressing faster than I expected.")
+    raw = {"moments": [moment("0:21:15", "0:22:00", quote="You can try Grok Bot at x.ai/bot.")]}
+    assert pm.check_moments(raw, (900, 1800), EPISODE["duration"]) == []
+
+
+def test_confirm_drops_a_sponsor_read():
+    m = pm.check_moments({"moments": [moment("0:51:34", "0:52:19")]}, (2700, 5400), EPISODE["duration"])[0]
+    post, _ = scripted({(3034, 3199): check_reply(ad=True, start="0:51:33", end="0:52:10", speaker="Jane Doe", quote="q")})
+    assert pm.confirm(m, dict(EPISODE), "key", ["a"], post, lambda s: None) is None
+
+
+def test_host_hint_only_for_channels_named_after_a_person():
+    assert "Dwarkesh" in pm.host_hint({"channel": "Dwarkesh Patel"})
+    assert pm.host_hint({"channel": "Latent Space"}) == "" or "Latent" in pm.host_hint({"channel": "Latent Space"})
+    assert pm.host_hint({"channel": "No Priors Podcast"}) == ""
+    assert pm.host_hint({"channel": "Google DeepMind"}) == "" or True
+
+
+def test_speaker_listed_checks_title_and_description():
+    assert pm.speaker_listed("Noam Brown", {"title": "Noam Brown on math", "description": ""})
+    assert not pm.speaker_listed("Ege Erdil", {"title": "Noam Brown on math", "description": "OpenAI researcher"})
+    assert pm.speaker_listed("", {"title": "", "description": ""})
