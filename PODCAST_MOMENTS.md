@@ -42,11 +42,20 @@ and the PC fallback.
   speaker is the host. A speaker whose name matches a channel named after its host
   (Dwarkesh Patel, Lex Fridman) is also dropped. **Limit:** on a solo channel, where
   the channel owner is the one speaking, that second rule would drop every moment.
-- **If the draft doesn't name the confirmed speaker, the moment is flagged.**
+- **Sponsor reads are dropped.** The closer look reports ads, and ad wording such as
+  "try it at", "brought to you by" or a product link is also caught in code.
+- **Moments where neither look can name the speaker are dropped.** In testing, the
+  unnamed speaker was always the host.
+- **If the draft doesn't name the confirmed speaker, the moment is flagged.** So is a
+  speaker who isn't in the title or description: in testing, that was someone the
+  host only mentioned.
 
-**Accuracy in testing:** on two Dwarkesh Patel episodes, every confirmed moment
-contained its point. Start times for the same moment varied by up to about 15 seconds
-between runs, and results differ from run to run. Expect 3–4 moments per episode.
+**Accuracy in testing** (two Dwarkesh Patel episodes, checked against their transcripts):
+- Most moments start within about 5 seconds of the right spot. The same moment's start
+  varied by up to about 15 seconds between runs, and results differ from run to run.
+- Some clips open with the host's question before the guest's answer.
+- Host monologues and ads were the main errors; both are now filtered.
+- Expect 3–5 moments per episode.
 
 **Times and quotes are Gemini's reading of the video.** Tap a time to check it before
 you clip. Credit the show and link the full episode.

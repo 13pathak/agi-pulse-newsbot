@@ -423,6 +423,10 @@ def confirm(moment: dict, episode: dict, gemini_key: str, models: list[str], pos
     speaker = clean(raw.get("speaker"), 80)
     if speaker.lower() in GENERIC_SPEAKERS:
         speaker = moment["speaker"]
+    if speaker.lower() in GENERIC_SPEAKERS:
+        # A guest worth clipping can be named; an unnamed speaker was the host in testing.
+        log.info("closer look at %s: speaker can't be named", clock(moment["start"]))
+        return None
     if raw.get("ad") is True or looks_like_ad(str(raw.get("quote", "")) + " " + moment["quote"]):
         log.info("closer look at %s: a sponsor read", clock(moment["start"]))
         return None

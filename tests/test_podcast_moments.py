@@ -270,3 +270,9 @@ def test_speaker_listed_checks_title_and_description():
     assert pm.speaker_listed("Noam Brown", {"title": "Noam Brown on math", "description": ""})
     assert not pm.speaker_listed("Ege Erdil", {"title": "Noam Brown on math", "description": "OpenAI researcher"})
     assert pm.speaker_listed("", {"title": "", "description": ""})
+
+
+def test_confirm_drops_a_moment_nobody_can_name():
+    m = pm.check_moments({"moments": [moment("0:51:34", "0:52:19", speaker="")]}, (2700, 5400), EPISODE["duration"])[0]
+    post, _ = scripted({(3034, 3199): check_reply(start="0:51:33", end="0:52:10", speaker="", quote="q")})
+    assert pm.confirm(m, dict(EPISODE), "key", ["a"], post, lambda s: None) is None
