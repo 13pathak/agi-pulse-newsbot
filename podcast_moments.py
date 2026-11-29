@@ -15,7 +15,9 @@ Long episodes are watched in parts of PART_SECONDS, each a separate Gemini call,
 at low resolution and a low frame rate: talk shows need the sound, not the pixels.
 Short parts keep the picks spread across the episode and the times accurate (in a
 45-minute part, times late in the part drifted by minutes). Each finalist is then
-checked: Gemini rewatches a short window around it and must find the quote there.
+checked: Gemini rewatches a short window around it and must find the point there,
+said by the guest. Unbelievable first-pass times are dropped; a confirmed line
+shorter than 30 s is padded to a clip, and the message says so.
 To remove the feature, see PODCAST_MOMENTS.md.
 """
 import argparse
@@ -297,21 +299,30 @@ def check_moments(raw: dict, part: tuple[int, int], duration: int,
     """Keep moments whose times are believable; drop the rest rather than guess."""
     start_part, end_part = part
     kept = []
+
+    def reject(reason: str, item) -> None:
+        log.info("rejected in %s-%s: %s (%s)", clock(start_part), clock(end_part), reason,
+                 json.dumps(item, ensure_ascii=False)[:200])
+
     for item in (raw.get("moments") if isinstance(raw.get("moments"), list) else []):
         if not isinstance(item, dict):
             continue
         start, end = parse_clock(item.get("start")), parse_clock(item.get("end"))
         if start is None or end is None:
+            reject("unreadable time", item)
             continue
         # Times given relative to the part instead of the full episode: shift them.
         if start_part and end < start_part and start + start_part < end_part:
             start, end = start + start_part, end + start_part
         if not (start_part - 30 <= start and end <= min(end_part + 60, duration) and start < end):
+            reject("time outside the part", item)
             continue
         if not min_clip <= end - start <= max_clip:
+            reject(f"{end - start} s long", item)
             continue
         quote, post = clean(item.get("quote"), 400), clean(item.get("post"), 400)
         if not quote or not post or nb.x_len(post) > nb.X_LIMIT:
+            reject("missing quote or post, or post too long", item)
             continue
         try:
             score = max(1, min(10, int(item.get("score", 0))))
@@ -331,6 +342,12 @@ def choose(moments: list[dict], keep: int = KEEP, in_order: bool = True) -> list
         if len(chosen) == keep:
             break
     return sorted(chosen, key=lambda m: m["start"]) if in_order else chosen
+
+
+def credits(post: str, speaker: str) -> bool:
+    """Does the draft name the person who actually speaks? (Surname match; unknown speaker passes.)"""
+    surname = speaker.split()[-1].lower() if speaker.split() else ""
+    return not surname or surname in GENERIC_SPEAKERS or surname in post.lower()
 
 
 def is_host(speaker: str, episode: dict) -> bool:
@@ -377,7 +394,9 @@ def confirm(moment: dict, episode: dict, gemini_key: str, models: list[str], pos
     checked = []
     if found:
         start, end = fit_length(found[0]["start"], found[0]["end"], (window[0], min(window[1], episode["duration"])))
-        checked = [{**found[0], "start": start, "end": end, "why": moment["why"]}] if end - start >= MIN_CLIP else []
+        padded = (start, end) != (found[0]["start"], found[0]["end"])
+        checked = [{**found[0], "start": start, "end": end, "why": moment["why"], "padded": padded,
+                    "credit_mismatch": not credits(moment["post"], found[0]["speaker"])}]             if end - start >= MIN_CLIP else []
     if not checked:
         log.info("closer look at %s: unusable answer for window %s-%s (%s)", clock(moment["start"]),
                  clock(window[0]), clock(window[1]), json.dumps(raw, ensure_ascii=False)[:300])
@@ -457,6 +476,10 @@ def render(result: dict) -> tuple[str, list[list[dict]]]:
                  f"“{esc(m['quote'])}”"]
         if m["why"]:
             block.append(f"<i>{esc(m['why'])}</i>")
+        if m.get("padded"):
+            block.append("<i>Clip edges padded around the line: trim when you cut.</i>")
+        if m.get("credit_mismatch"):
+            block.append(f"⚠️ <i>The draft doesn't name {esc(m['speaker'])}; check who it credits.</i>")
         block.append(f"💭 {esc(m['post'])} <i>({nb.x_len(m['post'])}/280)</i>")
         if len("\n".join(lines + block)) > TELEGRAM_LIMIT - 300:
             break

@@ -32,9 +32,21 @@ and the PC fallback.
 - **Only Gemini models are used.** A text-only fallback such as Cerebras can't see
   the video. The model is `VIDEO_GEMINI_MODEL` (repo variable) if it is set, then
   `podcast_model` in `config.yaml`, then the usual Gemini models.
-- **Moments with unbelievable times are dropped, not fixed.** That covers times past
+- **First-pass moments with unbelievable times are dropped.** That covers times past
   the end, outside the part watched, or shorter than 25 or longer than 100 seconds.
   Overlapping moments keep the higher score.
+- **The closer look can pad a clip.** If it finds only the key line (often 10–20
+  seconds), the clip is widened to about 45 seconds starting just before the line. The
+  message marks these moments, because the edges are a guess: trim them when you cut.
+- **Moments said by the host are dropped.** The closer look reports whether the
+  speaker is the host. A speaker whose name matches a channel named after its host
+  (Dwarkesh Patel, Lex Fridman) is also dropped. **Limit:** on a solo channel, where
+  the channel owner is the one speaking, that second rule would drop every moment.
+- **If the draft doesn't name the confirmed speaker, the moment is flagged.**
+
+**Accuracy in testing:** on two Dwarkesh Patel episodes, every confirmed moment
+contained its point. Start times for the same moment varied by up to about 15 seconds
+between runs, and results differ from run to run. Expect 3–4 moments per episode.
 
 **Times and quotes are Gemini's reading of the video.** Tap a time to check it before
 you clip. Credit the show and link the full episode.
