@@ -1479,13 +1479,11 @@
   "acfd315ac0206c55": "2026-11-29T01:37:20.992445+00:00",
   "b12238a4708e3f49": "2026-11-29T02:07:22.123211+00:00",
   "a514e36656a8903c": "2026-11-29T02:07:22.123211+00:00",
-  "a07497ef10668ff3": "2026-11-29T04:07:25.814465+00:00"
+  "a07497ef10668ff3": "2026-11-29T04:07:25.814465+00:00",
+  "74f6822caba13ef8": "2026-11-29T04:37:21.880384+00:00",
+  "3260d8cbfbcf4404": "2026-11-29T04:37:21.880384+00:00"
  },
  "covered": [
-  {
-   "headline": "Zhihu partners with DeepSeek for content integration",
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
   {
    "headline": "Swiss government reports AI agents used in cyber attacks",
    "ts": "2026-11-27T05:07:24.732633+00:00"
@@ -4164,6 +4162,12 @@
   },
   "https://huggingface.co/tencent/OmniEVIE-4B": {
    "card": "Evidence lives in the details — a single cell in a dense table, a fleeting gesture in a two-minute clip, a buried clause across pages. One model. Every modality. Milliseconds at million scale. --- OmniEVIE-4B is a 4.5B-parameter unified multi-modal, multi-vector retrieval model by Tencent IMA Product Center and Tencent Youtu Lab , ranking 1 on the MMEB-Leaderboard (excluding audio) across 190 tasks (also 1 overall in Visual Doc 84.70 , Text 52.97 , and Agent 54.14 ). Built on Qwen3.5 with bidirectional full-attention layers, Prefix-MRL projection, spatio-temporal Ward clustering ( ST-HAC ), and a learned query saliency gate ( query gate.safetensors ), a single checkpoint serves two retrieval modes: Full retains every token at uncompressed 2048D precision ( 60.68 ), while Compressed distills each document into at most 128 × 64D int8 vectors ( ≤ 9,472 bytes/record , 8.82 GiB per 1M records ) — holding 60.06 while sweeping a million records in 54.2 ms on one CPU thread and tracing every hit straight back to its page region or video second. - Code & CLI : github.com/Tencent/OmniEVIE - Technical Report : arXiv:2611.32203 - Leaderboard : TIGER-Lab/MMEB-Leaderboard ( Top 1 excluding audio…"
+  },
+  "https://www.qbitai.com/2026/11/513611.html": {
+   "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+   "desc": "马斯克：亟需反内鬼机制",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -4499,36 +4503,6 @@
   "takes": 3
  },
  "triage": {
-  "e23e944af93d9ec3": {
-   "imp": 0.85,
-   "ai": 0.39,
-   "ts": "2026-11-21T04:37:20.870444+00:00"
-  },
-  "3bf663ef48e56046": {
-   "imp": 0.94,
-   "ai": 0.33,
-   "ts": "2026-11-21T04:37:20.870444+00:00"
-  },
-  "22f57d54028a7464": {
-   "imp": 0.65,
-   "ai": 0.41,
-   "ts": "2026-11-21T04:37:20.870444+00:00"
-  },
-  "3ab32c8f75ef0499": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-11-21T04:37:20.870444+00:00"
-  },
-  "60587d24851fbfa8": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-21T04:37:20.870444+00:00"
-  },
-  "8c52a7b2bf3ac4fb": {
-   "imp": 0.59,
-   "ai": 0.06,
-   "ts": "2026-11-21T04:37:20.870444+00:00"
-  },
   "c9ed8520d56f273a": {
    "imp": 1.38,
    "ai": 0.98,
@@ -21928,6 +21902,16 @@
    "imp": 0.04,
    "ai": 0.02,
    "ts": "2026-11-29T04:07:25.814465+00:00"
+  },
+  "74f6822caba13ef8": {
+   "imp": 1.1,
+   "ai": 0.96,
+   "ts": "2026-11-29T04:37:21.880384+00:00"
+  },
+  "3260d8cbfbcf4404": {
+   "imp": 0.36,
+   "ai": 0.3,
+   "ts": "2026-11-29T04:37:21.880384+00:00"
   }
  }
 }
