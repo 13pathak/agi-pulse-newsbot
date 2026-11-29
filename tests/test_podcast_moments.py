@@ -225,3 +225,21 @@ def test_confirm_keeps_a_moment_when_only_the_key_line_is_returned():
     checked = pm.confirm(m, episode, "key", ["a"], post, lambda s: None)
     assert (checked["start"], checked["end"]) == (3088, 3088 + pm.TARGET_CLIP)
     assert checked["speaker"] == "Jane Doe" and checked["quote"] == "Gradient pressure."
+
+
+def test_is_host_matches_shows_named_after_their_host():
+    assert pm.is_host("Dwarkesh Patel", {"channel": "Dwarkesh Patel"})
+    assert pm.is_host("Lex Fridman", {"channel": "Lex Fridman Podcast"})
+    assert not pm.is_host("Noam Brown", {"channel": "Dwarkesh Patel"})
+    assert not pm.is_host("", {"channel": "Dwarkesh Patel"})
+
+
+def test_confirm_drops_the_hosts_words_and_keeps_the_known_speaker_name():
+    episode = {**EPISODE, "channel": "Jane Doe"}
+    m = pm.check_moments({"moments": [moment("0:51:34", "0:52:19", speaker="Sam Roe")]}, (2700, 5400), episode["duration"])[0]
+    post, _ = scripted({(3034, 3199): check_reply(host=True, start="0:51:33", end="0:52:10", speaker="x", quote="q")})
+    assert pm.confirm(m, episode, "key", ["a"], post, lambda s: None) is None
+    post, _ = scripted({(3034, 3199): check_reply(start="0:51:33", end="0:52:10", speaker="Jane Doe", quote="q")})
+    assert pm.confirm(m, episode, "key", ["a"], post, lambda s: None) is None              # named the host
+    post, _ = scripted({(3034, 3199): check_reply(start="0:51:33", end="0:52:10", speaker="the guest", quote="q")})
+    assert pm.confirm(m, episode, "key", ["a"], post, lambda s: None)["speaker"] == "Sam Roe"

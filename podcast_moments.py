@@ -44,7 +44,8 @@ BUSY_WAITS = (30, 60)         # seconds to wait on 429/5xx before trying the mod
 PAUSE_BETWEEN_PARTS = 4       # spreads the token use of consecutive parts (free-tier limits)
 CHECK_MARGIN = 60             # seconds rewatched either side of a moment to confirm it
 CHECK_FPS = 1
-TARGET_CLIP = 45              # a confirmed line shorter than MIN_CLIP is widened to about this
+TARGET_CLIP = 45              # a confirmed passage under 30 s is widened to about this
+GENERIC_SPEAKERS = {"", "guest", "the guest", "speaker", "unknown", "host", "the host"}
 MAX_CHECKS = 8                # finalists checked before giving up on filling KEEP
 DESCRIPTION_CHARS = 1500
 TELEGRAM_LIMIT = 4096
@@ -199,9 +200,11 @@ The candidate: {speaker} says something like:
 Is that point actually made in this window, by that speaker (not by the host asking about it)?
 If yes, give the self-contained passage that makes it: start at the beginning of the
 sentence that opens the point, end after the point lands, 30 to 90 seconds long, and the
-key line word for word. If it isn't in this window, or the host says it, set "found" to false.
+key line word for word, and the speaker's name. If it isn't in this window, set "found" to false.
+Set "host" to true if the person making the point is the show's host or interviewer
+(for example, it is part of a question), false if it is the guest.
 
-Return JSON only: {{"found": true, "start": "", "end": "", "speaker": "", "quote": ""}}
+Return JSON only: {{"found": true, "host": false, "start": "", "end": "", "speaker": "", "quote": ""}}
 """
 
 
@@ -330,10 +333,17 @@ def choose(moments: list[dict], keep: int = KEEP, in_order: bool = True) -> list
     return sorted(chosen, key=lambda m: m["start"]) if in_order else chosen
 
 
+def is_host(speaker: str, episode: dict) -> bool:
+    """Shows named after their host (Dwarkesh Patel, Lex Fridman): that name is the host."""
+    name = speaker.lower().strip()
+    channel = re.sub(r"^the |\s+(podcast|show)$", "", episode.get("channel", "").lower().strip())
+    return len(name) > 3 and name == channel
+
+
 def fit_length(start: int, end: int, window: tuple[int, int]) -> tuple[int, int]:
     """Widen a short passage (often just the key line) to a clip of about TARGET_CLIP seconds,
     mostly after the line so the clip opens on it; cap a long one at MAX_CLIP - 10."""
-    if end - start < MIN_CLIP:
+    if end - start < 30:
         lead = 5
         start = max(window[0], start - lead)
         end = min(window[1], max(end, start + TARGET_CLIP))
@@ -355,7 +365,13 @@ def confirm(moment: dict, episode: dict, gemini_key: str, models: list[str], pos
     if raw.get("found") is not True:
         log.info("closer look at %s: not found (%s)", clock(moment["start"]), json.dumps(raw, ensure_ascii=False)[:300])
         return None
-    found = check_moments({"moments": [{**raw, "speaker": raw.get("speaker") or moment["speaker"],
+    speaker = clean(raw.get("speaker"), 80)
+    if speaker.lower() in GENERIC_SPEAKERS:
+        speaker = moment["speaker"]
+    if raw.get("host") is True or is_host(speaker, episode) or is_host(moment["speaker"], episode):
+        log.info("closer look at %s: said by the host (%s)", clock(moment["start"]), speaker or "unnamed")
+        return None
+    found = check_moments({"moments": [{**raw, "speaker": speaker,
                                         "score": moment["score"], "post": moment["post"]}]},
                           window, episode["duration"], min_clip=1, max_clip=10**6)
     checked = []
