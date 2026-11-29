@@ -20,9 +20,15 @@ and the PC fallback.
 - **The YouTube Data API** (the `YOUTUBE_API_KEY` secret) supplies the title,
   channel, description and true length. Live, private and age-restricted videos are
   refused with a message.
-- **Long episodes are watched in 45-minute parts.** Each part is a separate Gemini
-  call at low resolution and one frame every 5 seconds, because talk shows need the
-  sound, not the pixels. Episodes over 4 hours are watched only up to 4 hours.
+- **Episodes are watched in 15-minute parts,** each a separate Gemini call at low
+  resolution and one frame every 5 seconds, because talk shows need the sound, not the
+  pixels. Short parts spread the picks across the episode and keep the times accurate.
+  In a test with 45-minute parts, a time late in a part was 12 minutes off. Episodes
+  over 4 hours are watched only up to 4 hours.
+- **Every finalist is checked.** Gemini rewatches the moment with a minute either side
+  and must find the point there, said by the guest and not the host. Its closer look
+  sets the final times and quote. A moment that fails is dropped, and the message says
+  how many were.
 - **Only Gemini models are used.** A text-only fallback such as Cerebras can't see
   the video. The model is `VIDEO_GEMINI_MODEL` (repo variable) if it is set, then
   `podcast_model` in `config.yaml`, then the usual Gemini models.

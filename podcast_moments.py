@@ -13,6 +13,9 @@ post. Nothing is downloaded or cut yet: this stage checks the picks are good.
 
 Long episodes are watched in parts of PART_SECONDS, each a separate Gemini call,
 at low resolution and a low frame rate: talk shows need the sound, not the pixels.
+Short parts keep the picks spread across the episode and the times accurate (in a
+45-minute part, times late in the part drifted by minutes). Each finalist is then
+checked: Gemini rewatches a short window around it and must find the quote there.
 To remove the feature, see PODCAST_MOMENTS.md.
 """
 import argparse
@@ -30,15 +33,18 @@ import newsbot as nb
 
 log = logging.getLogger("podcast_moments")
 
-PART_SECONDS = 45 * 60        # one Gemini call watches this much of the episode
+PART_SECONDS = 15 * 60        # one Gemini call watches this much of the episode
 MAX_EPISODE_SECONDS = 4 * 3600
 FRAMES_PER_SECOND = 0.2       # one frame every 5 s: enough to see who is talking
-PER_PART = 3                  # candidate moments asked for in each part
+PER_PART = 2                  # candidate moments asked for in each part
 KEEP = 5                      # moments sent to Telegram
 MIN_CLIP, MAX_CLIP = 25, 100  # seconds; the target is 30-90, a little slack for rounding
-REQUEST_TIMEOUT = (10, 300)   # watching 45 minutes of video takes a while
+REQUEST_TIMEOUT = (10, 300)   # watching video can take a while
 BUSY_WAITS = (30, 60)         # seconds to wait on 429/5xx before trying the model again
-PAUSE_BETWEEN_PARTS = 10      # spreads the token use of consecutive parts (free-tier limits)
+PAUSE_BETWEEN_PARTS = 4       # spreads the token use of consecutive parts (free-tier limits)
+CHECK_MARGIN = 60             # seconds rewatched either side of a moment to confirm it
+CHECK_FPS = 1
+MAX_CHECKS = 8                # finalists checked before giving up on filling KEEP
 DESCRIPTION_CHARS = 1500
 TELEGRAM_LIMIT = 4096
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -132,8 +138,9 @@ def episode_info(video_id: str, api_key: str | None) -> dict:
             "description": (snippet.get("description") or "")[:DESCRIPTION_CHARS], "duration": duration}
 
 
-def parts(duration: int, size: int = PART_SECONDS) -> list[tuple[int, int]]:
+def parts(duration: int, size: int | None = None) -> list[tuple[int, int]]:
     """Split [0, duration) into parts; a short leftover joins the previous part."""
+    size = size or PART_SECONDS
     watched = min(duration, MAX_EPISODE_SECONDS)
     bounds, start = [], 0
     while start < watched:
@@ -161,7 +168,8 @@ Pick up to {count} moments from this part. A good moment:
 - is one self-contained idea a viewer gets without the rest of the episode: a sharp
   claim, a prediction with a date or number, an insider detail about how a lab works,
   a disagreement, a clear explanation of something hard, or a candid admission;
-- is said by a notable guest (researcher, scientist, lab founder or employee), not the host's intro;
+- is said by a notable guest (researcher, scientist, lab founder or employee) in their own
+  words: never the host's question, intro or summary;
 - starts at the beginning of a sentence and ends after the point lands, 30 to 90 seconds long.
 Skip ads and sponsor reads, intros, small talk, and anything that needs a chart only
 shown on screen. Fewer is better than weak: return none if nothing in this part is strong.
@@ -180,6 +188,22 @@ Return JSON only: {{"moments": [{{"start": "", "end": "", "speaker": "", "quote"
 """
 
 
+CHECK_PROMPT = """You are checking a clip candidate from the YouTube episode "{title}" on {channel}.
+You are watching {start} to {end} of the episode. Give every time as the position in the
+FULL episode (H:MM:SS), not relative to the start of this window.
+
+The candidate: {speaker} says something like:
+"{quote}"
+
+Is that point actually made in this window, by that speaker (not by the host asking about it)?
+If yes, give the self-contained passage that makes it: start at the beginning of the
+sentence that opens the point, end after the point lands, 30 to 90 seconds long, and the
+key line word for word. If it isn't in this window, or the host says it, set "found" to false.
+
+Return JSON only: {{"found": true, "start": "", "end": "", "speaker": "", "quote": ""}}
+"""
+
+
 def video_models(settings: dict) -> list[str]:
     """Gemini models only: a text fallback such as Cerebras can't see the video and
     would invent moments from the link alone."""
@@ -189,13 +213,13 @@ def video_models(settings: dict) -> list[str]:
     return list(dict.fromkeys(m for m in models if m and not m.startswith(nb.CEREBRAS_PREFIX)))
 
 
-def request_body(prompt: str, video_id: str, start: int, end: int) -> dict:
+def request_body(prompt: str, video_id: str, start: int, end: int, fps: float = FRAMES_PER_SECOND) -> dict:
     generation = {"responseMimeType": "application/json", "temperature": 0.3,
                   "maxOutputTokens": 8192, "mediaResolution": "MEDIA_RESOLUTION_LOW"}
     return {"contents": [{"role": "user", "parts": [
                 {"fileData": {"fileUri": youtube_url(video_id)},
                  "videoMetadata": {"startOffset": f"{start}s", "endOffset": f"{end}s",
-                                   "fps": FRAMES_PER_SECOND}},
+                                   "fps": fps}},
                 {"text": prompt}]}],
             "generationConfig": generation}
 
@@ -292,15 +316,30 @@ def check_moments(raw: dict, part: tuple[int, int], duration: int) -> list[dict]
     return kept
 
 
-def choose(moments: list[dict], keep: int = KEEP) -> list[dict]:
-    """The best-scoring moments that don't overlap, in episode order."""
+def choose(moments: list[dict], keep: int = KEEP, in_order: bool = True) -> list[dict]:
+    """The best-scoring moments that don't overlap, in episode order (or best first)."""
     chosen = []
     for moment in sorted(moments, key=lambda m: (-m["score"], m["start"])):
         if all(moment["end"] <= c["start"] or moment["start"] >= c["end"] for c in chosen):
             chosen.append(moment)
         if len(chosen) == keep:
             break
-    return sorted(chosen, key=lambda m: m["start"])
+    return sorted(chosen, key=lambda m: m["start"]) if in_order else chosen
+
+
+def confirm(moment: dict, episode: dict, gemini_key: str, models: list[str], post, sleep) -> dict | None:
+    """Rewatch a short window around the moment. The moment survives only if Gemini finds
+    the point there, said by the guest; its times and quote are replaced by the closer look."""
+    window = (max(0, moment["start"] - CHECK_MARGIN), min(episode["duration"], moment["end"] + CHECK_MARGIN))
+    prompt = CHECK_PROMPT.format(title=episode["title"], channel=episode["channel"] or "YouTube",
+                                 start=clock(window[0]), end=clock(window[1]),
+                                 speaker=moment["speaker"] or "the guest", quote=moment["quote"])
+    raw, _ = watch_part(request_body(prompt, episode["id"], *window, fps=CHECK_FPS), gemini_key, models, post, sleep)
+    if raw.get("found") is not True:
+        return None
+    checked = check_moments({"moments": [{**raw, "why": moment["why"], "score": moment["score"],
+                                          "post": moment["post"]}]}, window, episode["duration"])
+    return checked[0] if checked else None
 
 
 def find_moments(video_id: str, gemini_key: str, youtube_key: str | None, settings: dict,
@@ -332,7 +371,23 @@ def find_moments(video_id: str, gemini_key: str, youtube_key: str | None, settin
         found += checked
     if failed == len(bounds):
         raise MomentsError("Gemini couldn't watch any part of the episode. Send the link again later.")
-    return {**episode, "moments": choose(found), "models": sorted(used), "failed_parts": failed,
+    confirmed, dropped = [], 0
+    for moment in choose(found, keep=MAX_CHECKS, in_order=False):
+        if len(confirmed) == KEEP:
+            break
+        sleep(PAUSE_BETWEEN_PARTS)
+        try:
+            checked = confirm(moment, episode, gemini_key, models, post, sleep)
+        except MomentsError:
+            checked = None
+        if checked and all(checked["end"] <= c["start"] or checked["start"] >= c["end"] for c in confirmed):
+            log.info("confirmed %s -> %s-%s", clock(moment["start"]), clock(checked["start"]), clock(checked["end"]))
+            confirmed.append(checked)
+        else:
+            dropped += 1
+            log.info("dropped %s-%s: not confirmed on a closer look", clock(moment["start"]), clock(moment["end"]))
+    return {**episode, "moments": sorted(confirmed, key=lambda m: m["start"]), "models": sorted(used),
+            "failed_parts": failed, "unconfirmed": dropped,
             "parts": len(bounds), "trimmed": episode["duration"] > MAX_EPISODE_SECONDS}
 
 
@@ -347,6 +402,8 @@ def render(result: dict) -> tuple[str, list[list[dict]]]:
         lines.append(f"⚠️ Only the first {clock(MAX_EPISODE_SECONDS)} were watched.")
     if result["failed_parts"]:
         lines.append(f"⚠️ {result['failed_parts']} of {result['parts']} part(s) couldn't be watched (Gemini busy).")
+    if result.get("unconfirmed"):
+        lines.append(f"{result['unconfirmed']} candidate(s) dropped: not found on a closer look.")
     if not result["moments"]:
         lines.append("\nNo strong clip-worthy moments found.")
     buttons = []

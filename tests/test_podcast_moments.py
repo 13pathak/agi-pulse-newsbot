@@ -41,11 +41,11 @@ def test_iso_duration():
 
 
 def test_parts_cover_episode_and_merge_short_tail():
-    assert pm.parts(1800) == [(0, 1800)]
-    bounds = pm.parts(2 * 2700 + 300)         # 5 minute leftover joins the last part
-    assert bounds == [(0, 2700), (2700, 5700)]
-    assert pm.parts(3 * 2700)[-1] == (5400, 8100)
+    assert pm.parts(1800, 2700) == [(0, 1800)]
+    assert pm.parts(2 * 2700 + 300, 2700) == [(0, 2700), (2700, 5700)]   # 5 minute leftover joins the last part
+    assert pm.parts(3 * 2700, 2700)[-1] == (5400, 8100)
     assert pm.parts(10 * 3600)[-1][1] == pm.MAX_EPISODE_SECONDS
+    assert len(pm.parts(5751)) == 7                                       # 96 minutes in 15-minute parts
 
 
 def moment(start, end, score=8, **extra):
@@ -135,15 +135,47 @@ def test_watch_part_stops_on_a_bad_key():
         pm.watch_part(pm.request_body("p", VID, 0, 2700), "key", ["a", "b"], lambda *a, **k: Reply(403), lambda s: None)
 
 
-def test_find_moments_keeps_other_parts_when_one_fails(monkeypatch):
+def check_reply(found=True, **fields):
+    return Reply(200, {"candidates": [{"finishReason": "STOP",
+                                       "content": {"parts": [{"text": json.dumps({"found": found, **fields})}]}}]})
+
+
+def scripted(replies):
+    """A stand-in for requests.post that answers each part or check from the window it watches."""
+    calls = []
+
+    def post(url, json=None, **kwargs):
+        meta = json["contents"][0]["parts"][0]["videoMetadata"]
+        key = (int(meta["startOffset"][:-1]), int(meta["endOffset"][:-1]))
+        calls.append(key)
+        return replies.get(key, Reply(400, {"error": {"message": "unexpected window"}}))
+    return post, calls
+
+
+def test_find_moments_keeps_other_parts_when_one_fails_and_confirms_finalists(monkeypatch):
+    monkeypatch.setattr(pm, "PART_SECONDS", 2700)
     monkeypatch.setattr(pm, "episode_info", lambda vid, key: dict(EPISODE))
-    replies = iter([gemini_reply([moment("0:10:00", "0:11:00", score=9)]),
-                    Reply(400, {"error": {"message": "unsupported"}}),
-                    gemini_reply([moment("1:40:00", "1:41:30", score=7)])])
-    result = pm.find_moments(VID, "key", "yt", {"gemini_model": "gemini-a"}, lambda *a, **k: next(replies),
-                             lambda s: None)
-    assert [m["start"] for m in result["moments"]] == [600, 6000]
-    assert result["failed_parts"] == 1 and result["parts"] == 3
+    post, calls = scripted({
+        (0, 2700): gemini_reply([moment("0:10:00", "0:11:00", score=9)]),
+        (2700, 5400): Reply(400, {"error": {"message": "unsupported"}}),
+        (5400, 7800): gemini_reply([moment("1:40:00", "1:41:30", score=7)]),
+        (540, 720): check_reply(start="0:10:05", end="0:11:05", speaker="Jane Doe", quote="Scaling isn't over."),
+        (5940, 6150): check_reply(found=False),
+    })
+    result = pm.find_moments(VID, "key", "yt", {"gemini_model": "gemini-a"}, post, lambda s: None)
+    assert [(m["start"], m["end"]) for m in result["moments"]] == [(605, 665)]   # times from the closer look
+    assert result["moments"][0]["post"].startswith("Jane Doe on Some Podcast")  # draft kept from the first pass
+    assert result["failed_parts"] == 1 and result["parts"] == 3 and result["unconfirmed"] == 1
+
+
+def test_confirm_drops_a_moment_said_elsewhere_or_by_the_host():
+    episode = dict(EPISODE)
+    m = pm.check_moments({"moments": [moment("1:03:09", "1:03:53")]}, (2700, 5400), episode["duration"])[0]
+    post, calls = scripted({(3729, 3893): check_reply(found=False)})
+    assert pm.confirm(m, episode, "key", ["a"], post, lambda s: None) is None
+    assert calls == [(3729, 3893)]
+    post, _ = scripted({(3729, 3893): check_reply(start="0:20:00", end="0:21:00", quote="q", speaker="x")})
+    assert pm.confirm(m, episode, "key", ["a"], post, lambda s: None) is None   # times outside the window
 
 
 def test_episode_info_rejects_live_and_missing(monkeypatch):
