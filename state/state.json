@@ -1,18 +1,5 @@
 {
  "seen": {
-  "16e501830e3233c0": "2026-11-22T01:07:22.461911+00:00",
-  "6d38a5f3e883fea9": "2026-11-22T01:07:22.461911+00:00",
-  "234da3fc18675af9": "2026-11-22T01:07:22.461911+00:00",
-  "a1abc1ba2744afcb": "2026-11-22T01:07:22.461911+00:00",
-  "149cf7e3a7a285be": "2026-11-22T01:07:22.461911+00:00",
-  "c77fb7e07859c8ff": "2026-11-22T01:07:22.461911+00:00",
-  "dd8cf27d8930d805": "2026-11-22T01:07:22.461911+00:00",
-  "f3487ac9886e909d": "2026-11-22T01:07:22.461911+00:00",
-  "6ccebafcdf30c270": "2026-11-22T01:07:22.461911+00:00",
-  "87a78761f29c84d5": "2026-11-22T01:07:22.461911+00:00",
-  "faad3d069958a330": "2026-11-22T01:07:22.461911+00:00",
-  "ec64a1e8c3ad9150": "2026-11-22T01:07:22.461911+00:00",
-  "ff288066bfb3b8e2": "2026-11-22T01:07:22.461911+00:00",
   "aa1009c052cc09da": "2026-11-22T01:37:22.043227+00:00",
   "26e2979e9c83fed2": "2026-11-22T02:07:23.828239+00:00",
   "534ca835ca9bcd27": "2026-11-22T02:07:23.828239+00:00",
@@ -1492,13 +1479,17 @@
   "e8e1df333700d5f4": "2026-11-28T16:07:22.752718+00:00",
   "c0d050025494f70d": "2026-11-28T16:07:22.752718+00:00",
   "4368ae26f97153ee": "2026-11-28T16:07:22.752718+00:00",
-  "9f84c2f7192e41f3": "2026-11-28T16:37:20.022299+00:00"
+  "9f84c2f7192e41f3": "2026-11-28T16:37:20.022299+00:00",
+  "71c7aad5f1d4cec4": "2026-11-29T01:07:30.190842+00:00",
+  "da0dc6110f1178a4": "2026-11-29T01:07:30.190842+00:00",
+  "effc1484ca72f09c": "2026-11-29T01:07:30.190842+00:00",
+  "4ea8049b2b835c1d": "2026-11-29T01:07:30.190842+00:00",
+  "7441c59b5063247a": "2026-11-29T01:07:30.190842+00:00",
+  "764072436f890222": "2026-11-29T01:07:30.190842+00:00",
+  "73f44d865de34c8b": "2026-11-29T01:07:30.190842+00:00",
+  "53ed084752fdeb33": "2026-11-29T01:07:30.190842+00:00"
  },
  "covered": [
-  {
-   "headline": "Nvidia pauses AI server shipments to Southeast Asia",
-   "ts": "2026-11-27T01:07:33.136495+00:00"
-  },
   {
    "headline": "Shanghai AI Lab introduces Sage-Med-Preview medical AI model",
    "ts": "2026-11-27T01:37:22.221989+00:00"
@@ -1662,11 +1653,15 @@
   {
    "headline": "UK Parliament demands unredacted METR safety report from Anthropic",
    "ts": "2026-11-28T14:07:23.273662+00:00"
+  },
+  {
+   "headline": "UK AI Security Institute study highlights AI monitor evaluation flaws",
+   "ts": "2026-11-29T01:07:30.190842+00:00"
   }
  ],
  "daily": {
-  "date": "2026-11-28",
-  "count": 11
+  "date": "2026-11-29",
+  "count": 1
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4190,12 +4185,45 @@
    "desc": "这两天转投Gemini的有福了！",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://huggingface.co/tencent/OmniEVIE-4B": {
+   "card": "Evidence lives in the details — a single cell in a dense table, a fleeting gesture in a two-minute clip, a buried clause across pages. One model. Every modality. Milliseconds at million scale. --- OmniEVIE-4B is a 4.5B-parameter unified multi-modal, multi-vector retrieval model by Tencent IMA Product Center and Tencent Youtu Lab , ranking 1 on the MMEB-Leaderboard (excluding audio) across 190 tasks (also 1 overall in Visual Doc 84.70 , Text 52.97 , and Agent 54.14 ). Built on Qwen3.5 with bidirectional full-attention layers, Prefix-MRL projection, spatio-temporal Ward clustering ( ST-HAC ), and a learned query saliency gate ( query gate.safetensors ), a single checkpoint serves two retrieval modes: Full retains every token at uncompressed 2048D precision ( 60.68 ), while Compressed distills each document into at most 128 × 64D int8 vectors ( ≤ 9,472 bytes/record , 8.82 GiB per 1M records ) — holding 60.06 while sweeping a million records in 54.2 ms on one CPU thread and tracing every hit straight back to its page region or video second. - Code & CLI : github.com/Tencent/OmniEVIE - Technical Report : arXiv:2611.32203 - Leaderboard : TIGER-Lab/MMEB-Leaderboard ( Top 1 excluding audio…"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "a514e36656a8903c",
+   "item": {
+    "id": "a514e36656a8903c",
+    "title": "tencent releases OmniEVIE-4B on Hugging Face",
+    "url": "https://huggingface.co/tencent/OmniEVIE-4B",
+    "source": "Hugging Face Models",
+    "kind": "model",
+    "snippet": "Open model tencent/OmniEVIE-4B by tencent. Task: feature-extraction. Likes: 31. Model card: Evidence lives in the details — a single cell in a dense table, a fleeting gesture in a two-minute clip, a buried clause across pages. One model. Every modality. Milliseconds at million scale. --- OmniEVIE-4B is a 4.5B-parameter unified multi-modal, multi-vector retrieval model by Tencent IMA Product Center and Tencent Youtu Lab , ranking 1 on the MMEB-Leaderboard (excluding audio) across 190 tasks (also 1 overall in Visual Doc 84.70 , Text 52.97 , and Agent 54.14 ). Built on Qwen3.5 with bidirectional full-attention layers, Prefix-MRL projection, spatio-temporal Ward clustering ( ST-HAC ), and a learned query saliency gate ( query gate.safetensors ), a single checkpoint serves two retrieval modes: Full retains every token at uncompressed 2048D precision ( 60.68 ), while Compressed distills each document into at most 128 × 64D int8 vectors ( ≤ 9,472 bytes/record , 8.82 GiB per 1M records ) — holding 60.06 while sweeping a million records in 54.2 ms on one CPU thread and tracing every hit straight back to its page region or video second. - Code & CLI : github.com/Tencent/OmniEVIE - Technical Report : arXiv:2611.32203 - Leaderboard : TIGER-Lab/MMEB-Leaderboard ( Top 1 excluding audio…",
+    "published": "2026-11-24T03:16:57+00:00",
+    "trend": 30,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/OmniEVIE-4B.png",
+    "images": true,
+    "category": "model",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Tencent releases OmniEVIE-4B multimodal retrieval model",
+   "post": "Tencent's IMA Product Center and Youtu Lab released OmniEVIE-4B, a 4.5-billion parameter multimodal retrieval model based on Qwen3.5. Tencent reports it ranked first overall on the MMEB benchmark, excluding audio tasks.",
+   "editor_note": "Verify MMEB leaderboard placement and usage license on Hugging Face.",
+   "support": 0.94,
+   "published_at": "2026-11-24T03:16:57+00:00",
+   "first_seen_at": "2026-11-29T01:07:30.190842+00:00",
+   "expires_at": "2026-12-01T03:16:57+00:00",
+   "decision": 1.29,
+   "priority": 6.228556,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
-  "https://www.tomshardware.com/tech-industry/artificial-intelligence/u-s-treasury-secretary-questions-whether-nvidia-knowingly-sold-ai-gpus-to-shell-companies-says-company-itself-is-responsible-i-think-it-is-important-that-anyone-at-the-company-there-be-held-accountable-for-that": "2026-11-14T16:07:56.010486+00:00",
   "https://www.theinformation.com/briefings/thousands-nvidia-staff-sign-petition-bring-back-huang": "2026-11-15T01:38:04.078335+00:00",
   "https://www.ft.com/content/d5adde7e-68cc-455b-ba78-b39cc3676b7a?syn-25a6b1a6=1": "2026-11-15T06:37:53.036384+00:00",
   "https://yourstory.com/2026/11/sebi-issue-ai-usage-guidelines-investor-protection": "2026-11-15T10:11:59.963854+00:00",
@@ -4516,519 +4544,15 @@
   "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs": "2026-11-28T11:40:54.393895+00:00",
   "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears": "2026-11-28T13:07:58.140626+00:00",
   "https://www.livemint.com/technology/ai-may-shrink-traditional-it-maintenance-call-centre-markets-nasscom-11795871264677.html": "2026-11-28T13:39:23.600478+00:00",
-  "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence": "2026-11-28T14:07:56.077561+00:00"
+  "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence": "2026-11-28T14:07:56.077561+00:00",
+  "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check": "2026-11-29T01:10:04.039421+00:00"
  },
  "details_daily": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "count": 0,
-  "takes": 11
+  "takes": 1
  },
  "triage": {
-  "a7362ff86af85ab0": {
-   "imp": 2.25,
-   "ai": 0.89,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "eed162aceff54a87": {
-   "imp": 2.51,
-   "ai": 0.96,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "22bdaccab59660bb": {
-   "imp": 1.96,
-   "ai": 0.93,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "f0e744e27a76e434": {
-   "imp": 1.12,
-   "ai": 0.92,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "b678fafade2efcfd": {
-   "imp": 1.4,
-   "ai": 0.96,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "3a0cb236fd3220da": {
-   "imp": 2.35,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "859ee3ec8c206bcf": {
-   "imp": 2.39,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "59fa562eab8a38b3": {
-   "imp": 1.25,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "321bf9e3c390a636": {
-   "imp": 2.19,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "e43240c9ae66c70f": {
-   "imp": 0.87,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "2fdd7a0916ab501f": {
-   "imp": 1.87,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "4d6c192ff8628768": {
-   "imp": 1.82,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "8bc8fed2fbe62d07": {
-   "imp": 1.71,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "6e086317ffb3ab4e": {
-   "imp": 1.81,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "fa46f89efa1b67fb": {
-   "imp": 0.11,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "5c429be098263f30": {
-   "imp": 2.34,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "08401912b13f330b": {
-   "imp": 1.7,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "38136cf0c41628e4": {
-   "imp": 1.71,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "bc5933ad429c9c37": {
-   "imp": 1.89,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "a48cf524d8c75887": {
-   "imp": 0.42,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "e4ae2b37811f9a19": {
-   "imp": 2.73,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "37d5148415e89393": {
-   "imp": 2.68,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "979b606d52ee0623": {
-   "imp": 2.36,
-   "ai": 0.95,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "b12c3174163e17af": {
-   "imp": 0.27,
-   "ai": 0.09,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "977b9b813a947740": {
-   "imp": 1.01,
-   "ai": 0.79,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "a65229658b0f4c96": {
-   "imp": 1.55,
-   "ai": 0.88,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "c2e97ef0fb22654a": {
-   "imp": 0.96,
-   "ai": 0.85,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "381edecba3edcbb4": {
-   "imp": 2.1,
-   "ai": 0.99,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "58764497099b9f22": {
-   "imp": 1.09,
-   "ai": 0.61,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "ec2fa3df44f3a012": {
-   "imp": 1.81,
-   "ai": 0.8,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "f4c9de1f321919cc": {
-   "imp": 1.27,
-   "ai": 0.96,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "8f50e13d65283861": {
-   "imp": 2.32,
-   "ai": 0.94,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "fa1e0f717c7e6d47": {
-   "imp": 0.46,
-   "ai": 0.37,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "448352dfcd272916": {
-   "imp": 2.36,
-   "ai": 0.87,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "6eb83dcfe68d7e65": {
-   "imp": 2.3,
-   "ai": 0.92,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "63630b509bb617e0": {
-   "imp": 2.54,
-   "ai": 0.95,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "cd7b12b990062c3f": {
-   "imp": 2.41,
-   "ai": 0.91,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "b2f5f8ade58fcee1": {
-   "imp": 0.99,
-   "ai": 0.46,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "62d012cbeab27c20": {
-   "imp": 2.19,
-   "ai": 0.88,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "dc970c88db822a52": {
-   "imp": 2.26,
-   "ai": 0.89,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "d8f37fc4bf480ab5": {
-   "imp": 2.24,
-   "ai": 0.92,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "d45d2ceaae062af9": {
-   "imp": 2.38,
-   "ai": 0.93,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "b28267594d6a81d2": {
-   "imp": 2.32,
-   "ai": 0.91,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "737ce34a69d08c07": {
-   "imp": 2.4,
-   "ai": 0.91,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "13e9f943557aed6d": {
-   "imp": 1.4,
-   "ai": 0.65,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "bc11d8df3d08d01a": {
-   "imp": 2.08,
-   "ai": 0.92,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "df150758ee17f372": {
-   "imp": 1.72,
-   "ai": 0.89,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "7f85d104927becc3": {
-   "imp": 2.15,
-   "ai": 0.98,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "15da6cf3d0e2c799": {
-   "imp": 2.49,
-   "ai": 0.96,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "e7e982d925ba9fe4": {
-   "imp": 1.06,
-   "ai": 0.32,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "cd3a5ef04e7d2070": {
-   "imp": 2.33,
-   "ai": 0.92,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "7257b1efbab09d7c": {
-   "imp": 2.41,
-   "ai": 0.95,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "3ea993db7e3c60d1": {
-   "imp": 1.38,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "d15c45643214b444": {
-   "imp": 1.43,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "f4784c30400364a2": {
-   "imp": 1.5,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "80d31a6dee298bbd": {
-   "imp": 1.44,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "0c4b2dda30dcaea5": {
-   "imp": 1.11,
-   "ai": 0.86,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "81ce5b24dd897b42": {
-   "imp": 1.28,
-   "ai": 0.37,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "2ef902c4582a1ae8": {
-   "imp": 0.99,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "d0d32febab120944": {
-   "imp": 0.34,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "e8758b64c9e8fb27": {
-   "imp": 0.95,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "52c6915bc7b511ec": {
-   "imp": 0.76,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "3628ce26a7979362": {
-   "imp": 0.98,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "e1b0c4ede4d1eb3f": {
-   "imp": 1.13,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "668baa710142dd51": {
-   "imp": 1.04,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "5259c7996b79c471": {
-   "imp": 1.18,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "dc26abff63441211": {
-   "imp": 1.22,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "e9ec780811f7fd6e": {
-   "imp": 1.15,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "4ed936ba5e6387e8": {
-   "imp": 1.62,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "0b39de03309f1175": {
-   "imp": 1.8,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "565159543ba42dea": {
-   "imp": 1.45,
-   "ai": 0.95,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "4e4568214c6d8dc5": {
-   "imp": 1.51,
-   "ai": null,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "ad81317a340af6e1": {
-   "imp": 0.14,
-   "ai": 0.02,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "46bb805ec67e903d": {
-   "imp": 2.32,
-   "ai": 0.86,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "2b5405f061e9e037": {
-   "imp": 0.2,
-   "ai": 0.08,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "7e4aba8ae1e5144f": {
-   "imp": 1.91,
-   "ai": 0.58,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "a5573bca16d1aa60": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "38176a5a2809db42": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "db762ed4106ffd43": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "4ad44afae5e6da09": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "b1832cfde8e767d3": {
-   "imp": 0.24,
-   "ai": 0.04,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "1846bb22396089e8": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "bf871e2f84d7f04c": {
-   "imp": 0.18,
-   "ai": 0.05,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "120ff18d4fdde4b7": {
-   "imp": 0.32,
-   "ai": 0.1,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "148dd4b9dc37c785": {
-   "imp": 0.11,
-   "ai": 0.05,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "e140f732019d2ac4": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "3505a492be43cead": {
-   "imp": 2.27,
-   "ai": 0.83,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "dea4a3e6ce3662c2": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "3b5de6c271356afd": {
-   "imp": 2.19,
-   "ai": 0.8,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "b678f90cc489eb0d": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "c1e3a10d4a9ee219": {
-   "imp": 0.14,
-   "ai": 0.03,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "5776d011232060f5": {
-   "imp": 1.81,
-   "ai": 0.34,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "ec119e27172b078a": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "0e194227178496d8": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "403116a1f4cd02ae": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "25954b66fed82217": {
-   "imp": 0.14,
-   "ai": 0.01,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "a6457154484ab15b": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "e3980d1c22f0a1f7": {
-   "imp": 0.27,
-   "ai": 0.13,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "a8dcfa6f09c0a9c2": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "8d7619c566186bf6": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
-  "c3ae152f099a2fef": {
-   "imp": 0.13,
-   "ai": 0.01,
-   "ts": "2026-11-21T01:07:22.568138+00:00"
-  },
   "b582d8ea9c017a74": {
    "imp": 1.36,
    "ai": 0.64,
@@ -22523,6 +22047,96 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-11-28T17:07:33.520621+00:00"
+  },
+  "73f44d865de34c8b": {
+   "imp": 0.25,
+   "ai": null,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "7441c59b5063247a": {
+   "imp": 1.49,
+   "ai": null,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "da0dc6110f1178a4": {
+   "imp": 1.83,
+   "ai": null,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "53ed084752fdeb33": {
+   "imp": 1.74,
+   "ai": null,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "764072436f890222": {
+   "imp": 1.42,
+   "ai": 0.95,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "effc1484ca72f09c": {
+   "imp": 1.7,
+   "ai": 0.94,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "4ea8049b2b835c1d": {
+   "imp": 1.08,
+   "ai": 0.87,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "71c7aad5f1d4cec4": {
+   "imp": 1.38,
+   "ai": 0.97,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "a514e36656a8903c": {
+   "imp": 1.29,
+   "ai": null,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "c234c39174f3bb6f": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "a496bdeb9454c4ea": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "eb71f9e93a831518": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "ac6c9f2686eae649": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "282c41eeff22667f": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "90f67bd3d657088f": {
+   "imp": 0.39,
+   "ai": 0.08,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "cc2b8e6cdffa83fe": {
+   "imp": 0.11,
+   "ai": 0.04,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "85cfb4e94c8511ce": {
+   "imp": 0.17,
+   "ai": 0.04,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
+  },
+  "c1554ceee74e45d1": {
+   "imp": 0.31,
+   "ai": 0.06,
+   "ts": "2026-11-29T01:07:30.190842+00:00"
   }
  }
 }
