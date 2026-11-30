@@ -38,7 +38,7 @@ TELEGRAM_VIDEO_LIMIT = 49_000_000   # bots may upload up to 50 MB
 CAPTION_LIMIT = 1024
 WHISPER_MODEL = os.environ.get("WHISPER_MODEL", "base.en")
 QUOTE_MATCH_MIN = 0.6       # share of the quote's words found in the clip's transcript
-DOWNLOAD_TIMEOUT = 300
+DOWNLOAD_TIMEOUT = 420
 
 
 class ClipError(Exception):
@@ -55,7 +55,9 @@ def yt_dlp_command(video_id: str, start: float, end: float, out: Path, cookies: 
     cmd = [sys.executable, "-m", "yt_dlp", "--no-progress", "--no-playlist",
            "--js-runtimes", "node",
            "-f", f"bv*[height<={HEIGHT}][ext=mp4]+ba[ext=m4a]/bv*[height<={HEIGHT}]+ba/b[height<={HEIGHT}]/b",
-           "--download-sections", f"*{start:.0f}-{end:.0f}", "--force-keyframes-at-cuts",
+           # No --force-keyframes-at-cuts: it re-encodes during the download (slow on a runner).
+           # The section may then start a few seconds early; snapping to sentences absorbs that.
+           "--download-sections", f"*{start:.0f}-{end:.0f}",
            "--merge-output-format", "mp4", "-o", str(out)]
     if cookies:
         cmd += ["--cookies", cookies]
