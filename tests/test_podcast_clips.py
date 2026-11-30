@@ -132,3 +132,20 @@ def test_send_clips_survives_an_unexpected_error(monkeypatch):
     result = {"id": "abcdefghijk", "channel": "C", "moments": [{"start": 10}, {"start": 200}]}
     assert pc.send_clips(result, "t", "c", None, notes.append) == 0
     assert len(notes) == 1 and "unexpected TypeError" in notes[0]
+
+
+def test_rate_limit_stops_the_clips_with_one_message(tmp_path, monkeypatch):
+    run = lambda *a, **k: Done(1, "WARNING: Unable to download webpage: HTTP Error 429: Too Many Requests
+"
+                                  "ERROR: Failed to extract any player response")
+    with pytest.raises(pc.RateLimited):
+        pc.download("abcdefghijk", 10, 70, tmp_path, "c.txt", run)
+    calls, notes = [], []
+
+    def limited(video_id, moment, workdir, cookies):
+        calls.append(1)
+        raise pc.RateLimited("YouTube is rate-limiting downloads right now (HTTP 429)")
+    monkeypatch.setattr(pc, "make_clip", limited)
+    result = {"id": "abcdefghijk", "channel": "C", "moments": [{"start": 10}, {"start": 200}]}
+    assert pc.send_clips(result, "t", "c", None, notes.append) == 0
+    assert calls == [1] and len(notes) == 1 and "again in an hour" in notes[0]

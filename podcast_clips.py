@@ -50,6 +50,10 @@ class SignInRequired(ClipError):
     """YouTube refused the download without (valid) cookies."""
 
 
+class RateLimited(ClipError):
+    """YouTube answered HTTP 429: too many requests from this machine or account."""
+
+
 # ───────────────────────── download ─────────────────────────
 
 def yt_dlp_command(video_id: str, start: float, end: float, out: Path, cookies: str | None) -> list[str]:
@@ -99,7 +103,10 @@ def download_once(video_id: str, start: float, end: float, workdir: Path, cookie
     log.info("yt-dlp finished in %.0fs (exit %s)%s", time.monotonic() - began, done.returncode,
              "; " + " | ".join(notes)[:600] if notes else "")
     if done.returncode != 0 or not out.exists():
-        error = (done.stderr or done.stdout or "").strip().splitlines()
+        output = (done.stderr or done.stdout or "")
+        if re.search(r"HTTP Error 429|Too Many Requests", output):
+            raise RateLimited("YouTube is rate-limiting downloads right now (HTTP 429)")
+        error = output.strip().splitlines()
         last = next((line for line in reversed(error) if "ERROR" in line), error[-1] if error else "no output")
         log.warning("yt-dlp failed: %s", last[:300])
         if re.search(r"sign in|not a bot|cookies", last, re.I):
@@ -319,6 +326,11 @@ def send_clips(result: dict, token: str, chat_id: str, cookies: str | None, noti
             except SignInRequired as e:
                 notify(f"⚠️ No video clips: {e}. Add or refresh the YT_COOKIES secret "
                        "(see PODCAST_MOMENTS.md). The moments above are still usable.")
+                return sent
+            except RateLimited as e:
+                # Every further download would fail too, and retrying makes the limit worse.
+                notify(f"⚠️ Clips stopped after {sent} of {len(result['moments'])}: {e}. "
+                       "Send the episode link to the bot again in an hour or two to get them.")
                 return sent
             except ClipError as e:
                 problems.append(f"{n}: {e}")
