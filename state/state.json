@@ -1,12 +1,5 @@
 {
  "seen": {
-  "c06f0fb080b6568e": "2026-11-23T05:07:24.218265+00:00",
-  "b85121f2eec9c115": "2026-11-23T05:07:24.218265+00:00",
-  "2ab0a10f2fb5fbeb": "2026-11-23T05:07:24.218265+00:00",
-  "6a27043451c613e9": "2026-11-23T05:07:24.218265+00:00",
-  "9edcdf98dbe581b6": "2026-11-23T05:07:24.218265+00:00",
-  "b84dbc2c8c101429": "2026-11-23T05:07:24.218265+00:00",
-  "9170a5c04b8dc342": "2026-11-23T05:07:24.218265+00:00",
   "71d46dd9f8677cd8": "2026-11-23T05:37:23.121448+00:00",
   "4aa9b2391b5cadc6": "2026-11-23T05:37:23.121448+00:00",
   "21ea639164973b4b": "2026-11-23T05:37:23.121448+00:00",
@@ -1455,13 +1448,15 @@
   "c8c810856e672307": "2026-11-30T04:37:25.008992+00:00",
   "2b0f1f4d1edf9977": "2026-11-30T04:37:25.008992+00:00",
   "c4c884b7b67ab717": "2026-11-30T04:37:25.008992+00:00",
-  "d8155ccb000d3ebc": "2026-11-30T04:37:25.008992+00:00"
+  "d8155ccb000d3ebc": "2026-11-30T04:37:25.008992+00:00",
+  "5530869e6e397259": "2026-11-30T05:07:25.045527+00:00",
+  "3fb0a95b7c9b16cf": "2026-11-30T05:07:25.045527+00:00",
+  "c3dd2d86a646081c": "2026-11-30T05:07:25.045527+00:00",
+  "8f0563b4c87137c2": "2026-11-30T05:07:25.045527+00:00",
+  "13c8d1c6410329fd": "2026-11-30T05:07:25.045527+00:00",
+  "2bacb6baa75d27b7": "2026-11-30T05:07:25.045527+00:00"
  },
  "covered": [
-  {
-   "headline": "Experts warn top AI labs hold undisclosed encryption breakthroughs",
-   "ts": "2026-11-28T05:07:24.226279+00:00"
-  },
   {
    "headline": "Nvidia requests halting server shipments to four nations",
    "ts": "2026-11-28T05:37:21.638571+00:00"
@@ -1545,11 +1540,15 @@
   {
    "headline": "Researchers propose Maco-RL for mixed-task reinforcement learning",
    "ts": "2026-11-30T04:37:25.008992+00:00"
+  },
+  {
+   "headline": "Gigabyte traces servers found in China to Malaysia",
+   "ts": "2026-11-30T05:07:25.045527+00:00"
   }
  ],
  "daily": {
   "date": "2026-11-30",
-  "count": 3
+  "count": 4
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4136,12 +4135,48 @@
    "desc": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/11/513824.html": {
+   "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+   "desc": "AI在数学领域开无双了……",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "383c2b17bfbcf537",
+   "item": {
+    "id": "383c2b17bfbcf537",
+    "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+    "url": "https://arxiv.org/abs/2611.35081",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: HorizonRobotics. Upvotes: 23. Abstract: World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation. Predicting future appearance, geometry, and semantics during training encourages the shared backbone to encode long-horizon scene dynamics, while deployment retains only the trajectory pathway. For action generation, EponaX couples a compact trajectory latent with the complete backbone hierarchy, while TrajLoop updates block-local conditions as the trajectory hypothesis evolves. Trained on approximately 35K hours of real-world driving data, EponaX achieves 91.9 PDMS on NAVSIM v1 before GRPO and 92.5 PDMS after GRPO. On NAVSIM v2, it achieves 91.8 EPDMS on navtest after GRPO and a combined 48.3 EPDMS on navhard. EponaX sustains onboard planning at 10 Hz over approximately 240 km across four urban routes, averaging 3-5 safety-related driver interventions per 100 km.",
+    "published": "2026-11-30T00:00:00+00:00",
+    "upvotes": 23,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35081.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Horizon Robotics introduces EponaX world-action model",
+   "post": "Researchers at Horizon Robotics introduced EponaX, a world-action model for autonomous driving trained on 35,000 hours of real-world data. It achieved 92.5 EPDMS on NAVSIM v2 after GRPO and sustained onboard planning at 10 Hz over urban routes.",
+   "editor_note": "Verify NAVSIM v2 benchmark metrics and the 3-5 safety-related driver interventions per 100 km reported in the abstract.",
+   "support": 0.19,
+   "published_at": "2026-11-30T00:00:00+00:00",
+   "first_seen_at": "2026-11-30T05:07:25.045527+00:00",
+   "expires_at": "2026-12-04T00:00:00+00:00",
+   "decision": 1.49,
+   "priority": 6.943296,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
-  "https://36kr.com/newsflashes/4071936425153413?f=rss": "2026-11-16T05:09:13.104429+00:00",
   "https://36kr.com/newsflashes/4071987913610116?f=rss": "2026-11-16T05:39:41.386343+00:00",
   "https://36kr.com/newsflashes/4072049518924935?f=rss": "2026-11-16T06:37:57.350966+00:00",
   "https://36kr.com/newsflashes/4072100588950659?f=rss": "2026-11-16T07:39:53.847679+00:00",
@@ -4456,24 +4491,15 @@
   "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development": "2026-11-29T13:37:38.699720+00:00",
   "https://36kr.com/newsflashes/4091559653390976?f=rss": "2026-11-30T01:37:58.231791+00:00",
   "https://36kr.com/newsflashes/4091701308357253?f=rss": "2026-11-30T03:37:59.745991+00:00",
-  "https://arxiv.org/abs/2611.34703": "2026-11-30T04:37:53.676359+00:00"
+  "https://arxiv.org/abs/2611.34703": "2026-11-30T04:37:53.676359+00:00",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/articleshow/136281801.cms": "2026-11-30T05:09:27.108433+00:00"
  },
  "details_daily": {
   "date": "2026-11-30",
   "count": 0,
-  "takes": 3
+  "takes": 4
  },
  "triage": {
-  "f908da6e29c938c7": {
-   "imp": 1.35,
-   "ai": null,
-   "ts": "2026-11-22T05:07:20.744572+00:00"
-  },
-  "207a0b181203b0d8": {
-   "imp": 1.16,
-   "ai": 0.92,
-   "ts": "2026-11-22T05:07:20.744572+00:00"
-  },
   "633fce7b9c3ba3f9": {
    "imp": 1.58,
    "ai": 0.93,
@@ -22163,6 +22189,76 @@
    "imp": 0.41,
    "ai": 0.05,
    "ts": "2026-11-30T04:37:25.008992+00:00"
+  },
+  "13c8d1c6410329fd": {
+   "imp": 0.77,
+   "ai": 0.83,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "c3dd2d86a646081c": {
+   "imp": 1.86,
+   "ai": 0.94,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "8f0563b4c87137c2": {
+   "imp": 1.64,
+   "ai": 0.95,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "3fb0a95b7c9b16cf": {
+   "imp": 2.18,
+   "ai": 0.96,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "2bacb6baa75d27b7": {
+   "imp": 1.59,
+   "ai": 0.92,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "5530869e6e397259": {
+   "imp": 1.3,
+   "ai": null,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "383c2b17bfbcf537": {
+   "imp": 1.49,
+   "ai": null,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "34e20d8489fc88d2": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "b90f3c4b62546e40": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "b3211170d4aa6396": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "7fd66187f3f8f585": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "a41aa2894fb2a382": {
+   "imp": 0.12,
+   "ai": 0.01,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "a503dbcbb0509040": {
+   "imp": 0.21,
+   "ai": 0.04,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "201f2aeab0037073": {
+   "imp": 0.23,
+   "ai": 0.04,
+   "ts": "2026-11-30T05:07:25.045527+00:00"
   }
  }
 }
