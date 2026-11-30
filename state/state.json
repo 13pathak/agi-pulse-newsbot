@@ -1,18 +1,5 @@
 {
  "seen": {
-  "0f37308bd5d59840": "2026-11-23T15:37:24.801105+00:00",
-  "40a844e7756b642d": "2026-11-23T15:37:24.801105+00:00",
-  "e718ddea3c30b8f8": "2026-11-23T15:37:24.801105+00:00",
-  "be5e01467a77cd19": "2026-11-23T15:37:24.801105+00:00",
-  "a850cc8c4a80e63c": "2026-11-23T15:37:24.801105+00:00",
-  "d8f4bebe9011ea80": "2026-11-23T15:37:24.801105+00:00",
-  "225587cccde11145": "2026-11-23T15:37:24.801105+00:00",
-  "39d4dd573c4fc963": "2026-11-23T15:37:24.801105+00:00",
-  "6bd3b7cb7c2f8660": "2026-11-23T15:37:24.801105+00:00",
-  "c4aa81e8683cc017": "2026-11-23T15:37:24.801105+00:00",
-  "65d4a1babc74a436": "2026-11-23T15:37:24.801105+00:00",
-  "e2e01dfd9df9e91f": "2026-11-23T15:37:24.801105+00:00",
-  "c059a9919df79cc9": "2026-11-23T15:37:24.801105+00:00",
   "76cd45d29ef03fd4": "2026-11-23T16:07:27.054964+00:00",
   "27d0bdbfdb8dd92b": "2026-11-23T16:07:27.054964+00:00",
   "9fb9b8e89617e00c": "2026-11-23T16:07:27.054964+00:00",
@@ -4234,6 +4221,13 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/642ae74b25442667e9bd72ed/GjU0U5mcRNgaghCau9npb.png",
    "published": "2026-11-30T15:00:45.208000+00:00",
    "excerpt": "TL;DR: Granite Embedding Vision R2 searches page images without OCR, using one 748M-parameter model for fast single and multi-vector search or reranking. It encodes 35.3 pages/s on one H200—faster than any of the 20 other retrievers we tested—at 0.721 average nDCG across eight benchmarks, with about 149 KiB of stored multi-vectors per page. Apache 2.0 licensed. Try it with your PDFs. Get started: Download the model, try it with your PDFs, read the tech report, or Your PDF’s best answer often sits in a chart, a table, or a scanned page, exactly the parts a text pipeline struggles with. OCR, layout detection, table extraction, chunking: by the time the page is searchable, the chart has turned into its caption. Granite Embedding Vision R2 skips the pipeline and searches the page image itself.…"
+  },
+  "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "desc": "A Blog post by IBM Granite on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+   "published": "2026-11-30T15:10:01.341000+00:00",
+   "excerpt": "Documents are more than text. Tables, formulas, code, lists, pictures and the order you read them in all carry meaning, and most conversion tools lose some of it on the way. Today the Docling team at IBM is releasing Granite Docling V2: two compact, open models that turn any page into a complete, structured document in a single step, with every element in its place. Granite Docling V2 is the next step after SmolDocling and Granite Docling 258M. It keeps what made them useful, one small model that reads the whole page, and takes accuracy much further; the new 500M model is also faster than Granite Docling 258M. Granite Docling V2 sets the accuracy–speed frontier across ten document conversion benchmarks: the 2B model is the most accurate, and the 500M model delivers close accuracy at much h…"
   }
  },
  "pending": [
@@ -4262,7 +4256,7 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T15:00:45+00:00",
    "decision": 1.33,
-   "priority": 8.440968,
+   "priority": 8.461711,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -4290,8 +4284,8 @@
    "first_seen_at": "2026-11-30T13:37:26.063526+00:00",
    "expires_at": "2026-12-02T01:00:00+00:00",
    "decision": 2.2,
-   "priority": 7.76816,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.785447,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "c44a329c9c852055",
@@ -4318,8 +4312,8 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.652646,
-   "selection_reason": "Time-sensitive story; waiting 4.0h"
+   "priority": 7.669932,
+   "selection_reason": "Time-sensitive story; waiting 4.5h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -4346,8 +4340,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.638014,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 7.655301,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -4374,7 +4368,7 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.560303,
+   "priority": 7.577589,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -23765,6 +23759,76 @@
    "imp": 0.61,
    "ai": 0.37,
    "ts": "2026-11-30T15:07:33.769866+00:00"
+  },
+  "82110fbe1c34aaa1": {
+   "imp": 1.63,
+   "ai": null,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "bce8acca81d32af2": {
+   "imp": 2.3,
+   "ai": null,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "465e9623bee63ed0": {
+   "imp": 2.44,
+   "ai": 0.94,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "3c32f60eb9b1b81f": {
+   "imp": 1.19,
+   "ai": 0.3,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "7b6f9dc9e8cf04d3": {
+   "imp": 2.59,
+   "ai": 0.98,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "31f3973df91b1a3c": {
+   "imp": 2.26,
+   "ai": 0.91,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "26ae9d15fdd5e4d4": {
+   "imp": 1.78,
+   "ai": 0.99,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "693f77e5358923a8": {
+   "imp": 1.27,
+   "ai": 0.95,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "bcd0cc8731e05485": {
+   "imp": 2.23,
+   "ai": 0.94,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "7d9b2122caf56112": {
+   "imp": 1.34,
+   "ai": null,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "e0ed43f9d6e92f00": {
+   "imp": 1.88,
+   "ai": 0.92,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "a5c3d01c962fdc5e": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "e9861a796fba9a07": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
+  },
+  "7b6edf7908797521": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-11-30T15:37:26.025006+00:00"
   }
  }
 }
