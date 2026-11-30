@@ -1,15 +1,5 @@
 {
  "seen": {
-  "cb09c38d8f08a90c": "2026-11-23T16:37:24.886969+00:00",
-  "49c6a5cb690f1ff1": "2026-11-23T16:37:24.886969+00:00",
-  "de36b121eed67039": "2026-11-23T16:37:24.886969+00:00",
-  "9d649e08c57eb51f": "2026-11-23T16:37:24.886969+00:00",
-  "19756177584268b8": "2026-11-23T16:37:24.886969+00:00",
-  "4fa13cb14ff25c4d": "2026-11-23T16:37:24.886969+00:00",
-  "749af88c256f3a82": "2026-11-23T16:37:24.886969+00:00",
-  "c9219098dd38f69a": "2026-11-23T16:37:24.886969+00:00",
-  "0104d4e7c1820519": "2026-11-23T16:37:24.886969+00:00",
-  "106e5d1cffec6462": "2026-11-23T16:37:24.886969+00:00",
   "39c2da17cef629dc": "2026-11-23T17:07:32.561267+00:00",
   "61dcf1169479ac82": "2026-11-23T17:07:32.561267+00:00",
   "4fee0c0f21483873": "2026-11-23T17:07:32.561267+00:00",
@@ -1430,7 +1420,22 @@
   "ac72309461667571": "2026-11-30T16:07:23.673081+00:00",
   "ac5dde24e71d4dd2": "2026-11-30T16:07:23.673081+00:00",
   "c4b2cdefe169e95d": "2026-11-30T16:07:23.673081+00:00",
-  "26ae9d15fdd5e4d4": "2026-11-30T16:07:23.673081+00:00"
+  "26ae9d15fdd5e4d4": "2026-11-30T16:07:23.673081+00:00",
+  "fa1af3715a5f8430": "2026-11-30T16:37:25.283960+00:00",
+  "dee0d1bce5823375": "2026-11-30T16:37:25.283960+00:00",
+  "9a409556b36f403d": "2026-11-30T16:37:25.283960+00:00",
+  "16cce5f2ac5b261c": "2026-11-30T16:37:25.283960+00:00",
+  "8f1b47c53c54a895": "2026-11-30T16:37:25.283960+00:00",
+  "a5257f9138330950": "2026-11-30T16:37:25.283960+00:00",
+  "50132b397e85ec85": "2026-11-30T16:37:25.283960+00:00",
+  "3c32f60eb9b1b81f": "2026-11-30T16:37:25.283960+00:00",
+  "70f036274df403a0": "2026-11-30T16:37:25.283960+00:00",
+  "4a56dd3e6e7a1f25": "2026-11-30T16:37:25.283960+00:00",
+  "31f3973df91b1a3c": "2026-11-30T16:37:25.283960+00:00",
+  "bcd0cc8731e05485": "2026-11-30T16:37:25.283960+00:00",
+  "92f4c18d267362bd": "2026-11-30T16:37:25.283960+00:00",
+  "465e9623bee63ed0": "2026-11-30T16:37:25.283960+00:00",
+  "7afec015af311285": "2026-11-30T16:37:25.283960+00:00"
  },
  "covered": [
   {
@@ -1572,11 +1577,15 @@
   {
    "headline": "Anthropic delays next model and calls for speed limits",
    "ts": "2026-11-30T16:07:23.673081+00:00"
+  },
+  {
+   "headline": "UK Prime Minister says pension department cyber attack used AI",
+   "ts": "2026-11-30T16:37:25.283960+00:00"
   }
  ],
  "daily": {
   "date": "2026-11-30",
-  "count": 25
+  "count": 26
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4239,86 +4248,16 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
    "published": "2026-11-30T15:10:01.341000+00:00",
    "excerpt": "Documents are more than text. Tables, formulas, code, lists, pictures and the order you read them in all carry meaning, and most conversion tools lose some of it on the way. Today the Docling team at IBM is releasing Granite Docling V2: two compact, open models that turn any page into a complete, structured document in a single step, with every element in its place. Granite Docling V2 is the next step after SmolDocling and Granite Docling 258M. It keeps what made them useful, one small model that reads the whole page, and takes accuracy much further; the new 500M model is also faster than Granite Docling 258M. Granite Docling V2 sets the accuracy–speed frontier across ten document conversion benchmarks: the 2B model is the most accurate, and the 500M model delivers close accuracy at much h…"
+  },
+  "https://huggingface.co/blog/allenai/olmicro": {
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "desc": "A Blog post by Ai2 on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+   "published": "2026-11-30T16:17:39.895000+00:00",
+   "excerpt": "Today we’re releasing Olmicro, a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources. Model suites, or families of models trained with a consistent recipe across several sizes, give researchers a controlled way to study how language models learn. Pythia, released in 2023, became one of the most widely used suites of its kind. Researchers have relied on its shared training recipe and intermediate checkpoints to investigate how models memorize information and develop new capabilities. But language models have advanced considerably since then. Pythia’s largest model scores around chance on M…"
   }
  },
  "pending": [
-  {
-   "id": "31f3973df91b1a3c",
-   "item": {
-    "id": "31f3973df91b1a3c",
-    "title": "Cyber attack on UK pensions department was ‘AI-enabled’, says Burnham",
-    "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "image": "",
-    "snippet": "Prime minister warns development of the technology without human controls poses ‘potentially significant consequences for harm’",
-    "published": "2026-11-30T15:43:34+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [
-    {
-     "id": "bcd0cc8731e05485",
-     "title": "UKs Burnham warns AI could outpace human control, calls for global action",
-     "url": "https://www.livemint.com/technology/uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action-11796051582314.html",
-     "source": "Mint",
-     "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg",
-     "snippet": "BRITAIN-POLITICS-BURNHAM-AI:UK's Burnham warns AI could outpace human control, calls for global action",
-     "published": "2026-11-30T15:13:01+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    },
-    {
-     "id": "92f4c18d267362bd",
-     "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
-     "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/2da8dd3b85b4530d4fe33ac139083b997b372cb5/283_0_1621_1297/master/1621.jpg?width=140&quality=85&auto=format&fit=max&s=d93d3d6c0956d411da2923e6cd3c6746",
-     "snippet": "PM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud UK politics live – latest updates A hack that has crippled parts of the Department for Work and Pensions’ IT systems was enabled by AI, the prime minister has revealed, as he said it was time to draw a line in the sand to ensure humans stay in control of the fast-advancing technology. An…",
-     "published": "2026-11-30T15:45:27+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    },
-    {
-     "id": "465e9623bee63ed0",
-     "title": "Burnham Seeks Urgent Global Guardrails on AI After Cyber-Attack",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-30/burnham-seeks-urgent-global-guardrails-on-ai-after-cyber-attack",
-     "source": "Bloomberg",
-     "image": "",
-     "snippet": "UK Prime Minister Andy Burnham said the UK will redouble efforts toward establishing global guardrails on artificial intelligence, as he confirmed that a cyber-attack that’s taken some government systems offline was facilitated by AI.",
-     "published": "2026-11-30T15:18:46+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    },
-    {
-     "id": "7afec015af311285",
-     "title": "UKs Burnham warns the world is at an AI tipping point and the technology needs guardrails",
-     "url": "https://www.livemint.com/technology/uks-burnham-warns-the-world-is-at-an-ai-tipping-point-and-the-technology-needs-guardrails-11796053760641.html",
-     "source": "Mint",
-     "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png",
-     "snippet": "UK's Burnham warns the world is at an AI tipping point and the technology needs guardrails",
-     "published": "2026-11-30T15:49:20+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "UK Prime Minister says pension department cyber attack used AI",
-   "post": "UK Prime Minister Andy Burnham stated that a cyber attack on the Department for Work and Pensions IT systems was enabled by AI.",
-   "editor_note": "Check details on the specific mechanisms of the AI-enabled cyber attack disclosed to MPs.",
-   "support": 0.93,
-   "published_at": "2026-11-30T15:13:01+00:00",
-   "first_seen_at": "2026-11-30T16:07:23.673081+00:00",
-   "expires_at": "2026-12-02T03:13:01+00:00",
-   "decision": 2.44,
-   "priority": 8.788158,
-   "selection_reason": "Time-sensitive story"
-  },
   {
    "id": "82110fbe1c34aaa1",
    "item": {
@@ -4357,8 +4296,8 @@
    "first_seen_at": "2026-11-30T16:07:23.673081+00:00",
    "expires_at": "2026-12-02T03:15:41+00:00",
    "decision": 1.68,
-   "priority": 8.53606,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.553436,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "125a5230214b059a",
@@ -4385,8 +4324,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T15:00:45+00:00",
    "decision": 1.33,
-   "priority": 8.482518,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 8.50337,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "7d9b2122caf56112",
@@ -4413,7 +4352,60 @@
    "first_seen_at": "2026-11-30T16:07:23.673081+00:00",
    "expires_at": "2026-12-02T15:10:01+00:00",
    "decision": 1.34,
-   "priority": 8.426744,
+   "priority": 8.447596,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
+  },
+  {
+   "id": "4dbb5820bd85079e",
+   "item": {
+    "id": "4dbb5820bd85079e",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "source": "Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+    "snippet": "Today we’re releasing Olmicro, a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources. Model suites, or families of models trained with a consistent recipe across several sizes, give researchers a controlled way to study how language models learn. Pythia, released in 2023, became one of the most widely used suites of its kind. Researchers have relied on its shared training recipe and intermediate checkpoints to investigate how models memorize information and develop new capabilities. But language models have advanced considerably since then. Pythia’s largest model scores around chance on M…",
+    "published": "2026-11-30T16:17:39+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [
+    {
+     "id": "0bd3c456b0ee2c4f",
+     "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+     "url": "https://allenai.org/blog/olmicro",
+     "source": "Ai2",
+     "image": "",
+     "snippet": "Olmicro is a suite of five fully open base language models, from 275 million to 2.7 billion parameters, released with intermediate checkpoints, training code, and evaluations so researchers can study how language models learn on modest compute.",
+     "published": "2026-11-30T08:00:00+00:00",
+     "images": true,
+     "category": "primary",
+     "source_cap": 3
+    },
+    {
+     "id": "327930d8113301f6",
+     "title": "One week, four new tools to help researchers study and build AI",
+     "url": "https://allenai.org/blog/beyond-the-model",
+     "source": "Ai2",
+     "image": "",
+     "snippet": "Beyond the model is a series of releases spanning model training, scientific and web research agents, and multimodal AI, making the entire stack behind AI available to the research community.",
+     "published": "2026-11-30T08:00:00+00:00",
+     "images": true,
+     "category": "primary",
+     "source_cap": 3
+    }
+   ],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Ai2 releases Olmicro suite of five open base language models",
+   "post": "Ai2 released Olmicro, a suite of five open base language models ranging from 275 million to 2.7 billion parameters, featuring intermediate checkpoints and training code.",
+   "editor_note": "Verify model parameter sizes and license details from the official Ai2 release notes.",
+   "support": 0.95,
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
+   "expires_at": "2026-12-02T08:00:00+00:00",
+   "decision": 1.71,
+   "priority": 8.39034,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -4441,8 +4433,8 @@
    "first_seen_at": "2026-11-30T13:37:26.063526+00:00",
    "expires_at": "2026-12-02T01:00:00+00:00",
    "decision": 2.2,
-   "priority": 7.802785,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 7.820162,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "c44a329c9c852055",
@@ -4469,8 +4461,8 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.687271,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.704647,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -4497,8 +4489,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.672639,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.690016,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -4525,8 +4517,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.594928,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.612304,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   }
  ],
  "details_queue": [],
@@ -4853,34 +4845,15 @@
   "https://mistral.ai/news/mistral-multimodal-embed": "2026-11-30T14:09:33.814199+00:00",
   "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1": "2026-11-30T14:39:31.676742+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": "2026-11-30T15:08:09.033416+00:00",
-  "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development": "2026-11-30T16:10:54.693646+00:00"
+  "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development": "2026-11-30T16:10:54.693646+00:00",
+  "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1": "2026-11-30T16:38:00.590427+00:00"
  },
  "details_daily": {
   "date": "2026-11-30",
   "count": 1,
-  "takes": 23
+  "takes": 24
  },
  "triage": {
-  "158ed3659436cbdf": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-11-22T16:37:22.630378+00:00"
-  },
-  "9d476cadaf3389db": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-11-22T16:37:22.630378+00:00"
-  },
-  "8570d5f4a52e1af8": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-11-22T16:37:22.630378+00:00"
-  },
-  "27c13c744bfcaaa3": {
-   "imp": 0.17,
-   "ai": 0.05,
-   "ts": "2026-11-22T16:37:22.630378+00:00"
-  },
   "76ab22259b0140c2": {
    "imp": 0.06,
    "ai": 0.03,
@@ -24025,6 +23998,86 @@
    "imp": 0.06,
    "ai": 0.02,
    "ts": "2026-11-30T16:07:23.673081+00:00"
+  },
+  "4a56dd3e6e7a1f25": {
+   "imp": 0.25,
+   "ai": 0.78,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "70f036274df403a0": {
+   "imp": 0.45,
+   "ai": 0.69,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "16cce5f2ac5b261c": {
+   "imp": 1.8,
+   "ai": null,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "dee0d1bce5823375": {
+   "imp": 1.97,
+   "ai": null,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "adfe32f3d5a391c6": {
+   "imp": 0.24,
+   "ai": 0.06,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "a5257f9138330950": {
+   "imp": 1.36,
+   "ai": 0.95,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "9a409556b36f403d": {
+   "imp": 1.9,
+   "ai": 0.98,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "8f1b47c53c54a895": {
+   "imp": 1.64,
+   "ai": 0.96,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "4dbb5820bd85079e": {
+   "imp": 1.71,
+   "ai": null,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "fa1af3715a5f8430": {
+   "imp": 1.3,
+   "ai": null,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "0bd3c456b0ee2c4f": {
+   "imp": 1.69,
+   "ai": null,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "327930d8113301f6": {
+   "imp": 1.69,
+   "ai": null,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "45ce6830c085831c": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "7fcdcea6393f9549": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "36aabab7d7bbad5c": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "ae5391a86ca8bef6": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-11-30T16:37:25.283960+00:00"
   }
  }
 }
