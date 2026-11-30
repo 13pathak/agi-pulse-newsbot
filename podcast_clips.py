@@ -24,6 +24,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 import requests
@@ -66,11 +67,18 @@ def yt_dlp_command(video_id: str, start: float, end: float, out: Path, cookies: 
 
 def download(video_id: str, start: float, end: float, workdir: Path, cookies: str | None, run=subprocess.run) -> Path:
     out = workdir / f"section-{int(start)}.mp4"
+    began = time.monotonic()
     try:
         done = run(yt_dlp_command(video_id, start, end, out, cookies), capture_output=True, text=True,
                    timeout=DOWNLOAD_TIMEOUT)
     except subprocess.TimeoutExpired as e:
+        output = (e.stderr or e.output or b"")
+        output = output.decode(errors="replace") if isinstance(output, bytes) else output
+        log.warning("yt-dlp timed out; last output: %s", " | ".join(output.strip().splitlines()[-6:])[:600])
         raise ClipError("The download took too long.") from e
+    notes = [line for line in (done.stderr or "").splitlines() if "WARNING" in line or "challenge" in line]
+    log.info("yt-dlp finished in %.0fs (exit %s)%s", time.monotonic() - began, done.returncode,
+             "; " + " | ".join(notes)[:600] if notes else "")
     if done.returncode != 0 or not out.exists():
         error = (done.stderr or done.stdout or "").strip().splitlines()
         last = next((line for line in reversed(error) if "ERROR" in line), error[-1] if error else "no output")
@@ -339,7 +347,8 @@ def main(argv=None) -> int:
                      os.environ.get("YT_COOKIES_FILE"))
     final = Path(args.out) / clip["path"].name
     shutil.move(clip["path"], final)
-    print(f"{final}  {pm.clock(clip['start'])}-{pm.clock(clip['end'])}  quote match {clip['quote_match']:.2f}")
+    print(f"{final}  {pm.clock(clip['start'])}-{pm.clock(clip['end'])}  quote match {clip['quote_match']:.2f}  "
+          f"{final.stat().st_size / 1e6:.1f} MB")
     print(clip["transcript"])
     return 0
 

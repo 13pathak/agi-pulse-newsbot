@@ -11,7 +11,7 @@ on:
         required: false
         default: ""
       mode:
-        description: "YouTube only: 'print' logs the moments instead of sending, 'probe' watches the first part and logs Gemini's raw reply"
+        description: "YouTube only: 'print' logs moments instead of sending, 'probe' logs Gemini's raw reply for the first part, 'clip:START-END' cuts one clip (seconds) and sends nothing"
         required: false
         default: ""
 
@@ -75,6 +75,11 @@ jobs:
         run: |
           case "$DETAILS_URL" in
             *youtube.com/*|*youtu.be/*)
+              if [[ "$MODE" == clip:* ]]; then   # test one clip, e.g. clip:1461-1527; sends nothing
+                range="${MODE#clip:}"
+                time python podcast_clips.py --url "$DETAILS_URL" --start "${range%-*}" --end "${range#*-}" --out "$RUNNER_TEMP"
+                exit $?
+              fi
               python podcast_moments.py --url "$DETAILS_URL" ${MODE:+--$MODE} $([ -z "$MODE" ] && echo --clips) ;;
             *)
               python article_details.py --url "$DETAILS_URL" ;;

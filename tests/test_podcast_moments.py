@@ -145,7 +145,7 @@ def scripted(replies):
     calls = []
 
     def post(url, json=None, **kwargs):
-        meta = json["contents"][0]["parts"][0]["videoMetadata"]
+        meta = [p for p in json["contents"][0]["parts"] if "videoMetadata" in p][-1]["videoMetadata"]
         key = (int(meta["startOffset"][:-1]), int(meta["endOffset"][:-1]))
         calls.append(key)
         return replies.get(key, Reply(400, {"error": {"message": "unexpected window"}}))
@@ -276,3 +276,10 @@ def test_confirm_drops_a_moment_nobody_can_name():
     m = pm.check_moments({"moments": [moment("0:51:34", "0:52:19", speaker="")]}, (2700, 5400), EPISODE["duration"])[0]
     post, _ = scripted({(3034, 3199): check_reply(start="0:51:33", end="0:52:10", speaker="", quote="q")})
     assert pm.confirm(m, dict(EPISODE), "key", ["a"], post, lambda s: None) is None
+
+
+def test_closer_look_shows_the_opening_first():
+    body = pm.request_body("p", VID, 3000, 3200, fps=1, intro=90)
+    videos = [p["videoMetadata"] for p in body["contents"][0]["parts"] if "videoMetadata" in p]
+    assert [(v["startOffset"], v["endOffset"]) for v in videos] == [("0s", "90s"), ("3000s", "3200s")]
+    assert len([p for p in pm.request_body("p", VID, 0, 900)["contents"][0]["parts"] if "videoMetadata" in p]) == 1

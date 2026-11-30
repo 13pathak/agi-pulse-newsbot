@@ -48,6 +48,7 @@ BUSY_WAITS = (30, 60)         # seconds to wait on 429/5xx before trying the mod
 PAUSE_BETWEEN_PARTS = 4       # spreads the token use of consecutive parts (free-tier limits)
 CHECK_MARGIN = 60             # seconds rewatched either side of a moment to confirm it
 CHECK_FPS = 1
+INTRO_SECONDS = 90            # opening shown with each closer look, to tell host from guest
 TARGET_CLIP = 45              # a confirmed passage under 30 s is widened to about this
 GENERIC_SPEAKERS = {"", "guest", "the guest", "speaker", "unknown", "host", "the host"}
 MAX_CHECKS = 8                # finalists checked before giving up on filling KEEP
@@ -195,8 +196,11 @@ Return JSON only: {{"moments": [{{"start": "", "end": "", "speaker": "", "quote"
 
 
 CHECK_PROMPT = """You are checking a clip candidate from the YouTube episode "{title}" on {channel}.
-You are watching {start} to {end} of the episode. Give every time as the position in the
-FULL episode (H:MM:SS), not relative to the start of this window.
+VIDEO 1 is the episode's opening: the person who introduces the other ("Today I'm chatting
+with ...") is the HOST; the person introduced is the GUEST. Note what each looks and sounds like.
+VIDEO 2 is {start} to {end} of the episode. Give every time as the position in the FULL
+episode (H:MM:SS), not relative to the start of this window. Name the speaker in VIDEO 2 by
+matching their face and voice to VIDEO 1, not by guessing from the topic.
 
 The candidate: {speaker} says something like:
 "{quote}"
@@ -229,15 +233,19 @@ def video_models(settings: dict) -> list[str]:
 
 
 def request_body(prompt: str, video_id: str, start: int, end: int, fps: float = FRAMES_PER_SECOND,
-                 temperature: float = 0.3) -> dict:
+                 temperature: float = 0.3, intro: int = 0) -> dict:
+    """One window of the video and the prompt. With `intro`, the episode's opening comes
+    first, so Gemini can see who introduces whom (the host) before judging the window."""
     generation = {"responseMimeType": "application/json", "temperature": temperature,
                   "maxOutputTokens": 8192, "mediaResolution": "MEDIA_RESOLUTION_LOW"}
-    return {"contents": [{"role": "user", "parts": [
-                {"fileData": {"fileUri": youtube_url(video_id)},
-                 "videoMetadata": {"startOffset": f"{start}s", "endOffset": f"{end}s",
-                                   "fps": fps}},
-                {"text": prompt}]}],
-            "generationConfig": generation}
+    video = lambda s, e: {"fileData": {"fileUri": youtube_url(video_id)},
+                          "videoMetadata": {"startOffset": f"{s}s", "endOffset": f"{e}s", "fps": fps}}
+    parts = []
+    if intro:
+        parts += [{"text": "VIDEO 1: the episode's opening, where the host introduces the guest."},
+                  video(0, intro), {"text": "VIDEO 2: the part to check."}]
+    parts += [video(start, end), {"text": prompt}]
+    return {"contents": [{"role": "user", "parts": parts}], "generationConfig": generation}
 
 
 def thinking_config(model: str) -> dict:
@@ -417,7 +425,9 @@ def confirm(moment: dict, episode: dict, gemini_key: str, models: list[str], pos
                                  start=clock(window[0]), end=clock(window[1]),
                                  speaker=moment["speaker"] or "the guest", quote=moment["quote"],
                                  host_hint=host_hint(episode))
-    raw, _ = watch_part(request_body(prompt, episode["id"], *window, fps=CHECK_FPS, temperature=0),
+    intro = min(INTRO_SECONDS, episode["duration"])
+    raw, _ = watch_part(request_body(prompt, episode["id"], *window, fps=CHECK_FPS, temperature=0,
+                                     intro=intro if window[0] > intro else 0),
                         gemini_key, models, post, sleep)
     if raw.get("found") is not True:
         log.info("closer look at %s: not found (%s)", clock(moment["start"]), json.dumps(raw, ensure_ascii=False)[:300])
