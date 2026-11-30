@@ -1,0 +1,37 @@
+# ─────────────────────────────────────────────────────────────
+#  Podcast watchlist — channels whose new AI episodes are clipped automatically
+#  (podcast_watch.py, run with every news run; see PODCAST_MOMENTS.md)
+# ─────────────────────────────────────────────────────────────
+# Add a channel by its YouTube handle (the @name in its URL). After editing, run
+# "Actions → AGI Pulse NewsBot → Run workflow → check-podcasts" to confirm every
+# handle is found.
+
+settings:
+  enabled: true
+  min_minutes: 20          # shorter uploads are skipped (shorts, trailers, demos)
+  max_age_hours: 48        # only episodes published in the last two days
+  min_score: 7             # Gemini's 1–10 "worth clipping" score needed to qualify
+  max_per_run: 1           # episodes started per news run (each run is every 30 min)
+  max_per_day: 3           # episodes clipped per IST day; extras wait up to 3 days
+  uploads_per_channel: 5   # latest uploads looked at per channel each run
+
+channels:
+  # Deep AI interviews
+  - handle: "@DwarkeshPatel"
+  - handle: "@LatentSpacePod"
+  - handle: "@MachineLearningStreetTalk"
+  - handle: "@CognitiveRevolutionPodcast"
+  - handle: "@NoPriorsPodcast"
+  # Investors and founders (AI episodes only: Gemini judges each one)
+  - handle: "@sequoiacapital"        # Training Data
+  - handle: "@a16z"
+  - handle: "@Bg2Pod"
+  - handle: "@ycombinator"
+  # The labs' own channels
+  - handle: "@OpenAI"
+  - handle: "@anthropic-ai"
+  - handle: "@googledeepmind"
+  # Broader shows (AI guests only)
+  - handle: "@lexfridman"
+  - handle: "@eightythousandhours"
+  - handle: "@BigTechnologyPodcast"

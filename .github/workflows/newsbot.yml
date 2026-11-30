@@ -7,13 +7,14 @@ on:
     inputs:
       # A detail pack for one link is its own workflow now: telegram.yml.
       mode:
-        description: "normal / dry-run / check-feeds / inspect-candidates"
+        description: "normal / dry-run / check-feeds / inspect-candidates / check-podcasts"
         default: normal
         type: choice
-        options: [normal, dry-run, check-feeds, inspect-candidates]
+        options: [normal, dry-run, check-feeds, inspect-candidates, check-podcasts]
 
 permissions:
   contents: write   # lets the bot save state/state.json back to the repo
+  actions: write    # lets the podcast watchlist start the "Telegram requests" workflow
 
 concurrency:
   group: newsbot
@@ -43,6 +44,7 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: |
           case "${{ github.event.inputs.mode }}" in
+            check-podcasts) exit 0 ;;   # handled by the podcast watchlist step
             dry-run)     python newsbot.py --dry-run ;;
             check-feeds) python newsbot.py --check-feeds ;;
             inspect-candidates) python newsbot.py --inspect-candidates ;;
@@ -65,6 +67,26 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: python article_details.py --queue
 
+      - name: Podcast watchlist
+        # New AI episodes from podcasts.yaml start the clip workflow (PODCAST_MOMENTS.md).
+        # Never fails the news run or keeps its state from being saved.
+        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'check-podcasts') }}
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          VIDEO_GEMINI_MODEL: ${{ vars.VIDEO_GEMINI_MODEL }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "check-podcasts" ]; then
+            python podcast_watch.py --check
+          else
+            python podcast_watch.py
+          fi
+
       - name: Save state
         # Keep queued drafts and successful deliveries even if a later send fails.
         if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '') }}
@@ -72,6 +94,7 @@ jobs:
           git config user.name  "agi-pulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/state.json
+          git add state/podcasts.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "no state change"
           else

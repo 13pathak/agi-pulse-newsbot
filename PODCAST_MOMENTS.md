@@ -102,6 +102,32 @@ to sign in" under the moments. Repeat the steps above to refresh them.
 
 Without working cookies, the moments still arrive. Only the clips are skipped.
 
+## Channel watchlist (stage 3)
+
+New episodes from the channels in [`podcasts.yaml`](podcasts.yaml) are clipped
+automatically, with no link needed. The watchlist runs as a step of every
+half-hourly news run (`podcast_watch.py`):
+
+1. **Find new uploads.** For each channel it gets the 5 latest uploads through the
+   YouTube Data API (`YOUTUBE_API_KEY`). YouTube's robots.txt disallows the public
+   channel feeds, so they aren't used. This costs about 16 quota units per run, under
+   800 a day out of 10,000.
+2. **Filter.** It keeps videos published in the last 48 hours that are at least 20
+   minutes long and not live. Each video is judged only once.
+3. **Judge.** One Gemini call reads the titles and descriptions and scores each video:
+   is it an AI interview with a notable guest (a researcher, scientist, founder, or
+   someone from a top lab), and how worth clipping is it, from 1 to 10.
+4. **Start the clips.** The best episode scoring 7 or more starts the "Telegram
+   requests" workflow with its link, so you get the moments and the clips exactly as if
+   you had sent the link. Limits: 1 episode per run and 3 per IST day. Extras wait up to
+   3 days.
+
+All of these limits are settings in `podcasts.yaml`. To add a channel, add its
+`@handle`, then run **Actions → AGI Pulse NewsBot → Run workflow → check-podcasts**,
+which confirms that every handle is found and shows its latest upload. The watchlist
+saves what it has seen in `state/podcasts.json`, which holds only video ids and
+channel ids. Set `enabled: false` in `podcasts.yaml` to pause it.
+
 ## Running it by hand
 
 Go to **Actions → Telegram requests → Run workflow** and paste a YouTube link. The
@@ -125,7 +151,10 @@ python -m pytest tests/test_podcast_moments.py -q
 
 1. Delete `podcast_moments.py`, `podcast_clips.py`, `requirements-clips.txt`,
    `PODCAST_MOMENTS.md`, `tests/test_podcast_moments.py` and `tests/test_podcast_clips.py`,
-   and the `YT_COOKIES` secret.
+   and the `YT_COOKIES` secret. For the watchlist, also delete `podcast_watch.py`,
+   `podcasts.yaml`, `tests/test_podcast_watch.py` and `state/podcasts.json`, and in
+   `.github/workflows/newsbot.yml` remove the "Podcast watchlist" step, the
+   `check-podcasts` option, `actions: write` and the `state/podcasts.json` line.
    To keep the moments but drop the clips, delete only the clip files and remove the
    three clip steps and `--clips` from the workflow.
 2. In `.github/workflows/telegram.yml`, remove the three clip steps and make the step run only
