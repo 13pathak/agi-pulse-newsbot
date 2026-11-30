@@ -1,17 +1,5 @@
 {
  "seen": {
-  "39c2da17cef629dc": "2026-11-23T17:07:32.561267+00:00",
-  "61dcf1169479ac82": "2026-11-23T17:07:32.561267+00:00",
-  "4fee0c0f21483873": "2026-11-23T17:07:32.561267+00:00",
-  "6df25ba5c56f4494": "2026-11-23T17:07:32.561267+00:00",
-  "93c63630e637e851": "2026-11-23T17:07:32.561267+00:00",
-  "501b182045a21148": "2026-11-23T17:07:32.561267+00:00",
-  "56a8d986a3218534": "2026-11-23T17:07:32.561267+00:00",
-  "5dc55a044437ee86": "2026-11-23T17:07:32.561267+00:00",
-  "8bc322453602c05d": "2026-11-23T17:07:32.561267+00:00",
-  "6350815a8d8c0aed": "2026-11-23T17:07:32.561267+00:00",
-  "4bf26f28fa7c6297": "2026-11-23T17:07:32.561267+00:00",
-  "219a8ccbe674d162": "2026-11-23T17:07:32.561267+00:00",
   "e277391e1ad36281": "2026-11-24T01:07:24.377852+00:00",
   "1d0c151fefed0dea": "2026-11-24T01:07:24.377852+00:00",
   "ca38829e73128713": "2026-11-24T01:07:24.377852+00:00",
@@ -1435,7 +1423,12 @@
   "bcd0cc8731e05485": "2026-11-30T16:37:25.283960+00:00",
   "92f4c18d267362bd": "2026-11-30T16:37:25.283960+00:00",
   "465e9623bee63ed0": "2026-11-30T16:37:25.283960+00:00",
-  "7afec015af311285": "2026-11-30T16:37:25.283960+00:00"
+  "7afec015af311285": "2026-11-30T16:37:25.283960+00:00",
+  "b9352a732319cd1c": "2026-11-30T17:07:31.304679+00:00",
+  "274e258bfc751ecb": "2026-11-30T17:07:31.304679+00:00",
+  "3888b3c78a88695f": "2026-11-30T17:07:31.304679+00:00",
+  "116c16bee6fb1786": "2026-11-30T17:07:31.304679+00:00",
+  "bb93a523288f8647": "2026-11-30T17:07:31.304679+00:00"
  },
  "covered": [
   {
@@ -1581,11 +1574,15 @@
   {
    "headline": "UK Prime Minister says pension department cyber attack used AI",
    "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  {
+   "headline": "Google and Molecule.one use AI for chemical discovery",
+   "ts": "2026-11-30T17:07:31.304679+00:00"
   }
  ],
  "daily": {
   "date": "2026-11-30",
-  "count": 26
+  "count": 27
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4284,6 +4281,18 @@
      "images": true,
      "category": "news",
      "source_cap": 3
+    },
+    {
+     "id": "843a41f18ef206b9",
+     "title": "Apple Teams Up With News Publishers to Improve Siri AI Responses",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-teams-up-with-news-publishers-to-improve-siri-ai-responses",
+     "source": "Bloomberg",
+     "image": "",
+     "snippet": "Apple Inc. has struck commercial partnerships with news publishers so that the Siri AI assistant can provide more timely and accurate responses, part of a broader push to improve the company’s artificial intelligence features.",
+     "published": "2026-11-30T16:48:33+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
     }
    ],
    "importance": 8,
@@ -4295,9 +4304,9 @@
    "published_at": "2026-11-30T15:15:41+00:00",
    "first_seen_at": "2026-11-30T16:07:23.673081+00:00",
    "expires_at": "2026-12-02T03:15:41+00:00",
-   "decision": 1.68,
-   "priority": 8.553436,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "decision": 1.8,
+   "priority": 8.610855,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "125a5230214b059a",
@@ -4324,8 +4333,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T15:00:45+00:00",
    "decision": 1.33,
-   "priority": 8.50337,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 8.524273,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "7d9b2122caf56112",
@@ -4352,8 +4361,8 @@
    "first_seen_at": "2026-11-30T16:07:23.673081+00:00",
    "expires_at": "2026-12-02T15:10:01+00:00",
    "decision": 1.34,
-   "priority": 8.447596,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "priority": 8.468499,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4405,8 +4414,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.39034,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.411243,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "ab78a19458744562",
@@ -4433,8 +4442,8 @@
    "first_seen_at": "2026-11-30T13:37:26.063526+00:00",
    "expires_at": "2026-12-02T01:00:00+00:00",
    "decision": 2.2,
-   "priority": 7.820162,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.837581,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "c44a329c9c852055",
@@ -4461,8 +4470,8 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.704647,
-   "selection_reason": "Time-sensitive story; waiting 5.5h"
+   "priority": 7.722067,
+   "selection_reason": "Time-sensitive story; waiting 6.0h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -4489,8 +4498,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.690016,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.707435,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -4517,8 +4526,36 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.612304,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.629723,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
+  },
+  {
+   "id": "b9f86688f0e4ef39",
+   "item": {
+    "id": "b9f86688f0e4ef39",
+    "title": "Google backtracks on controversial AI training policy",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "source": "TechCrunch",
+    "image": "",
+    "snippet": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+    "published": "2026-11-30T16:44:41+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Google reverses controversial AI training policy",
+   "post": "Google reversed its AI training policy following criticism from consumer advocates and an investigation by a law firm into its practices.",
+   "editor_note": "Confirm the specific policy changes made by Google and which consumer groups prompted the reversal.",
+   "support": 0.94,
+   "published_at": "2026-11-30T16:44:41+00:00",
+   "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
+   "expires_at": "2026-12-02T04:44:41+00:00",
+   "decision": 1.58,
+   "priority": 7.516093,
+   "selection_reason": "Time-sensitive story"
   }
  ],
  "details_queue": [],
@@ -4846,19 +4883,15 @@
   "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1": "2026-11-30T14:39:31.676742+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": "2026-11-30T15:08:09.033416+00:00",
   "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development": "2026-11-30T16:10:54.693646+00:00",
-  "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1": "2026-11-30T16:38:00.590427+00:00"
+  "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1": "2026-11-30T16:38:00.590427+00:00",
+  "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science": "2026-11-30T17:09:33.147273+00:00"
  },
  "details_daily": {
   "date": "2026-11-30",
   "count": 1,
-  "takes": 24
+  "takes": 25
  },
  "triage": {
-  "76ab22259b0140c2": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-11-22T17:07:20.635187+00:00"
-  },
   "159bd0662ea7b059": {
    "imp": 0.72,
    "ai": 0.84,
@@ -24078,6 +24111,61 @@
    "imp": 0.08,
    "ai": 0.03,
    "ts": "2026-11-30T16:37:25.283960+00:00"
+  },
+  "3888b3c78a88695f": {
+   "imp": 1.53,
+   "ai": 0.92,
+   "ts": "2026-11-30T17:07:31.304679+00:00"
+  },
+  "bb93a523288f8647": {
+   "imp": 1.92,
+   "ai": null,
+   "ts": "2026-11-30T17:07:31.304679+00:00"
+  },
+  "b9f86688f0e4ef39": {
+   "imp": 1.58,
+   "ai": null,
+   "ts": "2026-11-30T17:07:31.304679+00:00"
+  },
+  "274e258bfc751ecb": {
+   "imp": 1.48,
+   "ai": null,
+   "ts": "2026-11-30T17:07:31.304679+00:00"
+  },
+  "843a41f18ef206b9": {
+   "imp": 1.8,
+   "ai": 0.94,
+   "ts": "2026-11-30T17:07:31.304679+00:00"
+  },
+  "b9352a732319cd1c": {
+   "imp": 1.63,
+   "ai": 0.99,
+   "ts": "2026-11-30T17:07:31.304679+00:00"
+  },
+  "25afb0d89a61d8c2": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-11-30T17:07:31.304679+00:00"
+  },
+  "97e90d4ccb1a49a9": {
+   "imp": 0.04,
+   "ai": 0.02,
+   "ts": "2026-11-30T17:07:31.304679+00:00"
+  },
+  "eb57b81ca2f5a610": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-11-30T17:07:31.304679+00:00"
+  },
+  "2efa15102eb401f6": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-11-30T17:07:31.304679+00:00"
+  },
+  "1094b160183d222b": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-11-30T17:07:31.304679+00:00"
   }
  }
 }
