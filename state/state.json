@@ -1446,13 +1446,19 @@
   "007047ad1987379a": "2026-11-30T13:37:26.063526+00:00",
   "47c2846ec4c42ad5": "2026-11-30T13:37:26.063526+00:00",
   "bc4bcb6ff5559ca8": "2026-11-30T13:37:26.063526+00:00",
-  "747bd7082e80d8be": "2026-11-30T13:37:26.063526+00:00"
+  "747bd7082e80d8be": "2026-11-30T13:37:26.063526+00:00",
+  "74bd35bb1a96fcd8": "2026-11-30T14:07:34.912330+00:00",
+  "39c5aa0c0843bc0f": "2026-11-30T14:07:34.912330+00:00",
+  "55ddde73d91cda0e": "2026-11-30T14:07:34.912330+00:00",
+  "2f450e98464fb386": "2026-11-30T14:07:34.912330+00:00",
+  "7491d2c1de5764b2": "2026-11-30T14:07:34.912330+00:00",
+  "d61b354c2584948a": "2026-11-30T14:07:34.912330+00:00",
+  "1f2b24e0bbb9992c": "2026-11-30T14:07:34.912330+00:00",
+  "7f633fd28f7b7cb7": "2026-11-30T14:07:34.912330+00:00",
+  "efc2e26aba94912c": "2026-11-30T14:07:34.912330+00:00",
+  "4c2f3d837df99e55": "2026-11-30T14:07:34.912330+00:00"
  },
  "covered": [
-  {
-   "headline": "UK Parliament demands unredacted METR safety report from Anthropic",
-   "ts": "2026-11-28T14:07:23.273662+00:00"
-  },
   {
    "headline": "UK AI Security Institute study highlights AI monitor evaluation flaws",
    "ts": "2026-11-29T01:07:30.190842+00:00"
@@ -1576,11 +1582,15 @@
   {
    "headline": "OpenAI argues Indian copyright law does not govern overseas AI training",
    "ts": "2026-11-30T13:37:26.063526+00:00"
+  },
+  {
+   "headline": "Mistral releases Clipstral open-weight multimodal embedding model",
+   "ts": "2026-11-30T14:07:34.912330+00:00"
   }
  ],
  "daily": {
   "date": "2026-11-30",
-  "count": 21
+  "count": 22
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4216,6 +4226,19 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg",
    "published": "2026-11-30T11:16:32.852000+00:00",
    "excerpt": "If you know me, you probably already know how passionate I am about edge AI (and, of course, tinyML!). And if you ask me why, the answer is simple: Edge AI means carrying intelligence with me wherever I go. Imagine sitting at an airport, on a plane, on a train, or traveling somewhere where connectivity is unreliable, slow, or simply non-existent. Your device doesn’t suddenly become useless. It still carries intelligence with it, ready to help whenever you need it. At Arm Create in Shenzhen, I had the pleasure of exploring exactly this topic, showcasing the remarkable progress of edge AI and highlighting how the Arm AI Portal makes pre-optimized AI models more accessible for Arm-based devices. And what better way to demonstrate it than by starting my talk in Mandarin with my own voice? Than…"
+  },
+  "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
+   "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+   "desc": "Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+   "image": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og",
+   "published": "2026-11-30T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/nvidia/autofa": {
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "desc": "A Blog post by NVIDIA on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png",
+   "published": "2026-11-30T13:56:10.385000+00:00",
+   "excerpt": "An evaluation score tells us how often a model fails, but not how or why. A failed task looks the same in aggregate metrics whether the model misinterpreted an image, exploited a shortcut in the evaluation, or was penalized by an incorrect reference answer. Yet, each failure calls for a different intervention: better training data, a revised reward signal, a change to the evaluation harness, or a correction to the benchmark itself. Failure taxonomies help bridge this gap by organizing failures into a shared set of error categories. However, predefined categories often obscure distinct underlying mechanisms that require different fixes. Furthermore, as models evolve, taxonomies struggle to capture unknown novel failure modes, making it difficult to maintain a comprehensive and actionable ta…"
   }
  },
  "pending": [
@@ -4244,8 +4267,8 @@
    "first_seen_at": "2026-11-30T13:37:26.063526+00:00",
    "expires_at": "2026-12-02T01:00:00+00:00",
    "decision": 2.2,
-   "priority": 7.716003,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.733449,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "c44a329c9c852055",
@@ -4272,8 +4295,8 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.600488,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 7.617935,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -4300,13 +4323,12 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.585856,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "priority": 7.603303,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.businessinsider.com/us-limit-workarounds-to-access-advanced-ai-chips-nvidia-singapore-2026-11": "2026-11-16T14:07:54.111324+00:00",
   "https://www.theinformation.com/articles/openai-explored-5-billion-plus-acquisition-startup-decodes-ai-thinks": "2026-11-16T15:08:11.432105+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat": "2026-11-16T15:37:52.771844+00:00",
   "https://www.theinformation.com/briefings/california-sues-openai-hugging-face-attack-cybersecurity-incidents": "2026-11-17T01:08:55.956472+00:00",
@@ -4627,29 +4649,15 @@
   "https://36kr.com/newsflashes/4092201525772802?f=rss": "2026-11-30T12:10:54.789623+00:00",
   "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale": "2026-11-30T12:38:24.548535+00:00",
   "https://36kr.com/newsflashes/4092218714522370?f=rss": "2026-11-30T13:09:18.728391+00:00",
-  "https://inc42.com/buzz/openai-challenges-indias-copyright-jurisdiction-in-ani-case": "2026-11-30T13:38:36.040146+00:00"
+  "https://inc42.com/buzz/openai-challenges-indias-copyright-jurisdiction-in-ani-case": "2026-11-30T13:38:36.040146+00:00",
+  "https://mistral.ai/news/mistral-multimodal-embed": "2026-11-30T14:09:33.814199+00:00"
  },
  "details_daily": {
   "date": "2026-11-30",
-  "count": 0,
+  "count": 1,
   "takes": 20
  },
  "triage": {
-  "640048dd8d426256": {
-   "imp": 0.85,
-   "ai": null,
-   "ts": "2026-11-22T14:07:20.639852+00:00"
-  },
-  "3458b3b381efa253": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-11-22T14:07:20.639852+00:00"
-  },
-  "b7c3aa3ad3458935": {
-   "imp": 0.34,
-   "ai": 0.07,
-   "ts": "2026-11-22T14:07:20.639852+00:00"
-  },
   "141d3e3e6383c48f": {
    "imp": 1.57,
    "ai": null,
@@ -23474,6 +23482,96 @@
    "imp": 1.67,
    "ai": 0.44,
    "ts": "2026-11-30T13:37:26.063526+00:00"
+  },
+  "55ddde73d91cda0e": {
+   "imp": 2.18,
+   "ai": null,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "2f450e98464fb386": {
+   "imp": 2.01,
+   "ai": null,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "efc2e26aba94912c": {
+   "imp": 1.97,
+   "ai": null,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "1f2b24e0bbb9992c": {
+   "imp": 1.34,
+   "ai": 0.92,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "d61b354c2584948a": {
+   "imp": 1.77,
+   "ai": 0.94,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "7f633fd28f7b7cb7": {
+   "imp": 0.85,
+   "ai": 0.81,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "7491d2c1de5764b2": {
+   "imp": 2.01,
+   "ai": 0.96,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "39c5aa0c0843bc0f": {
+   "imp": 1.37,
+   "ai": null,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "4c2f3d837df99e55": {
+   "imp": 1.82,
+   "ai": null,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "74bd35bb1a96fcd8": {
+   "imp": 1.79,
+   "ai": null,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "ed7a87deff6d855a": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "e351d9a9cd947f15": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "92a199ec59eae82e": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "d83059a6d2cbee65": {
+   "imp": 0.5,
+   "ai": 0.45,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "b67d6a0bb6c3c39e": {
+   "imp": 0.54,
+   "ai": 0.55,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "6293e3e14add1218": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "120fc84fa1863b18": {
+   "imp": 1.76,
+   "ai": 0.68,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
+  },
+  "e9905b79416e49fc": {
+   "imp": 0.11,
+   "ai": 0.01,
+   "ts": "2026-11-30T14:07:34.912330+00:00"
   }
  }
 }
