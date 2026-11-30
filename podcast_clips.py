@@ -93,13 +93,24 @@ def probe(path: Path, run=subprocess.run) -> dict:
 _model = None
 
 
+def audio_samples(path: Path, run=subprocess.run):
+    """16 kHz mono float samples, decoded by ffmpeg. (faster-whisper's own decoder breaks
+    whenever its PyAV dependency changes its API, as it did in November 2026.)"""
+    import numpy as np
+    done = run(["ffmpeg", "-v", "error", "-i", str(path), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+               capture_output=True)
+    if done.returncode != 0 or not done.stdout:
+        raise ClipError("Couldn't read the clip's audio.")
+    return np.frombuffer(done.stdout, dtype=np.float32)
+
+
 def transcribe(path: Path) -> list[dict]:
     """Words with times (seconds from the start of the file)."""
     global _model
     if _model is None:
         from faster_whisper import WhisperModel   # heavy import; only on the clip path
         _model = WhisperModel(WHISPER_MODEL, device="cpu", compute_type="int8")
-    segments, _ = _model.transcribe(str(path), word_timestamps=True, vad_filter=True, beam_size=1)
+    segments, _ = _model.transcribe(audio_samples(path), word_timestamps=True, vad_filter=True, beam_size=1)
     return [{"start": w.start, "end": w.end, "text": w.word.strip()}
             for segment in segments for w in (segment.words or []) if w.word.strip()]
 
@@ -283,6 +294,9 @@ def send_clips(result: dict, token: str, chat_id: str, cookies: str | None, noti
             except ClipError as e:
                 problems.append(f"{n}: {e}")
                 log.warning("clip %d failed: %s", n, e)
+            except Exception as e:   # one broken clip must not lose the others
+                problems.append(f"{n}: unexpected {type(e).__name__}")
+                log.exception("clip %d failed unexpectedly", n)
             finally:
                 for leftover in Path(tmp).glob("*"):
                     leftover.unlink(missing_ok=True)

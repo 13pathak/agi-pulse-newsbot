@@ -104,3 +104,14 @@ def test_send_clips_stops_once_on_a_sign_in_wall(monkeypatch):
     result = {"id": "abcdefghijk", "channel": "C", "moments": [{"start": 10}, {"start": 200}]}
     assert pc.send_clips(result, "t", "c", None, notes.append) == 0
     assert calls == [10] and len(notes) == 1 and "YT_COOKIES" in notes[0]
+
+
+def test_send_clips_survives_an_unexpected_error(monkeypatch):
+    notes = []
+
+    def broken(video_id, moment, workdir, cookies):
+        raise TypeError("library changed")
+    monkeypatch.setattr(pc, "make_clip", broken)
+    result = {"id": "abcdefghijk", "channel": "C", "moments": [{"start": 10}, {"start": 200}]}
+    assert pc.send_clips(result, "t", "c", None, notes.append) == 0
+    assert len(notes) == 1 and "unexpected TypeError" in notes[0]
