@@ -71,6 +71,11 @@ After the moments message, the bot sends one MP4 per moment, ready to upload to 
 - It burns in short subtitles and outputs 720p H.264 under Telegram's 50 MB limit.
 - The caption carries the draft post, credits the show, and has **✅ Post on X** and
   **▶ At this point** buttons.
+- Downloads usually take 5–70 seconds. Some stall, so a download that runs past
+  4 minutes is started again once.
+- The second look also shows Gemini the episode's first 90 seconds, so it can tell the
+  host (who does the introduction) from the guest by face and voice. In testing this
+  caught most host moments but not all.
 - If the quote isn't clearly heard in the clip's own transcript, the caption says so.
   Every caption also says to check who is speaking, because the host is sometimes
   mistaken for the guest.
@@ -106,6 +111,8 @@ optional `mode` setting:
 - `print`: prints them in the Actions log instead;
 - `probe`: watches only the first part and logs Gemini's raw reply, the model used
   and how long it took. Use this to test a new model.
+- `clip:START-END` (seconds, e.g. `clip:1461-1527`): cuts that one clip on the runner
+  and logs the download time, the transcript and how well the quote matched. Sends nothing.
 
 Locally, with `GEMINI_API_KEY` and `YOUTUBE_API_KEY` set:
 
