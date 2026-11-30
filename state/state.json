@@ -1,11 +1,5 @@
 {
  "seen": {
-  "47793a22e51c608d": "2026-11-23T06:37:21.079205+00:00",
-  "8625e59f5840f361": "2026-11-23T06:37:21.079205+00:00",
-  "cb855fd8fc9c4e10": "2026-11-23T06:37:21.079205+00:00",
-  "b21a3c2ba93a6572": "2026-11-23T06:37:21.079205+00:00",
-  "46604c542147b700": "2026-11-23T06:37:21.079205+00:00",
-  "b4384770838439d3": "2026-11-23T06:37:21.079205+00:00",
   "3e086b70e3c94016": "2026-11-23T07:07:24.707168+00:00",
   "bed773f55d12b638": "2026-11-23T07:07:24.707168+00:00",
   "c51aafbdd3725e67": "2026-11-23T07:07:24.707168+00:00",
@@ -1444,7 +1438,13 @@
   "cd7b32a162f1c324": "2026-11-30T06:07:23.706493+00:00",
   "72b1cd1ef3349495": "2026-11-30T06:07:23.706493+00:00",
   "e9e18c0692d16ef0": "2026-11-30T06:07:23.706493+00:00",
-  "06b724f938a73e94": "2026-11-30T06:07:23.706493+00:00"
+  "06b724f938a73e94": "2026-11-30T06:07:23.706493+00:00",
+  "50df6cd9dd142b69": "2026-11-30T06:37:23.696515+00:00",
+  "f06de40916189221": "2026-11-30T06:37:23.696515+00:00",
+  "0a40a7a534c8a8b2": "2026-11-30T06:37:23.696515+00:00",
+  "ad4f5bc770f02a47": "2026-11-30T06:37:23.696515+00:00",
+  "f3fcaba256e47033": "2026-11-30T06:37:23.696515+00:00",
+  "c41f582b08183c86": "2026-11-30T06:37:23.696515+00:00"
  },
  "covered": [
   {
@@ -1538,11 +1538,15 @@
   {
    "headline": "Ripik.ai raises $14 million in Series B",
    "ts": "2026-11-30T06:07:23.706493+00:00"
+  },
+  {
+   "headline": "Researchers introduce LightDecision-1 multimodal decision models",
+   "ts": "2026-11-30T06:37:23.696515+00:00"
   }
  ],
  "daily": {
   "date": "2026-11-30",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4137,38 +4141,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "c41f582b08183c86",
-   "item": {
-    "id": "c41f582b08183c86",
-    "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
-    "url": "https://arxiv.org/abs/2611.37375",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: The Chinese University of Hong Kong. Upvotes: 20. Abstract: A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable set of natural-language options in a single forward pass. These options can describe actions or answers. Specifically, the backbone encodes each option in a separate branch that shares the same multimodal state and query. A permutation-equivariant attention head compares options jointly so that reordering the options preserves the probability assigned to each one. During the post-training phase, we first apply supervised fine-tuning on hard and soft labels to establish the decision format. Then, we apply reinforcement learning for calibrated decisions with unbiased gradient estimates, sampling multiple options in parallel to improve calibration and training efficiency. Extensive experiments show strong results at both scales. Notably, the 27B model achieves 41.33% progress on GameWorld and 48.67% success on EmbodiedBench-Habitat, exceeding the strongest baselines by 5.3 and 1.3 points. Further analyses confirm sub-second latency, superior calibration, order invariance, acti…",
-    "published": "2026-11-30T00:00:00+00:00",
-    "upvotes": 20,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.37375.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Researchers introduce LightDecision-1 multimodal decision models",
-   "post": "Researchers at the Chinese University of Hong Kong introduced LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that output a probability distribution over natural-language options in a single forward pass.",
-   "editor_note": "Check whether code or model weights are publicly available on Hugging Face.",
-   "support": 0.95,
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen_at": "2026-11-30T05:37:23.277857+00:00",
-   "expires_at": "2026-12-04T00:00:00+00:00",
-   "decision": 1.27,
-   "priority": 6.890807,
-   "selection_reason": "Editorial importance; waiting 0.5h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4072049518924935?f=rss": "2026-11-16T06:37:57.350966+00:00",
@@ -4487,49 +4460,15 @@
   "https://arxiv.org/abs/2611.34703": "2026-11-30T04:37:53.676359+00:00",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/articleshow/136281801.cms": "2026-11-30T05:09:27.108433+00:00",
   "https://arxiv.org/abs/2611.35081": "2026-11-30T05:37:55.368235+00:00",
-  "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578": "2026-11-30T06:07:57.207533+00:00"
+  "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578": "2026-11-30T06:07:57.207533+00:00",
+  "https://arxiv.org/abs/2611.37375": "2026-11-30T06:37:50.194745+00:00"
  },
  "details_daily": {
   "date": "2026-11-30",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "f517e7ee2f9c04e7": {
-   "imp": 1.47,
-   "ai": 0.94,
-   "ts": "2026-11-22T06:37:24.166283+00:00"
-  },
-  "f2f349e0614c9468": {
-   "imp": 1.35,
-   "ai": 0.86,
-   "ts": "2026-11-22T06:37:24.166283+00:00"
-  },
-  "ec998108bdc0cc1d": {
-   "imp": 1.23,
-   "ai": 0.63,
-   "ts": "2026-11-22T06:37:24.166283+00:00"
-  },
-  "3c842b13e726c127": {
-   "imp": 1.09,
-   "ai": 0.48,
-   "ts": "2026-11-22T06:37:24.166283+00:00"
-  },
-  "a247a7331c607429": {
-   "imp": 1.36,
-   "ai": 0.74,
-   "ts": "2026-11-22T06:37:24.166283+00:00"
-  },
-  "f6c5198b3c7f3cd7": {
-   "imp": 1.01,
-   "ai": 0.11,
-   "ts": "2026-11-22T06:37:24.166283+00:00"
-  },
-  "dd091947ca610d5e": {
-   "imp": 0.13,
-   "ai": 0.01,
-   "ts": "2026-11-22T06:37:24.166283+00:00"
-  },
   "10a7b319130bf91b": {
    "imp": 0.37,
    "ai": 0.74,
@@ -22389,6 +22328,81 @@
    "imp": 0.77,
    "ai": 0.09,
    "ts": "2026-11-30T06:07:23.706493+00:00"
+  },
+  "19a552f12c10394d": {
+   "imp": 0.56,
+   "ai": 0.12,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "0a40a7a534c8a8b2": {
+   "imp": 1.25,
+   "ai": 0.79,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "ad4f5bc770f02a47": {
+   "imp": 1.12,
+   "ai": 0.51,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "f06de40916189221": {
+   "imp": 1.4,
+   "ai": 0.77,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "a48d97619343f7d6": {
+   "imp": 0.48,
+   "ai": 0.12,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "50df6cd9dd142b69": {
+   "imp": 1.41,
+   "ai": 0.95,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "f3fcaba256e47033": {
+   "imp": 0.67,
+   "ai": 0.49,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "afcabd6e85b9ea51": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "4e43e9b2617c2d15": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "33c7fc859a82b99f": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "6ae165a3903e8d7b": {
+   "imp": 0.22,
+   "ai": 0.05,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "4808e4064d998427": {
+   "imp": 0.14,
+   "ai": 0.02,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "a5d6a27b185630ea": {
+   "imp": 1.54,
+   "ai": 0.22,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "0d5685b95492247e": {
+   "imp": 0.11,
+   "ai": 0.04,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "017a2a8d289725c2": {
+   "imp": 0.12,
+   "ai": 0.04,
+   "ts": "2026-11-30T06:37:23.696515+00:00"
   }
  }
 }
