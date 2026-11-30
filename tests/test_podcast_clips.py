@@ -135,8 +135,7 @@ def test_send_clips_survives_an_unexpected_error(monkeypatch):
 
 
 def test_rate_limit_stops_the_clips_with_one_message(tmp_path, monkeypatch):
-    run = lambda *a, **k: Done(1, "WARNING: Unable to download webpage: HTTP Error 429: Too Many Requests
-"
+    run = lambda *a, **k: Done(1, "WARNING: Unable to download webpage: HTTP Error 429: Too Many Requests\n"
                                   "ERROR: Failed to extract any player response")
     with pytest.raises(pc.RateLimited):
         pc.download("abcdefghijk", 10, 70, tmp_path, "c.txt", run)
