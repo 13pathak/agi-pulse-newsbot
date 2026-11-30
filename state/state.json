@@ -1,9 +1,5 @@
 {
  "seen": {
-  "3e086b70e3c94016": "2026-11-23T07:07:24.707168+00:00",
-  "bed773f55d12b638": "2026-11-23T07:07:24.707168+00:00",
-  "c51aafbdd3725e67": "2026-11-23T07:07:24.707168+00:00",
-  "248d4f9bf83a2408": "2026-11-23T07:07:24.707168+00:00",
   "1960e9be31ad4dd9": "2026-11-23T07:37:22.471679+00:00",
   "57e9306d4824ec91": "2026-11-23T07:37:22.471679+00:00",
   "69583ecb5d7ffd85": "2026-11-23T07:37:22.471679+00:00",
@@ -1444,13 +1440,15 @@
   "0a40a7a534c8a8b2": "2026-11-30T06:37:23.696515+00:00",
   "ad4f5bc770f02a47": "2026-11-30T06:37:23.696515+00:00",
   "f3fcaba256e47033": "2026-11-30T06:37:23.696515+00:00",
-  "c41f582b08183c86": "2026-11-30T06:37:23.696515+00:00"
+  "c41f582b08183c86": "2026-11-30T06:37:23.696515+00:00",
+  "dc72556617d1d9f7": "2026-11-30T07:07:23.076249+00:00",
+  "fdb3b60581f5827d": "2026-11-30T07:07:23.076249+00:00",
+  "f8e27d118cd356dd": "2026-11-30T07:07:23.076249+00:00",
+  "dc9cfc20dd3d507b": "2026-11-30T07:07:23.076249+00:00",
+  "19a28b8c40ccd5da": "2026-11-30T07:07:23.076249+00:00",
+  "f572a310f6f186db": "2026-11-30T07:07:23.076249+00:00"
  },
  "covered": [
-  {
-   "headline": "HP launches OmniBook Ultra 16 in India",
-   "ts": "2026-11-28T07:07:20.887265+00:00"
-  },
   {
    "headline": "Elon Musk Says Google Interested in Leasing SpaceX Compute",
    "ts": "2026-11-28T08:07:21.352935+00:00"
@@ -1542,11 +1540,15 @@
   {
    "headline": "Researchers introduce LightDecision-1 multimodal decision models",
    "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  {
+   "headline": "Former Indian judge sets five tests for court AI use",
+   "ts": "2026-11-30T07:07:23.076249+00:00"
   }
  ],
  "daily": {
   "date": "2026-11-30",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4139,12 +4141,53 @@
    "desc": "AI在数学领域开无双了……",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/11/513865.html": {
+   "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+   "desc": "无须传统仿真器或真机，练好后直接部署",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/11/513838.html": {
+   "title": "马斯克围观“Claude攻破RSA”，反转了",
+   "desc": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "d56663c30ae60b81",
+   "item": {
+    "id": "d56663c30ae60b81",
+    "title": "Qwen-Audio-3.1-Live正式发布",
+    "url": "https://36kr.com/newsflashes/4091889818827144?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，千问大模型发布消息，Qwen-Audio-3.1-Live正式发布。这是一款面向实时通话与任务协作的全双工实时语音模型，支持边听、边说、边办事。用户可以在模型回答时继续补充信息，模型根据新听到的内容调整回应。",
+    "published": "2026-11-30T06:52:18+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Qwen-Audio-3.1-Live real-time voice model released",
+   "post": "Alibaba released Qwen-Audio-3.1-Live, a full-duplex real-time voice model for calls and task collaboration that allows users to interrupt and add information while it is responding.",
+   "editor_note": "Check model availability details and licensing terms in the full release notes.",
+   "support": 0.52,
+   "published_at": "2026-11-30T06:52:18+00:00",
+   "first_seen_at": "2026-11-30T07:07:23.076249+00:00",
+   "expires_at": "2026-12-01T18:52:18+00:00",
+   "decision": 2.07,
+   "priority": 7.683016,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
-  "https://36kr.com/newsflashes/4072049518924935?f=rss": "2026-11-16T06:37:57.350966+00:00",
   "https://36kr.com/newsflashes/4072100588950659?f=rss": "2026-11-16T07:39:53.847679+00:00",
   "https://www.leiphone.com/category/ai/zV4No5T5XDHJcupr.html": "2026-11-16T09:38:06.296384+00:00",
   "https://analyticsindiamag.com/ai-news/india-joins-us-led-pact-to-secure-ai-and-semiconductor-supply-chains": "2026-11-16T11:07:58.542594+00:00",
@@ -4461,29 +4504,15 @@
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/articleshow/136281801.cms": "2026-11-30T05:09:27.108433+00:00",
   "https://arxiv.org/abs/2611.35081": "2026-11-30T05:37:55.368235+00:00",
   "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578": "2026-11-30T06:07:57.207533+00:00",
-  "https://arxiv.org/abs/2611.37375": "2026-11-30T06:37:50.194745+00:00"
+  "https://arxiv.org/abs/2611.37375": "2026-11-30T06:37:50.194745+00:00",
+  "https://www.medianama.com/2026/11/223-dy-chandrachud-ai-bail-five-tests-courts": "2026-11-30T07:07:53.561590+00:00"
  },
  "details_daily": {
   "date": "2026-11-30",
   "count": 0,
-  "takes": 7
+  "takes": 8
  },
  "triage": {
-  "10a7b319130bf91b": {
-   "imp": 0.37,
-   "ai": 0.74,
-   "ts": "2026-11-22T07:07:20.767580+00:00"
-  },
-  "0a69b8ee8f4c090a": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-11-22T07:07:20.767580+00:00"
-  },
-  "1398b3cb652e2a0e": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-22T07:07:20.767580+00:00"
-  },
   "3a9eb4a5b61c0e15": {
    "imp": 1.11,
    "ai": 0.95,
@@ -22403,6 +22432,71 @@
    "imp": 0.12,
    "ai": 0.04,
    "ts": "2026-11-30T06:37:23.696515+00:00"
+  },
+  "f8e27d118cd356dd": {
+   "imp": 0.91,
+   "ai": null,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
+  },
+  "dc72556617d1d9f7": {
+   "imp": 1.6,
+   "ai": 0.97,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
+  },
+  "19a28b8c40ccd5da": {
+   "imp": 1.36,
+   "ai": 0.93,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
+  },
+  "dc9cfc20dd3d507b": {
+   "imp": 0.98,
+   "ai": 0.77,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
+  },
+  "d56663c30ae60b81": {
+   "imp": 2.07,
+   "ai": 0.97,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
+  },
+  "fdb3b60581f5827d": {
+   "imp": 1.41,
+   "ai": 0.85,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
+  },
+  "f572a310f6f186db": {
+   "imp": 2.16,
+   "ai": 0.93,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
+  },
+  "129fb760e095e071": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
+  },
+  "fb4239ca754e806a": {
+   "imp": 0.14,
+   "ai": 0.01,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
+  },
+  "6756495bc52aae90": {
+   "imp": 0.24,
+   "ai": 0.06,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
+  },
+  "e672afc6916cc053": {
+   "imp": 1.04,
+   "ai": 0.14,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
+  },
+  "fbdc452d1a5945a9": {
+   "imp": 0.21,
+   "ai": 0.08,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
+  },
+  "9883663d23cefdfc": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-11-30T07:07:23.076249+00:00"
   }
  }
 }
