@@ -1,14 +1,5 @@
 {
  "seen": {
-  "71d46dd9f8677cd8": "2026-11-23T05:37:23.121448+00:00",
-  "4aa9b2391b5cadc6": "2026-11-23T05:37:23.121448+00:00",
-  "21ea639164973b4b": "2026-11-23T05:37:23.121448+00:00",
-  "129a26de9a1dabbc": "2026-11-23T05:37:23.121448+00:00",
-  "3d92721ffb51ae88": "2026-11-23T05:37:23.121448+00:00",
-  "bddb04bea67ec27f": "2026-11-23T05:37:23.121448+00:00",
-  "c76c9e09ac4c8510": "2026-11-23T05:37:23.121448+00:00",
-  "8fa6f24d7539b284": "2026-11-23T05:37:23.121448+00:00",
-  "4cd523a0a9732c2c": "2026-11-23T05:37:23.121448+00:00",
   "3e864e70bcb2a6ce": "2026-11-23T06:07:22.714488+00:00",
   "9833cac21d4b3237": "2026-11-23T06:07:22.714488+00:00",
   "595052a9aa4b51f7": "2026-11-23T06:07:22.714488+00:00",
@@ -1454,13 +1445,14 @@
   "c3dd2d86a646081c": "2026-11-30T05:07:25.045527+00:00",
   "8f0563b4c87137c2": "2026-11-30T05:07:25.045527+00:00",
   "13c8d1c6410329fd": "2026-11-30T05:07:25.045527+00:00",
-  "2bacb6baa75d27b7": "2026-11-30T05:07:25.045527+00:00"
+  "2bacb6baa75d27b7": "2026-11-30T05:07:25.045527+00:00",
+  "f5651616f43279a1": "2026-11-30T05:37:23.277857+00:00",
+  "d087751d8fa83c6c": "2026-11-30T05:37:23.277857+00:00",
+  "5a94706e695d8767": "2026-11-30T05:37:23.277857+00:00",
+  "bbcac2c147498691": "2026-11-30T05:37:23.277857+00:00",
+  "383c2b17bfbcf537": "2026-11-30T05:37:23.277857+00:00"
  },
  "covered": [
-  {
-   "headline": "Nvidia requests halting server shipments to four nations",
-   "ts": "2026-11-28T05:37:21.638571+00:00"
-  },
   {
    "headline": "HP launches OmniBook Ultra 16 in India",
    "ts": "2026-11-28T07:07:20.887265+00:00"
@@ -1544,11 +1536,15 @@
   {
    "headline": "Gigabyte traces servers found in China to Malaysia",
    "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  {
+   "headline": "Horizon Robotics introduces EponaX world-action model",
+   "ts": "2026-11-30T05:37:23.277857+00:00"
   }
  ],
  "daily": {
   "date": "2026-11-30",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4145,17 +4141,17 @@
  },
  "pending": [
   {
-   "id": "383c2b17bfbcf537",
+   "id": "c41f582b08183c86",
    "item": {
-    "id": "383c2b17bfbcf537",
-    "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
-    "url": "https://arxiv.org/abs/2611.35081",
+    "id": "c41f582b08183c86",
+    "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+    "url": "https://arxiv.org/abs/2611.37375",
     "source": "Hugging Face Papers",
     "kind": "paper",
-    "snippet": "Lab: HorizonRobotics. Upvotes: 23. Abstract: World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation. Predicting future appearance, geometry, and semantics during training encourages the shared backbone to encode long-horizon scene dynamics, while deployment retains only the trajectory pathway. For action generation, EponaX couples a compact trajectory latent with the complete backbone hierarchy, while TrajLoop updates block-local conditions as the trajectory hypothesis evolves. Trained on approximately 35K hours of real-world driving data, EponaX achieves 91.9 PDMS on NAVSIM v1 before GRPO and 92.5 PDMS after GRPO. On NAVSIM v2, it achieves 91.8 EPDMS on navtest after GRPO and a combined 48.3 EPDMS on navhard. EponaX sustains onboard planning at 10 Hz over approximately 240 km across four urban routes, averaging 3-5 safety-related driver interventions per 100 km.",
+    "snippet": "Lab: The Chinese University of Hong Kong. Upvotes: 20. Abstract: A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable set of natural-language options in a single forward pass. These options can describe actions or answers. Specifically, the backbone encodes each option in a separate branch that shares the same multimodal state and query. A permutation-equivariant attention head compares options jointly so that reordering the options preserves the probability assigned to each one. During the post-training phase, we first apply supervised fine-tuning on hard and soft labels to establish the decision format. Then, we apply reinforcement learning for calibrated decisions with unbiased gradient estimates, sampling multiple options in parallel to improve calibration and training efficiency. Extensive experiments show strong results at both scales. Notably, the 27B model achieves 41.33% progress on GameWorld and 48.67% success on EmbodiedBench-Habitat, exceeding the strongest baselines by 5.3 and 1.3 points. Further analyses confirm sub-second latency, superior calibration, order invariance, acti…",
     "published": "2026-11-30T00:00:00+00:00",
-    "upvotes": 23,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35081.png",
+    "upvotes": 20,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.37375.png",
     "images": true,
     "category": "paper",
     "source_cap": 4
@@ -4163,15 +4159,15 @@
    "related": [],
    "importance": 7,
    "urgency": "routine",
-   "headline": "Horizon Robotics introduces EponaX world-action model",
-   "post": "Researchers at Horizon Robotics introduced EponaX, a world-action model for autonomous driving trained on 35,000 hours of real-world data. It achieved 92.5 EPDMS on NAVSIM v2 after GRPO and sustained onboard planning at 10 Hz over urban routes.",
-   "editor_note": "Verify NAVSIM v2 benchmark metrics and the 3-5 safety-related driver interventions per 100 km reported in the abstract.",
-   "support": 0.19,
+   "headline": "Researchers introduce LightDecision-1 multimodal decision models",
+   "post": "Researchers at the Chinese University of Hong Kong introduced LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that output a probability distribution over natural-language options in a single forward pass.",
+   "editor_note": "Check whether code or model weights are publicly available on Hugging Face.",
+   "support": 0.95,
    "published_at": "2026-11-30T00:00:00+00:00",
-   "first_seen_at": "2026-11-30T05:07:25.045527+00:00",
+   "first_seen_at": "2026-11-30T05:37:23.277857+00:00",
    "expires_at": "2026-12-04T00:00:00+00:00",
-   "decision": 1.49,
-   "priority": 6.943296,
+   "decision": 1.27,
+   "priority": 6.864759,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -4492,29 +4488,15 @@
   "https://36kr.com/newsflashes/4091559653390976?f=rss": "2026-11-30T01:37:58.231791+00:00",
   "https://36kr.com/newsflashes/4091701308357253?f=rss": "2026-11-30T03:37:59.745991+00:00",
   "https://arxiv.org/abs/2611.34703": "2026-11-30T04:37:53.676359+00:00",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/articleshow/136281801.cms": "2026-11-30T05:09:27.108433+00:00"
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/articleshow/136281801.cms": "2026-11-30T05:09:27.108433+00:00",
+  "https://arxiv.org/abs/2611.35081": "2026-11-30T05:37:55.368235+00:00"
  },
  "details_daily": {
   "date": "2026-11-30",
   "count": 0,
-  "takes": 4
+  "takes": 5
  },
  "triage": {
-  "633fce7b9c3ba3f9": {
-   "imp": 1.58,
-   "ai": 0.93,
-   "ts": "2026-11-22T05:37:21.537158+00:00"
-  },
-  "fc82dc0dbc3ed1c3": {
-   "imp": 0.73,
-   "ai": 0.42,
-   "ts": "2026-11-22T05:37:21.537158+00:00"
-  },
-  "e52cc479b7cff270": {
-   "imp": 0.2,
-   "ai": 0.05,
-   "ts": "2026-11-22T05:37:21.537158+00:00"
-  },
   "a0149a11303781b2": {
    "imp": 1.25,
    "ai": null,
@@ -22259,6 +22241,81 @@
    "imp": 0.23,
    "ai": 0.04,
    "ts": "2026-11-30T05:07:25.045527+00:00"
+  },
+  "5a94706e695d8767": {
+   "imp": 1.48,
+   "ai": 0.87,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "d087751d8fa83c6c": {
+   "imp": 1.63,
+   "ai": 0.93,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "19b6ecf1094e147d": {
+   "imp": 0.57,
+   "ai": 0.18,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "bbcac2c147498691": {
+   "imp": 0.74,
+   "ai": 0.56,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "c41f582b08183c86": {
+   "imp": 1.27,
+   "ai": null,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "d68c5dbaf309fb19": {
+   "imp": 0.2,
+   "ai": 0.03,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "4c2bcd2efd1da5c8": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "40213aa5315e10b2": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "552ba1f0e71d1642": {
+   "imp": 0.34,
+   "ai": 0.06,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "b547549ca4ca3b61": {
+   "imp": 0.13,
+   "ai": 0.01,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "1b05c35ef1c1e972": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "f5651616f43279a1": {
+   "imp": 1.82,
+   "ai": 0.71,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "a91d60e7ca38e1d4": {
+   "imp": 0.2,
+   "ai": 0.04,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "358e7e461b0f27ad": {
+   "imp": 0.51,
+   "ai": 0.06,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
+  },
+  "622f3abbaf0dfb96": {
+   "imp": 0.15,
+   "ai": 0.04,
+   "ts": "2026-11-30T05:37:23.277857+00:00"
   }
  }
 }
