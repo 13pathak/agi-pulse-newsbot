@@ -72,10 +72,27 @@ def test_download_reports_other_errors(tmp_path):
     with pytest.raises(pc.ClipError, match="Video unavailable"):
         pc.download("abcdefghijk", 10, 70, tmp_path, None, lambda *a, **k: Done(1, "ERROR: Video unavailable"))
 
+    calls = []
+
     def slow(*a, **k):
-        raise subprocess.TimeoutExpired("yt-dlp", 300)
-    with pytest.raises(pc.ClipError, match="too long"):
+        calls.append(1)
+        raise subprocess.TimeoutExpired("yt-dlp", 240)
+    with pytest.raises(pc.ClipError, match="stalled twice"):
         pc.download("abcdefghijk", 10, 70, tmp_path, None, slow)
+    assert len(calls) == 2
+
+
+def test_download_retries_a_stall_once(tmp_path):
+    calls = []
+
+    def flaky(cmd, **k):
+        calls.append(1)
+        if len(calls) == 1:
+            raise subprocess.TimeoutExpired("yt-dlp", 240)
+        Path(cmd[cmd.index("-o") + 1]).write_bytes(b"video")
+        return Done(0)
+    assert pc.download("abcdefghijk", 10, 70, tmp_path, None, flaky).exists()
+    assert len(calls) == 2
 
 
 def test_yt_dlp_command_downloads_only_the_section():

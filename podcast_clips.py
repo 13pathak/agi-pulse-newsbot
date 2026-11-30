@@ -39,7 +39,7 @@ TELEGRAM_VIDEO_LIMIT = 49_000_000   # bots may upload up to 50 MB
 CAPTION_LIMIT = 1024
 WHISPER_MODEL = os.environ.get("WHISPER_MODEL", "base.en")
 QUOTE_MATCH_MIN = 0.6       # share of the quote's words found in the clip's transcript
-DOWNLOAD_TIMEOUT = 420
+DOWNLOAD_TIMEOUT = 240     # a stalled download is retried once; a normal one takes 1-2 min
 
 
 class ClipError(Exception):
@@ -66,6 +66,25 @@ def yt_dlp_command(video_id: str, start: float, end: float, out: Path, cookies: 
 
 
 def download(video_id: str, start: float, end: float, workdir: Path, cookies: str | None, run=subprocess.run) -> Path:
+    """Download one section. Downloads sometimes stall (in testing, the same section took 67 s
+    in one run and over 7 minutes in another), so a stalled one is started again once."""
+    try:
+        return download_once(video_id, start, end, workdir, cookies, run)
+    except DownloadStalled:
+        log.warning("download stalled; trying once more")
+        for leftover in workdir.glob(f"section-{int(start)}*"):
+            leftover.unlink(missing_ok=True)
+        try:
+            return download_once(video_id, start, end, workdir, cookies, run)
+        except DownloadStalled as e:
+            raise ClipError("The download stalled twice.") from e
+
+
+class DownloadStalled(ClipError):
+    pass
+
+
+def download_once(video_id: str, start: float, end: float, workdir: Path, cookies: str | None, run) -> Path:
     out = workdir / f"section-{int(start)}.mp4"
     began = time.monotonic()
     try:
@@ -75,7 +94,7 @@ def download(video_id: str, start: float, end: float, workdir: Path, cookies: st
         output = (e.stderr or e.output or b"")
         output = output.decode(errors="replace") if isinstance(output, bytes) else output
         log.warning("yt-dlp timed out; last output: %s", " | ".join(output.strip().splitlines()[-6:])[:600])
-        raise ClipError("The download took too long.") from e
+        raise DownloadStalled("The download took too long.") from e
     notes = [line for line in (done.stderr or "").splitlines() if "WARNING" in line or "challenge" in line]
     log.info("yt-dlp finished in %.0fs (exit %s)%s", time.monotonic() - began, done.returncode,
              "; " + " | ".join(notes)[:600] if notes else "")
