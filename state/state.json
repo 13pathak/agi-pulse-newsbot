@@ -1429,7 +1429,18 @@
   "88f88b2961c612d8": "2026-12-01T15:37:25.546167+00:00",
   "5a2687c070384982": "2026-12-01T15:37:25.546167+00:00",
   "bcda3dbe03488224": "2026-12-01T15:37:25.546167+00:00",
-  "22383b6ebf4ce359": "2026-12-01T15:37:25.546167+00:00"
+  "22383b6ebf4ce359": "2026-12-01T15:37:25.546167+00:00",
+  "9481c9bad7bc5229": "2026-12-01T16:07:25.498779+00:00",
+  "6bcda8d693a50332": "2026-12-01T16:07:25.498779+00:00",
+  "7407e5910cc4fc2d": "2026-12-01T16:07:25.498779+00:00",
+  "677c239b22e67394": "2026-12-01T16:07:25.498779+00:00",
+  "878f77ce3cad0076": "2026-12-01T16:07:25.498779+00:00",
+  "0d1d77d9174ec820": "2026-12-01T16:07:25.498779+00:00",
+  "0ffdb77547c6608b": "2026-12-01T16:07:25.498779+00:00",
+  "1a5036703b9c61bb": "2026-12-01T16:07:25.498779+00:00",
+  "56de21806c867e4c": "2026-12-01T16:07:25.498779+00:00",
+  "b1b34b34be2fd2fa": "2026-12-01T16:07:25.498779+00:00",
+  "df7978377c0c98a4": "2026-12-01T16:07:25.498779+00:00"
  },
  "covered": [
   {
@@ -1655,11 +1666,15 @@
   {
    "headline": "NVIDIA introduces Aerial Sense open source portfolio",
    "ts": "2026-12-01T15:37:25.546167+00:00"
+  },
+  {
+   "headline": "Mistral releases Voxtral Transcribe 3 model",
+   "ts": "2026-12-01T16:07:25.498779+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-01",
-  "count": 29
+  "count": 30
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4417,37 +4432,29 @@
    "desc": "车上做决定和车下改模型，可以沿着同一条记录往回查",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://huggingface.co/blog/allenai/dr-tulu2": {
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "desc": "A Blog post by Ai2 on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
+   "published": "2026-12-01T15:56:55.200000+00:00",
+   "excerpt": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code Today we’re releasing DR Tulu 2, a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments. With just 4B parameters without any distillation, DR-Tulu2-4B – our model – sets a new state of the art among open DR agents on 9 of 10 challenging benchmarks. Average accuracy across ten benchmarks versus API cost per question with prompt caching. Post-trained agents are priced as their base model, and open agents exclude a page summarizer. DR Tulu 2 is the second of four releases as part of our Beyond the Model event, a week of fully open research releases to enable greater transparency and accountability in AI. Training DR agents today is expens…"
+  },
+  "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "desc": "A Blog post by IBM Research on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
+   "published": "2026-12-01T15:50:26.387000+00:00",
+   "excerpt": "TL;DR: How much can we improve an AI agent without changing its model? We tested CUGA, our open-source agent, on the VAKRA benchmark using GPT-OSS-120B. Instead of changing the model, we improved the agent harness: how it selects tools, executes multi-step tasks, and produces answers. These improvements are reusable configuration options, not benchmark-specific fixes. CUGA now outperforms a LangGraph ReAct agent using the same model across all four VAKRA capabilities. On multihop tasks, its success rate increased from 19% to 52.8%. All improvements are open source, with VAKRA-specific integration kept in a separate adapter. An agent is a model and a harness. The harness controls what the model sees, how the agent calls tools, and how it gives its final answer. Frontier models are more forg…"
+  },
+  "https://www.qbitai.com/2026/12/514312.html": {
+   "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+   "desc": "“造车不是主要瓶颈了”",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [
-  {
-   "id": "df7978377c0c98a4",
-   "item": {
-    "id": "df7978377c0c98a4",
-    "title": "Voxtral Transcribe 3: Under the hood.",
-    "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-    "source": "Mistral",
-    "image": "",
-    "snippet": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
-    "published": "2026-12-01T12:00:23+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Mistral releases Voxtral Transcribe 3 model",
-   "post": "Mistral released Voxtral Transcribe 3, supporting transcription and diarization across more than 50 languages with real-time capabilities.",
-   "editor_note": "Verify open-weight or API availability and specific license terms from the official Mistral release notes.",
-   "support": 0.93,
-   "published_at": "2026-12-01T12:00:23+00:00",
-   "first_seen_at": "2026-12-01T14:37:22.521589+00:00",
-   "expires_at": "2026-12-03T12:00:23+00:00",
-   "decision": 1.84,
-   "priority": 8.600524,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
-  },
   {
    "id": "50d3c9a6c8580de7",
    "item": {
@@ -4473,8 +4480,90 @@
    "first_seen_at": "2026-12-01T15:07:25.389895+00:00",
    "expires_at": "2026-12-03T02:55:14+00:00",
    "decision": 1.72,
-   "priority": 8.585053,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "priority": 8.602413,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
+  },
+  {
+   "id": "8ce253a3f85cd04a",
+   "item": {
+    "id": "8ce253a3f85cd04a",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "source": "Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
+    "snippet": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code Today we’re releasing DR Tulu 2, a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments. With just 4B parameters without any distillation, DR-Tulu2-4B – our model – sets a new state of the art among open DR agents on 9 of 10 challenging benchmarks. Average accuracy across ten benchmarks versus API cost per question with prompt caching. Post-trained agents are priced as their base model, and open agents exclude a page summarizer. DR Tulu 2 is the second of four releases as part of our Beyond the Model event, a week of fully open research releases to enable greater transparency and accountability in AI. Training DR agents today is expens…",
+    "published": "2026-12-01T15:56:55+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [
+    {
+     "id": "3e0c3ba08b7f7d72",
+     "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+     "url": "https://allenai.org/blog/dr-tulu2",
+     "source": "Ai2",
+     "image": "",
+     "snippet": "DR Tulu 2 is a fully open 4B-parameter deep research agent trained entirely in simulated search environments built with DR-Anything, a new framework for automatically generating search tasks and environments that researchers fully own.",
+     "published": "2026-12-01T08:00:00+00:00",
+     "images": true,
+     "category": "primary",
+     "source_cap": 3
+    }
+   ],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Ai2 releases DR Tulu 2 open deep research agent",
+   "post": "Ai2 released DR Tulu 2, a 4-billion-parameter open deep research agent trained in simulated environments built with the DR-Anything framework.",
+   "editor_note": "Verify model parameter count and framework name against official release documentation.",
+   "support": 0.95,
+   "published_at": "2026-12-01T08:00:00+00:00",
+   "first_seen_at": "2026-12-01T16:07:25.498779+00:00",
+   "expires_at": "2026-12-03T08:00:00+00:00",
+   "decision": 1.49,
+   "priority": 8.327422,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "1d23530a250811cd",
+   "item": {
+    "id": "1d23530a250811cd",
+    "title": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
+    "url": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/",
+    "source": "Inc42",
+    "image": "",
+    "snippet": "Generative AI startup NeuralGarage has raised $3 Mn (about ₹27.5 Cr) in a Series A funding round led by Navam Capital and co-led by existing investor Exfinity Ventures. Family offices and angel investors also participated in the round. The Bengaluru-based startup plans to use the capital to strengthen its technology capabilities, expand marketing, and scale its go-to-market (GTM) operations. Aroun…",
+    "published": "2026-12-01T05:30:59+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [
+    {
+     "id": "01439f2de1299405",
+     "title": "NeuralGarage Raises $3 Million in Series A to Scale AI Models for Film Production",
+     "url": "https://analyticsindiamag.com/ai-news/neuralgarage-raises-3-million-in-series-a-to-scale-ai-models-for-film-production",
+     "source": "Analytics India Magazine",
+     "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796122143646-20swwk.webp",
+     "snippet": "Bengaluru-based AI startup NeuralGarage has raised $3 million in a Series A funding round led by Navam Capital, with existing investor Exfinity Ventures co-leading the round. Family offices and angel investors also participated. \"Our vision is to build NeuralGarage into one of the world's leading frontier AI companies focused exclusively on media and entertainment,\" said Mandar Natekar, Co-founder…",
+     "published": "2026-12-01T11:21:49+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "NeuralGarage raises 3 million dollars in Series A funding",
+   "post": "Bengaluru-based AI startup NeuralGarage raised 3 million dollars in a Series A funding round led by Navam Capital and co-led by Exfinity Ventures to expand its technology and international go-to-market operations.",
+   "editor_note": "Confirm the rupee conversion figure (27.5 crore rupees) and investor participation list in official announcements.",
+   "support": 0.87,
+   "published_at": "2026-12-01T05:30:59+00:00",
+   "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
+   "expires_at": "2026-12-02T17:30:59+00:00",
+   "decision": 2.41,
+   "priority": 8.16494,
+   "selection_reason": "Time-sensitive story; waiting 10.5h"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4526,49 +4615,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.161172,
-   "selection_reason": "Editorial importance; waiting 23.0h"
-  },
-  {
-   "id": "1d23530a250811cd",
-   "item": {
-    "id": "1d23530a250811cd",
-    "title": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
-    "url": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/",
-    "source": "Inc42",
-    "image": "",
-    "snippet": "Generative AI startup NeuralGarage has raised $3 Mn (about ₹27.5 Cr) in a Series A funding round led by Navam Capital and co-led by existing investor Exfinity Ventures. Family offices and angel investors also participated in the round. The Bengaluru-based startup plans to use the capital to strengthen its technology capabilities, expand marketing, and scale its go-to-market (GTM) operations. Aroun…",
-    "published": "2026-12-01T05:30:59+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [
-    {
-     "id": "01439f2de1299405",
-     "title": "NeuralGarage Raises $3 Million in Series A to Scale AI Models for Film Production",
-     "url": "https://analyticsindiamag.com/ai-news/neuralgarage-raises-3-million-in-series-a-to-scale-ai-models-for-film-production",
-     "source": "Analytics India Magazine",
-     "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796122143646-20swwk.webp",
-     "snippet": "Bengaluru-based AI startup NeuralGarage has raised $3 million in a Series A funding round led by Navam Capital, with existing investor Exfinity Ventures co-leading the round. Family offices and angel investors also participated. \"Our vision is to build NeuralGarage into one of the world's leading frontier AI companies focused exclusively on media and entertainment,\" said Mandar Natekar, Co-founder…",
-     "published": "2026-12-01T11:21:49+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "NeuralGarage raises 3 million dollars in Series A funding",
-   "post": "Bengaluru-based AI startup NeuralGarage raised 3 million dollars in a Series A funding round led by Navam Capital and co-led by Exfinity Ventures to expand its technology and international go-to-market operations.",
-   "editor_note": "Confirm the rupee conversion figure (27.5 crore rupees) and investor participation list in official announcements.",
-   "support": 0.87,
-   "published_at": "2026-12-01T05:30:59+00:00",
-   "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
-   "expires_at": "2026-12-02T17:30:59+00:00",
-   "decision": 2.41,
-   "priority": 8.14758,
-   "selection_reason": "Time-sensitive story; waiting 10.0h"
+   "priority": 8.150755,
+   "selection_reason": "Editorial importance; waiting 23.5h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -4595,8 +4643,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 7.96799,
-   "selection_reason": "Time-sensitive story; waiting 9.0h"
+   "priority": 7.985351,
+   "selection_reason": "Time-sensitive story; waiting 9.5h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -4624,8 +4672,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 7.952742,
-   "selection_reason": "Time-sensitive story; waiting 10.5h"
+   "priority": 7.970102,
+   "selection_reason": "Time-sensitive story; waiting 11.0h"
   },
   {
    "id": "a03d2a6e10f72f7e",
@@ -4665,8 +4713,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T21:58:01+00:00",
    "decision": 2.18,
-   "priority": 7.913271,
-   "selection_reason": "Time-sensitive story; waiting 5.5h"
+   "priority": 7.930631,
+   "selection_reason": "Time-sensitive story; waiting 6.0h"
   },
   {
    "id": "4d9af9f90c561b86",
@@ -4693,8 +4741,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:13:58+00:00",
    "decision": 2.18,
-   "priority": 7.854729,
-   "selection_reason": "Time-sensitive story; waiting 4.0h"
+   "priority": 7.872089,
+   "selection_reason": "Time-sensitive story; waiting 4.5h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -4722,8 +4770,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 7.813353,
-   "selection_reason": "Time-sensitive story; waiting 9.0h"
+   "priority": 7.830713,
+   "selection_reason": "Time-sensitive story; waiting 9.5h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -4751,8 +4799,8 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.807646,
-   "selection_reason": "Time-sensitive story; waiting 7.0h"
+   "priority": 7.825006,
+   "selection_reason": "Time-sensitive story; waiting 7.5h"
   },
   {
    "id": "53c8da89089711c8",
@@ -4779,8 +4827,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T22:06:42+00:00",
    "decision": 1.78,
-   "priority": 7.783957,
-   "selection_reason": "Time-sensitive story; waiting 5.5h"
+   "priority": 7.801318,
+   "selection_reason": "Time-sensitive story; waiting 6.0h"
   },
   {
    "id": "0f997f0a6dec3c9b",
@@ -4807,8 +4855,37 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:30:08+00:00",
    "decision": 1.76,
-   "priority": 7.722213,
-   "selection_reason": "Time-sensitive story; waiting 4.0h"
+   "priority": 7.739574,
+   "selection_reason": "Time-sensitive story; waiting 4.5h"
+  },
+  {
+   "id": "2f341862102f711c",
+   "item": {
+    "id": "2f341862102f711c",
+    "title": "TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管",
+    "url": "https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "11 月 30 日，字节跳动旗下 AI 开发工具 TRAE 内置个人开发助理 “TRAE 宝”升级为 2.0 版本。新版本将任务执行从本地电脑扩展到云端，用户可以在手机上交办任务、查看产物并继续沟通，交给云端电脑执行的任务，在本地电脑关机后仍可继续运行。 目前，TRAE宝 2.0 版本正在灰度中，11 月 30 日 0 点至 12 月 2 日 0 点，会员可限时免费体验开发小助理 TRAE 宝。 TRAE 宝是 TRAE 内置的个人开发助理，用户以自然语言交办任务，它负责拆解工作项、安排执行，并汇报进展和产物。1.0 阶段，TRAE 宝的执行环境仅支持本地电脑，任务运行期间电脑需要保持唤醒，而 2.0 版本把执行拆成两部分：移动端负责交办、跟进与沟通，云端电脑负责长时间任务的实际执行。 移动端是 2.0 版本的重点升级功能之一。用户以同一账号登录 TRAE 移动端，就能在手机上找到全局或项目专属的 TRAE 宝，查看任务进度和产物，延续此前的对话继续补充需求。TRAE 宝还会结合任务与项目上下文梳理剩余工作，例如回答“这个项目还有哪些没做完”。 另一项关键升级在于云端电脑。TRAE 宝 2.0 为助理配置了一台独立的云端电脑，交给它执行的任务不再要求本地设备保持开机。下班前交办的工作可以留在云端推进，多个工作项均可并行执行。同时，如果任务需要操作本地电脑，TRAE 宝 2.0 也能直接连接账号下的本地设备，执行相应任务。 对于需要长期跟进的项目，用户还可以设定自动化任务，让助理按固定节奏检查完成情况并主动汇报。基于已有的自动化任务，用户可以在设置中开启“通过 TRAE 宝通知”…",
+    "published": "2026-12-01T07:08:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "ByteDance upgrades TRAE assistant to version 2.0",
+   "post": "ByteDance has updated its TRAE development tool to version 2.0, adding mobile access and a cloud computer environment that allows tasks to run while the local device is powered off.",
+   "editor_note": "Check the exact dates and terms of the limited-time free preview for members.",
+   "support": 0.95,
+   "published_at": "2026-12-01T07:08:00+00:00",
+   "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
+   "expires_at": "2026-12-02T19:08:00+00:00",
+   "decision": 1.6,
+   "priority": 7.689891,
+   "selection_reason": "Time-sensitive story; waiting 6.5h"
   },
   {
    "id": "2f6c5d38d7db5fcd",
@@ -4837,37 +4914,8 @@
    "first_seen_at": "2026-12-01T03:07:32.532087+00:00",
    "expires_at": "2026-12-02T03:40:42+00:00",
    "decision": 1.07,
-   "priority": 7.67842,
-   "selection_reason": "Editorial importance; waiting 12.5h"
-  },
-  {
-   "id": "2f341862102f711c",
-   "item": {
-    "id": "2f341862102f711c",
-    "title": "TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管",
-    "url": "https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html",
-    "source": "LeiPhone",
-    "image": "",
-    "snippet": "11 月 30 日，字节跳动旗下 AI 开发工具 TRAE 内置个人开发助理 “TRAE 宝”升级为 2.0 版本。新版本将任务执行从本地电脑扩展到云端，用户可以在手机上交办任务、查看产物并继续沟通，交给云端电脑执行的任务，在本地电脑关机后仍可继续运行。 目前，TRAE宝 2.0 版本正在灰度中，11 月 30 日 0 点至 12 月 2 日 0 点，会员可限时免费体验开发小助理 TRAE 宝。 TRAE 宝是 TRAE 内置的个人开发助理，用户以自然语言交办任务，它负责拆解工作项、安排执行，并汇报进展和产物。1.0 阶段，TRAE 宝的执行环境仅支持本地电脑，任务运行期间电脑需要保持唤醒，而 2.0 版本把执行拆成两部分：移动端负责交办、跟进与沟通，云端电脑负责长时间任务的实际执行。 移动端是 2.0 版本的重点升级功能之一。用户以同一账号登录 TRAE 移动端，就能在手机上找到全局或项目专属的 TRAE 宝，查看任务进度和产物，延续此前的对话继续补充需求。TRAE 宝还会结合任务与项目上下文梳理剩余工作，例如回答“这个项目还有哪些没做完”。 另一项关键升级在于云端电脑。TRAE 宝 2.0 为助理配置了一台独立的云端电脑，交给它执行的任务不再要求本地设备保持开机。下班前交办的工作可以留在云端推进，多个工作项均可并行执行。同时，如果任务需要操作本地电脑，TRAE 宝 2.0 也能直接连接账号下的本地设备，执行相应任务。 对于需要长期跟进的项目，用户还可以设定自动化任务，让助理按固定节奏检查完成情况并主动汇报。基于已有的自动化任务，用户可以在设置中开启“通过 TRAE 宝通知”…",
-    "published": "2026-12-01T07:08:00+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "ByteDance upgrades TRAE assistant to version 2.0",
-   "post": "ByteDance has updated its TRAE development tool to version 2.0, adding mobile access and a cloud computer environment that allows tasks to run while the local device is powered off.",
-   "editor_note": "Check the exact dates and terms of the limited-time free preview for members.",
-   "support": 0.95,
-   "published_at": "2026-12-01T07:08:00+00:00",
-   "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
-   "expires_at": "2026-12-02T19:08:00+00:00",
-   "decision": 1.6,
-   "priority": 7.672531,
-   "selection_reason": "Time-sensitive story; waiting 6.0h"
+   "priority": 7.675444,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "a8344e2e1944174d",
@@ -4894,8 +4942,8 @@
    "first_seen_at": "2026-12-01T13:07:25.317784+00:00",
    "expires_at": "2026-12-03T01:00:01+00:00",
    "decision": 1.68,
-   "priority": 7.643379,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 7.66074,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "d55ba2729a3ea3c9",
@@ -4923,8 +4971,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T14:43:00+00:00",
    "decision": 1.78,
-   "priority": 7.391013,
-   "selection_reason": "Editorial importance; waiting 10.5h"
+   "priority": 7.408374,
+   "selection_reason": "Editorial importance; waiting 11.0h"
   },
   {
    "id": "47c91450cedbb192",
@@ -4964,8 +5012,8 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.39032,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 7.376431,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "b9f86688f0e4ef39",
@@ -5005,8 +5053,8 @@
    "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
    "expires_at": "2026-12-02T04:44:41+00:00",
    "decision": 1.58,
-   "priority": 7.141138,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 7.127249,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -5033,8 +5081,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.129811,
-   "selection_reason": "Editorial importance; waiting 24.5h"
+   "priority": 7.115922,
+   "selection_reason": "Editorial importance; waiting 25.0h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -5061,8 +5109,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.082326,
-   "selection_reason": "Editorial importance; waiting 26.5h"
+   "priority": 7.068438,
+   "selection_reason": "Editorial importance; waiting 27.0h"
   },
   {
    "id": "c44a329c9c852055",
@@ -5089,8 +5137,8 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 6.972033,
-   "selection_reason": "Editorial importance; waiting 28.5h"
+   "priority": 6.958144,
+   "selection_reason": "Editorial importance; waiting 29.0h"
   }
  ],
  "details_queue": [],
@@ -5425,34 +5473,15 @@
   "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh": "2026-12-01T14:08:15.541433+00:00",
   "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": "2026-12-01T14:38:07.548549+00:00",
   "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": "2026-12-01T15:09:29.648132+00:00",
-  "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": "2026-12-01T15:37:57.445467+00:00"
+  "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": "2026-12-01T15:37:57.445467+00:00",
+  "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive": "2026-12-01T16:08:04.260753+00:00"
  },
  "details_daily": {
   "date": "2026-12-01",
-  "count": 4,
+  "count": 5,
   "takes": 24
  },
  "triage": {
-  "f1c4e34e7021ebf7": {
-   "imp": 0.28,
-   "ai": 0.76,
-   "ts": "2026-11-23T16:07:27.054964+00:00"
-  },
-  "76cd45d29ef03fd4": {
-   "imp": 2.5,
-   "ai": 0.89,
-   "ts": "2026-11-23T16:07:27.054964+00:00"
-  },
-  "9fb9b8e89617e00c": {
-   "imp": 2.43,
-   "ai": 0.91,
-   "ts": "2026-11-23T16:07:27.054964+00:00"
-  },
-  "3c29990d2806c0f7": {
-   "imp": 1.05,
-   "ai": 0.79,
-   "ts": "2026-11-23T16:07:27.054964+00:00"
-  },
   "0104d4e7c1820519": {
    "imp": 0.71,
    "ai": 0.52,
@@ -25337,6 +25366,81 @@
    "imp": 0.06,
    "ai": 0.03,
    "ts": "2026-12-01T15:37:25.546167+00:00"
+  },
+  "b1b34b34be2fd2fa": {
+   "imp": 0.99,
+   "ai": 0.88,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "7407e5910cc4fc2d": {
+   "imp": 2.17,
+   "ai": null,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "1a5036703b9c61bb": {
+   "imp": 1.06,
+   "ai": null,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "56de21806c867e4c": {
+   "imp": 1.01,
+   "ai": null,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "0d1d77d9174ec820": {
+   "imp": 1.6,
+   "ai": 0.84,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "677c239b22e67394": {
+   "imp": 1.95,
+   "ai": 0.69,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "6bcda8d693a50332": {
+   "imp": 2.17,
+   "ai": 0.86,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "8ce253a3f85cd04a": {
+   "imp": 1.44,
+   "ai": null,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "9481c9bad7bc5229": {
+   "imp": 1.09,
+   "ai": null,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "3e0c3ba08b7f7d72": {
+   "imp": 1.49,
+   "ai": null,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "d25f0c6dc8981f09": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "1a7b6c47cdc417b0": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "878f77ce3cad0076": {
+   "imp": 1.82,
+   "ai": 0.76,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "0ffdb77547c6608b": {
+   "imp": 1.38,
+   "ai": 0.95,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
+  },
+  "028e7faf61360c4d": {
+   "imp": 0.15,
+   "ai": 0.04,
+   "ts": "2026-12-01T16:07:25.498779+00:00"
   }
  }
 }
