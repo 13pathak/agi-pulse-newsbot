@@ -1,15 +1,5 @@
 {
  "seen": {
-  "12e44899fe474051": "2026-11-24T09:37:21.574191+00:00",
-  "687cfa3e8742dfb8": "2026-11-24T09:37:21.574191+00:00",
-  "a29a97ec124478e7": "2026-11-24T09:37:21.574191+00:00",
-  "1fa183e3113ac28a": "2026-11-24T09:37:21.574191+00:00",
-  "fbead6a24446c1b6": "2026-11-24T09:37:21.574191+00:00",
-  "036ad7794dfe9300": "2026-11-24T09:37:21.574191+00:00",
-  "47f63b086f86e6d8": "2026-11-24T09:37:21.574191+00:00",
-  "123c734790be68f1": "2026-11-24T09:37:21.574191+00:00",
-  "d6722a68748f762f": "2026-11-24T09:37:21.574191+00:00",
-  "7493574c48cc76a5": "2026-11-24T09:37:21.574191+00:00",
   "0b8b43ceb6aa79bb": "2026-11-24T10:07:23.475746+00:00",
   "7b37625c1dc98372": "2026-11-24T10:07:23.475746+00:00",
   "ee932f0b91095eed": "2026-11-24T10:07:23.475746+00:00",
@@ -1393,7 +1383,15 @@
   "09e2fa490f3b7ce4": "2026-12-01T09:07:24.571678+00:00",
   "a058cd09c261d0b1": "2026-12-01T09:07:24.571678+00:00",
   "c449733e68a596e5": "2026-12-01T09:07:24.571678+00:00",
-  "e9327b8cb1533e6a": "2026-12-01T09:07:24.571678+00:00"
+  "e9327b8cb1533e6a": "2026-12-01T09:07:24.571678+00:00",
+  "ab78a19458744562": "2026-12-01T09:37:23.092266+00:00",
+  "406a5ac36a5176e3": "2026-12-01T09:37:23.092266+00:00",
+  "79213069a1f21d3a": "2026-12-01T09:37:23.092266+00:00",
+  "0dd962515f5fd910": "2026-12-01T09:37:23.092266+00:00",
+  "adc68e302da38cbf": "2026-12-01T09:37:23.092266+00:00",
+  "161ecd25d8c4a8fd": "2026-12-01T09:37:23.092266+00:00",
+  "de90fe159705af1c": "2026-12-01T09:37:23.092266+00:00",
+  "759baa9a90050505": "2026-12-01T09:37:23.092266+00:00"
  },
  "covered": [
   {
@@ -1587,11 +1585,15 @@
   {
    "headline": "India leads Soket AI's $27 million funding round",
    "ts": "2026-12-01T09:07:24.571678+00:00"
+  },
+  {
+   "headline": "Soket AI closes $27 million seed round",
+   "ts": "2026-12-01T09:37:23.092266+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-01",
-  "count": 16
+  "count": 17
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4354,8 +4356,8 @@
    "first_seen_at": "2026-12-01T08:07:37.129213+00:00",
    "expires_at": "2026-12-02T19:41:09+00:00",
    "decision": 1.63,
-   "priority": 8.56568,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 8.583027,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "a9abf63152884d2c",
@@ -4383,8 +4385,37 @@
    "first_seen_at": "2026-12-01T08:07:37.129213+00:00",
    "expires_at": "2026-12-02T17:46:00+00:00",
    "decision": 1.71,
-   "priority": 8.539037,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 8.556384,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
+  },
+  {
+   "id": "3d31526fde899698",
+   "item": {
+    "id": "3d31526fde899698",
+    "title": "字节跳动发布音频创作模型Seed Audio 1.5",
+    "url": "https://www.leiphone.com/category/industrynews/Xz3Mj9s06wsmwweM.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "11 月 30 日，字节跳动发布新一代音频创作模型 Seed Audio 1.5。面向专业级创作场景，Seed Audio 1.5 新增视频参考和音频分轨能力，并将单次生成时长从 2 分钟提升至 6 分钟，还支持 30 个语种的视频翻配。 Seed Audio 1.5 可基于自然语言提示词、参考音频、参考视频等多种输入，生成包含角色对白、情绪表达、环境音、配乐的完整音频内容，覆盖影视制作、有声书、播客、品牌音频等多类创作场景。目前，Seed Audio 1.5 已经接入即梦、剪映等产品，API 即将在火山引擎上线。 在真实的视频创作场景中，仅靠文本逐项描述画面场景、人物、节奏与情绪，不仅制作成本高，也难以稳定生成与画面准确匹配的音频。基于此次新增的“视频参考”能力，Seed Audio 1.5 可根据视频画面生成与之匹配的完整音频。 据内部测试，Seed Audio 1.5 视频参考能力在“文本+视频生成音频”（TV2A）与“文本+音频+视频生成音频”（TAV2A）任务上均保持高可用率。模型在中文、英文及其他多语种音频输出效果相比 Seed Audio 1.0 均取得明显提升。 （图注）左图为 Seed Audio 1.5 在 TV2A 与 TAV2A 任务中的可用率，右图为 Seed Audio 1.5 与 Seed Audio 1.0 在 T2A 与 TA2A 任务中表现对比。 Seed Audio 1.5 目前支持 30 个语种的翻配。首先，模型会理解目标语言的整体表达，再根据原视频的说话区间调整翻配的句长和停顿，同时尽量还原说话人的音色、情绪、呼吸和笑声等副语言特征。最…",
+    "published": "2026-12-01T07:17:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "ByteDance releases Seed Audio 1.5 model",
+   "post": "ByteDance has released the Seed Audio 1.5 audio creation model, adding video reference capabilities, 30-language dubbing, and a maximum generation duration of six minutes.",
+   "editor_note": "Confirm API availability timeline via Volcano Engine as stated in the source.",
+   "support": 0.97,
+   "published_at": "2026-12-01T07:17:00+00:00",
+   "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
+   "expires_at": "2026-12-02T19:17:00+00:00",
+   "decision": 1.67,
+   "priority": 8.491674,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "1301d4274014d865",
@@ -4412,8 +4443,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:11:24+00:00",
    "decision": 1.16,
-   "priority": 8.461461,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 8.478807,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4465,8 +4496,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.296594,
-   "selection_reason": "Editorial importance; waiting 16.5h"
+   "priority": 8.286186,
+   "selection_reason": "Editorial importance; waiting 17.0h"
   },
   {
    "id": "1d23530a250811cd",
@@ -4493,8 +4524,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.29,
-   "priority": 7.881876,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.899223,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -4521,8 +4552,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 7.742286,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 7.759633,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -4550,8 +4581,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 7.727038,
-   "selection_reason": "Time-sensitive story; waiting 4.0h"
+   "priority": 7.744385,
+   "selection_reason": "Time-sensitive story; waiting 4.5h"
   },
   {
    "id": "d55ba2729a3ea3c9",
@@ -4579,8 +4610,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T14:43:00+00:00",
    "decision": 1.78,
-   "priority": 7.665309,
-   "selection_reason": "Time-sensitive story; waiting 4.0h"
+   "priority": 7.682656,
+   "selection_reason": "Time-sensitive story; waiting 4.5h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -4608,8 +4639,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 7.587649,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 7.604996,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -4637,36 +4668,37 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.581942,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.599289,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
-   "id": "ab78a19458744562",
+   "id": "2f341862102f711c",
    "item": {
-    "id": "ab78a19458744562",
-    "title": "Chip Startup Nuvacore Valued at $2.2 Billion in Fundraising Push",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/chip-startup-nuvacore-valued-at-2-2-billion-in-fundraising-push",
-    "source": "Bloomberg",
+    "id": "2f341862102f711c",
+    "title": "TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管",
+    "url": "https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html",
+    "source": "LeiPhone",
     "image": "",
-    "snippet": "AI chip startup Nuvacore said it raised more than $200 million from investors including Coatue Management and Arm Holdings Plc in a round that values the company at $2.2 billion and will help it complete product design and testing.",
-    "published": "2026-11-30T13:00:00+00:00",
-    "images": true,
+    "snippet": "11 月 30 日，字节跳动旗下 AI 开发工具 TRAE 内置个人开发助理 “TRAE 宝”升级为 2.0 版本。新版本将任务执行从本地电脑扩展到云端，用户可以在手机上交办任务、查看产物并继续沟通，交给云端电脑执行的任务，在本地电脑关机后仍可继续运行。 目前，TRAE宝 2.0 版本正在灰度中，11 月 30 日 0 点至 12 月 2 日 0 点，会员可限时免费体验开发小助理 TRAE 宝。 TRAE 宝是 TRAE 内置的个人开发助理，用户以自然语言交办任务，它负责拆解工作项、安排执行，并汇报进展和产物。1.0 阶段，TRAE 宝的执行环境仅支持本地电脑，任务运行期间电脑需要保持唤醒，而 2.0 版本把执行拆成两部分：移动端负责交办、跟进与沟通，云端电脑负责长时间任务的实际执行。 移动端是 2.0 版本的重点升级功能之一。用户以同一账号登录 TRAE 移动端，就能在手机上找到全局或项目专属的 TRAE 宝，查看任务进度和产物，延续此前的对话继续补充需求。TRAE 宝还会结合任务与项目上下文梳理剩余工作，例如回答“这个项目还有哪些没做完”。 另一项关键升级在于云端电脑。TRAE 宝 2.0 为助理配置了一台独立的云端电脑，交给它执行的任务不再要求本地设备保持开机。下班前交办的工作可以留在云端推进，多个工作项均可并行执行。同时，如果任务需要操作本地电脑，TRAE 宝 2.0 也能直接连接账号下的本地设备，执行相应任务。 对于需要长期跟进的项目，用户还可以设定自动化任务，让助理按固定节奏检查完成情况并主动汇报。基于已有的自动化任务，用户可以在设置中开启“通过 TRAE 宝通知”…",
+    "published": "2026-12-01T07:08:00+00:00",
+    "images": false,
     "category": "news",
+    "language": "zh",
     "source_cap": 3
    },
    "related": [],
    "importance": 7,
    "urgency": "timely",
-   "headline": "AI chip startup Nuvacore raises over 200 million dollars at 2.2 billion valuation",
-   "post": "AI chip startup Nuvacore raised more than $200 million in a funding round valuing the company at $2.2 billion. Investors include Coatue Management and Arm Holdings, with funds targeted for product design and testing.",
-   "editor_note": "Check if Nuvacore specified the exact chip architecture or hardware timeline in its announcement.",
+   "headline": "ByteDance upgrades TRAE assistant to version 2.0",
+   "post": "ByteDance has updated its TRAE development tool to version 2.0, adding mobile access and a cloud computer environment that allows tasks to run while the local device is powered off.",
+   "editor_note": "Check the exact dates and terms of the limited-time free preview for members.",
    "support": 0.95,
-   "published_at": "2026-11-30T13:00:00+00:00",
-   "first_seen_at": "2026-11-30T13:37:26.063526+00:00",
-   "expires_at": "2026-12-02T01:00:00+00:00",
-   "decision": 2.2,
-   "priority": 7.424347,
-   "selection_reason": "Editorial importance; waiting 19.5h"
+   "published_at": "2026-12-01T07:08:00+00:00",
+   "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
+   "expires_at": "2026-12-02T19:08:00+00:00",
+   "decision": 1.6,
+   "priority": 7.464174,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "2f6c5d38d7db5fcd",
@@ -4695,49 +4727,8 @@
    "first_seen_at": "2026-12-01T03:07:32.532087+00:00",
    "expires_at": "2026-12-02T03:40:42+00:00",
    "decision": 1.07,
-   "priority": 7.341974,
-   "selection_reason": "Editorial importance; waiting 6.0h"
-  },
-  {
-   "id": "b9f86688f0e4ef39",
-   "item": {
-    "id": "b9f86688f0e4ef39",
-    "title": "Google backtracks on controversial AI training policy",
-    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "source": "TechCrunch",
-    "image": "",
-    "snippet": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-    "published": "2026-11-30T16:44:41+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [
-    {
-     "id": "2f9382041c1b1769",
-     "title": "Google is changing how it uses your search history for AI training",
-     "url": "https://www.businessinsider.com/google-search-history-ai-training-2026-11",
-     "source": "Business Insider",
-     "image": "https://i.insider.com/6b0dc5ca0b69407d788a7e5d?format=jpeg",
-     "snippet": "Google is rolling out a new control for AI training on search activity. Before, users had to turn off their search history to opt out of AI training. Google said the update is rolling out globally and didn't put a firm timeline on the change. Your Google searches won't have to double as AI training material anymore. On Monday, the tech company announced in a short blog post that it was adjusting i…",
-     "published": "2026-11-30T19:39:27+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Google reverses controversial AI training policy",
-   "post": "Google reversed its AI training policy following criticism from consumer advocates and an investigation by a law firm into its practices.",
-   "editor_note": "Confirm the specific policy changes made by Google and which consumer groups prompted the reversal.",
-   "support": 0.94,
-   "published_at": "2026-11-30T16:44:41+00:00",
-   "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
-   "expires_at": "2026-12-02T04:44:41+00:00",
-   "decision": 1.58,
-   "priority": 7.321701,
-   "selection_reason": "Editorial importance; waiting 16.0h"
+   "priority": 7.370225,
+   "selection_reason": "Editorial importance; waiting 6.5h"
   },
   {
    "id": "47c91450cedbb192",
@@ -4777,8 +4768,49 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.320898,
-   "selection_reason": "Editorial importance; waiting 8.0h"
+   "priority": 7.338245,
+   "selection_reason": "Editorial importance; waiting 8.5h"
+  },
+  {
+   "id": "b9f86688f0e4ef39",
+   "item": {
+    "id": "b9f86688f0e4ef39",
+    "title": "Google backtracks on controversial AI training policy",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "source": "TechCrunch",
+    "image": "",
+    "snippet": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+    "published": "2026-11-30T16:44:41+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [
+    {
+     "id": "2f9382041c1b1769",
+     "title": "Google is changing how it uses your search history for AI training",
+     "url": "https://www.businessinsider.com/google-search-history-ai-training-2026-11",
+     "source": "Business Insider",
+     "image": "https://i.insider.com/6b0dc5ca0b69407d788a7e5d?format=jpeg",
+     "snippet": "Google is rolling out a new control for AI training on search activity. Before, users had to turn off their search history to opt out of AI training. Google said the update is rolling out globally and didn't put a firm timeline on the change. Your Google searches won't have to double as AI training material anymore. On Monday, the tech company announced in a short blog post that it was adjusting i…",
+     "published": "2026-11-30T19:39:27+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Google reverses controversial AI training policy",
+   "post": "Google reversed its AI training policy following criticism from consumer advocates and an investigation by a law firm into its practices.",
+   "editor_note": "Confirm the specific policy changes made by Google and which consumer groups prompted the reversal.",
+   "support": 0.94,
+   "published_at": "2026-11-30T16:44:41+00:00",
+   "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
+   "expires_at": "2026-12-02T04:44:41+00:00",
+   "decision": 1.58,
+   "priority": 7.307823,
+   "selection_reason": "Editorial importance; waiting 16.5h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -4805,8 +4837,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.310374,
-   "selection_reason": "Editorial importance; waiting 18.0h"
+   "priority": 7.296496,
+   "selection_reason": "Editorial importance; waiting 18.5h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -4833,8 +4865,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.262889,
-   "selection_reason": "Editorial importance; waiting 20.0h"
+   "priority": 7.249012,
+   "selection_reason": "Editorial importance; waiting 20.5h"
   },
   {
    "id": "c44a329c9c852055",
@@ -4861,13 +4893,12 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.152596,
-   "selection_reason": "Editorial importance; waiting 22.0h"
+   "priority": 7.138718,
+   "selection_reason": "Editorial importance; waiting 22.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://analyticsindiamag.com/ai-news/karnataka-unveils-six-initiatives-to-strengthen-its-ai-and-semiconductor-ecosystem": "2026-11-17T09:37:59.583503+00:00",
   "https://analyticsindiamag.com/ai-news/accenture-and-google-cloud-partner-to-expand-ai-education-across-1000-indian-institutions": "2026-11-17T10:09:23.119345+00:00",
   "https://inc42.com/buzz/sarvam-ai-opens-token-factory-to-run-global-ai-models-on-indian-servers": "2026-11-17T11:08:32.553095+00:00",
   "https://www.wsj.com/tech/cybersecurity/openai-partners-with-nato-on-cyber-defenses-ea4df258?mod=rss_Technology": "2026-11-17T11:40:35.943422+00:00",
@@ -5192,79 +5223,15 @@
   "https://www.leiphone.com/category/yanxishe/znbtdWKqJWRPSoWT.html": "2026-12-01T07:38:08.386756+00:00",
   "https://36kr.com/newsflashes/4093358092485125?f=rss": "2026-12-01T08:11:05.499682+00:00",
   "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_Technology": "2026-12-01T08:38:29.081546+00:00",
-  "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions": "2026-12-01T09:12:57.717398+00:00"
+  "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions": "2026-12-01T09:12:57.717398+00:00",
+  "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model": "2026-12-01T09:38:03.400849+00:00"
  },
  "details_daily": {
   "date": "2026-12-01",
   "count": 2,
-  "takes": 13
+  "takes": 14
  },
  "triage": {
-  "d02ea4b832ea951e": {
-   "imp": 0.82,
-   "ai": 0.39,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
-  "d5b74afa6cc6c2cb": {
-   "imp": 1.15,
-   "ai": 0.68,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
-  "2f10bc932341ab2c": {
-   "imp": 1.38,
-   "ai": 0.68,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
-  "4143bb08b8c59b5e": {
-   "imp": 0.47,
-   "ai": 0.41,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
-  "6758a3f1494753ab": {
-   "imp": 0.1,
-   "ai": 0.01,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
-  "67aaee160b3dced0": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
-  "5275c0f277db1851": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
-  "55b926564cda597f": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
-  "8a85bb6eeeec5431": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
-  "16e1da2241007fd9": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
-  "d9ac9ec6aa6bd23b": {
-   "imp": 1.11,
-   "ai": 0.21,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
-  "b2ccd99aee4481f5": {
-   "imp": 0.24,
-   "ai": 0.05,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
-  "7c6aa525d99110de": {
-   "imp": 0.14,
-   "ai": 0.03,
-   "ts": "2026-11-23T09:37:22.263440+00:00"
-  },
   "e504e199f5ba5ecf": {
    "imp": 0.73,
    "ai": null,
@@ -25089,6 +25056,126 @@
    "imp": 0.11,
    "ai": 0.03,
    "ts": "2026-12-01T09:07:24.571678+00:00"
+  },
+  "406a5ac36a5176e3": {
+   "imp": 0.91,
+   "ai": 0.75,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "0dd962515f5fd910": {
+   "imp": 0.86,
+   "ai": 0.69,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "2f341862102f711c": {
+   "imp": 1.6,
+   "ai": 0.97,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "79213069a1f21d3a": {
+   "imp": 1.09,
+   "ai": 0.75,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "759baa9a90050505": {
+   "imp": 2.54,
+   "ai": 0.97,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "de90fe159705af1c": {
+   "imp": 2.66,
+   "ai": 0.97,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "01d8488c78a7fdb3": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "20523136fff8dac6": {
+   "imp": 0.13,
+   "ai": 0.01,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "aedf1badbeea75c5": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "86a4ca6b84d0f337": {
+   "imp": 0.61,
+   "ai": 0.31,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "e8e6b7a31c3b2bd1": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "7b0166f0df8d57e6": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "935631a82e3edd36": {
+   "imp": 0.12,
+   "ai": 0.01,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "efa499db2ea54052": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "3596a1d059c482b2": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "3d31526fde899698": {
+   "imp": 1.67,
+   "ai": 0.97,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "adc68e302da38cbf": {
+   "imp": 1.07,
+   "ai": 0.94,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "fda9560061165b1f": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "c01bfe2c89ffce71": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "83c4d49672b2d498": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "75a1f584ea083bdf": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "88a5f274a2ef109d": {
+   "imp": 1.01,
+   "ai": 0.11,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "1262b393e01c0b41": {
+   "imp": 0.25,
+   "ai": 0.06,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "5c839dfd49a2889a": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-01T09:37:23.092266+00:00"
   }
  }
 }
