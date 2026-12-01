@@ -1,9 +1,5 @@
 {
  "seen": {
-  "448008a0bef1cf82": "2026-11-24T15:37:25.500711+00:00",
-  "0d4e79dfde5ce050": "2026-11-24T15:37:25.500711+00:00",
-  "9d29ef4c50897b54": "2026-11-24T15:37:25.500711+00:00",
-  "f1f183cc5ebb7fbc": "2026-11-24T15:37:25.500711+00:00",
   "16565a3f5dc091b0": "2026-11-24T16:37:21.242363+00:00",
   "e2544bc1aeb2953e": "2026-11-24T16:37:21.242363+00:00",
   "5845ed4863b49265": "2026-11-24T16:37:21.242363+00:00",
@@ -1429,7 +1425,11 @@
   "22a8b089e671f565": "2026-12-01T15:07:25.389895+00:00",
   "206ad41fd8f77220": "2026-12-01T15:07:25.389895+00:00",
   "f8257ad7b5512bd2": "2026-12-01T15:07:25.389895+00:00",
-  "a628224de142afe1": "2026-12-01T15:07:25.389895+00:00"
+  "a628224de142afe1": "2026-12-01T15:07:25.389895+00:00",
+  "88f88b2961c612d8": "2026-12-01T15:37:25.546167+00:00",
+  "5a2687c070384982": "2026-12-01T15:37:25.546167+00:00",
+  "bcda3dbe03488224": "2026-12-01T15:37:25.546167+00:00",
+  "22383b6ebf4ce359": "2026-12-01T15:37:25.546167+00:00"
  },
  "covered": [
   {
@@ -1651,11 +1651,15 @@
   {
    "headline": "Nvidia and SpaceX co-design space AI servers",
    "ts": "2026-12-01T15:07:25.389895+00:00"
+  },
+  {
+   "headline": "NVIDIA introduces Aerial Sense open source portfolio",
+   "ts": "2026-12-01T15:37:25.546167+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-01",
-  "count": 28
+  "count": 29
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4417,60 +4421,6 @@
  },
  "pending": [
   {
-   "id": "5a2687c070384982",
-   "item": {
-    "id": "5a2687c070384982",
-    "title": "英伟达宣布推出全新开源产品组合Aerial Sense",
-    "url": "https://36kr.com/newsflashes/4093534575280642?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "英伟达宣布推出全新开源产品组合NVIDIA Aerial Sense，其可从5G（以及未来的 6G）信号中提取信息，从而在无需专用雷达硬件的情况下，实现对物体的检测、追踪与定位。Aerial Sense包含软件、开发工具、数据集和示例应用程序，旨在帮助开发者构建并评估感知服务。通过采用包括Neural MTI（该技术有助于检测和跟踪移动目标）在内的AI技术，NVIDIA Aerial Sense的检测精度相比未经加速的方法最高可提升1.4倍。（界面）",
-    "published": "2026-12-01T10:38:42+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [
-    {
-     "id": "bcda3dbe03488224",
-     "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-     "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-     "source": "NVIDIA",
-     "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307.jpg",
-     "snippet": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
-     "published": "2026-12-01T10:00:52+00:00",
-     "images": true,
-     "category": "primary",
-     "source_cap": 4
-    },
-    {
-     "id": "22383b6ebf4ce359",
-     "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-     "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-     "source": "NVIDIA",
-     "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-dgx-spark-station-nv-blog-1280x680-1.jpg",
-     "snippet": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
-     "published": "2026-12-01T10:00:02+00:00",
-     "images": true,
-     "category": "primary",
-     "source_cap": 4
-    }
-   ],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "NVIDIA introduces Aerial Sense open source portfolio",
-   "post": "NVIDIA has released Aerial Sense, an open source portfolio designed to extract detection, tracking, and location data from 5G and future 6G signals without dedicated radar hardware.",
-   "editor_note": "Confirm the exact composition of the Aerial Sense software portfolio and developer tool availability.",
-   "support": 0.93,
-   "published_at": "2026-12-01T10:00:02+00:00",
-   "first_seen_at": "2026-12-01T11:07:25.958796+00:00",
-   "expires_at": "2026-12-02T22:00:02+00:00",
-   "decision": 1.64,
-   "priority": 8.654347,
-   "selection_reason": "Time-sensitive story; waiting 4.0h"
-  },
-  {
    "id": "df7978377c0c98a4",
    "item": {
     "id": "df7978377c0c98a4",
@@ -4495,8 +4445,8 @@
    "first_seen_at": "2026-12-01T14:37:22.521589+00:00",
    "expires_at": "2026-12-03T12:00:23+00:00",
    "decision": 1.84,
-   "priority": 8.579689,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "priority": 8.600524,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "50d3c9a6c8580de7",
@@ -4523,8 +4473,8 @@
    "first_seen_at": "2026-12-01T15:07:25.389895+00:00",
    "expires_at": "2026-12-03T02:55:14+00:00",
    "decision": 1.72,
-   "priority": 8.56769,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.585053,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4576,8 +4526,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.171589,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 8.161172,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   },
   {
    "id": "1d23530a250811cd",
@@ -4617,8 +4567,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.41,
-   "priority": 8.130217,
-   "selection_reason": "Time-sensitive story; waiting 9.5h"
+   "priority": 8.14758,
+   "selection_reason": "Time-sensitive story; waiting 10.0h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -4645,8 +4595,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 7.950627,
-   "selection_reason": "Time-sensitive story; waiting 8.5h"
+   "priority": 7.96799,
+   "selection_reason": "Time-sensitive story; waiting 9.0h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -4674,8 +4624,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 7.935379,
-   "selection_reason": "Time-sensitive story; waiting 10.0h"
+   "priority": 7.952742,
+   "selection_reason": "Time-sensitive story; waiting 10.5h"
   },
   {
    "id": "a03d2a6e10f72f7e",
@@ -4715,8 +4665,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T21:58:01+00:00",
    "decision": 2.18,
-   "priority": 7.895908,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.913271,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "4d9af9f90c561b86",
@@ -4743,8 +4693,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:13:58+00:00",
    "decision": 2.18,
-   "priority": 7.837366,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.854729,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -4772,8 +4722,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 7.79599,
-   "selection_reason": "Time-sensitive story; waiting 8.5h"
+   "priority": 7.813353,
+   "selection_reason": "Time-sensitive story; waiting 9.0h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -4801,8 +4751,8 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.790283,
-   "selection_reason": "Time-sensitive story; waiting 6.5h"
+   "priority": 7.807646,
+   "selection_reason": "Time-sensitive story; waiting 7.0h"
   },
   {
    "id": "53c8da89089711c8",
@@ -4829,8 +4779,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T22:06:42+00:00",
    "decision": 1.78,
-   "priority": 7.766595,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.783957,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "0f997f0a6dec3c9b",
@@ -4857,8 +4807,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:30:08+00:00",
    "decision": 1.76,
-   "priority": 7.704851,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.722213,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
   },
   {
    "id": "2f6c5d38d7db5fcd",
@@ -4887,8 +4837,8 @@
    "first_seen_at": "2026-12-01T03:07:32.532087+00:00",
    "expires_at": "2026-12-02T03:40:42+00:00",
    "decision": 1.07,
-   "priority": 7.681273,
-   "selection_reason": "Editorial importance; waiting 12.0h"
+   "priority": 7.67842,
+   "selection_reason": "Editorial importance; waiting 12.5h"
   },
   {
    "id": "2f341862102f711c",
@@ -4916,8 +4866,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:08:00+00:00",
    "decision": 1.6,
-   "priority": 7.655168,
-   "selection_reason": "Time-sensitive story; waiting 5.5h"
+   "priority": 7.672531,
+   "selection_reason": "Time-sensitive story; waiting 6.0h"
   },
   {
    "id": "a8344e2e1944174d",
@@ -4944,8 +4894,37 @@
    "first_seen_at": "2026-12-01T13:07:25.317784+00:00",
    "expires_at": "2026-12-03T01:00:01+00:00",
    "decision": 1.68,
-   "priority": 7.626017,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 7.643379,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
+  },
+  {
+   "id": "d55ba2729a3ea3c9",
+   "item": {
+    "id": "d55ba2729a3ea3c9",
+    "title": "实测GLM-5.4：智谱押注「泛 Coding」，我们让它和GPT-6.2 Astra来了场创作较量",
+    "url": "https://www.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "时隔 101 天，智谱发布了 GLM-5.4。 这次，智谱试图拓宽 Coding 的边界：写代码不只是为了开发软件，也可以用来制作视频、游戏和三维建筑。智谱将这个方向称为「泛 Coding」。 在技术架构上，GLM-5.4 也引入了 Loop Transformer，尝试通过增加计算深度提升模型能力。（雷峰网） 为了看看这次升级究竟带来了什么，我们以深圳 APEC 为题材，给 GLM-5.4 布置了三份作业：看照片搭建城市会客厅、开发一款 12 回合的贸易游戏、制作一部 60 秒的数字贸易解释短片。每项任务完成后，还要接受一轮修改。 作为对照，我们让 11 月 17 日发布的 GPT-6.2 Astra 完成了同样的任务。 测试中，GLM-5.4 更打动测试人员的是交付物的设计细节，展厅里的城市背景与夜间光效、游戏中便于连续操作的同屏布局，以及短片中相互呼应的场景和动效，让这三份作品有了差异化的使用体验；就成品而言，测试人员也更偏好 GLM-5.4 对画面和交互的处理。 这种创作能力也对应更长的时间成本和词元消耗，对比 GPT-6.2 Astra＋Codex 的会话累计耗时约 21 至 26 分钟和约 7.6 万词元，GLM-5.4＋ZCode 每项均超过 6 小时和 148 万词元，这可能直接导致用户对是否愿意真金投入作出影响。 01 实战测试：视觉接上代码 GLM-5.4 能做出什么？ 为了测试这款新晋模型的性能，我们选择 GLM-5.4 + Zcode 和 GPT-6.2 Astra + Codex 进行对比测试，详细测试如下： 看图搭展厅：GLM-5.4 把建筑、城市和…",
+    "published": "2026-12-01T02:43:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Zhipu releases GLM-5.4 coding model",
+   "post": "Zhipu released the GLM-5.4 model utilizing a Loop Transformer architecture, designed to expand coding capabilities to video, game, and architecture generation.",
+   "editor_note": "Verify token consumption and computing time figures mentioned in tests.",
+   "support": 0.97,
+   "published_at": "2026-12-01T02:43:00+00:00",
+   "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
+   "expires_at": "2026-12-02T14:43:00+00:00",
+   "decision": 1.78,
+   "priority": 7.391013,
+   "selection_reason": "Editorial importance; waiting 10.5h"
   },
   {
    "id": "47c91450cedbb192",
@@ -4985,37 +4964,8 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.40421,
-   "selection_reason": "Editorial importance; waiting 14.0h"
-  },
-  {
-   "id": "d55ba2729a3ea3c9",
-   "item": {
-    "id": "d55ba2729a3ea3c9",
-    "title": "实测GLM-5.4：智谱押注「泛 Coding」，我们让它和GPT-6.2 Astra来了场创作较量",
-    "url": "https://www.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html",
-    "source": "LeiPhone",
-    "image": "",
-    "snippet": "时隔 101 天，智谱发布了 GLM-5.4。 这次，智谱试图拓宽 Coding 的边界：写代码不只是为了开发软件，也可以用来制作视频、游戏和三维建筑。智谱将这个方向称为「泛 Coding」。 在技术架构上，GLM-5.4 也引入了 Loop Transformer，尝试通过增加计算深度提升模型能力。（雷峰网） 为了看看这次升级究竟带来了什么，我们以深圳 APEC 为题材，给 GLM-5.4 布置了三份作业：看照片搭建城市会客厅、开发一款 12 回合的贸易游戏、制作一部 60 秒的数字贸易解释短片。每项任务完成后，还要接受一轮修改。 作为对照，我们让 11 月 17 日发布的 GPT-6.2 Astra 完成了同样的任务。 测试中，GLM-5.4 更打动测试人员的是交付物的设计细节，展厅里的城市背景与夜间光效、游戏中便于连续操作的同屏布局，以及短片中相互呼应的场景和动效，让这三份作品有了差异化的使用体验；就成品而言，测试人员也更偏好 GLM-5.4 对画面和交互的处理。 这种创作能力也对应更长的时间成本和词元消耗，对比 GPT-6.2 Astra＋Codex 的会话累计耗时约 21 至 26 分钟和约 7.6 万词元，GLM-5.4＋ZCode 每项均超过 6 小时和 148 万词元，这可能直接导致用户对是否愿意真金投入作出影响。 01 实战测试：视觉接上代码 GLM-5.4 能做出什么？ 为了测试这款新晋模型的性能，我们选择 GLM-5.4 + Zcode 和 GPT-6.2 Astra + Codex 进行对比测试，详细测试如下： 看图搭展厅：GLM-5.4 把建筑、城市和…",
-    "published": "2026-12-01T02:43:00+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Zhipu releases GLM-5.4 coding model",
-   "post": "Zhipu released the GLM-5.4 model utilizing a Loop Transformer architecture, designed to expand coding capabilities to video, game, and architecture generation.",
-   "editor_note": "Verify token consumption and computing time figures mentioned in tests.",
-   "support": 0.97,
-   "published_at": "2026-12-01T02:43:00+00:00",
-   "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
-   "expires_at": "2026-12-02T14:43:00+00:00",
-   "decision": 1.78,
-   "priority": 7.373651,
-   "selection_reason": "Editorial importance; waiting 10.0h"
+   "priority": 7.39032,
+   "selection_reason": "Editorial importance; waiting 14.5h"
   },
   {
    "id": "b9f86688f0e4ef39",
@@ -5055,8 +5005,8 @@
    "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
    "expires_at": "2026-12-02T04:44:41+00:00",
    "decision": 1.58,
-   "priority": 7.155028,
-   "selection_reason": "Editorial importance; waiting 22.0h"
+   "priority": 7.141138,
+   "selection_reason": "Editorial importance; waiting 22.5h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -5083,8 +5033,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.143701,
-   "selection_reason": "Editorial importance; waiting 24.0h"
+   "priority": 7.129811,
+   "selection_reason": "Editorial importance; waiting 24.5h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -5111,8 +5061,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.096216,
-   "selection_reason": "Editorial importance; waiting 26.0h"
+   "priority": 7.082326,
+   "selection_reason": "Editorial importance; waiting 26.5h"
   },
   {
    "id": "c44a329c9c852055",
@@ -5139,8 +5089,8 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 6.985923,
-   "selection_reason": "Editorial importance; waiting 28.0h"
+   "priority": 6.972033,
+   "selection_reason": "Editorial importance; waiting 28.5h"
   }
  ],
  "details_queue": [],
@@ -5474,94 +5424,15 @@
   "https://36kr.com/newsflashes/4093271803920903?f=rss": "2026-12-01T13:38:00.539880+00:00",
   "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh": "2026-12-01T14:08:15.541433+00:00",
   "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": "2026-12-01T14:38:07.548549+00:00",
-  "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": "2026-12-01T15:09:29.648132+00:00"
+  "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": "2026-12-01T15:09:29.648132+00:00",
+  "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": "2026-12-01T15:37:57.445467+00:00"
  },
  "details_daily": {
   "date": "2026-12-01",
-  "count": 3,
+  "count": 4,
   "takes": 24
  },
  "triage": {
-  "c059a9919df79cc9": {
-   "imp": 2.2,
-   "ai": null,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "40a844e7756b642d": {
-   "imp": 2.56,
-   "ai": 0.91,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "6350815a8d8c0aed": {
-   "imp": 1.8,
-   "ai": 0.87,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "8c04a3a0cb455115": {
-   "imp": 2.2,
-   "ai": 0.91,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "65d4a1babc74a436": {
-   "imp": 2.3,
-   "ai": 0.92,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "be5e01467a77cd19": {
-   "imp": 1.97,
-   "ai": 0.85,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "225587cccde11145": {
-   "imp": 1.12,
-   "ai": 0.83,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "0f37308bd5d59840": {
-   "imp": 2.69,
-   "ai": 0.93,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "e718ddea3c30b8f8": {
-   "imp": 2.49,
-   "ai": 0.92,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "e2e01dfd9df9e91f": {
-   "imp": 1.74,
-   "ai": 0.71,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "6bd3b7cb7c2f8660": {
-   "imp": 2.33,
-   "ai": 0.87,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "547f3218a55f8753": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "cdf852450d55b159": {
-   "imp": 0.04,
-   "ai": 0.03,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "87f47acd51c78b6a": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "680f53fdf1700d54": {
-   "imp": 0.04,
-   "ai": 0.03,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
-  "827f6714dfc3fcff": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-11-23T15:37:24.801105+00:00"
-  },
   "f1c4e34e7021ebf7": {
    "imp": 0.28,
    "ai": 0.76,
@@ -25446,6 +25317,26 @@
    "imp": 0.05,
    "ai": 0.02,
    "ts": "2026-12-01T15:07:25.389895+00:00"
+  },
+  "88f88b2961c612d8": {
+   "imp": 1.95,
+   "ai": null,
+   "ts": "2026-12-01T15:37:25.546167+00:00"
+  },
+  "184c805856bb4dcc": {
+   "imp": 0.15,
+   "ai": 0.04,
+   "ts": "2026-12-01T15:37:25.546167+00:00"
+  },
+  "4343df54e76b0ffb": {
+   "imp": 0.05,
+   "ai": 0.03,
+   "ts": "2026-12-01T15:37:25.546167+00:00"
+  },
+  "0a78bcda0863403f": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-01T15:37:25.546167+00:00"
   }
  }
 }
