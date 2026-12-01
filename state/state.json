@@ -1,16 +1,5 @@
 {
  "seen": {
-  "4f2a19111d34eb8b": "2026-11-24T14:37:24.392163+00:00",
-  "0dbe2676599485d9": "2026-11-24T14:37:24.392163+00:00",
-  "2b8b0d157081ae6b": "2026-11-24T14:37:24.392163+00:00",
-  "fee6509f2b6ccdfc": "2026-11-24T14:37:24.392163+00:00",
-  "2dd73fac17815771": "2026-11-24T14:37:24.392163+00:00",
-  "17f5857e2ae67ba4": "2026-11-24T14:37:24.392163+00:00",
-  "1bae32077498df66": "2026-11-24T14:37:24.392163+00:00",
-  "026f4d8990ac07b0": "2026-11-24T14:37:24.392163+00:00",
-  "ee3ae02f2750b3a5": "2026-11-24T14:37:24.392163+00:00",
-  "2264e4d4e5093a5d": "2026-11-24T14:37:24.392163+00:00",
-  "d657e29b3bccdc8f": "2026-11-24T14:37:24.392163+00:00",
   "f8cdc496b0bc8f98": "2026-11-24T15:07:24.250622+00:00",
   "2116f73a7761b91a": "2026-11-24T15:07:24.250622+00:00",
   "a2ddabb626710845": "2026-11-24T15:07:24.250622+00:00",
@@ -1427,7 +1416,15 @@
   "9906fee8a841fa62": "2026-12-01T14:07:38.959165+00:00",
   "042396d3a254b18e": "2026-12-01T14:07:38.959165+00:00",
   "c1a0a5ed6e6d5c34": "2026-12-01T14:07:38.959165+00:00",
-  "e5296f461432b018": "2026-12-01T14:07:38.959165+00:00"
+  "e5296f461432b018": "2026-12-01T14:07:38.959165+00:00",
+  "14e411099de1260b": "2026-12-01T14:37:22.521589+00:00",
+  "d7ce1d906b189d34": "2026-12-01T14:37:22.521589+00:00",
+  "eb132ead71e0e9ca": "2026-12-01T14:37:22.521589+00:00",
+  "7ff263fcc719aaca": "2026-12-01T14:37:22.521589+00:00",
+  "52fe4bca5cc74e45": "2026-12-01T14:37:22.521589+00:00",
+  "23bc6ddf9a78066c": "2026-12-01T14:37:22.521589+00:00",
+  "452c85a4c947560b": "2026-12-01T14:37:22.521589+00:00",
+  "d8d6ab65b1ece86b": "2026-12-01T14:37:22.521589+00:00"
  },
  "covered": [
   {
@@ -1641,11 +1638,15 @@
   {
    "headline": "Google expands AI investments in Andhra Pradesh",
    "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  {
+   "headline": "AWS makes Anthropic Claude available on-premises",
+   "ts": "2026-12-01T14:37:22.521589+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-01",
-  "count": 26
+  "count": 27
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4407,34 +4408,6 @@
  },
  "pending": [
   {
-   "id": "d8d6ab65b1ece86b",
-   "item": {
-    "id": "d8d6ab65b1ece86b",
-    "title": "AWS is making Anthropic Claude available on-premises for the first time",
-    "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "source": "TechCrunch",
-    "image": "",
-    "snippet": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-    "published": "2026-12-01T14:00:00+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "AWS makes Anthropic Claude available on-premises",
-   "post": "AWS is making Anthropic Claude available on-premises for the first time as part of its fully managed AI Factories infrastructure, placing the AI directly into customer data centers.",
-   "editor_note": "Verify AWS AI Factories managed infrastructure requirements and regional data center availability for on-premises Claude deployments.",
-   "support": 0.95,
-   "published_at": "2026-12-01T14:00:00+00:00",
-   "first_seen_at": "2026-12-01T14:07:38.959165+00:00",
-   "expires_at": "2026-12-03T02:00:00+00:00",
-   "decision": 2.09,
-   "priority": 8.693125,
-   "selection_reason": "Time-sensitive story"
-  },
-  {
    "id": "5a2687c070384982",
    "item": {
     "id": "5a2687c070384982",
@@ -4485,8 +4458,36 @@
    "first_seen_at": "2026-12-01T11:07:25.958796+00:00",
    "expires_at": "2026-12-02T22:00:02+00:00",
    "decision": 1.64,
-   "priority": 8.619755,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 8.636958,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
+  },
+  {
+   "id": "df7978377c0c98a4",
+   "item": {
+    "id": "df7978377c0c98a4",
+    "title": "Voxtral Transcribe 3: Under the hood.",
+    "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+    "source": "Mistral",
+    "image": "",
+    "snippet": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
+    "published": "2026-12-01T12:00:23+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Mistral releases Voxtral Transcribe 3 model",
+   "post": "Mistral released Voxtral Transcribe 3, supporting transcription and diarization across more than 50 languages with real-time capabilities.",
+   "editor_note": "Verify open-weight or API availability and specific license terms from the official Mistral release notes.",
+   "support": 0.93,
+   "published_at": "2026-12-01T12:00:23+00:00",
+   "first_seen_at": "2026-12-01T14:37:22.521589+00:00",
+   "expires_at": "2026-12-03T12:00:23+00:00",
+   "decision": 1.84,
+   "priority": 8.558822,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4538,8 +4539,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.192344,
-   "selection_reason": "Editorial importance; waiting 21.5h"
+   "priority": 8.182022,
+   "selection_reason": "Editorial importance; waiting 22.0h"
   },
   {
    "id": "1d23530a250811cd",
@@ -4579,8 +4580,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.41,
-   "priority": 8.095626,
-   "selection_reason": "Time-sensitive story; waiting 8.5h"
+   "priority": 8.112828,
+   "selection_reason": "Time-sensitive story; waiting 9.0h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -4607,8 +4608,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 7.916036,
-   "selection_reason": "Time-sensitive story; waiting 7.5h"
+   "priority": 7.933239,
+   "selection_reason": "Time-sensitive story; waiting 8.0h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -4636,8 +4637,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 7.900788,
-   "selection_reason": "Time-sensitive story; waiting 9.0h"
+   "priority": 7.91799,
+   "selection_reason": "Time-sensitive story; waiting 9.5h"
   },
   {
    "id": "a03d2a6e10f72f7e",
@@ -4677,8 +4678,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T21:58:01+00:00",
    "decision": 2.18,
-   "priority": 7.861317,
-   "selection_reason": "Time-sensitive story; waiting 4.0h"
+   "priority": 7.878519,
+   "selection_reason": "Time-sensitive story; waiting 4.5h"
   },
   {
    "id": "d55ba2729a3ea3c9",
@@ -4706,8 +4707,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T14:43:00+00:00",
    "decision": 1.78,
-   "priority": 7.839059,
-   "selection_reason": "Time-sensitive story; waiting 9.0h"
+   "priority": 7.856262,
+   "selection_reason": "Time-sensitive story; waiting 9.5h"
   },
   {
    "id": "4d9af9f90c561b86",
@@ -4734,8 +4735,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:13:58+00:00",
    "decision": 2.18,
-   "priority": 7.802775,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 7.819977,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -4763,8 +4764,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 7.761399,
-   "selection_reason": "Time-sensitive story; waiting 7.5h"
+   "priority": 7.778601,
+   "selection_reason": "Time-sensitive story; waiting 8.0h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -4792,8 +4793,8 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.755692,
-   "selection_reason": "Time-sensitive story; waiting 5.5h"
+   "priority": 7.772894,
+   "selection_reason": "Time-sensitive story; waiting 6.0h"
   },
   {
    "id": "53c8da89089711c8",
@@ -4820,8 +4821,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T22:06:42+00:00",
    "decision": 1.78,
-   "priority": 7.732003,
-   "selection_reason": "Time-sensitive story; waiting 4.0h"
+   "priority": 7.749206,
+   "selection_reason": "Time-sensitive story; waiting 4.5h"
   },
   {
    "id": "0f997f0a6dec3c9b",
@@ -4848,8 +4849,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:30:08+00:00",
    "decision": 1.76,
-   "priority": 7.670259,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 7.687462,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "2f6c5d38d7db5fcd",
@@ -4878,8 +4879,8 @@
    "first_seen_at": "2026-12-01T03:07:32.532087+00:00",
    "expires_at": "2026-12-02T03:40:42+00:00",
    "decision": 1.07,
-   "priority": 7.624938,
-   "selection_reason": "Editorial importance; waiting 11.0h"
+   "priority": 7.652954,
+   "selection_reason": "Editorial importance; waiting 11.5h"
   },
   {
    "id": "2f341862102f711c",
@@ -4907,8 +4908,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:08:00+00:00",
    "decision": 1.6,
-   "priority": 7.620577,
-   "selection_reason": "Time-sensitive story; waiting 4.5h"
+   "priority": 7.637779,
+   "selection_reason": "Time-sensitive story; waiting 5.0h"
   },
   {
    "id": "a8344e2e1944174d",
@@ -4935,8 +4936,8 @@
    "first_seen_at": "2026-12-01T13:07:25.317784+00:00",
    "expires_at": "2026-12-03T01:00:01+00:00",
    "decision": 1.68,
-   "priority": 7.591425,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.608628,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "47c91450cedbb192",
@@ -4976,8 +4977,8 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.431883,
-   "selection_reason": "Editorial importance; waiting 13.0h"
+   "priority": 7.418121,
+   "selection_reason": "Editorial importance; waiting 13.5h"
   },
   {
    "id": "b9f86688f0e4ef39",
@@ -5017,8 +5018,8 @@
    "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
    "expires_at": "2026-12-02T04:44:41+00:00",
    "decision": 1.58,
-   "priority": 7.182701,
-   "selection_reason": "Editorial importance; waiting 21.0h"
+   "priority": 7.168939,
+   "selection_reason": "Editorial importance; waiting 21.5h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -5045,8 +5046,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.171374,
-   "selection_reason": "Editorial importance; waiting 23.0h"
+   "priority": 7.157612,
+   "selection_reason": "Editorial importance; waiting 23.5h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -5073,8 +5074,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.123889,
-   "selection_reason": "Editorial importance; waiting 25.0h"
+   "priority": 7.110127,
+   "selection_reason": "Editorial importance; waiting 25.5h"
   },
   {
    "id": "c44a329c9c852055",
@@ -5101,13 +5102,12 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.013596,
-   "selection_reason": "Editorial importance; waiting 27.0h"
+   "priority": 6.999834,
+   "selection_reason": "Editorial importance; waiting 27.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://inc42.com/buzz/claude-outpaces-chatgpt-gemini-in-india-adoption": "2026-11-17T14:08:40.334029+00:00",
   "https://the-decoder.com/isomorphic-labs-raises-5-billion-in-its-second-mega-round-within-six-months": "2026-11-17T16:08:23.111947+00:00",
   "https://www.scmp.com/news/world/united-states-canada/article/3374805/nvidia-results-beat-expectations-ousted-ceo-huang-told-no-way-back": "2026-11-18T01:13:09.083177+00:00",
   "https://www.theinformation.com/articles/nvidias-board-rebuffs-jensen": "2026-11-18T01:37:49.102859+00:00",
@@ -5435,109 +5435,15 @@
   "https://www.leiphone.com/category/industrynews/Xz3Mj9s06wsmwweM.html": "2026-12-01T12:39:21.036154+00:00",
   "https://36kr.com/newsflashes/4093652279902724?f=rss": "2026-12-01T13:08:56.573917+00:00",
   "https://36kr.com/newsflashes/4093271803920903?f=rss": "2026-12-01T13:38:00.539880+00:00",
-  "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh": "2026-12-01T14:08:15.541433+00:00"
+  "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh": "2026-12-01T14:08:15.541433+00:00",
+  "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": "2026-12-01T14:38:07.548549+00:00"
  },
  "details_daily": {
   "date": "2026-12-01",
   "count": 3,
-  "takes": 22
+  "takes": 23
  },
  "triage": {
-  "63b227ba4eacc03e": {
-   "imp": 2.4,
-   "ai": 0.92,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "3ab1e11a9ac3fec3": {
-   "imp": 2.83,
-   "ai": 0.96,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "ecab1061c917e910": {
-   "imp": 2.81,
-   "ai": null,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "66cc673a6baaba00": {
-   "imp": 2.84,
-   "ai": null,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "7e93ff39fd333740": {
-   "imp": 2.82,
-   "ai": null,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "8fe6012ce64814c5": {
-   "imp": 2.72,
-   "ai": null,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "36d50c58634f64b1": {
-   "imp": 2.83,
-   "ai": 0.97,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "04a76ba4509244ee": {
-   "imp": 2.69,
-   "ai": 0.95,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "74b338c68d71a03f": {
-   "imp": 2.85,
-   "ai": 0.97,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "065f4d9c0492f2ca": {
-   "imp": 2.01,
-   "ai": 0.76,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "e3a79f42fb3c2e50": {
-   "imp": 2.81,
-   "ai": 0.97,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "a3fed6f592ebb2cb": {
-   "imp": 2.84,
-   "ai": 0.95,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "4d9a1ae90f4b653c": {
-   "imp": 2.74,
-   "ai": 0.97,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "8ecac1b8cba73934": {
-   "imp": 2.63,
-   "ai": 0.87,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "e7acfaffe63d45a1": {
-   "imp": 2.74,
-   "ai": 0.94,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "1a5b0084ce6e0bef": {
-   "imp": 1.7,
-   "ai": 0.88,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "c9768c5e255441a3": {
-   "imp": 1.81,
-   "ai": null,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "a850cc8c4a80e63c": {
-   "imp": 1.28,
-   "ai": 0.73,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
-  "3182dccc34eced0e": {
-   "imp": 0.4,
-   "ai": 0.06,
-   "ts": "2026-11-23T14:37:23.830452+00:00"
-  },
   "09afcc847896cde3": {
    "imp": 2.83,
    "ai": null,
@@ -25447,6 +25353,101 @@
    "imp": 0.16,
    "ai": 0.07,
    "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "23bc6ddf9a78066c": {
+   "imp": 1.69,
+   "ai": 0.95,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "eb132ead71e0e9ca": {
+   "imp": 2.15,
+   "ai": 0.8,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "d7ce1d906b189d34": {
+   "imp": 2.24,
+   "ai": 0.76,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "52fe4bca5cc74e45": {
+   "imp": 1.94,
+   "ai": 0.86,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "7ff263fcc719aaca": {
+   "imp": 2.14,
+   "ai": 0.66,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "452c85a4c947560b": {
+   "imp": 1.21,
+   "ai": 0.54,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "14e411099de1260b": {
+   "imp": 2.27,
+   "ai": 0.78,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "4e81222a6f43965c": {
+   "imp": 0.14,
+   "ai": 0.19,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "df7978377c0c98a4": {
+   "imp": 1.84,
+   "ai": null,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "48d1f073f3c90015": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "5559aa17f2f842c0": {
+   "imp": 1.95,
+   "ai": 0.66,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "630a1fd26cb89191": {
+   "imp": 0.1,
+   "ai": 0.04,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "77ac93c538381ffd": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "3e209323da6cdcfc": {
+   "imp": 0.04,
+   "ai": 0.02,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "4c02196efc57963c": {
+   "imp": 0.16,
+   "ai": 0.04,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "8ca0caf167e14a9f": {
+   "imp": 0.16,
+   "ai": 0.05,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "a59387ca44daf993": {
+   "imp": 0.13,
+   "ai": 0.04,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "67ba11377f1f2668": {
+   "imp": 0.27,
+   "ai": 0.11,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
+  },
+  "ee9f422faa1a5468": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-01T14:37:22.521589+00:00"
   }
  }
 }
