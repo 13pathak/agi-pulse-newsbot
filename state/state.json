@@ -1,13 +1,5 @@
 {
  "seen": {
-  "f3f6304a8cca8254": "2026-11-24T05:07:24.074142+00:00",
-  "f3349335f15c963a": "2026-11-24T05:07:24.074142+00:00",
-  "a7589dcbc58702b8": "2026-11-24T05:07:24.074142+00:00",
-  "a9bbbe67167df599": "2026-11-24T05:07:24.074142+00:00",
-  "5d2136f5d5683013": "2026-11-24T05:07:24.074142+00:00",
-  "165f0f74b59e8cf8": "2026-11-24T05:07:24.074142+00:00",
-  "74ae2686b36cd7ea": "2026-11-24T05:07:24.074142+00:00",
-  "aaf59c36c8ae22ac": "2026-11-24T05:07:24.074142+00:00",
   "5308d6cba7ca5ac9": "2026-11-24T05:37:22.030621+00:00",
   "bae0398da35ccff8": "2026-11-24T05:37:22.030621+00:00",
   "f22d36f622644f88": "2026-11-24T05:37:22.030621+00:00",
@@ -1379,7 +1371,14 @@
   "4516044c9bbc326d": "2026-12-01T04:37:25.122160+00:00",
   "fae327530c38c34c": "2026-12-01T04:37:25.122160+00:00",
   "f35ab959ccdd4aa7": "2026-12-01T04:37:25.122160+00:00",
-  "67dfc129b9ddda73": "2026-12-01T04:37:25.122160+00:00"
+  "67dfc129b9ddda73": "2026-12-01T04:37:25.122160+00:00",
+  "5cef341d92a7e395": "2026-12-01T05:07:27.824989+00:00",
+  "c139c60e2862490d": "2026-12-01T05:07:27.824989+00:00",
+  "5a750f6b85c40be4": "2026-12-01T05:07:27.824989+00:00",
+  "5970272f0c8b847a": "2026-12-01T05:07:27.824989+00:00",
+  "b1c82ba0ccd4efce": "2026-12-01T05:07:27.824989+00:00",
+  "fe15ff531f9e2ed4": "2026-12-01T05:07:27.824989+00:00",
+  "1cc2c03e628335f8": "2026-12-01T05:07:27.824989+00:00"
  },
  "covered": [
   {
@@ -1549,11 +1548,15 @@
   {
    "headline": "Anthropic finds flaws in post quantum encryption standards",
    "ts": "2026-12-01T04:37:25.122160+00:00"
+  },
+  {
+   "headline": "Canada takes web service offline after AI cyber breach",
+   "ts": "2026-12-01T05:07:27.824989+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-01",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4279,47 +4282,6 @@
  },
  "pending": [
   {
-   "id": "fe15ff531f9e2ed4",
-   "item": {
-    "id": "fe15ff531f9e2ed4",
-    "title": "Canada Took Government Web Service Offline After AI Cyber Breach",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "Canada took down a government web service and warned others could follow as it tackled a cybersecurity breach that the country says was conducted with the help of AI-enabled tools.",
-    "published": "2026-12-01T03:23:26+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [
-    {
-     "id": "1cc2c03e628335f8",
-     "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-     "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=d4b1b5a97a326105426b4807476d032f",
-     "snippet": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the ac…",
-     "published": "2026-12-01T03:19:08+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Canada takes web service offline after AI cyber breach",
-   "post": "Canada took a government web service offline and warned that public websites may experience disruptions following a cybersecurity breach conducted with AI tools.",
-   "editor_note": "Verify which specific government services remain offline and details on the AI tools used.",
-   "support": 0.96,
-   "published_at": "2026-12-01T03:19:08+00:00",
-   "first_seen_at": "2026-12-01T03:37:27.243440+00:00",
-   "expires_at": "2026-12-02T15:19:08+00:00",
-   "decision": 2.04,
-   "priority": 8.70622,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
-  },
-  {
    "id": "1e2f9c17c05de4e6",
    "item": {
     "id": "1e2f9c17c05de4e6",
@@ -4344,8 +4306,8 @@
    "first_seen_at": "2026-12-01T01:37:21.707557+00:00",
    "expires_at": "2026-12-02T11:02:12+00:00",
    "decision": 1.86,
-   "priority": 8.652365,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 8.669753,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "7823372f9555164b",
@@ -4386,7 +4348,36 @@
    "first_seen_at": "2026-12-01T04:37:25.122160+00:00",
    "expires_at": "2026-12-02T16:22:24+00:00",
    "decision": 1.97,
-   "priority": 8.649714,
+   "priority": 8.667101,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
+  },
+  {
+   "id": "6e50e720b712d8af",
+   "item": {
+    "id": "6e50e720b712d8af",
+    "title": "热到融化的城市、十年后的自己、一条街的一千年：MAGI-2 上手实测",
+    "url": "https://www.leiphone.com/category/yanxishe/znbtdWKqJWRPSoWT.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "图生视频榜单排名第一、每秒生成成本仅 0.5 元，Sand.ai 的 MAGI-2 实际表现如何？ 作者丨Rhea 编辑丨李娜 岑峰 咱们先来看一条视频。 这是我们用 MAGI-2 制作的一支架空宣传片，它是 Sand.ai 刚发布的视频模型。在 Artificial Analysis 的视频榜上，它的图生视频排全球第一：1165 分，紧跟它后面的是 Dreamina Seedance 2.5，1161。一个创业团队站在了字节的模型上方。（雷峰网） 最重要的是这支视频的成本仅仅只要 15 元。 本次我们有幸拿到该模型的内测资格，并对它进行了一系列测评。 01 MAGI-2 是什么 MAGI-2 是 Sand.ai 新发布的视频生成模型。卖点能力基本可以概括为： 一次最长生成 30 秒、1080P/25 帧，画面和声音一起制作； 一条视频可以同时参考最多 10 张图片、5 段视频和 5 段音频，合计不超过 20 份； 生成完还能接着改，换个人、改个动作、动一动画面里的细节都行。 按 Sand.ai 的技术报告，MAGI-2 总参数 4800 亿，每次推理只激活大约 280 亿，预训练数据 4T token。上一代 MAGI-2 Preview 的总参是 1140 亿，正式版是它的四倍多。在 Artificial Analysis 的视频榜单上，四类任务的平均 Elo 从 Preview 的 998.5 涨到了 1150.3。官方的说法是图生视频这一项已经超过 Seedance 2.5 并排到全球第一。我们去榜上核了一下确有此事，名不虚传：MAGI-2 的 Elo 是 1165（±…",
+    "published": "2026-12-01T02:51:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Sand.ai releases MAGI-2 video generation model",
+   "post": "Sand.ai released the MAGI-2 video generation model, featuring 480 billion total parameters with 28 billion activated per inference and support for up to 30-second generations at 1080p.",
+   "editor_note": "Verify model availability and benchmark ranking claims on Artificial Analysis.",
+   "support": 0.93,
+   "published_at": "2026-12-01T02:51:00+00:00",
+   "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
+   "expires_at": "2026-12-02T14:51:00+00:00",
+   "decision": 1.94,
+   "priority": 8.583489,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -4439,49 +4430,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.390338,
-   "selection_reason": "Editorial importance; waiting 12.0h"
-  },
-  {
-   "id": "b9f86688f0e4ef39",
-   "item": {
-    "id": "b9f86688f0e4ef39",
-    "title": "Google backtracks on controversial AI training policy",
-    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "source": "TechCrunch",
-    "image": "",
-    "snippet": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-    "published": "2026-11-30T16:44:41+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [
-    {
-     "id": "2f9382041c1b1769",
-     "title": "Google is changing how it uses your search history for AI training",
-     "url": "https://www.businessinsider.com/google-search-history-ai-training-2026-11",
-     "source": "Business Insider",
-     "image": "https://i.insider.com/6b0dc5ca0b69407d788a7e5d?format=jpeg",
-     "snippet": "Google is rolling out a new control for AI training on search activity. Before, users had to turn off their search history to opt out of AI training. Google said the update is rolling out globally and didn't put a firm timeline on the change. Your Google searches won't have to double as AI training material anymore. On Monday, the tech company announced in a short blog post that it was adjusting i…",
-     "published": "2026-11-30T19:39:27+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Google reverses controversial AI training policy",
-   "post": "Google reversed its AI training policy following criticism from consumer advocates and an investigation by a law firm into its practices.",
-   "editor_note": "Confirm the specific policy changes made by Google and which consumer groups prompted the reversal.",
-   "support": 0.94,
-   "published_at": "2026-11-30T16:44:41+00:00",
-   "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
-   "expires_at": "2026-12-02T04:44:41+00:00",
-   "decision": 1.58,
-   "priority": 7.915339,
-   "selection_reason": "Time-sensitive story; waiting 11.5h"
+   "priority": 8.379908,
+   "selection_reason": "Editorial importance; waiting 12.5h"
   },
   {
    "id": "47c91450cedbb192",
@@ -4521,8 +4471,37 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.664653,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.68204,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
+  },
+  {
+   "id": "5f3a962fbf36ac58",
+   "item": {
+    "id": "5f3a962fbf36ac58",
+    "title": "火山引擎：推出新一代豆包语音合成模型Seed TTS 3.0",
+    "url": "https://36kr.com/newsflashes/4093199169733129?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，火山引擎发文称，今天，我们推出新一代豆包语音合成模型Seed TTS 3.0。围绕语音生成最核心的表现力、还原度与覆盖度，Seed TTS 3.0在情感控制、声音复刻、多语种与方言支持三大能力上全面升级，原生支持80+情感控制标签，提供1000+官方音色，覆盖100+语种与17种中文方言。目前，Seed TTS 3.0已在即梦、剪映、LibTV、TapNow等应用上线，API已通过火山引擎对外开放。无论是有声书、播客、影视配音等内容创作场景，还是voiceAgent、智能客服、数字人等实时交互场景，都能获得更专业的人声体验。",
+    "published": "2026-12-01T05:03:32+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Volcano Engine launches Seed TTS 3.0",
+   "post": "Volcano Engine launched its Seed TTS 3.0 speech synthesis model, supporting over 80 emotion control tags, 1,000 official voices, and over 100 languages and Chinese dialects.",
+   "editor_note": "Check API availability and pricing details through Volcano Engine.",
+   "support": 0.9,
+   "published_at": "2026-12-01T05:03:32+00:00",
+   "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
+   "expires_at": "2026-12-02T17:03:32+00:00",
+   "decision": 1.77,
+   "priority": 7.58818,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "ab78a19458744562",
@@ -4549,8 +4528,78 @@
    "first_seen_at": "2026-11-30T13:37:26.063526+00:00",
    "expires_at": "2026-12-02T01:00:00+00:00",
    "decision": 2.2,
-   "priority": 7.549343,
-   "selection_reason": "Editorial importance; waiting 15.0h"
+   "priority": 7.535433,
+   "selection_reason": "Editorial importance; waiting 15.5h"
+  },
+  {
+   "id": "d55ba2729a3ea3c9",
+   "item": {
+    "id": "d55ba2729a3ea3c9",
+    "title": "实测GLM-5.4：智谱押注「泛 Coding」，我们让它和GPT-6.2 Astra来了场创作较量",
+    "url": "https://www.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "时隔 101 天，智谱发布了 GLM-5.4。 这次，智谱试图拓宽 Coding 的边界：写代码不只是为了开发软件，也可以用来制作视频、游戏和三维建筑。智谱将这个方向称为「泛 Coding」。 在技术架构上，GLM-5.4 也引入了 Loop Transformer，尝试通过增加计算深度提升模型能力。（雷峰网） 为了看看这次升级究竟带来了什么，我们以深圳 APEC 为题材，给 GLM-5.4 布置了三份作业：看照片搭建城市会客厅、开发一款 12 回合的贸易游戏、制作一部 60 秒的数字贸易解释短片。每项任务完成后，还要接受一轮修改。 作为对照，我们让 11 月 17 日发布的 GPT-6.2 Astra 完成了同样的任务。 测试中，GLM-5.4 更打动测试人员的是交付物的设计细节，展厅里的城市背景与夜间光效、游戏中便于连续操作的同屏布局，以及短片中相互呼应的场景和动效，让这三份作品有了差异化的使用体验；就成品而言，测试人员也更偏好 GLM-5.4 对画面和交互的处理。 这种创作能力也对应更长的时间成本和词元消耗，对比 GPT-6.2 Astra＋Codex 的会话累计耗时约 21 至 26 分钟和约 7.6 万词元，GLM-5.4＋ZCode 每项均超过 6 小时和 148 万词元，这可能直接导致用户对是否愿意真金投入作出影响。 01 实战测试：视觉接上代码 GLM-5.4 能做出什么？ 为了测试这款新晋模型的性能，我们选择 GLM-5.4 + Zcode 和 GPT-6.2 Astra + Codex 进行对比测试，详细测试如下： 看图搭展厅：GLM-5.4 把建筑、城市和…",
+    "published": "2026-12-01T02:43:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Zhipu releases GLM-5.4 coding model",
+   "post": "Zhipu released the GLM-5.4 model utilizing a Loop Transformer architecture, designed to expand coding capabilities to video, game, and architecture generation.",
+   "editor_note": "Verify token consumption and computing time figures mentioned in tests.",
+   "support": 0.97,
+   "published_at": "2026-12-01T02:43:00+00:00",
+   "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
+   "expires_at": "2026-12-02T14:43:00+00:00",
+   "decision": 1.78,
+   "priority": 7.526452,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "b9f86688f0e4ef39",
+   "item": {
+    "id": "b9f86688f0e4ef39",
+    "title": "Google backtracks on controversial AI training policy",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "source": "TechCrunch",
+    "image": "",
+    "snippet": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+    "published": "2026-11-30T16:44:41+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [
+    {
+     "id": "2f9382041c1b1769",
+     "title": "Google is changing how it uses your search history for AI training",
+     "url": "https://www.businessinsider.com/google-search-history-ai-training-2026-11",
+     "source": "Business Insider",
+     "image": "https://i.insider.com/6b0dc5ca0b69407d788a7e5d?format=jpeg",
+     "snippet": "Google is rolling out a new control for AI training on search activity. Before, users had to turn off their search history to opt out of AI training. Google said the update is rolling out globally and didn't put a firm timeline on the change. Your Google searches won't have to double as AI training material anymore. On Monday, the tech company announced in a short blog post that it was adjusting i…",
+     "published": "2026-11-30T19:39:27+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Google reverses controversial AI training policy",
+   "post": "Google reversed its AI training policy following criticism from consumer advocates and an investigation by a law firm into its practices.",
+   "editor_note": "Confirm the specific policy changes made by Google and which consumer groups prompted the reversal.",
+   "support": 0.94,
+   "published_at": "2026-11-30T16:44:41+00:00",
+   "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
+   "expires_at": "2026-12-02T04:44:41+00:00",
+   "decision": 1.58,
+   "priority": 7.432726,
+   "selection_reason": "Editorial importance; waiting 12.0h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -4577,8 +4626,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.435369,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 7.42146,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -4605,8 +4654,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.387885,
-   "selection_reason": "Editorial importance; waiting 15.5h"
+   "priority": 7.373975,
+   "selection_reason": "Editorial importance; waiting 16.0h"
   },
   {
    "id": "c44a329c9c852055",
@@ -4633,8 +4682,8 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.277592,
-   "selection_reason": "Editorial importance; waiting 17.5h"
+   "priority": 7.263682,
+   "selection_reason": "Editorial importance; waiting 18.0h"
   },
   {
    "id": "2f6c5d38d7db5fcd",
@@ -4663,13 +4712,12 @@
    "first_seen_at": "2026-12-01T03:07:32.532087+00:00",
    "expires_at": "2026-12-02T03:40:42+00:00",
    "decision": 1.07,
-   "priority": 7.087518,
-   "selection_reason": "Editorial importance; waiting 1.5h"
+   "priority": 7.115835,
+   "selection_reason": "Editorial importance; waiting 2.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://entrackr.com/snippets/ai-infra-startup-johnaic-raises-19-mn-in-pre-seed-round-12815778": "2026-11-17T04:38:07.123847+00:00",
   "https://economictimes.indiatimes.com/tech/technology/singapore-seeks-trusted-access-to-ai-chips-after-new-us-curbs/articleshow/135908229.cms": "2026-11-17T05:11:02.650099+00:00",
   "https://www.tomshardware.com/pc-components/gpus/nvidia-announces-rubin-hpc-gpu-with-record-number-of-cuda-cores-at-supercomputing-2026-new-chip-accelerates-agentic-hpc-workloads-arrives-in-2028": "2026-11-17T05:38:06.314222+00:00",
   "https://www.theinformation.com/briefings/google-deepmind-strategy-chief-jasjeet-sekhon-departs-anthropic": "2026-11-17T06:08:07.269728+00:00",
@@ -4995,69 +5043,15 @@
   "https://36kr.com/newsflashes/4093055653970696?f=rss": "2026-12-01T02:37:49.626100+00:00",
   "https://inc42.com/buzz/sidbi-anchors-capria-ventures-%e2%82%b9800-cr-fund": "2026-12-01T03:08:02.878658+00:00",
   "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html": "2026-12-01T03:37:52.864873+00:00",
-  "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems": "2026-12-01T04:37:59.940831+00:00"
+  "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems": "2026-12-01T04:37:59.940831+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach": "2026-12-01T05:08:29.012273+00:00"
  },
  "details_daily": {
   "date": "2026-12-01",
   "count": 2,
-  "takes": 5
+  "takes": 6
  },
  "triage": {
-  "c06f0fb080b6568e": {
-   "imp": 1.64,
-   "ai": 0.84,
-   "ts": "2026-11-23T05:07:24.218265+00:00"
-  },
-  "b85121f2eec9c115": {
-   "imp": 1.44,
-   "ai": 0.85,
-   "ts": "2026-11-23T05:07:24.218265+00:00"
-  },
-  "9170a5c04b8dc342": {
-   "imp": 2.46,
-   "ai": 0.96,
-   "ts": "2026-11-23T05:07:24.218265+00:00"
-  },
-  "2ab0a10f2fb5fbeb": {
-   "imp": 1.01,
-   "ai": 0.85,
-   "ts": "2026-11-23T05:07:24.218265+00:00"
-  },
-  "6a27043451c613e9": {
-   "imp": 0.94,
-   "ai": 0.88,
-   "ts": "2026-11-23T05:07:24.218265+00:00"
-  },
-  "28f068669146b7f3": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-11-23T05:07:24.218265+00:00"
-  },
-  "aec04cf66fcf35f8": {
-   "imp": 0.08,
-   "ai": 0.03,
-   "ts": "2026-11-23T05:07:24.218265+00:00"
-  },
-  "c5f427626b67ef82": {
-   "imp": 0.11,
-   "ai": 0.07,
-   "ts": "2026-11-23T05:07:24.218265+00:00"
-  },
-  "b2cdeb7a1ba6ef63": {
-   "imp": 0.17,
-   "ai": 0.07,
-   "ts": "2026-11-23T05:07:24.218265+00:00"
-  },
-  "262499f1cad0cc67": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-23T05:07:24.218265+00:00"
-  },
-  "79649f46cc8eab29": {
-   "imp": 0.74,
-   "ai": 0.15,
-   "ts": "2026-11-23T05:07:24.218265+00:00"
-  },
   "71d46dd9f8677cd8": {
    "imp": 2.33,
    "ai": 0.95,
@@ -24697,6 +24691,116 @@
    "imp": 0.18,
    "ai": 0.09,
    "ts": "2026-12-01T04:37:25.122160+00:00"
+  },
+  "5cef341d92a7e395": {
+   "imp": 2.15,
+   "ai": 0.92,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "5970272f0c8b847a": {
+   "imp": 1.49,
+   "ai": 0.97,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "f4e255940a0501c0": {
+   "imp": 1.31,
+   "ai": 0.95,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "b1c82ba0ccd4efce": {
+   "imp": 1.67,
+   "ai": 0.98,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "d2afbe4c1f95af99": {
+   "imp": 1.05,
+   "ai": 0.98,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "d55ba2729a3ea3c9": {
+   "imp": 1.78,
+   "ai": 0.99,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "138b014332a40bd6": {
+   "imp": 1.71,
+   "ai": 0.99,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "012e2f066ab233a0": {
+   "imp": 1.55,
+   "ai": 0.98,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "b0af95d265175dde": {
+   "imp": 0.96,
+   "ai": 0.94,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "5a750f6b85c40be4": {
+   "imp": 0.98,
+   "ai": 0.86,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "c139c60e2862490d": {
+   "imp": 1.16,
+   "ai": 0.91,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "c7cfe263cf488737": {
+   "imp": 1.39,
+   "ai": 0.19,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "de7e9d88bccd457d": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "6101f63c7491d5b0": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "5f3a962fbf36ac58": {
+   "imp": 1.77,
+   "ai": 0.99,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "e1e3194e2a59bc61": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "e31e70fe76b4c800": {
+   "imp": 0.1,
+   "ai": 0.01,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "a49c749db5afb010": {
+   "imp": 0.16,
+   "ai": 0.05,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "6e50e720b712d8af": {
+   "imp": 1.94,
+   "ai": 0.99,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "48e4215d80e25737": {
+   "imp": 0.1,
+   "ai": 0.04,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "4ec9702f8aa8eadd": {
+   "imp": 0.22,
+   "ai": 0.09,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
+  },
+  "d5af54ec2c8ea5b5": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-01T05:07:27.824989+00:00"
   }
  }
 }
