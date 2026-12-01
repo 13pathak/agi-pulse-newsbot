@@ -1,10 +1,5 @@
 {
  "seen": {
-  "0b8b43ceb6aa79bb": "2026-11-24T10:07:23.475746+00:00",
-  "7b37625c1dc98372": "2026-11-24T10:07:23.475746+00:00",
-  "ee932f0b91095eed": "2026-11-24T10:07:23.475746+00:00",
-  "493418e0ff037b6e": "2026-11-24T10:07:23.475746+00:00",
-  "a4c3f3ade6692484": "2026-11-24T10:07:23.475746+00:00",
   "044b25580b677995": "2026-11-24T10:37:23.513662+00:00",
   "dcb9e7900904bcbc": "2026-11-24T10:37:23.513662+00:00",
   "8d178053a42fde67": "2026-11-24T10:37:23.513662+00:00",
@@ -1391,7 +1386,20 @@
   "adc68e302da38cbf": "2026-12-01T09:37:23.092266+00:00",
   "161ecd25d8c4a8fd": "2026-12-01T09:37:23.092266+00:00",
   "de90fe159705af1c": "2026-12-01T09:37:23.092266+00:00",
-  "759baa9a90050505": "2026-12-01T09:37:23.092266+00:00"
+  "759baa9a90050505": "2026-12-01T09:37:23.092266+00:00",
+  "cce51b08c361fdd1": "2026-12-01T10:07:26.254712+00:00",
+  "f3a7aa9007af7694": "2026-12-01T10:07:26.254712+00:00",
+  "7b1dc8f5bd373d7e": "2026-12-01T10:07:26.254712+00:00",
+  "492bc18c8a326d95": "2026-12-01T10:07:26.254712+00:00",
+  "b4253bec739ebb3e": "2026-12-01T10:07:26.254712+00:00",
+  "c9a863d71d7c7002": "2026-12-01T10:07:26.254712+00:00",
+  "03d1001125ea0fa5": "2026-12-01T10:07:26.254712+00:00",
+  "e3d96adeae71e185": "2026-12-01T10:07:26.254712+00:00",
+  "e6459442774622fb": "2026-12-01T10:07:26.254712+00:00",
+  "b1f0317478cb5748": "2026-12-01T10:07:26.254712+00:00",
+  "f53c8a8fcfa56ce1": "2026-12-01T10:07:26.254712+00:00",
+  "02909e8a738df338": "2026-12-01T10:07:26.254712+00:00",
+  "f03f75f8b3d38afb": "2026-12-01T10:07:26.254712+00:00"
  },
  "covered": [
   {
@@ -1589,11 +1597,15 @@
   {
    "headline": "Soket AI closes $27 million seed round",
    "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  {
+   "headline": "Baidu open-sources Unlimited SVG vector image model",
+   "ts": "2026-12-01T10:07:26.254712+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-01",
-  "count": 17
+  "count": 18
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4327,38 +4339,21 @@
    "desc": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/12/514193.html": {
+   "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+   "desc": "用更少的Token，兑现更强的智能。",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/514133.html": {
+   "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+   "desc": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [
-  {
-   "id": "f03f75f8b3d38afb",
-   "item": {
-    "id": "f03f75f8b3d38afb",
-    "title": "百度开源文心Unlimited SVG",
-    "url": "https://36kr.com/newsflashes/4093360037954305?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "36氪获悉，据百度消息，今日，文心Unlimited SVG正式发布并开源，模型能够以人类画师临摹作品的方式，一笔一画复刻原始图像，最终输出高度可编辑、可修改SVG矢量图。该模型仅约0.5B激活参数，可实时生成超过10000个Token的复杂SVG内容。",
-    "published": "2026-12-01T07:41:09+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Baidu open-sources Unlimited SVG vector image model",
-   "post": "Baidu has open-sourced Unlimited SVG, a multimodal model with about 0.5 billion active parameters that generates editable SVG vector graphics token-by-token from reference images.",
-   "editor_note": "Confirm the open-source license terms and repository details on Hugging Face or Baidu official channels.",
-   "support": 0.93,
-   "published_at": "2026-12-01T07:41:09+00:00",
-   "first_seen_at": "2026-12-01T08:07:37.129213+00:00",
-   "expires_at": "2026-12-02T19:41:09+00:00",
-   "decision": 1.63,
-   "priority": 8.583027,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
-  },
   {
    "id": "a9abf63152884d2c",
    "item": {
@@ -4385,8 +4380,8 @@
    "first_seen_at": "2026-12-01T08:07:37.129213+00:00",
    "expires_at": "2026-12-02T17:46:00+00:00",
    "decision": 1.71,
-   "priority": 8.556384,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 8.573775,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "3d31526fde899698",
@@ -4414,8 +4409,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:17:00+00:00",
    "decision": 1.67,
-   "priority": 8.491674,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.509065,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "1301d4274014d865",
@@ -4443,8 +4438,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:11:24+00:00",
    "decision": 1.16,
-   "priority": 8.478807,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 8.496199,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4496,8 +4491,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.286186,
-   "selection_reason": "Editorial importance; waiting 17.0h"
+   "priority": 8.275751,
+   "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
    "id": "1d23530a250811cd",
@@ -4524,8 +4519,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.29,
-   "priority": 7.899223,
-   "selection_reason": "Time-sensitive story; waiting 4.0h"
+   "priority": 7.916614,
+   "selection_reason": "Time-sensitive story; waiting 4.5h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -4552,8 +4547,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 7.759633,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.777025,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -4581,8 +4576,36 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 7.744385,
-   "selection_reason": "Time-sensitive story; waiting 4.5h"
+   "priority": 7.761776,
+   "selection_reason": "Time-sensitive story; waiting 5.0h"
+  },
+  {
+   "id": "a03d2a6e10f72f7e",
+   "item": {
+    "id": "a03d2a6e10f72f7e",
+    "title": "Bengaluru's Ixana Hits $19 Mn War Chest as It Takes Wireless Chips to Production",
+    "url": "https://analyticsindiamag.com/ai-news/bengalurus-ixana-raises-19-mn-brings-its-wi-r-chips-to-production",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796117321508-vxgigf.webp",
+    "snippet": "The Purdue-backed semiconductor startup is targeting AI wearables with a low-energy wireless network that connects glasses, earbuds, and sensors to smartphones.",
+    "published": "2026-12-01T09:58:01+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Ixana raises funds for wireless AI wearable chips",
+   "post": "Semiconductor startup Ixana has reached $19 million in total funding as it moves its low-energy wireless network chips for AI wearables into production.",
+   "editor_note": "Confirm the exact breakdown of the new funding round versus prior capital raised.",
+   "support": 0.82,
+   "published_at": "2026-12-01T09:58:01+00:00",
+   "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
+   "expires_at": "2026-12-02T21:58:01+00:00",
+   "decision": 2.18,
+   "priority": 7.722305,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "d55ba2729a3ea3c9",
@@ -4610,8 +4633,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T14:43:00+00:00",
    "decision": 1.78,
-   "priority": 7.682656,
-   "selection_reason": "Time-sensitive story; waiting 4.5h"
+   "priority": 7.700048,
+   "selection_reason": "Time-sensitive story; waiting 5.0h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -4639,8 +4662,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 7.604996,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.622387,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -4668,8 +4691,36 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.599289,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.61668,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
+  },
+  {
+   "id": "53c8da89089711c8",
+   "item": {
+    "id": "53c8da89089711c8",
+    "title": "Persistent Joins Microsoft to Roll Out Forward Deployed Engineering Programme",
+    "url": "https://analyticsindiamag.com/ai-news/persistent-launches-forward-deployed-engineering-programme-with-microsoft",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1791891688977-5tfo.webp",
+    "snippet": "IT services Persistent Systems has launched a Forward Deployed Engineering (FDE) programme with Microsoft to help enterprises develop and deploy agentic AI systems using Microsoft's cloud and AI platforms. The programme will embed senior Persistent engineers within client organisations to work on enterprise AI applications using Microsoft Azure, Microsoft Foundry, Microsoft Copilot Studio, and Git…",
+    "published": "2026-12-01T10:06:42+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Persistent and Microsoft launch enterprise agentic AI program",
+   "post": "Persistent Systems has launched a Forward Deployed Engineering programme with Microsoft to help enterprises build and deploy agentic AI systems using Azure and Copilot Studio.",
+   "editor_note": "Verify if specific client deployment milestones or delivery timelines were mentioned beyond the partnership announcement.",
+   "support": 0.94,
+   "published_at": "2026-12-01T10:06:42+00:00",
+   "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
+   "expires_at": "2026-12-02T22:06:42+00:00",
+   "decision": 1.78,
+   "priority": 7.592992,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "2f341862102f711c",
@@ -4697,8 +4748,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:08:00+00:00",
    "decision": 1.6,
-   "priority": 7.464174,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.481565,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "2f6c5d38d7db5fcd",
@@ -4727,8 +4778,8 @@
    "first_seen_at": "2026-12-01T03:07:32.532087+00:00",
    "expires_at": "2026-12-02T03:40:42+00:00",
    "decision": 1.07,
-   "priority": 7.370225,
-   "selection_reason": "Editorial importance; waiting 6.5h"
+   "priority": 7.398548,
+   "selection_reason": "Editorial importance; waiting 7.0h"
   },
   {
    "id": "47c91450cedbb192",
@@ -4768,8 +4819,8 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.338245,
-   "selection_reason": "Editorial importance; waiting 8.5h"
+   "priority": 7.355636,
+   "selection_reason": "Editorial importance; waiting 9.0h"
   },
   {
    "id": "b9f86688f0e4ef39",
@@ -4809,8 +4860,8 @@
    "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
    "expires_at": "2026-12-02T04:44:41+00:00",
    "decision": 1.58,
-   "priority": 7.307823,
-   "selection_reason": "Editorial importance; waiting 16.5h"
+   "priority": 7.29391,
+   "selection_reason": "Editorial importance; waiting 17.0h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -4837,8 +4888,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.296496,
-   "selection_reason": "Editorial importance; waiting 18.5h"
+   "priority": 7.282583,
+   "selection_reason": "Editorial importance; waiting 19.0h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -4865,8 +4916,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.249012,
-   "selection_reason": "Editorial importance; waiting 20.5h"
+   "priority": 7.235098,
+   "selection_reason": "Editorial importance; waiting 21.0h"
   },
   {
    "id": "c44a329c9c852055",
@@ -4893,13 +4944,12 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.138718,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 7.124805,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://analyticsindiamag.com/ai-news/accenture-and-google-cloud-partner-to-expand-ai-education-across-1000-indian-institutions": "2026-11-17T10:09:23.119345+00:00",
   "https://inc42.com/buzz/sarvam-ai-opens-token-factory-to-run-global-ai-models-on-indian-servers": "2026-11-17T11:08:32.553095+00:00",
   "https://www.wsj.com/tech/cybersecurity/openai-partners-with-nato-on-cyber-defenses-ea4df258?mod=rss_Technology": "2026-11-17T11:40:35.943422+00:00",
   "https://www.bloomberg.com/news/articles/2026-11-17/sequoia-greenoaks-lead-isomorphic-lab-s-5-billion-funding-round": "2026-11-17T12:08:44.842855+00:00",
@@ -5224,149 +5274,15 @@
   "https://36kr.com/newsflashes/4093358092485125?f=rss": "2026-12-01T08:11:05.499682+00:00",
   "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_Technology": "2026-12-01T08:38:29.081546+00:00",
   "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions": "2026-12-01T09:12:57.717398+00:00",
-  "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model": "2026-12-01T09:38:03.400849+00:00"
+  "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model": "2026-12-01T09:38:03.400849+00:00",
+  "https://36kr.com/newsflashes/4093360037954305?f=rss": "2026-12-01T10:09:36.097812+00:00"
  },
  "details_daily": {
   "date": "2026-12-01",
   "count": 2,
-  "takes": 14
+  "takes": 15
  },
  "triage": {
-  "e504e199f5ba5ecf": {
-   "imp": 0.73,
-   "ai": null,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "c54cbd73093dd1b7": {
-   "imp": 0.78,
-   "ai": 0.6,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "da8430505047d3cb": {
-   "imp": 0.62,
-   "ai": 0.59,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "527dc4646d670b2b": {
-   "imp": 1.23,
-   "ai": 0.93,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "61e4ae0578a451cc": {
-   "imp": 1.44,
-   "ai": 0.79,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "b350edef2d5dd413": {
-   "imp": 1.1,
-   "ai": 0.75,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "5987e7793700c337": {
-   "imp": 1.78,
-   "ai": 0.97,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "ab2f6e9843a17781": {
-   "imp": 1.61,
-   "ai": 0.96,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "5006bfd12aa6b1a4": {
-   "imp": 1.7,
-   "ai": 0.97,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "f2b2ade59ba10d0b": {
-   "imp": 1.01,
-   "ai": 0.88,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "806948e74178d649": {
-   "imp": 1.46,
-   "ai": 0.95,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "a38d4be88975370e": {
-   "imp": 1.27,
-   "ai": 0.95,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "3da08f986ac4a89d": {
-   "imp": 2.49,
-   "ai": 0.97,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "fb5561f823b3cdd5": {
-   "imp": 1.25,
-   "ai": 0.62,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "cb60960685bd5f68": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "af7e80798898a653": {
-   "imp": 0.98,
-   "ai": 0.31,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "6c0b1617697035da": {
-   "imp": 1.5,
-   "ai": 0.96,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "a45eb50bd659f7a1": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "3cebce552f3d16b0": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "a481685bab09d844": {
-   "imp": 0.13,
-   "ai": 0.05,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "27d91ab30dde7523": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "4695c9d1946bad3d": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "dc34f536099ce6ee": {
-   "imp": 0.58,
-   "ai": 0.22,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "f43ef97cb47da0c4": {
-   "imp": 0.17,
-   "ai": 0.06,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "43617beb4f489de2": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "20a85e85d36778af": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
-  "9159df512409c8f0": {
-   "imp": 0.15,
-   "ai": 0.07,
-   "ts": "2026-11-23T10:07:23.653422+00:00"
-  },
   "dc320ca5f5434908": {
    "imp": 1.01,
    "ai": 0.88,
@@ -25176,6 +25092,126 @@
    "imp": 0.09,
    "ai": 0.03,
    "ts": "2026-12-01T09:37:23.092266+00:00"
+  },
+  "b4253bec739ebb3e": {
+   "imp": 1.75,
+   "ai": 0.93,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "7b1dc8f5bd373d7e": {
+   "imp": 2.09,
+   "ai": 0.95,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "f53c8a8fcfa56ce1": {
+   "imp": 1.45,
+   "ai": 0.93,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "03d1001125ea0fa5": {
+   "imp": 1.8,
+   "ai": 0.98,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "c9a863d71d7c7002": {
+   "imp": 1.75,
+   "ai": 0.94,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "02909e8a738df338": {
+   "imp": 0.6,
+   "ai": 0.58,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "f3a7aa9007af7694": {
+   "imp": 2.16,
+   "ai": 0.95,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "e3d96adeae71e185": {
+   "imp": 1.67,
+   "ai": 0.51,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "53c8da89089711c8": {
+   "imp": 1.78,
+   "ai": 0.95,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "a03d2a6e10f72f7e": {
+   "imp": 2.18,
+   "ai": 0.91,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "cce51b08c361fdd1": {
+   "imp": 2.59,
+   "ai": 0.98,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "b1f0317478cb5748": {
+   "imp": 1.44,
+   "ai": 0.82,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "5d828838159b1f71": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "cd29d9573d85c42f": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "1c9f4cc0849de0a3": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "005e733fc738e124": {
+   "imp": 0.17,
+   "ai": 0.04,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "492bc18c8a326d95": {
+   "imp": 1.86,
+   "ai": 0.97,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "e6459442774622fb": {
+   "imp": 1.87,
+   "ai": 0.96,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "50044582539122f7": {
+   "imp": 0.15,
+   "ai": 0.04,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "58aaba0100dd083e": {
+   "imp": 0.31,
+   "ai": 0.31,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "9e7aea3a8f54122a": {
+   "imp": 0.26,
+   "ai": 0.09,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "9ca0f78b4a718843": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "f703a80e7028a6d5": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
+  },
+  "f7a598bd092110ad": {
+   "imp": 0.18,
+   "ai": 0.05,
+   "ts": "2026-12-01T10:07:26.254712+00:00"
   }
  }
 }
