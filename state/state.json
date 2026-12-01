@@ -1,20 +1,5 @@
 {
  "seen": {
-  "35e167b242a4a78f": "2026-11-24T04:07:21.465936+00:00",
-  "7b7e929e1a4b7284": "2026-11-24T04:07:21.465936+00:00",
-  "f74474fe6e22f844": "2026-11-24T04:07:21.465936+00:00",
-  "0d2f0110c732792a": "2026-11-24T04:07:21.465936+00:00",
-  "8dc9facacc6411b2": "2026-11-24T04:07:21.465936+00:00",
-  "384026ec2b91ffe4": "2026-11-24T04:07:21.465936+00:00",
-  "eaa7ca1bc33f807a": "2026-11-24T04:07:21.465936+00:00",
-  "5ccca2a5a7f7c5e8": "2026-11-24T04:07:21.465936+00:00",
-  "d7c0b9908c11137a": "2026-11-24T04:07:21.465936+00:00",
-  "ecbd3dcab78437ad": "2026-11-24T04:07:21.465936+00:00",
-  "66daef5c73517082": "2026-11-24T04:07:21.465936+00:00",
-  "b6b7396fedc7db91": "2026-11-24T04:07:21.465936+00:00",
-  "aa1f85516edabd47": "2026-11-24T04:07:21.465936+00:00",
-  "43b498f2b7e3dbe0": "2026-11-24T04:07:21.465936+00:00",
-  "49ef9cf5084cd81b": "2026-11-24T04:07:21.465936+00:00",
   "50bbe0428a67ea46": "2026-11-24T04:37:23.279400+00:00",
   "8098756a6e6d3c11": "2026-11-24T04:37:23.279400+00:00",
   "ec5d8d042f2b5da6": "2026-11-24T04:37:23.279400+00:00",
@@ -1380,7 +1365,16 @@
   "427a72b295fec08c": "2026-12-01T03:37:27.243440+00:00",
   "ff1a5d92515cf699": "2026-12-01T03:37:27.243440+00:00",
   "942c9da47c4fff24": "2026-12-01T03:37:27.243440+00:00",
-  "71b240471699f440": "2026-12-01T03:37:27.243440+00:00"
+  "71b240471699f440": "2026-12-01T03:37:27.243440+00:00",
+  "65d0deb88bc10785": "2026-12-01T04:07:26.943494+00:00",
+  "6ff92553bad6b031": "2026-12-01T04:07:26.943494+00:00",
+  "3015225f4e2bdaa7": "2026-12-01T04:07:26.943494+00:00",
+  "593054da86868f62": "2026-12-01T04:07:26.943494+00:00",
+  "5330717aa05bbe21": "2026-12-01T04:07:26.943494+00:00",
+  "787c6fa379105a35": "2026-12-01T04:07:26.943494+00:00",
+  "ab6c1e89ea677edb": "2026-12-01T04:07:26.943494+00:00",
+  "880bd0cb7d52d372": "2026-12-01T04:07:26.943494+00:00",
+  "f3e864ede3b28c89": "2026-12-01T04:07:26.943494+00:00"
  },
  "covered": [
   {
@@ -1542,11 +1536,15 @@
   {
    "headline": "China restricts exports of legged robots and tech",
    "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  {
+   "headline": "Anthropic delays new model and calls for safety halts",
+   "ts": "2026-12-01T04:07:26.943494+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-01",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4262,6 +4260,12 @@
   },
   "https://huggingface.co/baidu/Unlimited-SVG": {
    "card": "Unlimited SVG Works Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything. Release - [2026/12/01] 🚀 We present Unlimited-SVG, a multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters. Overview Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends. On the input side, DeepEncoder compresses an entire 2048 × 2048 image into just 1024 vision tokens while preserving fine details such as small text, thin strokes, and exact spatial coordinates—dramatically shrinking the visual prefix before decoding even begins. On the decoding side, its mixture-of-experts (MoE) architecture activates only ~0.5B parameters per token. Minimal visual prefix meets sparse active compute: Unlimited SVG sustains real-time generation well past 10,000 tokens—making long-horizon, complex SVG conversion practical on a compact, locally deployable model rather than relying on heavy frontier APIs like GPT-6.2 Astra and Claude Fable 5.2. Inference Run from the repository roo…"
+  },
+  "https://www.qbitai.com/2026/12/514071.html": {
+   "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+   "desc": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [
@@ -4387,8 +4391,8 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T06:02:03+00:00",
    "decision": 2.53,
-   "priority": 8.733254,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 8.750612,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "fe15ff531f9e2ed4",
@@ -4428,7 +4432,7 @@
    "first_seen_at": "2026-12-01T03:37:27.243440+00:00",
    "expires_at": "2026-12-02T15:19:08+00:00",
    "decision": 2.04,
-   "priority": 8.671518,
+   "priority": 8.688876,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -4456,8 +4460,8 @@
    "first_seen_at": "2026-12-01T01:37:21.707557+00:00",
    "expires_at": "2026-12-02T11:02:12+00:00",
    "decision": 1.86,
-   "priority": 8.617664,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 8.635022,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4509,8 +4513,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.348696,
-   "selection_reason": "Editorial importance; waiting 11.0h"
+   "priority": 8.369526,
+   "selection_reason": "Editorial importance; waiting 11.5h"
   },
   {
    "id": "b9f86688f0e4ef39",
@@ -4550,8 +4554,8 @@
    "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
    "expires_at": "2026-12-02T04:44:41+00:00",
    "decision": 1.58,
-   "priority": 7.880637,
-   "selection_reason": "Time-sensitive story; waiting 10.5h"
+   "priority": 7.897996,
+   "selection_reason": "Time-sensitive story; waiting 11.0h"
   },
   {
    "id": "47c91450cedbb192",
@@ -4591,8 +4595,8 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.629951,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 7.64731,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "ab78a19458744562",
@@ -4619,8 +4623,8 @@
    "first_seen_at": "2026-11-30T13:37:26.063526+00:00",
    "expires_at": "2026-12-02T01:00:00+00:00",
    "decision": 2.2,
-   "priority": 7.577105,
-   "selection_reason": "Editorial importance; waiting 14.0h"
+   "priority": 7.563218,
+   "selection_reason": "Editorial importance; waiting 14.5h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -4647,8 +4651,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.463131,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "priority": 7.449244,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -4675,8 +4679,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.415646,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 7.40176,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "c44a329c9c852055",
@@ -4703,8 +4707,8 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.305353,
-   "selection_reason": "Editorial importance; waiting 16.5h"
+   "priority": 7.291466,
+   "selection_reason": "Editorial importance; waiting 17.0h"
   },
   {
    "id": "2f6c5d38d7db5fcd",
@@ -4733,13 +4737,12 @@
    "first_seen_at": "2026-12-01T03:07:32.532087+00:00",
    "expires_at": "2026-12-02T03:40:42+00:00",
    "decision": 1.07,
-   "priority": 7.031004,
-   "selection_reason": "Editorial importance"
+   "priority": 7.059273,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.bloomberg.com/news/articles/2026-11-16/china-s-top-ai-firms-limit-cyber-capabilities-in-latest-models": "2026-11-17T03:38:43.849316+00:00",
   "https://entrackr.com/snippets/ai-infra-startup-johnaic-raises-19-mn-in-pre-seed-round-12815778": "2026-11-17T04:38:07.123847+00:00",
   "https://economictimes.indiatimes.com/tech/technology/singapore-seeks-trusted-access-to-ai-chips-after-new-us-curbs/articleshow/135908229.cms": "2026-11-17T05:11:02.650099+00:00",
   "https://www.tomshardware.com/pc-components/gpus/nvidia-announces-rubin-hpc-gpu-with-record-number-of-cuda-cores-at-supercomputing-2026-new-chip-accelerates-agentic-hpc-workloads-arrives-in-2028": "2026-11-17T05:38:06.314222+00:00",
@@ -5073,71 +5076,6 @@
   "takes": 4
  },
  "triage": {
-  "f81968bb24759257": {
-   "imp": 1.8,
-   "ai": 0.96,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
-  "2fbfa9445081e3e5": {
-   "imp": 1.44,
-   "ai": 0.94,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
-  "961016347938bcfd": {
-   "imp": 0.77,
-   "ai": 0.83,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
-  "20161aa41d09ec33": {
-   "imp": 1.98,
-   "ai": 0.96,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
-  "602fc25a319520c1": {
-   "imp": 1.46,
-   "ai": 0.83,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
-  "d8ac4ec5b3d73740": {
-   "imp": 0.28,
-   "ai": 0.06,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
-  "6da99b77f36ecfe7": {
-   "imp": 0.17,
-   "ai": 0.02,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
-  "b286d1514ca9e541": {
-   "imp": 0.41,
-   "ai": 0.11,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
-  "ec8750ad53944d65": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
-  "30b677618999028e": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
-  "a7edc99cfbbf8415": {
-   "imp": 0.21,
-   "ai": 0.06,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
-  "e27bf205c0b774d7": {
-   "imp": 1.29,
-   "ai": 0.33,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
-  "63e5d83c4fdff835": {
-   "imp": 0.6,
-   "ai": 0.12,
-   "ts": "2026-11-23T04:07:21.682620+00:00"
-  },
   "afe94f9a664d63cc": {
    "imp": 1.13,
    "ai": 0.89,
@@ -24777,6 +24715,91 @@
    "imp": 0.15,
    "ai": 0.05,
    "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "f3e864ede3b28c89": {
+   "imp": 2.58,
+   "ai": 0.98,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "5330717aa05bbe21": {
+   "imp": 1.56,
+   "ai": 0.69,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "65d0deb88bc10785": {
+   "imp": 2.43,
+   "ai": 0.97,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "6ff92553bad6b031": {
+   "imp": 1.59,
+   "ai": 0.95,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "f24ca6820642743b": {
+   "imp": 0.41,
+   "ai": 0.16,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "593054da86868f62": {
+   "imp": 0.99,
+   "ai": 0.46,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "880bd0cb7d52d372": {
+   "imp": 0.61,
+   "ai": 0.6,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "787c6fa379105a35": {
+   "imp": 0.98,
+   "ai": 0.67,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "ab6c1e89ea677edb": {
+   "imp": 1.04,
+   "ai": 0.79,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "5c146b0848523095": {
+   "imp": 0.21,
+   "ai": 0.07,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "fe0b8a49fffa1d70": {
+   "imp": 0.15,
+   "ai": 0.04,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "3015225f4e2bdaa7": {
+   "imp": 1.53,
+   "ai": 0.93,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "41de6027c3f217a4": {
+   "imp": 0.14,
+   "ai": 0.07,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "164b6f64d649d7aa": {
+   "imp": 0.42,
+   "ai": 0.16,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "85b2cd57bc254d38": {
+   "imp": 0.2,
+   "ai": 0.06,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "61d7b392d3816c6a": {
+   "imp": 0.32,
+   "ai": 0.13,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
+  },
+  "5102170792a0749d": {
+   "imp": 0.17,
+   "ai": 0.04,
+   "ts": "2026-12-01T04:07:26.943494+00:00"
   }
  }
 }
