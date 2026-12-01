@@ -1,13 +1,5 @@
 {
  "seen": {
-  "c911eff6ba898863": "2026-11-24T17:07:25.195630+00:00",
-  "9783aa522b987c66": "2026-11-24T17:07:25.195630+00:00",
-  "03938f50d2248332": "2026-11-24T17:07:25.195630+00:00",
-  "a26ee51c2687b475": "2026-11-24T17:07:25.195630+00:00",
-  "1bfe593b04cfff3b": "2026-11-24T17:07:25.195630+00:00",
-  "85ad47dc9b77c65c": "2026-11-24T17:07:25.195630+00:00",
-  "209542604ae48446": "2026-11-24T17:07:25.195630+00:00",
-  "7767689f82c2f397": "2026-11-24T17:07:25.195630+00:00",
   "38f3d822d5643be7": "2026-11-25T01:07:23.087505+00:00",
   "0fb21a0877fb50d1": "2026-11-25T01:07:23.087505+00:00",
   "c9245829b0444b42": "2026-11-25T01:07:23.087505+00:00",
@@ -1428,7 +1420,16 @@
   "e0f63adccfbe87b1": "2026-12-01T16:37:23.183471+00:00",
   "e75e8e28ed55da74": "2026-12-01T16:37:23.183471+00:00",
   "d8a2f90db640cc8e": "2026-12-01T16:37:23.183471+00:00",
-  "50d3c9a6c8580de7": "2026-12-01T16:37:23.183471+00:00"
+  "50d3c9a6c8580de7": "2026-12-01T16:37:23.183471+00:00",
+  "574d73863e278ecf": "2026-12-01T17:07:25.683899+00:00",
+  "6c1f442dff00b5bf": "2026-12-01T17:07:25.683899+00:00",
+  "8035566cfd047676": "2026-12-01T17:07:25.683899+00:00",
+  "2793ed5ed6fba823": "2026-12-01T17:07:25.683899+00:00",
+  "3dfd0700651498df": "2026-12-01T17:07:25.683899+00:00",
+  "97a5f89d8b476aac": "2026-12-01T17:07:25.683899+00:00",
+  "00f587ce7542641c": "2026-12-01T17:07:25.683899+00:00",
+  "f5b4375853fea0e5": "2026-12-01T17:07:25.683899+00:00",
+  "32f300015a9033fe": "2026-12-01T17:07:25.683899+00:00"
  },
  "covered": [
   {
@@ -1662,11 +1663,15 @@
   {
    "headline": "Anthropic releases four theoretical papers on lattice cryptography",
    "ts": "2026-12-01T16:37:23.183471+00:00"
+  },
+  {
+   "headline": "Google DeepMind releases CellGemma for cancer research",
+   "ts": "2026-12-01T17:07:25.683899+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-01",
-  "count": 31
+  "count": 32
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4444,6 +4449,24 @@
    "desc": "“造车不是主要瓶颈了”",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "desc": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+   "published": "2026-12-01T17:00:00+00:00"
+  },
+  "https://openai.com/index/openai-aws-reinvent-2026": {
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "desc": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-11-30T00:00:00+00:00"
+  },
+  "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/": {
+   "title": "Google Antigravity: Agentic Scientific Literature Workflows",
+   "desc": "Learn how Google Antigravity’s new literature skills, Dataset Curator and Citation Checker, help scientists curate datasets and verify citations",
+   "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w1200-h630-n-nu-rw",
+   "published": "2026-12-01T17:00:00+00:00"
   }
  },
  "pending": [
@@ -4485,8 +4508,8 @@
    "first_seen_at": "2026-12-01T16:07:25.498779+00:00",
    "expires_at": "2026-12-03T08:00:00+00:00",
    "decision": 1.49,
-   "priority": 8.348228,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.369091,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "1d23530a250811cd",
@@ -4526,8 +4549,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.41,
-   "priority": 8.182279,
-   "selection_reason": "Time-sensitive story; waiting 11.0h"
+   "priority": 8.199664,
+   "selection_reason": "Time-sensitive story; waiting 11.5h"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4579,8 +4602,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.140352,
-   "selection_reason": "Editorial importance; waiting 24.0h"
+   "priority": 8.129921,
+   "selection_reason": "Editorial importance; waiting 24.5h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -4607,37 +4630,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 8.002689,
-   "selection_reason": "Time-sensitive story; waiting 10.0h"
-  },
-  {
-   "id": "5f3a962fbf36ac58",
-   "item": {
-    "id": "5f3a962fbf36ac58",
-    "title": "火山引擎：推出新一代豆包语音合成模型Seed TTS 3.0",
-    "url": "https://36kr.com/newsflashes/4093199169733129?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "36氪获悉，火山引擎发文称，今天，我们推出新一代豆包语音合成模型Seed TTS 3.0。围绕语音生成最核心的表现力、还原度与覆盖度，Seed TTS 3.0在情感控制、声音复刻、多语种与方言支持三大能力上全面升级，原生支持80+情感控制标签，提供1000+官方音色，覆盖100+语种与17种中文方言。目前，Seed TTS 3.0已在即梦、剪映、LibTV、TapNow等应用上线，API已通过火山引擎对外开放。无论是有声书、播客、影视配音等内容创作场景，还是voiceAgent、智能客服、数字人等实时交互场景，都能获得更专业的人声体验。",
-    "published": "2026-12-01T05:03:32+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Volcano Engine launches Seed TTS 3.0",
-   "post": "Volcano Engine launched its Seed TTS 3.0 speech synthesis model, supporting over 80 emotion control tags, 1,000 official voices, and over 100 languages and Chinese dialects.",
-   "editor_note": "Check API availability and pricing details through Volcano Engine.",
-   "support": 0.9,
-   "published_at": "2026-12-01T05:03:32+00:00",
-   "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
-   "expires_at": "2026-12-02T17:03:32+00:00",
-   "decision": 1.77,
-   "priority": 7.987441,
-   "selection_reason": "Time-sensitive story; waiting 11.5h"
+   "priority": 8.020075,
+   "selection_reason": "Time-sensitive story; waiting 10.5h"
   },
   {
    "id": "a03d2a6e10f72f7e",
@@ -4677,8 +4671,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T21:58:01+00:00",
    "decision": 2.18,
-   "priority": 7.94797,
-   "selection_reason": "Time-sensitive story; waiting 6.5h"
+   "priority": 7.965355,
+   "selection_reason": "Time-sensitive story; waiting 7.0h"
   },
   {
    "id": "4d9af9f90c561b86",
@@ -4705,8 +4699,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:13:58+00:00",
    "decision": 2.18,
-   "priority": 7.889428,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.906813,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -4734,8 +4728,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 7.848052,
-   "selection_reason": "Time-sensitive story; waiting 10.0h"
+   "priority": 7.865437,
+   "selection_reason": "Time-sensitive story; waiting 10.5h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -4763,8 +4757,8 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.842345,
-   "selection_reason": "Time-sensitive story; waiting 8.0h"
+   "priority": 7.85973,
+   "selection_reason": "Time-sensitive story; waiting 8.5h"
   },
   {
    "id": "53c8da89089711c8",
@@ -4791,8 +4785,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T22:06:42+00:00",
    "decision": 1.78,
-   "priority": 7.818657,
-   "selection_reason": "Time-sensitive story; waiting 6.5h"
+   "priority": 7.836042,
+   "selection_reason": "Time-sensitive story; waiting 7.0h"
   },
   {
    "id": "0f997f0a6dec3c9b",
@@ -4819,8 +4813,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:30:08+00:00",
    "decision": 1.76,
-   "priority": 7.756913,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.774298,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "2f341862102f711c",
@@ -4848,8 +4842,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:08:00+00:00",
    "decision": 1.6,
-   "priority": 7.70723,
-   "selection_reason": "Time-sensitive story; waiting 7.0h"
+   "priority": 7.724615,
+   "selection_reason": "Time-sensitive story; waiting 7.5h"
   },
   {
    "id": "a8344e2e1944174d",
@@ -4876,8 +4870,8 @@
    "first_seen_at": "2026-12-01T13:07:25.317784+00:00",
    "expires_at": "2026-12-03T01:00:01+00:00",
    "decision": 1.68,
-   "priority": 7.678079,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.695464,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
   },
   {
    "id": "2f6c5d38d7db5fcd",
@@ -4906,8 +4900,8 @@
    "first_seen_at": "2026-12-01T03:07:32.532087+00:00",
    "expires_at": "2026-12-02T03:40:42+00:00",
    "decision": 1.07,
-   "priority": 7.672472,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 7.669491,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "0227abcaf5965cf3",
@@ -4934,8 +4928,37 @@
    "first_seen_at": "2026-12-01T16:37:23.183471+00:00",
    "expires_at": "2026-12-03T04:31:31+00:00",
    "decision": 1.67,
-   "priority": 7.553949,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.571334,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
+  },
+  {
+   "id": "5f3a962fbf36ac58",
+   "item": {
+    "id": "5f3a962fbf36ac58",
+    "title": "火山引擎：推出新一代豆包语音合成模型Seed TTS 3.0",
+    "url": "https://36kr.com/newsflashes/4093199169733129?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，火山引擎发文称，今天，我们推出新一代豆包语音合成模型Seed TTS 3.0。围绕语音生成最核心的表现力、还原度与覆盖度，Seed TTS 3.0在情感控制、声音复刻、多语种与方言支持三大能力上全面升级，原生支持80+情感控制标签，提供1000+官方音色，覆盖100+语种与17种中文方言。目前，Seed TTS 3.0已在即梦、剪映、LibTV、TapNow等应用上线，API已通过火山引擎对外开放。无论是有声书、播客、影视配音等内容创作场景，还是voiceAgent、智能客服、数字人等实时交互场景，都能获得更专业的人声体验。",
+    "published": "2026-12-01T05:03:32+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Volcano Engine launches Seed TTS 3.0",
+   "post": "Volcano Engine launched its Seed TTS 3.0 speech synthesis model, supporting over 80 emotion control tags, 1,000 official voices, and over 100 languages and Chinese dialects.",
+   "editor_note": "Check API availability and pricing details through Volcano Engine.",
+   "support": 0.9,
+   "published_at": "2026-12-01T05:03:32+00:00",
+   "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
+   "expires_at": "2026-12-02T17:03:32+00:00",
+   "decision": 1.77,
+   "priority": 7.504826,
+   "selection_reason": "Editorial importance; waiting 12.0h"
   },
   {
    "id": "d55ba2729a3ea3c9",
@@ -4963,8 +4986,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T14:43:00+00:00",
    "decision": 1.78,
-   "priority": 7.425713,
-   "selection_reason": "Editorial importance; waiting 11.5h"
+   "priority": 7.443098,
+   "selection_reason": "Editorial importance; waiting 12.0h"
   },
   {
    "id": "47c91450cedbb192",
@@ -5004,8 +5027,8 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.36256,
-   "selection_reason": "Editorial importance; waiting 15.5h"
+   "priority": 7.348652,
+   "selection_reason": "Editorial importance; waiting 16.0h"
   },
   {
    "id": "b9f86688f0e4ef39",
@@ -5045,8 +5068,8 @@
    "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
    "expires_at": "2026-12-02T04:44:41+00:00",
    "decision": 1.58,
-   "priority": 7.113378,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 7.09947,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -5073,8 +5096,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.102051,
-   "selection_reason": "Editorial importance; waiting 25.5h"
+   "priority": 7.088143,
+   "selection_reason": "Editorial importance; waiting 26.0h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -5101,8 +5124,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.054566,
-   "selection_reason": "Editorial importance; waiting 27.5h"
+   "priority": 7.040658,
+   "selection_reason": "Editorial importance; waiting 28.0h"
   },
   {
    "id": "c44a329c9c852055",
@@ -5129,8 +5152,8 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 6.944273,
-   "selection_reason": "Editorial importance; waiting 29.5h"
+   "priority": 6.930365,
+   "selection_reason": "Editorial importance; waiting 30.0h"
   }
  ],
  "details_queue": [],
@@ -5466,84 +5489,15 @@
   "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": "2026-12-01T15:09:29.648132+00:00",
   "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": "2026-12-01T15:37:57.445467+00:00",
   "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive": "2026-12-01T16:08:04.260753+00:00",
-  "https://www.theinformation.com/briefings/anthropic-releases-papers-lattice-cryptography": "2026-12-01T16:37:51.673541+00:00"
+  "https://www.theinformation.com/briefings/anthropic-releases-papers-lattice-cryptography": "2026-12-01T16:37:51.673541+00:00",
+  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": "2026-12-01T17:07:58.648456+00:00"
  },
  "details_daily": {
   "date": "2026-12-01",
-  "count": 5,
+  "count": 6,
   "takes": 25
  },
  "triage": {
-  "8bc322453602c05d": {
-   "imp": 2.58,
-   "ai": 0.91,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "6df25ba5c56f4494": {
-   "imp": 2.68,
-   "ai": 0.93,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "4fee0c0f21483873": {
-   "imp": 2.67,
-   "ai": null,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "5dc55a044437ee86": {
-   "imp": 2.6,
-   "ai": null,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "501b182045a21148": {
-   "imp": 1.03,
-   "ai": null,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "93c63630e637e851": {
-   "imp": 2.51,
-   "ai": 0.86,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "4528cdb3d2c670d5": {
-   "imp": 1.51,
-   "ai": 0.88,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "61dcf1169479ac82": {
-   "imp": 1.65,
-   "ai": null,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "39c2da17cef629dc": {
-   "imp": 1.97,
-   "ai": null,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "92c3ddba142b0279": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "5b5977c97303f977": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "9a2cc9c388c350b3": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "b7c3b0ae641fde37": {
-   "imp": 0.14,
-   "ai": 0.06,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
-  "56a8d986a3218534": {
-   "imp": 0.98,
-   "ai": 0.94,
-   "ts": "2026-11-23T17:07:32.561267+00:00"
-  },
   "929c81bf2aeaf458": {
    "imp": 2.68,
    "ai": 0.95,
@@ -25428,6 +25382,71 @@
    "imp": 0.25,
    "ai": 0.02,
    "ts": "2026-12-01T16:37:23.183471+00:00"
+  },
+  "2793ed5ed6fba823": {
+   "imp": 1.38,
+   "ai": 0.71,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
+  },
+  "00f587ce7542641c": {
+   "imp": 0.41,
+   "ai": 0.53,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
+  },
+  "f5b4375853fea0e5": {
+   "imp": 0.35,
+   "ai": null,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
+  },
+  "97a5f89d8b476aac": {
+   "imp": 0.95,
+   "ai": 0.65,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
+  },
+  "3dfd0700651498df": {
+   "imp": 1.23,
+   "ai": 0.9,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
+  },
+  "8035566cfd047676": {
+   "imp": 1.68,
+   "ai": 0.9,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
+  },
+  "574d73863e278ecf": {
+   "imp": 1.7,
+   "ai": null,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
+  },
+  "32f300015a9033fe": {
+   "imp": 1.73,
+   "ai": null,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
+  },
+  "6c1f442dff00b5bf": {
+   "imp": 1.5,
+   "ai": null,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
+  },
+  "2866d11c84eaf4e6": {
+   "imp": 0.04,
+   "ai": 0.02,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
+  },
+  "bf9b3aa4ae07c7d7": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
+  },
+  "9184e4b493cff32f": {
+   "imp": 0.11,
+   "ai": 0.05,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
+  },
+  "305232bbc532487e": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-01T17:07:25.683899+00:00"
   }
  }
 }
