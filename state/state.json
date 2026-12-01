@@ -1,17 +1,5 @@
 {
  "seen": {
-  "208ab39a624837b7": "2026-11-24T03:07:22.002410+00:00",
-  "bfcbbc5c448428da": "2026-11-24T03:07:22.002410+00:00",
-  "e3f8aad982530400": "2026-11-24T03:07:22.002410+00:00",
-  "0f3e2d2e1f72dab7": "2026-11-24T03:07:22.002410+00:00",
-  "76d00ea609bc6843": "2026-11-24T03:07:22.002410+00:00",
-  "5adcf2f196a946dd": "2026-11-24T03:07:22.002410+00:00",
-  "f1f7ae156bfaa6d6": "2026-11-24T03:07:22.002410+00:00",
-  "44d468f9086a6653": "2026-11-24T03:07:22.002410+00:00",
-  "0fc6a924346430f7": "2026-11-24T03:07:22.002410+00:00",
-  "2e1c11a088022f50": "2026-11-24T03:07:22.002410+00:00",
-  "d4800e980d0e28a8": "2026-11-24T03:07:22.002410+00:00",
-  "5439b9c20bdd9b26": "2026-11-24T03:07:22.002410+00:00",
   "becdfde17ebfa0a6": "2026-11-24T03:37:22.769501+00:00",
   "aa121e61a41ae070": "2026-11-24T03:37:22.769501+00:00",
   "fdbead87f74d8706": "2026-11-24T03:37:22.769501+00:00",
@@ -1385,7 +1373,20 @@
   "179ce343cab0b543": "2026-12-01T02:37:22.734942+00:00",
   "95cf7ae838eaa1e9": "2026-12-01T02:37:22.734942+00:00",
   "ded63754395022f9": "2026-12-01T02:37:22.734942+00:00",
-  "771079704fae568d": "2026-12-01T02:37:22.734942+00:00"
+  "771079704fae568d": "2026-12-01T02:37:22.734942+00:00",
+  "54001897bb3ac364": "2026-12-01T03:07:32.532087+00:00",
+  "481270e4fed2350f": "2026-12-01T03:07:32.532087+00:00",
+  "6a5482aa860dc8c6": "2026-12-01T03:07:32.532087+00:00",
+  "2d1dd2fa616e7426": "2026-12-01T03:07:32.532087+00:00",
+  "da2fed584bf671a2": "2026-12-01T03:07:32.532087+00:00",
+  "ac1eaa580101db31": "2026-12-01T03:07:32.532087+00:00",
+  "a2afd8c31ca42a74": "2026-12-01T03:07:32.532087+00:00",
+  "98ec647d51adf397": "2026-12-01T03:07:32.532087+00:00",
+  "40ea227eb1245103": "2026-12-01T03:07:32.532087+00:00",
+  "82af0e85453f546c": "2026-12-01T03:07:32.532087+00:00",
+  "47e49e930627279e": "2026-12-01T03:07:32.532087+00:00",
+  "78f81793f9620f59": "2026-12-01T03:07:32.532087+00:00",
+  "97d03a9c39a5eb3e": "2026-12-01T03:07:32.532087+00:00"
  },
  "covered": [
   {
@@ -1539,11 +1540,15 @@
   {
    "headline": "StepFun launches Step 5 flagship base model",
    "ts": "2026-12-01T02:37:22.734942+00:00"
+  },
+  {
+   "headline": "SIDBI anchors Capria Ventures 800 crore rupee AI fund",
+   "ts": "2026-12-01T03:07:32.532087+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-01",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4256,37 +4261,12 @@
    "desc": "全球AI前沿研究，又盯上了游戏",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://huggingface.co/baidu/Unlimited-SVG": {
+   "card": "Unlimited SVG Works Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything. Release - [2026/12/01] 🚀 We present Unlimited-SVG, a multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters. Overview Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends. On the input side, DeepEncoder compresses an entire 2048 × 2048 image into just 1024 vision tokens while preserving fine details such as small text, thin strokes, and exact spatial coordinates—dramatically shrinking the visual prefix before decoding even begins. On the decoding side, its mixture-of-experts (MoE) architecture activates only ~0.5B parameters per token. Minimal visual prefix meets sparse active compute: Unlimited SVG sustains real-time generation well past 10,000 tokens—making long-horizon, complex SVG conversion practical on a compact, locally deployable model rather than relying on heavy frontier APIs like GPT-6.2 Astra and Claude Fable 5.2. Inference Run from the repository roo…"
   }
  },
  "pending": [
-  {
-   "id": "97d03a9c39a5eb3e",
-   "item": {
-    "id": "97d03a9c39a5eb3e",
-    "title": "SIDBI Anchors Capria Ventures’ ₹800 Cr Fund",
-    "url": "https://inc42.com/buzz/sidbi-anchors-capria-ventures-%e2%82%b9800-cr-fund/",
-    "source": "Inc42",
-    "image": "",
-    "snippet": "AI-focused VC firm Capria Ventures has secured an anchor commitment from the Startup India Fund of Funds 2.0, managed by SIDBI, for its ₹800 Cr India Fund III. As per SIDBI data, the FoF has sanctioned an investment of ₹120 Cr for the fund. The commitment builds on investments from existing limited partners (LPs), including Raj and Indra Nooyi, Bill Gates and Godrej Industries. Capria launched Ind…",
-    "published": "2026-12-01T00:30:58+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "SIDBI anchors Capria Ventures 800 crore rupee AI fund",
-   "post": "Capria Ventures secured a 120 crore rupee commitment from SIDBI's Startup India Fund of Funds 2.0 for its 800 crore rupee AI-focused India Fund III. The venture capital fund previously raised capital from Bill Gates and Raj Nooyi.",
-   "editor_note": "Verify the total target size of Capria's India Fund III and whether SIDBI's commitment is fully approved.",
-   "support": 0.88,
-   "published_at": "2026-12-01T00:30:58+00:00",
-   "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
-   "expires_at": "2026-12-02T12:30:58+00:00",
-   "decision": 2.18,
-   "priority": 8.761876,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
-  },
   {
    "id": "9782dcf276a4b6ea",
    "item": {
@@ -4409,8 +4389,8 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T06:02:03+00:00",
    "decision": 2.53,
-   "priority": 8.698488,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 8.715944,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "1e2f9c17c05de4e6",
@@ -4437,8 +4417,8 @@
    "first_seen_at": "2026-12-01T01:37:21.707557+00:00",
    "expires_at": "2026-12-02T11:02:12+00:00",
    "decision": 1.86,
-   "priority": 8.582898,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 8.600354,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4490,36 +4470,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.306977,
-   "selection_reason": "Editorial importance; waiting 10.0h"
-  },
-  {
-   "id": "a52dc3b96669f01e",
-   "item": {
-    "id": "a52dc3b96669f01e",
-    "title": "These ex-Stripe engineers just raised $10 million to tame unpredictable AI agents",
-    "url": "https://www.businessinsider.com/ex-stripe-engineers-vuon-raised-10-million-ai-agents-predictable-2026-11",
-    "source": "Business Insider",
-    "image": "https://i.insider.com/6b0d05f00b69407d788a7a00?format=jpeg",
-    "snippet": "Will Bunting and Forest Fang realized while working at Stripe that AI agents are too unpredictable. Last year, they founded Vuon to nudge enterprise AI agents toward less random outcomes. They just raised $10 million in their seed round. Companies are struggling with wild card AI agents that don't always behave as they should. Two ex-Stripe engineers just raised $10 million to try to tame them. Wi…",
-    "published": "2026-11-30T15:01:01+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "AI agent startup Vuon raises 10 million dollars",
-   "post": "Vuon raised $10 million in a seed round to develop enterprise software designed to reduce unpredictable behavior in AI agents. The startup was founded by former Stripe engineers.",
-   "editor_note": "Confirm the identities of the seed round investors participating alongside the $10 million financing.",
-   "support": 0.94,
-   "published_at": "2026-11-30T15:01:01+00:00",
-   "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
-   "expires_at": "2026-12-02T03:01:01+00:00",
-   "decision": 1.69,
-   "priority": 7.959502,
-   "selection_reason": "Time-sensitive story; waiting 11.5h"
+   "priority": 8.327924,
+   "selection_reason": "Editorial importance; waiting 10.5h"
   },
   {
    "id": "b9f86688f0e4ef39",
@@ -4559,36 +4511,8 @@
    "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
    "expires_at": "2026-12-02T04:44:41+00:00",
    "decision": 1.58,
-   "priority": 7.845872,
-   "selection_reason": "Time-sensitive story; waiting 9.5h"
-  },
-  {
-   "id": "ab78a19458744562",
-   "item": {
-    "id": "ab78a19458744562",
-    "title": "Chip Startup Nuvacore Valued at $2.2 Billion in Fundraising Push",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/chip-startup-nuvacore-valued-at-2-2-billion-in-fundraising-push",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "AI chip startup Nuvacore said it raised more than $200 million from investors including Coatue Management and Arm Holdings Plc in a round that values the company at $2.2 billion and will help it complete product design and testing.",
-    "published": "2026-11-30T13:00:00+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "AI chip startup Nuvacore raises over 200 million dollars at 2.2 billion valuation",
-   "post": "AI chip startup Nuvacore raised more than $200 million in a funding round valuing the company at $2.2 billion. Investors include Coatue Management and Arm Holdings, with funds targeted for product design and testing.",
-   "editor_note": "Check if Nuvacore specified the exact chip architecture or hardware timeline in its announcement.",
-   "support": 0.95,
-   "published_at": "2026-11-30T13:00:00+00:00",
-   "first_seen_at": "2026-11-30T13:37:26.063526+00:00",
-   "expires_at": "2026-12-02T01:00:00+00:00",
-   "decision": 2.2,
-   "priority": 7.604917,
-   "selection_reason": "Editorial importance; waiting 13.0h"
+   "priority": 7.863327,
+   "selection_reason": "Time-sensitive story; waiting 10.0h"
   },
   {
    "id": "47c91450cedbb192",
@@ -4628,8 +4552,64 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.595186,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.612641,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
+  },
+  {
+   "id": "ab78a19458744562",
+   "item": {
+    "id": "ab78a19458744562",
+    "title": "Chip Startup Nuvacore Valued at $2.2 Billion in Fundraising Push",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/chip-startup-nuvacore-valued-at-2-2-billion-in-fundraising-push",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "AI chip startup Nuvacore said it raised more than $200 million from investors including Coatue Management and Arm Holdings Plc in a round that values the company at $2.2 billion and will help it complete product design and testing.",
+    "published": "2026-11-30T13:00:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "AI chip startup Nuvacore raises over 200 million dollars at 2.2 billion valuation",
+   "post": "AI chip startup Nuvacore raised more than $200 million in a funding round valuing the company at $2.2 billion. Investors include Coatue Management and Arm Holdings, with funds targeted for product design and testing.",
+   "editor_note": "Check if Nuvacore specified the exact chip architecture or hardware timeline in its announcement.",
+   "support": 0.95,
+   "published_at": "2026-11-30T13:00:00+00:00",
+   "first_seen_at": "2026-11-30T13:37:26.063526+00:00",
+   "expires_at": "2026-12-02T01:00:00+00:00",
+   "decision": 2.2,
+   "priority": 7.590953,
+   "selection_reason": "Editorial importance; waiting 13.5h"
+  },
+  {
+   "id": "a52dc3b96669f01e",
+   "item": {
+    "id": "a52dc3b96669f01e",
+    "title": "These ex-Stripe engineers just raised $10 million to tame unpredictable AI agents",
+    "url": "https://www.businessinsider.com/ex-stripe-engineers-vuon-raised-10-million-ai-agents-predictable-2026-11",
+    "source": "Business Insider",
+    "image": "https://i.insider.com/6b0d05f00b69407d788a7a00?format=jpeg",
+    "snippet": "Will Bunting and Forest Fang realized while working at Stripe that AI agents are too unpredictable. Last year, they founded Vuon to nudge enterprise AI agents toward less random outcomes. They just raised $10 million in their seed round. Companies are struggling with wild card AI agents that don't always behave as they should. Two ex-Stripe engineers just raised $10 million to try to tame them. Wi…",
+    "published": "2026-11-30T15:01:01+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "AI agent startup Vuon raises 10 million dollars",
+   "post": "Vuon raised $10 million in a seed round to develop enterprise software designed to reduce unpredictable behavior in AI agents. The startup was founded by former Stripe engineers.",
+   "editor_note": "Confirm the identities of the seed round investors participating alongside the $10 million financing.",
+   "support": 0.94,
+   "published_at": "2026-11-30T15:01:01+00:00",
+   "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
+   "expires_at": "2026-12-02T03:01:01+00:00",
+   "decision": 1.69,
+   "priority": 7.476957,
+   "selection_reason": "Editorial importance; waiting 12.0h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -4656,8 +4636,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.443459,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 7.429494,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "c44a329c9c852055",
@@ -4684,13 +4664,42 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.333166,
-   "selection_reason": "Editorial importance; waiting 15.5h"
+   "priority": 7.319201,
+   "selection_reason": "Editorial importance; waiting 16.0h"
+  },
+  {
+   "id": "2f6c5d38d7db5fcd",
+   "item": {
+    "id": "2f6c5d38d7db5fcd",
+    "title": "baidu releases Unlimited-SVG on Hugging Face",
+    "url": "https://huggingface.co/baidu/Unlimited-SVG",
+    "source": "Hugging Face Models",
+    "kind": "model",
+    "snippet": "Open model baidu/Unlimited-SVG by baidu. Task: image-text-to-text. Likes: 33. Model card: Unlimited SVG Works Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything. Release - [2026/12/01] 🚀 We present Unlimited-SVG, a multimodal model that redraws any image as a structured, editable SVG using just 0.5B activated parameters. Overview Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends. On the input side, DeepEncoder compresses an entire 2048 × 2048 image into just 1024 vision tokens while preserving fine details such as small text, thin strokes, and exact spatial coordinates—dramatically shrinking the visual prefix before decoding even begins. On the decoding side, its mixture-of-experts (MoE) architecture activates only ~0.5B parameters per token. Minimal visual prefix meets sparse active compute: Unlimited SVG sustains real-time generation well past 10,000 tokens—making long-horizon, complex SVG conversion practical on a compact, locally deployable model rather than relying on heavy frontier APIs like GPT-6.2 Astra and Claude Fable 5.2. Inference Run from the repository roo…",
+    "published": "2026-11-25T03:40:42+00:00",
+    "trend": 32,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/baidu/Unlimited-SVG.png",
+    "images": true,
+    "category": "model",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Baidu releases Unlimited-SVG multimodal model",
+   "post": "Baidu released Unlimited-SVG, an open multimodal model that converts images into structured, editable SVGs using 0.5 billion activated parameters.",
+   "editor_note": "Check model license details and Hugging Face repository files before publishing.",
+   "support": 0.97,
+   "published_at": "2026-11-25T03:40:42+00:00",
+   "first_seen_at": "2026-12-01T03:07:32.532087+00:00",
+   "expires_at": "2026-12-02T03:40:42+00:00",
+   "decision": 1.07,
+   "priority": 7.002813,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://the-decoder.com/anthropic-says-the-key-to-agent-memory-is-knowing-what-to-forget-not-how-much-to-store": "2026-11-17T02:38:31.625700+00:00",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/openais-altman-acknowledges-public-anger-over-data-centers/articleshow/135907767.cms": "2026-11-17T03:09:44.394597+00:00",
   "https://www.bloomberg.com/news/articles/2026-11-16/china-s-top-ai-firms-limit-cyber-capabilities-in-latest-models": "2026-11-17T03:38:43.849316+00:00",
   "https://entrackr.com/snippets/ai-infra-startup-johnaic-raises-19-mn-in-pre-seed-round-12815778": "2026-11-17T04:38:07.123847+00:00",
@@ -5016,54 +5025,15 @@
   "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": "2026-12-01T01:09:17.946502+00:00",
   "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2": "2026-12-01T01:38:07.653545+00:00",
   "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": "2026-12-01T02:07:54.050242+00:00",
-  "https://36kr.com/newsflashes/4093055653970696?f=rss": "2026-12-01T02:37:49.626100+00:00"
+  "https://36kr.com/newsflashes/4093055653970696?f=rss": "2026-12-01T02:37:49.626100+00:00",
+  "https://inc42.com/buzz/sidbi-anchors-capria-ventures-%e2%82%b9800-cr-fund": "2026-12-01T03:08:02.878658+00:00"
  },
  "details_daily": {
   "date": "2026-12-01",
   "count": 2,
-  "takes": 2
+  "takes": 3
  },
  "triage": {
-  "2c79bc4b645eca41": {
-   "imp": 1.08,
-   "ai": 0.95,
-   "ts": "2026-11-23T03:07:22.699054+00:00"
-  },
-  "ccedb648cc014621": {
-   "imp": 1.36,
-   "ai": 0.97,
-   "ts": "2026-11-23T03:07:22.699054+00:00"
-  },
-  "60e7b3b1ed64217e": {
-   "imp": 1.1,
-   "ai": 0.53,
-   "ts": "2026-11-23T03:07:22.699054+00:00"
-  },
-  "9eaa8ea17423b162": {
-   "imp": 1.2,
-   "ai": 0.9,
-   "ts": "2026-11-23T03:07:22.699054+00:00"
-  },
-  "d5d2c2c6c1088509": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-23T03:07:22.699054+00:00"
-  },
-  "e498c277fb44691a": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-23T03:07:22.699054+00:00"
-  },
-  "5c5cc1700409e967": {
-   "imp": 0.17,
-   "ai": 0.07,
-   "ts": "2026-11-23T03:07:22.699054+00:00"
-  },
-  "1b8a5c35c456750a": {
-   "imp": 0.25,
-   "ai": 0.07,
-   "ts": "2026-11-23T03:07:22.699054+00:00"
-  },
   "97a0302c6f0c6a3d": {
    "imp": 0.62,
    "ai": 0.71,
@@ -24638,6 +24608,121 @@
    "imp": 0.06,
    "ai": 0.02,
    "ts": "2026-12-01T02:37:22.734942+00:00"
+  },
+  "47e49e930627279e": {
+   "imp": 0.26,
+   "ai": null,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "da2fed584bf671a2": {
+   "imp": 1.29,
+   "ai": 0.94,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "40ea227eb1245103": {
+   "imp": 0.9,
+   "ai": 0.35,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "98ec647d51adf397": {
+   "imp": 1.17,
+   "ai": 0.92,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "78f81793f9620f59": {
+   "imp": 0.57,
+   "ai": 0.91,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "82af0e85453f546c": {
+   "imp": 0.7,
+   "ai": 0.86,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "fb3bc9113f8dcee1": {
+   "imp": 0.93,
+   "ai": 0.93,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "46c2325ec950566a": {
+   "imp": 0.89,
+   "ai": 0.5,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "6a5482aa860dc8c6": {
+   "imp": 1.43,
+   "ai": 0.96,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "7ac24badb3643153": {
+   "imp": 0.75,
+   "ai": 0.2,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "d93734b7441f67d4": {
+   "imp": 0.85,
+   "ai": 0.91,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "2d1dd2fa616e7426": {
+   "imp": 1.39,
+   "ai": 0.52,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "481270e4fed2350f": {
+   "imp": 2.52,
+   "ai": 0.98,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "a2afd8c31ca42a74": {
+   "imp": 1.82,
+   "ai": 0.59,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "54001897bb3ac364": {
+   "imp": 2.47,
+   "ai": 0.97,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "ac1eaa580101db31": {
+   "imp": 2.09,
+   "ai": 0.9,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "2f6c5d38d7db5fcd": {
+   "imp": 1.07,
+   "ai": null,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "debf92a7f156dce0": {
+   "imp": 0.93,
+   "ai": 0.39,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "b4fdb6d7222e3d07": {
+   "imp": 1.06,
+   "ai": 0.37,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "ca5c2d32e7acdc32": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "f702211a304a8ec1": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "aadf95e302e3dea7": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "d54ca10673267340": {
+   "imp": 0.14,
+   "ai": 0.05,
+   "ts": "2026-12-01T03:07:32.532087+00:00"
   }
  }
 }
