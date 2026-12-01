@@ -1,9 +1,5 @@
 {
  "seen": {
-  "ad9313f26332310c": "2026-11-24T14:07:24.274751+00:00",
-  "0de59fac9bdb910e": "2026-11-24T14:07:24.274751+00:00",
-  "bb92e2858aafe09a": "2026-11-24T14:07:24.274751+00:00",
-  "23846c2eba4dc45e": "2026-11-24T14:07:24.274751+00:00",
   "4f2a19111d34eb8b": "2026-11-24T14:37:24.392163+00:00",
   "0dbe2676599485d9": "2026-11-24T14:37:24.392163+00:00",
   "2b8b0d157081ae6b": "2026-11-24T14:37:24.392163+00:00",
@@ -1424,7 +1420,14 @@
   "87b2088ff437e6c3": "2026-12-01T13:37:24.946044+00:00",
   "76b86b948bbaf85a": "2026-12-01T13:37:24.946044+00:00",
   "cc4884f8360d2ab4": "2026-12-01T13:37:24.946044+00:00",
-  "1301d4274014d865": "2026-12-01T13:37:24.946044+00:00"
+  "1301d4274014d865": "2026-12-01T13:37:24.946044+00:00",
+  "52169013ee4e2632": "2026-12-01T14:07:38.959165+00:00",
+  "45b6657047ef52b7": "2026-12-01T14:07:38.959165+00:00",
+  "96f09f1d502bc815": "2026-12-01T14:07:38.959165+00:00",
+  "9906fee8a841fa62": "2026-12-01T14:07:38.959165+00:00",
+  "042396d3a254b18e": "2026-12-01T14:07:38.959165+00:00",
+  "c1a0a5ed6e6d5c34": "2026-12-01T14:07:38.959165+00:00",
+  "e5296f461432b018": "2026-12-01T14:07:38.959165+00:00"
  },
  "covered": [
   {
@@ -1634,11 +1637,15 @@
   {
    "headline": "PetroChina and Unitree form embodied AI company",
    "ts": "2026-12-01T13:37:24.946044+00:00"
+  },
+  {
+   "headline": "Google expands AI investments in Andhra Pradesh",
+   "ts": "2026-12-01T14:07:38.959165+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-01",
-  "count": 25
+  "count": 26
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4400,6 +4407,34 @@
  },
  "pending": [
   {
+   "id": "d8d6ab65b1ece86b",
+   "item": {
+    "id": "d8d6ab65b1ece86b",
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "source": "TechCrunch",
+    "image": "",
+    "snippet": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+    "published": "2026-12-01T14:00:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "AWS makes Anthropic Claude available on-premises",
+   "post": "AWS is making Anthropic Claude available on-premises for the first time as part of its fully managed AI Factories infrastructure, placing the AI directly into customer data centers.",
+   "editor_note": "Verify AWS AI Factories managed infrastructure requirements and regional data center availability for on-premises Claude deployments.",
+   "support": 0.95,
+   "published_at": "2026-12-01T14:00:00+00:00",
+   "first_seen_at": "2026-12-01T14:07:38.959165+00:00",
+   "expires_at": "2026-12-03T02:00:00+00:00",
+   "decision": 2.09,
+   "priority": 8.693125,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
    "id": "5a2687c070384982",
    "item": {
     "id": "5a2687c070384982",
@@ -4450,8 +4485,8 @@
    "first_seen_at": "2026-12-01T11:07:25.958796+00:00",
    "expires_at": "2026-12-02T22:00:02+00:00",
    "decision": 1.64,
-   "priority": 8.602259,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 8.619755,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4503,8 +4538,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.202842,
-   "selection_reason": "Editorial importance; waiting 21.0h"
+   "priority": 8.192344,
+   "selection_reason": "Editorial importance; waiting 21.5h"
   },
   {
    "id": "1d23530a250811cd",
@@ -4544,8 +4579,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.41,
-   "priority": 8.07813,
-   "selection_reason": "Time-sensitive story; waiting 8.0h"
+   "priority": 8.095626,
+   "selection_reason": "Time-sensitive story; waiting 8.5h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -4572,8 +4607,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 7.89854,
-   "selection_reason": "Time-sensitive story; waiting 7.0h"
+   "priority": 7.916036,
+   "selection_reason": "Time-sensitive story; waiting 7.5h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -4601,8 +4636,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 7.883291,
-   "selection_reason": "Time-sensitive story; waiting 8.5h"
+   "priority": 7.900788,
+   "selection_reason": "Time-sensitive story; waiting 9.0h"
   },
   {
    "id": "a03d2a6e10f72f7e",
@@ -4642,8 +4677,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T21:58:01+00:00",
    "decision": 2.18,
-   "priority": 7.84382,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.861317,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
   },
   {
    "id": "d55ba2729a3ea3c9",
@@ -4671,8 +4706,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T14:43:00+00:00",
    "decision": 1.78,
-   "priority": 7.821563,
-   "selection_reason": "Time-sensitive story; waiting 8.5h"
+   "priority": 7.839059,
+   "selection_reason": "Time-sensitive story; waiting 9.0h"
   },
   {
    "id": "4d9af9f90c561b86",
@@ -4699,8 +4734,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:13:58+00:00",
    "decision": 2.18,
-   "priority": 7.785278,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 7.802775,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -4728,8 +4763,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 7.743902,
-   "selection_reason": "Time-sensitive story; waiting 7.0h"
+   "priority": 7.761399,
+   "selection_reason": "Time-sensitive story; waiting 7.5h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -4757,8 +4792,8 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.738195,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.755692,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "53c8da89089711c8",
@@ -4785,8 +4820,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T22:06:42+00:00",
    "decision": 1.78,
-   "priority": 7.714507,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.732003,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
   },
   {
    "id": "0f997f0a6dec3c9b",
@@ -4813,37 +4848,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:30:08+00:00",
    "decision": 1.76,
-   "priority": 7.652763,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
-  },
-  {
-   "id": "2f341862102f711c",
-   "item": {
-    "id": "2f341862102f711c",
-    "title": "TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管",
-    "url": "https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html",
-    "source": "LeiPhone",
-    "image": "",
-    "snippet": "11 月 30 日，字节跳动旗下 AI 开发工具 TRAE 内置个人开发助理 “TRAE 宝”升级为 2.0 版本。新版本将任务执行从本地电脑扩展到云端，用户可以在手机上交办任务、查看产物并继续沟通，交给云端电脑执行的任务，在本地电脑关机后仍可继续运行。 目前，TRAE宝 2.0 版本正在灰度中，11 月 30 日 0 点至 12 月 2 日 0 点，会员可限时免费体验开发小助理 TRAE 宝。 TRAE 宝是 TRAE 内置的个人开发助理，用户以自然语言交办任务，它负责拆解工作项、安排执行，并汇报进展和产物。1.0 阶段，TRAE 宝的执行环境仅支持本地电脑，任务运行期间电脑需要保持唤醒，而 2.0 版本把执行拆成两部分：移动端负责交办、跟进与沟通，云端电脑负责长时间任务的实际执行。 移动端是 2.0 版本的重点升级功能之一。用户以同一账号登录 TRAE 移动端，就能在手机上找到全局或项目专属的 TRAE 宝，查看任务进度和产物，延续此前的对话继续补充需求。TRAE 宝还会结合任务与项目上下文梳理剩余工作，例如回答“这个项目还有哪些没做完”。 另一项关键升级在于云端电脑。TRAE 宝 2.0 为助理配置了一台独立的云端电脑，交给它执行的任务不再要求本地设备保持开机。下班前交办的工作可以留在云端推进，多个工作项均可并行执行。同时，如果任务需要操作本地电脑，TRAE 宝 2.0 也能直接连接账号下的本地设备，执行相应任务。 对于需要长期跟进的项目，用户还可以设定自动化任务，让助理按固定节奏检查完成情况并主动汇报。基于已有的自动化任务，用户可以在设置中开启“通过 TRAE 宝通知”…",
-    "published": "2026-12-01T07:08:00+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "ByteDance upgrades TRAE assistant to version 2.0",
-   "post": "ByteDance has updated its TRAE development tool to version 2.0, adding mobile access and a cloud computer environment that allows tasks to run while the local device is powered off.",
-   "editor_note": "Check the exact dates and terms of the limited-time free preview for members.",
-   "support": 0.95,
-   "published_at": "2026-12-01T07:08:00+00:00",
-   "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
-   "expires_at": "2026-12-02T19:08:00+00:00",
-   "decision": 1.6,
-   "priority": 7.60308,
-   "selection_reason": "Time-sensitive story; waiting 4.0h"
+   "priority": 7.670259,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "2f6c5d38d7db5fcd",
@@ -4872,8 +4878,37 @@
    "first_seen_at": "2026-12-01T03:07:32.532087+00:00",
    "expires_at": "2026-12-02T03:40:42+00:00",
    "decision": 1.07,
-   "priority": 7.596444,
-   "selection_reason": "Editorial importance; waiting 10.5h"
+   "priority": 7.624938,
+   "selection_reason": "Editorial importance; waiting 11.0h"
+  },
+  {
+   "id": "2f341862102f711c",
+   "item": {
+    "id": "2f341862102f711c",
+    "title": "TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管",
+    "url": "https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "11 月 30 日，字节跳动旗下 AI 开发工具 TRAE 内置个人开发助理 “TRAE 宝”升级为 2.0 版本。新版本将任务执行从本地电脑扩展到云端，用户可以在手机上交办任务、查看产物并继续沟通，交给云端电脑执行的任务，在本地电脑关机后仍可继续运行。 目前，TRAE宝 2.0 版本正在灰度中，11 月 30 日 0 点至 12 月 2 日 0 点，会员可限时免费体验开发小助理 TRAE 宝。 TRAE 宝是 TRAE 内置的个人开发助理，用户以自然语言交办任务，它负责拆解工作项、安排执行，并汇报进展和产物。1.0 阶段，TRAE 宝的执行环境仅支持本地电脑，任务运行期间电脑需要保持唤醒，而 2.0 版本把执行拆成两部分：移动端负责交办、跟进与沟通，云端电脑负责长时间任务的实际执行。 移动端是 2.0 版本的重点升级功能之一。用户以同一账号登录 TRAE 移动端，就能在手机上找到全局或项目专属的 TRAE 宝，查看任务进度和产物，延续此前的对话继续补充需求。TRAE 宝还会结合任务与项目上下文梳理剩余工作，例如回答“这个项目还有哪些没做完”。 另一项关键升级在于云端电脑。TRAE 宝 2.0 为助理配置了一台独立的云端电脑，交给它执行的任务不再要求本地设备保持开机。下班前交办的工作可以留在云端推进，多个工作项均可并行执行。同时，如果任务需要操作本地电脑，TRAE 宝 2.0 也能直接连接账号下的本地设备，执行相应任务。 对于需要长期跟进的项目，用户还可以设定自动化任务，让助理按固定节奏检查完成情况并主动汇报。基于已有的自动化任务，用户可以在设置中开启“通过 TRAE 宝通知”…",
+    "published": "2026-12-01T07:08:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "ByteDance upgrades TRAE assistant to version 2.0",
+   "post": "ByteDance has updated its TRAE development tool to version 2.0, adding mobile access and a cloud computer environment that allows tasks to run while the local device is powered off.",
+   "editor_note": "Check the exact dates and terms of the limited-time free preview for members.",
+   "support": 0.95,
+   "published_at": "2026-12-01T07:08:00+00:00",
+   "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
+   "expires_at": "2026-12-02T19:08:00+00:00",
+   "decision": 1.6,
+   "priority": 7.620577,
+   "selection_reason": "Time-sensitive story; waiting 4.5h"
   },
   {
    "id": "a8344e2e1944174d",
@@ -4900,8 +4935,8 @@
    "first_seen_at": "2026-12-01T13:07:25.317784+00:00",
    "expires_at": "2026-12-03T01:00:01+00:00",
    "decision": 1.68,
-   "priority": 7.573929,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.591425,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "47c91450cedbb192",
@@ -4941,8 +4976,8 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.44588,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "priority": 7.431883,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "b9f86688f0e4ef39",
@@ -4982,8 +5017,8 @@
    "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
    "expires_at": "2026-12-02T04:44:41+00:00",
    "decision": 1.58,
-   "priority": 7.196698,
-   "selection_reason": "Editorial importance; waiting 20.5h"
+   "priority": 7.182701,
+   "selection_reason": "Editorial importance; waiting 21.0h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -5010,8 +5045,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.185371,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 7.171374,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -5038,8 +5073,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.137886,
-   "selection_reason": "Editorial importance; waiting 24.5h"
+   "priority": 7.123889,
+   "selection_reason": "Editorial importance; waiting 25.0h"
   },
   {
    "id": "c44a329c9c852055",
@@ -5066,8 +5101,8 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.027593,
-   "selection_reason": "Editorial importance; waiting 26.5h"
+   "priority": 7.013596,
+   "selection_reason": "Editorial importance; waiting 27.0h"
   }
  ],
  "details_queue": [],
@@ -5399,104 +5434,15 @@
   "https://analyticsindiamag.com/ai-news/cerebras-nvidia-partner-to-accelerate-agentic-ai-inference": "2026-12-01T12:08:50.459179+00:00",
   "https://www.leiphone.com/category/industrynews/Xz3Mj9s06wsmwweM.html": "2026-12-01T12:39:21.036154+00:00",
   "https://36kr.com/newsflashes/4093652279902724?f=rss": "2026-12-01T13:08:56.573917+00:00",
-  "https://36kr.com/newsflashes/4093271803920903?f=rss": "2026-12-01T13:38:00.539880+00:00"
+  "https://36kr.com/newsflashes/4093271803920903?f=rss": "2026-12-01T13:38:00.539880+00:00",
+  "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh": "2026-12-01T14:08:15.541433+00:00"
  },
  "details_daily": {
   "date": "2026-12-01",
   "count": 3,
-  "takes": 21
+  "takes": 22
  },
  "triage": {
-  "341c9475d1b971f0": {
-   "imp": 2.03,
-   "ai": null,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "473aed85ad8459b1": {
-   "imp": 2.07,
-   "ai": null,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "bab5470813fe16df": {
-   "imp": 1.07,
-   "ai": null,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "0820f724e51efb9c": {
-   "imp": 2.68,
-   "ai": 0.96,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "24ca81dfe135e7a8": {
-   "imp": 2.71,
-   "ai": 0.94,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "d8f4bebe9011ea80": {
-   "imp": 1.17,
-   "ai": 0.67,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "9de1d898bddebeeb": {
-   "imp": 2.71,
-   "ai": 0.94,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "0736de29a4bba010": {
-   "imp": 2.7,
-   "ai": 0.93,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "645bbc1336b961a0": {
-   "imp": 2.68,
-   "ai": 0.94,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "27d0bdbfdb8dd92b": {
-   "imp": 1.5,
-   "ai": 0.89,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "6fd4c32fe34a4cba": {
-   "imp": 0.51,
-   "ai": null,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "10208a6a3744e666": {
-   "imp": 1.94,
-   "ai": 0.89,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "f4815653ec4c1049": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "0ed357acfd4136e0": {
-   "imp": 0.21,
-   "ai": 0.06,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "be185d82b8e7cb43": {
-   "imp": 0.17,
-   "ai": 0.06,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "5a939ccdb541269a": {
-   "imp": 0.17,
-   "ai": 0.04,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "324f106019264686": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
-  "e527d4c7ccdc3a03": {
-   "imp": 0.57,
-   "ai": 0.1,
-   "ts": "2026-11-23T14:07:25.184261+00:00"
-  },
   "63b227ba4eacc03e": {
    "imp": 2.4,
    "ai": 0.92,
@@ -25426,6 +25372,81 @@
    "imp": 0.12,
    "ai": 0.02,
    "ts": "2026-12-01T13:37:24.946044+00:00"
+  },
+  "042396d3a254b18e": {
+   "imp": 1.22,
+   "ai": null,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "d8d6ab65b1ece86b": {
+   "imp": 2.09,
+   "ai": null,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "9906fee8a841fa62": {
+   "imp": 0.76,
+   "ai": null,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "96f09f1d502bc815": {
+   "imp": 1.44,
+   "ai": 0.7,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "c1a0a5ed6e6d5c34": {
+   "imp": 0.89,
+   "ai": 0.81,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "45b6657047ef52b7": {
+   "imp": 1.6,
+   "ai": 0.92,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "52169013ee4e2632": {
+   "imp": 2.53,
+   "ai": 0.96,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "e5296f461432b018": {
+   "imp": 2.53,
+   "ai": 0.9,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "a478b9401871d217": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "3c8d4ce9c3f4f9ba": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "9dbb974e89ec5ffa": {
+   "imp": 0.44,
+   "ai": 0.05,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "97707b9beca3363a": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "e2970d76c051a600": {
+   "imp": 1.4,
+   "ai": 0.36,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "446327ff132639ee": {
+   "imp": 1.09,
+   "ai": 0.69,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
+  },
+  "23e33eaa1a3ea6df": {
+   "imp": 0.16,
+   "ai": 0.07,
+   "ts": "2026-12-01T14:07:38.959165+00:00"
   }
  }
 }
