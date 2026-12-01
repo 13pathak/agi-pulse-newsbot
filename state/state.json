@@ -1,19 +1,5 @@
 {
  "seen": {
-  "becdfde17ebfa0a6": "2026-11-24T03:37:22.769501+00:00",
-  "aa121e61a41ae070": "2026-11-24T03:37:22.769501+00:00",
-  "fdbead87f74d8706": "2026-11-24T03:37:22.769501+00:00",
-  "b64437648c895187": "2026-11-24T03:37:22.769501+00:00",
-  "0735fac57b40c531": "2026-11-24T03:37:22.769501+00:00",
-  "ec2b03b0f704eb26": "2026-11-24T03:37:22.769501+00:00",
-  "9bf0c87bc712b4f8": "2026-11-24T03:37:22.769501+00:00",
-  "5e406e175e152390": "2026-11-24T03:37:22.769501+00:00",
-  "91a29e852480bb87": "2026-11-24T03:37:22.769501+00:00",
-  "e25855dd63237483": "2026-11-24T03:37:22.769501+00:00",
-  "1e37608a8d2b2701": "2026-11-24T03:37:22.769501+00:00",
-  "ea5697e56f9c7205": "2026-11-24T03:37:22.769501+00:00",
-  "cae683bdf1f06f42": "2026-11-24T03:37:22.769501+00:00",
-  "d729845624abecd3": "2026-11-24T03:37:22.769501+00:00",
   "35e167b242a4a78f": "2026-11-24T04:07:21.465936+00:00",
   "7b7e929e1a4b7284": "2026-11-24T04:07:21.465936+00:00",
   "f74474fe6e22f844": "2026-11-24T04:07:21.465936+00:00",
@@ -1386,7 +1372,15 @@
   "82af0e85453f546c": "2026-12-01T03:07:32.532087+00:00",
   "47e49e930627279e": "2026-12-01T03:07:32.532087+00:00",
   "78f81793f9620f59": "2026-12-01T03:07:32.532087+00:00",
-  "97d03a9c39a5eb3e": "2026-12-01T03:07:32.532087+00:00"
+  "97d03a9c39a5eb3e": "2026-12-01T03:07:32.532087+00:00",
+  "f2f5f1cce44f4a3b": "2026-12-01T03:37:27.243440+00:00",
+  "b2a4759758734188": "2026-12-01T03:37:27.243440+00:00",
+  "cd928b32a9031928": "2026-12-01T03:37:27.243440+00:00",
+  "8ccfbbeca9ca042d": "2026-12-01T03:37:27.243440+00:00",
+  "427a72b295fec08c": "2026-12-01T03:37:27.243440+00:00",
+  "ff1a5d92515cf699": "2026-12-01T03:37:27.243440+00:00",
+  "942c9da47c4fff24": "2026-12-01T03:37:27.243440+00:00",
+  "71b240471699f440": "2026-12-01T03:37:27.243440+00:00"
  },
  "covered": [
   {
@@ -1544,11 +1538,15 @@
   {
    "headline": "SIDBI anchors Capria Ventures 800 crore rupee AI fund",
    "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  {
+   "headline": "China restricts exports of legged robots and tech",
+   "ts": "2026-12-01T03:37:27.243440+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-01",
-  "count": 5
+  "count": 6
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4389,8 +4387,49 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T06:02:03+00:00",
    "decision": 2.53,
-   "priority": 8.715944,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 8.733254,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
+  },
+  {
+   "id": "fe15ff531f9e2ed4",
+   "item": {
+    "id": "fe15ff531f9e2ed4",
+    "title": "Canada Took Government Web Service Offline After AI Cyber Breach",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "Canada took down a government web service and warned others could follow as it tackled a cybersecurity breach that the country says was conducted with the help of AI-enabled tools.",
+    "published": "2026-12-01T03:23:26+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [
+    {
+     "id": "1cc2c03e628335f8",
+     "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+     "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=d4b1b5a97a326105426b4807476d032f",
+     "snippet": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the ac…",
+     "published": "2026-12-01T03:19:08+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Canada takes web service offline after AI cyber breach",
+   "post": "Canada took a government web service offline and warned that public websites may experience disruptions following a cybersecurity breach conducted with AI tools.",
+   "editor_note": "Verify which specific government services remain offline and details on the AI tools used.",
+   "support": 0.96,
+   "published_at": "2026-12-01T03:19:08+00:00",
+   "first_seen_at": "2026-12-01T03:37:27.243440+00:00",
+   "expires_at": "2026-12-02T15:19:08+00:00",
+   "decision": 2.04,
+   "priority": 8.671518,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "1e2f9c17c05de4e6",
@@ -4417,8 +4456,8 @@
    "first_seen_at": "2026-12-01T01:37:21.707557+00:00",
    "expires_at": "2026-12-02T11:02:12+00:00",
    "decision": 1.86,
-   "priority": 8.600354,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 8.617664,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4470,8 +4509,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.327924,
-   "selection_reason": "Editorial importance; waiting 10.5h"
+   "priority": 8.348696,
+   "selection_reason": "Editorial importance; waiting 11.0h"
   },
   {
    "id": "b9f86688f0e4ef39",
@@ -4511,8 +4550,8 @@
    "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
    "expires_at": "2026-12-02T04:44:41+00:00",
    "decision": 1.58,
-   "priority": 7.863327,
-   "selection_reason": "Time-sensitive story; waiting 10.0h"
+   "priority": 7.880637,
+   "selection_reason": "Time-sensitive story; waiting 10.5h"
   },
   {
    "id": "47c91450cedbb192",
@@ -4552,8 +4591,8 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.612641,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 7.629951,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "ab78a19458744562",
@@ -4580,8 +4619,8 @@
    "first_seen_at": "2026-11-30T13:37:26.063526+00:00",
    "expires_at": "2026-12-02T01:00:00+00:00",
    "decision": 2.2,
-   "priority": 7.590953,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 7.577105,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -4608,8 +4647,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.476957,
-   "selection_reason": "Editorial importance; waiting 12.0h"
+   "priority": 7.463131,
+   "selection_reason": "Editorial importance; waiting 12.5h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -4636,8 +4675,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.429494,
-   "selection_reason": "Editorial importance; waiting 14.0h"
+   "priority": 7.415646,
+   "selection_reason": "Editorial importance; waiting 14.5h"
   },
   {
    "id": "c44a329c9c852055",
@@ -4664,8 +4703,8 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.319201,
-   "selection_reason": "Editorial importance; waiting 16.0h"
+   "priority": 7.305353,
+   "selection_reason": "Editorial importance; waiting 16.5h"
   },
   {
    "id": "2f6c5d38d7db5fcd",
@@ -4694,13 +4733,12 @@
    "first_seen_at": "2026-12-01T03:07:32.532087+00:00",
    "expires_at": "2026-12-02T03:40:42+00:00",
    "decision": 1.07,
-   "priority": 7.002813,
+   "priority": 7.031004,
    "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/openais-altman-acknowledges-public-anger-over-data-centers/articleshow/135907767.cms": "2026-11-17T03:09:44.394597+00:00",
   "https://www.bloomberg.com/news/articles/2026-11-16/china-s-top-ai-firms-limit-cyber-capabilities-in-latest-models": "2026-11-17T03:38:43.849316+00:00",
   "https://entrackr.com/snippets/ai-infra-startup-johnaic-raises-19-mn-in-pre-seed-round-12815778": "2026-11-17T04:38:07.123847+00:00",
   "https://economictimes.indiatimes.com/tech/technology/singapore-seeks-trusted-access-to-ai-chips-after-new-us-curbs/articleshow/135908229.cms": "2026-11-17T05:11:02.650099+00:00",
@@ -5026,69 +5064,15 @@
   "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2": "2026-12-01T01:38:07.653545+00:00",
   "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": "2026-12-01T02:07:54.050242+00:00",
   "https://36kr.com/newsflashes/4093055653970696?f=rss": "2026-12-01T02:37:49.626100+00:00",
-  "https://inc42.com/buzz/sidbi-anchors-capria-ventures-%e2%82%b9800-cr-fund": "2026-12-01T03:08:02.878658+00:00"
+  "https://inc42.com/buzz/sidbi-anchors-capria-ventures-%e2%82%b9800-cr-fund": "2026-12-01T03:08:02.878658+00:00",
+  "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html": "2026-12-01T03:37:52.864873+00:00"
  },
  "details_daily": {
   "date": "2026-12-01",
   "count": 2,
-  "takes": 3
+  "takes": 4
  },
  "triage": {
-  "97a0302c6f0c6a3d": {
-   "imp": 0.62,
-   "ai": 0.71,
-   "ts": "2026-11-23T03:37:20.492102+00:00"
-  },
-  "84f74a32b88fe5cc": {
-   "imp": 0.43,
-   "ai": 0.16,
-   "ts": "2026-11-23T03:37:20.492102+00:00"
-  },
-  "cc90b0c0d24ae272": {
-   "imp": 1.86,
-   "ai": 0.99,
-   "ts": "2026-11-23T03:37:20.492102+00:00"
-  },
-  "4f20b54f903f7346": {
-   "imp": 0.65,
-   "ai": 0.2,
-   "ts": "2026-11-23T03:37:20.492102+00:00"
-  },
-  "76b35ca529c861a0": {
-   "imp": 2.21,
-   "ai": 0.97,
-   "ts": "2026-11-23T03:37:20.492102+00:00"
-  },
-  "1733a743da32fa4d": {
-   "imp": 0.91,
-   "ai": 0.27,
-   "ts": "2026-11-23T03:37:20.492102+00:00"
-  },
-  "d37f1314d6f8b319": {
-   "imp": 1.03,
-   "ai": 0.21,
-   "ts": "2026-11-23T03:37:20.492102+00:00"
-  },
-  "aaa90f70a4e9ff68": {
-   "imp": 2.25,
-   "ai": 0.97,
-   "ts": "2026-11-23T03:37:20.492102+00:00"
-  },
-  "79b4ab48d38a2d67": {
-   "imp": 1.33,
-   "ai": 0.89,
-   "ts": "2026-11-23T03:37:20.492102+00:00"
-  },
-  "7dbb207400259740": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-11-23T03:37:20.492102+00:00"
-  },
-  "7a34f9e914d5a58e": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-11-23T03:37:20.492102+00:00"
-  },
   "f81968bb24759257": {
    "imp": 1.8,
    "ai": 0.96,
@@ -24723,6 +24707,76 @@
    "imp": 0.14,
    "ai": 0.05,
    "ts": "2026-12-01T03:07:32.532087+00:00"
+  },
+  "1cc2c03e628335f8": {
+   "imp": 2.02,
+   "ai": null,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "fe15ff531f9e2ed4": {
+   "imp": 2.04,
+   "ai": 0.83,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "8ccfbbeca9ca042d": {
+   "imp": 1.07,
+   "ai": 0.84,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "919cdc12a9a4cc31": {
+   "imp": 0.75,
+   "ai": 0.74,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "942c9da47c4fff24": {
+   "imp": 2.0,
+   "ai": 0.85,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "71b240471699f440": {
+   "imp": 1.1,
+   "ai": 0.27,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "427a72b295fec08c": {
+   "imp": 0.46,
+   "ai": 0.75,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "b2a4759758734188": {
+   "imp": 1.59,
+   "ai": 0.42,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "cd928b32a9031928": {
+   "imp": 1.27,
+   "ai": 0.95,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "f2f5f1cce44f4a3b": {
+   "imp": 1.04,
+   "ai": null,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "ff1a5d92515cf699": {
+   "imp": 2.36,
+   "ai": 0.95,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "0fbadd818bc82c70": {
+   "imp": 0.22,
+   "ai": 0.06,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "e4d37755ba853010": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
+  },
+  "ad036bfc7afd1004": {
+   "imp": 0.15,
+   "ai": 0.05,
+   "ts": "2026-12-01T03:37:27.243440+00:00"
   }
  }
 }
