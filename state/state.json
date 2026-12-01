@@ -1,10 +1,5 @@
 {
  "seen": {
-  "1a5058e6eb20b5d2": "2026-11-24T12:07:23.228301+00:00",
-  "fdfa74440bce4d54": "2026-11-24T12:07:23.228301+00:00",
-  "dfe33c919c6da751": "2026-11-24T12:07:23.228301+00:00",
-  "7c35efc9557daf60": "2026-11-24T12:07:23.228301+00:00",
-  "2666fdd2854239ae": "2026-11-24T12:07:23.228301+00:00",
   "e114ebff3cd2c160": "2026-11-24T12:37:22.657831+00:00",
   "e085892a413455ed": "2026-11-24T12:37:22.657831+00:00",
   "8a3e7646b3144c62": "2026-11-24T12:37:22.657831+00:00",
@@ -1413,7 +1408,17 @@
   "f2bbc292a616b121": "2026-12-01T11:37:23.596793+00:00",
   "d6dfc820ab5fb7b1": "2026-12-01T11:37:23.596793+00:00",
   "f8b4dbcbb4224e4c": "2026-12-01T11:37:23.596793+00:00",
-  "a9abf63152884d2c": "2026-12-01T11:37:23.596793+00:00"
+  "a9abf63152884d2c": "2026-12-01T11:37:23.596793+00:00",
+  "fcd10d3164944a81": "2026-12-01T12:07:24.094121+00:00",
+  "213e27104dd70883": "2026-12-01T12:07:24.094121+00:00",
+  "d09505167cc9fd5e": "2026-12-01T12:07:24.094121+00:00",
+  "17b0270f7c539d6c": "2026-12-01T12:07:24.094121+00:00",
+  "d51579346861dbc8": "2026-12-01T12:07:24.094121+00:00",
+  "710d1790f50141a4": "2026-12-01T12:07:24.094121+00:00",
+  "beb315e859209b5e": "2026-12-01T12:07:24.094121+00:00",
+  "dec64f73cd07a120": "2026-12-01T12:07:24.094121+00:00",
+  "d0e22ad12fed21ef": "2026-12-01T12:07:24.094121+00:00",
+  "8ef1d64a49371a8f": "2026-12-01T12:07:24.094121+00:00"
  },
  "covered": [
   {
@@ -1619,11 +1624,15 @@
   {
    "headline": "ByteDance releases Seed TTS 3.0 voice model",
    "ts": "2026-12-01T11:37:23.596793+00:00"
+  },
+  {
+   "headline": "Nvidia and Cerebras partner on hybrid agentic AI inference",
+   "ts": "2026-12-01T12:07:24.094121+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-01",
-  "count": 21
+  "count": 22
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4385,34 +4394,6 @@
  },
  "pending": [
   {
-   "id": "8ef1d64a49371a8f",
-   "item": {
-    "id": "8ef1d64a49371a8f",
-    "title": "Cerebras, NVIDIA Partner to Accelerate Agentic AI Inference",
-    "url": "https://analyticsindiamag.com/ai-news/cerebras-nvidia-partner-to-accelerate-agentic-ai-inference",
-    "source": "Analytics India Magazine",
-    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1771503729309-uy5iwb.webp",
-    "snippet": "Cerebras Systems and NVIDIA have announced a partnership to combine their computing systems and inference software to accelerate AI agents. Under the collaboration, the companies will combine NVIDIA’s GB300 NVL72 systems for prompt processing with Cerebras CS-3 systems for token generation. NVIDIA's Dynamo inference framework will coordinate workloads across both systems. The approach, known as di…",
-    "published": "2026-12-01T11:18:29+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Nvidia and Cerebras partner on hybrid agentic AI inference",
-   "post": "Nvidia and Cerebras Systems have partnered to combine Nvidia GB300 NVL72 systems for prompt processing with Cerebras CS-3 systems for token generation, managed by Nvidia's Dynamo inference framework.",
-   "editor_note": "Verify whether hardware benchmark numbers for the combined GB300 and CS-3 setup have been published.",
-   "support": 0.86,
-   "published_at": "2026-12-01T11:18:29+00:00",
-   "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
-   "expires_at": "2026-12-02T23:18:29+00:00",
-   "decision": 1.87,
-   "priority": 8.614579,
-   "selection_reason": "Time-sensitive story"
-  },
-  {
    "id": "3d31526fde899698",
    "item": {
     "id": "3d31526fde899698",
@@ -4438,8 +4419,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:17:00+00:00",
    "decision": 1.67,
-   "priority": 8.561123,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 8.578489,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "1301d4274014d865",
@@ -4467,8 +4448,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:11:24+00:00",
    "decision": 1.16,
-   "priority": 8.548257,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 8.565623,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "5a2687c070384982",
@@ -4521,8 +4502,8 @@
    "first_seen_at": "2026-12-01T11:07:25.958796+00:00",
    "expires_at": "2026-12-02T22:00:02+00:00",
    "decision": 1.64,
-   "priority": 8.532802,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.550168,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4574,8 +4555,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 8.244516,
-   "selection_reason": "Editorial importance; waiting 19.0h"
+   "priority": 8.234097,
+   "selection_reason": "Editorial importance; waiting 19.5h"
   },
   {
    "id": "1d23530a250811cd",
@@ -4615,8 +4596,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.41,
-   "priority": 8.008672,
-   "selection_reason": "Time-sensitive story; waiting 6.0h"
+   "priority": 8.026038,
+   "selection_reason": "Time-sensitive story; waiting 6.5h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -4643,8 +4624,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 7.829082,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.846448,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -4672,8 +4653,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 7.813834,
-   "selection_reason": "Time-sensitive story; waiting 6.5h"
+   "priority": 7.8312,
+   "selection_reason": "Time-sensitive story; waiting 7.0h"
   },
   {
    "id": "a03d2a6e10f72f7e",
@@ -4689,7 +4670,20 @@
     "category": "news",
     "source_cap": 3
    },
-   "related": [],
+   "related": [
+    {
+     "id": "c1b2c7fea55e509a",
+     "title": "Ixana raises $16M to power the next generation of AI wearables",
+     "url": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables",
+     "source": "YourStory",
+     "image": "",
+     "snippet": "Semiconductor company Ixana has raised $16 million in its latest funding round led by 10x Founders Fund, the company said in a statement. The latest round takes its total funding to $19 million. The startup has developed Wi-R chips that create a private wireless network, allowing AI glasses and wearables to continuously offload computing tasks to a smartphone. This enables lighter, cheaper devices…",
+     "published": "2026-12-01T11:33:13+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
    "importance": 7,
    "urgency": "timely",
    "headline": "Ixana raises funds for wireless AI wearable chips",
@@ -4700,8 +4694,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T21:58:01+00:00",
    "decision": 2.18,
-   "priority": 7.774363,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.791729,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "d55ba2729a3ea3c9",
@@ -4729,8 +4723,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T14:43:00+00:00",
    "decision": 1.78,
-   "priority": 7.752106,
-   "selection_reason": "Time-sensitive story; waiting 6.5h"
+   "priority": 7.769472,
+   "selection_reason": "Time-sensitive story; waiting 7.0h"
   },
   {
    "id": "4d9af9f90c561b86",
@@ -4757,8 +4751,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:13:58+00:00",
    "decision": 2.18,
-   "priority": 7.715821,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.733187,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -4786,8 +4780,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 7.674445,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.691811,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -4815,8 +4809,8 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.668738,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.686104,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "53c8da89089711c8",
@@ -4843,8 +4837,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T22:06:42+00:00",
    "decision": 1.78,
-   "priority": 7.64505,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.662415,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "0f997f0a6dec3c9b",
@@ -4871,8 +4865,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:30:08+00:00",
    "decision": 1.76,
-   "priority": 7.583306,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.600671,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "2f341862102f711c",
@@ -4900,8 +4894,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:08:00+00:00",
    "decision": 1.6,
-   "priority": 7.533623,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 7.550989,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "2f6c5d38d7db5fcd",
@@ -4930,8 +4924,8 @@
    "first_seen_at": "2026-12-01T03:07:32.532087+00:00",
    "expires_at": "2026-12-02T03:40:42+00:00",
    "decision": 1.07,
-   "priority": 7.483328,
-   "selection_reason": "Editorial importance; waiting 8.5h"
+   "priority": 7.511609,
+   "selection_reason": "Editorial importance; waiting 9.0h"
   },
   {
    "id": "47c91450cedbb192",
@@ -4971,8 +4965,8 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.407694,
-   "selection_reason": "Editorial importance; waiting 10.5h"
+   "priority": 7.42506,
+   "selection_reason": "Editorial importance; waiting 11.0h"
   },
   {
    "id": "b9f86688f0e4ef39",
@@ -5012,8 +5006,8 @@
    "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
    "expires_at": "2026-12-02T04:44:41+00:00",
    "decision": 1.58,
-   "priority": 7.252264,
-   "selection_reason": "Editorial importance; waiting 18.5h"
+   "priority": 7.238371,
+   "selection_reason": "Editorial importance; waiting 19.0h"
   },
   {
    "id": "a52dc3b96669f01e",
@@ -5040,8 +5034,8 @@
    "first_seen_at": "2026-11-30T15:07:33.769866+00:00",
    "expires_at": "2026-12-02T03:01:01+00:00",
    "decision": 1.69,
-   "priority": 7.240937,
-   "selection_reason": "Editorial importance; waiting 20.5h"
+   "priority": 7.227044,
+   "selection_reason": "Editorial importance; waiting 21.0h"
   },
   {
    "id": "713dd92f83198f8c",
@@ -5068,8 +5062,8 @@
    "first_seen_at": "2026-11-30T13:07:22.481619+00:00",
    "expires_at": "2026-12-02T00:42:27+00:00",
    "decision": 1.74,
-   "priority": 7.193452,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 7.179559,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   },
   {
    "id": "c44a329c9c852055",
@@ -5096,14 +5090,12 @@
    "first_seen_at": "2026-11-30T11:07:26.804719+00:00",
    "expires_at": "2026-12-01T23:01:01+00:00",
    "decision": 1.55,
-   "priority": 7.083159,
-   "selection_reason": "Editorial importance; waiting 24.5h"
+   "priority": 7.069266,
+   "selection_reason": "Editorial importance; waiting 25.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.wsj.com/tech/cybersecurity/openai-partners-with-nato-on-cyber-defenses-ea4df258?mod=rss_Technology": "2026-11-17T11:40:35.943422+00:00",
-  "https://www.bloomberg.com/news/articles/2026-11-17/sequoia-greenoaks-lead-isomorphic-lab-s-5-billion-funding-round": "2026-11-17T12:08:44.842855+00:00",
   "https://www.bloomberg.com/news/articles/2026-11-17/anthropic-ipo-hedge-fund-coatue-has-10-billion-stake-in-claude-maker": "2026-11-17T12:39:01.598861+00:00",
   "https://entrackr.com/snippets/ai-video-production-startup-lemonpeel-raises-1-mn-in-pre-seed-round-led-by-shastra-vc-12816726": "2026-11-17T13:09:03.047393+00:00",
   "https://inc42.com/buzz/claude-outpaces-chatgpt-gemini-in-india-adoption": "2026-11-17T14:08:40.334029+00:00",
@@ -5429,134 +5421,15 @@
   "https://36kr.com/newsflashes/4093360037954305?f=rss": "2026-12-01T10:09:36.097812+00:00",
   "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction": "2026-12-01T10:37:58.753183+00:00",
   "https://entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725": "2026-12-01T11:08:06.023139+00:00",
-  "https://www.leiphone.com/category/industrynews/wXT4rwYJYNfy1zrZ.html": "2026-12-01T11:38:39.513118+00:00"
+  "https://www.leiphone.com/category/industrynews/wXT4rwYJYNfy1zrZ.html": "2026-12-01T11:38:39.513118+00:00",
+  "https://analyticsindiamag.com/ai-news/cerebras-nvidia-partner-to-accelerate-agentic-ai-inference": "2026-12-01T12:08:50.459179+00:00"
  },
  "details_daily": {
   "date": "2026-12-01",
   "count": 3,
-  "takes": 17
+  "takes": 18
  },
  "triage": {
-  "1793f4fe05b13a1c": {
-   "imp": 0.68,
-   "ai": null,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "381fb9a3b66e910f": {
-   "imp": 0.23,
-   "ai": null,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "44157bf94e4e2fda": {
-   "imp": 1.61,
-   "ai": 0.96,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "8930593fec6bb7a0": {
-   "imp": 2.01,
-   "ai": 0.97,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "2f05d10bbe687af7": {
-   "imp": 1.66,
-   "ai": 0.87,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "c13c9333e23d7ef3": {
-   "imp": 2.51,
-   "ai": 0.97,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "a7f166988f283f87": {
-   "imp": 1.1,
-   "ai": 0.8,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "3c0e5b1f6e7b5def": {
-   "imp": 1.45,
-   "ai": 0.86,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "213cd23b5b4e9034": {
-   "imp": 1.5,
-   "ai": 0.98,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "1293f2074d0c5618": {
-   "imp": 1.25,
-   "ai": 0.3,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "a3c9fd2891746afc": {
-   "imp": 1.11,
-   "ai": 0.92,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "7df4d143f820ffe4": {
-   "imp": 1.09,
-   "ai": null,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "f59f5078f7d12c3a": {
-   "imp": 0.32,
-   "ai": 0.09,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "63e5562e88df6c85": {
-   "imp": 0.14,
-   "ai": 0.05,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "783c1a4c1cceefb1": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "6e464243ed6ec88d": {
-   "imp": 0.33,
-   "ai": 0.08,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "ef903f0cc9ef193d": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "b45c043ebae9418d": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "0c476f1894c9ce87": {
-   "imp": 0.28,
-   "ai": 0.07,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "6ef1679304a4fd60": {
-   "imp": 0.17,
-   "ai": 0.04,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "3b04a028a6915b91": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "5aaa48fd7e833646": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "8a9e21bf335225b3": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
-  "895e98f69abd3c5c": {
-   "imp": 0.18,
-   "ai": 0.04,
-   "ts": "2026-11-23T12:07:23.827714+00:00"
-  },
   "bc6b513693d3e77e": {
    "imp": 2.3,
    "ai": null,
@@ -25441,6 +25314,111 @@
    "imp": 0.08,
    "ai": 0.03,
    "ts": "2026-12-01T11:37:23.596793+00:00"
+  },
+  "17b0270f7c539d6c": {
+   "imp": 1.39,
+   "ai": null,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "d51579346861dbc8": {
+   "imp": 1.33,
+   "ai": 0.93,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "d0e22ad12fed21ef": {
+   "imp": 1.12,
+   "ai": 0.78,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "710d1790f50141a4": {
+   "imp": 1.28,
+   "ai": 0.87,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "d09505167cc9fd5e": {
+   "imp": 1.42,
+   "ai": 0.76,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "213e27104dd70883": {
+   "imp": 1.48,
+   "ai": 0.92,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "dec64f73cd07a120": {
+   "imp": 1.25,
+   "ai": 0.91,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "c1b2c7fea55e509a": {
+   "imp": 2.15,
+   "ai": 0.96,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "fcd10d3164944a81": {
+   "imp": 1.22,
+   "ai": null,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "f67556b7c719a91e": {
+   "imp": 0.55,
+   "ai": 0.08,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "6127b3dfd9872d52": {
+   "imp": 0.17,
+   "ai": 0.04,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "36f2bd32350718de": {
+   "imp": 0.3,
+   "ai": 0.13,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "bf472f678de88195": {
+   "imp": 0.35,
+   "ai": 0.1,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "ab9acd5170997b82": {
+   "imp": 0.17,
+   "ai": 0.05,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "ca4d9648e75ebeb5": {
+   "imp": 0.16,
+   "ai": 0.04,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "aba3d2136417af04": {
+   "imp": 0.37,
+   "ai": 0.05,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "56ef06c710f1b58b": {
+   "imp": 0.82,
+   "ai": 0.46,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "089ea2dae2b0438f": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "965de16a6f7169a3": {
+   "imp": 0.61,
+   "ai": 0.05,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "81a7b9c797f8cef2": {
+   "imp": 0.16,
+   "ai": 0.02,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
+  },
+  "d758ffa4e3448274": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-01T12:07:24.094121+00:00"
   }
  }
 }
