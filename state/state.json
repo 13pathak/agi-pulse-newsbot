@@ -1,9 +1,5 @@
 {
  "seen": {
-  "16e7c6df8701bdbc": "2026-11-25T14:07:23.121669+00:00",
-  "75faac97eac3dcad": "2026-11-25T14:07:23.121669+00:00",
-  "576ece26031d029f": "2026-11-25T14:07:23.121669+00:00",
-  "e2ab686ef363227a": "2026-11-25T14:07:23.121669+00:00",
   "3d12a70e860525d0": "2026-11-25T15:07:25.006854+00:00",
   "3bda06c47ec49db8": "2026-11-25T15:07:25.006854+00:00",
   "a5aea23475e3205c": "2026-11-25T15:07:25.006854+00:00",
@@ -1477,13 +1473,16 @@
   "5186a05c1f069750": "2026-12-02T13:37:25.811146+00:00",
   "ba8e70d862fdaaa2": "2026-12-02T13:37:25.811146+00:00",
   "35ad446c853f7a59": "2026-12-02T13:37:25.811146+00:00",
-  "01182928d9f981a8": "2026-12-02T13:37:25.811146+00:00"
+  "01182928d9f981a8": "2026-12-02T13:37:25.811146+00:00",
+  "a2b2889f3a2937d7": "2026-12-02T14:07:28.792194+00:00",
+  "dad086d7c4cb284b": "2026-12-02T14:07:28.792194+00:00",
+  "be6d03d4d85065ec": "2026-12-02T14:07:28.792194+00:00",
+  "d69f87babe2c3015": "2026-12-02T14:07:28.792194+00:00",
+  "3e6b35449893afe0": "2026-12-02T14:07:28.792194+00:00",
+  "5d6b0bf153a93a93": "2026-12-02T14:07:28.792194+00:00",
+  "14fb1dd5c7687cba": "2026-12-02T14:07:28.792194+00:00"
  },
  "covered": [
-  {
-   "headline": "Mistral releases Clipstral open-weight multimodal embedding model",
-   "ts": "2026-11-30T14:07:34.912330+00:00"
-  },
   {
    "headline": "Anthropic delays next model launch for safety",
    "ts": "2026-11-30T14:37:23.100519+00:00"
@@ -1735,11 +1734,15 @@
   {
    "headline": "Ora raises $75 million in funding round",
    "ts": "2026-12-02T13:37:25.811146+00:00"
+  },
+  {
+   "headline": "Meta launches Muse Charm AI pocket device",
+   "ts": "2026-12-02T14:07:28.792194+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-02",
-  "count": 26
+  "count": 27
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4559,36 +4562,54 @@
    "desc": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.sarvam.ai/blogs/causal-mxfp8-attention": {
+   "title": "Ensuring Causality in MXFP8 Attention | Sarvam AI",
+   "desc": "A shared MXFP8 scale lets future tokens change earlier predictions, even under a causal mask. Our kernels fix it and train 4.9% faster than BF16 at 32K.",
+   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/a1e4be87132e2a21f9e532e15c35234e9eb16b81-1456x819.png",
+   "published": "2026-12-02T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws": {
+   "title": "New ways to build with Claude on AWS",
+   "desc": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.",
+   "image": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws/opengraph-image/og",
+   "published": "2026-12-02T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock": {
+   "title": "Claude Managed Agents for Amazon Bedrock",
+   "desc": "Teams can build and deploy agents with Claude under the AWS governance controls they already use with Claude Managed Agents for Amazon Bedrock.",
+   "image": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og",
+   "published": "2026-12-02T00:00:00+00:00"
   }
  },
  "pending": [
   {
-   "id": "14fb1dd5c7687cba",
+   "id": "a069c98d660d404c",
    "item": {
-    "id": "14fb1dd5c7687cba",
-    "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
-    "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
-    "source": "The Decoder",
-    "image": "",
-    "snippet": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is available in the EU. The article Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait be…",
-    "published": "2026-12-02T12:43:38+00:00",
+    "id": "a069c98d660d404c",
+    "title": "Ensuring Causality in MXFP8 Attention | Sarvam AI",
+    "url": "https://www.sarvam.ai/blogs/causal-mxfp8-attention",
+    "source": "Sarvam",
+    "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/a1e4be87132e2a21f9e532e15c35234e9eb16b81-1456x819.png",
+    "snippet": "A shared MXFP8 scale lets future tokens change earlier predictions, even under a causal mask. Our kernels fix it and train 4.9% faster than BF16 at 32K.",
+    "published": "2026-12-02T00:00:00+00:00",
     "images": true,
-    "category": "news",
-    "source_cap": 3
+    "category": "primary",
+    "source_cap": 4
    },
    "related": [],
    "importance": 8,
    "urgency": "timely",
-   "headline": "Meta launches Muse Charm AI pocket device",
-   "post": "Meta launched the Muse Charm, a $299 pocket gadget powered by its Muse AI agent featuring an OLED display and 5G, currently available in the US and the UK but not in the EU.",
-   "editor_note": "Confirm the exact regional availability and price details from the source.",
-   "support": 0.82,
-   "published_at": "2026-12-02T12:43:38+00:00",
-   "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
-   "expires_at": "2026-12-04T00:43:38+00:00",
-   "decision": 1.73,
-   "priority": 8.582958,
-   "selection_reason": "Time-sensitive story"
+   "headline": "Sarvam AI publishes MXFP8 attention causality fix",
+   "post": "Sarvam AI released a fix for MXFP8 attention kernels that prevents future tokens from altering earlier predictions under causal masks, training 4.9 percent faster than BF16 at 32K.",
+   "editor_note": "Verify the claimed 4.9 percent training speedup over BF16 and whether code is publicly available.",
+   "support": 0.9,
+   "published_at": "2026-12-02T00:00:00+00:00",
+   "first_seen_at": "2026-12-02T14:07:28.792194+00:00",
+   "expires_at": "2026-12-04T00:00:00+00:00",
+   "decision": 1.96,
+   "priority": 7.859069,
+   "selection_reason": "Editorial importance"
   },
   {
    "id": "bc8abd7e88201a59",
@@ -4615,8 +4636,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T00:59:04+00:00",
    "decision": 2.4,
-   "priority": 7.813437,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.830826,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "8b2e8b6d085fd5ee",
@@ -4644,8 +4665,8 @@
    "first_seen_at": "2026-12-02T08:37:23.935896+00:00",
    "expires_at": "2026-12-03T20:17:25+00:00",
    "decision": 1.44,
-   "priority": 7.644378,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.661768,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "1df2fa9ff0f66dc9",
@@ -4673,8 +4694,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-04T00:20:33+00:00",
    "decision": 1.56,
-   "priority": 7.546851,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.56424,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "3a1a4d0318b18032",
@@ -4702,8 +4723,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-03T22:23:00+00:00",
    "decision": 1.63,
-   "priority": 7.515763,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.533152,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "3e52b205a04afe76",
@@ -4730,8 +4751,8 @@
    "first_seen_at": "2026-12-02T12:07:23.855637+00:00",
    "expires_at": "2026-12-03T23:56:33+00:00",
    "decision": 1.37,
-   "priority": 7.503747,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.521137,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -4758,8 +4779,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 7.327368,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.348235,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "4d9af9f90c561b86",
@@ -4786,8 +4807,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:13:58+00:00",
    "decision": 2.18,
-   "priority": 7.243582,
-   "selection_reason": "Editorial importance; waiting 26.0h"
+   "priority": 7.22967,
+   "selection_reason": "Editorial importance; waiting 26.5h"
   },
   {
    "id": "0227abcaf5965cf3",
@@ -4828,8 +4849,8 @@
    "first_seen_at": "2026-12-01T16:37:23.183471+00:00",
    "expires_at": "2026-12-03T04:31:31+00:00",
    "decision": 1.67,
-   "priority": 7.220596,
-   "selection_reason": "Editorial importance; waiting 21.0h"
+   "priority": 7.206684,
+   "selection_reason": "Editorial importance; waiting 21.5h"
   },
   {
    "id": "a03d2a6e10f72f7e",
@@ -4869,8 +4890,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T21:58:01+00:00",
    "decision": 2.18,
-   "priority": 7.20842,
-   "selection_reason": "Editorial importance; waiting 27.5h"
+   "priority": 7.194508,
+   "selection_reason": "Editorial importance; waiting 28.0h"
   },
   {
    "id": "1d23530a250811cd",
@@ -4910,8 +4931,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.41,
-   "priority": 7.16146,
-   "selection_reason": "Editorial importance; waiting 32.0h"
+   "priority": 7.147548,
+   "selection_reason": "Editorial importance; waiting 32.5h"
   },
   {
    "id": "a8344e2e1944174d",
@@ -4938,36 +4959,8 @@
    "first_seen_at": "2026-12-01T13:07:25.317784+00:00",
    "expires_at": "2026-12-03T01:00:01+00:00",
    "decision": 1.68,
-   "priority": 7.126012,
-   "selection_reason": "Editorial importance; waiting 24.5h"
-  },
-  {
-   "id": "0f997f0a6dec3c9b",
-   "item": {
-    "id": "0f997f0a6dec3c9b",
-    "title": "ByteDance’s CapCut lands in ChatGPT as Chinese AI firms press advantage in video",
-    "url": "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/96b5e7ac-482e-46c1-af27-044d7c213215_0f825963.jpg?itok=n80Z7o58&v=1796122880",
-    "snippet": "ByteDance’s artificial intelligence-powered tool for video editing, CapCut, has joined Kuaishou Technology’s Kling AI as a China-developed plug-in available inside OpenAI’s ChatGPT, underscoring the growing global reach of the country’s AI video tools. The CapCut plug-in, which went live on Monday, lets users generate clips and edit footage using conversational prompts directly within ChatGPT. It …",
-    "published": "2026-12-01T11:30:08+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "ByteDance launches CapCut video editing plugin inside ChatGPT",
-   "post": "ByteDance has launched a CapCut plugin inside OpenAI's ChatGPT, enabling users to generate video clips and edit footage directly through conversational prompts.",
-   "editor_note": "Check whether accessing the CapCut plugin requires a paid ChatGPT Plus subscription or CapCut account.",
-   "support": 0.95,
-   "published_at": "2026-12-01T11:30:08+00:00",
-   "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
-   "expires_at": "2026-12-02T23:30:08+00:00",
-   "decision": 1.76,
-   "priority": 7.111066,
-   "selection_reason": "Editorial importance; waiting 26.0h"
+   "priority": 7.1121,
+   "selection_reason": "Editorial importance; waiting 25.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -4996,8 +4989,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.082682,
-   "selection_reason": "Editorial importance; waiting 8.5h"
+   "priority": 7.108767,
+   "selection_reason": "Editorial importance; waiting 9.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5026,19 +5019,19 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.082459,
-   "selection_reason": "Editorial importance; waiting 4.5h"
+   "priority": 7.108543,
+   "selection_reason": "Editorial importance; waiting 5.0h"
   },
   {
-   "id": "53c8da89089711c8",
+   "id": "0f997f0a6dec3c9b",
    "item": {
-    "id": "53c8da89089711c8",
-    "title": "Persistent Joins Microsoft to Roll Out Forward Deployed Engineering Programme",
-    "url": "https://analyticsindiamag.com/ai-news/persistent-launches-forward-deployed-engineering-programme-with-microsoft",
-    "source": "Analytics India Magazine",
-    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1791891688977-5tfo.webp",
-    "snippet": "IT services Persistent Systems has launched a Forward Deployed Engineering (FDE) programme with Microsoft to help enterprises develop and deploy agentic AI systems using Microsoft's cloud and AI platforms. The programme will embed senior Persistent engineers within client organisations to work on enterprise AI applications using Microsoft Azure, Microsoft Foundry, Microsoft Copilot Studio, and Git…",
-    "published": "2026-12-01T10:06:42+00:00",
+    "id": "0f997f0a6dec3c9b",
+    "title": "ByteDance’s CapCut lands in ChatGPT as Chinese AI firms press advantage in video",
+    "url": "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video",
+    "source": "South China Morning Post",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/96b5e7ac-482e-46c1-af27-044d7c213215_0f825963.jpg?itok=n80Z7o58&v=1796122880",
+    "snippet": "ByteDance’s artificial intelligence-powered tool for video editing, CapCut, has joined Kuaishou Technology’s Kling AI as a China-developed plug-in available inside OpenAI’s ChatGPT, underscoring the growing global reach of the country’s AI video tools. The CapCut plug-in, which went live on Monday, lets users generate clips and edit footage using conversational prompts directly within ChatGPT. It …",
+    "published": "2026-12-01T11:30:08+00:00",
     "images": true,
     "category": "news",
     "source_cap": 3
@@ -5046,16 +5039,16 @@
    "related": [],
    "importance": 7,
    "urgency": "timely",
-   "headline": "Persistent and Microsoft launch enterprise agentic AI program",
-   "post": "Persistent Systems has launched a Forward Deployed Engineering programme with Microsoft to help enterprises build and deploy agentic AI systems using Azure and Copilot Studio.",
-   "editor_note": "Verify if specific client deployment milestones or delivery timelines were mentioned beyond the partnership announcement.",
-   "support": 0.94,
-   "published_at": "2026-12-01T10:06:42+00:00",
-   "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
-   "expires_at": "2026-12-02T22:06:42+00:00",
-   "decision": 1.78,
-   "priority": 7.079106,
-   "selection_reason": "Editorial importance; waiting 27.5h"
+   "headline": "ByteDance launches CapCut video editing plugin inside ChatGPT",
+   "post": "ByteDance has launched a CapCut plugin inside OpenAI's ChatGPT, enabling users to generate video clips and edit footage directly through conversational prompts.",
+   "editor_note": "Check whether accessing the CapCut plugin requires a paid ChatGPT Plus subscription or CapCut account.",
+   "support": 0.95,
+   "published_at": "2026-12-01T11:30:08+00:00",
+   "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
+   "expires_at": "2026-12-02T23:30:08+00:00",
+   "decision": 1.76,
+   "priority": 7.097154,
+   "selection_reason": "Editorial importance; waiting 26.5h"
   },
   {
    "id": "4ffb22acd8b6836f",
@@ -5082,8 +5075,36 @@
    "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
    "expires_at": "2026-12-03T21:55:33+00:00",
    "decision": 1.38,
-   "priority": 7.076046,
-   "selection_reason": "Editorial importance; waiting 3.5h"
+   "priority": 7.093436,
+   "selection_reason": "Editorial importance; waiting 4.0h"
+  },
+  {
+   "id": "53c8da89089711c8",
+   "item": {
+    "id": "53c8da89089711c8",
+    "title": "Persistent Joins Microsoft to Roll Out Forward Deployed Engineering Programme",
+    "url": "https://analyticsindiamag.com/ai-news/persistent-launches-forward-deployed-engineering-programme-with-microsoft",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1791891688977-5tfo.webp",
+    "snippet": "IT services Persistent Systems has launched a Forward Deployed Engineering (FDE) programme with Microsoft to help enterprises develop and deploy agentic AI systems using Microsoft's cloud and AI platforms. The programme will embed senior Persistent engineers within client organisations to work on enterprise AI applications using Microsoft Azure, Microsoft Foundry, Microsoft Copilot Studio, and Git…",
+    "published": "2026-12-01T10:06:42+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Persistent and Microsoft launch enterprise agentic AI program",
+   "post": "Persistent Systems has launched a Forward Deployed Engineering programme with Microsoft to help enterprises build and deploy agentic AI systems using Azure and Copilot Studio.",
+   "editor_note": "Verify if specific client deployment milestones or delivery timelines were mentioned beyond the partnership announcement.",
+   "support": 0.94,
+   "published_at": "2026-12-01T10:06:42+00:00",
+   "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
+   "expires_at": "2026-12-02T22:06:42+00:00",
+   "decision": 1.78,
+   "priority": 7.065195,
+   "selection_reason": "Editorial importance; waiting 28.0h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -5110,8 +5131,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 7.04433,
-   "selection_reason": "Editorial importance; waiting 31.0h"
+   "priority": 7.030418,
+   "selection_reason": "Editorial importance; waiting 31.5h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -5139,8 +5160,8 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.009029,
-   "selection_reason": "Editorial importance; waiting 29.0h"
+   "priority": 6.995117,
+   "selection_reason": "Editorial importance; waiting 29.5h"
   },
   {
    "id": "2f341862102f711c",
@@ -5168,8 +5189,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:08:00+00:00",
    "decision": 1.6,
-   "priority": 6.936375,
-   "selection_reason": "Editorial importance; waiting 28.0h"
+   "priority": 6.922463,
+   "selection_reason": "Editorial importance; waiting 28.5h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -5197,8 +5218,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 6.935418,
-   "selection_reason": "Editorial importance; waiting 32.5h"
+   "priority": 6.921506,
+   "selection_reason": "Editorial importance; waiting 33.0h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -5226,8 +5247,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 6.889693,
-   "selection_reason": "Editorial importance; waiting 31.0h"
+   "priority": 6.875781,
+   "selection_reason": "Editorial importance; waiting 31.5h"
   },
   {
    "id": "d55ba2729a3ea3c9",
@@ -5255,8 +5276,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T14:43:00+00:00",
    "decision": 1.78,
-   "priority": 6.87369,
-   "selection_reason": "Editorial importance; waiting 32.5h"
+   "priority": 6.859778,
+   "selection_reason": "Editorial importance; waiting 33.0h"
   }
  ],
  "details_queue": [],
@@ -5594,44 +5615,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-02/billionaire-premji-pumps-1-5-billion-into-venture-firm-to-back-ai-hardware": "2026-12-02T12:07:59.920819+00:00",
   "https://36kr.com/newsflashes/4094916401595143?f=rss": "2026-12-02T12:38:07.850797+00:00",
   "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture": "2026-12-02T13:09:58.302325+00:00",
-  "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents": "2026-12-02T13:39:00.540764+00:00"
+  "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents": "2026-12-02T13:39:00.540764+00:00",
+  "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout": "2026-12-02T14:08:36.135111+00:00"
  },
  "details_daily": {
   "date": "2026-12-02",
   "count": 3,
-  "takes": 22
+  "takes": 23
  },
  "triage": {
-  "0de59fac9bdb910e": {
-   "imp": 1.88,
-   "ai": 0.87,
-   "ts": "2026-11-24T14:07:24.274751+00:00"
-  },
-  "bb92e2858aafe09a": {
-   "imp": 1.76,
-   "ai": 0.84,
-   "ts": "2026-11-24T14:07:24.274751+00:00"
-  },
-  "ad9313f26332310c": {
-   "imp": 2.18,
-   "ai": 0.88,
-   "ts": "2026-11-24T14:07:24.274751+00:00"
-  },
-  "2b6adff4ef555278": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-11-24T14:07:24.274751+00:00"
-  },
-  "6425b99ec7efd9e2": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-11-24T14:07:24.274751+00:00"
-  },
-  "0ff73eff7f6d5364": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-11-24T14:07:24.274751+00:00"
-  },
   "ee3ae02f2750b3a5": {
    "imp": 1.39,
    "ai": null,
@@ -25421,6 +25413,61 @@
    "imp": 0.06,
    "ai": 0.03,
    "ts": "2026-12-02T13:37:25.811146+00:00"
+  },
+  "d69f87babe2c3015": {
+   "imp": 1.58,
+   "ai": 0.93,
+   "ts": "2026-12-02T14:07:28.792194+00:00"
+  },
+  "5d6b0bf153a93a93": {
+   "imp": 0.96,
+   "ai": 0.52,
+   "ts": "2026-12-02T14:07:28.792194+00:00"
+  },
+  "3e6b35449893afe0": {
+   "imp": 1.37,
+   "ai": 0.94,
+   "ts": "2026-12-02T14:07:28.792194+00:00"
+  },
+  "be6d03d4d85065ec": {
+   "imp": 1.78,
+   "ai": 0.96,
+   "ts": "2026-12-02T14:07:28.792194+00:00"
+  },
+  "a069c98d660d404c": {
+   "imp": 1.96,
+   "ai": null,
+   "ts": "2026-12-02T14:07:28.792194+00:00"
+  },
+  "a2b2889f3a2937d7": {
+   "imp": 1.31,
+   "ai": null,
+   "ts": "2026-12-02T14:07:28.792194+00:00"
+  },
+  "dad086d7c4cb284b": {
+   "imp": 1.05,
+   "ai": null,
+   "ts": "2026-12-02T14:07:28.792194+00:00"
+  },
+  "673aa931c36ca24d": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-02T14:07:28.792194+00:00"
+  },
+  "17d7225d78aede59": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-02T14:07:28.792194+00:00"
+  },
+  "b222e5e191f741fe": {
+   "imp": 0.78,
+   "ai": 0.17,
+   "ts": "2026-12-02T14:07:28.792194+00:00"
+  },
+  "319047c0ba8e5692": {
+   "imp": 0.33,
+   "ai": 0.04,
+   "ts": "2026-12-02T14:07:28.792194+00:00"
   }
  }
 }
