@@ -1491,13 +1491,14 @@
   "d4aa299721e9fd1f": "2026-12-02T15:37:28.329753+00:00",
   "1b92348a410ff519": "2026-12-02T15:37:28.329753+00:00",
   "fe1653dd5abf88bc": "2026-12-02T15:37:28.329753+00:00",
-  "d548a40046b63b4f": "2026-12-02T15:37:28.329753+00:00"
+  "d548a40046b63b4f": "2026-12-02T15:37:28.329753+00:00",
+  "62e85358436d6222": "2026-12-02T16:07:39.770515+00:00",
+  "1dddb530f1cc986b": "2026-12-02T16:07:39.770515+00:00",
+  "2cfebd304bab20db": "2026-12-02T16:07:39.770515+00:00",
+  "5449a65c790f588a": "2026-12-02T16:07:39.770515+00:00",
+  "353081cea3b8a9fb": "2026-12-02T16:07:39.770515+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic delays next model and calls for speed limits",
-   "ts": "2026-11-30T16:07:23.673081+00:00"
-  },
   {
    "headline": "UK Prime Minister says pension department cyber attack used AI",
    "ts": "2026-11-30T16:37:25.283960+00:00"
@@ -1753,11 +1754,15 @@
   {
    "headline": "Former Google AI scientist Jeff Dean raises $1.2 billion",
    "ts": "2026-12-02T15:37:28.329753+00:00"
+  },
+  {
+   "headline": "OpenAI argues Indian copyright law does not apply overseas",
+   "ts": "2026-12-02T16:07:39.770515+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-02",
-  "count": 30
+  "count": 31
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4602,19 +4607,26 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
    "published": "2026-12-02T15:06:47.925000+00:00",
    "excerpt": "Most existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]. Enterprise voice agents, however, frequently serve callers in many languages, where they face challenges that never arise in English. An agent may confuse a letter with a digit that shares its pronunciation, use a verb form that does not match its configured gender, or alter an English product name that a caller spells out in Hindi. An English-only evaluation never presents an agent with these situations, so it cannot measure how well the voice agent handles them. Today we are releasing a multilingual extension of EVA-Bench, EVA-Multilingual, that covers all 213 enterprise scenarios in 9 languages, English and 8 others. This article describes language-specific challenge…"
+  },
+  "https://huggingface.co/blog/allenai/molmoweb2": {
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "desc": "A Blog post by Ai2 on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+   "published": "2026-12-02T15:59:23+00:00",
+   "excerpt": "📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo Today, we’re introducing MolmoWeb 2, a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own. We’re releasing model weights and training data for three sizes, from a compact 4B model to our most capable 27B model. Developers can start with the released agents and adapt them to the websites or workflows they care about. MolmoWeb 2 works with the same pages and controls people do. You could ask it to find two Capitol Hill restaurants in Seattle on Resy with a table for four on Saturday at 7 p.m. and compare their cuisines, price ranges, and ratings. Or you could ask it to find an open-source LLM's capabilities, locate its codebase, and ide…"
   }
  },
  "pending": [
   {
-   "id": "353081cea3b8a9fb",
+   "id": "fc542e5ac641bab7",
    "item": {
-    "id": "353081cea3b8a9fb",
-    "title": "OpenAI asks Delhi HC to rule Indian copyright law doesn’t apply to its overseas servers",
-    "url": "https://www.medianama.com/2026/12/223-openai-delhi-hc-indian-copyright-overseas-servers/",
-    "source": "MediaNama",
-    "image": "",
-    "snippet": "Asking for a ruling that Indian copyright law isn't applicable to overseas servers, OpenAI argued that it merely accessed content while ANI questioned whether a corporation earning billions can shelter behind fair dealing exception meant for research and private use. The post OpenAI asks Delhi HC to rule Indian copyright law doesn’t apply to its overseas servers appeared first on MEDIANAMA .",
-    "published": "2026-12-02T14:38:23+00:00",
+    "id": "fc542e5ac641bab7",
+    "title": "IndiaAI Mission invites proposals for AI-based cancer care solutions, offers pilot grants of up to ₹50 lakh",
+    "url": "https://www.livemint.com/technology/indiaai-mission-invites-proposals-for-ai-based-cancer-care-solutions-offers-pilot-grants-of-up-to-rs-50-lakh-11796225894328.html",
+    "source": "Mint",
+    "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg",
+    "snippet": "The IndiaAI Mission, in collaboration with the National Cancer Grid (NCG), has invited proposals from start-ups, Micro, Small and Medium Enterprises (MSMEs), companies and research institutions to develop and deploy Artificial Intelligence (AI)-based solutions for cancer care, offering pilot grants of up to ₹50 lakh per team.",
+    "published": "2026-12-02T15:38:13+00:00",
     "images": true,
     "category": "news",
     "source_cap": 3
@@ -4622,16 +4634,16 @@
    "related": [],
    "importance": 8,
    "urgency": "timely",
-   "headline": "OpenAI argues Indian copyright law does not apply overseas",
-   "post": "OpenAI asked the Delhi High Court for a ruling that Indian copyright law does not apply to its overseas servers, while ANI questioned whether the corporation can use fair dealing exemptions.",
-   "editor_note": "Verify the exact legal claims and court participants mentioned in the MediaNama report before publishing.",
-   "support": 0.96,
-   "published_at": "2026-12-02T14:38:23+00:00",
-   "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
-   "expires_at": "2026-12-04T02:38:23+00:00",
-   "decision": 2.44,
-   "priority": 8.817292,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "headline": "IndiaAI Mission offers grants for AI cancer care solutions",
+   "post": "The IndiaAI Mission and the National Cancer Grid invited proposals for AI-based cancer care solutions, offering pilot grants of up to 50 lakh rupees per team to startups, companies, and research institutions.",
+   "editor_note": "Verify submission deadlines and eligible entity criteria in official guidelines.",
+   "support": 0.94,
+   "published_at": "2026-12-02T15:38:13+00:00",
+   "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
+   "expires_at": "2026-12-04T03:38:13+00:00",
+   "decision": 2.15,
+   "priority": 8.703034,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "ec369d05fcb5b35d",
@@ -4658,8 +4670,49 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T02:36:24+00:00",
    "decision": 1.53,
-   "priority": 8.513041,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "priority": 8.530512,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
+  },
+  {
+   "id": "3833997be95fe08b",
+   "item": {
+    "id": "3833997be95fe08b",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://allenai.org/blog/molmoweb2",
+    "source": "Ai2",
+    "image": "",
+    "snippet": "MolmoWeb 2 is a family of open visual web agents trained with reinforcement learning to handle complex browsing tasks, with model weights, training data, and code for developers to build on.",
+    "published": "2026-12-02T08:00:00+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 3
+   },
+   "related": [
+    {
+     "id": "622a06fa28d80911",
+     "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+     "url": "https://huggingface.co/blog/allenai/molmoweb2",
+     "source": "Hugging Face",
+     "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+     "snippet": "📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo Today, we’re introducing MolmoWeb 2, a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own. We’re releasing model weights and training data for three sizes, from a compact 4B model to our most capable 27B model. Developers can start with the released agents and adapt them to the websites or workflows they care about. MolmoWeb 2 works with the same pages and controls people do. You could ask it to find two Capitol Hill restaurants in Seattle on Resy with a table for four on Saturday at 7 p.m. and compare their cuisines, price ranges, and ratings. Or you could ask it to find an open-source LLM's capabilities, locate its codebase, and ide…",
+     "published": "2026-12-02T15:59:23+00:00",
+     "images": true,
+     "category": "primary",
+     "source_cap": 4
+    }
+   ],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Ai2 releases MolmoWeb 2 open visual web agent models",
+   "post": "The Allen Institute for AI released MolmoWeb 2, an open family of visual web browsing agents ranging from 4 billion to 27 billion parameters. The release includes model weights, training data, and code.",
+   "editor_note": "Verify exact open-source license terms for MolmoWeb 2 weights and code.",
+   "support": 0.93,
+   "published_at": "2026-12-02T08:00:00+00:00",
+   "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
+   "expires_at": "2026-12-04T08:00:00+00:00",
+   "decision": 1.77,
+   "priority": 8.420673,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "a069c98d660d404c",
@@ -4686,8 +4739,8 @@
    "first_seen_at": "2026-12-02T14:07:28.792194+00:00",
    "expires_at": "2026-12-04T00:00:00+00:00",
    "decision": 1.96,
-   "priority": 7.921564,
-   "selection_reason": "Editorial importance; waiting 1.5h"
+   "priority": 7.94253,
+   "selection_reason": "Editorial importance; waiting 2.0h"
   },
   {
    "id": "bc8abd7e88201a59",
@@ -4714,8 +4767,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T00:59:04+00:00",
    "decision": 2.4,
-   "priority": 7.882905,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 7.900377,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "8b2e8b6d085fd5ee",
@@ -4743,8 +4796,8 @@
    "first_seen_at": "2026-12-02T08:37:23.935896+00:00",
    "expires_at": "2026-12-03T20:17:25+00:00",
    "decision": 1.44,
-   "priority": 7.713847,
-   "selection_reason": "Time-sensitive story; waiting 7.0h"
+   "priority": 7.731318,
+   "selection_reason": "Time-sensitive story; waiting 7.5h"
   },
   {
    "id": "1df2fa9ff0f66dc9",
@@ -4772,8 +4825,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-04T00:20:33+00:00",
    "decision": 1.56,
-   "priority": 7.616319,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.633791,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "3a1a4d0318b18032",
@@ -4801,8 +4854,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-03T22:23:00+00:00",
    "decision": 1.63,
-   "priority": 7.585231,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.602703,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "3e52b205a04afe76",
@@ -4829,8 +4882,36 @@
    "first_seen_at": "2026-12-02T12:07:23.855637+00:00",
    "expires_at": "2026-12-03T23:56:33+00:00",
    "decision": 1.37,
-   "priority": 7.573216,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.590687,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
+  },
+  {
+   "id": "d34106b09ab5a0bd",
+   "item": {
+    "id": "d34106b09ab5a0bd",
+    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "source": "The Verge",
+    "image": "",
+    "snippet": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+    "published": "2026-12-02T16:00:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Meta bans unlabeled realistic AI images from Instagram recommendations",
+   "post": "Meta is expanding AI labeling requirements on Instagram and Facebook to include photorealistic images. Under the new rules, unlabeled realistic AI content will be ineligible to appear in user recommendations.",
+   "editor_note": "Verify effective rollout date for the recommendation restriction.",
+   "support": 0.96,
+   "published_at": "2026-12-02T16:00:00+00:00",
+   "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
+   "expires_at": "2026-12-04T04:00:00+00:00",
+   "decision": 1.56,
+   "priority": 7.516452,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -4857,8 +4938,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 7.427325,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "priority": 7.448291,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -4885,36 +4966,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 7.41073,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
-  },
-  {
-   "id": "4d9af9f90c561b86",
-   "item": {
-    "id": "4d9af9f90c561b86",
-    "title": "Tired of 'Voluntary Retirement' Spin, India's IT Union Wants Hard Rules on AI Layoffs",
-    "url": "https://analyticsindiamag.com/ai-news/nites-seeks-national-rules-for-ai-linked-job-cuts-in-indian-it",
-    "source": "Analytics India Magazine",
-    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769085629813-b0d92853-88d1-4773-ade5-ec111634cb88-7rut4.webp",
-    "snippet": "India's IT employee body, the Nascent Information Technology Employees Senate (NITES), has asked the Centre to introduce a national framework requiring companies to disclose job losses linked to artificial intelligence (AI). The organisation has submitted separate representations to the Ministry of Labour and Employment and the Ministry of Electronics and Information Technology (MeitY), seeking sa…",
-    "published": "2026-12-01T11:13:58+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Indian IT union requests rules requiring disclosure of AI layoffs",
-   "post": "Indian IT employee union NITES has submitted representations to the Ministry of Labour and MeitY requesting a national framework that requires companies to disclose job losses linked to AI.",
-   "editor_note": "Check if either MeitY or the Ministry of Labour has acknowledged or formally responded to the NITES petition.",
-   "support": 0.97,
-   "published_at": "2026-12-01T11:13:58+00:00",
-   "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
-   "expires_at": "2026-12-02T23:13:58+00:00",
-   "decision": 2.18,
-   "priority": 7.188007,
-   "selection_reason": "Editorial importance; waiting 28.0h"
+   "priority": 7.431696,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -4943,8 +4996,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.186885,
-   "selection_reason": "Editorial importance; waiting 10.5h"
+   "priority": 7.213092,
+   "selection_reason": "Editorial importance; waiting 11.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -4973,8 +5026,64 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.186662,
-   "selection_reason": "Editorial importance; waiting 6.5h"
+   "priority": 7.212869,
+   "selection_reason": "Editorial importance; waiting 7.0h"
+  },
+  {
+   "id": "4d9af9f90c561b86",
+   "item": {
+    "id": "4d9af9f90c561b86",
+    "title": "Tired of 'Voluntary Retirement' Spin, India's IT Union Wants Hard Rules on AI Layoffs",
+    "url": "https://analyticsindiamag.com/ai-news/nites-seeks-national-rules-for-ai-linked-job-cuts-in-indian-it",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769085629813-b0d92853-88d1-4773-ade5-ec111634cb88-7rut4.webp",
+    "snippet": "India's IT employee body, the Nascent Information Technology Employees Senate (NITES), has asked the Centre to introduce a national framework requiring companies to disclose job losses linked to artificial intelligence (AI). The organisation has submitted separate representations to the Ministry of Labour and Employment and the Ministry of Electronics and Information Technology (MeitY), seeking sa…",
+    "published": "2026-12-01T11:13:58+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Indian IT union requests rules requiring disclosure of AI layoffs",
+   "post": "Indian IT employee union NITES has submitted representations to the Ministry of Labour and MeitY requesting a national framework that requires companies to disclose job losses linked to AI.",
+   "editor_note": "Check if either MeitY or the Ministry of Labour has acknowledged or formally responded to the NITES petition.",
+   "support": 0.97,
+   "published_at": "2026-12-01T11:13:58+00:00",
+   "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
+   "expires_at": "2026-12-02T23:13:58+00:00",
+   "decision": 2.18,
+   "priority": 7.17403,
+   "selection_reason": "Editorial importance; waiting 28.5h"
+  },
+  {
+   "id": "4ffb22acd8b6836f",
+   "item": {
+    "id": "4ffb22acd8b6836f",
+    "title": "AWS Turns to DuckDB to Speed Up Data Queries for AI Agents",
+    "url": "https://analyticsindiamag.com/ai-news/aws-turns-to-duckdb-to-speed-up-data-queries-for-ai-agents",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796203548574-65w212.webp",
+    "snippet": "Amazon Web Services (AWS) has integrated the open-source analytics engine DuckDB into Amazon Athena, its service for querying data stored in Amazon S3. The company said the change would help AI agents run queries faster and at lower cost. It also plans to bring DuckDB to Amazon EMR and Amazon Redshift. AWS said Athena queries powered by DuckDB ran up to twice as fast as those using Athena engine v…",
+    "published": "2026-12-02T09:55:33+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "AWS integrates DuckDB into Amazon Athena for AI agents",
+   "post": "Amazon Web Services integrated DuckDB into Amazon Athena to help AI agents execute data queries at lower cost and up to twice as fast as version 2.",
+   "editor_note": "Confirm the performance benchmarks and planned rollouts for EMR and Redshift.",
+   "support": 0.82,
+   "published_at": "2026-12-02T09:55:33+00:00",
+   "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
+   "expires_at": "2026-12-03T21:55:33+00:00",
+   "decision": 1.38,
+   "priority": 7.162987,
+   "selection_reason": "Editorial importance; waiting 6.0h"
   },
   {
    "id": "0227abcaf5965cf3",
@@ -5015,8 +5124,8 @@
    "first_seen_at": "2026-12-01T16:37:23.183471+00:00",
    "expires_at": "2026-12-03T04:31:31+00:00",
    "decision": 1.67,
-   "priority": 7.165021,
-   "selection_reason": "Editorial importance; waiting 23.0h"
+   "priority": 7.151043,
+   "selection_reason": "Editorial importance; waiting 23.5h"
   },
   {
    "id": "a03d2a6e10f72f7e",
@@ -5056,36 +5165,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T21:58:01+00:00",
    "decision": 2.18,
-   "priority": 7.152845,
-   "selection_reason": "Editorial importance; waiting 29.5h"
-  },
-  {
-   "id": "4ffb22acd8b6836f",
-   "item": {
-    "id": "4ffb22acd8b6836f",
-    "title": "AWS Turns to DuckDB to Speed Up Data Queries for AI Agents",
-    "url": "https://analyticsindiamag.com/ai-news/aws-turns-to-duckdb-to-speed-up-data-queries-for-ai-agents",
-    "source": "Analytics India Magazine",
-    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796203548574-65w212.webp",
-    "snippet": "Amazon Web Services (AWS) has integrated the open-source analytics engine DuckDB into Amazon Athena, its service for querying data stored in Amazon S3. The company said the change would help AI agents run queries faster and at lower cost. It also plans to bring DuckDB to Amazon EMR and Amazon Redshift. AWS said Athena queries powered by DuckDB ran up to twice as fast as those using Athena engine v…",
-    "published": "2026-12-02T09:55:33+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "AWS integrates DuckDB into Amazon Athena for AI agents",
-   "post": "Amazon Web Services integrated DuckDB into Amazon Athena to help AI agents execute data queries at lower cost and up to twice as fast as version 2.",
-   "editor_note": "Confirm the performance benchmarks and planned rollouts for EMR and Redshift.",
-   "support": 0.82,
-   "published_at": "2026-12-02T09:55:33+00:00",
-   "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
-   "expires_at": "2026-12-03T21:55:33+00:00",
-   "decision": 1.38,
-   "priority": 7.145515,
-   "selection_reason": "Editorial importance; waiting 5.5h"
+   "priority": 7.138868,
+   "selection_reason": "Editorial importance; waiting 30.0h"
   },
   {
    "id": "1d23530a250811cd",
@@ -5125,8 +5206,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.41,
-   "priority": 7.105885,
-   "selection_reason": "Editorial importance; waiting 34.0h"
+   "priority": 7.091908,
+   "selection_reason": "Editorial importance; waiting 34.5h"
   },
   {
    "id": "a8344e2e1944174d",
@@ -5153,8 +5234,8 @@
    "first_seen_at": "2026-12-01T13:07:25.317784+00:00",
    "expires_at": "2026-12-03T01:00:01+00:00",
    "decision": 1.68,
-   "priority": 7.070437,
-   "selection_reason": "Editorial importance; waiting 26.5h"
+   "priority": 7.05646,
+   "selection_reason": "Editorial importance; waiting 27.0h"
   },
   {
    "id": "0f997f0a6dec3c9b",
@@ -5181,8 +5262,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:30:08+00:00",
    "decision": 1.76,
-   "priority": 7.055491,
-   "selection_reason": "Editorial importance; waiting 28.0h"
+   "priority": 7.041514,
+   "selection_reason": "Editorial importance; waiting 28.5h"
   },
   {
    "id": "53c8da89089711c8",
@@ -5209,8 +5290,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T22:06:42+00:00",
    "decision": 1.78,
-   "priority": 7.023531,
-   "selection_reason": "Editorial importance; waiting 29.5h"
+   "priority": 7.009554,
+   "selection_reason": "Editorial importance; waiting 30.0h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -5237,8 +5318,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 6.988755,
-   "selection_reason": "Editorial importance; waiting 33.0h"
+   "priority": 6.974778,
+   "selection_reason": "Editorial importance; waiting 33.5h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -5266,8 +5347,8 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 6.953454,
-   "selection_reason": "Editorial importance; waiting 31.0h"
+   "priority": 6.939477,
+   "selection_reason": "Editorial importance; waiting 31.5h"
   },
   {
    "id": "2f341862102f711c",
@@ -5295,8 +5376,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:08:00+00:00",
    "decision": 1.6,
-   "priority": 6.8808,
-   "selection_reason": "Editorial importance; waiting 30.0h"
+   "priority": 6.866823,
+   "selection_reason": "Editorial importance; waiting 30.5h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -5324,8 +5405,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 6.879843,
-   "selection_reason": "Editorial importance; waiting 34.5h"
+   "priority": 6.865866,
+   "selection_reason": "Editorial importance; waiting 35.0h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -5353,8 +5434,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 6.834118,
-   "selection_reason": "Editorial importance; waiting 33.0h"
+   "priority": 6.820141,
+   "selection_reason": "Editorial importance; waiting 33.5h"
   }
  ],
  "details_queue": [],
@@ -5695,94 +5776,15 @@
   "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout": "2026-12-02T14:08:36.135111+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users": "2026-12-02T14:39:31.925351+00:00",
   "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund": "2026-12-02T15:08:03.647781+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says": "2026-12-02T15:38:12.351483+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says": "2026-12-02T15:38:12.351483+00:00",
+  "https://www.medianama.com/2026/12/223-openai-delhi-hc-indian-copyright-overseas-servers": "2026-12-02T16:08:49.326666+00:00"
  },
  "details_daily": {
   "date": "2026-12-02",
   "count": 3,
-  "takes": 26
+  "takes": 27
  },
  "triage": {
-  "bbaf6332f2bfb4e9": {
-   "imp": 1.13,
-   "ai": null,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "5845ed4863b49265": {
-   "imp": 2.52,
-   "ai": null,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "7765d9882542ae27": {
-   "imp": 1.03,
-   "ai": null,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "7deb579002e5ae8d": {
-   "imp": 1.59,
-   "ai": null,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "44c724790157dc99": {
-   "imp": 1.93,
-   "ai": 0.92,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "53922f73c63aa13f": {
-   "imp": 1.28,
-   "ai": 0.85,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "ba237a21eb644b16": {
-   "imp": 0.82,
-   "ai": 0.93,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "f14aeac4ebff30c3": {
-   "imp": 2.22,
-   "ai": 0.97,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "1bfe593b04cfff3b": {
-   "imp": 1.28,
-   "ai": 0.71,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "209542604ae48446": {
-   "imp": 1.25,
-   "ai": 0.84,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "e2544bc1aeb2953e": {
-   "imp": 0.84,
-   "ai": null,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "f37210edd15930ff": {
-   "imp": 2.31,
-   "ai": null,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "9b94f8a123fbaca1": {
-   "imp": 0.33,
-   "ai": 0.24,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "70f5aa1fbe4ef47a": {
-   "imp": 0.25,
-   "ai": 0.09,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "6ea41910030449a3": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
-  "36658ae4fa4fbb16": {
-   "imp": 0.03,
-   "ai": 0.03,
-   "ts": "2026-11-24T16:07:25.814283+00:00"
-  },
   "c82ab5c574080217": {
    "imp": 1.23,
    "ai": null,
@@ -25607,6 +25609,51 @@
    "imp": 0.82,
    "ai": 0.13,
    "ts": "2026-12-02T15:37:28.329753+00:00"
+  },
+  "d34106b09ab5a0bd": {
+   "imp": 1.56,
+   "ai": null,
+   "ts": "2026-12-02T16:07:39.770515+00:00"
+  },
+  "62e85358436d6222": {
+   "imp": 1.75,
+   "ai": 0.8,
+   "ts": "2026-12-02T16:07:39.770515+00:00"
+  },
+  "5449a65c790f588a": {
+   "imp": 1.5,
+   "ai": 0.85,
+   "ts": "2026-12-02T16:07:39.770515+00:00"
+  },
+  "2cfebd304bab20db": {
+   "imp": 1.38,
+   "ai": 0.69,
+   "ts": "2026-12-02T16:07:39.770515+00:00"
+  },
+  "1dddb530f1cc986b": {
+   "imp": 1.46,
+   "ai": 0.69,
+   "ts": "2026-12-02T16:07:39.770515+00:00"
+  },
+  "fc542e5ac641bab7": {
+   "imp": 2.15,
+   "ai": 0.96,
+   "ts": "2026-12-02T16:07:39.770515+00:00"
+  },
+  "622a06fa28d80911": {
+   "imp": 1.69,
+   "ai": null,
+   "ts": "2026-12-02T16:07:39.770515+00:00"
+  },
+  "3833997be95fe08b": {
+   "imp": 1.77,
+   "ai": null,
+   "ts": "2026-12-02T16:07:39.770515+00:00"
+  },
+  "d0c3236219c0bfae": {
+   "imp": 0.44,
+   "ai": 0.06,
+   "ts": "2026-12-02T16:07:39.770515+00:00"
   }
  }
 }
