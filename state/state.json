@@ -1,15 +1,5 @@
 {
  "seen": {
-  "44fe677fd46c23c4": "2026-11-25T07:07:21.400274+00:00",
-  "ec2cbd010c71fea3": "2026-11-25T07:07:21.400274+00:00",
-  "bede548f512c8e9f": "2026-11-25T07:07:21.400274+00:00",
-  "c163f08ec328ff7a": "2026-11-25T07:07:21.400274+00:00",
-  "9674129fb9aade80": "2026-11-25T07:07:21.400274+00:00",
-  "e0f43b6d39a662b6": "2026-11-25T07:07:21.400274+00:00",
-  "8e7a06808520c184": "2026-11-25T07:07:21.400274+00:00",
-  "e11bbee53a7b1bd1": "2026-11-25T07:07:21.400274+00:00",
-  "648f8f976fcd6082": "2026-11-25T07:07:21.400274+00:00",
-  "0a2a5bd8a39431b3": "2026-11-25T07:07:21.400274+00:00",
   "588f7b0a1e0d0187": "2026-11-25T07:37:33.157399+00:00",
   "a4a11be9388879b4": "2026-11-25T08:07:34.279941+00:00",
   "7b29081c7b2ab2e8": "2026-11-25T08:07:34.279941+00:00",
@@ -1471,13 +1461,21 @@
   "e801704da282a6b2": "2026-12-02T06:37:22.007656+00:00",
   "7dd327b76a47726e": "2026-12-02T06:37:22.007656+00:00",
   "3e5fbca6a4fe3b18": "2026-12-02T06:37:22.007656+00:00",
-  "1afe1df88128e664": "2026-12-02T06:37:22.007656+00:00"
+  "1afe1df88128e664": "2026-12-02T06:37:22.007656+00:00",
+  "ebc711ec638ff93e": "2026-12-02T07:07:23.329122+00:00",
+  "1509508ad9a13bd7": "2026-12-02T07:07:23.329122+00:00",
+  "b567bc210d0c7256": "2026-12-02T07:07:23.329122+00:00",
+  "9c772b408d49f7df": "2026-12-02T07:07:23.329122+00:00",
+  "feb32b791d93000a": "2026-12-02T07:07:23.329122+00:00",
+  "e897cbf44247b1d9": "2026-12-02T07:07:23.329122+00:00",
+  "a2e186e2783ae0fc": "2026-12-02T07:07:23.329122+00:00",
+  "0a154f8841997848": "2026-12-02T07:07:23.329122+00:00",
+  "ddb6bd613bc9e10a": "2026-12-02T07:07:23.329122+00:00",
+  "4dbb5820bd85079e": "2026-12-02T07:07:23.329122+00:00",
+  "0bd3c456b0ee2c4f": "2026-12-02T07:07:23.329122+00:00",
+  "327930d8113301f6": "2026-12-02T07:07:23.329122+00:00"
  },
  "covered": [
-  {
-   "headline": "Former Indian judge sets five tests for court AI use",
-   "ts": "2026-11-30T07:07:23.076249+00:00"
-  },
   {
    "headline": "Qwen-Audio-3.1-Live real-time voice model released",
    "ts": "2026-11-30T07:37:28.026174+00:00"
@@ -1729,11 +1727,15 @@
   {
    "headline": "Anthropic and Karnataka partner on AI student training",
    "ts": "2026-12-02T06:37:22.007656+00:00"
+  },
+  {
+   "headline": "Ai2 releases Olmicro suite of five open base language models",
+   "ts": "2026-12-02T07:07:23.329122+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-02",
-  "count": 12
+  "count": 13
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4545,59 +4547,6 @@
  },
  "pending": [
   {
-   "id": "4dbb5820bd85079e",
-   "item": {
-    "id": "4dbb5820bd85079e",
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "url": "https://huggingface.co/blog/allenai/olmicro",
-    "source": "Hugging Face",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
-    "snippet": "Today we’re releasing Olmicro, a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources. Model suites, or families of models trained with a consistent recipe across several sizes, give researchers a controlled way to study how language models learn. Pythia, released in 2023, became one of the most widely used suites of its kind. Researchers have relied on its shared training recipe and intermediate checkpoints to investigate how models memorize information and develop new capabilities. But language models have advanced considerably since then. Pythia’s largest model scores around chance on M…",
-    "published": "2026-11-30T16:17:39+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [
-    {
-     "id": "0bd3c456b0ee2c4f",
-     "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-     "url": "https://allenai.org/blog/olmicro",
-     "source": "Ai2",
-     "image": "",
-     "snippet": "Olmicro is a suite of five fully open base language models, from 275 million to 2.7 billion parameters, released with intermediate checkpoints, training code, and evaluations so researchers can study how language models learn on modest compute.",
-     "published": "2026-11-30T08:00:00+00:00",
-     "images": true,
-     "category": "primary",
-     "source_cap": 3
-    },
-    {
-     "id": "327930d8113301f6",
-     "title": "One week, four new tools to help researchers study and build AI",
-     "url": "https://allenai.org/blog/beyond-the-model",
-     "source": "Ai2",
-     "image": "",
-     "snippet": "Beyond the model is a series of releases spanning model training, scientific and web research agents, and multimodal AI, making the entire stack behind AI available to the research community.",
-     "published": "2026-11-30T08:00:00+00:00",
-     "images": true,
-     "category": "primary",
-     "source_cap": 3
-    }
-   ],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Ai2 releases Olmicro suite of five open base language models",
-   "post": "Ai2 released Olmicro, a suite of five open base language models ranging from 275 million to 2.7 billion parameters, featuring intermediate checkpoints and training code.",
-   "editor_note": "Verify model parameter sizes and license details from the official Ai2 release notes.",
-   "support": 0.95,
-   "published_at": "2026-11-30T08:00:00+00:00",
-   "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
-   "expires_at": "2026-12-02T08:00:00+00:00",
-   "decision": 1.71,
-   "priority": 7.848692,
-   "selection_reason": "Editorial importance; waiting 38.0h"
-  },
-  {
    "id": "91fae2cb0a63160d",
    "item": {
     "id": "91fae2cb0a63160d",
@@ -4635,8 +4584,8 @@
    "first_seen_at": "2026-12-02T01:37:27.209112+00:00",
    "expires_at": "2026-12-03T22:15:28+00:00",
    "decision": 2.02,
-   "priority": 7.811472,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.832321,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "d407fac8a199ec79",
@@ -4663,8 +4612,8 @@
    "first_seen_at": "2026-12-02T03:37:22.412982+00:00",
    "expires_at": "2026-12-03T15:09:02+00:00",
    "decision": 1.67,
-   "priority": 7.647709,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.665083,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "b1f2a8fd27440b46",
@@ -4692,8 +4641,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-03T16:57:57+00:00",
    "decision": 1.66,
-   "priority": 7.601005,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.618379,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "80406b89c5e98ff2",
@@ -4720,8 +4669,8 @@
    "first_seen_at": "2026-12-02T05:37:22.832207+00:00",
    "expires_at": "2026-12-03T17:21:41+00:00",
    "decision": 1.61,
-   "priority": 7.564114,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.581488,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "4d9af9f90c561b86",
@@ -4748,8 +4697,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:13:58+00:00",
    "decision": 2.18,
-   "priority": 7.438055,
-   "selection_reason": "Editorial importance; waiting 19.0h"
+   "priority": 7.424156,
+   "selection_reason": "Editorial importance; waiting 19.5h"
   },
   {
    "id": "0227abcaf5965cf3",
@@ -4790,8 +4739,8 @@
    "first_seen_at": "2026-12-01T16:37:23.183471+00:00",
    "expires_at": "2026-12-03T04:31:31+00:00",
    "decision": 1.67,
-   "priority": 7.415069,
-   "selection_reason": "Editorial importance; waiting 14.0h"
+   "priority": 7.40117,
+   "selection_reason": "Editorial importance; waiting 14.5h"
   },
   {
    "id": "a03d2a6e10f72f7e",
@@ -4831,8 +4780,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T21:58:01+00:00",
    "decision": 2.18,
-   "priority": 7.402893,
-   "selection_reason": "Editorial importance; waiting 20.5h"
+   "priority": 7.388994,
+   "selection_reason": "Editorial importance; waiting 21.0h"
   },
   {
    "id": "1d23530a250811cd",
@@ -4872,8 +4821,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.41,
-   "priority": 7.355934,
-   "selection_reason": "Editorial importance; waiting 25.0h"
+   "priority": 7.342034,
+   "selection_reason": "Editorial importance; waiting 25.5h"
   },
   {
    "id": "a8344e2e1944174d",
@@ -4900,8 +4849,8 @@
    "first_seen_at": "2026-12-01T13:07:25.317784+00:00",
    "expires_at": "2026-12-03T01:00:01+00:00",
    "decision": 1.68,
-   "priority": 7.320486,
-   "selection_reason": "Editorial importance; waiting 17.5h"
+   "priority": 7.306587,
+   "selection_reason": "Editorial importance; waiting 18.0h"
   },
   {
    "id": "0f997f0a6dec3c9b",
@@ -4928,8 +4877,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:30:08+00:00",
    "decision": 1.76,
-   "priority": 7.30554,
-   "selection_reason": "Editorial importance; waiting 19.0h"
+   "priority": 7.291641,
+   "selection_reason": "Editorial importance; waiting 19.5h"
   },
   {
    "id": "53c8da89089711c8",
@@ -4956,8 +4905,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T22:06:42+00:00",
    "decision": 1.78,
-   "priority": 7.27358,
-   "selection_reason": "Editorial importance; waiting 20.5h"
+   "priority": 7.259681,
+   "selection_reason": "Editorial importance; waiting 21.0h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -4984,8 +4933,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 7.238804,
-   "selection_reason": "Editorial importance; waiting 24.0h"
+   "priority": 7.224905,
+   "selection_reason": "Editorial importance; waiting 24.5h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -5013,8 +4962,8 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.203503,
-   "selection_reason": "Editorial importance; waiting 22.0h"
+   "priority": 7.189604,
+   "selection_reason": "Editorial importance; waiting 22.5h"
   },
   {
    "id": "2f341862102f711c",
@@ -5042,8 +4991,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:08:00+00:00",
    "decision": 1.6,
-   "priority": 7.130849,
-   "selection_reason": "Editorial importance; waiting 21.0h"
+   "priority": 7.11695,
+   "selection_reason": "Editorial importance; waiting 21.5h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -5071,8 +5020,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 7.129892,
-   "selection_reason": "Editorial importance; waiting 25.5h"
+   "priority": 7.115993,
+   "selection_reason": "Editorial importance; waiting 26.0h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -5100,8 +5049,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 7.084167,
-   "selection_reason": "Editorial importance; waiting 24.0h"
+   "priority": 7.070268,
+   "selection_reason": "Editorial importance; waiting 24.5h"
   },
   {
    "id": "d55ba2729a3ea3c9",
@@ -5129,8 +5078,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T14:43:00+00:00",
    "decision": 1.78,
-   "priority": 7.068164,
-   "selection_reason": "Editorial importance; waiting 25.5h"
+   "priority": 7.054264,
+   "selection_reason": "Editorial importance; waiting 26.0h"
   },
   {
    "id": "47c91450cedbb192",
@@ -5170,8 +5119,8 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 6.97368,
-   "selection_reason": "Editorial importance; waiting 29.5h"
+   "priority": 6.959781,
+   "selection_reason": "Editorial importance; waiting 30.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5200,13 +5149,12 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.718044,
-   "selection_reason": "Editorial importance; waiting 1.5h"
+   "priority": 6.744105,
+   "selection_reason": "Editorial importance; waiting 2.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.theinformation.com/briefings/microsoft-let-customers-customize-ai-models-weights": "2026-11-18T07:08:05.542528+00:00",
   "https://www.indiatoday.in/technology/news/story/microsoft-launches-7-ai-models-focused-on-coding-takes-on-openai-and-anthropic-challenge-3041325-2026-11-18": "2026-11-18T07:39:22.536883+00:00",
   "https://arxiv.org/abs/2611.21072": "2026-11-18T08:08:22.192439+00:00",
   "https://www.wsj.com/cio-journal/genesis-ai-a-robotics-startup-raises-500-million-35198457?mod=rss_Technology": "2026-11-18T08:39:32.402992+00:00",
@@ -5539,89 +5487,15 @@
   "https://huggingface.co/blog/allenai/dr-tulu2": "2026-12-02T05:07:56.465300+00:00",
   "https://36kr.com/newsflashes/4094410559078915?f=rss": "2026-12-02T05:37:58.789644+00:00",
   "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk": "2026-12-02T06:08:07.394384+00:00",
-  "https://yourstory.com/2026/12/anthropic-ktaka-govt-to-partner-to-train-students-in-ai-skills-boost-citizen-services": "2026-12-02T06:38:08.628996+00:00"
+  "https://yourstory.com/2026/12/anthropic-ktaka-govt-to-partner-to-train-students-in-ai-skills-boost-citizen-services": "2026-12-02T06:38:08.628996+00:00",
+  "https://huggingface.co/blog/allenai/olmicro": "2026-12-02T07:09:19.575421+00:00"
  },
  "details_daily": {
   "date": "2026-12-02",
-  "count": 1,
+  "count": 2,
   "takes": 11
  },
  "triage": {
-  "70bd7ea5345bc256": {
-   "imp": 1.48,
-   "ai": 0.91,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "d3b13bdb3f80ba93": {
-   "imp": 0.36,
-   "ai": 0.09,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "737af8d9428c6d9d": {
-   "imp": 1.91,
-   "ai": 0.86,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "0a65cbd71bc52a1a": {
-   "imp": 1.3,
-   "ai": 0.91,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "f64fcaa21302efb6": {
-   "imp": 1.82,
-   "ai": 0.86,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "2d3982cdac417e68": {
-   "imp": 2.3,
-   "ai": 0.91,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "070091f3ebdcf680": {
-   "imp": 2.2,
-   "ai": 0.38,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "075a2f2731efc5bd": {
-   "imp": 0.16,
-   "ai": 0.04,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "120a61f884161cdd": {
-   "imp": 0.14,
-   "ai": 0.03,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "f8acc53482ba2148": {
-   "imp": 0.37,
-   "ai": 0.05,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "153eb61a92a20459": {
-   "imp": 0.16,
-   "ai": 0.04,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "676801e5894d9036": {
-   "imp": 0.11,
-   "ai": 0.01,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "8c7efa2ab52a09c4": {
-   "imp": 0.15,
-   "ai": 0.04,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "7111188c4ab7004a": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
-  "df6f7470cf2c2cd5": {
-   "imp": 0.13,
-   "ai": 0.04,
-   "ts": "2026-11-24T07:07:30.730941+00:00"
-  },
   "2adc951bf32106a9": {
    "imp": 1.98,
    "ai": 0.98,
@@ -25461,6 +25335,111 @@
    "imp": 0.2,
    "ai": 0.04,
    "ts": "2026-12-02T06:37:22.007656+00:00"
+  },
+  "b567bc210d0c7256": {
+   "imp": 1.68,
+   "ai": null,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "a917b82f59830409": {
+   "imp": 0.75,
+   "ai": 0.39,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "0a154f8841997848": {
+   "imp": 1.19,
+   "ai": 0.71,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "e897cbf44247b1d9": {
+   "imp": 1.29,
+   "ai": 0.61,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "ddb6bd613bc9e10a": {
+   "imp": 0.88,
+   "ai": 0.45,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "1509508ad9a13bd7": {
+   "imp": 2.35,
+   "ai": 0.94,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "a2e186e2783ae0fc": {
+   "imp": 1.2,
+   "ai": 0.96,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "feb32b791d93000a": {
+   "imp": 1.45,
+   "ai": 0.47,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "ebc711ec638ff93e": {
+   "imp": 1.3,
+   "ai": null,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "da6045e7a3a8c586": {
+   "imp": 0.61,
+   "ai": 0.09,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "76d99031924d7c2c": {
+   "imp": 0.33,
+   "ai": 0.09,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "c6e9e7595b60aa37": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "8d8d7fd71d810ebe": {
+   "imp": 0.15,
+   "ai": 0.05,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "ebae023d8e1ca78c": {
+   "imp": 0.92,
+   "ai": 0.29,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "4918687416964c49": {
+   "imp": 0.27,
+   "ai": 0.07,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "08e653aa7c9b20fc": {
+   "imp": 0.28,
+   "ai": 0.08,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "9c772b408d49f7df": {
+   "imp": 1.7,
+   "ai": 0.92,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "7178806d3dbc8b69": {
+   "imp": 0.83,
+   "ai": 0.18,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "b8d6ba3ae58a2a8c": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "f57586b719a87985": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
+  },
+  "0821a8f0dcc8ce7a": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-02T07:07:23.329122+00:00"
   }
  }
 }
