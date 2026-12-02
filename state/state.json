@@ -1,11 +1,5 @@
 {
  "seen": {
-  "025f3cd20286a33d": "2026-11-25T10:07:25.457270+00:00",
-  "7f609965e73967eb": "2026-11-25T10:07:25.457270+00:00",
-  "af59b3fc9b773287": "2026-11-25T10:07:25.457270+00:00",
-  "6149dfc508814c1a": "2026-11-25T10:07:25.457270+00:00",
-  "6561960315992124": "2026-11-25T10:07:25.457270+00:00",
-  "5c2d7e2733eb5e46": "2026-11-25T10:07:25.457270+00:00",
   "4e4690a77ae9fcb0": "2026-11-25T10:37:36.091192+00:00",
   "9528aedc90b3296d": "2026-11-25T10:37:36.091192+00:00",
   "dd7e780d66ba295c": "2026-11-25T10:37:36.091192+00:00",
@@ -1474,13 +1468,12 @@
   "d2e4cabe29c774e9": "2026-12-02T09:37:26.104916+00:00",
   "64e358deec71abdf": "2026-12-02T09:37:26.104916+00:00",
   "8728c28181068b62": "2026-12-02T09:37:26.104916+00:00",
-  "a2f2c6902cea1e73": "2026-12-02T09:37:26.104916+00:00"
+  "a2f2c6902cea1e73": "2026-12-02T09:37:26.104916+00:00",
+  "f33408d9c432287c": "2026-12-02T10:07:24.729758+00:00",
+  "16b37a1eaf928808": "2026-12-02T10:07:24.729758+00:00",
+  "742bb29110b66da3": "2026-12-02T10:07:24.729758+00:00"
  },
  "covered": [
-  {
-   "headline": "DeepSeek commissions Concordia AI for safety assessment",
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
   {
    "headline": "Qure.ai reports FY26 revenue decline and wider loss",
    "ts": "2026-11-30T10:37:26.037963+00:00"
@@ -1732,11 +1725,15 @@
   {
    "headline": "Zoho halts software development training over AI job impact",
    "ts": "2026-12-02T09:37:26.104916+00:00"
+  },
+  {
+   "headline": "Nvidia unveils Nemotron 4 open AI model family",
+   "ts": "2026-12-02T10:07:24.729758+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-02",
-  "count": 18
+  "count": 19
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4585,8 +4582,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-03T16:57:57+00:00",
    "decision": 1.66,
-   "priority": 7.705211,
-   "selection_reason": "Time-sensitive story; waiting 4.5h"
+   "priority": 7.722559,
+   "selection_reason": "Time-sensitive story; waiting 5.0h"
   },
   {
    "id": "80406b89c5e98ff2",
@@ -4613,8 +4610,37 @@
    "first_seen_at": "2026-12-02T05:37:22.832207+00:00",
    "expires_at": "2026-12-03T17:21:41+00:00",
    "decision": 1.61,
-   "priority": 7.66832,
-   "selection_reason": "Time-sensitive story; waiting 4.0h"
+   "priority": 7.685668,
+   "selection_reason": "Time-sensitive story; waiting 4.5h"
+  },
+  {
+   "id": "efa72a0b70542889",
+   "item": {
+    "id": "efa72a0b70542889",
+    "title": "小米发布Xiaomi-Robotics-U1",
+    "url": "https://36kr.com/newsflashes/4094916401595143?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，今天，小米发布Xiaomi-Robotics-U1：面向具身智能，将基于机器人状态的多视角场景生成，与基于指令的通用多视角编辑统一在同一个模型中。作为具身领域首个通用多视角生成与编辑模型，Xiaomi-Robotics-U1支持迁移、替换、添加、移除、移动五类操作，让一句自然语言指令，同时作用于机器人的头部与双腕观测。",
+    "published": "2026-12-02T10:04:22+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Xiaomi launches Xiaomi-Robotics-U1 embodied AI model",
+   "post": "Xiaomi released Xiaomi-Robotics-U1, an embodied AI model that combines multi-view scene generation and instruction-based editing to handle tasks using natural language commands.",
+   "editor_note": "Check the exact supported operations and capabilities detailed in the Xiaomi-Robotics-U1 release announcement.",
+   "support": 0.94,
+   "published_at": "2026-12-02T10:04:22+00:00",
+   "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
+   "expires_at": "2026-12-03T22:04:22+00:00",
+   "decision": 1.84,
+   "priority": 7.611923,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "8b2e8b6d085fd5ee",
@@ -4642,8 +4668,8 @@
    "first_seen_at": "2026-12-02T08:37:23.935896+00:00",
    "expires_at": "2026-12-03T20:17:25+00:00",
    "decision": 1.44,
-   "priority": 7.505492,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.52284,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "4d9af9f90c561b86",
@@ -4670,8 +4696,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:13:58+00:00",
    "decision": 2.18,
-   "priority": 7.354691,
-   "selection_reason": "Editorial importance; waiting 22.0h"
+   "priority": 7.340812,
+   "selection_reason": "Editorial importance; waiting 22.5h"
   },
   {
    "id": "0227abcaf5965cf3",
@@ -4712,8 +4738,8 @@
    "first_seen_at": "2026-12-01T16:37:23.183471+00:00",
    "expires_at": "2026-12-03T04:31:31+00:00",
    "decision": 1.67,
-   "priority": 7.331704,
-   "selection_reason": "Editorial importance; waiting 17.0h"
+   "priority": 7.317826,
+   "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
    "id": "a03d2a6e10f72f7e",
@@ -4753,8 +4779,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T21:58:01+00:00",
    "decision": 2.18,
-   "priority": 7.319529,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 7.30565,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
    "id": "1d23530a250811cd",
@@ -4794,8 +4820,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.41,
-   "priority": 7.272569,
-   "selection_reason": "Editorial importance; waiting 28.0h"
+   "priority": 7.25869,
+   "selection_reason": "Editorial importance; waiting 28.5h"
   },
   {
    "id": "a8344e2e1944174d",
@@ -4822,8 +4848,8 @@
    "first_seen_at": "2026-12-01T13:07:25.317784+00:00",
    "expires_at": "2026-12-03T01:00:01+00:00",
    "decision": 1.68,
-   "priority": 7.237121,
-   "selection_reason": "Editorial importance; waiting 20.5h"
+   "priority": 7.223243,
+   "selection_reason": "Editorial importance; waiting 21.0h"
   },
   {
    "id": "0f997f0a6dec3c9b",
@@ -4850,8 +4876,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:30:08+00:00",
    "decision": 1.76,
-   "priority": 7.222175,
-   "selection_reason": "Editorial importance; waiting 22.0h"
+   "priority": 7.208297,
+   "selection_reason": "Editorial importance; waiting 22.5h"
   },
   {
    "id": "53c8da89089711c8",
@@ -4878,8 +4904,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T22:06:42+00:00",
    "decision": 1.78,
-   "priority": 7.190215,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 7.176337,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -4906,8 +4932,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 7.155439,
-   "selection_reason": "Editorial importance; waiting 27.0h"
+   "priority": 7.141561,
+   "selection_reason": "Editorial importance; waiting 27.5h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -4935,8 +4961,8 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.120138,
-   "selection_reason": "Editorial importance; waiting 25.0h"
+   "priority": 7.10626,
+   "selection_reason": "Editorial importance; waiting 25.5h"
   },
   {
    "id": "2f341862102f711c",
@@ -4964,8 +4990,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:08:00+00:00",
    "decision": 1.6,
-   "priority": 7.047484,
-   "selection_reason": "Editorial importance; waiting 24.0h"
+   "priority": 7.033605,
+   "selection_reason": "Editorial importance; waiting 24.5h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -4993,8 +5019,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 7.046527,
-   "selection_reason": "Editorial importance; waiting 28.5h"
+   "priority": 7.032649,
+   "selection_reason": "Editorial importance; waiting 29.0h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -5022,8 +5048,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 7.000802,
-   "selection_reason": "Editorial importance; waiting 27.0h"
+   "priority": 6.986923,
+   "selection_reason": "Editorial importance; waiting 27.5h"
   },
   {
    "id": "d55ba2729a3ea3c9",
@@ -5051,8 +5077,36 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T14:43:00+00:00",
    "decision": 1.78,
-   "priority": 6.984799,
-   "selection_reason": "Editorial importance; waiting 28.5h"
+   "priority": 6.97092,
+   "selection_reason": "Editorial importance; waiting 29.0h"
+  },
+  {
+   "id": "4ffb22acd8b6836f",
+   "item": {
+    "id": "4ffb22acd8b6836f",
+    "title": "AWS Turns to DuckDB to Speed Up Data Queries for AI Agents",
+    "url": "https://analyticsindiamag.com/ai-news/aws-turns-to-duckdb-to-speed-up-data-queries-for-ai-agents",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796203548574-65w212.webp",
+    "snippet": "Amazon Web Services (AWS) has integrated the open-source analytics engine DuckDB into Amazon Athena, its service for querying data stored in Amazon S3. The company said the change would help AI agents run queries faster and at lower cost. It also plans to bring DuckDB to Amazon EMR and Amazon Redshift. AWS said Athena queries powered by DuckDB ran up to twice as fast as those using Athena engine v…",
+    "published": "2026-12-02T09:55:33+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "AWS integrates DuckDB into Amazon Athena for AI agents",
+   "post": "Amazon Web Services integrated DuckDB into Amazon Athena to help AI agents execute data queries at lower cost and up to twice as fast as version 2.",
+   "editor_note": "Confirm the performance benchmarks and planned rollouts for EMR and Redshift.",
+   "support": 0.82,
+   "published_at": "2026-12-02T09:55:33+00:00",
+   "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
+   "expires_at": "2026-12-03T21:55:33+00:00",
+   "decision": 1.38,
+   "priority": 6.954508,
+   "selection_reason": "Editorial importance"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5081,8 +5135,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.874353,
-   "selection_reason": "Editorial importance; waiting 4.5h"
+   "priority": 6.900375,
+   "selection_reason": "Editorial importance; waiting 5.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5111,13 +5165,12 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.874129,
-   "selection_reason": "Editorial importance"
+   "priority": 6.900151,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.tomshardware.com/tech-industry/data-centers/former-nvidia-ceo-jensen-huang-will-appear-before-a-house-foreign-affairs-panel-amid-concerns-over-his-affair-with-a-suspected-chinese-spy-will-testify-behind-closed-doors-december-1-nvidia-lawyer-will-also-appear": "2026-11-18T09:39:27.202685+00:00",
   "https://www.livemint.com/technology/majority-of-indian-firms-hit-by-ai-agent-incident-in-past-12-months-only-36-pc-contained-it-in-24-hrs-survey-11794995034484.html": "2026-11-18T10:09:26.229602+00:00",
   "https://entrackr.com/snippets/serri-ai-crosses-2-mn-arr-doubles-revenue-run-rate-in-three-months-12820187": "2026-11-18T10:41:59.143635+00:00",
   "https://yourstory.com/2026/11/sarvams-move-to-host-chinese-ai-models-triggers-debate": "2026-11-18T11:11:11.539124+00:00",
@@ -5450,124 +5503,15 @@
   "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian": "2026-12-02T07:39:18.499735+00:00",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/amazon-taps-ai-startup-lila-sciences-to-find-new-materials-in-up-to-100-million-deal/articleshow/136356398.cms": "2026-12-02T08:38:55.756000+00:00",
   "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources": "2026-12-02T09:10:04.583274+00:00",
-  "https://inc42.com/buzz/zoho-schools-halts-new-software-training-due-to-poor-job-prospects": "2026-12-02T09:39:01.644136+00:00"
+  "https://inc42.com/buzz/zoho-schools-halts-new-software-training-due-to-poor-job-prospects": "2026-12-02T09:39:01.644136+00:00",
+  "https://analyticsindiamag.com/ai-news/nvidia-unveils-nemotron-4-vera-rubin-ramps-to-1000-racks-a-month": "2026-12-02T10:08:04.430048+00:00"
  },
  "details_daily": {
   "date": "2026-12-02",
   "count": 3,
-  "takes": 14
+  "takes": 15
  },
  "triage": {
-  "7b37625c1dc98372": {
-   "imp": 1.72,
-   "ai": 0.75,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "0b8b43ceb6aa79bb": {
-   "imp": 1.99,
-   "ai": 0.97,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "a4c3f3ade6692484": {
-   "imp": 1.78,
-   "ai": 0.96,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "493418e0ff037b6e": {
-   "imp": 1.24,
-   "ai": 0.94,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "9313ce90be102217": {
-   "imp": 1.49,
-   "ai": 0.95,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "ee932f0b91095eed": {
-   "imp": 1.23,
-   "ai": 0.9,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "5dfb055e4d3e4596": {
-   "imp": 0.38,
-   "ai": 0.05,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "6973942068e70954": {
-   "imp": 0.55,
-   "ai": 0.11,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "70fe27f00a677bd7": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "8a5c7408eb1b5841": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "6e126f395299947a": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "e76119453b1f270c": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "ae2ee00170febbd1": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "68051963a3382c44": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "a32fb72054c58952": {
-   "imp": 0.19,
-   "ai": 0.06,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "b2e8aa67189a70ea": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "8caef861e76e2f73": {
-   "imp": 0.24,
-   "ai": 0.1,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "b0e7634db6abc5d0": {
-   "imp": 0.13,
-   "ai": 0.04,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "2bad3ee41c19a203": {
-   "imp": 0.27,
-   "ai": 0.08,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "9402df7b33e8ad24": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "d4dda396115978a1": {
-   "imp": 1.0,
-   "ai": 0.13,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
-  "9be4f57eb4eb96e2": {
-   "imp": 0.13,
-   "ai": 0.04,
-   "ts": "2026-11-24T10:07:23.475746+00:00"
-  },
   "dcb9e7900904bcbc": {
    "imp": 1.54,
    "ai": 0.92,
@@ -25307,6 +25251,81 @@
    "imp": 0.11,
    "ai": 0.02,
    "ts": "2026-12-02T09:37:26.104916+00:00"
+  },
+  "f33408d9c432287c": {
+   "imp": 1.52,
+   "ai": 0.63,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "16b37a1eaf928808": {
+   "imp": 0.71,
+   "ai": 0.51,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "efa72a0b70542889": {
+   "imp": 1.84,
+   "ai": 0.96,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "4ffb22acd8b6836f": {
+   "imp": 1.38,
+   "ai": 0.92,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "742bb29110b66da3": {
+   "imp": 2.6,
+   "ai": 0.98,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "fbc93c29a8423175": {
+   "imp": 0.12,
+   "ai": 0.04,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "dda3101942215e3a": {
+   "imp": 0.19,
+   "ai": 0.03,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "7a076dd21c694232": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "9b46581139c7a645": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "10f0af78aca3e396": {
+   "imp": 0.12,
+   "ai": 0.05,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "d9e5abddfa9f08e2": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "2b58b6fefdbdac04": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "8e5d2229eebbb6a2": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "cc5fa345da6a3780": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
+  },
+  "7723834fa207590a": {
+   "imp": 0.37,
+   "ai": 0.06,
+   "ts": "2026-12-02T10:07:24.729758+00:00"
   }
  }
 }
