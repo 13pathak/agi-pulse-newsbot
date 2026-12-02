@@ -1,9 +1,5 @@
 {
  "seen": {
-  "6593de16618ce456": "2026-11-25T05:07:25.964686+00:00",
-  "790b21f8b422234a": "2026-11-25T05:07:25.964686+00:00",
-  "d9bdda7d793390c6": "2026-11-25T05:07:25.964686+00:00",
-  "fa5252ed684258f6": "2026-11-25T05:07:25.964686+00:00",
   "3dab70958802fdf3": "2026-11-25T05:37:22.042693+00:00",
   "fd863aeb90c931db": "2026-11-25T05:37:22.042693+00:00",
   "99ebd6cd56f9ecc5": "2026-11-25T05:37:22.042693+00:00",
@@ -1460,13 +1456,20 @@
   "dd2f5706f4426bca": "2026-12-02T04:37:22.266528+00:00",
   "78d402aa85fd6486": "2026-12-02T04:37:22.266528+00:00",
   "31b0061cd3ca0d2e": "2026-12-02T04:37:22.266528+00:00",
-  "3cce18c398bd1ed5": "2026-12-02T04:37:22.266528+00:00"
+  "3cce18c398bd1ed5": "2026-12-02T04:37:22.266528+00:00",
+  "b9f86688f0e4ef39": "2026-12-02T05:07:25.019630+00:00",
+  "2f9382041c1b1769": "2026-12-02T05:07:25.019630+00:00",
+  "ec929b59765655d2": "2026-12-02T05:07:25.019630+00:00",
+  "d80162a2ccaf3895": "2026-12-02T05:07:25.019630+00:00",
+  "d8ce46498058e5b5": "2026-12-02T05:07:25.019630+00:00",
+  "9c6f829c89f591ab": "2026-12-02T05:07:25.019630+00:00",
+  "b61915376cd02b40": "2026-12-02T05:07:25.019630+00:00",
+  "220adadd33f188db": "2026-12-02T05:07:25.019630+00:00",
+  "e8dd1c0819235b18": "2026-12-02T05:07:25.019630+00:00",
+  "8ce253a3f85cd04a": "2026-12-02T05:07:25.019630+00:00",
+  "3e0c3ba08b7f7d72": "2026-12-02T05:07:25.019630+00:00"
  },
  "covered": [
-  {
-   "headline": "Gigabyte traces servers found in China to Malaysia",
-   "ts": "2026-11-30T05:07:25.045527+00:00"
-  },
   {
    "headline": "Horizon Robotics introduces EponaX world-action model",
    "ts": "2026-11-30T05:37:23.277857+00:00"
@@ -1718,11 +1721,15 @@
   {
    "headline": "Nvidia CEO testifies before U.S. House panels",
    "ts": "2026-12-02T04:37:22.266528+00:00"
+  },
+  {
+   "headline": "Ai2 releases DR Tulu 2 open deep research agent",
+   "ts": "2026-12-02T05:07:25.019630+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-02",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4534,45 +4541,33 @@
  },
  "pending": [
   {
-   "id": "8ce253a3f85cd04a",
+   "id": "36608121851317c2",
    "item": {
-    "id": "8ce253a3f85cd04a",
-    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "source": "Hugging Face",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
-    "snippet": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code Today we’re releasing DR Tulu 2, a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments. With just 4B parameters without any distillation, DR-Tulu2-4B – our model – sets a new state of the art among open DR agents on 9 of 10 challenging benchmarks. Average accuracy across ten benchmarks versus API cost per question with prompt caching. Post-trained agents are priced as their base model, and open agents exclude a page summarizer. DR Tulu 2 is the second of four releases as part of our Beyond the Model event, a week of fully open research releases to enable greater transparency and accountability in AI. Training DR agents today is expens…",
-    "published": "2026-12-01T15:56:55+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
+    "id": "36608121851317c2",
+    "title": "OpenAI商谈将其Jalapeño AI芯片部署至SB能源数据中心",
+    "url": "https://36kr.com/newsflashes/4094410559078915?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "据报道，OpenAI正讨论在SB能源数据中心部署300兆瓦的自研Jalapeño AI芯片。（界面）",
+    "published": "2026-12-02T01:36:34+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
    },
-   "related": [
-    {
-     "id": "3e0c3ba08b7f7d72",
-     "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-     "url": "https://allenai.org/blog/dr-tulu2",
-     "source": "Ai2",
-     "image": "",
-     "snippet": "DR Tulu 2 is a fully open 4B-parameter deep research agent trained entirely in simulated search environments built with DR-Anything, a new framework for automatically generating search tasks and environments that researchers fully own.",
-     "published": "2026-12-01T08:00:00+00:00",
-     "images": true,
-     "category": "primary",
-     "source_cap": 3
-    }
-   ],
-   "importance": 8,
+   "related": [],
+   "importance": 7,
    "urgency": "timely",
-   "headline": "Ai2 releases DR Tulu 2 open deep research agent",
-   "post": "Ai2 released DR Tulu 2, a 4-billion-parameter open deep research agent trained in simulated environments built with the DR-Anything framework.",
-   "editor_note": "Verify model parameter count and framework name against official release documentation.",
-   "support": 0.95,
-   "published_at": "2026-12-01T08:00:00+00:00",
-   "first_seen_at": "2026-12-01T16:07:25.498779+00:00",
-   "expires_at": "2026-12-03T08:00:00+00:00",
-   "decision": 1.49,
-   "priority": 8.317024,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "headline": "OpenAI in talks to deploy custom Jalapeño chips",
+   "post": "OpenAI is in talks to deploy 300 megawatts of its self-developed Jalapeño AI chips at SB Energy data centers, according to Chinese media reports.",
+   "editor_note": "Verify whether OpenAI or SB Energy has officially confirmed custom chip production or data center terms.",
+   "support": 0.96,
+   "published_at": "2026-12-02T01:36:34+00:00",
+   "first_seen_at": "2026-12-02T01:37:27.209112+00:00",
+   "expires_at": "2026-12-03T13:36:34+00:00",
+   "decision": 2.31,
+   "priority": 7.891096,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "4dbb5820bd85079e",
@@ -4624,37 +4619,8 @@
    "first_seen_at": "2026-11-30T16:37:25.283960+00:00",
    "expires_at": "2026-12-02T08:00:00+00:00",
    "decision": 1.71,
-   "priority": 7.890357,
-   "selection_reason": "Editorial importance; waiting 36.0h"
-  },
-  {
-   "id": "36608121851317c2",
-   "item": {
-    "id": "36608121851317c2",
-    "title": "OpenAI商谈将其Jalapeño AI芯片部署至SB能源数据中心",
-    "url": "https://36kr.com/newsflashes/4094410559078915?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "据报道，OpenAI正讨论在SB能源数据中心部署300兆瓦的自研Jalapeño AI芯片。（界面）",
-    "published": "2026-12-02T01:36:34+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "OpenAI in talks to deploy custom Jalapeño chips",
-   "post": "OpenAI is in talks to deploy 300 megawatts of its self-developed Jalapeño AI chips at SB Energy data centers, according to Chinese media reports.",
-   "editor_note": "Verify whether OpenAI or SB Energy has officially confirmed custom chip production or data center terms.",
-   "support": 0.96,
-   "published_at": "2026-12-02T01:36:34+00:00",
-   "first_seen_at": "2026-12-02T01:37:27.209112+00:00",
-   "expires_at": "2026-12-03T13:36:34+00:00",
-   "decision": 2.31,
-   "priority": 7.873708,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.879925,
+   "selection_reason": "Editorial importance; waiting 36.5h"
   },
   {
    "id": "91fae2cb0a63160d",
@@ -4694,8 +4660,8 @@
    "first_seen_at": "2026-12-02T01:37:27.209112+00:00",
    "expires_at": "2026-12-03T22:15:28+00:00",
    "decision": 2.02,
-   "priority": 7.728142,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.749007,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "d407fac8a199ec79",
@@ -4722,8 +4688,37 @@
    "first_seen_at": "2026-12-02T03:37:22.412982+00:00",
    "expires_at": "2026-12-03T15:09:02+00:00",
    "decision": 1.67,
-   "priority": 7.578267,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.595655,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
+  },
+  {
+   "id": "b1f2a8fd27440b46",
+   "item": {
+    "id": "b1f2a8fd27440b46",
+    "title": "即梦Seed3D 3.0全球首发",
+    "url": "https://36kr.com/newsflashes/4094615182869253?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，12月2日，即梦AI宣布，即梦Seed3D 3.0全球首发。据介绍，上传同一主体的多张不同视角图片（最多6张），可直接生成带颜色和纹理的3D模型。3D资产可直接进入即梦画布，接入3D导演台，调整人物走位与镜头运动。",
+    "published": "2026-12-02T04:57:57+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Jimeng launches Seed3D 3.0 for 3D model generation",
+   "post": "Jimeng released Seed3D 3.0, allowing users to upload up to six multi-angle images of the same subject to generate textured 3D models. The generated assets can be integrated directly into Jimeng's canvas and 3D director tools.",
+   "editor_note": "Verify if the Seed3D 3.0 API is globally accessible or limited to specific platforms.",
+   "support": 0.96,
+   "published_at": "2026-12-02T04:57:57+00:00",
+   "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
+   "expires_at": "2026-12-03T16:57:57+00:00",
+   "decision": 1.66,
+   "priority": 7.54895,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "4d9af9f90c561b86",
@@ -4750,8 +4745,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:13:58+00:00",
    "decision": 2.18,
-   "priority": 7.493609,
-   "selection_reason": "Editorial importance; waiting 17.0h"
+   "priority": 7.479699,
+   "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
    "id": "0227abcaf5965cf3",
@@ -4792,8 +4787,8 @@
    "first_seen_at": "2026-12-01T16:37:23.183471+00:00",
    "expires_at": "2026-12-03T04:31:31+00:00",
    "decision": 1.67,
-   "priority": 7.470607,
-   "selection_reason": "Editorial importance; waiting 12.0h"
+   "priority": 7.456713,
+   "selection_reason": "Editorial importance; waiting 12.5h"
   },
   {
    "id": "a03d2a6e10f72f7e",
@@ -4833,8 +4828,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T21:58:01+00:00",
    "decision": 2.18,
-   "priority": 7.458447,
-   "selection_reason": "Editorial importance; waiting 18.5h"
+   "priority": 7.444537,
+   "selection_reason": "Editorial importance; waiting 19.0h"
   },
   {
    "id": "1d23530a250811cd",
@@ -4874,8 +4869,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.41,
-   "priority": 7.411487,
-   "selection_reason": "Editorial importance; waiting 23.0h"
+   "priority": 7.397577,
+   "selection_reason": "Editorial importance; waiting 23.5h"
   },
   {
    "id": "a8344e2e1944174d",
@@ -4902,8 +4897,8 @@
    "first_seen_at": "2026-12-01T13:07:25.317784+00:00",
    "expires_at": "2026-12-03T01:00:01+00:00",
    "decision": 1.68,
-   "priority": 7.37604,
-   "selection_reason": "Editorial importance; waiting 15.5h"
+   "priority": 7.362129,
+   "selection_reason": "Editorial importance; waiting 16.0h"
   },
   {
    "id": "0f997f0a6dec3c9b",
@@ -4930,8 +4925,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:30:08+00:00",
    "decision": 1.76,
-   "priority": 7.361094,
-   "selection_reason": "Editorial importance; waiting 17.0h"
+   "priority": 7.347183,
+   "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
    "id": "53c8da89089711c8",
@@ -4958,8 +4953,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T22:06:42+00:00",
    "decision": 1.78,
-   "priority": 7.329134,
-   "selection_reason": "Editorial importance; waiting 18.5h"
+   "priority": 7.315224,
+   "selection_reason": "Editorial importance; waiting 19.0h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -4986,8 +4981,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 7.294358,
-   "selection_reason": "Editorial importance; waiting 22.0h"
+   "priority": 7.280447,
+   "selection_reason": "Editorial importance; waiting 22.5h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -5015,8 +5010,8 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.259057,
-   "selection_reason": "Editorial importance; waiting 20.0h"
+   "priority": 7.245146,
+   "selection_reason": "Editorial importance; waiting 20.5h"
   },
   {
    "id": "2f341862102f711c",
@@ -5044,8 +5039,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:08:00+00:00",
    "decision": 1.6,
-   "priority": 7.186402,
-   "selection_reason": "Editorial importance; waiting 19.0h"
+   "priority": 7.172492,
+   "selection_reason": "Editorial importance; waiting 19.5h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -5073,8 +5068,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 7.185445,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 7.171535,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -5102,8 +5097,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 7.13972,
-   "selection_reason": "Editorial importance; waiting 22.0h"
+   "priority": 7.12581,
+   "selection_reason": "Editorial importance; waiting 22.5h"
   },
   {
    "id": "d55ba2729a3ea3c9",
@@ -5131,8 +5126,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T14:43:00+00:00",
    "decision": 1.78,
-   "priority": 7.123717,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 7.109807,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
    "id": "47c91450cedbb192",
@@ -5172,66 +5167,42 @@
    "first_seen_at": "2026-12-01T01:07:23.707125+00:00",
    "expires_at": "2026-12-02T07:14:07+00:00",
    "decision": 2.12,
-   "priority": 7.029234,
-   "selection_reason": "Editorial importance; waiting 27.5h"
+   "priority": 7.015324,
+   "selection_reason": "Editorial importance; waiting 28.0h"
   },
   {
-   "id": "b9f86688f0e4ef39",
+   "id": "9f9bbf8b86375a47",
    "item": {
-    "id": "b9f86688f0e4ef39",
-    "title": "Google backtracks on controversial AI training policy",
-    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "source": "TechCrunch",
-    "image": "",
-    "snippet": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-    "published": "2026-11-30T16:44:41+00:00",
+    "id": "9f9bbf8b86375a47",
+    "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+    "url": "https://arxiv.org/abs/2611.41434",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: Shanghai AI Laboratory. Upvotes: 66. Abstract: Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more efficiently, we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step (0.8B, 2B, 4B, 8B, and 9B parameters) for trajectory- and step-level safety evaluation, outperforming closed-source models (e.g., GPT-6.1-Sol) with almost 100x speedup compared to AgentDoG1.5. Finally, we explore a preliminary safe agentic recursive self-improvement method with AgentDoG for auto-alignment. Extensive experimental results indicate that the AgentDoG2 family and the proposed attack method achieve state-of-the-art performance in diverse and complex long-horizon agentic scenarios. All models and datasets are openly released.",
+    "published": "2026-12-01T00:00:00+00:00",
+    "upvotes": 66,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41434.png",
     "images": true,
-    "category": "news",
-    "source_cap": 3
+    "category": "paper",
+    "source_cap": 4
    },
-   "related": [
-    {
-     "id": "2f9382041c1b1769",
-     "title": "Google is changing how it uses your search history for AI training",
-     "url": "https://www.businessinsider.com/google-search-history-ai-training-2026-11",
-     "source": "Business Insider",
-     "image": "https://i.insider.com/6b0dc5ca0b69407d788a7e5d?format=jpeg",
-     "snippet": "Google is rolling out a new control for AI training on search activity. Before, users had to turn off their search history to opt out of AI training. Google said the update is rolling out globally and didn't put a firm timeline on the change. Your Google searches won't have to double as AI training material anymore. On Monday, the tech company announced in a short blog post that it was adjusting i…",
-     "published": "2026-11-30T19:39:27+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    },
-    {
-     "id": "ec929b59765655d2",
-     "title": "Google will allow you to opt out of AI training without losing your search history",
-     "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-     "source": "The Verge",
-     "image": "",
-     "snippet": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
-     "published": "2026-12-01T22:15:33+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
+   "related": [],
    "importance": 7,
    "urgency": "timely",
-   "headline": "Google reverses controversial AI training policy",
-   "post": "Google reversed its AI training policy following criticism from consumer advocates and an investigation by a law firm into its practices.",
-   "editor_note": "Confirm the specific policy changes made by Google and which consumer groups prompted the reversal.",
-   "support": 0.94,
-   "published_at": "2026-11-30T16:44:41+00:00",
-   "first_seen_at": "2026-11-30T17:07:31.304679+00:00",
-   "expires_at": "2026-12-02T04:44:41+00:00",
-   "decision": 1.58,
-   "priority": 6.780052,
-   "selection_reason": "Editorial importance; waiting 35.5h"
+   "headline": "Shanghai AI Lab releases AgentDoG2 framework",
+   "post": "Researchers at Shanghai AI Laboratory released AgentDoG2, an evaluation and alignment framework for emergent risks in long-horizon agent tasks. The models range from 0.8 billion to 9 billion parameters and are openly released.",
+   "editor_note": "Verify model weights availability and license terms on Hugging Face.",
+   "support": 0.93,
+   "published_at": "2026-12-01T00:00:00+00:00",
+   "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
+   "expires_at": "2026-12-05T00:00:00+00:00",
+   "decision": 1.33,
+   "priority": 6.639962,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://yourstory.com/2026/11/karnataka-aim-global-hub-frontier-tech-fadnavi-vision-new-maharashtra": "2026-11-18T04:39:38.475758+00:00",
   "https://www.theinformation.com/briefings/openai-model-helps-find-security-bug-widely-used-code-language": "2026-11-18T05:08:38.893831+00:00",
   "https://www.leiphone.com/category/industrynews/XmEGfhNbrGY3WfbT.html": "2026-11-18T05:40:18.733394+00:00",
   "https://analyticsindiamag.com/ai-news/neysa-deploys-amd-gpu-cluster-in-mumbai-for-ai-training-and-inference": "2026-11-18T06:38:04.896206+00:00",
@@ -5564,79 +5535,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes": "2026-12-02T03:07:49.047475+00:00",
   "https://36kr.com/newsflashes/4094427285258756?f=rss": "2026-12-02T03:37:53.749698+00:00",
   "https://www.theinformation.com/briefings/aws-unveils-new-trainium3-chip-boosts-ai-response-times": "2026-12-02T04:08:00.085736+00:00",
-  "https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html": "2026-12-02T04:38:04.613834+00:00"
+  "https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html": "2026-12-02T04:38:04.613834+00:00",
+  "https://huggingface.co/blog/allenai/dr-tulu2": "2026-12-02T05:07:56.465300+00:00"
  },
  "details_daily": {
   "date": "2026-12-02",
-  "count": 0,
+  "count": 1,
   "takes": 8
  },
  "triage": {
-  "165f0f74b59e8cf8": {
-   "imp": 1.28,
-   "ai": null,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
-  "a7589dcbc58702b8": {
-   "imp": 2.52,
-   "ai": 0.95,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
-  "aaf59c36c8ae22ac": {
-   "imp": 1.79,
-   "ai": 0.99,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
-  "74ae2686b36cd7ea": {
-   "imp": 0.43,
-   "ai": 0.29,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
-  "a9bbbe67167df599": {
-   "imp": 2.06,
-   "ai": 0.93,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
-  "5d2136f5d5683013": {
-   "imp": 1.88,
-   "ai": 0.77,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
-  "f3f6304a8cca8254": {
-   "imp": 1.46,
-   "ai": null,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
-  "7f868fc24608adcc": {
-   "imp": 0.12,
-   "ai": 0.01,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
-  "6d2a40f34c7e776b": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
-  "8a213de666614eee": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
-  "95d36c9fac8cca32": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
-  "f3349335f15c963a": {
-   "imp": 0.91,
-   "ai": 0.73,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
-  "49b80d2d054c6f28": {
-   "imp": 2.27,
-   "ai": 0.87,
-   "ts": "2026-11-24T05:07:24.074142+00:00"
-  },
   "2358da39b7fc773d": {
    "imp": 1.14,
    "ai": 0.86,
@@ -25491,6 +25398,81 @@
    "imp": 0.11,
    "ai": 0.01,
    "ts": "2026-12-02T04:37:22.266528+00:00"
+  },
+  "b1f2a8fd27440b46": {
+   "imp": 1.66,
+   "ai": 0.96,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "e8dd1c0819235b18": {
+   "imp": 0.59,
+   "ai": 0.41,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "d8ce46498058e5b5": {
+   "imp": 1.32,
+   "ai": 0.96,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "220adadd33f188db": {
+   "imp": 1.06,
+   "ai": 0.87,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "d80162a2ccaf3895": {
+   "imp": 2.36,
+   "ai": 0.97,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "b61915376cd02b40": {
+   "imp": 1.48,
+   "ai": 0.86,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "9f9bbf8b86375a47": {
+   "imp": 1.33,
+   "ai": null,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "83745575443d80ca": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "9c6f829c89f591ab": {
+   "imp": 0.94,
+   "ai": 0.74,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "b32ff4de30950888": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "1c8f06241f4d0533": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "2be4332cb1c05117": {
+   "imp": 0.46,
+   "ai": 0.08,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "a14a102560b905e8": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "0966a4d46d567396": {
+   "imp": 0.19,
+   "ai": 0.12,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
+  },
+  "8edf70f3407fece2": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-02T05:07:25.019630+00:00"
   }
  }
 }
