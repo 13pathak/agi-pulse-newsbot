@@ -1,15 +1,5 @@
 {
  "seen": {
-  "0170a0f23e6d5b97": "2026-11-25T12:37:23.202578+00:00",
-  "1848fef936efeea6": "2026-11-25T12:37:23.202578+00:00",
-  "6069ebc63820d2ba": "2026-11-25T12:37:23.202578+00:00",
-  "03b1cffc0306fc61": "2026-11-25T12:37:23.202578+00:00",
-  "b4817ec40d9dcf2e": "2026-11-25T12:37:23.202578+00:00",
-  "e3875802d3ff9f5c": "2026-11-25T12:37:23.202578+00:00",
-  "32c88bb7de856ddb": "2026-11-25T12:37:23.202578+00:00",
-  "45d6d14cd9d6d7f5": "2026-11-25T12:37:23.202578+00:00",
-  "f1e879198cf3f2ec": "2026-11-25T12:37:23.202578+00:00",
-  "bbd6b86593133d27": "2026-11-25T12:37:23.202578+00:00",
   "011fdd78bedb36d1": "2026-11-25T13:07:25.190462+00:00",
   "9099c1af907e2abc": "2026-11-25T13:07:25.190462+00:00",
   "bb246a3f102f5b95": "2026-11-25T13:07:25.190462+00:00",
@@ -1480,13 +1470,16 @@
   "84dbed988594ff18": "2026-12-02T12:07:23.855637+00:00",
   "19791234d24e5b17": "2026-12-02T12:07:23.855637+00:00",
   "c09c42aedab8c167": "2026-12-02T12:07:23.855637+00:00",
-  "3941fbaefbc5769c": "2026-12-02T12:07:23.855637+00:00"
+  "3941fbaefbc5769c": "2026-12-02T12:07:23.855637+00:00",
+  "fc33f5f20ad45d94": "2026-12-02T12:37:29.083511+00:00",
+  "add889dd973892ec": "2026-12-02T12:37:29.083511+00:00",
+  "17d6c3dce0053195": "2026-12-02T12:37:29.083511+00:00",
+  "75b36f5df335fcf4": "2026-12-02T12:37:29.083511+00:00",
+  "0fbb04e0ceb9b8d8": "2026-12-02T12:37:29.083511+00:00",
+  "896da53bd66e31ec": "2026-12-02T12:37:29.083511+00:00",
+  "efa72a0b70542889": "2026-12-02T12:37:29.083511+00:00"
  },
  "covered": [
-  {
-   "headline": "Bodhan AI launched for Indian education infrastructure",
-   "ts": "2026-11-30T12:37:27.515786+00:00"
-  },
   {
    "headline": "China releases national ethical guidelines for smart robot R&D",
    "ts": "2026-11-30T13:07:22.481619+00:00"
@@ -1738,11 +1731,15 @@
   {
    "headline": "Azim Premji channels 1.5 billion dollars into venture fund",
    "ts": "2026-12-02T12:07:23.855637+00:00"
+  },
+  {
+   "headline": "Xiaomi launches Xiaomi-Robotics-U1 embodied AI model",
+   "ts": "2026-12-02T12:37:29.083511+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-02",
-  "count": 23
+  "count": 24
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4566,35 +4563,6 @@
  },
  "pending": [
   {
-   "id": "efa72a0b70542889",
-   "item": {
-    "id": "efa72a0b70542889",
-    "title": "小米发布Xiaomi-Robotics-U1",
-    "url": "https://36kr.com/newsflashes/4094916401595143?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "36氪获悉，今天，小米发布Xiaomi-Robotics-U1：面向具身智能，将基于机器人状态的多视角场景生成，与基于指令的通用多视角编辑统一在同一个模型中。作为具身领域首个通用多视角生成与编辑模型，Xiaomi-Robotics-U1支持迁移、替换、添加、移除、移动五类操作，让一句自然语言指令，同时作用于机器人的头部与双腕观测。",
-    "published": "2026-12-02T10:04:22+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Xiaomi launches Xiaomi-Robotics-U1 embodied AI model",
-   "post": "Xiaomi released Xiaomi-Robotics-U1, an embodied AI model that combines multi-view scene generation and instruction-based editing to handle tasks using natural language commands.",
-   "editor_note": "Check the exact supported operations and capabilities detailed in the Xiaomi-Robotics-U1 release announcement.",
-   "support": 0.94,
-   "published_at": "2026-12-02T10:04:22+00:00",
-   "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
-   "expires_at": "2026-12-03T22:04:22+00:00",
-   "decision": 1.84,
-   "priority": 7.681359,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
-  },
-  {
    "id": "8b2e8b6d085fd5ee",
    "item": {
     "id": "8b2e8b6d085fd5ee",
@@ -4620,8 +4588,66 @@
    "first_seen_at": "2026-12-02T08:37:23.935896+00:00",
    "expires_at": "2026-12-03T20:17:25+00:00",
    "decision": 1.44,
-   "priority": 7.592276,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.609687,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
+  },
+  {
+   "id": "1df2fa9ff0f66dc9",
+   "item": {
+    "id": "1df2fa9ff0f66dc9",
+    "title": "韩国将推出基于本国AI模型的公共服务",
+    "url": "https://36kr.com/newsflashes/4095050277159687?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "韩国科学技术信息通信部2日说，韩国本月15日将推出基于本国人工智能（AI）模型打造的免费公共服务。据韩联社报道，这个名为“全民AI”的项目由韩国政府主导，由SK电信公司、韩国电信公司和多音通讯公司三大通信运营商研发。目前，技术人员还在进行调试，为服务最终上线作准备。（新华社）",
+    "published": "2026-12-02T12:20:33+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "South Korea launches public AI service",
+   "post": "South Korea will launch a free public AI service named All-User AI on December 15, developed by major telecom operators including SK Telecom, KT, and LG Uplus.",
+   "editor_note": "Verify the exact English name of LG Uplus or the third carrier if translating from the Korean news report.",
+   "support": 0.75,
+   "published_at": "2026-12-02T12:20:33+00:00",
+   "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
+   "expires_at": "2026-12-04T00:20:33+00:00",
+   "decision": 1.56,
+   "priority": 7.51216,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "3a1a4d0318b18032",
+   "item": {
+    "id": "3a1a4d0318b18032",
+    "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+    "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。 作者丨 齐铖湧 编辑丨岑 峰 半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。 同一场会上，伯克利和英伟达展示了 GaP 框架，用多个智能体把独立技能组装成可执行的机器人程序；英伟达新发布的 GR00T 2 也开放了 API，专门供上层推理模型调度技能。 图：CoRL 2026 官方博客头图 “大模型编排＋技能库调用”，已经是巨头们的共同动作。 榜单那边的变化更直接。 GPT-6 Astra 在具身领域小试牛刀，零训练冲上 RoboDojo，得分超过榜上全部 40 个专为机器人训练的策略。官方只好改规则，把 Agent 单独列成一个榜。 开源社区也有动静。一份 84 页的 Agentic Robotics 综述冲上 Hugging Face 热度榜第一。 此前声量很高的 VLA 和世界模型公司，这段时间反倒安静了不少。 顶会、benchmark、开源社区，都在往同一个架构上靠：System 0/1/2 。 S2 负责语义理解与任务规划，S1 提供 VLA、WAM 等技能，S0 负责本体的实时控制。 这背后的逻辑是：大语言模型在文字世界中无所不能，但物理世界没有撤回键。过去大家比谁能完成一个单点动作，现在比谁能把一件繁琐的事，连续稳定地从头做到尾。 最近，这条赛道上有了一个新成绩。 清华系具身大脑公司千诀科技， 其研发 的机器人操作智能体 PoliAct1-Preview，在 LADDER-Lite 上拿到 75.7% 的任务成功…",
+    "published": "2026-12-02T10:23:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Qianjue Technology scores high on LADDER-Lite",
+   "post": "Qianjue Technology's PoliAct1-Preview robotic operating agent achieved a 75.7% task success rate on the LADDER-Lite benchmark.",
+   "editor_note": "Confirm the English company name for Qianjue Technology and verify the specific benchmark metric details.",
+   "support": 0.92,
+   "published_at": "2026-12-02T10:23:00+00:00",
+   "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
+   "expires_at": "2026-12-03T22:23:00+00:00",
+   "decision": 1.63,
+   "priority": 7.481072,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "3e52b205a04afe76",
@@ -4648,8 +4674,8 @@
    "first_seen_at": "2026-12-02T12:07:23.855637+00:00",
    "expires_at": "2026-12-03T23:56:33+00:00",
    "decision": 1.37,
-   "priority": 7.451645,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.469056,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "4d9af9f90c561b86",
@@ -4676,8 +4702,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:13:58+00:00",
    "decision": 2.18,
-   "priority": 7.285263,
-   "selection_reason": "Editorial importance; waiting 24.5h"
+   "priority": 7.271334,
+   "selection_reason": "Editorial importance; waiting 25.0h"
   },
   {
    "id": "0227abcaf5965cf3",
@@ -4718,8 +4744,8 @@
    "first_seen_at": "2026-12-01T16:37:23.183471+00:00",
    "expires_at": "2026-12-03T04:31:31+00:00",
    "decision": 1.67,
-   "priority": 7.262277,
-   "selection_reason": "Editorial importance; waiting 19.5h"
+   "priority": 7.248348,
+   "selection_reason": "Editorial importance; waiting 20.0h"
   },
   {
    "id": "a03d2a6e10f72f7e",
@@ -4759,8 +4785,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T21:58:01+00:00",
    "decision": 2.18,
-   "priority": 7.250101,
-   "selection_reason": "Editorial importance; waiting 26.0h"
+   "priority": 7.236172,
+   "selection_reason": "Editorial importance; waiting 26.5h"
   },
   {
    "id": "1d23530a250811cd",
@@ -4800,8 +4826,8 @@
    "first_seen_at": "2026-12-01T05:37:25.153753+00:00",
    "expires_at": "2026-12-02T17:30:59+00:00",
    "decision": 2.41,
-   "priority": 7.203142,
-   "selection_reason": "Editorial importance; waiting 30.5h"
+   "priority": 7.189212,
+   "selection_reason": "Editorial importance; waiting 31.0h"
   },
   {
    "id": "a8344e2e1944174d",
@@ -4828,8 +4854,8 @@
    "first_seen_at": "2026-12-01T13:07:25.317784+00:00",
    "expires_at": "2026-12-03T01:00:01+00:00",
    "decision": 1.68,
-   "priority": 7.167694,
-   "selection_reason": "Editorial importance; waiting 23.0h"
+   "priority": 7.153765,
+   "selection_reason": "Editorial importance; waiting 23.5h"
   },
   {
    "id": "0f997f0a6dec3c9b",
@@ -4856,8 +4882,8 @@
    "first_seen_at": "2026-12-01T11:37:23.596793+00:00",
    "expires_at": "2026-12-02T23:30:08+00:00",
    "decision": 1.76,
-   "priority": 7.152748,
-   "selection_reason": "Editorial importance; waiting 24.5h"
+   "priority": 7.138819,
+   "selection_reason": "Editorial importance; waiting 25.0h"
   },
   {
    "id": "53c8da89089711c8",
@@ -4884,8 +4910,8 @@
    "first_seen_at": "2026-12-01T10:07:26.254712+00:00",
    "expires_at": "2026-12-02T22:06:42+00:00",
    "decision": 1.78,
-   "priority": 7.120788,
-   "selection_reason": "Editorial importance; waiting 26.0h"
+   "priority": 7.106859,
+   "selection_reason": "Editorial importance; waiting 26.5h"
   },
   {
    "id": "3dd2089c980382f8",
@@ -4912,8 +4938,36 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:27:35+00:00",
    "decision": 1.98,
-   "priority": 7.086012,
-   "selection_reason": "Editorial importance; waiting 29.5h"
+   "priority": 7.072083,
+   "selection_reason": "Editorial importance; waiting 30.0h"
+  },
+  {
+   "id": "4ffb22acd8b6836f",
+   "item": {
+    "id": "4ffb22acd8b6836f",
+    "title": "AWS Turns to DuckDB to Speed Up Data Queries for AI Agents",
+    "url": "https://analyticsindiamag.com/ai-news/aws-turns-to-duckdb-to-speed-up-data-queries-for-ai-agents",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796203548574-65w212.webp",
+    "snippet": "Amazon Web Services (AWS) has integrated the open-source analytics engine DuckDB into Amazon Athena, its service for querying data stored in Amazon S3. The company said the change would help AI agents run queries faster and at lower cost. It also plans to bring DuckDB to Amazon EMR and Amazon Redshift. AWS said Athena queries powered by DuckDB ran up to twice as fast as those using Athena engine v…",
+    "published": "2026-12-02T09:55:33+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "AWS integrates DuckDB into Amazon Athena for AI agents",
+   "post": "Amazon Web Services integrated DuckDB into Amazon Athena to help AI agents execute data queries at lower cost and up to twice as fast as version 2.",
+   "editor_note": "Confirm the performance benchmarks and planned rollouts for EMR and Redshift.",
+   "support": 0.82,
+   "published_at": "2026-12-02T09:55:33+00:00",
+   "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
+   "expires_at": "2026-12-03T21:55:33+00:00",
+   "decision": 1.38,
+   "priority": 7.041356,
+   "selection_reason": "Editorial importance; waiting 2.5h"
   },
   {
    "id": "01d29b9c0c3112b9",
@@ -4941,36 +4995,8 @@
    "first_seen_at": "2026-12-01T08:37:25.356937+00:00",
    "expires_at": "2026-12-02T20:25:44+00:00",
    "decision": 1.71,
-   "priority": 7.050711,
-   "selection_reason": "Editorial importance; waiting 27.5h"
-  },
-  {
-   "id": "4ffb22acd8b6836f",
-   "item": {
-    "id": "4ffb22acd8b6836f",
-    "title": "AWS Turns to DuckDB to Speed Up Data Queries for AI Agents",
-    "url": "https://analyticsindiamag.com/ai-news/aws-turns-to-duckdb-to-speed-up-data-queries-for-ai-agents",
-    "source": "Analytics India Magazine",
-    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1796203548574-65w212.webp",
-    "snippet": "Amazon Web Services (AWS) has integrated the open-source analytics engine DuckDB into Amazon Athena, its service for querying data stored in Amazon S3. The company said the change would help AI agents run queries faster and at lower cost. It also plans to bring DuckDB to Amazon EMR and Amazon Redshift. AWS said Athena queries powered by DuckDB ran up to twice as fast as those using Athena engine v…",
-    "published": "2026-12-02T09:55:33+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "AWS integrates DuckDB into Amazon Athena for AI agents",
-   "post": "Amazon Web Services integrated DuckDB into Amazon Athena to help AI agents execute data queries at lower cost and up to twice as fast as version 2.",
-   "editor_note": "Confirm the performance benchmarks and planned rollouts for EMR and Redshift.",
-   "support": 0.82,
-   "published_at": "2026-12-02T09:55:33+00:00",
-   "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
-   "expires_at": "2026-12-03T21:55:33+00:00",
-   "decision": 1.38,
-   "priority": 7.023944,
-   "selection_reason": "Editorial importance; waiting 2.0h"
+   "priority": 7.036782,
+   "selection_reason": "Editorial importance; waiting 28.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -4999,8 +5025,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.004529,
-   "selection_reason": "Editorial importance; waiting 7.0h"
+   "priority": 7.030646,
+   "selection_reason": "Editorial importance; waiting 7.5h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5029,8 +5055,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.004305,
-   "selection_reason": "Editorial importance; waiting 3.0h"
+   "priority": 7.030423,
+   "selection_reason": "Editorial importance; waiting 3.5h"
   },
   {
    "id": "2f341862102f711c",
@@ -5058,8 +5084,8 @@
    "first_seen_at": "2026-12-01T09:37:23.092266+00:00",
    "expires_at": "2026-12-02T19:08:00+00:00",
    "decision": 1.6,
-   "priority": 6.978057,
-   "selection_reason": "Editorial importance; waiting 26.5h"
+   "priority": 6.964127,
+   "selection_reason": "Editorial importance; waiting 27.0h"
   },
   {
    "id": "5f3a962fbf36ac58",
@@ -5087,8 +5113,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T17:03:32+00:00",
    "decision": 1.77,
-   "priority": 6.9771,
-   "selection_reason": "Editorial importance; waiting 31.0h"
+   "priority": 6.963171,
+   "selection_reason": "Editorial importance; waiting 31.5h"
   },
   {
    "id": "2a9dfae4967245dc",
@@ -5116,8 +5142,8 @@
    "first_seen_at": "2026-12-01T06:37:22.853535+00:00",
    "expires_at": "2026-12-02T18:17:34+00:00",
    "decision": 1.53,
-   "priority": 6.931375,
-   "selection_reason": "Editorial importance; waiting 29.5h"
+   "priority": 6.917445,
+   "selection_reason": "Editorial importance; waiting 30.0h"
   },
   {
    "id": "d55ba2729a3ea3c9",
@@ -5145,8 +5171,8 @@
    "first_seen_at": "2026-12-01T05:07:27.824989+00:00",
    "expires_at": "2026-12-02T14:43:00+00:00",
    "decision": 1.78,
-   "priority": 6.915371,
-   "selection_reason": "Editorial importance; waiting 31.0h"
+   "priority": 6.901442,
+   "selection_reason": "Editorial importance; waiting 31.5h"
   }
  ],
  "details_queue": [],
@@ -5483,124 +5509,15 @@
   "https://36kr.com/newsflashes/4094615182869253?f=rss": "2026-12-02T10:38:14.179683+00:00",
   "https://36kr.com/newsflashes/4094972044034564?f=rss": "2026-12-02T11:08:09.579856+00:00",
   "https://analyticsindiamag.com/ai-news/openai-is-giving-away-25-million-in-aws-credits-to-help-businesses-fight-cyber-threats": "2026-12-02T11:38:19.689482+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-02/billionaire-premji-pumps-1-5-billion-into-venture-firm-to-back-ai-hardware": "2026-12-02T12:07:59.920819+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-02/billionaire-premji-pumps-1-5-billion-into-venture-firm-to-back-ai-hardware": "2026-12-02T12:07:59.920819+00:00",
+  "https://36kr.com/newsflashes/4094916401595143?f=rss": "2026-12-02T12:38:07.850797+00:00"
  },
  "details_daily": {
   "date": "2026-12-02",
   "count": 3,
-  "takes": 19
+  "takes": 20
  },
  "triage": {
-  "0136549375eebe94": {
-   "imp": 1.83,
-   "ai": 0.82,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "fb7a1ad02384f987": {
-   "imp": 2.21,
-   "ai": null,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "4d4f41c7508663e5": {
-   "imp": 1.26,
-   "ai": null,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "8bca3e7a606e0835": {
-   "imp": 0.96,
-   "ai": 0.69,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "91296b1e5dd4b66a": {
-   "imp": 1.97,
-   "ai": 0.91,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "e085892a413455ed": {
-   "imp": 2.09,
-   "ai": 0.95,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "07dd3808672d6d24": {
-   "imp": 2.11,
-   "ai": 0.92,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "8a3e7646b3144c62": {
-   "imp": 1.99,
-   "ai": 0.87,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "db7aed03aba8d3b3": {
-   "imp": 1.66,
-   "ai": 0.79,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "42bbfe1296304577": {
-   "imp": 1.37,
-   "ai": 0.84,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "76d3b88fe8102e26": {
-   "imp": 0.47,
-   "ai": 0.13,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "991ea907c94c8d5f": {
-   "imp": 0.36,
-   "ai": 0.04,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "e114ebff3cd2c160": {
-   "imp": 2.11,
-   "ai": 0.96,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "af86aff9efe7e019": {
-   "imp": 0.79,
-   "ai": 0.22,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "fcbfbff1b9aab0a3": {
-   "imp": 1.69,
-   "ai": 0.74,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "0f2b53a8fbc427f7": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "ace8025d57bb8338": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "f7f290bd483ef508": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "e74bbdb42ee06fd0": {
-   "imp": 0.15,
-   "ai": 0.04,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "e1cc5245ce5001b0": {
-   "imp": 0.38,
-   "ai": 0.07,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "62eb515cae512a0f": {
-   "imp": 0.26,
-   "ai": 0.05,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
-  "50c5651919f427e8": {
-   "imp": 0.08,
-   "ai": 0.03,
-   "ts": "2026-11-24T12:37:22.657831+00:00"
-  },
   "bd235dd9703f225e": {
    "imp": 1.35,
    "ai": null,
@@ -25295,6 +25212,101 @@
    "imp": 0.4,
    "ai": 0.06,
    "ts": "2026-12-02T12:07:23.855637+00:00"
+  },
+  "17d6c3dce0053195": {
+   "imp": 1.39,
+   "ai": 0.82,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "896da53bd66e31ec": {
+   "imp": 0.73,
+   "ai": null,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "75b36f5df335fcf4": {
+   "imp": 0.97,
+   "ai": null,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "add889dd973892ec": {
+   "imp": 1.76,
+   "ai": 0.92,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "09a47fa35a9518b6": {
+   "imp": 0.32,
+   "ai": 0.2,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "0fbb04e0ceb9b8d8": {
+   "imp": 1.51,
+   "ai": 0.93,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "1df2fa9ff0f66dc9": {
+   "imp": 1.56,
+   "ai": 0.95,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "3a1a4d0318b18032": {
+   "imp": 1.63,
+   "ai": 0.96,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "fc33f5f20ad45d94": {
+   "imp": 2.63,
+   "ai": 0.96,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "dc9f1ecd9a2079f4": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "357af6cef7b433b1": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "fc752407a2d175f7": {
+   "imp": 0.15,
+   "ai": 0.03,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "1ddc24efd22c48eb": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "7a49b78f9e99e499": {
+   "imp": 0.17,
+   "ai": 0.06,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "8855218f8cdb124b": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "60f77174ce1bcacc": {
+   "imp": 0.09,
+   "ai": 0.05,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "b7b7dbde30762284": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "a820de8897626143": {
+   "imp": 0.41,
+   "ai": 0.07,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
+  },
+  "6a2d25a8cfcf910c": {
+   "imp": 0.17,
+   "ai": 0.08,
+   "ts": "2026-12-02T12:37:29.083511+00:00"
   }
  }
 }
