@@ -1,10 +1,5 @@
 {
  "seen": {
-  "e049fb826abb6846": "2026-11-26T04:07:21.375652+00:00",
-  "36d9ba051dbfb455": "2026-11-26T04:07:21.375652+00:00",
-  "bf76c753f6159652": "2026-11-26T04:07:21.375652+00:00",
-  "34aac04b8993d570": "2026-11-26T04:07:21.375652+00:00",
-  "68265e3c06355ddc": "2026-11-26T04:07:21.375652+00:00",
   "e41fb7bc1bf33dc4": "2026-11-26T05:07:26.458046+00:00",
   "3dcda4a52a941205": "2026-11-26T05:07:26.458046+00:00",
   "bea656668ed1084c": "2026-11-26T05:07:26.458046+00:00",
@@ -1508,13 +1503,18 @@
   "9c5b7cb2b0af9a92": "2026-12-03T03:37:22.061124+00:00",
   "169e66e337519b20": "2026-12-03T03:37:22.061124+00:00",
   "e61d7f55c38a1f28": "2026-12-03T03:37:22.061124+00:00",
-  "8dc8f5fa78e2edcb": "2026-12-03T03:37:22.061124+00:00"
+  "8dc8f5fa78e2edcb": "2026-12-03T03:37:22.061124+00:00",
+  "e80de837c7d1136a": "2026-12-03T04:07:27.008146+00:00",
+  "2d40977b8585cbb9": "2026-12-03T04:07:27.008146+00:00",
+  "baaef751c628cfbe": "2026-12-03T04:07:27.008146+00:00",
+  "a4cb159afbb0873d": "2026-12-03T04:07:27.008146+00:00",
+  "828ad60960451e69": "2026-12-03T04:07:27.008146+00:00",
+  "a2a9650a33420313": "2026-12-03T04:07:27.008146+00:00",
+  "adc1a92ef8a5ef63": "2026-12-03T04:07:27.008146+00:00",
+  "6427f9ffb469cf08": "2026-12-03T04:07:27.008146+00:00",
+  "de5c34ea27e98e70": "2026-12-03T04:07:27.008146+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic delays new model and calls for safety halts",
-   "ts": "2026-12-01T04:07:26.943494+00:00"
-  },
   {
    "headline": "Anthropic finds flaws in post quantum encryption standards",
    "ts": "2026-12-01T04:37:25.122160+00:00"
@@ -1770,11 +1770,15 @@
   {
    "headline": "Nvidia CEO addresses chip diversion reports",
    "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  {
+   "headline": "US House Committee criticizes Nvidia on security",
+   "ts": "2026-12-03T04:07:27.008146+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-03",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4661,6 +4665,35 @@
  },
  "pending": [
   {
+   "id": "b5125c3f239458cd",
+   "item": {
+    "id": "b5125c3f239458cd",
+    "title": "吉利等入股阿里Qwen前负责人名下语用科技",
+    "url": "https://36kr.com/newsflashes/4095898039812616?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，天眼查App显示，近日，语用（上海）科技有限公司发生工商变更，新增吉利共创叁拾柒号投资（天津）合伙企业（有限合伙）、安徽华业启成股权投资合伙企业（有限合伙）等为股东，同时，注册资本由125万人民币增至约127万人民币。该公司成立于2026年5月，法定代表人为阿里Qwen前负责人林俊旸，经营范围包括软件开发、软件销售、数据处理服务等，现由上海卜拉格科技有限公司、上海格物致用管理咨询合伙企业（有限合伙）、林俊旸及上述新增股东等共同持股。",
+    "published": "2026-12-03T03:47:46+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Ex-Alibaba Qwen head startup adds new investors",
+   "post": "Pragmatic Technology, founded by former Alibaba Qwen head Lin Junyang, increased its registered capital to approximately 1.27 million yuan with backing from Geely and Anhui Huaye Qicheng.",
+   "editor_note": "Confirm registration increase details and new equity partners from the corporate registry update.",
+   "support": 0.78,
+   "published_at": "2026-12-03T03:47:46+00:00",
+   "first_seen_at": "2026-12-03T04:07:27.008146+00:00",
+   "expires_at": "2026-12-04T15:47:46+00:00",
+   "decision": 1.49,
+   "priority": 8.487554,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
    "id": "ec369d05fcb5b35d",
    "item": {
     "id": "ec369d05fcb5b35d",
@@ -4698,8 +4731,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T02:36:24+00:00",
    "decision": 1.66,
-   "priority": 8.441774,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "priority": 8.427847,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "3833997be95fe08b",
@@ -4739,8 +4772,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 8.399634,
-   "selection_reason": "Editorial importance; waiting 11.5h"
+   "priority": 8.420525,
+   "selection_reason": "Editorial importance; waiting 12.0h"
   },
   {
    "id": "a069c98d660d404c",
@@ -4767,36 +4800,8 @@
    "first_seen_at": "2026-12-02T14:07:28.792194+00:00",
    "expires_at": "2026-12-04T00:00:00+00:00",
    "decision": 1.96,
-   "priority": 8.327858,
-   "selection_reason": "Editorial importance; waiting 13.5h"
-  },
-  {
-   "id": "d34106b09ab5a0bd",
-   "item": {
-    "id": "d34106b09ab5a0bd",
-    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "source": "The Verge",
-    "image": "",
-    "snippet": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
-    "published": "2026-12-02T16:00:00+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Meta bans unlabeled realistic AI images from Instagram recommendations",
-   "post": "Meta is expanding AI labeling requirements on Instagram and Facebook to include photorealistic images. Under the new rules, unlabeled realistic AI content will be ineligible to appear in user recommendations.",
-   "editor_note": "Verify effective rollout date for the recommendation restriction.",
-   "support": 0.96,
-   "published_at": "2026-12-02T16:00:00+00:00",
-   "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
-   "expires_at": "2026-12-04T04:00:00+00:00",
-   "decision": 1.56,
-   "priority": 7.915587,
-   "selection_reason": "Time-sensitive story; waiting 11.5h"
+   "priority": 8.317413,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "bc8abd7e88201a59",
@@ -4823,8 +4828,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T00:59:04+00:00",
    "decision": 2.4,
-   "priority": 7.643379,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 7.629452,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -4852,8 +4857,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 7.504224,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.521633,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "6f2d070ccc93398c",
@@ -4880,8 +4885,64 @@
    "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
    "expires_at": "2026-12-04T08:15:37+00:00",
    "decision": 1.74,
-   "priority": 7.469218,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.486627,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
+  },
+  {
+   "id": "d34106b09ab5a0bd",
+   "item": {
+    "id": "d34106b09ab5a0bd",
+    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "source": "The Verge",
+    "image": "",
+    "snippet": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+    "published": "2026-12-02T16:00:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Meta bans unlabeled realistic AI images from Instagram recommendations",
+   "post": "Meta is expanding AI labeling requirements on Instagram and Facebook to include photorealistic images. Under the new rules, unlabeled realistic AI content will be ineligible to appear in user recommendations.",
+   "editor_note": "Verify effective rollout date for the recommendation restriction.",
+   "support": 0.96,
+   "published_at": "2026-12-02T16:00:00+00:00",
+   "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
+   "expires_at": "2026-12-04T04:00:00+00:00",
+   "decision": 1.56,
+   "priority": 7.432996,
+   "selection_reason": "Editorial importance; waiting 12.0h"
+  },
+  {
+   "id": "6e50bde3818874d4",
+   "item": {
+    "id": "6e50bde3818874d4",
+    "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+    "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+    "source": "The Guardian",
+    "image": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=71edfc34b5309cd8ed4f61c6b42843d1",
+    "snippet": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. M…",
+    "published": "2026-12-03T03:00:38+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "China regulator introduces measures against vulgar AI microdramas",
+   "post": "China's broadcasting regulator has introduced new measures to curb vulgar and homogeneous AI-generated microdramas following a rapid surge in releases.",
+   "editor_note": "Verify the name of the specific regulator issuing the microdrama measures if available.",
+   "support": 0.94,
+   "published_at": "2026-12-03T03:00:38+00:00",
+   "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
+   "expires_at": "2026-12-04T15:00:38+00:00",
+   "decision": 1.11,
+   "priority": 7.401632,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -4910,8 +4971,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.405596,
-   "selection_reason": "Editorial importance; waiting 18.5h"
+   "priority": 7.400373,
+   "selection_reason": "Editorial importance; waiting 19.0h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -4938,36 +4999,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 7.396047,
-   "selection_reason": "Editorial importance; waiting 12.5h"
-  },
-  {
-   "id": "6e50bde3818874d4",
-   "item": {
-    "id": "6e50bde3818874d4",
-    "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-    "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-    "source": "The Guardian",
-    "image": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=71edfc34b5309cd8ed4f61c6b42843d1",
-    "snippet": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. M…",
-    "published": "2026-12-03T03:00:38+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "China regulator introduces measures against vulgar AI microdramas",
-   "post": "China's broadcasting regulator has introduced new measures to curb vulgar and homogeneous AI-generated microdramas following a rapid surge in releases.",
-   "editor_note": "Verify the name of the specific regulator issuing the microdrama measures if available.",
-   "support": 0.94,
-   "published_at": "2026-12-03T03:00:38+00:00",
-   "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
-   "expires_at": "2026-12-04T15:00:38+00:00",
-   "decision": 1.11,
-   "priority": 7.384223,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.385602,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "1df2fa9ff0f66dc9",
@@ -4995,8 +5028,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-04T00:20:33+00:00",
    "decision": 1.56,
-   "priority": 7.345547,
-   "selection_reason": "Editorial importance; waiting 15.0h"
+   "priority": 7.33162,
+   "selection_reason": "Editorial importance; waiting 15.5h"
   },
   {
    "id": "3a1a4d0318b18032",
@@ -5024,8 +5057,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-03T22:23:00+00:00",
    "decision": 1.63,
-   "priority": 7.314459,
-   "selection_reason": "Editorial importance; waiting 15.0h"
+   "priority": 7.300532,
+   "selection_reason": "Editorial importance; waiting 15.5h"
   },
   {
    "id": "3e52b205a04afe76",
@@ -5052,8 +5085,8 @@
    "first_seen_at": "2026-12-02T12:07:23.855637+00:00",
    "expires_at": "2026-12-03T23:56:33+00:00",
    "decision": 1.37,
-   "priority": 7.271103,
-   "selection_reason": "Editorial importance; waiting 15.5h"
+   "priority": 7.257176,
+   "selection_reason": "Editorial importance; waiting 16.0h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5080,8 +5113,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 7.254525,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 7.24408,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "4ffb22acd8b6836f",
@@ -5108,8 +5141,8 @@
    "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
    "expires_at": "2026-12-03T21:55:33+00:00",
    "decision": 1.38,
-   "priority": 7.218418,
-   "selection_reason": "Editorial importance; waiting 17.5h"
+   "priority": 7.204491,
+   "selection_reason": "Editorial importance; waiting 18.0h"
   },
   {
    "id": "8b2e8b6d085fd5ee",
@@ -5137,8 +5170,8 @@
    "first_seen_at": "2026-12-02T08:37:23.935896+00:00",
    "expires_at": "2026-12-03T20:17:25+00:00",
    "decision": 1.44,
-   "priority": 7.192986,
-   "selection_reason": "Editorial importance; waiting 19.0h"
+   "priority": 7.179059,
+   "selection_reason": "Editorial importance; waiting 19.5h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5167,8 +5200,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.155596,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 7.150373,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   },
   {
    "id": "0227abcaf5965cf3",
@@ -5209,8 +5242,8 @@
    "first_seen_at": "2026-12-01T16:37:23.183471+00:00",
    "expires_at": "2026-12-03T04:31:31+00:00",
    "decision": 1.67,
-   "priority": 6.831736,
-   "selection_reason": "Editorial importance; waiting 35.0h"
+   "priority": 6.817809,
+   "selection_reason": "Editorial importance; waiting 35.5h"
   }
  ],
  "details_queue": [],
@@ -5552,59 +5585,15 @@
   "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training": "2026-12-03T02:09:56.108734+00:00",
   "https://36kr.com/newsflashes/4095769201689349?f=rss": "2026-12-03T02:38:09.183223+00:00",
   "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack": "2026-12-03T03:08:12.411301+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion": "2026-12-03T03:39:04.392823+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion": "2026-12-03T03:39:04.392823+00:00",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-showed-pattern-of-disregard-for-national-security-endangered-us-ai-lead-us-house-select-committee-on-china/articleshow/136398975.cms": "2026-12-03T04:08:06.694723+00:00"
  },
  "details_daily": {
   "date": "2026-12-03",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "144ea93b11753653": {
-   "imp": 0.61,
-   "ai": 0.74,
-   "ts": "2026-11-25T04:07:21.543328+00:00"
-  },
-  "ed8bd6c18d1ee80d": {
-   "imp": 1.1,
-   "ai": 0.87,
-   "ts": "2026-11-25T04:07:21.543328+00:00"
-  },
-  "3b3424de1bb19c2f": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-25T04:07:21.543328+00:00"
-  },
-  "623894334e054101": {
-   "imp": 0.22,
-   "ai": 0.03,
-   "ts": "2026-11-25T04:07:21.543328+00:00"
-  },
-  "31d954833ecbbde6": {
-   "imp": 0.16,
-   "ai": 0.03,
-   "ts": "2026-11-25T04:07:21.543328+00:00"
-  },
-  "ee0df69a321facb4": {
-   "imp": 0.15,
-   "ai": 0.02,
-   "ts": "2026-11-25T04:07:21.543328+00:00"
-  },
-  "392e712d7d627d6d": {
-   "imp": 0.33,
-   "ai": 0.05,
-   "ts": "2026-11-25T04:07:21.543328+00:00"
-  },
-  "23b22370023b3a11": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-11-25T04:07:21.543328+00:00"
-  },
-  "e31910076350890a": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-11-25T04:07:21.543328+00:00"
-  },
   "f56f3ed29bba0a64": {
    "imp": 1.66,
    "ai": 0.95,
@@ -25314,6 +25303,81 @@
    "imp": 0.07,
    "ai": 0.02,
    "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "baaef751c628cfbe": {
+   "imp": 1.28,
+   "ai": 0.49,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "6427f9ffb469cf08": {
+   "imp": 2.0,
+   "ai": 0.93,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "adc1a92ef8a5ef63": {
+   "imp": 2.14,
+   "ai": 0.92,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "828ad60960451e69": {
+   "imp": 0.5,
+   "ai": 0.51,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "a4cb159afbb0873d": {
+   "imp": 1.37,
+   "ai": 0.4,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "b5125c3f239458cd": {
+   "imp": 1.49,
+   "ai": 0.82,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "de5c34ea27e98e70": {
+   "imp": 1.95,
+   "ai": 0.82,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "a2a9650a33420313": {
+   "imp": 2.37,
+   "ai": 0.94,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "e80de837c7d1136a": {
+   "imp": 2.09,
+   "ai": 0.89,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "883b747c9004704f": {
+   "imp": 0.27,
+   "ai": 0.09,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "cb722ccbc75ea2a0": {
+   "imp": 0.16,
+   "ai": 0.05,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "6a84e02340ec8377": {
+   "imp": 0.46,
+   "ai": 0.2,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "2d40977b8585cbb9": {
+   "imp": 1.71,
+   "ai": 0.93,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "36da7f6298a3c1df": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
+  },
+  "198c588d177a70b8": {
+   "imp": 0.36,
+   "ai": 0.06,
+   "ts": "2026-12-03T04:07:27.008146+00:00"
   }
  }
 }
