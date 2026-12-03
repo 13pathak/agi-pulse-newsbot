@@ -1556,13 +1556,18 @@
   "f2d2d7bfb2e0d4d7": "2026-12-03T13:07:25.573521+00:00",
   "deb47cabee90fbad": "2026-12-03T13:37:24.219758+00:00",
   "26e9ce1e082cd41d": "2026-12-03T13:37:24.219758+00:00",
-  "9416da380f93decd": "2026-12-03T13:37:24.219758+00:00"
+  "9416da380f93decd": "2026-12-03T13:37:24.219758+00:00",
+  "f1b50b634a8513ac": "2026-12-03T14:07:31.908427+00:00",
+  "64ee7f2f73867c9f": "2026-12-03T14:07:31.908427+00:00",
+  "573530292a184eb5": "2026-12-03T14:07:31.908427+00:00",
+  "5d473ef9de72c480": "2026-12-03T14:07:31.908427+00:00",
+  "42ae4a4a595512a8": "2026-12-03T14:07:31.908427+00:00",
+  "f5dae0d09b727b1c": "2026-12-03T14:07:31.908427+00:00",
+  "2e36e2ad4ca6dcdc": "2026-12-03T14:07:31.908427+00:00",
+  "3e8eca412edc3d1a": "2026-12-03T14:07:31.908427+00:00",
+  "89c5d2b005a4a44c": "2026-12-03T14:07:31.908427+00:00"
  },
  "covered": [
-  {
-   "headline": "Google expands AI investments in Andhra Pradesh",
-   "ts": "2026-12-01T14:07:38.959165+00:00"
-  },
   {
    "headline": "AWS makes Anthropic Claude available on-premises",
    "ts": "2026-12-01T14:37:22.521589+00:00"
@@ -1822,11 +1827,15 @@
   {
    "headline": "XPeng sets humanoid robot pricing above 300,000 yuan",
    "ts": "2026-12-03T13:37:24.219758+00:00"
+  },
+  {
+   "headline": "Tether AI Research releases VisionPsy2 models",
+   "ts": "2026-12-03T14:07:31.908427+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-03",
-  "count": 26
+  "count": 27
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4746,37 +4755,15 @@
    "desc": "一次性看懂中国人工智能的全貌",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters": {
+   "title": "MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parameters",
+   "desc": "OpenBMB’s MiniCPM5-15B-A2.5B scores 11 on the Artificial Analysis Intelligence Index, the highest of any open weights model with under 4B active parameters",
+   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/db226839ad1ea64c5511d2ef564d4ff1f84fd217-1560x1560.png?w=1200&auto=format",
+   "published": "2026-12-02T00:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "89c5d2b005a4a44c",
-   "item": {
-    "id": "89c5d2b005a4a44c",
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "source": "Hugging Face",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
-    "snippet": "Today, Tether AI Research is proud to announce VisionPsy2, the next generation of our lightweight, on-device multimodal model family. Until now, running vision-language models on edge devices meant choosing between poor quality or poor performance. Small models struggle with basic tasks and even 2B–4B parameter models overheat mobile chips, drain battery life, and introduce unacceptable multi-second response delays. VisionPsy2 solves these problems. VisionPsy2 introduces two state-of-the-art models engineered specifically for edge execution: our flagship VisionPsy2-850M and our newly compressed, ultra-compact VisionPsy2-490M. Built upon an extensively enhanced post-training and failure-analysis pipeline, coupled with principled geometric depth and vocabulary pruning, these models set a new…",
-    "published": "2026-12-03T05:01:31+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Tether AI Research releases VisionPsy2 models",
-   "post": "Tether AI Research released the VisionPsy2 on-device multimodal model family, featuring the flagship 850M model and the ultra-compact 490M model.",
-   "editor_note": "Confirm model weights availability and license terms on Hugging Face.",
-   "support": 0.96,
-   "published_at": "2026-12-03T05:01:31+00:00",
-   "first_seen_at": "2026-12-03T05:07:43.782109+00:00",
-   "expires_at": "2026-12-05T05:01:31+00:00",
-   "decision": 1.21,
-   "priority": 8.755116,
-   "selection_reason": "Time-sensitive story; waiting 8.5h"
-  },
   {
    "id": "5db26313fd8fb7e8",
    "item": {
@@ -4802,8 +4789,8 @@
    "first_seen_at": "2026-12-03T07:37:24.426554+00:00",
    "expires_at": "2026-12-04T19:18:31+00:00",
    "decision": 1.66,
-   "priority": 8.752919,
-   "selection_reason": "Time-sensitive story; waiting 6.0h"
+   "priority": 8.770354,
+   "selection_reason": "Time-sensitive story; waiting 6.5h"
   },
   {
    "id": "31206f568c4a0ba4",
@@ -4831,8 +4818,8 @@
    "first_seen_at": "2026-12-03T11:37:22.126869+00:00",
    "expires_at": "2026-12-04T23:19:00+00:00",
    "decision": 2.06,
-   "priority": 8.747627,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 8.765063,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "cb855d965d72e73e",
@@ -4859,8 +4846,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T17:46:43+00:00",
    "decision": 1.67,
-   "priority": 8.745025,
-   "selection_reason": "Time-sensitive story; waiting 6.5h"
+   "priority": 8.76246,
+   "selection_reason": "Time-sensitive story; waiting 7.0h"
   },
   {
    "id": "0d78936dcda000b3",
@@ -4888,8 +4875,8 @@
    "first_seen_at": "2026-12-03T10:07:29.868875+00:00",
    "expires_at": "2026-12-04T21:43:18+00:00",
    "decision": 1.86,
-   "priority": 8.730271,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 8.747706,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
   },
   {
    "id": "a9f6a7afde30601e",
@@ -4916,8 +4903,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T17:00:14+00:00",
    "decision": 1.5,
-   "priority": 8.666838,
-   "selection_reason": "Time-sensitive story; waiting 6.5h"
+   "priority": 8.684273,
+   "selection_reason": "Time-sensitive story; waiting 7.0h"
   },
   {
    "id": "3c0dd7e7ede42906",
@@ -4944,8 +4931,49 @@
    "first_seen_at": "2026-12-03T12:07:30.921775+00:00",
    "expires_at": "2026-12-05T00:00:03+00:00",
    "decision": 1.75,
-   "priority": 8.631896,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 8.649331,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
+  },
+  {
+   "id": "e6feb77fd1b322cc",
+   "item": {
+    "id": "e6feb77fd1b322cc",
+    "title": "Introducing Mistral Crash Dynamics.",
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "source": "Mistral",
+    "image": "",
+    "snippet": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+    "published": "2026-12-03T12:00:09+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [
+    {
+     "id": "5fd6365f055b5fa9",
+     "title": "Mistral AI applies language model architecture to vehicle crash physics",
+     "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+     "source": "The Decoder",
+     "image": "",
+     "snippet": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be released openly on Hugging Face starting in January 2027. The article Mistral AI applies language mode…",
+     "published": "2026-12-03T14:00:08+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Mistral introduces Crashtral for vehicle collision physics",
+   "post": "Mistral AI released Crashtral, a model that predicts vehicle crash trajectories in seconds with millimeter-scale accuracy using over 40,000 simulations.",
+   "editor_note": "Check that model weights are scheduled for an open release on Hugging Face starting in January 2027.",
+   "support": 0.15,
+   "published_at": "2026-12-03T12:00:09+00:00",
+   "first_seen_at": "2026-12-03T14:07:31.908427+00:00",
+   "expires_at": "2026-12-05T12:00:09+00:00",
+   "decision": 2.04,
+   "priority": 8.63577,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "4640e982cd95e8d4",
@@ -4972,8 +5000,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T18:18:08+00:00",
    "decision": 2.41,
-   "priority": 8.506236,
-   "selection_reason": "Editorial importance; waiting 6.5h"
+   "priority": 8.523672,
+   "selection_reason": "Editorial importance; waiting 7.0h"
   },
   {
    "id": "3833997be95fe08b",
@@ -5013,8 +5041,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 8.222846,
-   "selection_reason": "Editorial importance; waiting 21.5h"
+   "priority": 8.212385,
+   "selection_reason": "Editorial importance; waiting 22.0h"
   },
   {
    "id": "ec369d05fcb5b35d",
@@ -5054,8 +5082,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T02:36:24+00:00",
    "decision": 1.66,
-   "priority": 8.16398,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 8.150032,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   },
   {
    "id": "a069c98d660d404c",
@@ -5082,8 +5110,8 @@
    "first_seen_at": "2026-12-02T14:07:28.792194+00:00",
    "expires_at": "2026-12-04T00:00:00+00:00",
    "decision": 1.96,
-   "priority": 8.119513,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 8.109051,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -5111,8 +5139,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 7.851467,
-   "selection_reason": "Time-sensitive story; waiting 11.0h"
+   "priority": 7.868902,
+   "selection_reason": "Time-sensitive story; waiting 11.5h"
   },
   {
    "id": "be42788c461336d2",
@@ -5140,8 +5168,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.802343,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.819778,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5169,8 +5197,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 7.802022,
-   "selection_reason": "Time-sensitive story; waiting 7.0h"
+   "priority": 7.819458,
+   "selection_reason": "Time-sensitive story; waiting 7.5h"
   },
   {
    "id": "6e50bde3818874d4",
@@ -5197,8 +5225,8 @@
    "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
    "expires_at": "2026-12-04T15:00:38+00:00",
    "decision": 1.11,
-   "priority": 7.731466,
-   "selection_reason": "Time-sensitive story; waiting 10.5h"
+   "priority": 7.748902,
+   "selection_reason": "Time-sensitive story; waiting 11.0h"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5225,8 +5253,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.598385,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.61582,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "b59737991e800a81",
@@ -5254,8 +5282,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 7.528333,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 7.545769,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "bc8abd7e88201a59",
@@ -5282,8 +5310,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T00:59:04+00:00",
    "decision": 2.4,
-   "priority": 7.365585,
-   "selection_reason": "Editorial importance; waiting 24.5h"
+   "priority": 7.351637,
+   "selection_reason": "Editorial importance; waiting 25.0h"
   },
   {
    "id": "6f2d070ccc93398c",
@@ -5310,8 +5338,8 @@
    "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
    "expires_at": "2026-12-04T08:15:37+00:00",
    "decision": 1.74,
-   "priority": 7.316461,
-   "selection_reason": "Editorial importance; waiting 11.5h"
+   "priority": 7.333743,
+   "selection_reason": "Editorial importance; waiting 12.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5340,8 +5368,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.301423,
-   "selection_reason": "Editorial importance; waiting 28.5h"
+   "priority": 7.296192,
+   "selection_reason": "Editorial importance; waiting 29.0h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -5368,8 +5396,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 7.187701,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 7.17724,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   },
   {
    "id": "d34106b09ab5a0bd",
@@ -5396,8 +5424,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T04:00:00+00:00",
    "decision": 1.56,
-   "priority": 7.16935,
-   "selection_reason": "Editorial importance; waiting 21.5h"
+   "priority": 7.155402,
+   "selection_reason": "Editorial importance; waiting 22.0h"
   },
   {
    "id": "1df2fa9ff0f66dc9",
@@ -5425,8 +5453,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-04T00:20:33+00:00",
    "decision": 1.56,
-   "priority": 7.067753,
-   "selection_reason": "Editorial importance; waiting 25.0h"
+   "priority": 7.053805,
+   "selection_reason": "Editorial importance; waiting 25.5h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5455,8 +5483,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.051423,
-   "selection_reason": "Editorial importance; waiting 32.5h"
+   "priority": 7.046192,
+   "selection_reason": "Editorial importance; waiting 33.0h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5483,8 +5511,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 7.046179,
-   "selection_reason": "Editorial importance; waiting 24.5h"
+   "priority": 7.035718,
+   "selection_reason": "Editorial importance; waiting 25.0h"
   },
   {
    "id": "3a1a4d0318b18032",
@@ -5512,8 +5540,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-03T22:23:00+00:00",
    "decision": 1.63,
-   "priority": 7.036665,
-   "selection_reason": "Editorial importance; waiting 25.0h"
+   "priority": 7.022717,
+   "selection_reason": "Editorial importance; waiting 25.5h"
   },
   {
    "id": "3e52b205a04afe76",
@@ -5540,8 +5568,8 @@
    "first_seen_at": "2026-12-02T12:07:23.855637+00:00",
    "expires_at": "2026-12-03T23:56:33+00:00",
    "decision": 1.37,
-   "priority": 6.993308,
-   "selection_reason": "Editorial importance; waiting 25.5h"
+   "priority": 6.97936,
+   "selection_reason": "Editorial importance; waiting 26.0h"
   },
   {
    "id": "4ffb22acd8b6836f",
@@ -5568,8 +5596,8 @@
    "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
    "expires_at": "2026-12-03T21:55:33+00:00",
    "decision": 1.38,
-   "priority": 6.940623,
-   "selection_reason": "Editorial importance; waiting 27.5h"
+   "priority": 6.926675,
+   "selection_reason": "Editorial importance; waiting 28.0h"
   },
   {
    "id": "8b2e8b6d085fd5ee",
@@ -5597,8 +5625,8 @@
    "first_seen_at": "2026-12-02T08:37:23.935896+00:00",
    "expires_at": "2026-12-03T20:17:25+00:00",
    "decision": 1.44,
-   "priority": 6.915191,
-   "selection_reason": "Editorial importance; waiting 29.0h"
+   "priority": 6.901243,
+   "selection_reason": "Editorial importance; waiting 29.5h"
   }
  ],
  "details_queue": [],
@@ -5943,54 +5971,15 @@
   "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india": "2026-12-03T11:38:13.720105+00:00",
   "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages": "2026-12-03T12:08:01.623951+00:00",
   "https://analyticsindiamag.com/ai-news/isomorph-raises-35-million-in-seed-funding-to-secure-what-modern-age-vibecoders-are-building-in-enterprises": "2026-12-03T12:38:21.030572+00:00",
-  "https://36kr.com/newsflashes/4096474069746688?f=rss": "2026-12-03T13:08:03.853137+00:00"
+  "https://36kr.com/newsflashes/4096474069746688?f=rss": "2026-12-03T13:08:03.853137+00:00",
+  "https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03T14:09:52.010158+00:00"
  },
  "details_daily": {
   "date": "2026-12-03",
-  "count": 0,
+  "count": 1,
   "takes": 25
  },
  "triage": {
-  "576ece26031d029f": {
-   "imp": 0.84,
-   "ai": null,
-   "ts": "2026-11-25T14:07:23.121669+00:00"
-  },
-  "75faac97eac3dcad": {
-   "imp": 2.24,
-   "ai": 0.98,
-   "ts": "2026-11-25T14:07:23.121669+00:00"
-  },
-  "6d68ebdd8d78032e": {
-   "imp": 0.43,
-   "ai": 0.05,
-   "ts": "2026-11-25T14:07:23.121669+00:00"
-  },
-  "16e7c6df8701bdbc": {
-   "imp": 2.29,
-   "ai": 0.94,
-   "ts": "2026-11-25T14:07:23.121669+00:00"
-  },
-  "2486db0c4e4a7484": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-11-25T14:07:23.121669+00:00"
-  },
-  "3e0d3c40e047485e": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-11-25T14:07:23.121669+00:00"
-  },
-  "600752659034a14d": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-11-25T14:07:23.121669+00:00"
-  },
-  "080ffae5ddf0e832": {
-   "imp": 0.18,
-   "ai": 0.08,
-   "ts": "2026-11-25T14:07:23.121669+00:00"
-  },
   "f5d17f40c5512694": {
    "imp": 1.56,
    "ai": 0.9,
@@ -25730,6 +25719,81 @@
    "imp": 0.06,
    "ai": 0.03,
    "ts": "2026-12-03T13:37:24.219758+00:00"
+  },
+  "42ae4a4a595512a8": {
+   "imp": 0.62,
+   "ai": null,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "5fd6365f055b5fa9": {
+   "imp": 1.93,
+   "ai": null,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "3e8eca412edc3d1a": {
+   "imp": 0.23,
+   "ai": null,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "5d473ef9de72c480": {
+   "imp": 1.52,
+   "ai": null,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "f5dae0d09b727b1c": {
+   "imp": 0.51,
+   "ai": 0.83,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "573530292a184eb5": {
+   "imp": 2.04,
+   "ai": 0.88,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "2e36e2ad4ca6dcdc": {
+   "imp": 0.5,
+   "ai": 0.25,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "e6feb77fd1b322cc": {
+   "imp": 2.04,
+   "ai": null,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "f1b50b634a8513ac": {
+   "imp": 1.16,
+   "ai": null,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "64ee7f2f73867c9f": {
+   "imp": 1.41,
+   "ai": null,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "070cd2dcd17d447b": {
+   "imp": 1.03,
+   "ai": 0.16,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "635ed6894d46eedf": {
+   "imp": 1.35,
+   "ai": 0.53,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "56db16dd42e5e31a": {
+   "imp": 0.88,
+   "ai": 0.24,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "66a6fa2972a885bd": {
+   "imp": 0.24,
+   "ai": 0.04,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
+  },
+  "bf910d23d5b9fb4b": {
+   "imp": 0.16,
+   "ai": 0.02,
+   "ts": "2026-12-03T14:07:31.908427+00:00"
   }
  }
 }
