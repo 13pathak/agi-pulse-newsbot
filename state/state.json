@@ -1,7 +1,5 @@
 {
  "seen": {
-  "51665dc4dd626ab8": "2026-11-26T15:07:22.700193+00:00",
-  "158dc1e62be2210a": "2026-11-26T15:07:22.700193+00:00",
   "4faaa3acd738f3c5": "2026-11-26T15:37:22.228345+00:00",
   "069f94445fa0f593": "2026-11-26T15:37:22.228345+00:00",
   "f373a24898da7d32": "2026-11-26T15:37:22.228345+00:00",
@@ -1569,13 +1567,11 @@
   "1d5d69814e1320c2": "2026-12-03T14:37:24.152298+00:00",
   "1d79f058f2140b3f": "2026-12-03T14:37:24.152298+00:00",
   "5bb94bf72327a3af": "2026-12-03T14:37:24.152298+00:00",
-  "5db26313fd8fb7e8": "2026-12-03T14:37:24.152298+00:00"
+  "5db26313fd8fb7e8": "2026-12-03T14:37:24.152298+00:00",
+  "d56b770f5c7f53ad": "2026-12-03T15:07:26.483588+00:00",
+  "cc73a26fd59699e2": "2026-12-03T15:07:26.483588+00:00"
  },
  "covered": [
-  {
-   "headline": "Nvidia and SpaceX co-design space AI servers",
-   "ts": "2026-12-01T15:07:25.389895+00:00"
-  },
   {
    "headline": "NVIDIA introduces Aerial Sense open source portfolio",
    "ts": "2026-12-01T15:37:25.546167+00:00"
@@ -1835,11 +1831,15 @@
   {
    "headline": "Celonis expands India footprint with new hubs",
    "ts": "2026-12-03T14:37:24.152298+00:00"
+  },
+  {
+   "headline": "Baseten raises $3 billion in new funding round",
+   "ts": "2026-12-03T15:07:26.483588+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-03",
-  "count": 28
+  "count": 29
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4800,8 +4800,8 @@
    "first_seen_at": "2026-12-03T11:37:22.126869+00:00",
    "expires_at": "2026-12-04T23:19:00+00:00",
    "decision": 2.06,
-   "priority": 8.782349,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 8.799732,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "cb855d965d72e73e",
@@ -4817,7 +4817,20 @@
     "category": "news",
     "source_cap": 3
    },
-   "related": [],
+   "related": [
+    {
+     "id": "c41e1c3165cba506",
+     "title": "China proposes ‘emotions kill switch’ for robot companions",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481",
+     "snippet": "Concerns about users becoming emotionally dependent on humanoid machines prompt new rules on human-computer interactions China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion. The government has poured large resources into the cou…",
+     "published": "2026-12-03T14:59:11+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
    "importance": 8,
    "urgency": "timely",
    "headline": "China plans rules on companion robots and intimacy",
@@ -4828,8 +4841,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T17:46:43+00:00",
    "decision": 1.67,
-   "priority": 8.779746,
-   "selection_reason": "Time-sensitive story; waiting 7.5h"
+   "priority": 8.79713,
+   "selection_reason": "Time-sensitive story; waiting 8.0h"
   },
   {
    "id": "0d78936dcda000b3",
@@ -4857,8 +4870,8 @@
    "first_seen_at": "2026-12-03T10:07:29.868875+00:00",
    "expires_at": "2026-12-04T21:43:18+00:00",
    "decision": 1.86,
-   "priority": 8.764992,
-   "selection_reason": "Time-sensitive story; waiting 4.5h"
+   "priority": 8.782376,
+   "selection_reason": "Time-sensitive story; waiting 5.0h"
   },
   {
    "id": "a9f6a7afde30601e",
@@ -4885,8 +4898,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T17:00:14+00:00",
    "decision": 1.5,
-   "priority": 8.70156,
-   "selection_reason": "Time-sensitive story; waiting 7.5h"
+   "priority": 8.718943,
+   "selection_reason": "Time-sensitive story; waiting 8.0h"
   },
   {
    "id": "3c0dd7e7ede42906",
@@ -4913,8 +4926,8 @@
    "first_seen_at": "2026-12-03T12:07:30.921775+00:00",
    "expires_at": "2026-12-05T00:00:03+00:00",
    "decision": 1.75,
-   "priority": 8.666617,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 8.684001,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "e6feb77fd1b322cc",
@@ -4954,8 +4967,8 @@
    "first_seen_at": "2026-12-03T14:07:31.908427+00:00",
    "expires_at": "2026-12-05T12:00:09+00:00",
    "decision": 2.04,
-   "priority": 8.656514,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.677374,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "4640e982cd95e8d4",
@@ -4982,8 +4995,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T18:18:08+00:00",
    "decision": 2.41,
-   "priority": 8.540958,
-   "selection_reason": "Editorial importance; waiting 7.5h"
+   "priority": 8.558341,
+   "selection_reason": "Editorial importance; waiting 8.0h"
   },
   {
    "id": "3833997be95fe08b",
@@ -5023,8 +5036,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 8.202013,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 8.191583,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   },
   {
    "id": "ec369d05fcb5b35d",
@@ -5064,8 +5077,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T02:36:24+00:00",
    "decision": 1.66,
-   "priority": 8.136203,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 8.122296,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
    "id": "a069c98d660d404c",
@@ -5092,8 +5105,8 @@
    "first_seen_at": "2026-12-02T14:07:28.792194+00:00",
    "expires_at": "2026-12-04T00:00:00+00:00",
    "decision": 1.96,
-   "priority": 8.09868,
-   "selection_reason": "Editorial importance; waiting 24.5h"
+   "priority": 8.08825,
+   "selection_reason": "Editorial importance; waiting 25.0h"
   },
   {
    "id": "be42788c461336d2",
@@ -5121,8 +5134,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.837064,
-   "selection_reason": "Time-sensitive story; waiting 6.0h"
+   "priority": 7.854448,
+   "selection_reason": "Time-sensitive story; waiting 6.5h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5150,36 +5163,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 7.836744,
-   "selection_reason": "Time-sensitive story; waiting 8.0h"
-  },
-  {
-   "id": "6e50bde3818874d4",
-   "item": {
-    "id": "6e50bde3818874d4",
-    "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-    "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-    "source": "The Guardian",
-    "image": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=71edfc34b5309cd8ed4f61c6b42843d1",
-    "snippet": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. M…",
-    "published": "2026-12-03T03:00:38+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "China regulator introduces measures against vulgar AI microdramas",
-   "post": "China's broadcasting regulator has introduced new measures to curb vulgar and homogeneous AI-generated microdramas following a rapid surge in releases.",
-   "editor_note": "Verify the name of the specific regulator issuing the microdrama measures if available.",
-   "support": 0.94,
-   "published_at": "2026-12-03T03:00:38+00:00",
-   "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
-   "expires_at": "2026-12-04T15:00:38+00:00",
-   "decision": 1.11,
-   "priority": 7.766188,
-   "selection_reason": "Time-sensitive story; waiting 11.5h"
+   "priority": 7.854128,
+   "selection_reason": "Time-sensitive story; waiting 8.5h"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5206,8 +5191,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.633106,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 7.65049,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "b59737991e800a81",
@@ -5235,8 +5220,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 7.563055,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.580438,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -5264,8 +5249,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 7.386188,
-   "selection_reason": "Editorial importance; waiting 12.0h"
+   "priority": 7.372319,
+   "selection_reason": "Editorial importance; waiting 12.5h"
   },
   {
    "id": "bc8abd7e88201a59",
@@ -5292,8 +5277,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T00:59:04+00:00",
    "decision": 2.4,
-   "priority": 7.337807,
-   "selection_reason": "Editorial importance; waiting 25.5h"
+   "priority": 7.323901,
+   "selection_reason": "Editorial importance; waiting 26.0h"
   },
   {
    "id": "6f2d070ccc93398c",
@@ -5320,8 +5305,8 @@
    "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
    "expires_at": "2026-12-04T08:15:37+00:00",
    "decision": 1.74,
-   "priority": 7.319914,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "priority": 7.306007,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5350,8 +5335,36 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.291007,
-   "selection_reason": "Editorial importance; waiting 29.5h"
+   "priority": 7.285791,
+   "selection_reason": "Editorial importance; waiting 30.0h"
+  },
+  {
+   "id": "6e50bde3818874d4",
+   "item": {
+    "id": "6e50bde3818874d4",
+    "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+    "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+    "source": "The Guardian",
+    "image": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=71edfc34b5309cd8ed4f61c6b42843d1",
+    "snippet": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. M…",
+    "published": "2026-12-03T03:00:38+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "China regulator introduces measures against vulgar AI microdramas",
+   "post": "China's broadcasting regulator has introduced new measures to curb vulgar and homogeneous AI-generated microdramas following a rapid surge in releases.",
+   "editor_note": "Verify the name of the specific regulator issuing the microdrama measures if available.",
+   "support": 0.94,
+   "published_at": "2026-12-03T03:00:38+00:00",
+   "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
+   "expires_at": "2026-12-04T15:00:38+00:00",
+   "decision": 1.11,
+   "priority": 7.283515,
+   "selection_reason": "Editorial importance; waiting 12.0h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -5378,8 +5391,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 7.166868,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 7.156438,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
    "id": "d34106b09ab5a0bd",
@@ -5406,8 +5419,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T04:00:00+00:00",
    "decision": 1.56,
-   "priority": 7.141573,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 7.127666,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5436,8 +5449,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.041007,
-   "selection_reason": "Editorial importance; waiting 33.5h"
+   "priority": 7.035791,
+   "selection_reason": "Editorial importance; waiting 34.0h"
   },
   {
    "id": "1df2fa9ff0f66dc9",
@@ -5465,8 +5478,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-04T00:20:33+00:00",
    "decision": 1.56,
-   "priority": 7.039976,
-   "selection_reason": "Editorial importance; waiting 26.0h"
+   "priority": 7.026069,
+   "selection_reason": "Editorial importance; waiting 26.5h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5493,8 +5506,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 7.025346,
-   "selection_reason": "Editorial importance; waiting 25.5h"
+   "priority": 7.014916,
+   "selection_reason": "Editorial importance; waiting 26.0h"
   },
   {
    "id": "3a1a4d0318b18032",
@@ -5522,8 +5535,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-03T22:23:00+00:00",
    "decision": 1.63,
-   "priority": 7.008888,
-   "selection_reason": "Editorial importance; waiting 26.0h"
+   "priority": 6.994981,
+   "selection_reason": "Editorial importance; waiting 26.5h"
   },
   {
    "id": "3e52b205a04afe76",
@@ -5550,8 +5563,8 @@
    "first_seen_at": "2026-12-02T12:07:23.855637+00:00",
    "expires_at": "2026-12-03T23:56:33+00:00",
    "decision": 1.37,
-   "priority": 6.965531,
-   "selection_reason": "Editorial importance; waiting 26.5h"
+   "priority": 6.951624,
+   "selection_reason": "Editorial importance; waiting 27.0h"
   },
   {
    "id": "4ffb22acd8b6836f",
@@ -5578,8 +5591,8 @@
    "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
    "expires_at": "2026-12-03T21:55:33+00:00",
    "decision": 1.38,
-   "priority": 6.912846,
-   "selection_reason": "Editorial importance; waiting 28.5h"
+   "priority": 6.898939,
+   "selection_reason": "Editorial importance; waiting 29.0h"
   },
   {
    "id": "8b2e8b6d085fd5ee",
@@ -5607,13 +5620,12 @@
    "first_seen_at": "2026-12-02T08:37:23.935896+00:00",
    "expires_at": "2026-12-03T20:17:25+00:00",
    "decision": 1.44,
-   "priority": 6.887414,
-   "selection_reason": "Editorial importance; waiting 30.0h"
+   "priority": 6.873507,
+   "selection_reason": "Editorial importance; waiting 30.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure": "2026-11-19T15:08:03.670442+00:00",
   "https://www.livemint.com/technology/digital-india-bhashini-division-nielit-sign-mou-to-advance-multilingual-ai-and-technology-education-11795091862564.html": "2026-11-19T17:08:29.103696+00:00",
   "https://analyticsindiamag.com/ai-news/karnataka-sees-1050-cr-deep-tech-investment-from-24-vcs": "2026-11-20T01:11:42.642254+00:00",
   "https://analyticsindiamag.com/ai-news/infosys-joins-ntt-docomo-metaverse-venture-as-ai-partner": "2026-11-20T01:39:34.944714+00:00",
@@ -5955,139 +5967,15 @@
   "https://analyticsindiamag.com/ai-news/isomorph-raises-35-million-in-seed-funding-to-secure-what-modern-age-vibecoders-are-building-in-enterprises": "2026-12-03T12:38:21.030572+00:00",
   "https://36kr.com/newsflashes/4096474069746688?f=rss": "2026-12-03T13:08:03.853137+00:00",
   "https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03T14:09:52.010158+00:00",
-  "https://analyticsindiamag.com/ai-news/celonis-builds-teams-in-mumbai-and-delhi-looks-to-hire-applied-ai-engineers-in-india": "2026-12-03T14:38:00.727067+00:00"
+  "https://analyticsindiamag.com/ai-news/celonis-builds-teams-in-mumbai-and-delhi-looks-to-hire-applied-ai-engineers-in-india": "2026-12-03T14:38:00.727067+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai": "2026-12-03T15:08:07.729160+00:00"
  },
  "details_daily": {
   "date": "2026-12-03",
   "count": 1,
-  "takes": 26
+  "takes": 27
  },
  "triage": {
-  "f5d17f40c5512694": {
-   "imp": 1.56,
-   "ai": 0.9,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "e1845ee0b548d25f": {
-   "imp": 1.67,
-   "ai": null,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "28175a595e606a53": {
-   "imp": 1.66,
-   "ai": null,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "a5aea23475e3205c": {
-   "imp": 2.12,
-   "ai": 0.84,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "858a5eb89ced91dd": {
-   "imp": 0.86,
-   "ai": 0.85,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "fae92f847f0fd5fa": {
-   "imp": 1.6,
-   "ai": 0.91,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "d47c78f2fd796c29": {
-   "imp": 1.63,
-   "ai": 0.96,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "1a2ba39f716f9281": {
-   "imp": 1.82,
-   "ai": 0.9,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "3bda06c47ec49db8": {
-   "imp": 2.24,
-   "ai": 0.97,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "1a1583e1b245a4ee": {
-   "imp": 0.64,
-   "ai": 0.08,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "973bca5664d64f9f": {
-   "imp": 1.39,
-   "ai": 0.24,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "3d12a70e860525d0": {
-   "imp": 1.28,
-   "ai": null,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "e878493b7fa7ccfb": {
-   "imp": 1.21,
-   "ai": 0.77,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "6030ee2cf7126500": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "8c6cca887d33e3a8": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "0f73ee2c0f6059f6": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "75afc3b8ba0b9b36": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "e1e95e56759eafc9": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "643af0500d165f1c": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "3ae03c86dd4c8df9": {
-   "imp": 0.89,
-   "ai": 0.21,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "e5158d43f3f33444": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "02bd1e8971322ffe": {
-   "imp": 0.15,
-   "ai": 0.02,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "fd9780c177af30f0": {
-   "imp": 0.62,
-   "ai": 0.14,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "293dab117aa63797": {
-   "imp": 0.33,
-   "ai": 0.06,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
-  "a876d368ea009de3": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-11-25T15:07:25.006854+00:00"
-  },
   "16e4a7d7fbb202a3": {
    "imp": 1.75,
    "ai": null,
@@ -25847,6 +25735,61 @@
    "imp": 0.26,
    "ai": 0.05,
    "ts": "2026-12-03T14:37:24.152298+00:00"
+  },
+  "d56b770f5c7f53ad": {
+   "imp": 0.83,
+   "ai": null,
+   "ts": "2026-12-03T15:07:26.483588+00:00"
+  },
+  "c41e1c3165cba506": {
+   "imp": 1.58,
+   "ai": null,
+   "ts": "2026-12-03T15:07:26.483588+00:00"
+  },
+  "cc73a26fd59699e2": {
+   "imp": 2.66,
+   "ai": 0.96,
+   "ts": "2026-12-03T15:07:26.483588+00:00"
+  },
+  "8266b14f89411875": {
+   "imp": 0.96,
+   "ai": 0.3,
+   "ts": "2026-12-03T15:07:26.483588+00:00"
+  },
+  "ee811c52e5de4de2": {
+   "imp": 0.42,
+   "ai": 0.09,
+   "ts": "2026-12-03T15:07:26.483588+00:00"
+  },
+  "ea4f1ef8140474ac": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-03T15:07:26.483588+00:00"
+  },
+  "1bac1389e89b316d": {
+   "imp": 0.1,
+   "ai": 0.04,
+   "ts": "2026-12-03T15:07:26.483588+00:00"
+  },
+  "23a16f175a5283e0": {
+   "imp": 0.1,
+   "ai": 0.04,
+   "ts": "2026-12-03T15:07:26.483588+00:00"
+  },
+  "62358f8deefda70e": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-03T15:07:26.483588+00:00"
+  },
+  "118c25337b30a3e4": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-03T15:07:26.483588+00:00"
+  },
+  "f0a1ff55b9e74be6": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-03T15:07:26.483588+00:00"
   }
  }
 }
