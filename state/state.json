@@ -1,16 +1,5 @@
 {
  "seen": {
-  "4c9ca9be29ed4305": "2026-11-26T02:07:21.568825+00:00",
-  "0975eae3b3b1ea4d": "2026-11-26T02:07:21.568825+00:00",
-  "1b33fc4c906ba5a0": "2026-11-26T02:07:21.568825+00:00",
-  "5bfa4d5f1dbdbb23": "2026-11-26T02:07:21.568825+00:00",
-  "fda2281226e77251": "2026-11-26T02:07:21.568825+00:00",
-  "27452a5a59137715": "2026-11-26T02:07:21.568825+00:00",
-  "650d000f9f835dc2": "2026-11-26T02:07:21.568825+00:00",
-  "c05c2ff946f72a50": "2026-11-26T02:07:21.568825+00:00",
-  "f27e0de9d097fe05": "2026-11-26T02:07:21.568825+00:00",
-  "89e2b5dc87c4b0ba": "2026-11-26T02:07:21.568825+00:00",
-  "9f6f68c376e8c4f2": "2026-11-26T02:07:21.568825+00:00",
   "124823690ba21ee5": "2026-11-26T02:37:22.945067+00:00",
   "29a4517b0de17efc": "2026-11-26T02:37:22.945067+00:00",
   "fe4abc560f0a68d4": "2026-11-26T02:37:22.945067+00:00",
@@ -1513,13 +1502,15 @@
   "71759d68b04af425": "2026-12-03T01:37:22.018017+00:00",
   "35424604970e1968": "2026-12-03T01:37:22.018017+00:00",
   "1e040cfb96664d20": "2026-12-03T01:37:22.018017+00:00",
-  "fc542e5ac641bab7": "2026-12-03T01:37:22.018017+00:00"
+  "fc542e5ac641bab7": "2026-12-03T01:37:22.018017+00:00",
+  "badc255c427e0ca5": "2026-12-03T02:07:23.071983+00:00",
+  "609a5269e090d1b0": "2026-12-03T02:07:23.071983+00:00",
+  "88e2bdd412a84d55": "2026-12-03T02:07:23.071983+00:00",
+  "5d26c0282b6d8f66": "2026-12-03T02:07:23.071983+00:00",
+  "abb889f428a198ce": "2026-12-03T02:07:23.071983+00:00",
+  "d40b08415eca971f": "2026-12-03T02:07:23.071983+00:00"
  },
  "covered": [
-  {
-   "headline": "IBM releases Granite Docling V2 open vision-language models",
-   "ts": "2026-12-01T02:07:22.815761+00:00"
-  },
   {
    "headline": "StepFun launches Step 5 flagship base model",
    "ts": "2026-12-01T02:37:22.734942+00:00"
@@ -1775,11 +1766,15 @@
   {
    "headline": "IndiaAI Mission offers grants for AI cancer care solutions",
    "ts": "2026-12-03T01:37:22.018017+00:00"
+  },
+  {
+   "headline": "Chinese companies use desktop Nvidia chips for AI training",
+   "ts": "2026-12-03T02:07:23.071983+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-03",
-  "count": 2
+  "count": 3
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4660,34 +4655,6 @@
  },
  "pending": [
   {
-   "id": "d40b08415eca971f",
-   "item": {
-    "id": "d40b08415eca971f",
-    "title": "Nvidia’s Desktop Chips Become China’s Fallback for AI Training",
-    "url": "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training",
-    "source": "The Information",
-    "image": "",
-    "snippet": "Chinese AI companies including ByteDance have recently found they can train AI models on Nvidia chips made for desktop computers by connecting large numbers of them together, according to three people with direct knowledge of the matter. The workaround gives the Chinese companies a way to keep building advanced AI models as other routes to accessing AI chips close. The U.S. bans sales of Nvidia’s …",
-    "published": "2026-12-02T16:30:47+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Chinese companies use desktop Nvidia chips for AI training",
-   "post": "Chinese AI companies, including ByteDance, have reportedly begun training AI models by connecting large numbers of Nvidia desktop chips together as a workaround to export controls.",
-   "editor_note": "Confirm the specific chips and methods used for linking desktop processors.",
-   "support": 0.96,
-   "published_at": "2026-12-02T16:30:47+00:00",
-   "first_seen_at": "2026-12-02T16:37:27.878729+00:00",
-   "expires_at": "2026-12-04T04:30:47+00:00",
-   "decision": 1.9,
-   "priority": 8.942684,
-   "selection_reason": "Time-sensitive story; waiting 9.0h"
-  },
-  {
    "id": "ec369d05fcb5b35d",
    "item": {
     "id": "ec369d05fcb5b35d",
@@ -4712,8 +4679,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T02:36:24+00:00",
    "decision": 1.53,
-   "priority": 8.860202,
-   "selection_reason": "Time-sensitive story; waiting 10.5h"
+   "priority": 8.877573,
+   "selection_reason": "Time-sensitive story; waiting 11.0h"
   },
   {
    "id": "7e4da91d510938f9",
@@ -4755,8 +4722,8 @@
    "first_seen_at": "2026-12-03T01:07:25.163100+00:00",
    "expires_at": "2026-12-04T12:43:42+00:00",
    "decision": 2.47,
-   "priority": 8.829683,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.847054,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "1ca9ac49b07818d1",
@@ -4796,8 +4763,8 @@
    "first_seen_at": "2026-12-03T01:07:25.163100+00:00",
    "expires_at": "2026-12-04T12:30:00+00:00",
    "decision": 2.33,
-   "priority": 8.776674,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.794045,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "a069c98d660d404c",
@@ -4824,8 +4791,8 @@
    "first_seen_at": "2026-12-02T14:07:28.792194+00:00",
    "expires_at": "2026-12-04T00:00:00+00:00",
    "decision": 1.96,
-   "priority": 8.338158,
-   "selection_reason": "Editorial importance; waiting 11.5h"
+   "priority": 8.359003,
+   "selection_reason": "Editorial importance; waiting 12.0h"
   },
   {
    "id": "3833997be95fe08b",
@@ -4865,36 +4832,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 8.3163,
-   "selection_reason": "Editorial importance; waiting 9.5h"
-  },
-  {
-   "id": "d34106b09ab5a0bd",
-   "item": {
-    "id": "d34106b09ab5a0bd",
-    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "source": "The Verge",
-    "image": "",
-    "snippet": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
-    "published": "2026-12-02T16:00:00+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Meta bans unlabeled realistic AI images from Instagram recommendations",
-   "post": "Meta is expanding AI labeling requirements on Instagram and Facebook to include photorealistic images. Under the new rules, unlabeled realistic AI content will be ineligible to appear in user recommendations.",
-   "editor_note": "Verify effective rollout date for the recommendation restriction.",
-   "support": 0.96,
-   "published_at": "2026-12-02T16:00:00+00:00",
-   "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
-   "expires_at": "2026-12-04T04:00:00+00:00",
-   "decision": 1.56,
-   "priority": 7.846142,
-   "selection_reason": "Time-sensitive story; waiting 9.5h"
+   "priority": 8.337146,
+   "selection_reason": "Editorial importance; waiting 10.0h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -4921,8 +4860,36 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 7.843919,
-   "selection_reason": "Time-sensitive story; waiting 10.5h"
+   "priority": 7.864765,
+   "selection_reason": "Time-sensitive story; waiting 11.0h"
+  },
+  {
+   "id": "d34106b09ab5a0bd",
+   "item": {
+    "id": "d34106b09ab5a0bd",
+    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "source": "The Verge",
+    "image": "",
+    "snippet": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+    "published": "2026-12-02T16:00:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Meta bans unlabeled realistic AI images from Instagram recommendations",
+   "post": "Meta is expanding AI labeling requirements on Instagram and Facebook to include photorealistic images. Under the new rules, unlabeled realistic AI content will be ineligible to appear in user recommendations.",
+   "editor_note": "Verify effective rollout date for the recommendation restriction.",
+   "support": 0.96,
+   "published_at": "2026-12-02T16:00:00+00:00",
+   "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
+   "expires_at": "2026-12-04T04:00:00+00:00",
+   "decision": 1.56,
+   "priority": 7.863514,
+   "selection_reason": "Time-sensitive story; waiting 10.0h"
   },
   {
    "id": "bc8abd7e88201a59",
@@ -4949,8 +4916,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T00:59:04+00:00",
    "decision": 2.4,
-   "priority": 7.698935,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "priority": 7.685038,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -4979,8 +4946,36 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.426429,
-   "selection_reason": "Editorial importance; waiting 16.5h"
+   "priority": 7.421218,
+   "selection_reason": "Editorial importance; waiting 17.0h"
+  },
+  {
+   "id": "6f2d070ccc93398c",
+   "item": {
+    "id": "6f2d070ccc93398c",
+    "title": "Genesis Molecular AI Expands Gilead Pact, Worth Up to $1.3 Billion",
+    "url": "https://www.theinformation.com/briefings/genesis-molecular-ai-expands-gilead-pact-worth-1-3-billion",
+    "source": "The Information",
+    "image": "",
+    "snippet": "Genesis Molecular AI is expanding its ongoing partnership with the pharma company Gilead Sciences, in a further sign of the boom in efforts to use AI for drug discovery . Under their agreement, San Mateo, Calif.-based Genesis will receive $25 million upfront from Gilead for doing preliminary work ...",
+    "published": "2026-12-02T20:15:37+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Genesis Molecular AI expands Gilead drug discovery partnership",
+   "post": "Genesis Molecular AI expanded its drug discovery partnership with Gilead Sciences in a deal worth up to 1.3 billion dollars, with 25 million dollars paid upfront.",
+   "editor_note": "Verify the total deal cap and upfront payment amounts mentioned in the text.",
+   "support": 0.95,
+   "published_at": "2026-12-02T20:15:37+00:00",
+   "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
+   "expires_at": "2026-12-04T08:15:37+00:00",
+   "decision": 1.74,
+   "priority": 7.417145,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "1df2fa9ff0f66dc9",
@@ -5008,8 +5003,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-04T00:20:33+00:00",
    "decision": 1.56,
-   "priority": 7.401103,
-   "selection_reason": "Editorial importance; waiting 13.0h"
+   "priority": 7.387206,
+   "selection_reason": "Editorial importance; waiting 13.5h"
   },
   {
    "id": "3a1a4d0318b18032",
@@ -5037,8 +5032,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-03T22:23:00+00:00",
    "decision": 1.63,
-   "priority": 7.370015,
-   "selection_reason": "Editorial importance; waiting 13.0h"
+   "priority": 7.356118,
+   "selection_reason": "Editorial importance; waiting 13.5h"
   },
   {
    "id": "3e52b205a04afe76",
@@ -5065,8 +5060,8 @@
    "first_seen_at": "2026-12-02T12:07:23.855637+00:00",
    "expires_at": "2026-12-03T23:56:33+00:00",
    "decision": 1.37,
-   "priority": 7.326659,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 7.312762,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5093,8 +5088,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 7.296192,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "priority": 7.285769,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "4ffb22acd8b6836f",
@@ -5121,8 +5116,8 @@
    "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
    "expires_at": "2026-12-03T21:55:33+00:00",
    "decision": 1.38,
-   "priority": 7.273974,
-   "selection_reason": "Editorial importance; waiting 15.5h"
+   "priority": 7.260077,
+   "selection_reason": "Editorial importance; waiting 16.0h"
   },
   {
    "id": "8b2e8b6d085fd5ee",
@@ -5150,8 +5145,8 @@
    "first_seen_at": "2026-12-02T08:37:23.935896+00:00",
    "expires_at": "2026-12-03T20:17:25+00:00",
    "decision": 1.44,
-   "priority": 7.248542,
-   "selection_reason": "Editorial importance; waiting 17.0h"
+   "priority": 7.234645,
+   "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5180,8 +5175,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.176429,
-   "selection_reason": "Editorial importance; waiting 20.5h"
+   "priority": 7.171218,
+   "selection_reason": "Editorial importance; waiting 21.0h"
   },
   {
    "id": "0227abcaf5965cf3",
@@ -5222,13 +5217,12 @@
    "first_seen_at": "2026-12-01T16:37:23.183471+00:00",
    "expires_at": "2026-12-03T04:31:31+00:00",
    "decision": 1.67,
-   "priority": 6.887292,
-   "selection_reason": "Editorial importance; waiting 33.0h"
+   "priority": 6.873395,
+   "selection_reason": "Editorial importance; waiting 33.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.wsj.com/tech/ai/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion-39193611?mod=rss_Technology": "2026-11-19T01:41:46.246843+00:00",
   "https://www.theinformation.com/briefings/openai-says-models-accelerated-chip-design-amd-jalapeno": "2026-11-19T02:39:29.846461+00:00",
   "https://www.indiatoday.in/technology/story/meta-ai-agent-muse-accessed-bank-balances-read-private-chats-without-users-consent-3041816-2026-11-18": "2026-11-19T03:10:38.300010+00:00",
   "https://deepmind.google/blog/introducing-gemini-4-neon": "2026-11-19T03:37:57.511084+00:00",
@@ -5565,74 +5559,15 @@
   "https://spectrum.ieee.org/riemann-ai-proof": "2026-12-02T16:38:28.522663+00:00",
   "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether": "2026-12-02T17:08:02.061719+00:00",
   "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate": "2026-12-03T01:08:14.244839+00:00",
-  "https://www.livemint.com/technology/indiaai-mission-invites-proposals-for-ai-based-cancer-care-solutions-offers-pilot-grants-of-up-to-rs-50-lakh-11796225894328.html": "2026-12-03T01:37:51.889311+00:00"
+  "https://www.livemint.com/technology/indiaai-mission-invites-proposals-for-ai-based-cancer-care-solutions-offers-pilot-grants-of-up-to-rs-50-lakh-11796225894328.html": "2026-12-03T01:37:51.889311+00:00",
+  "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training": "2026-12-03T02:09:56.108734+00:00"
  },
  "details_daily": {
   "date": "2026-12-03",
   "count": 0,
-  "takes": 2
+  "takes": 3
  },
  "triage": {
-  "a2a65751350f4a96": {
-   "imp": 1.15,
-   "ai": 0.88,
-   "ts": "2026-11-25T02:07:22.841473+00:00"
-  },
-  "2abac1a2cef33259": {
-   "imp": 0.96,
-   "ai": 0.34,
-   "ts": "2026-11-25T02:07:22.841473+00:00"
-  },
-  "7509b99c82dfdfb5": {
-   "imp": 0.46,
-   "ai": 0.13,
-   "ts": "2026-11-25T02:07:22.841473+00:00"
-  },
-  "06a787645dd2d895": {
-   "imp": 0.13,
-   "ai": 0.05,
-   "ts": "2026-11-25T02:07:22.841473+00:00"
-  },
-  "eb701a0bf8f6665d": {
-   "imp": 0.15,
-   "ai": 0.02,
-   "ts": "2026-11-25T02:07:22.841473+00:00"
-  },
-  "5778e92c4247ea59": {
-   "imp": 0.22,
-   "ai": 0.05,
-   "ts": "2026-11-25T02:07:22.841473+00:00"
-  },
-  "5eb6c088712df772": {
-   "imp": 0.15,
-   "ai": 0.06,
-   "ts": "2026-11-25T02:07:22.841473+00:00"
-  },
-  "5b495e1d4da0c241": {
-   "imp": 0.21,
-   "ai": 0.06,
-   "ts": "2026-11-25T02:07:22.841473+00:00"
-  },
-  "56f966b1de667718": {
-   "imp": 0.95,
-   "ai": 0.1,
-   "ts": "2026-11-25T02:07:22.841473+00:00"
-  },
-  "ec3172bd34c38f76": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-11-25T02:07:22.841473+00:00"
-  },
-  "eb44629f94de4cf7": {
-   "imp": 0.3,
-   "ai": 0.06,
-   "ts": "2026-11-25T02:07:22.841473+00:00"
-  },
-  "3b0f3bf0dcda6546": {
-   "imp": 0.36,
-   "ai": 0.08,
-   "ts": "2026-11-25T02:07:22.841473+00:00"
-  },
   "e1ad855d0eab4e39": {
    "imp": 1.86,
    "ai": null,
@@ -25342,6 +25277,46 @@
    "imp": 0.1,
    "ai": 0.02,
    "ts": "2026-12-03T01:37:22.018017+00:00"
+  },
+  "609a5269e090d1b0": {
+   "imp": 0.87,
+   "ai": 0.24,
+   "ts": "2026-12-03T02:07:23.071983+00:00"
+  },
+  "abb889f428a198ce": {
+   "imp": 0.92,
+   "ai": 0.33,
+   "ts": "2026-12-03T02:07:23.071983+00:00"
+  },
+  "badc255c427e0ca5": {
+   "imp": 1.19,
+   "ai": 0.67,
+   "ts": "2026-12-03T02:07:23.071983+00:00"
+  },
+  "bd9243c139f8b8b5": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-03T02:07:23.071983+00:00"
+  },
+  "06eb84fd3414713c": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-03T02:07:23.071983+00:00"
+  },
+  "490d9b5483921646": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-03T02:07:23.071983+00:00"
+  },
+  "8d255f2d6a84bc5b": {
+   "imp": 0.14,
+   "ai": 0.03,
+   "ts": "2026-12-03T02:07:23.071983+00:00"
+  },
+  "41691215035b19f1": {
+   "imp": 0.65,
+   "ai": 0.11,
+   "ts": "2026-12-03T02:07:23.071983+00:00"
   }
  }
 }
