@@ -1525,13 +1525,18 @@
   "c365ec65dbcfe303": "2026-12-03T05:37:27.134810+00:00",
   "42782caf95e2eee6": "2026-12-03T05:37:27.134810+00:00",
   "3e6346261daefba2": "2026-12-03T05:37:27.134810+00:00",
-  "fa951415ce820388": "2026-12-03T05:37:27.134810+00:00"
+  "fa951415ce820388": "2026-12-03T05:37:27.134810+00:00",
+  "2564cbefaf36054f": "2026-12-03T06:07:23.820296+00:00",
+  "ce14b95a64d2b7c2": "2026-12-03T06:07:23.820296+00:00",
+  "dc30fcd8cb2203c2": "2026-12-03T06:07:23.820296+00:00",
+  "a5f6c4cbdfb9152c": "2026-12-03T06:07:23.820296+00:00",
+  "f2958e875c07f653": "2026-12-03T06:07:23.820296+00:00",
+  "3a6e406713a95426": "2026-12-03T06:07:23.820296+00:00",
+  "a22436e58b1a4ad7": "2026-12-03T06:07:23.820296+00:00",
+  "6e7f8aaa24a6f460": "2026-12-03T06:07:23.820296+00:00",
+  "ded001db04afc353": "2026-12-03T06:07:23.820296+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI restricts researchers from using AI to target cryptography",
-   "ts": "2026-12-01T06:07:23.250783+00:00"
-  },
   {
    "headline": "UK establishes cabinet committee for artificial intelligence",
    "ts": "2026-12-01T06:37:22.853535+00:00"
@@ -1787,11 +1792,15 @@
   {
    "headline": "CXMT invests in domestic edge AI chip designer",
    "ts": "2026-12-03T05:37:27.134810+00:00"
+  },
+  {
+   "headline": "Premji Invest launches $1.5 billion fund for AI and hardware",
+   "ts": "2026-12-03T06:07:23.820296+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-03",
-  "count": 10
+  "count": 11
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4685,6 +4694,35 @@
  },
  "pending": [
   {
+   "id": "a808c2c04b9027f1",
+   "item": {
+    "id": "a808c2c04b9027f1",
+    "title": "智谱GLM-5.4上架百度词元所",
+    "url": "https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "12月2日，智谱新一代旗舰模型GLM-5.4已正式上线百度词元所模型市场。据百度智能云官方消息，词元所已与智谱展开深度合作，开发者在词元所上接入GLM原厂供应资源，享受可信、可靠的模型服务。 GLM-5.4是智谱首款采用Loop Transformer架构的旗舰模型，新增视觉理解能力，并将编程拓展到视频制作、游戏开发、3D建模和机械设计。该模型在视觉Coding、视觉复刻和长程任务中表现突出。支持100万tokens（1M）上下文窗口与128K最大输出。 作为开放可信的模型资源交易服务平台，词元所提供“验真”与“征信”两大关键能力，并持续汇聚主流模型与多元供应商资源，提供模型选型、统一API接入、供应商比较及可信评价等服务。平台上线首周新增申请入驻供应商已超700家，日均新增超100家。",
+    "published": "2026-12-03T03:44:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Zhipu launches GLM-5.4 flagship model on Baidu platform",
+   "post": "Zhipu has launched its GLM-5.4 flagship model on the Baidu Token Market, featuring a Loop Transformer architecture, a 1 million token context window, and expanded visual coding capabilities.",
+   "editor_note": "Check context window limits and architecture specifics in Zhipu model documentation.",
+   "support": 0.94,
+   "published_at": "2026-12-03T03:44:00+00:00",
+   "first_seen_at": "2026-12-03T06:07:23.820296+00:00",
+   "expires_at": "2026-12-04T15:44:00+00:00",
+   "decision": 1.87,
+   "priority": 8.556946,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
    "id": "89c5d2b005a4a44c",
    "item": {
     "id": "89c5d2b005a4a44c",
@@ -4709,8 +4747,8 @@
    "first_seen_at": "2026-12-03T05:07:43.782109+00:00",
    "expires_at": "2026-12-05T05:01:31+00:00",
    "decision": 1.21,
-   "priority": 8.421817,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.442612,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "3833997be95fe08b",
@@ -4750,8 +4788,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 8.389496,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 8.379098,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "ec369d05fcb5b35d",
@@ -4791,8 +4829,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T02:36:24+00:00",
    "decision": 1.66,
-   "priority": 8.38618,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 8.372316,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "a069c98d660d404c",
@@ -4819,36 +4857,8 @@
    "first_seen_at": "2026-12-02T14:07:28.792194+00:00",
    "expires_at": "2026-12-04T00:00:00+00:00",
    "decision": 1.96,
-   "priority": 8.286162,
-   "selection_reason": "Editorial importance; waiting 15.5h"
-  },
-  {
-   "id": "bc8abd7e88201a59",
-   "item": {
-    "id": "bc8abd7e88201a59",
-    "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
-    "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
-    "source": "The Decoder",
-    "image": "",
-    "snippet": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that don't have access to massive computing clusters. In an early lab test, researcher…",
-    "published": "2026-12-02T12:59:04+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Google DeepMind releases Cellgemma model",
-   "post": "Google DeepMind released Cellgemma, an open AI model built on Gemma 4 and trained on 564 million cell states to predict cellular responses to drugs.",
-   "editor_note": "Verify the base model name and the exact number of cell states mentioned in the source.",
-   "support": 0.93,
-   "published_at": "2026-12-02T12:59:04+00:00",
-   "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
-   "expires_at": "2026-12-04T00:59:04+00:00",
-   "decision": 2.4,
-   "priority": 7.587784,
-   "selection_reason": "Editorial importance; waiting 16.5h"
+   "priority": 8.275765,
+   "selection_reason": "Editorial importance; waiting 16.0h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -4876,8 +4886,36 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 7.573717,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.591046,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
+  },
+  {
+   "id": "bc8abd7e88201a59",
+   "item": {
+    "id": "bc8abd7e88201a59",
+    "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+    "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that don't have access to massive computing clusters. In an early lab test, researcher…",
+    "published": "2026-12-02T12:59:04+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Google DeepMind releases Cellgemma model",
+   "post": "Google DeepMind released Cellgemma, an open AI model built on Gemma 4 and trained on 564 million cell states to predict cellular responses to drugs.",
+   "editor_note": "Verify the base model name and the exact number of cell states mentioned in the source.",
+   "support": 0.93,
+   "published_at": "2026-12-02T12:59:04+00:00",
+   "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
+   "expires_at": "2026-12-04T00:59:04+00:00",
+   "decision": 2.4,
+   "priority": 7.573921,
+   "selection_reason": "Editorial importance; waiting 17.0h"
   },
   {
    "id": "6f2d070ccc93398c",
@@ -4904,8 +4942,8 @@
    "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
    "expires_at": "2026-12-04T08:15:37+00:00",
    "decision": 1.74,
-   "priority": 7.538711,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.556041,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
   },
   {
    "id": "6e50bde3818874d4",
@@ -4932,36 +4970,8 @@
    "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
    "expires_at": "2026-12-04T15:00:38+00:00",
    "decision": 1.11,
-   "priority": 7.453717,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
-  },
-  {
-   "id": "d34106b09ab5a0bd",
-   "item": {
-    "id": "d34106b09ab5a0bd",
-    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "source": "The Verge",
-    "image": "",
-    "snippet": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
-    "published": "2026-12-02T16:00:00+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Meta bans unlabeled realistic AI images from Instagram recommendations",
-   "post": "Meta is expanding AI labeling requirements on Instagram and Facebook to include photorealistic images. Under the new rules, unlabeled realistic AI content will be ineligible to appear in user recommendations.",
-   "editor_note": "Verify effective rollout date for the recommendation restriction.",
-   "support": 0.96,
-   "published_at": "2026-12-02T16:00:00+00:00",
-   "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
-   "expires_at": "2026-12-04T04:00:00+00:00",
-   "decision": 1.56,
-   "priority": 7.39155,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 7.471046,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -4990,8 +5000,36 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.384748,
-   "selection_reason": "Editorial importance; waiting 20.5h"
+   "priority": 7.379549,
+   "selection_reason": "Editorial importance; waiting 21.0h"
+  },
+  {
+   "id": "d34106b09ab5a0bd",
+   "item": {
+    "id": "d34106b09ab5a0bd",
+    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "source": "The Verge",
+    "image": "",
+    "snippet": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+    "published": "2026-12-02T16:00:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Meta bans unlabeled realistic AI images from Instagram recommendations",
+   "post": "Meta is expanding AI labeling requirements on Instagram and Facebook to include photorealistic images. Under the new rules, unlabeled realistic AI content will be ineligible to appear in user recommendations.",
+   "editor_note": "Verify effective rollout date for the recommendation restriction.",
+   "support": 0.96,
+   "published_at": "2026-12-02T16:00:00+00:00",
+   "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
+   "expires_at": "2026-12-04T04:00:00+00:00",
+   "decision": 1.56,
+   "priority": 7.377687,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -5018,8 +5056,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 7.354351,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 7.343954,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "1df2fa9ff0f66dc9",
@@ -5047,8 +5085,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-04T00:20:33+00:00",
    "decision": 1.56,
-   "priority": 7.289953,
-   "selection_reason": "Editorial importance; waiting 17.0h"
+   "priority": 7.276089,
+   "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
    "id": "3a1a4d0318b18032",
@@ -5076,35 +5114,7 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-03T22:23:00+00:00",
    "decision": 1.63,
-   "priority": 7.258865,
-   "selection_reason": "Editorial importance; waiting 17.0h"
-  },
-  {
-   "id": "3e52b205a04afe76",
-   "item": {
-    "id": "3e52b205a04afe76",
-    "title": "Celonis Unveils Enterprise AI Platform With New Context Model, Prediction Models",
-    "url": "https://analyticsindiamag.com/ai-news/celonis-unveils-enterprise-ai-platform-with-new-context-model-prediction-models",
-    "source": "Analytics India Magazine",
-    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1793267964518-0dw6pp.webp",
-    "snippet": "Celonis has unveiled a new enterprise AI platform that combines a business context model, AI agent orchestration, and specialised prediction models to help companies redesign business operations using AI. Announced at its annual Celosphere conference in Munich on December 2, the platform is built around the Celonis Context Model (CCM), which represents how a company's operations work by connecting…",
-    "published": "2026-12-02T11:56:33+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Celonis unveils enterprise AI platform with context model",
-   "post": "Celonis has launched an enterprise AI platform featuring a business context model, AI agent orchestration, and specialized prediction models designed to redesign operations.",
-   "editor_note": "Check that the platform features the Celonis Context Model and agent orchestration.",
-   "support": 0.95,
-   "published_at": "2026-12-02T11:56:33+00:00",
-   "first_seen_at": "2026-12-02T12:07:23.855637+00:00",
-   "expires_at": "2026-12-03T23:56:33+00:00",
-   "decision": 1.37,
-   "priority": 7.215508,
+   "priority": 7.245001,
    "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
@@ -5132,8 +5142,36 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 7.212829,
-   "selection_reason": "Editorial importance; waiting 16.5h"
+   "priority": 7.202432,
+   "selection_reason": "Editorial importance; waiting 17.0h"
+  },
+  {
+   "id": "3e52b205a04afe76",
+   "item": {
+    "id": "3e52b205a04afe76",
+    "title": "Celonis Unveils Enterprise AI Platform With New Context Model, Prediction Models",
+    "url": "https://analyticsindiamag.com/ai-news/celonis-unveils-enterprise-ai-platform-with-new-context-model-prediction-models",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1793267964518-0dw6pp.webp",
+    "snippet": "Celonis has unveiled a new enterprise AI platform that combines a business context model, AI agent orchestration, and specialised prediction models to help companies redesign business operations using AI. Announced at its annual Celosphere conference in Munich on December 2, the platform is built around the Celonis Context Model (CCM), which represents how a company's operations work by connecting…",
+    "published": "2026-12-02T11:56:33+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Celonis unveils enterprise AI platform with context model",
+   "post": "Celonis has launched an enterprise AI platform featuring a business context model, AI agent orchestration, and specialized prediction models designed to redesign operations.",
+   "editor_note": "Check that the platform features the Celonis Context Model and agent orchestration.",
+   "support": 0.95,
+   "published_at": "2026-12-02T11:56:33+00:00",
+   "first_seen_at": "2026-12-02T12:07:23.855637+00:00",
+   "expires_at": "2026-12-03T23:56:33+00:00",
+   "decision": 1.37,
+   "priority": 7.201645,
+   "selection_reason": "Editorial importance; waiting 18.0h"
   },
   {
    "id": "4ffb22acd8b6836f",
@@ -5160,37 +5198,8 @@
    "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
    "expires_at": "2026-12-03T21:55:33+00:00",
    "decision": 1.38,
-   "priority": 7.162823,
-   "selection_reason": "Editorial importance; waiting 19.5h"
-  },
-  {
-   "id": "8b2e8b6d085fd5ee",
-   "item": {
-    "id": "8b2e8b6d085fd5ee",
-    "title": "我国将实施“人工智能+城市治理”行动",
-    "url": "https://36kr.com/newsflashes/4094811273806599?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "记者今天从住房城乡建设部获悉，为推动人工智能与城市治理广泛深入融合，住房城乡建设部、国家发展改革委等9部门近日联合印发《关于实施“人工智能+城市治理”行动的意见》，明确提出到2030年，打造一批高水平、自主可控的“城市治理智能体”。《意见》提出，我国将加快建设城市更新、工程监管、城市房屋建筑和市政设施管理等高质量数据集，创新应用一批高水平、自主可控的行业大模型和智能体，推动人工智能与城市治理广泛深入融合。到2030年，建成一批“人工智能+城市治理”标志性创新工程，打造一批高水平、自主可控的“城市治理智能体”，总结一批创新民生服务的新场景，逐步建成功能完备、高效协同、经济实用、科学规范的“人工智能+城市治理”生态体系。（央视新闻）",
-    "published": "2026-12-02T08:17:25+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "China issues guidelines for AI urban governance by 2030",
-   "post": "Nine Chinese government departments issued guidelines for an \"AI + Urban Governance\" initiative targeting 2030. The plan aims to build high-quality urban datasets and deploy domain-controllable AI agents for municipal management.",
-   "editor_note": "Verify the full list of nine issuing government departments and specific dataset categories mentioned in the official directive.",
-   "support": 0.93,
-   "published_at": "2026-12-02T08:17:25+00:00",
-   "first_seen_at": "2026-12-02T08:37:23.935896+00:00",
-   "expires_at": "2026-12-03T20:17:25+00:00",
-   "decision": 1.44,
-   "priority": 7.137391,
-   "selection_reason": "Editorial importance; waiting 21.0h"
+   "priority": 7.14896,
+   "selection_reason": "Editorial importance; waiting 20.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5219,13 +5228,41 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.134748,
-   "selection_reason": "Editorial importance; waiting 24.5h"
+   "priority": 7.129549,
+   "selection_reason": "Editorial importance; waiting 25.0h"
+  },
+  {
+   "id": "8b2e8b6d085fd5ee",
+   "item": {
+    "id": "8b2e8b6d085fd5ee",
+    "title": "我国将实施“人工智能+城市治理”行动",
+    "url": "https://36kr.com/newsflashes/4094811273806599?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "记者今天从住房城乡建设部获悉，为推动人工智能与城市治理广泛深入融合，住房城乡建设部、国家发展改革委等9部门近日联合印发《关于实施“人工智能+城市治理”行动的意见》，明确提出到2030年，打造一批高水平、自主可控的“城市治理智能体”。《意见》提出，我国将加快建设城市更新、工程监管、城市房屋建筑和市政设施管理等高质量数据集，创新应用一批高水平、自主可控的行业大模型和智能体，推动人工智能与城市治理广泛深入融合。到2030年，建成一批“人工智能+城市治理”标志性创新工程，打造一批高水平、自主可控的“城市治理智能体”，总结一批创新民生服务的新场景，逐步建成功能完备、高效协同、经济实用、科学规范的“人工智能+城市治理”生态体系。（央视新闻）",
+    "published": "2026-12-02T08:17:25+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "China issues guidelines for AI urban governance by 2030",
+   "post": "Nine Chinese government departments issued guidelines for an \"AI + Urban Governance\" initiative targeting 2030. The plan aims to build high-quality urban datasets and deploy domain-controllable AI agents for municipal management.",
+   "editor_note": "Verify the full list of nine issuing government departments and specific dataset categories mentioned in the official directive.",
+   "support": 0.93,
+   "published_at": "2026-12-02T08:17:25+00:00",
+   "first_seen_at": "2026-12-02T08:37:23.935896+00:00",
+   "expires_at": "2026-12-03T20:17:25+00:00",
+   "decision": 1.44,
+   "priority": 7.123528,
+   "selection_reason": "Editorial importance; waiting 21.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.scmp.com/tech/big-tech/article/3375005/anthropics-record-us813-billion-ipo-arms-us-ai-giant-price-war-chinese-rivals": "2026-11-19T05:40:12.701725+00:00",
   "https://36kr.com/newsflashes/4076053842154371?f=rss": "2026-11-19T06:09:23.609591+00:00",
   "https://www.indiatoday.in/technology/news/story/siemens-launches-eigen-engineering-agent-in-india-says-it-frees-up-humans-for-complex-work-3042061-2026-11-19": "2026-11-19T06:40:52.594902+00:00",
   "https://www.qbitai.com/2026/11/511071.html": "2026-11-19T07:37:49.136975+00:00",
@@ -5564,69 +5601,15 @@
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-showed-pattern-of-disregard-for-national-security-endangered-us-ai-lead-us-house-select-committee-on-china/articleshow/136398975.cms": "2026-12-03T04:08:06.694723+00:00",
   "https://36kr.com/newsflashes/4095898039812616?f=rss": "2026-12-03T04:37:46.273813+00:00",
   "https://36kr.com/newsflashes/4096022148727303?f=rss": "2026-12-03T05:08:25.219328+00:00",
-  "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs": "2026-12-03T05:38:17.463826+00:00"
+  "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs": "2026-12-03T05:38:17.463826+00:00",
+  "https://analyticsindiamag.com/ai-news/azim-premjis-investment-firm-announces-15-bn-fund-to-back-ai-semiconductors-and-robotics-startups": "2026-12-03T06:07:51.753475+00:00"
  },
  "details_daily": {
   "date": "2026-12-03",
   "count": 0,
-  "takes": 10
+  "takes": 11
  },
  "triage": {
-  "f941b5bbed6638b0": {
-   "imp": 1.56,
-   "ai": 0.95,
-   "ts": "2026-11-25T06:07:22.355988+00:00"
-  },
-  "4ca05b8067e00e3a": {
-   "imp": 2.48,
-   "ai": 0.98,
-   "ts": "2026-11-25T06:07:22.355988+00:00"
-  },
-  "6ec44a796e439f69": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-25T06:07:22.355988+00:00"
-  },
-  "bcbbc3ee348659a2": {
-   "imp": 2.26,
-   "ai": 0.99,
-   "ts": "2026-11-25T06:07:22.355988+00:00"
-  },
-  "e3064f5f6136ed7a": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-25T06:07:22.355988+00:00"
-  },
-  "a035487eaeacab6c": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-11-25T06:07:22.355988+00:00"
-  },
-  "7b3c935ede6d4ad0": {
-   "imp": 0.41,
-   "ai": 0.09,
-   "ts": "2026-11-25T06:07:22.355988+00:00"
-  },
-  "689715adc1102068": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-25T06:07:22.355988+00:00"
-  },
-  "700024aae539299b": {
-   "imp": 0.66,
-   "ai": 0.17,
-   "ts": "2026-11-25T06:07:22.355988+00:00"
-  },
-  "d3df767bd28a1edd": {
-   "imp": 0.36,
-   "ai": 0.03,
-   "ts": "2026-11-25T06:07:22.355988+00:00"
-  },
-  "4e9911d5d1988745": {
-   "imp": 0.22,
-   "ai": 0.03,
-   "ts": "2026-11-25T06:07:22.355988+00:00"
-  },
   "94fb45fef5901aaf": {
    "imp": 1.52,
    "ai": 0.86,
@@ -25331,6 +25314,111 @@
    "imp": 0.17,
    "ai": 0.04,
    "ts": "2026-12-03T05:37:27.134810+00:00"
+  },
+  "6e7f8aaa24a6f460": {
+   "imp": 0.24,
+   "ai": null,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "a5f6c4cbdfb9152c": {
+   "imp": 0.86,
+   "ai": 0.81,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "2564cbefaf36054f": {
+   "imp": 1.91,
+   "ai": 0.95,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "3a6e406713a95426": {
+   "imp": 1.87,
+   "ai": 0.97,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "ce14b95a64d2b7c2": {
+   "imp": 1.48,
+   "ai": 0.75,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "38a850226d1a2365": {
+   "imp": 0.63,
+   "ai": 0.11,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "a808c2c04b9027f1": {
+   "imp": 1.87,
+   "ai": 0.98,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "ded001db04afc353": {
+   "imp": 2.2,
+   "ai": 0.86,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "f2958e875c07f653": {
+   "imp": 1.55,
+   "ai": 0.97,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "a22436e58b1a4ad7": {
+   "imp": 1.65,
+   "ai": 0.81,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "dc30fcd8cb2203c2": {
+   "imp": 1.17,
+   "ai": 0.75,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "74fc94f17967318d": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "717bb703c6acba8d": {
+   "imp": 0.42,
+   "ai": 0.16,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "e7c919bb6335637a": {
+   "imp": 0.38,
+   "ai": 0.16,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "d5a0b48957e09e50": {
+   "imp": 1.04,
+   "ai": 0.45,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "ecc2efa562f83a01": {
+   "imp": 1.09,
+   "ai": 0.37,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "e06861e83a3f0aad": {
+   "imp": 0.2,
+   "ai": 0.12,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "069045a609f9646c": {
+   "imp": 0.26,
+   "ai": 0.05,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "8e65b44251b23981": {
+   "imp": 0.24,
+   "ai": 0.09,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "150b13de284b8eaa": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
+  },
+  "285d0cb3565e5c29": {
+   "imp": 1.07,
+   "ai": 0.07,
+   "ts": "2026-12-03T06:07:23.820296+00:00"
   }
  }
 }
