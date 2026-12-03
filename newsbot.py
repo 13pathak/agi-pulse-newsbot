@@ -1863,7 +1863,12 @@ def run(dry_run: bool = False, now: datetime | None = None,
                       e, pick["delivery_attempts"], pick["expires_at"])
             save_state(state, now, state_path)
             break      # Telegram itself is likely unavailable; don't hammer it
-        state["covered"].append({"headline": pick["headline"], "ts": now.isoformat()})
+        state["covered"].append({
+            "headline": pick["headline"], "ts": now.isoformat(),
+            # Read by the daily recap video (daily_recap.py); the prompt uses only the headline.
+            "importance": pick.get("importance"), "decision": pick.get("decision"),
+            "support": pick.get("support"), "post": pick.get("post"), "source": it["source"],
+            "url": it["url"], "category": candidate_category(it)})
         state["daily"]["count"] += 1
         delivered += 1
         remember_story(state, pick, now)

@@ -12,6 +12,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import newsbot  # noqa: E402
+import daily_recap  # noqa: E402
 
 NOW = datetime(2026, 11, 6, 6, 0, tzinfo=timezone.utc)  # 11:30 IST
 
@@ -136,6 +137,13 @@ def test_full_run(env):
     assert newsbot.x_len(post) <= 280
     st = json.loads(env["state"].read_text())
     assert st["daily"]["count"] == 2 and len(st["covered"]) == 2
+    # The daily recap video reads these from each delivered story.
+    entry = st["covered"][0]
+    assert entry["importance"] == 10 and entry["source"] == "The Verge"
+    assert entry["post"] and entry["url"].startswith("https://verge.test/gpt6")
+    assert entry["category"] in daily_recap.CATEGORY_LABELS
+    card = daily_recap.plan([entry])[0]
+    assert card["headline"] == entry["headline"] and card["source"] == "The Verge"
 
 
 def use_decision_model(env):

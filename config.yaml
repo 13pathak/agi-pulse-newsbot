@@ -71,6 +71,18 @@ settings:
     They respond to concrete numbers, new model releases, Indian AI news and a clear,
     sceptical point of view. They ignore hype and vague commentary.
 
+# Daily recap video (DAILY_RECAP.md): the strongest stories delivered since the last recap,
+# as one silent, captioned video sent to Telegram with a ready-made X post.
+recap:
+  enabled: true
+  at_ist: "21:00"          # sent by the first news run at or after this time (IST); 21:00 IST is US morning
+  stories: 5               # stories in the video, best first
+  min_stories: 3           # fewer delivered since the last recap: wait for more (retried each run that day)
+  width: 1080              # pixels; 1080 x 1350 is 4:5, 1080 x 1920 is full-screen vertical
+  height: 1350
+  brand: "AI NEWS TODAY"   # small label at the top of every card
+  handle: ""               # e.g. "@yourhandle": shown on the closing card
+
 # The voice Gemini writes in. Edit to match the account.
 persona: |
   You write posts for an X account that covers AI news for a global audience

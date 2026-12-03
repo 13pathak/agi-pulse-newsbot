@@ -15,6 +15,7 @@ An automated AI-news desk. It monitors 58 enabled sources across news outlets, l
 - **Opinion takes for every story:** each delivered news draft is followed by three takes written from the full article, in a conversational voice ([details](ARTICLE_DETAILS.md)). The news draft itself stays straight news.
 - **Detail packs:** official announcements scoring 7/10 or higher are followed by a [detail pack](ARTICLE_DETAILS.md): facts and figures from the full article, five drafts and the article's own charts. Send the bot any link in Telegram to get a pack for it straight away ([setup](ARTICLE_DETAILS.md#sending-links-from-telegram-one-time-setup)).
 - **Podcast clips:** new AI episodes from a channel watchlist, or any YouTube link you send, are watched by Gemini and cut into 3–5 subtitled video clips with draft posts, ready to upload to X ([details](PODCAST_MOMENTS.md)).
+- **Daily recap video:** every evening (21:00 IST by default) the day's five strongest delivered stories become one silent, captioned video of under a minute, sent to Telegram with a ready-made X post. The words on screen are your reviewed headlines and drafts, so it makes no extra Gemini request ([details](DAILY_RECAP.md)).
 - **Broad coverage:** 58 enabled sources, including direct lab announcements, independent evaluations, official policy, global, Indian and Chinese reporting, research papers and open-model releases.
 - **Chinese sources, English drafts:** Gemini translates supplied Chinese headlines and excerpts in the existing ranking call. Telegram receives an English story headline, post and editor note, with the original article link retained. Chinese source text stays in the queue for reference; untranslated drafts are held back.
 - **Primary sources first:** category reservations and per-source caps prioritize lab announcements while preserving room for research, policy and original reporting. Identical substantive headlines and canonical URLs are collapsed before Gemini.
@@ -235,7 +236,9 @@ The test suite runs offline, with fake feeds, a fake Gemini and a fake Telegram.
 ```
 newsbot.py                    the bot: sources, filtering, Gemini, Telegram
 config.yaml                   settings, persona, keywords and sources
+daily_recap.py                daily recap video (DAILY_RECAP.md)
 state/state.json              seen items, pending drafts and recent headlines (committed by the workflow)
+state/recap.json              day of the last recap video (committed by the workflow)
 tests/test_newsbot.py         offline test suite
 tests/test_queue.py           editorial queue decisions, persistence and recovery tests
 tests/test_editorial.py       editor-note isolation, queue compatibility and image opt-in

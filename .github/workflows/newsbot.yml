@@ -7,10 +7,10 @@ on:
     inputs:
       # A detail pack for one link is its own workflow now: telegram.yml.
       mode:
-        description: "normal / dry-run / check-feeds / inspect-candidates / check-podcasts"
+        description: "normal / dry-run / check-feeds / inspect-candidates / check-podcasts / recap-now"
         default: normal
         type: choice
-        options: [normal, dry-run, check-feeds, inspect-candidates, check-podcasts]
+        options: [normal, dry-run, check-feeds, inspect-candidates, check-podcasts, recap-now]
 
 permissions:
   contents: write   # lets the bot save state/state.json back to the repo
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 26   # 20 + the daily recap step; a timeout would skip Save state
     steps:
       - uses: actions/checkout@v4
 
@@ -45,6 +45,7 @@ jobs:
         run: |
           case "${{ github.event.inputs.mode }}" in
             check-podcasts) exit 0 ;;   # handled by the podcast watchlist step
+            recap-now)   exit 0 ;;      # handled by the daily recap step
             dry-run)     python newsbot.py --dry-run ;;
             check-feeds) python newsbot.py --check-feeds ;;
             inspect-candidates) python newsbot.py --inspect-candidates ;;
@@ -87,6 +88,26 @@ jobs:
             python podcast_watch.py
           fi
 
+      - name: Daily recap video
+        # Once a day, at or after recap.at_ist in config.yaml (DAILY_RECAP.md). The video tools
+        # are installed only when a recap is due. Never fails the news run or keeps its state
+        # from being saved. "recap-now" sends one at once and remembers nothing.
+        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'recap-now') }}
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "recap-now" ]; then
+            force=--force
+          elif ! python daily_recap.py --due; then
+            exit 0
+          fi
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -r requirements-recap.txt
+          time python daily_recap.py ${force:-}
+
       - name: Save state
         # Keep queued drafts and successful deliveries even if a later send fails.
         if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '') }}
@@ -95,6 +116,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/state.json
           git add state/podcasts.json 2>/dev/null || true
+          git add state/recap.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "no state change"
           else
