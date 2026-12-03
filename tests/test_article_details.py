@@ -353,9 +353,17 @@ def test_calculated_figures_in_details_are_flagged():
 
 
 @pytest.mark.parametrize("text,reason", [
-    ("Torus raised $500M for container data centers. How do you cool that?", None),
+    ("How do you cool a shipping container full of GPUs? Torus raised $500M to find out.", None),
     ("Grid hookups take years. That's the case for Torus's $500M raise, and it's a fair one.", None),
-    ("Signal's protocol was verified by a DeepMind tool. Who checks the tool?", None),
+    ("Signal's protocol was verified by a DeepMind tool. Who checks the tool?", "reply bait"),
+    ("Torus raised $500M for container data centers. How do you cool that? ", "reply bait"),
+    ('OpenAI cut prices by half. Agree?"', "reply bait"),
+    ("OpenAI cut prices by half. Thoughts? Nobody priced the latency.", "reply bait"),
+    ("OpenAI cut prices by half, let me know if you switch.", "reply bait"),
+    ("Repost if you think $8 per million tokens is cheap.", "reply bait"),
+    ("Mistral's new model lands next week. Follow for more.", "reply bait"),
+    ("Token prices drop a third again, and OpenAI won't share this data.", None),
+    ("It looks like if prices fall again, startups switch.", None),
     ("This signals a new era for enterprise AI.", "stock wording"),
     ("Honestly, $8 per million tokens is cheap.", "stock wording"),
     ("The price cut is real — the benchmark gap is small.", "dash"),

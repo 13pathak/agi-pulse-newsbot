@@ -61,17 +61,19 @@ right after reading the news. Not a press release, not a LinkedIn post, not a co
 - Plain, everyday words. Contractions. Sentences of uneven length; a fragment is fine.
 - One point per post. Make it and stop. No closing moral, summary or prediction.
 - Be concrete: the actual number, company, product or limit.
+- Never ask the reader to do anything: reply, share, repost, like, follow, bookmark or
+  click. A question may open a post but never end it. End on a statement.
 Examples of the voice only (different topics; never reuse their content):
 - "I think building local AI rigs with dual 5090s hits the memory wall way too
   fast. Concurrent models need raw VRAM density more than compute speed."
 - "A common problem with multi-GPU rigs. They need a Xeon W9-3495X setup to even
   pull 112 PCIe Gen 5 lanes across seven slots."
-- "Torus just raised $500M to put AI compute and batteries in shipping containers.
-  How do you cool that?"
+- "How do you cool AI compute packed into a shipping container? Torus just raised
+  $500M to find out."
 - "Grid hookups take years. That's the case for Torus's $500M container data
   centers, and it's a fair one."
-- "Anthropic says a finance team cut forecast prep from 10 hours to 30 minutes with
-  Claude. Who checks the forecast now?"
+- "Who checks the forecast now? Anthropic says a finance team cut forecast prep from
+  10 hours to 30 minutes with Claude."
 - "Claude's marketplace lists over 9,000 connectors. No word on how many get used."
 """
 
@@ -99,7 +101,15 @@ TELL_WORDS = (
     "the dawn of", "the age of", r"paves? the way", r"sets? the stage", "poised to", "a reminder that",
     "speaks volumes", "moving forward", "going forward", r"it['’]s clear that", "one thing is clear",
     "kind of wild", "wild that", r"let['’]s be (?:honest|real|clear)", "hot take", "plot twist", "spoiler",
-    r"thoughts\?", "what do you think",
+)
+# Asking for replies, shares, likes or clicks. X labels posts that fish for engagement and,
+# by public readings of its ranking code, may stop counting their predicted replies.
+REPLY_BAIT = (
+    r"thoughts\?", "what do you think", r"agree\?", r"(?:do|would) you agree", "let me know",
+    r"drop (?:a comment|your)", "comment below", r"in the (?:replies|comments)", r"reply (?:with|below)",
+    r"(?:repost|retweet|like|share|bookmark) (?:if you|this (?:post|thread))", "who else",
+    r"am i the only", r"follow (?:for more|me)", r"copy (?:the|this) link", r"tag (?:a friend|someone)",
+    "sound off",
 )
 TELL_PATTERNS = (
     ("stock wording", re.compile(r"\b(?:" + "|".join(TELL_WORDS) + r")(?!\w)", re.I)),
@@ -113,11 +123,13 @@ TELL_PATTERNS = (
     ("-ing opener", re.compile(r"^(?!(?:Nothing|Something|Everything|Anything|During|Pricing|Training|Bring"
                                r"|Thing|King|Spring|Beijing|Bing|Boeing|String)\b)[A-Z][a-z]+ing\b")),
     ("hashtag, mention or emoji", re.compile("[#@]\\w|[\U0001F000-\U0001FAFF☀-➿]")),
+    ("reply bait", re.compile(r"\?[\"'”’)\s]*$|\b(?:" + "|".join(REPLY_BAIT) + r")(?!\w)", re.I)),
 )
 
 
 def machine_tells(text: str) -> list[str]:
-    """Reasons a draft reads as machine-written; empty when none were found."""
+    """Reasons a draft reads as machine-written or fishes for engagement; empty when none
+    were found."""
     return [name for name, pattern in TELL_PATTERNS if pattern.search(text)]
 
 
@@ -126,7 +138,7 @@ def machine_tells(text: str) -> list[str]:
 SHAPES = (
     ("news, then a doubt", "Say what happened in a short first sentence, then give one doubt about it."),
     ("question first", "Open with the obvious question a sensible reader would ask. The question, or the "
-                       "sentence after it, must say who did what."),
+                       "sentence after it, must say who did what. End on a statement, never a question."),
     ("view first", "Open with your view in one short sentence, then say what happened that prompted it."),
     ("one sentence", "A single sentence that states what happened and your view of it together."),
     ("comparison", "Say what happened, then set one figure or claim against an earlier version, a rival "
@@ -427,7 +439,10 @@ AVOID (a post with any of these reads as machine-written and is discarded)
   ultimately, notably, unprecedented, transformative, revolutionary.
 - Big-picture endings: "the future of", "the end of", "a new era", "remains to be
   seen", "only time will tell", "raises questions", "the real story".
-- Engagement bait ("Thoughts?"), and the words "the article" or "the post".
+- Engagement bait: asking readers to reply, share, repost, like, follow, bookmark
+  or click ("Thoughts?", "Agree?", "Let me know", "Repost if you"). Ending a post
+  on a question counts too.
+- The words "the article" or "the post".
 
 - Set "image" to the id of the picture that best supports the post, or null.
 - Set "from_chart" to true if any number in the post was read from a picture
@@ -616,7 +631,7 @@ HUMAN_LEVELS = [
 # It has no engagement data: this rewards a specific, relevant point, not hype.
 REACH_LEVELS = [
     "Scrolled past: nothing specific and no stake for the reader.",
-    "Weak: accurate but flat, with no reason to react.",
+    "Weak: accurate but flat, with no reason to react, or it asks readers to reply, share or click.",
     "Average for this account.",
     "Strong: a concrete figure or name up front, and a point this audience would reply to or repost.",
     "Very strong: surprising, specific and directly relevant to this audience, with a point many "

@@ -59,6 +59,12 @@ The aim is drafts that read as written by a person, and that do not all look ali
   just X" contrasts, "The catch?" openers and -ing openers. A draft with any of
   them is discarded when at least two clean drafts remain. The lists are
   `TELL_WORDS` and `TELL_PATTERNS`.
+- **No reply bait.** X labels posts that fish for replies, shares or clicks, and
+  public readings of its ranking code say such a post may lose the points for its
+  predicted replies. Takes never ask readers to reply, share, like, follow or click,
+  and never end on a question; a question may only open a post. Drafts that end on
+  "?" or contain phrases such as "Thoughts?", "Agree?", "let me know" or "repost if
+  you" are discarded the same way (`REPLY_BAIT`).
 - **A second pass picks the best.** Gemini writes four more drafts than are needed.
   A second Gemini request scores the survivors, and the top three (takes) or five
   (packs) are kept. That request goes to the model named in `decision_model`
