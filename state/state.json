@@ -1,16 +1,5 @@
 {
  "seen": {
-  "e41fb7bc1bf33dc4": "2026-11-26T05:07:26.458046+00:00",
-  "3dcda4a52a941205": "2026-11-26T05:07:26.458046+00:00",
-  "bea656668ed1084c": "2026-11-26T05:07:26.458046+00:00",
-  "097626610623ed16": "2026-11-26T05:07:26.458046+00:00",
-  "cab4b990d4db31a1": "2026-11-26T05:07:26.458046+00:00",
-  "629f5e34ead0b9f9": "2026-11-26T05:07:26.458046+00:00",
-  "2e79ba35471e6117": "2026-11-26T05:07:26.458046+00:00",
-  "88570fc3e9d8896e": "2026-11-26T05:07:26.458046+00:00",
-  "376febc71c88a751": "2026-11-26T05:07:26.458046+00:00",
-  "77ed195883f88f6c": "2026-11-26T05:07:26.458046+00:00",
-  "7ba6d5f9ae854026": "2026-11-26T05:07:26.458046+00:00",
   "f6fb6761521759d3": "2026-11-26T05:37:21.103906+00:00",
   "f1c36cafce2f47c3": "2026-11-26T05:37:21.103906+00:00",
   "d3aa48daa62df585": "2026-11-26T05:37:21.103906+00:00",
@@ -1520,13 +1509,19 @@
   "64b6a097edbd40c4": "2026-12-03T04:37:21.630736+00:00",
   "094cbf4374af745a": "2026-12-03T04:37:21.630736+00:00",
   "cf2e34d76738525a": "2026-12-03T04:37:21.630736+00:00",
-  "b5125c3f239458cd": "2026-12-03T04:37:21.630736+00:00"
+  "b5125c3f239458cd": "2026-12-03T04:37:21.630736+00:00",
+  "16c4ccacee3fa0e0": "2026-12-03T05:07:43.782109+00:00",
+  "7f643a082bf723de": "2026-12-03T05:07:43.782109+00:00",
+  "bec0b31d3104793f": "2026-12-03T05:07:43.782109+00:00",
+  "cf99fe1b4e8e04b8": "2026-12-03T05:07:43.782109+00:00",
+  "44546d21b80eb950": "2026-12-03T05:07:43.782109+00:00",
+  "396f5cfc9d2161be": "2026-12-03T05:07:43.782109+00:00",
+  "3adc58de0a4708ed": "2026-12-03T05:07:43.782109+00:00",
+  "7fcc0a611673973f": "2026-12-03T05:07:43.782109+00:00",
+  "860f4cafc9ce50ac": "2026-12-03T05:07:43.782109+00:00",
+  "13722b9832d4c0d5": "2026-12-03T05:07:43.782109+00:00"
  },
  "covered": [
-  {
-   "headline": "Canada takes web service offline after AI cyber breach",
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
   {
    "headline": "OpenAI struggles to complete 20 billion dollar fundraising round",
    "ts": "2026-12-01T05:37:25.153753+00:00"
@@ -1782,11 +1777,15 @@
   {
    "headline": "Ex-Alibaba Qwen head startup adds new investors",
    "ts": "2026-12-03T04:37:21.630736+00:00"
+  },
+  {
+   "headline": "Tesla and SpaceX venture Terafab plans ASML order",
+   "ts": "2026-12-03T05:07:43.782109+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-03",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4669,9 +4668,72 @@
    "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "published": "2026-12-02T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/qvac/visionpsy2-blog": {
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "desc": "A Blog post by QVAC on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+   "published": "2026-12-03T05:01:31.806000+00:00",
+   "excerpt": "Today, Tether AI Research is proud to announce VisionPsy2, the next generation of our lightweight, on-device multimodal model family. Until now, running vision-language models on edge devices meant choosing between poor quality or poor performance. Small models struggle with basic tasks and even 2B–4B parameter models overheat mobile chips, drain battery life, and introduce unacceptable multi-second response delays. VisionPsy2 solves these problems. VisionPsy2 introduces two state-of-the-art models engineered specifically for edge execution: our flagship VisionPsy2-850M and our newly compressed, ultra-compact VisionPsy2-490M. Built upon an extensively enhanced post-training and failure-analysis pipeline, coupled with principled geometric depth and vocabulary pruning, these models set a new…"
   }
  },
  "pending": [
+  {
+   "id": "fa951415ce820388",
+   "item": {
+    "id": "fa951415ce820388",
+    "title": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs",
+    "url": "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs",
+    "source": "South China Morning Post",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/b8ad820e-1e23-4490-8438-9b91865fd167_cd370057.jpg?itok=7V8VGOmA&v=1796273284",
+    "snippet": "Chinese memory chip giant ChangXin Memory Technologies (CXMT) is expanding beyond its core business with a planned 900 million yuan (US$135 million) investment in a domestic custom chip designer of edge AI chips, capitalising on surging demand for home-grown artificial intelligence semiconductors amid tightening US export restrictions. A wholly owned investment arm of CXMT would acquire a 20 per c…",
+    "published": "2026-12-03T04:48:06+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "CXMT invests in domestic edge AI chip designer",
+   "post": "Chinese memory chip manufacturer CXMT plans a 900 million yuan investment to acquire a 20 percent stake in a domestic custom designer of edge AI chips.",
+   "editor_note": "Check currency conversion and precise ownership stake details.",
+   "support": 0.82,
+   "published_at": "2026-12-03T04:48:06+00:00",
+   "first_seen_at": "2026-12-03T05:07:43.782109+00:00",
+   "expires_at": "2026-12-04T16:48:06+00:00",
+   "decision": 1.78,
+   "priority": 8.584246,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "89c5d2b005a4a44c",
+   "item": {
+    "id": "89c5d2b005a4a44c",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "source": "Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+    "snippet": "Today, Tether AI Research is proud to announce VisionPsy2, the next generation of our lightweight, on-device multimodal model family. Until now, running vision-language models on edge devices meant choosing between poor quality or poor performance. Small models struggle with basic tasks and even 2B–4B parameter models overheat mobile chips, drain battery life, and introduce unacceptable multi-second response delays. VisionPsy2 solves these problems. VisionPsy2 introduces two state-of-the-art models engineered specifically for edge execution: our flagship VisionPsy2-850M and our newly compressed, ultra-compact VisionPsy2-490M. Built upon an extensively enhanced post-training and failure-analysis pipeline, coupled with principled geometric depth and vocabulary pruning, these models set a new…",
+    "published": "2026-12-03T05:01:31+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Tether AI Research releases VisionPsy2 models",
+   "post": "Tether AI Research released the VisionPsy2 on-device multimodal model family, featuring the flagship 850M model and the ultra-compact 490M model.",
+   "editor_note": "Confirm model weights availability and license terms on Hugging Face.",
+   "support": 0.96,
+   "published_at": "2026-12-03T05:01:31+00:00",
+   "first_seen_at": "2026-12-03T05:07:43.782109+00:00",
+   "expires_at": "2026-12-05T05:01:31+00:00",
+   "decision": 1.21,
+   "priority": 8.401176,
+   "selection_reason": "Time-sensitive story"
+  },
   {
    "id": "ec369d05fcb5b35d",
    "item": {
@@ -4710,8 +4772,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T02:36:24+00:00",
    "decision": 1.66,
-   "priority": 8.414,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 8.39994,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "3833997be95fe08b",
@@ -4751,8 +4813,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 8.410361,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "priority": 8.399816,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "a069c98d660d404c",
@@ -4779,8 +4841,8 @@
    "first_seen_at": "2026-12-02T14:07:28.792194+00:00",
    "expires_at": "2026-12-04T00:00:00+00:00",
    "decision": 1.96,
-   "priority": 8.307028,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 8.296483,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "bc8abd7e88201a59",
@@ -4807,8 +4869,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T00:59:04+00:00",
    "decision": 2.4,
-   "priority": 7.615605,
-   "selection_reason": "Editorial importance; waiting 15.5h"
+   "priority": 7.601545,
+   "selection_reason": "Editorial importance; waiting 16.0h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -4836,8 +4898,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 7.538942,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 7.556517,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "6f2d070ccc93398c",
@@ -4864,36 +4926,8 @@
    "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
    "expires_at": "2026-12-04T08:15:37+00:00",
    "decision": 1.74,
-   "priority": 7.503936,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
-  },
-  {
-   "id": "d34106b09ab5a0bd",
-   "item": {
-    "id": "d34106b09ab5a0bd",
-    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "source": "The Verge",
-    "image": "",
-    "snippet": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
-    "published": "2026-12-02T16:00:00+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Meta bans unlabeled realistic AI images from Instagram recommendations",
-   "post": "Meta is expanding AI labeling requirements on Instagram and Facebook to include photorealistic images. Under the new rules, unlabeled realistic AI content will be ineligible to appear in user recommendations.",
-   "editor_note": "Verify effective rollout date for the recommendation restriction.",
-   "support": 0.96,
-   "published_at": "2026-12-02T16:00:00+00:00",
-   "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
-   "expires_at": "2026-12-04T04:00:00+00:00",
-   "decision": 1.56,
-   "priority": 7.41937,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "priority": 7.521511,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "6e50bde3818874d4",
@@ -4920,8 +4954,36 @@
    "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
    "expires_at": "2026-12-04T15:00:38+00:00",
    "decision": 1.11,
-   "priority": 7.418941,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.436516,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
+  },
+  {
+   "id": "d34106b09ab5a0bd",
+   "item": {
+    "id": "d34106b09ab5a0bd",
+    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "source": "The Verge",
+    "image": "",
+    "snippet": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+    "published": "2026-12-02T16:00:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Meta bans unlabeled realistic AI images from Instagram recommendations",
+   "post": "Meta is expanding AI labeling requirements on Instagram and Facebook to include photorealistic images. Under the new rules, unlabeled realistic AI content will be ineligible to appear in user recommendations.",
+   "editor_note": "Verify effective rollout date for the recommendation restriction.",
+   "support": 0.96,
+   "published_at": "2026-12-02T16:00:00+00:00",
+   "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
+   "expires_at": "2026-12-04T04:00:00+00:00",
+   "decision": 1.56,
+   "priority": 7.40531,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -4950,8 +5012,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.39518,
-   "selection_reason": "Editorial importance; waiting 19.5h"
+   "priority": 7.389908,
+   "selection_reason": "Editorial importance; waiting 20.0h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -4978,8 +5040,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 7.375216,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 7.364671,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "1df2fa9ff0f66dc9",
@@ -5007,8 +5069,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-04T00:20:33+00:00",
    "decision": 1.56,
-   "priority": 7.317773,
-   "selection_reason": "Editorial importance; waiting 16.0h"
+   "priority": 7.303713,
+   "selection_reason": "Editorial importance; waiting 16.5h"
   },
   {
    "id": "3a1a4d0318b18032",
@@ -5036,8 +5098,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-03T22:23:00+00:00",
    "decision": 1.63,
-   "priority": 7.286685,
-   "selection_reason": "Editorial importance; waiting 16.0h"
+   "priority": 7.272625,
+   "selection_reason": "Editorial importance; waiting 16.5h"
   },
   {
    "id": "3e52b205a04afe76",
@@ -5064,8 +5126,8 @@
    "first_seen_at": "2026-12-02T12:07:23.855637+00:00",
    "expires_at": "2026-12-03T23:56:33+00:00",
    "decision": 1.37,
-   "priority": 7.243328,
-   "selection_reason": "Editorial importance; waiting 16.5h"
+   "priority": 7.229269,
+   "selection_reason": "Editorial importance; waiting 17.0h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5092,8 +5154,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 7.233694,
-   "selection_reason": "Editorial importance; waiting 15.5h"
+   "priority": 7.223149,
+   "selection_reason": "Editorial importance; waiting 16.0h"
   },
   {
    "id": "4ffb22acd8b6836f",
@@ -5120,8 +5182,8 @@
    "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
    "expires_at": "2026-12-03T21:55:33+00:00",
    "decision": 1.38,
-   "priority": 7.190643,
-   "selection_reason": "Editorial importance; waiting 18.5h"
+   "priority": 7.176583,
+   "selection_reason": "Editorial importance; waiting 19.0h"
   },
   {
    "id": "8b2e8b6d085fd5ee",
@@ -5149,8 +5211,8 @@
    "first_seen_at": "2026-12-02T08:37:23.935896+00:00",
    "expires_at": "2026-12-03T20:17:25+00:00",
    "decision": 1.44,
-   "priority": 7.165211,
-   "selection_reason": "Editorial importance; waiting 20.0h"
+   "priority": 7.151151,
+   "selection_reason": "Editorial importance; waiting 20.5h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5179,13 +5241,12 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.14518,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 7.139908,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://36kr.com/newsflashes/4075950980699011?f=rss": "2026-11-19T04:39:21.152917+00:00",
   "https://www.scmp.com/tech/big-tech/article/3375005/anthropics-record-us813-billion-ipo-arms-us-ai-giant-price-war-chinese-rivals": "2026-11-19T05:40:12.701725+00:00",
   "https://36kr.com/newsflashes/4076053842154371?f=rss": "2026-11-19T06:09:23.609591+00:00",
   "https://www.indiatoday.in/technology/news/story/siemens-launches-eigen-engineering-agent-in-india-says-it-frees-up-humans-for-complex-work-3042061-2026-11-19": "2026-11-19T06:40:52.594902+00:00",
@@ -5523,89 +5584,15 @@
   "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack": "2026-12-03T03:08:12.411301+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion": "2026-12-03T03:39:04.392823+00:00",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-showed-pattern-of-disregard-for-national-security-endangered-us-ai-lead-us-house-select-committee-on-china/articleshow/136398975.cms": "2026-12-03T04:08:06.694723+00:00",
-  "https://36kr.com/newsflashes/4095898039812616?f=rss": "2026-12-03T04:37:46.273813+00:00"
+  "https://36kr.com/newsflashes/4095898039812616?f=rss": "2026-12-03T04:37:46.273813+00:00",
+  "https://36kr.com/newsflashes/4096022148727303?f=rss": "2026-12-03T05:08:25.219328+00:00"
  },
  "details_daily": {
   "date": "2026-12-03",
   "count": 0,
-  "takes": 8
+  "takes": 9
  },
  "triage": {
-  "d9bdda7d793390c6": {
-   "imp": 1.03,
-   "ai": 0.93,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "790b21f8b422234a": {
-   "imp": 1.26,
-   "ai": 0.82,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "6593de16618ce456": {
-   "imp": 1.68,
-   "ai": 0.9,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "fa5252ed684258f6": {
-   "imp": 2.36,
-   "ai": 0.98,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "0f30e9cdde955c8c": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "4f1238338aeed9ab": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "6fa94890f1cbd0ef": {
-   "imp": 0.94,
-   "ai": 0.25,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "09b0c1230b6fc7a8": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "a8d438eac02add18": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "05220b3095342050": {
-   "imp": 0.1,
-   "ai": 0.04,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "a5af28ea2814c1ae": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "19704715b16533be": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "a523a2645c930a56": {
-   "imp": 0.34,
-   "ai": 0.04,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "09d73be296344b93": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
-  "90dfa871cc7a0930": {
-   "imp": 0.14,
-   "ai": 0.02,
-   "ts": "2026-11-25T05:07:25.964686+00:00"
-  },
   "3d296b524248e0f3": {
    "imp": 0.1,
    "ai": null,
@@ -25305,6 +25292,96 @@
    "imp": 0.18,
    "ai": 0.05,
    "ts": "2026-12-03T04:37:21.630736+00:00"
+  },
+  "bec0b31d3104793f": {
+   "imp": 1.76,
+   "ai": null,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "860f4cafc9ce50ac": {
+   "imp": 0.75,
+   "ai": 0.8,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "3adc58de0a4708ed": {
+   "imp": 1.12,
+   "ai": 0.94,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "cf99fe1b4e8e04b8": {
+   "imp": 1.73,
+   "ai": 0.97,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "fa951415ce820388": {
+   "imp": 1.78,
+   "ai": 0.95,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "396f5cfc9d2161be": {
+   "imp": 1.38,
+   "ai": 0.95,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "7fcc0a611673973f": {
+   "imp": 1.15,
+   "ai": 0.67,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "13722b9832d4c0d5": {
+   "imp": 2.3,
+   "ai": 0.95,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "7f643a082bf723de": {
+   "imp": 1.9,
+   "ai": 0.96,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "16c4ccacee3fa0e0": {
+   "imp": 2.06,
+   "ai": 0.95,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "44546d21b80eb950": {
+   "imp": 1.67,
+   "ai": 0.9,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "89c5d2b005a4a44c": {
+   "imp": 1.21,
+   "ai": null,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "46188344b9807096": {
+   "imp": 0.24,
+   "ai": 0.07,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "6db4d613f9cb5c3b": {
+   "imp": 0.17,
+   "ai": 0.06,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "c08cdf58986517fc": {
+   "imp": 0.12,
+   "ai": 0.04,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "212e6c6df704a1e6": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "c6f20eaad6a9eada": {
+   "imp": 0.11,
+   "ai": 0.04,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
+  },
+  "b8bae41be7e8bcd1": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-03T05:07:43.782109+00:00"
   }
  }
 }
