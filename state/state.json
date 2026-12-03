@@ -1,13 +1,5 @@
 {
  "seen": {
-  "f366c6bb46f76965": "2026-11-26T03:37:21.902766+00:00",
-  "a83811b0105de87d": "2026-11-26T03:37:21.902766+00:00",
-  "a3e2147af71ea982": "2026-11-26T03:37:21.902766+00:00",
-  "9a8ea3491fbdcd6d": "2026-11-26T03:37:21.902766+00:00",
-  "976c1396cf3bd52e": "2026-11-26T03:37:21.902766+00:00",
-  "af26812640896d71": "2026-11-26T03:37:21.902766+00:00",
-  "095ccea1dfb06737": "2026-11-26T03:37:21.902766+00:00",
-  "b678a9f766b4b394": "2026-11-26T03:37:21.902766+00:00",
   "e049fb826abb6846": "2026-11-26T04:07:21.375652+00:00",
   "36d9ba051dbfb455": "2026-11-26T04:07:21.375652+00:00",
   "bf76c753f6159652": "2026-11-26T04:07:21.375652+00:00",
@@ -1507,13 +1499,18 @@
   "9f1309530aea7bbd": "2026-12-03T03:07:23.221267+00:00",
   "342bb2df5aa283bf": "2026-12-03T03:07:23.221267+00:00",
   "1ca9ac49b07818d1": "2026-12-03T03:07:23.221267+00:00",
-  "553bc8de9ffe9f48": "2026-12-03T03:07:23.221267+00:00"
+  "553bc8de9ffe9f48": "2026-12-03T03:07:23.221267+00:00",
+  "276e5717eafe2f10": "2026-12-03T03:37:22.061124+00:00",
+  "b59441fd455d4091": "2026-12-03T03:37:22.061124+00:00",
+  "e145f11ef85e2959": "2026-12-03T03:37:22.061124+00:00",
+  "8b908649e92e7e4f": "2026-12-03T03:37:22.061124+00:00",
+  "7fed4d1e5d81650e": "2026-12-03T03:37:22.061124+00:00",
+  "9c5b7cb2b0af9a92": "2026-12-03T03:37:22.061124+00:00",
+  "169e66e337519b20": "2026-12-03T03:37:22.061124+00:00",
+  "e61d7f55c38a1f28": "2026-12-03T03:37:22.061124+00:00",
+  "8dc8f5fa78e2edcb": "2026-12-03T03:37:22.061124+00:00"
  },
  "covered": [
-  {
-   "headline": "China restricts exports of legged robots and tech",
-   "ts": "2026-12-01T03:37:27.243440+00:00"
-  },
   {
    "headline": "Anthropic delays new model and calls for safety halts",
    "ts": "2026-12-01T04:07:26.943494+00:00"
@@ -1769,11 +1766,15 @@
   {
    "headline": "FarMart secures 35 million dollars in Series C funding",
    "ts": "2026-12-03T03:07:23.221267+00:00"
+  },
+  {
+   "headline": "Nvidia CEO addresses chip diversion reports",
+   "ts": "2026-12-03T03:37:22.061124+00:00"
   }
  ],
  "daily": {
   "date": "2026-12-03",
-  "count": 5
+  "count": 6
  },
  "pages": {
   "https://www.anthropic.com/news/announcements": {
@@ -4650,6 +4651,12 @@
    "desc": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
    "published": "2026-11-30T08:00:00+00:00"
+  },
+  "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "published": "2026-12-02T00:00:00+00:00"
   }
  },
  "pending": [
@@ -4667,7 +4674,20 @@
     "category": "news",
     "source_cap": 3
    },
-   "related": [],
+   "related": [
+    {
+     "id": "0cb5df212f61aa16",
+     "title": "Axis Bank To Target Deeptech Startups To Fuel Its Next Growth Chapter",
+     "url": "https://inc42.com/buzz/axis-bank-to-target-deeptech-startups-to-fuel-its-next-growth-chapter/",
+     "source": "Inc42",
+     "image": "",
+     "snippet": "Axis Bank sees new-age tech ventures as its next frontier of growth. The bank has set its sights on onboarding 1,200 Series A and above funded startups over the next two to three years as it deepens its focus on India’s deeptech ecosystem. In a statement, the private sector lender said that it is sharpening its focus on startups across AI, spacetech, defence tech, semiconductors, climate tech and …",
+     "published": "2026-12-03T03:03:48+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
    "importance": 8,
    "urgency": "timely",
    "headline": "Axis Bank expands lending portfolio for deeptech startups",
@@ -4677,9 +4697,9 @@
    "published_at": "2026-12-02T14:36:24+00:00",
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T02:36:24+00:00",
-   "decision": 1.53,
-   "priority": 8.412297,
-   "selection_reason": "Editorial importance; waiting 12.0h"
+   "decision": 1.66,
+   "priority": 8.441774,
+   "selection_reason": "Editorial importance; waiting 12.5h"
   },
   {
    "id": "3833997be95fe08b",
@@ -4719,8 +4739,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 8.378814,
-   "selection_reason": "Editorial importance; waiting 11.0h"
+   "priority": 8.399634,
+   "selection_reason": "Editorial importance; waiting 11.5h"
   },
   {
    "id": "a069c98d660d404c",
@@ -4747,8 +4767,8 @@
    "first_seen_at": "2026-12-02T14:07:28.792194+00:00",
    "expires_at": "2026-12-04T00:00:00+00:00",
    "decision": 1.96,
-   "priority": 8.338268,
-   "selection_reason": "Editorial importance; waiting 13.0h"
+   "priority": 8.327858,
+   "selection_reason": "Editorial importance; waiting 13.5h"
   },
   {
    "id": "d34106b09ab5a0bd",
@@ -4775,8 +4795,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T04:00:00+00:00",
    "decision": 1.56,
-   "priority": 7.898237,
-   "selection_reason": "Time-sensitive story; waiting 11.0h"
+   "priority": 7.915587,
+   "selection_reason": "Time-sensitive story; waiting 11.5h"
   },
   {
    "id": "bc8abd7e88201a59",
@@ -4803,8 +4823,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T00:59:04+00:00",
    "decision": 2.4,
-   "priority": 7.657259,
-   "selection_reason": "Editorial importance; waiting 14.0h"
+   "priority": 7.643379,
+   "selection_reason": "Editorial importance; waiting 14.5h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -4832,8 +4852,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 7.486874,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.504224,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "6f2d070ccc93398c",
@@ -4860,8 +4880,8 @@
    "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
    "expires_at": "2026-12-04T08:15:37+00:00",
    "decision": 1.74,
-   "priority": 7.451868,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.469218,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -4890,8 +4910,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.410801,
-   "selection_reason": "Editorial importance; waiting 18.0h"
+   "priority": 7.405596,
+   "selection_reason": "Editorial importance; waiting 18.5h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -4918,8 +4938,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 7.406433,
-   "selection_reason": "Editorial importance; waiting 12.0h"
+   "priority": 7.396047,
+   "selection_reason": "Editorial importance; waiting 12.5h"
   },
   {
    "id": "6e50bde3818874d4",
@@ -4946,7 +4966,7 @@
    "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
    "expires_at": "2026-12-04T15:00:38+00:00",
    "decision": 1.11,
-   "priority": 7.366873,
+   "priority": 7.384223,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -4975,8 +4995,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-04T00:20:33+00:00",
    "decision": 1.56,
-   "priority": 7.359427,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 7.345547,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "3a1a4d0318b18032",
@@ -5004,8 +5024,8 @@
    "first_seen_at": "2026-12-02T12:37:29.083511+00:00",
    "expires_at": "2026-12-03T22:23:00+00:00",
    "decision": 1.63,
-   "priority": 7.328339,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 7.314459,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "3e52b205a04afe76",
@@ -5032,8 +5052,8 @@
    "first_seen_at": "2026-12-02T12:07:23.855637+00:00",
    "expires_at": "2026-12-03T23:56:33+00:00",
    "decision": 1.37,
-   "priority": 7.284983,
-   "selection_reason": "Editorial importance; waiting 15.0h"
+   "priority": 7.271103,
+   "selection_reason": "Editorial importance; waiting 15.5h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5060,8 +5080,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 7.264935,
-   "selection_reason": "Editorial importance; waiting 14.0h"
+   "priority": 7.254525,
+   "selection_reason": "Editorial importance; waiting 14.5h"
   },
   {
    "id": "4ffb22acd8b6836f",
@@ -5088,8 +5108,8 @@
    "first_seen_at": "2026-12-02T10:07:24.729758+00:00",
    "expires_at": "2026-12-03T21:55:33+00:00",
    "decision": 1.38,
-   "priority": 7.232298,
-   "selection_reason": "Editorial importance; waiting 17.0h"
+   "priority": 7.218418,
+   "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
    "id": "8b2e8b6d085fd5ee",
@@ -5117,8 +5137,8 @@
    "first_seen_at": "2026-12-02T08:37:23.935896+00:00",
    "expires_at": "2026-12-03T20:17:25+00:00",
    "decision": 1.44,
-   "priority": 7.206866,
-   "selection_reason": "Editorial importance; waiting 18.5h"
+   "priority": 7.192986,
+   "selection_reason": "Editorial importance; waiting 19.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5147,8 +5167,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.160801,
-   "selection_reason": "Editorial importance; waiting 22.0h"
+   "priority": 7.155596,
+   "selection_reason": "Editorial importance; waiting 22.5h"
   },
   {
    "id": "0227abcaf5965cf3",
@@ -5189,14 +5209,12 @@
    "first_seen_at": "2026-12-01T16:37:23.183471+00:00",
    "expires_at": "2026-12-03T04:31:31+00:00",
    "decision": 1.67,
-   "priority": 6.845616,
-   "selection_reason": "Editorial importance; waiting 34.5h"
+   "priority": 6.831736,
+   "selection_reason": "Editorial importance; waiting 35.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.indiatoday.in/technology/story/meta-ai-agent-muse-accessed-bank-balances-read-private-chats-without-users-consent-3041816-2026-11-18": "2026-11-19T03:10:38.300010+00:00",
-  "https://deepmind.google/blog/introducing-gemini-4-neon": "2026-11-19T03:37:57.511084+00:00",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/arizona-says-it-is-investigating-openai-other-firms-over-possible-rogue-agents/articleshow/135975459.cms": "2026-11-19T04:10:59.394175+00:00",
   "https://36kr.com/newsflashes/4075950980699011?f=rss": "2026-11-19T04:39:21.152917+00:00",
   "https://www.scmp.com/tech/big-tech/article/3375005/anthropics-record-us813-billion-ipo-arms-us-ai-giant-price-war-chinese-rivals": "2026-11-19T05:40:12.701725+00:00",
@@ -5533,54 +5551,15 @@
   "https://www.livemint.com/technology/indiaai-mission-invites-proposals-for-ai-based-cancer-care-solutions-offers-pilot-grants-of-up-to-rs-50-lakh-11796225894328.html": "2026-12-03T01:37:51.889311+00:00",
   "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training": "2026-12-03T02:09:56.108734+00:00",
   "https://36kr.com/newsflashes/4095769201689349?f=rss": "2026-12-03T02:38:09.183223+00:00",
-  "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack": "2026-12-03T03:08:12.411301+00:00"
+  "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack": "2026-12-03T03:08:12.411301+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion": "2026-12-03T03:39:04.392823+00:00"
  },
  "details_daily": {
   "date": "2026-12-03",
   "count": 0,
-  "takes": 5
+  "takes": 6
  },
  "triage": {
-  "ca2e0c53490189b4": {
-   "imp": 0.47,
-   "ai": 0.28,
-   "ts": "2026-11-25T03:37:31.789538+00:00"
-  },
-  "00a79dc4106f69d7": {
-   "imp": 0.54,
-   "ai": 0.58,
-   "ts": "2026-11-25T03:37:31.789538+00:00"
-  },
-  "3f7e867bc5b51de3": {
-   "imp": 1.42,
-   "ai": 0.94,
-   "ts": "2026-11-25T03:37:31.789538+00:00"
-  },
-  "84b69d93d7c5c637": {
-   "imp": 0.68,
-   "ai": 0.76,
-   "ts": "2026-11-25T03:37:31.789538+00:00"
-  },
-  "d4c272d267709877": {
-   "imp": 0.31,
-   "ai": 0.05,
-   "ts": "2026-11-25T03:37:31.789538+00:00"
-  },
-  "73bd8871556fac53": {
-   "imp": 0.3,
-   "ai": 0.18,
-   "ts": "2026-11-25T03:37:31.789538+00:00"
-  },
-  "dbfe585ab3bf2f85": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-25T03:37:31.789538+00:00"
-  },
-  "ef70553a4cdb3569": {
-   "imp": 0.22,
-   "ai": 0.06,
-   "ts": "2026-11-25T03:37:31.789538+00:00"
-  },
   "144ea93b11753653": {
    "imp": 0.61,
    "ai": 0.74,
@@ -25245,6 +25224,96 @@
    "imp": 0.1,
    "ai": 0.02,
    "ts": "2026-12-03T03:07:23.221267+00:00"
+  },
+  "e145f11ef85e2959": {
+   "imp": 1.74,
+   "ai": 0.68,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "169e66e337519b20": {
+   "imp": 1.68,
+   "ai": 0.94,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "8dc8f5fa78e2edcb": {
+   "imp": 1.86,
+   "ai": 0.96,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "9c5b7cb2b0af9a92": {
+   "imp": 0.77,
+   "ai": 0.32,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "7fed4d1e5d81650e": {
+   "imp": 1.08,
+   "ai": 0.93,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "b59441fd455d4091": {
+   "imp": 1.94,
+   "ai": 0.87,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "0cb5df212f61aa16": {
+   "imp": 1.66,
+   "ai": 0.49,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "8b908649e92e7e4f": {
+   "imp": 1.53,
+   "ai": 0.55,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "e61d7f55c38a1f28": {
+   "imp": 1.39,
+   "ai": 0.94,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "276e5717eafe2f10": {
+   "imp": 1.38,
+   "ai": null,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "ada936e4fc117557": {
+   "imp": 0.1,
+   "ai": 0.04,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "0236061ab09afa09": {
+   "imp": 0.12,
+   "ai": 0.04,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "b8fa79bc8dbf42cd": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "82b69356611d5dbb": {
+   "imp": 0.15,
+   "ai": 0.04,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "6471a56f5e907647": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "cdeee99b5e0a6598": {
+   "imp": 0.23,
+   "ai": 0.05,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "d42d4902434dcb08": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
+  },
+  "20dcbf71aaa4d14b": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-03T03:37:22.061124+00:00"
   }
  }
 }
