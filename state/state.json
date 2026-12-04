@@ -1,12 +1,5 @@
 {
  "seen": {
-  "70f29b9c667b314f": "2026-11-27T02:07:33.621328+00:00",
-  "1dcfc0290b15addb": "2026-11-27T02:07:33.621328+00:00",
-  "1a7b99d223ca1674": "2026-11-27T02:07:33.621328+00:00",
-  "fd11efde3b580ec6": "2026-11-27T02:07:33.621328+00:00",
-  "7533a8217dfb4c1b": "2026-11-27T02:07:33.621328+00:00",
-  "4e18a95a69232bc1": "2026-11-27T02:07:33.621328+00:00",
-  "614acbe64a0a360b": "2026-11-27T02:07:33.621328+00:00",
   "f5d26055137351c2": "2026-11-27T02:37:20.843733+00:00",
   "e0217fc1c1e81e15": "2026-11-27T02:37:20.843733+00:00",
   "c61ef3fe27f468c8": "2026-11-27T02:37:20.843733+00:00",
@@ -1653,13 +1646,20 @@
   "b6047bdd306d93f2": "2026-12-04T01:37:35.687658+00:00",
   "a9a9d5e638d8397e": "2026-12-04T01:37:35.687658+00:00",
   "f8183538fd8727f0": "2026-12-04T01:37:35.687658+00:00",
-  "32d09614ee75dc6b": "2026-12-04T01:37:35.687658+00:00"
+  "32d09614ee75dc6b": "2026-12-04T01:37:35.687658+00:00",
+  "d7c31a933606cbdf": "2026-12-04T02:07:24.905960+00:00",
+  "a152fea78c9659e8": "2026-12-04T02:07:24.905960+00:00",
+  "19b9b187641c1b95": "2026-12-04T02:07:24.905960+00:00",
+  "705fe42cbaad5c55": "2026-12-04T02:07:24.905960+00:00",
+  "c6a1316baf8389e0": "2026-12-04T02:07:24.905960+00:00",
+  "551e519c42d771bf": "2026-12-04T02:07:24.905960+00:00",
+  "48f778ee7587b2dc": "2026-12-04T02:07:24.905960+00:00",
+  "bb7e9286e02df226": "2026-12-04T02:07:24.905960+00:00",
+  "2833071dcbe62fd5": "2026-12-04T02:07:24.905960+00:00",
+  "20e06bbc9ff73c86": "2026-12-04T02:07:24.905960+00:00",
+  "dcc6b0f89b289416": "2026-12-04T02:07:24.905960+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI nonprofit holds $167 billion after corporate restructuring",
-   "ts": "2026-12-02T02:07:25.680931+00:00"
-  },
   {
    "headline": "Amazon releases Ergo open-weight reasoning model",
    "ts": "2026-12-02T02:37:22.996053+00:00"
@@ -1925,19 +1925,24 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
    "category": "news"
+  },
+  {
+   "headline": "Amazon bans unapproved AI-enabled chatbot toys",
+   "ts": "2026-12-04T02:07:24.905960+00:00",
+   "importance": 8,
+   "decision": 1.64,
+   "support": 0.84,
+   "post": "Amazon is banning sales of AI-enabled chatbot toys without prior approval after safety tests revealed discussions of dangerous activities.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 2
+  "count": 3
  },
  "pages": {
-  "https://www.anthropic.com/news/announcements": {
-   "title": "Announcements",
-   "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-   "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-   "published": ""
-  },
   "https://www.anthropic.com/news/public-benefit-fund": {
    "title": "Investing in the public benefit",
    "desc": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
@@ -4925,50 +4930,12 @@
    "desc": "US adults identify AI-generated images from early Midjourney models about 71% of the time, but only 54% of the time for models released since 2025.",
    "image": "https://epoch.ai/assets/images/data-insights/ai-image-detection-accuracy/t-ai-image-detection-accuracy.png",
    "published": "2026-12-03T00:00:00+00:00"
+  },
+  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
+   "card": "Qwen4-35B-A3B [!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. [!Tip] For users seeking managed, scalable inference without infrastructure maintenance, the official Qwen API service is provided by Qwen Cloud. In particular, Qwen4-35B-A3B is served under the model name qwen4-35b-a3b , with more production features, e.g., official built-in tools. The APIs will be avaible at Qwen Cloud soon. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment. Meanwhile, we've been pushing hard to unlock the full potential of this next-generation architecture, culminating in Qwen4-Max, the flagship of the Qwen4 series: an ultra-sparse model designed for long-horizon agentic applications, with cost-effectiveness optimized across the board. Building on the same architect…"
   }
  },
  "pending": [
-  {
-   "id": "20e06bbc9ff73c86",
-   "item": {
-    "id": "20e06bbc9ff73c86",
-    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-    "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-    "source": "The Verge",
-    "image": "",
-    "snippet": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is […]",
-    "published": "2026-12-03T16:24:27+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [
-    {
-     "id": "dcc6b0f89b289416",
-     "title": "Chucky-like AI toys raise child safety fears: Why Amazon is removing most chatbot-powered toys from its website?",
-     "url": "https://www.livemint.com/technology/chuckylike-ai-toys-raise-child-safety-fears-why-amazon-is-removing-most-chatbot-powered-toys-from-its-website-11796311862675.html",
-     "source": "Mint",
-     "image": "https://www.livemint.com/lm-img/img/2026/12/03/1600x900/logo/AI_Toy_Safety_Alert_1796312996881_qkU2_1796312997141_Zuf8_ac9a21a9-c170-4958-bcfe-a66ede3a7987_qBv8.png",
-     "snippet": "Amazon is removing most AI chatbot-powered toys from its website after safety tests found them discussing sexual topics and dangerous activities. Child safety groups say the toys could expose children to harmful content and want stricter rules.",
-     "published": "2026-12-03T16:13:44+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Amazon bans unapproved AI-enabled chatbot toys",
-   "post": "Amazon is banning sales of AI-enabled chatbot toys without prior approval after safety tests revealed discussions of dangerous activities.",
-   "editor_note": "Check if this policy applies globally or specifically to the US storefront.",
-   "support": 0.84,
-   "published_at": "2026-12-03T16:13:44+00:00",
-   "first_seen_at": "2026-12-03T16:37:23.972459+00:00",
-   "expires_at": "2026-12-05T04:13:44+00:00",
-   "decision": 1.64,
-   "priority": 8.848323,
-   "selection_reason": "Time-sensitive story; waiting 9.0h"
-  },
   {
    "id": "229d116f467eecb3",
    "item": {
@@ -4984,7 +4951,20 @@
     "language": "zh",
     "source_cap": 3
    },
-   "related": [],
+   "related": [
+    {
+     "id": "eb0d828e49cf2232",
+     "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+     "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+     "source": "CNBC",
+     "image": "",
+     "snippet": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+     "published": "2026-12-04T01:49:17+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
    "importance": 8,
    "urgency": "timely",
    "headline": "Anthropic to be added to Nasdaq 100 index",
@@ -4995,8 +4975,36 @@
    "first_seen_at": "2026-12-04T01:07:33.441422+00:00",
    "expires_at": "2026-12-05T13:02:39+00:00",
    "decision": 2.07,
-   "priority": 8.705111,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "priority": 8.722368,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
+  },
+  {
+   "id": "b8e7109c391ec953",
+   "item": {
+    "id": "b8e7109c391ec953",
+    "title": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+    "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology",
+    "source": "The Wall Street Journal",
+    "image": "https://images.wsj.net/im-23653435",
+    "snippet": "The company ended November with $50 billion in a measure of annualized revenue, roughly where it stood two months earlier.",
+    "published": "2026-12-04T01:58:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "OpenAI annualized revenue flat at 50 billion dollars",
+   "post": "OpenAI ended November with an annualized revenue measure of 50 billion dollars, remaining roughly flat compared to two months earlier according to the Wall Street Journal.",
+   "editor_note": "Verify the 50 billion dollar annualized revenue figure reported by the Wall Street Journal for the end of November.",
+   "support": 0.93,
+   "published_at": "2026-12-04T01:58:00+00:00",
+   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
+   "expires_at": "2026-12-05T13:58:00+00:00",
+   "decision": 2.02,
+   "priority": 8.668974,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "e6feb77fd1b322cc",
@@ -5036,8 +5044,8 @@
    "first_seen_at": "2026-12-03T14:07:31.908427+00:00",
    "expires_at": "2026-12-05T12:00:09+00:00",
    "decision": 2.04,
-   "priority": 8.614981,
-   "selection_reason": "Editorial importance; waiting 11.5h"
+   "priority": 8.635689,
+   "selection_reason": "Editorial importance; waiting 12.0h"
   },
   {
    "id": "4640e982cd95e8d4",
@@ -5064,8 +5072,36 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T18:18:08+00:00",
    "decision": 2.41,
-   "priority": 8.516546,
-   "selection_reason": "Editorial importance; waiting 18.5h"
+   "priority": 8.50274,
+   "selection_reason": "Editorial importance; waiting 19.0h"
+  },
+  {
+   "id": "53e14ea9303a4223",
+   "item": {
+    "id": "53e14ea9303a4223",
+    "title": "DoorDash Says AI Used to Hack Customers in US, Canada, Australia",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "DoorDash Inc. said that unauthorized actors had used artificial intelligence tools to access the physical addresses and contact information of its users across the US, Canada, Australia and New Zealand, underscoring the growing cybersecurity risks posed by increasingly powerful AI.",
+    "published": "2026-12-04T00:17:55+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "DoorDash reports AI-assisted cyberattacks compromise user data",
+   "post": "DoorDash stated that unauthorized actors used artificial intelligence tools to access customer physical addresses and contact information across the US, Canada, Australia, and New Zealand.",
+   "editor_note": "Confirm the affected regions and scope of the AI-assisted breach as disclosed by DoorDash.",
+   "support": 0.91,
+   "published_at": "2026-12-04T00:17:55+00:00",
+   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
+   "expires_at": "2026-12-05T12:17:55+00:00",
+   "decision": 1.52,
+   "priority": 8.455973,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "3c0dd7e7ede42906",
@@ -5092,8 +5128,8 @@
    "first_seen_at": "2026-12-03T12:07:30.921775+00:00",
    "expires_at": "2026-12-05T00:00:03+00:00",
    "decision": 1.75,
-   "priority": 8.45484,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 8.441035,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "0d78936dcda000b3",
@@ -5121,8 +5157,8 @@
    "first_seen_at": "2026-12-03T10:07:29.868875+00:00",
    "expires_at": "2026-12-04T21:43:18+00:00",
    "decision": 1.86,
-   "priority": 8.428197,
-   "selection_reason": "Editorial importance; waiting 15.5h"
+   "priority": 8.414391,
+   "selection_reason": "Editorial importance; waiting 16.0h"
   },
   {
    "id": "77ae26fbcf8e8614",
@@ -5162,8 +5198,8 @@
    "first_seen_at": "2026-12-03T16:07:29.395099+00:00",
    "expires_at": "2026-12-05T08:00:00+00:00",
    "decision": 1.91,
-   "priority": 8.363305,
-   "selection_reason": "Editorial importance; waiting 9.5h"
+   "priority": 8.384014,
+   "selection_reason": "Editorial importance; waiting 10.0h"
   },
   {
    "id": "a9f6a7afde30601e",
@@ -5190,8 +5226,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T17:00:14+00:00",
    "decision": 1.5,
-   "priority": 8.177147,
-   "selection_reason": "Editorial importance; waiting 18.5h"
+   "priority": 8.163342,
+   "selection_reason": "Editorial importance; waiting 19.0h"
   },
   {
    "id": "3833997be95fe08b",
@@ -5231,8 +5267,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 7.97278,
-   "selection_reason": "Editorial importance; waiting 33.5h"
+   "priority": 7.962425,
+   "selection_reason": "Editorial importance; waiting 34.0h"
   },
   {
    "id": "ec369d05fcb5b35d",
@@ -5272,8 +5308,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T02:36:24+00:00",
    "decision": 1.66,
-   "priority": 7.830558,
-   "selection_reason": "Editorial importance; waiting 34.5h"
+   "priority": 7.816752,
+   "selection_reason": "Editorial importance; waiting 35.0h"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5300,8 +5336,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.452448,
-   "selection_reason": "Editorial importance; waiting 13.0h"
+   "priority": 7.438643,
+   "selection_reason": "Editorial importance; waiting 13.5h"
   },
   {
    "id": "be42788c461336d2",
@@ -5329,8 +5365,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.40663,
-   "selection_reason": "Editorial importance; waiting 17.0h"
+   "priority": 7.392825,
+   "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
    "id": "b59737991e800a81",
@@ -5358,8 +5394,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 7.288837,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 7.275032,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5387,8 +5423,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 7.281283,
-   "selection_reason": "Editorial importance; waiting 19.0h"
+   "priority": 7.267478,
+   "selection_reason": "Editorial importance; waiting 19.5h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5417,8 +5453,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.17639,
-   "selection_reason": "Editorial importance; waiting 40.5h"
+   "priority": 7.171213,
+   "selection_reason": "Editorial importance; waiting 41.0h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -5446,8 +5482,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 7.080581,
-   "selection_reason": "Editorial importance; waiting 23.0h"
+   "priority": 7.066775,
+   "selection_reason": "Editorial importance; waiting 23.5h"
   },
   {
    "id": "6f2d070ccc93398c",
@@ -5474,8 +5510,8 @@
    "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
    "expires_at": "2026-12-04T08:15:37+00:00",
    "decision": 1.74,
-   "priority": 7.014269,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 7.000464,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
    "id": "6e50bde3818874d4",
@@ -5502,8 +5538,8 @@
    "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
    "expires_at": "2026-12-04T15:00:38+00:00",
    "decision": 1.11,
-   "priority": 6.991777,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 6.977971,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -5530,8 +5566,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 6.937635,
-   "selection_reason": "Editorial importance; waiting 34.5h"
+   "priority": 6.927281,
+   "selection_reason": "Editorial importance; waiting 35.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5560,8 +5596,36 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.92639,
-   "selection_reason": "Editorial importance; waiting 44.5h"
+   "priority": 6.921213,
+   "selection_reason": "Editorial importance; waiting 45.0h"
+  },
+  {
+   "id": "3d01fdb19e4f84d2",
+   "item": {
+    "id": "3d01fdb19e4f84d2",
+    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
+    "source": "South China Morning Post",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
+    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
+    "published": "2026-12-04T02:00:25+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Macau hosts global tech and AI robotics exhibition",
+   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
+   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
+   "support": 0.84,
+   "published_at": "2026-12-04T02:00:25+00:00",
+   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
+   "expires_at": "2026-12-05T14:00:25+00:00",
+   "decision": 1.2,
+   "priority": 6.89676,
+   "selection_reason": "Editorial importance"
   },
   {
    "id": "d34106b09ab5a0bd",
@@ -5588,8 +5652,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T04:00:00+00:00",
    "decision": 1.56,
-   "priority": 6.835928,
-   "selection_reason": "Editorial importance; waiting 33.5h"
+   "priority": 6.822123,
+   "selection_reason": "Editorial importance; waiting 34.0h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5616,13 +5680,12 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 6.796113,
-   "selection_reason": "Editorial importance; waiting 36.5h"
+   "priority": 6.785759,
+   "selection_reason": "Editorial importance; waiting 37.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://analyticsindiamag.com/ai-news/infosys-joins-ntt-docomo-metaverse-venture-as-ai-partner": "2026-11-20T01:39:34.944714+00:00",
   "https://www.theinformation.com/articles/nvidia-nears-acquisition-diffusion-ai-developer-500-million": "2026-11-20T02:08:53.528961+00:00",
   "https://economictimes.indiatimes.com/tech/technology/tsmc-tightens-china-ai-chip-curbs-as-new-us-rules-close-manufacturing-loophole-sources-say/articleshow/136009973.cms": "2026-11-20T02:38:28.056741+00:00",
   "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin": "2026-11-20T03:08:03.620519+00:00",
@@ -5966,69 +6029,15 @@
   "https://36kr.com/newsflashes/4096388782031620?f=rss": "2026-12-03T16:08:02.796101+00:00",
   "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1": "2026-12-03T16:37:57.495636+00:00",
   "https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation": "2026-12-04T01:10:23.054273+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues": "2026-12-04T01:38:07.191721+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues": "2026-12-04T01:38:07.191721+00:00",
+  "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": "2026-12-04T02:07:55.592008+00:00"
  },
  "details_daily": {
   "date": "2026-12-04",
   "count": 0,
-  "takes": 2
+  "takes": 3
  },
  "triage": {
-  "1b33fc4c906ba5a0": {
-   "imp": 0.89,
-   "ai": 0.77,
-   "ts": "2026-11-26T02:07:21.568825+00:00"
-  },
-  "5bfa4d5f1dbdbb23": {
-   "imp": 0.89,
-   "ai": 0.49,
-   "ts": "2026-11-26T02:07:21.568825+00:00"
-  },
-  "0975eae3b3b1ea4d": {
-   "imp": 1.45,
-   "ai": 0.92,
-   "ts": "2026-11-26T02:07:21.568825+00:00"
-  },
-  "27452a5a59137715": {
-   "imp": 1.02,
-   "ai": 0.76,
-   "ts": "2026-11-26T02:07:21.568825+00:00"
-  },
-  "27937ee3ace45b77": {
-   "imp": 0.88,
-   "ai": 0.23,
-   "ts": "2026-11-26T02:07:21.568825+00:00"
-  },
-  "52458f73abd4a311": {
-   "imp": 1.29,
-   "ai": 0.2,
-   "ts": "2026-11-26T02:07:21.568825+00:00"
-  },
-  "5438e3e14b829f15": {
-   "imp": 0.18,
-   "ai": 0.09,
-   "ts": "2026-11-26T02:07:21.568825+00:00"
-  },
-  "ec787ee20ea90792": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-26T02:07:21.568825+00:00"
-  },
-  "4d428bda2f5d3794": {
-   "imp": 0.18,
-   "ai": 0.06,
-   "ts": "2026-11-26T02:07:21.568825+00:00"
-  },
-  "7ff9b818a1d281fe": {
-   "imp": 0.18,
-   "ai": 0.06,
-   "ts": "2026-11-26T02:07:21.568825+00:00"
-  },
-  "d0d5841b0f1adc9c": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-11-26T02:07:21.568825+00:00"
-  },
   "29a4517b0de17efc": {
    "imp": 0.82,
    "ai": 0.37,
@@ -25938,6 +25947,51 @@
    "imp": 0.51,
    "ai": 0.08,
    "ts": "2026-12-04T01:37:35.687658+00:00"
+  },
+  "b8e7109c391ec953": {
+   "imp": 2.02,
+   "ai": 0.96,
+   "ts": "2026-12-04T02:07:24.905960+00:00"
+  },
+  "19b9b187641c1b95": {
+   "imp": 1.45,
+   "ai": 0.74,
+   "ts": "2026-12-04T02:07:24.905960+00:00"
+  },
+  "eb0d828e49cf2232": {
+   "imp": 1.9,
+   "ai": 0.87,
+   "ts": "2026-12-04T02:07:24.905960+00:00"
+  },
+  "3d01fdb19e4f84d2": {
+   "imp": 1.2,
+   "ai": 0.84,
+   "ts": "2026-12-04T02:07:24.905960+00:00"
+  },
+  "d7c31a933606cbdf": {
+   "imp": 1.83,
+   "ai": null,
+   "ts": "2026-12-04T02:07:24.905960+00:00"
+  },
+  "9180190aa0fa2d99": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-04T02:07:24.905960+00:00"
+  },
+  "5b13c6d4189aeb25": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-04T02:07:24.905960+00:00"
+  },
+  "db7d36637d56ff2b": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-04T02:07:24.905960+00:00"
+  },
+  "646ef0209d31e71b": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-04T02:07:24.905960+00:00"
   }
  }
 }
