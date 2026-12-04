@@ -1,10 +1,5 @@
 {
  "seen": {
-  "4d4018e508b60f14": "2026-11-27T17:07:24.388361+00:00",
-  "08bd369f9e6c837a": "2026-11-27T17:07:24.388361+00:00",
-  "dd9cc9909f74175b": "2026-11-27T17:07:24.388361+00:00",
-  "26ee11701418401c": "2026-11-27T17:07:24.388361+00:00",
-  "9a4359cc6b85ccff": "2026-11-27T17:07:24.388361+00:00",
   "caab37d61cc52669": "2026-11-28T01:07:22.538245+00:00",
   "e60e9d4684f801f3": "2026-11-28T01:07:22.538245+00:00",
   "68cfb35a007a7c13": "2026-11-28T01:07:22.538245+00:00",
@@ -1713,13 +1708,14 @@
   "9d20888656615720": "2026-12-04T16:37:21.413540+00:00",
   "2f4c9c47f44a3342": "2026-12-04T16:37:21.413540+00:00",
   "74fad682b232ec6d": "2026-12-04T16:37:21.413540+00:00",
-  "76da8c42fae6f0c9": "2026-12-04T16:37:21.413540+00:00"
+  "76da8c42fae6f0c9": "2026-12-04T16:37:21.413540+00:00",
+  "2c2422776931a96a": "2026-12-04T17:07:33.776306+00:00",
+  "d512a2d05229561f": "2026-12-04T17:07:33.776306+00:00",
+  "a5cc165bb2242f22": "2026-12-04T17:07:33.776306+00:00",
+  "e7b1025e691467f3": "2026-12-04T17:07:33.776306+00:00",
+  "3c7f40e790ca7b4e": "2026-12-04T17:07:33.776306+00:00"
  },
  "covered": [
-  {
-   "headline": "Eternal launches Ether enterprise AI platform",
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
   {
    "headline": "Google launches Gemini 4 Live with real-time audio upgrades",
    "ts": "2026-12-03T01:07:25.163100+00:00"
@@ -2173,11 +2169,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4097443428975621?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Amazon Web Services unveils new AI inference chip system",
+   "ts": "2026-12-04T17:07:33.776306+00:00",
+   "importance": 7,
+   "decision": 2.24,
+   "support": 0.93,
+   "post": "Amazon Web Services unveiled an AI server chip system designed to process inference faster than its previous chips, alongside an open-weight model, at its annual event.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 30
+  "count": 31
  },
  "pages": {
   "https://www.anthropic.com/claude-opus-5-5": {
@@ -5179,34 +5186,6 @@
  },
  "pending": [
   {
-   "id": "3c7f40e790ca7b4e",
-   "item": {
-    "id": "3c7f40e790ca7b4e",
-    "title": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip",
-    "url": "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip",
-    "source": "The Information",
-    "image": "",
-    "snippet": "With the financial wind at its back, Amazon Web Services this week pushed deeper in two areas where it has been a laggard: AI chips and models. Its unveiling of a server chip system for powering AI apps faster than its other chips do, and an open-weight model to create such apps, drew some positive attention from typically fickle software developers who attended the company’s annual event for cust…",
-    "published": "2026-12-04T16:00:54+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Amazon Web Services unveils new AI inference chip system",
-   "post": "Amazon Web Services unveiled an AI server chip system designed to process inference faster than its previous chips, alongside an open-weight model, at its annual event.",
-   "editor_note": "The source excerpt does not specify the official chip or model names, exact benchmark gains, pricing, or availability dates.",
-   "support": 0.93,
-   "published_at": "2026-12-04T16:00:54+00:00",
-   "first_seen_at": "2026-12-04T16:07:23.071165+00:00",
-   "expires_at": "2026-12-06T04:00:54+00:00",
-   "decision": 2.24,
-   "priority": 7.76101,
-   "selection_reason": "Time-sensitive story"
-  },
-  {
    "id": "0b2713b1e3f47bdf",
    "item": {
     "id": "0b2713b1e3f47bdf",
@@ -5231,8 +5210,36 @@
    "first_seen_at": "2026-12-04T12:07:24.710241+00:00",
    "expires_at": "2026-12-05T23:38:39+00:00",
    "decision": 1.7,
-   "priority": 7.709569,
-   "selection_reason": "Time-sensitive story; waiting 4.5h"
+   "priority": 7.72705,
+   "selection_reason": "Time-sensitive story; waiting 5.0h"
+  },
+  {
+   "id": "d9a001803e72d3ce",
+   "item": {
+    "id": "d9a001803e72d3ce",
+    "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+    "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in added annual output from 2030 to 2035. The article EU and eight major corporations launch chip and …",
+    "published": "2026-12-04T17:01:32+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "EU and eight companies launch chip and industrial AI initiative",
+   "post": "The European Union and eight companies, including ASML, SAP, Siemens, and Mistral, launched eight chip and industrial AI projects. An industry-funded chipmaker under the initiative expects its first designs by 2028.",
+   "editor_note": "Verify total funding figures if disclosed later, as initial funding remains undisclosed.",
+   "support": 0.93,
+   "published_at": "2026-12-04T17:01:32+00:00",
+   "first_seen_at": "2026-12-04T17:07:33.776306+00:00",
+   "expires_at": "2026-12-06T05:01:32+00:00",
+   "decision": 1.97,
+   "priority": 7.653875,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "ff0aca37c29f922e",
@@ -5260,8 +5267,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T20:35:11+00:00",
    "decision": 1.07,
-   "priority": 7.633295,
-   "selection_reason": "Time-sensitive story; waiting 8.0h"
+   "priority": 7.650775,
+   "selection_reason": "Time-sensitive story; waiting 8.5h"
   },
   {
    "id": "294380d1fa5d8b93",
@@ -5288,8 +5295,8 @@
    "first_seen_at": "2026-12-04T15:37:23.477659+00:00",
    "expires_at": "2026-12-06T15:30:06+00:00",
    "decision": 1.35,
-   "priority": 7.489111,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.510087,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5316,8 +5323,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 7.244009,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 7.230025,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "490cd42427d15d20",
@@ -5345,8 +5352,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T13:39:44+00:00",
    "decision": 1.76,
-   "priority": 7.170957,
-   "selection_reason": "Editorial importance; waiting 8.0h"
+   "priority": 7.188437,
+   "selection_reason": "Editorial importance; waiting 8.5h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5373,8 +5380,8 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 7.099704,
-   "selection_reason": "Editorial importance; waiting 14.0h"
+   "priority": 7.085719,
+   "selection_reason": "Editorial importance; waiting 14.5h"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5401,8 +5408,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.035892,
-   "selection_reason": "Editorial importance; waiting 28.0h"
+   "priority": 7.021908,
+   "selection_reason": "Editorial importance; waiting 28.5h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5431,8 +5438,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.020181,
-   "selection_reason": "Editorial importance; waiting 55.5h"
+   "priority": 7.014937,
+   "selection_reason": "Editorial importance; waiting 56.0h"
   },
   {
    "id": "be42788c461336d2",
@@ -5460,8 +5467,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 6.990074,
-   "selection_reason": "Editorial importance; waiting 32.0h"
+   "priority": 6.97609,
+   "selection_reason": "Editorial importance; waiting 32.5h"
   },
   {
    "id": "b59737991e800a81",
@@ -5489,8 +5496,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 6.872281,
-   "selection_reason": "Editorial importance; waiting 29.5h"
+   "priority": 6.858296,
+   "selection_reason": "Editorial importance; waiting 30.0h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5518,8 +5525,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 6.864727,
-   "selection_reason": "Editorial importance; waiting 34.0h"
+   "priority": 6.850742,
+   "selection_reason": "Editorial importance; waiting 34.5h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5548,14 +5555,12 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.770181,
-   "selection_reason": "Editorial importance; waiting 59.5h"
+   "priority": 6.764937,
+   "selection_reason": "Editorial importance; waiting 60.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://the-decoder.com/bloomberg-analysis-of-10-million-job-postings-shows-ai-exposed-roles-in-china-fell-10-percentage-points-faster-than-others": "2026-11-20T17:08:08.909883+00:00",
-  "https://www.qbitai.com/2026/11/511722.html": "2026-11-20T17:08:08.909883+00:00",
   "https://36kr.com/newsflashes/4077871040926595?f=rss": "2026-11-21T01:11:21.684174+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem": "2026-11-21T01:11:21.684174+00:00",
   "https://www.nytimes.com/2026/11/20/us/politics/trump-data-centers-ban.html": "2026-11-21T01:38:12.196710+00:00",
@@ -5895,34 +5900,15 @@
   "https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1": "2026-12-04T14:09:34.500225+00:00",
   "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru": "2026-12-04T14:38:23.404554+00:00",
   "https://36kr.com/newsflashes/4097692415706371?f=rss": "2026-12-04T15:07:51.518112+00:00",
-  "https://36kr.com/newsflashes/4097649637098756?f=rss": "2026-12-04T15:38:08.460410+00:00"
+  "https://36kr.com/newsflashes/4097649637098756?f=rss": "2026-12-04T15:38:08.460410+00:00",
+  "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip": "2026-12-04T17:08:21.591380+00:00"
  },
  "details_daily": {
   "date": "2026-12-04",
   "count": 3,
-  "takes": 24
+  "takes": 25
  },
  "triage": {
-  "6d461eaccbb82e34": {
-   "imp": 0.38,
-   "ai": 0.21,
-   "ts": "2026-11-26T17:07:24.559618+00:00"
-  },
-  "e0bd58b9ea33778c": {
-   "imp": 1.08,
-   "ai": 0.77,
-   "ts": "2026-11-26T17:07:24.559618+00:00"
-  },
-  "5b0dabb5fcca4d47": {
-   "imp": 1.52,
-   "ai": 0.89,
-   "ts": "2026-11-26T17:07:24.559618+00:00"
-  },
-  "48b5c3ec90917dca": {
-   "imp": 0.28,
-   "ai": 0.08,
-   "ts": "2026-11-26T17:07:24.559618+00:00"
-  },
   "0057734c8df6f17c": {
    "imp": 0.46,
    "ai": 0.67,
@@ -25967,6 +25953,36 @@
    "imp": 1.52,
    "ai": 0.95,
    "ts": "2026-12-04T16:37:21.413540+00:00"
+  },
+  "70d9eab5841214a7": {
+   "imp": 0.91,
+   "ai": 0.17,
+   "ts": "2026-12-04T17:07:33.776306+00:00"
+  },
+  "d9a001803e72d3ce": {
+   "imp": 1.97,
+   "ai": null,
+   "ts": "2026-12-04T17:07:33.776306+00:00"
+  },
+  "e7b1025e691467f3": {
+   "imp": 0.26,
+   "ai": null,
+   "ts": "2026-12-04T17:07:33.776306+00:00"
+  },
+  "a5cc165bb2242f22": {
+   "imp": 1.62,
+   "ai": 0.86,
+   "ts": "2026-12-04T17:07:33.776306+00:00"
+  },
+  "d512a2d05229561f": {
+   "imp": 1.62,
+   "ai": 0.9,
+   "ts": "2026-12-04T17:07:33.776306+00:00"
+  },
+  "2c2422776931a96a": {
+   "imp": 0.46,
+   "ai": null,
+   "ts": "2026-12-04T17:07:33.776306+00:00"
   }
  }
 }
