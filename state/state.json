@@ -1,11 +1,5 @@
 {
  "seen": {
-  "1255731c7e7eeec0": "2026-11-27T08:37:22.505437+00:00",
-  "dd4e3860c7614c89": "2026-11-27T08:37:22.505437+00:00",
-  "4d9d55e7b3932311": "2026-11-27T08:37:22.505437+00:00",
-  "c055c469a1dcfa79": "2026-11-27T08:37:22.505437+00:00",
-  "72c6939bba924002": "2026-11-27T08:37:22.505437+00:00",
-  "979537701aab32eb": "2026-11-27T08:37:22.505437+00:00",
   "f76f0ca06a7157bf": "2026-11-27T09:07:23.521383+00:00",
   "b382bfc93d4ee724": "2026-11-27T09:07:23.521383+00:00",
   "f41ca0f95fc32099": "2026-11-27T09:37:35.287154+00:00",
@@ -1662,13 +1656,16 @@
   "c7c8ad6e4c843101": "2026-12-04T08:07:23.209564+00:00",
   "df439d1617e9a50a": "2026-12-04T08:07:23.209564+00:00",
   "e6feb77fd1b322cc": "2026-12-04T08:07:23.209564+00:00",
-  "5fd6365f055b5fa9": "2026-12-04T08:07:23.209564+00:00"
+  "5fd6365f055b5fa9": "2026-12-04T08:07:23.209564+00:00",
+  "6f2d070ccc93398c": "2026-12-04T08:37:29.672873+00:00",
+  "871cf46610441307": "2026-12-04T08:37:29.672873+00:00",
+  "520a950a4b608f44": "2026-12-04T08:37:29.672873+00:00",
+  "4e882dc0d9854bd0": "2026-12-04T08:37:29.672873+00:00",
+  "def8fc7d9be785de": "2026-12-04T08:37:29.672873+00:00",
+  "77ae26fbcf8e8614": "2026-12-04T08:37:29.672873+00:00",
+  "c794660dc50f3523": "2026-12-04T08:37:29.672873+00:00"
  },
  "covered": [
-  {
-   "headline": "Amazon partners with Lila Sciences for materials discovery",
-   "ts": "2026-12-02T08:37:23.935896+00:00"
-  },
   {
    "headline": "Chinese tech giants shift Nvidia budgets to domestic chips",
    "ts": "2026-12-02T09:07:37.898119+00:00"
@@ -2003,31 +2000,24 @@
    "source": "Mistral",
    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
    "category": "primary"
+  },
+  {
+   "headline": "Ai2 releases Molmo 3 open vision-language model family",
+   "ts": "2026-12-04T08:37:29.672873+00:00",
+   "importance": 8,
+   "decision": 1.91,
+   "support": 0.95,
+   "post": "Ai2 released Molmo 3, an open vision-language model family featuring 4B and 8B weights that combines 3D scene perception, visual grounding, and spatial reasoning.",
+   "source": "Ai2",
+   "url": "https://allenai.org/blog/molmo3",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 13
+  "count": 14
  },
  "pages": {
-  "https://www.anthropic.com/news/an-update-on-independent-evaluators": {
-   "title": "Anthropic update on independent evaluators",
-   "desc": "Anthropic announces updates to embedding independent evaluators",
-   "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/d2e351e6311a0ada8ea4a0304ce6cda39243eaf4-1200x630.jpg",
-   "published": "2026-10-15T00:00:00.000Z"
-  },
-  "https://www.anthropic.com/news/policy": {
-   "title": "Policy",
-   "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-   "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-   "published": ""
-  },
-  "https://www.anthropic.com/news/2026-us-midterms": {
-   "title": "Preparing for the 2026 US midterms",
-   "desc": "Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.",
-   "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/609927c7af2a454cedad848e4b2adc980c1f5fe6-2000x1125.jpg",
-   "published": "2026-10-14T00:00:00.000Z"
-  },
   "https://www.anthropic.com/news/safeguards": {
    "title": "Safeguards",
    "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
@@ -5001,50 +4991,27 @@
    "desc": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
    "image": "https://assets.claude.com/34e1c1e6b1c7c99870d9e2ad0dc4aa563e5b2365.jpg",
    "published": "2026-10-22T00:00:00+00:00"
+  },
+  "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": {
+   "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+   "desc": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement. He has also advised the US government on national security and arms control.  “I am honored to join Anthropic’s Long-Term Benefit Trust and to help the company deliver on its public benefit mission,” said Stubbs. “I use AI tools in my research every day and see what they make possible, and as an educator I have confronted some of the hard questions they raise. As a grandfather, I want to help ensure that AI is developed and deployed for the long-term benefit of humanity.” Stubbs is the Samuel C. Moncher Professor of Physics and of Astronomy at Harvard, where he served as Dean of Science from 2018 to 2024. In 1998, as a member of the High-Z Supernova Search Team, he helped discover the accelerating expansion of the universe, work that later earned the team the Breakthrough Prize in Fundamental Physics. He was also the inaugural project scientist for what is now the Vera C. Rubin Observatory, which started a 10-year survey of the southern sky in June. One of its aims is to study the accelerating expansion he helped discover. More recently, he’s written about how to keep AI-assisted research reproducible when models can give different answers to the same question. He’s a member of JASON, an independent group of scientists who have advised the US government on defense and technology since 1960. \"When Chris found evidence that the universe was expanding at a rate no one expected, he and his team followed the data even when it went against the prevailing wisdom of the field. As AI starts to transform how science itself is done, Chris’s intellectual honesty, rigor, and commitment to the truth are the values we want shaping the future of this technology, and I’m grateful he’s bringing his deep expertise to the Trust,\" said Daniela Amodei, Co-founder and President of Anthropic. Anthropic is a Public Benefit Corporation, which means we’re structured to balance commercial growth with our public benefit purpose. The Trust exists to help us hold that balance over the long term. It has the authority to appoint a majority of Anthropic’s board, and Trustees advise the board and our leadership on critical decisions, particularly those involving risks and societal impacts of AI.  This week we published our first Public Benefit Report [link], a public account of how we’re working toward our mission and where we’re falling short. The Trustees helped define the five mission pillars it measures us against, and the report closes with their assessment of our progress to date. Subject to stockholder approval, we’ve also committed to setting aside a portion of Anthropic’s shares to Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.  “Anthropic's Public Benefit Report sets out what we’re all working toward: helping the world build powerful AI safely, and making sure the technology drives advances that meaningfully improve people’s lives and society as a whole,” added Neil Buddy Shah, Chair of the Long-Term Benefit Trust. “Both goals depend on a deep understanding of frontier science and leading with integrity. Not only has Chris worked on some of the hardest problems in science, but he has consistently been a high-integrity leader of large, complex, collaborative scientific endeavors across academia, government, and the national laboratories. That will be of great value to the Trust as we support Anthropic in developing AI for the long-term benefit of humanity.” Stubbs, the Trust’s first physicist, joins Shah, national security expert Richard Fontaine, and former Federal Reserve Chair Ben Bernanke. Trustees are independent of the company’s management and investors.",
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "published": "2026-10-21T00:00:00+00:00"
+  },
+  "https://www.qbitai.com/2026/12/515018.html": {
+   "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+   "desc": "",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/514978.html": {
+   "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+   "desc": "全组共用一个AI同事，超丝滑！",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [
-  {
-   "id": "77ae26fbcf8e8614",
-   "item": {
-    "id": "77ae26fbcf8e8614",
-    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-    "url": "https://allenai.org/blog/molmo3",
-    "source": "Ai2",
-    "image": "",
-    "snippet": "Molmo 3 is an open vision-language model family combining 3D perception, visual grounding, and spatial and embodied reasoning with general image and video understanding, with 4B and 8B weights, training data, and code.",
-    "published": "2026-12-03T08:00:00+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 3
-   },
-   "related": [
-    {
-     "id": "c794660dc50f3523",
-     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-     "url": "https://huggingface.co/blog/allenai/molmo3",
-     "source": "Hugging Face",
-     "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
-     "snippet": "📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo | ✨ Explainer We're introducing Molmo 3, a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning while retaining Molmo 2's general image and video understanding capabilities. Molmo 3 is the last of four releases as part of our Beyond the Model package, a week of open research releases to enable greater transparency and accountability in AI. A vision-language model can accurately describe an image but still struggle to understand its 3D geometry—how far away an object is, for example, or whether a point is visible from another angle. These limitations can impact performance in applications like robotics, augmented reality, and 3…",
-     "published": "2026-12-03T15:55:32+00:00",
-     "images": true,
-     "category": "primary",
-     "source_cap": 4
-    }
-   ],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Ai2 releases Molmo 3 open vision-language model family",
-   "post": "Ai2 released Molmo 3, an open vision-language model family featuring 4B and 8B weights that combines 3D scene perception, visual grounding, and spatial reasoning.",
-   "editor_note": "Verify model weights, training data, and code availability under the open license terms in the Hugging Face and Ai2 releases.",
-   "support": 0.95,
-   "published_at": "2026-12-03T08:00:00+00:00",
-   "first_seen_at": "2026-12-03T16:07:29.395099+00:00",
-   "expires_at": "2026-12-05T08:00:00+00:00",
-   "decision": 1.91,
-   "priority": 8.384102,
-   "selection_reason": "Editorial importance; waiting 16.0h"
-  },
   {
    "id": "4640e982cd95e8d4",
    "item": {
@@ -5070,8 +5037,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T18:18:08+00:00",
    "decision": 2.41,
-   "priority": 8.336086,
-   "selection_reason": "Editorial importance; waiting 25.0h"
+   "priority": 8.322148,
+   "selection_reason": "Editorial importance; waiting 25.5h"
   },
   {
    "id": "3c0dd7e7ede42906",
@@ -5098,8 +5065,8 @@
    "first_seen_at": "2026-12-03T12:07:30.921775+00:00",
    "expires_at": "2026-12-05T00:00:03+00:00",
    "decision": 1.75,
-   "priority": 8.274381,
-   "selection_reason": "Editorial importance; waiting 20.0h"
+   "priority": 8.260442,
+   "selection_reason": "Editorial importance; waiting 20.5h"
   },
   {
    "id": "0d78936dcda000b3",
@@ -5127,8 +5094,8 @@
    "first_seen_at": "2026-12-03T10:07:29.868875+00:00",
    "expires_at": "2026-12-04T21:43:18+00:00",
    "decision": 1.86,
-   "priority": 8.247738,
-   "selection_reason": "Editorial importance; waiting 22.0h"
+   "priority": 8.233799,
+   "selection_reason": "Editorial importance; waiting 22.5h"
   },
   {
    "id": "a9f6a7afde30601e",
@@ -5155,8 +5122,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T17:00:14+00:00",
    "decision": 1.5,
-   "priority": 7.996688,
-   "selection_reason": "Editorial importance; waiting 25.0h"
+   "priority": 7.982749,
+   "selection_reason": "Editorial importance; waiting 25.5h"
   },
   {
    "id": "36732b577b761e32",
@@ -5184,8 +5151,8 @@
    "first_seen_at": "2026-12-04T03:07:23.563362+00:00",
    "expires_at": "2026-12-05T14:49:31+00:00",
    "decision": 1.76,
-   "priority": 7.751998,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.769422,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "e3eb6b2fdd64de0b",
@@ -5213,8 +5180,8 @@
    "first_seen_at": "2026-12-04T03:07:23.563362+00:00",
    "expires_at": "2026-12-05T14:39:13+00:00",
    "decision": 1.76,
-   "priority": 7.74723,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
+   "priority": 7.764653,
+   "selection_reason": "Time-sensitive story; waiting 5.5h"
   },
   {
    "id": "edb6bb6acd572ad4",
@@ -5242,8 +5209,8 @@
    "first_seen_at": "2026-12-04T08:07:23.209564+00:00",
    "expires_at": "2026-12-05T19:09:24+00:00",
    "decision": 1.54,
-   "priority": 7.486488,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.503911,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "76da8c42fae6f0c9",
@@ -5271,8 +5238,66 @@
    "first_seen_at": "2026-12-04T05:07:21.646755+00:00",
    "expires_at": "2026-12-05T16:54:59+00:00",
    "decision": 1.11,
-   "priority": 7.468451,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.485875,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
+  },
+  {
+   "id": "490cd42427d15d20",
+   "item": {
+    "id": "490cd42427d15d20",
+    "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+    "url": "https://www.qbitai.com/2026/12/514888.html",
+    "source": "QbitAI",
+    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "snippet": "让认知与“感知行动”高效协作",
+    "published": "2026-12-04T01:39:44+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Tencent releases Apexio-1.0 embodied AI system",
+   "post": "Tencent has released Apexio-1.0, an embodied AI model designed to coordinate cognition with perception and action. Tencent reports the system reduces cognitive cost by 74% and achieves a 95% success rate on long-horizon tasks.",
+   "editor_note": "Verify benchmark conditions and task parameters for the 95% long-horizon task success rate.",
+   "support": 0.96,
+   "published_at": "2026-12-04T01:39:44+00:00",
+   "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
+   "expires_at": "2026-12-05T13:39:44+00:00",
+   "decision": 1.76,
+   "priority": 7.393259,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "ff0aca37c29f922e",
+   "item": {
+    "id": "ff0aca37c29f922e",
+    "title": "我国新增16个国家先进制造业集群",
+    "url": "https://36kr.com/newsflashes/4097632555516932?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "工业和信息化部4日发布通知，公布2026年国家先进制造业集群名单，上海人工智能集群、深广韶人工智能集群、杭甬人工智能集群等16个集群位列其中。通知提出，省级工业和信息化主管部门要加强规划统筹和政策支持，分类指导集群围绕提质升级重点任务和关键环节精准施策，强化跨区域协同联动，引导优质资源要素向集群汇聚；国家级集群要切实组织实施好培育提升行动方案，持续提升综合竞争力，加快向世界级集群迈进；集群发展促进组织要发挥专业优势和桥梁纽带作用，完善运行和服务模式等。（央视新闻）",
+    "published": "2026-12-04T08:35:11+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "China designates national manufacturing clusters for artificial intelligence",
+   "post": "China's Ministry of Industry and Information Technology named 16 national advanced manufacturing clusters, including artificial intelligence clusters in Shanghai, Shenzhen-Guangzhou-Shaoguan, and Hangzhou-Ningbo.",
+   "editor_note": "Verify the specific policy support and implementation timelines detailed in the MIIT release.",
+   "support": 0.91,
+   "published_at": "2026-12-04T08:35:11+00:00",
+   "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
+   "expires_at": "2026-12-05T20:35:11+00:00",
+   "decision": 1.07,
+   "priority": 7.355597,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5299,8 +5324,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.271989,
-   "selection_reason": "Editorial importance; waiting 19.5h"
+   "priority": 7.25805,
+   "selection_reason": "Editorial importance; waiting 20.0h"
   },
   {
    "id": "be42788c461336d2",
@@ -5328,8 +5353,36 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.226171,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 7.212232,
+   "selection_reason": "Editorial importance; waiting 24.0h"
+  },
+  {
+   "id": "3d01fdb19e4f84d2",
+   "item": {
+    "id": "3d01fdb19e4f84d2",
+    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
+    "source": "South China Morning Post",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
+    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
+    "published": "2026-12-04T02:00:25+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Macau hosts global tech and AI robotics exhibition",
+   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
+   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
+   "support": 0.84,
+   "published_at": "2026-12-04T02:00:25+00:00",
+   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
+   "expires_at": "2026-12-05T14:00:25+00:00",
+   "decision": 1.2,
+   "priority": 7.1225,
+   "selection_reason": "Editorial importance; waiting 6.5h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5358,8 +5411,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.108718,
-   "selection_reason": "Editorial importance; waiting 47.0h"
+   "priority": 7.103491,
+   "selection_reason": "Editorial importance; waiting 47.5h"
   },
   {
    "id": "b59737991e800a81",
@@ -5387,36 +5440,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 7.108378,
-   "selection_reason": "Editorial importance; waiting 21.0h"
-  },
-  {
-   "id": "3d01fdb19e4f84d2",
-   "item": {
-    "id": "3d01fdb19e4f84d2",
-    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
-    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
-    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
-    "published": "2026-12-04T02:00:25+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Macau hosts global tech and AI robotics exhibition",
-   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
-   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
-   "support": 0.84,
-   "published_at": "2026-12-04T02:00:25+00:00",
-   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
-   "expires_at": "2026-12-05T14:00:25+00:00",
-   "decision": 1.2,
-   "priority": 7.105077,
-   "selection_reason": "Editorial importance; waiting 6.0h"
+   "priority": 7.094439,
+   "selection_reason": "Editorial importance; waiting 21.5h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5444,8 +5469,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 7.100824,
-   "selection_reason": "Editorial importance; waiting 25.5h"
+   "priority": 7.086885,
+   "selection_reason": "Editorial importance; waiting 26.0h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5472,8 +5497,8 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.92954,
-   "selection_reason": "Editorial importance; waiting 5.5h"
+   "priority": 6.946963,
+   "selection_reason": "Editorial importance; waiting 6.0h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -5501,8 +5526,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 6.900122,
-   "selection_reason": "Editorial importance; waiting 29.5h"
+   "priority": 6.886183,
+   "selection_reason": "Editorial importance; waiting 30.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5531,36 +5556,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.858718,
-   "selection_reason": "Editorial importance; waiting 51.0h"
-  },
-  {
-   "id": "6f2d070ccc93398c",
-   "item": {
-    "id": "6f2d070ccc93398c",
-    "title": "Genesis Molecular AI Expands Gilead Pact, Worth Up to $1.3 Billion",
-    "url": "https://www.theinformation.com/briefings/genesis-molecular-ai-expands-gilead-pact-worth-1-3-billion",
-    "source": "The Information",
-    "image": "",
-    "snippet": "Genesis Molecular AI is expanding its ongoing partnership with the pharma company Gilead Sciences, in a further sign of the boom in efforts to use AI for drug discovery . Under their agreement, San Mateo, Calif.-based Genesis will receive $25 million upfront from Gilead for doing preliminary work ...",
-    "published": "2026-12-02T20:15:37+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Genesis Molecular AI expands Gilead drug discovery partnership",
-   "post": "Genesis Molecular AI expanded its drug discovery partnership with Gilead Sciences in a deal worth up to 1.3 billion dollars, with 25 million dollars paid upfront.",
-   "editor_note": "Verify the total deal cap and upfront payment amounts mentioned in the text.",
-   "support": 0.95,
-   "published_at": "2026-12-02T20:15:37+00:00",
-   "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
-   "expires_at": "2026-12-04T08:15:37+00:00",
-   "decision": 1.74,
-   "priority": 6.83381,
-   "selection_reason": "Editorial importance; waiting 30.0h"
+   "priority": 6.853491,
+   "selection_reason": "Editorial importance; waiting 51.5h"
   },
   {
    "id": "6e50bde3818874d4",
@@ -5587,8 +5584,8 @@
    "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
    "expires_at": "2026-12-04T15:00:38+00:00",
    "decision": 1.11,
-   "priority": 6.811318,
-   "selection_reason": "Editorial importance; waiting 29.0h"
+   "priority": 6.797379,
+   "selection_reason": "Editorial importance; waiting 29.5h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -5615,8 +5612,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 6.80229,
-   "selection_reason": "Editorial importance; waiting 41.0h"
+   "priority": 6.791836,
+   "selection_reason": "Editorial importance; waiting 41.5h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5643,8 +5640,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 6.660768,
-   "selection_reason": "Editorial importance; waiting 43.0h"
+   "priority": 6.650314,
+   "selection_reason": "Editorial importance; waiting 43.5h"
   }
  ],
  "details_queue": [],
@@ -5990,109 +5987,15 @@
   "https://www.theinformation.com/briefings/sen-warren-says-nvidia-ceo-demonstrably-lied-congress-seeks-criminal-referral": "2026-12-04T05:38:06.807016+00:00",
   "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications": "2026-12-04T06:07:59.300057+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia": "2026-12-04T07:08:05.584779+00:00",
-  "https://mistral.ai/news/mistral-crash-dynamics": "2026-12-04T08:11:07.995893+00:00"
+  "https://mistral.ai/news/mistral-crash-dynamics": "2026-12-04T08:11:07.995893+00:00",
+  "https://allenai.org/blog/molmo3": "2026-12-04T08:38:56.656466+00:00"
  },
  "details_daily": {
   "date": "2026-12-04",
-  "count": 2,
+  "count": 3,
   "takes": 11
  },
  "triage": {
-  "c95932322ee014f6": {
-   "imp": 1.22,
-   "ai": 0.9,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "cb4ef3217ddca8af": {
-   "imp": 0.91,
-   "ai": 0.65,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "b0134747a9e4c617": {
-   "imp": 1.8,
-   "ai": 0.98,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "324f5a1e0a41f5c4": {
-   "imp": 2.14,
-   "ai": 0.88,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "bc1d4d8c10f76937": {
-   "imp": 0.61,
-   "ai": 0.22,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "f2aecb4cd2e160a1": {
-   "imp": 0.64,
-   "ai": 0.09,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "741eeb8bf26cca70": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "afb2b7d3a0cee87a": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "2c9473a3b8ac8344": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "b5b6bc96e2711335": {
-   "imp": 0.39,
-   "ai": 0.07,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "d9f3e60980beeb3a": {
-   "imp": 0.12,
-   "ai": 0.04,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "1727d82d95dbde99": {
-   "imp": 0.36,
-   "ai": 0.05,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "1fe6be4156148b9a": {
-   "imp": 1.54,
-   "ai": 0.94,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "c102192519a01c46": {
-   "imp": 1.36,
-   "ai": 0.91,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "f53e76f3d39c46a8": {
-   "imp": 0.17,
-   "ai": 0.06,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "7d35666640407087": {
-   "imp": 0.24,
-   "ai": 0.05,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "62f468a8f0ad0f35": {
-   "imp": 0.24,
-   "ai": 0.06,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "3b7c3a3c052c1e2e": {
-   "imp": 0.19,
-   "ai": 0.05,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
-  "6a1ec70fedeab222": {
-   "imp": 0.19,
-   "ai": 0.06,
-   "ts": "2026-11-26T08:37:21.187796+00:00"
-  },
   "81722883f22ceb2d": {
    "imp": 1.79,
    "ai": 0.89,
@@ -25877,6 +25780,136 @@
    "imp": 1.49,
    "ai": 0.41,
    "ts": "2026-12-04T08:07:23.209564+00:00"
+  },
+  "520a950a4b608f44": {
+   "imp": 1.64,
+   "ai": 0.92,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "4e882dc0d9854bd0": {
+   "imp": 1.65,
+   "ai": 0.95,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "ff0aca37c29f922e": {
+   "imp": 1.07,
+   "ai": 0.33,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "9a093cc7f4ed7468": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "871cf46610441307": {
+   "imp": 1.41,
+   "ai": 0.9,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "50d431bdee0ec026": {
+   "imp": 0.3,
+   "ai": 0.07,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "3ad6cb4cab54a9b6": {
+   "imp": 1.16,
+   "ai": 0.91,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "64f72916ee74536a": {
+   "imp": 1.19,
+   "ai": 0.22,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "04b65e8c24d1b6e2": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "e7a9fd0aa2bc61c1": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "e92bc2efe8d7b356": {
+   "imp": 0.65,
+   "ai": 0.18,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "81cabab031eee652": {
+   "imp": 0.17,
+   "ai": 0.03,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "0268c4d35da621a9": {
+   "imp": 0.1,
+   "ai": 0.01,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "4853bf54387e6685": {
+   "imp": 0.15,
+   "ai": 0.03,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "93f0ae3e9bdab56d": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "c6c455a2147eba47": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "6aee8321f3ae4d58": {
+   "imp": 0.12,
+   "ai": 0.04,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "4adf90dca3f58116": {
+   "imp": 0.17,
+   "ai": 0.03,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "22029c5671cefcf6": {
+   "imp": 0.14,
+   "ai": 0.03,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "e9360aa8c6fefc81": {
+   "imp": 0.59,
+   "ai": 0.07,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "0c3d076e01388fe8": {
+   "imp": 0.17,
+   "ai": 0.04,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "b3abbd68b5535c41": {
+   "imp": 0.15,
+   "ai": 0.03,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "0fbd7f7433427940": {
+   "imp": 0.29,
+   "ai": 0.05,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "991861ee5ce0ffc2": {
+   "imp": 0.2,
+   "ai": 0.04,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "872342964f8bd303": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
+  },
+  "b2bc3fddc513f9e5": {
+   "imp": 0.16,
+   "ai": 0.04,
+   "ts": "2026-12-04T08:37:29.672873+00:00"
   }
  }
 }
