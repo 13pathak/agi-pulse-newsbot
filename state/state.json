@@ -1,7 +1,5 @@
 {
  "seen": {
-  "203556b122598783": "2026-11-27T03:37:30.698446+00:00",
-  "ff3a298875f81830": "2026-11-27T03:37:30.698446+00:00",
   "e6cce6cb6175e450": "2026-11-27T04:07:21.527796+00:00",
   "7cd43e5737a18ee2": "2026-11-27T04:07:21.527796+00:00",
   "a9a0d77b488e5aa9": "2026-11-27T04:07:21.527796+00:00",
@@ -1658,13 +1656,16 @@
   "10b489abd431656a": "2026-12-04T03:07:23.563362+00:00",
   "83b2162f33825598": "2026-12-04T03:07:23.563362+00:00",
   "229d116f467eecb3": "2026-12-04T03:07:23.563362+00:00",
-  "eb0d828e49cf2232": "2026-12-04T03:07:23.563362+00:00"
+  "eb0d828e49cf2232": "2026-12-04T03:07:23.563362+00:00",
+  "509f0a01415b841d": "2026-12-04T03:37:28.551484+00:00",
+  "138ca4804565c9b5": "2026-12-04T03:37:28.551484+00:00",
+  "b084094de2862921": "2026-12-04T03:37:28.551484+00:00",
+  "29d6e80ba1286df5": "2026-12-04T03:37:28.551484+00:00",
+  "ff116806ed3c3967": "2026-12-04T03:37:28.551484+00:00",
+  "be699fac3e6424fd": "2026-12-04T03:37:28.551484+00:00",
+  "c12077b27620253d": "2026-12-04T03:37:28.551484+00:00"
  },
  "covered": [
-  {
-   "headline": "MossCode raises hundreds of millions of yuan",
-   "ts": "2026-12-02T03:37:22.412982+00:00"
-  },
   {
    "headline": "AWS unveils Trainium3SR chip for faster AI response times",
    "ts": "2026-12-02T04:07:33.888604+00:00"
@@ -1951,19 +1952,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4097215036212224?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Google launches Pillowfort AI game creation platform",
+   "ts": "2026-12-04T03:37:28.551484+00:00",
+   "importance": 8,
+   "decision": 2.35,
+   "support": 0.89,
+   "post": "Google launched Pillowfort, a Gemini 4-powered platform for creating and editing 2D and 3D games through text prompts. The tool is available in India and six other countries with support for collaborative editing and project exports.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 5
+  "count": 6
  },
  "pages": {
-  "https://www.anthropic.com/news/features": {
-   "title": "Features",
-   "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-   "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-   "published": ""
-  },
   "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
    "title": "AI for Science expands to foundations and institutions",
    "desc": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
@@ -4949,6 +4955,12 @@
    "desc": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
    "image": "https://assets.claude.com/f3afec5c5951eebed280125c907ef53524024eba.jpg",
    "published": "2026-10-18T00:00:00+00:00"
+  },
+  "https://www.anthropic.com/news/s1-sec": {
+   "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+   "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "published": "2026-10-26T00:00:00+00:00"
   }
  },
  "pending": [
@@ -4977,49 +4989,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T13:58:00+00:00",
    "decision": 2.02,
-   "priority": 8.703684,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
-  },
-  {
-   "id": "e6feb77fd1b322cc",
-   "item": {
-    "id": "e6feb77fd1b322cc",
-    "title": "Introducing Mistral Crash Dynamics.",
-    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-    "source": "Mistral",
-    "image": "",
-    "snippet": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
-    "published": "2026-12-03T12:00:09+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [
-    {
-     "id": "5fd6365f055b5fa9",
-     "title": "Mistral AI applies language model architecture to vehicle crash physics",
-     "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-     "source": "The Decoder",
-     "image": "",
-     "snippet": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be released openly on Hugging Face starting in January 2027. The article Mistral AI applies language mode…",
-     "published": "2026-12-03T14:00:08+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Mistral introduces Crashtral for vehicle collision physics",
-   "post": "Mistral AI released Crashtral, a model that predicts vehicle crash trajectories in seconds with millimeter-scale accuracy using over 40,000 simulations.",
-   "editor_note": "Check that model weights are scheduled for an open release on Hugging Face starting in January 2027.",
-   "support": 0.15,
-   "published_at": "2026-12-03T12:00:09+00:00",
-   "first_seen_at": "2026-12-03T14:07:31.908427+00:00",
-   "expires_at": "2026-12-05T12:00:09+00:00",
-   "decision": 2.04,
-   "priority": 8.614985,
-   "selection_reason": "Editorial importance; waiting 13.0h"
+   "priority": 8.721093,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "b2546c2e8f39a62a",
@@ -5071,8 +5042,49 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T10:50:48+00:00",
    "decision": 2.03,
-   "priority": 8.589119,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.606528,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
+  },
+  {
+   "id": "e6feb77fd1b322cc",
+   "item": {
+    "id": "e6feb77fd1b322cc",
+    "title": "Introducing Mistral Crash Dynamics.",
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "source": "Mistral",
+    "image": "",
+    "snippet": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+    "published": "2026-12-03T12:00:09+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [
+    {
+     "id": "5fd6365f055b5fa9",
+     "title": "Mistral AI applies language model architecture to vehicle crash physics",
+     "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+     "source": "The Decoder",
+     "image": "",
+     "snippet": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be released openly on Hugging Face starting in January 2027. The article Mistral AI applies language mode…",
+     "published": "2026-12-03T14:00:08+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Mistral introduces Crashtral for vehicle collision physics",
+   "post": "Mistral AI released Crashtral, a model that predicts vehicle crash trajectories in seconds with millimeter-scale accuracy using over 40,000 simulations.",
+   "editor_note": "Check that model weights are scheduled for an open release on Hugging Face starting in January 2027.",
+   "support": 0.15,
+   "published_at": "2026-12-03T12:00:09+00:00",
+   "first_seen_at": "2026-12-03T14:07:31.908427+00:00",
+   "expires_at": "2026-12-05T12:00:09+00:00",
+   "decision": 2.04,
+   "priority": 8.60454,
+   "selection_reason": "Editorial importance; waiting 13.5h"
   },
   {
    "id": "53e14ea9303a4223",
@@ -5099,8 +5111,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T12:17:55+00:00",
    "decision": 1.52,
-   "priority": 8.490682,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 8.508091,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "4640e982cd95e8d4",
@@ -5127,8 +5139,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T18:18:08+00:00",
    "decision": 2.41,
-   "priority": 8.474973,
-   "selection_reason": "Editorial importance; waiting 20.0h"
+   "priority": 8.461045,
+   "selection_reason": "Editorial importance; waiting 20.5h"
   },
   {
    "id": "77ae26fbcf8e8614",
@@ -5168,8 +5180,8 @@
    "first_seen_at": "2026-12-03T16:07:29.395099+00:00",
    "expires_at": "2026-12-05T08:00:00+00:00",
    "decision": 1.91,
-   "priority": 8.425665,
-   "selection_reason": "Editorial importance; waiting 11.0h"
+   "priority": 8.446556,
+   "selection_reason": "Editorial importance; waiting 11.5h"
   },
   {
    "id": "3c0dd7e7ede42906",
@@ -5196,8 +5208,8 @@
    "first_seen_at": "2026-12-03T12:07:30.921775+00:00",
    "expires_at": "2026-12-05T00:00:03+00:00",
    "decision": 1.75,
-   "priority": 8.413267,
-   "selection_reason": "Editorial importance; waiting 15.0h"
+   "priority": 8.39934,
+   "selection_reason": "Editorial importance; waiting 15.5h"
   },
   {
    "id": "0d78936dcda000b3",
@@ -5225,8 +5237,8 @@
    "first_seen_at": "2026-12-03T10:07:29.868875+00:00",
    "expires_at": "2026-12-04T21:43:18+00:00",
    "decision": 1.86,
-   "priority": 8.386624,
-   "selection_reason": "Editorial importance; waiting 17.0h"
+   "priority": 8.372696,
+   "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
    "id": "a9f6a7afde30601e",
@@ -5253,8 +5265,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T17:00:14+00:00",
    "decision": 1.5,
-   "priority": 8.135574,
-   "selection_reason": "Editorial importance; waiting 20.0h"
+   "priority": 8.121647,
+   "selection_reason": "Editorial importance; waiting 20.5h"
   },
   {
    "id": "3833997be95fe08b",
@@ -5294,8 +5306,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 7.9416,
-   "selection_reason": "Editorial importance; waiting 35.0h"
+   "priority": 7.931154,
+   "selection_reason": "Editorial importance; waiting 35.5h"
   },
   {
    "id": "36732b577b761e32",
@@ -5323,8 +5335,8 @@
    "first_seen_at": "2026-12-04T03:07:23.563362+00:00",
    "expires_at": "2026-12-05T14:49:31+00:00",
    "decision": 1.76,
-   "priority": 7.578391,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.5958,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "e3eb6b2fdd64de0b",
@@ -5352,8 +5364,8 @@
    "first_seen_at": "2026-12-04T03:07:23.563362+00:00",
    "expires_at": "2026-12-05T14:39:13+00:00",
    "decision": 1.76,
-   "priority": 7.573622,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.591031,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5380,8 +5392,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.410875,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 7.396948,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "be42788c461336d2",
@@ -5409,8 +5421,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.365057,
-   "selection_reason": "Editorial importance; waiting 18.5h"
+   "priority": 7.35113,
+   "selection_reason": "Editorial importance; waiting 19.0h"
   },
   {
    "id": "b59737991e800a81",
@@ -5438,8 +5450,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 7.247264,
-   "selection_reason": "Editorial importance; waiting 16.0h"
+   "priority": 7.233337,
+   "selection_reason": "Editorial importance; waiting 16.5h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5467,8 +5479,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 7.23971,
-   "selection_reason": "Editorial importance; waiting 20.5h"
+   "priority": 7.225783,
+   "selection_reason": "Editorial importance; waiting 21.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5497,8 +5509,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.1608,
-   "selection_reason": "Editorial importance; waiting 42.0h"
+   "priority": 7.155577,
+   "selection_reason": "Editorial importance; waiting 42.5h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -5526,8 +5538,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 7.039008,
-   "selection_reason": "Editorial importance; waiting 24.5h"
+   "priority": 7.025081,
+   "selection_reason": "Editorial importance; waiting 25.0h"
   },
   {
    "id": "6f2d070ccc93398c",
@@ -5554,36 +5566,8 @@
    "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
    "expires_at": "2026-12-04T08:15:37+00:00",
    "decision": 1.74,
-   "priority": 6.972696,
-   "selection_reason": "Editorial importance; waiting 25.0h"
-  },
-  {
-   "id": "6e50bde3818874d4",
-   "item": {
-    "id": "6e50bde3818874d4",
-    "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-    "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-    "source": "The Guardian",
-    "image": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=71edfc34b5309cd8ed4f61c6b42843d1",
-    "snippet": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. M…",
-    "published": "2026-12-03T03:00:38+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "China regulator introduces measures against vulgar AI microdramas",
-   "post": "China's broadcasting regulator has introduced new measures to curb vulgar and homogeneous AI-generated microdramas following a rapid surge in releases.",
-   "editor_note": "Verify the name of the specific regulator issuing the microdrama measures if available.",
-   "support": 0.94,
-   "published_at": "2026-12-03T03:00:38+00:00",
-   "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
-   "expires_at": "2026-12-04T15:00:38+00:00",
-   "decision": 1.11,
-   "priority": 6.950204,
-   "selection_reason": "Editorial importance; waiting 24.0h"
+   "priority": 6.958769,
+   "selection_reason": "Editorial importance; waiting 25.5h"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5610,8 +5594,36 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 6.931469,
-   "selection_reason": "Editorial importance; waiting 1.0h"
+   "priority": 6.948878,
+   "selection_reason": "Editorial importance; waiting 1.5h"
+  },
+  {
+   "id": "6e50bde3818874d4",
+   "item": {
+    "id": "6e50bde3818874d4",
+    "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+    "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+    "source": "The Guardian",
+    "image": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=71edfc34b5309cd8ed4f61c6b42843d1",
+    "snippet": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. M…",
+    "published": "2026-12-03T03:00:38+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "China regulator introduces measures against vulgar AI microdramas",
+   "post": "China's broadcasting regulator has introduced new measures to curb vulgar and homogeneous AI-generated microdramas following a rapid surge in releases.",
+   "editor_note": "Verify the name of the specific regulator issuing the microdrama measures if available.",
+   "support": 0.94,
+   "published_at": "2026-12-03T03:00:38+00:00",
+   "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
+   "expires_at": "2026-12-04T15:00:38+00:00",
+   "decision": 1.11,
+   "priority": 6.936277,
+   "selection_reason": "Editorial importance; waiting 24.5h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5640,8 +5652,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.9108,
-   "selection_reason": "Editorial importance; waiting 46.0h"
+   "priority": 6.905577,
+   "selection_reason": "Editorial importance; waiting 46.5h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -5668,8 +5680,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 6.906455,
-   "selection_reason": "Editorial importance; waiting 36.0h"
+   "priority": 6.89601,
+   "selection_reason": "Editorial importance; waiting 36.5h"
   },
   {
    "id": "d34106b09ab5a0bd",
@@ -5696,36 +5708,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T04:00:00+00:00",
    "decision": 1.56,
-   "priority": 6.794355,
-   "selection_reason": "Editorial importance; waiting 35.0h"
-  },
-  {
-   "id": "9ad1938fb76a7da4",
-   "item": {
-    "id": "9ad1938fb76a7da4",
-    "title": "Making AI fluent in Cretan",
-    "url": "https://elevenlabs.io/blog/cretan-language",
-    "source": "ElevenLabs",
-    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/8hs1jc4lq2l-mandolin_canyon_16x9.webp",
-    "snippet": "ElevenLabs and Athena Research Center recorded 100 hours of Cretan speech so voice AI can work for the dialect as well as it does for standard Greek.",
-    "published": "2026-12-02T12:00:00+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 2
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "ElevenLabs and Athena Center record Cretan speech",
-   "post": "ElevenLabs and the Athena Research Center recorded 100 hours of Cretan speech to adapt voice AI models for the dialect.",
-   "editor_note": "Check the exact number of hours recorded and the partner organization names.",
-   "support": 0.95,
-   "published_at": "2026-12-02T12:00:00+00:00",
-   "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
-   "expires_at": "2026-12-04T12:00:00+00:00",
-   "decision": 0.99,
-   "priority": 6.764933,
-   "selection_reason": "Editorial importance; waiting 38.0h"
+   "priority": 6.780428,
+   "selection_reason": "Editorial importance; waiting 35.5h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5752,8 +5736,36 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.755932,
-   "selection_reason": "Editorial importance"
+   "priority": 6.773341,
+   "selection_reason": "Editorial importance; waiting 1.0h"
+  },
+  {
+   "id": "9ad1938fb76a7da4",
+   "item": {
+    "id": "9ad1938fb76a7da4",
+    "title": "Making AI fluent in Cretan",
+    "url": "https://elevenlabs.io/blog/cretan-language",
+    "source": "ElevenLabs",
+    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/8hs1jc4lq2l-mandolin_canyon_16x9.webp",
+    "snippet": "ElevenLabs and Athena Research Center recorded 100 hours of Cretan speech so voice AI can work for the dialect as well as it does for standard Greek.",
+    "published": "2026-12-02T12:00:00+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 2
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "ElevenLabs and Athena Center record Cretan speech",
+   "post": "ElevenLabs and the Athena Research Center recorded 100 hours of Cretan speech to adapt voice AI models for the dialect.",
+   "editor_note": "Check the exact number of hours recorded and the partner organization names.",
+   "support": 0.95,
+   "published_at": "2026-12-02T12:00:00+00:00",
+   "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
+   "expires_at": "2026-12-04T12:00:00+00:00",
+   "decision": 0.99,
+   "priority": 6.754488,
+   "selection_reason": "Editorial importance; waiting 38.5h"
   }
  ],
  "details_queue": [],
@@ -6101,89 +6113,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues": "2026-12-04T01:38:07.191721+00:00",
   "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": "2026-12-04T02:07:55.592008+00:00",
   "https://huggingface.co/blog/qwen4": "2026-12-04T02:37:52.771181+00:00",
-  "https://36kr.com/newsflashes/4097215036212224?f=rss": "2026-12-04T03:10:26.936395+00:00"
+  "https://36kr.com/newsflashes/4097215036212224?f=rss": "2026-12-04T03:10:26.936395+00:00",
+  "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html": "2026-12-04T03:37:56.329869+00:00"
  },
  "details_daily": {
   "date": "2026-12-04",
   "count": 1,
-  "takes": 4
+  "takes": 5
  },
  "triage": {
-  "9a8ea3491fbdcd6d": {
-   "imp": 1.73,
-   "ai": 0.87,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "a3e2147af71ea982": {
-   "imp": 1.67,
-   "ai": 0.91,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "a83811b0105de87d": {
-   "imp": 2.11,
-   "ai": 0.72,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "095ccea1dfb06737": {
-   "imp": 1.04,
-   "ai": 0.92,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "976c1396cf3bd52e": {
-   "imp": 1.51,
-   "ai": 0.39,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "f366c6bb46f76965": {
-   "imp": 2.21,
-   "ai": 0.93,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "107a0726ca1f40e1": {
-   "imp": 0.34,
-   "ai": 0.16,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "3772e4d3974c1226": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "1cc053946b620b2d": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "af26812640896d71": {
-   "imp": 1.4,
-   "ai": 0.83,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "905e466d64c7144e": {
-   "imp": 0.2,
-   "ai": 0.05,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "a799a0b1e5458eb0": {
-   "imp": 0.52,
-   "ai": 0.18,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "447e236c465329d2": {
-   "imp": 0.21,
-   "ai": 0.04,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "2fc3584bb10eafab": {
-   "imp": 0.23,
-   "ai": 0.05,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
-  "28817120b1a5a344": {
-   "imp": 1.37,
-   "ai": 0.66,
-   "ts": "2026-11-26T03:37:21.902766+00:00"
-  },
   "68265e3c06355ddc": {
    "imp": 1.91,
    "ai": 0.97,
@@ -26073,6 +26011,66 @@
    "imp": 0.03,
    "ai": 0.03,
    "ts": "2026-12-04T03:07:23.563362+00:00"
+  },
+  "29d6e80ba1286df5": {
+   "imp": 2.03,
+   "ai": 0.96,
+   "ts": "2026-12-04T03:37:28.551484+00:00"
+  },
+  "509f0a01415b841d": {
+   "imp": 2.64,
+   "ai": 0.97,
+   "ts": "2026-12-04T03:37:28.551484+00:00"
+  },
+  "be699fac3e6424fd": {
+   "imp": 1.91,
+   "ai": 0.96,
+   "ts": "2026-12-04T03:37:28.551484+00:00"
+  },
+  "c12077b27620253d": {
+   "imp": 2.35,
+   "ai": 0.98,
+   "ts": "2026-12-04T03:37:28.551484+00:00"
+  },
+  "138ca4804565c9b5": {
+   "imp": 2.29,
+   "ai": 0.95,
+   "ts": "2026-12-04T03:37:28.551484+00:00"
+  },
+  "b084094de2862921": {
+   "imp": 1.76,
+   "ai": 0.72,
+   "ts": "2026-12-04T03:37:28.551484+00:00"
+  },
+  "341865a71f44d7ee": {
+   "imp": 1.36,
+   "ai": 0.25,
+   "ts": "2026-12-04T03:37:28.551484+00:00"
+  },
+  "9bd61308a5bb79e5": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-04T03:37:28.551484+00:00"
+  },
+  "aa8d8b4c3b14ad14": {
+   "imp": 0.29,
+   "ai": 0.08,
+   "ts": "2026-12-04T03:37:28.551484+00:00"
+  },
+  "07f10395d3f1d8a3": {
+   "imp": 0.14,
+   "ai": 0.02,
+   "ts": "2026-12-04T03:37:28.551484+00:00"
+  },
+  "3d7c5a1e296608fb": {
+   "imp": 0.19,
+   "ai": 0.06,
+   "ts": "2026-12-04T03:37:28.551484+00:00"
+  },
+  "ff116806ed3c3967": {
+   "imp": 1.05,
+   "ai": 0.75,
+   "ts": "2026-12-04T03:37:28.551484+00:00"
   }
  }
 }
