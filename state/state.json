@@ -1,11 +1,5 @@
 {
  "seen": {
-  "864e83f4c143b355": "2026-11-27T05:07:24.732633+00:00",
-  "60cdb4c2cd54e523": "2026-11-27T05:07:24.732633+00:00",
-  "4e6fb0ec623674ce": "2026-11-27T05:07:24.732633+00:00",
-  "b52c0f242857b22e": "2026-11-27T05:07:24.732633+00:00",
-  "7a328ea30cbf3304": "2026-11-27T05:07:24.732633+00:00",
-  "04e0d10dd2a0f9de": "2026-11-27T05:07:24.732633+00:00",
   "1468e19c0dcde595": "2026-11-27T05:37:25.885584+00:00",
   "fe5804e60e7e473d": "2026-11-27T05:37:25.885584+00:00",
   "2e1a19098694fea2": "2026-11-27T05:37:25.885584+00:00",
@@ -1672,13 +1666,17 @@
   "b8a94a315d210185": "2026-12-04T04:37:26.755392+00:00",
   "a768a5176340acfe": "2026-12-04T04:37:26.755392+00:00",
   "a739ecd49f56a5de": "2026-12-04T04:37:26.755392+00:00",
-  "6e2bd62b3ad31244": "2026-12-04T04:37:26.755392+00:00"
+  "6e2bd62b3ad31244": "2026-12-04T04:37:26.755392+00:00",
+  "6f26e138129ff10b": "2026-12-04T05:07:21.646755+00:00",
+  "1a3c1783a8709545": "2026-12-04T05:07:21.646755+00:00",
+  "0b346d8ab67ecaee": "2026-12-04T05:07:21.646755+00:00",
+  "f80a28ec74531db5": "2026-12-04T05:07:21.646755+00:00",
+  "d06364e8c950393c": "2026-12-04T05:07:21.646755+00:00",
+  "0d7388c730df94b7": "2026-12-04T05:07:21.646755+00:00",
+  "d325a6458d4cc7df": "2026-12-04T05:07:21.646755+00:00",
+  "14b2080577c54f60": "2026-12-04T05:07:21.646755+00:00"
  },
  "covered": [
-  {
-   "headline": "Ai2 releases DR Tulu 2 open deep research agent",
-   "ts": "2026-12-02T05:07:25.019630+00:00"
-  },
   {
    "headline": "OpenAI in talks to deploy custom Jalapeño chips",
    "ts": "2026-12-02T05:37:22.832207+00:00"
@@ -1986,11 +1984,22 @@
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
    "category": "news"
+  },
+  {
+   "headline": "DeepSeek may restrict future open-source releases for safety",
+   "ts": "2026-12-04T05:07:21.646755+00:00",
+   "importance": 8,
+   "decision": 2.5,
+   "support": 0.94,
+   "post": "DeepSeek released a safety framework outlining a three-tier system, indicating it may keep its most powerful future AI models closed-source to manage security risks.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
@@ -5037,8 +5046,8 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T10:50:48+00:00",
    "decision": 2.03,
-   "priority": 8.641233,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 8.658545,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "e6feb77fd1b322cc",
@@ -5078,8 +5087,8 @@
    "first_seen_at": "2026-12-03T14:07:31.908427+00:00",
    "expires_at": "2026-12-05T12:00:09+00:00",
    "decision": 2.04,
-   "priority": 8.583717,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "priority": 8.57333,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "53e14ea9303a4223",
@@ -5106,8 +5115,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T12:17:55+00:00",
    "decision": 1.52,
-   "priority": 8.542796,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 8.560108,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "77ae26fbcf8e8614",
@@ -5147,8 +5156,8 @@
    "first_seen_at": "2026-12-03T16:07:29.395099+00:00",
    "expires_at": "2026-12-05T08:00:00+00:00",
    "decision": 1.91,
-   "priority": 8.456998,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "priority": 8.446611,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "4640e982cd95e8d4",
@@ -5175,8 +5184,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T18:18:08+00:00",
    "decision": 2.41,
-   "priority": 8.433281,
-   "selection_reason": "Editorial importance; waiting 21.5h"
+   "priority": 8.419432,
+   "selection_reason": "Editorial importance; waiting 22.0h"
   },
   {
    "id": "3c0dd7e7ede42906",
@@ -5203,8 +5212,8 @@
    "first_seen_at": "2026-12-03T12:07:30.921775+00:00",
    "expires_at": "2026-12-05T00:00:03+00:00",
    "decision": 1.75,
-   "priority": 8.371576,
-   "selection_reason": "Editorial importance; waiting 16.5h"
+   "priority": 8.357726,
+   "selection_reason": "Editorial importance; waiting 17.0h"
   },
   {
    "id": "0d78936dcda000b3",
@@ -5232,8 +5241,8 @@
    "first_seen_at": "2026-12-03T10:07:29.868875+00:00",
    "expires_at": "2026-12-04T21:43:18+00:00",
    "decision": 1.86,
-   "priority": 8.344932,
-   "selection_reason": "Editorial importance; waiting 18.5h"
+   "priority": 8.331083,
+   "selection_reason": "Editorial importance; waiting 19.0h"
   },
   {
    "id": "a9f6a7afde30601e",
@@ -5260,8 +5269,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T17:00:14+00:00",
    "decision": 1.5,
-   "priority": 8.093883,
-   "selection_reason": "Editorial importance; waiting 21.5h"
+   "priority": 8.080034,
+   "selection_reason": "Editorial importance; waiting 22.0h"
   },
   {
    "id": "3833997be95fe08b",
@@ -5301,8 +5310,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 7.910331,
-   "selection_reason": "Editorial importance; waiting 36.5h"
+   "priority": 7.899944,
+   "selection_reason": "Editorial importance; waiting 37.0h"
   },
   {
    "id": "36732b577b761e32",
@@ -5330,8 +5339,8 @@
    "first_seen_at": "2026-12-04T03:07:23.563362+00:00",
    "expires_at": "2026-12-05T14:49:31+00:00",
    "decision": 1.76,
-   "priority": 7.630505,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.647817,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "e3eb6b2fdd64de0b",
@@ -5359,8 +5368,37 @@
    "first_seen_at": "2026-12-04T03:07:23.563362+00:00",
    "expires_at": "2026-12-05T14:39:13+00:00",
    "decision": 1.76,
-   "priority": 7.625736,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.643048,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
+  },
+  {
+   "id": "76da8c42fae6f0c9",
+   "item": {
+    "id": "76da8c42fae6f0c9",
+    "title": "火山引擎：官方渠道是当前可提供Seedance API接入服务的唯一合法途径",
+    "url": "https://36kr.com/newsflashes/4097443428975621?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，火山引擎发布Seedance API转售事件声明称，近期，公司收到上海警方的协查通知，有群众因购买非官方的Seedance API被诈骗700余万。特此提醒终端客户：接入未经官方授权的模型API，存在较大的数据隐私、商业秘密、资金诈骗和内容安全风险，目前已有多家终端客户因此遭到较大损失及纠纷。市场上任何出现以“火山 Seedance 模型接口”“Seedance 低价中转接口”“代充代调 Seedance API”等名义提供服务的公司，并非火山引擎官方授权的接入方式，也不代表字节跳动或火山引擎提供任何服务承诺。任何声称提供Seedance API服务的行为，均构成对火山引擎及Seedance的侵权行为。如需获得相关模型的API接入，应通过火山引擎官方渠道完成申请、签约、开通与调用；官方渠道是当前可提供该类API接入服务的唯一合法途径。",
+    "published": "2026-12-04T04:54:59+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Volcano Engine warns against unauthorized Seedance API reselling",
+   "post": "ByteDance's Volcano Engine stated that official channels are the only legal way to access Seedance APIs, following police reports of fraud involving unauthorized third-party resellers.",
+   "editor_note": "Check if specific platforms have been formally blocked or if the warning is strictly advisory regarding police notifications.",
+   "support": 0.95,
+   "published_at": "2026-12-04T04:54:59+00:00",
+   "first_seen_at": "2026-12-04T05:07:21.646755+00:00",
+   "expires_at": "2026-12-05T16:54:59+00:00",
+   "decision": 1.11,
+   "priority": 7.36427,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5387,8 +5425,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.369184,
-   "selection_reason": "Editorial importance; waiting 16.0h"
+   "priority": 7.355335,
+   "selection_reason": "Editorial importance; waiting 16.5h"
   },
   {
    "id": "be42788c461336d2",
@@ -5416,8 +5454,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.323366,
-   "selection_reason": "Editorial importance; waiting 20.0h"
+   "priority": 7.309517,
+   "selection_reason": "Editorial importance; waiting 20.5h"
   },
   {
    "id": "b59737991e800a81",
@@ -5445,8 +5483,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 7.205573,
-   "selection_reason": "Editorial importance; waiting 17.5h"
+   "priority": 7.191723,
+   "selection_reason": "Editorial importance; waiting 18.0h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5474,8 +5512,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 7.198019,
-   "selection_reason": "Editorial importance; waiting 22.0h"
+   "priority": 7.184169,
+   "selection_reason": "Editorial importance; waiting 22.5h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5504,8 +5542,36 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.145166,
-   "selection_reason": "Editorial importance; waiting 43.5h"
+   "priority": 7.139972,
+   "selection_reason": "Editorial importance; waiting 44.0h"
+  },
+  {
+   "id": "3d01fdb19e4f84d2",
+   "item": {
+    "id": "3d01fdb19e4f84d2",
+    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
+    "source": "South China Morning Post",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
+    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
+    "published": "2026-12-04T02:00:25+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Macau hosts global tech and AI robotics exhibition",
+   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
+   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
+   "support": 0.84,
+   "published_at": "2026-12-04T02:00:25+00:00",
+   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
+   "expires_at": "2026-12-05T14:00:25+00:00",
+   "decision": 1.2,
+   "priority": 7.000895,
+   "selection_reason": "Editorial importance; waiting 3.0h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -5533,36 +5599,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 6.997317,
-   "selection_reason": "Editorial importance; waiting 26.0h"
-  },
-  {
-   "id": "3d01fdb19e4f84d2",
-   "item": {
-    "id": "3d01fdb19e4f84d2",
-    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
-    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
-    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
-    "published": "2026-12-04T02:00:25+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Macau hosts global tech and AI robotics exhibition",
-   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
-   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
-   "support": 0.84,
-   "published_at": "2026-12-04T02:00:25+00:00",
-   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
-   "expires_at": "2026-12-05T14:00:25+00:00",
-   "decision": 1.2,
-   "priority": 6.983583,
-   "selection_reason": "Editorial importance; waiting 2.5h"
+   "priority": 6.983467,
+   "selection_reason": "Editorial importance; waiting 26.5h"
   },
   {
    "id": "6f2d070ccc93398c",
@@ -5589,8 +5627,8 @@
    "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
    "expires_at": "2026-12-04T08:15:37+00:00",
    "decision": 1.74,
-   "priority": 6.931005,
-   "selection_reason": "Editorial importance; waiting 26.5h"
+   "priority": 6.917156,
+   "selection_reason": "Editorial importance; waiting 27.0h"
   },
   {
    "id": "6e50bde3818874d4",
@@ -5617,8 +5655,8 @@
    "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
    "expires_at": "2026-12-04T15:00:38+00:00",
    "decision": 1.11,
-   "priority": 6.908513,
-   "selection_reason": "Editorial importance; waiting 25.5h"
+   "priority": 6.894663,
+   "selection_reason": "Editorial importance; waiting 26.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5647,8 +5685,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.895166,
-   "selection_reason": "Editorial importance; waiting 47.5h"
+   "priority": 6.889972,
+   "selection_reason": "Editorial importance; waiting 48.0h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -5675,8 +5713,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 6.875187,
-   "selection_reason": "Editorial importance; waiting 37.5h"
+   "priority": 6.864799,
+   "selection_reason": "Editorial importance; waiting 38.0h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5703,8 +5741,8 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.808046,
-   "selection_reason": "Editorial importance; waiting 2.0h"
+   "priority": 6.825358,
+   "selection_reason": "Editorial importance; waiting 2.5h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5731,14 +5769,12 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 6.733665,
-   "selection_reason": "Editorial importance; waiting 39.5h"
+   "priority": 6.723278,
+   "selection_reason": "Editorial importance; waiting 40.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.theinformation.com/briefings/apple-developing-ai-agent-rival-meta-openai": "2026-11-20T04:39:29.759597+00:00",
-  "https://www.wsj.com/tech/california-attorney-general-issues-investigative-subpoena-to-nvidia-097cea9e?mod=rss_Technology": "2026-11-20T05:07:52.007968+00:00",
   "https://the-decoder.com/an-openai-agent-assigned-a-simple-writing-task-decided-on-its-own-to-build-a-secret-email-surveillance-tool": "2026-11-20T05:39:54.412062+00:00",
   "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use": "2026-11-20T06:07:45.538658+00:00",
   "https://analyticsindiamag.com/ai-news/us-lawmakers-disclose-approvals-for-879000-nvidia-and-amd-chips-to-china": "2026-11-20T06:38:16.463764+00:00",
@@ -6081,99 +6117,15 @@
   "https://36kr.com/newsflashes/4097215036212224?f=rss": "2026-12-04T03:10:26.936395+00:00",
   "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html": "2026-12-04T03:37:56.329869+00:00",
   "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology": "2026-12-04T04:08:01.160052+00:00",
-  "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips": "2026-12-04T04:38:02.971943+00:00"
+  "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips": "2026-12-04T04:38:02.971943+00:00",
+  "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety": "2026-12-04T05:08:02.876942+00:00"
  },
  "details_daily": {
   "date": "2026-12-04",
   "count": 1,
-  "takes": 7
+  "takes": 8
  },
  "triage": {
-  "3dcda4a52a941205": {
-   "imp": 1.93,
-   "ai": 0.96,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "ee7b04865fadb1d3": {
-   "imp": 0.53,
-   "ai": 0.17,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "7ba6d5f9ae854026": {
-   "imp": 1.37,
-   "ai": 0.92,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "ea662ed4c96459f7": {
-   "imp": 0.26,
-   "ai": 0.09,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "bec6a2540d58477e": {
-   "imp": 0.46,
-   "ai": 0.17,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "cab4b990d4db31a1": {
-   "imp": 1.34,
-   "ai": 0.87,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "d3aa48daa62df585": {
-   "imp": 1.16,
-   "ai": null,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "f3ada64f64a60626": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "86b7df1ca1ea30c9": {
-   "imp": 1.23,
-   "ai": 0.69,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "5e7308bd4e3087de": {
-   "imp": 0.29,
-   "ai": 0.15,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "0af7fdfa033c108b": {
-   "imp": 0.26,
-   "ai": 0.08,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "47b0b392d40e64f7": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "1e5a282f49282505": {
-   "imp": 0.89,
-   "ai": 0.5,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "4333b11fe54cbafb": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "d66102420a616fec": {
-   "imp": 0.18,
-   "ai": 0.04,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "9527dd371e58cac2": {
-   "imp": 0.36,
-   "ai": 0.06,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
-  "48b6d15db6a9109b": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-11-26T05:07:26.458046+00:00"
-  },
   "f1c36cafce2f47c3": {
    "imp": 2.05,
    "ai": 0.94,
@@ -26018,6 +25970,126 @@
    "imp": 0.13,
    "ai": 0.02,
    "ts": "2026-12-04T04:37:26.755392+00:00"
+  },
+  "0d7388c730df94b7": {
+   "imp": 2.14,
+   "ai": 0.97,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "1a3c1783a8709545": {
+   "imp": 2.26,
+   "ai": 0.96,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "f80a28ec74531db5": {
+   "imp": 2.34,
+   "ai": 0.97,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "dcd2e5c73f0a3d5d": {
+   "imp": 1.74,
+   "ai": 0.91,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "d325a6458d4cc7df": {
+   "imp": 2.5,
+   "ai": 0.99,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "0b346d8ab67ecaee": {
+   "imp": 2.08,
+   "ai": 0.96,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "db9901a2eeb49c7a": {
+   "imp": 0.18,
+   "ai": 0.17,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "14b2080577c54f60": {
+   "imp": 2.33,
+   "ai": 0.97,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "6f26e138129ff10b": {
+   "imp": 1.23,
+   "ai": null,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "3f0765d8b45b20a9": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "7c428514a7c72f2f": {
+   "imp": 0.19,
+   "ai": 0.07,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "9e7ec3132327394a": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "55a3ebd61475750d": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "f73334e8ccb9bbb5": {
+   "imp": 0.87,
+   "ai": 0.31,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "e81a3b259b8ed3dc": {
+   "imp": 0.12,
+   "ai": 0.05,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "9038bb02634dab64": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "4e5aaeacebe2a721": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "76da8c42fae6f0c9": {
+   "imp": 1.11,
+   "ai": 0.91,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "ee79bd5eead05c6a": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "93d8b3ebd1f8e771": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "b740822a695a8eba": {
+   "imp": 1.12,
+   "ai": 0.44,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "4f8b444e76faa486": {
+   "imp": 0.26,
+   "ai": 0.08,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "d06364e8c950393c": {
+   "imp": 1.56,
+   "ai": 0.9,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "32adcf089ecefb80": {
+   "imp": 1.45,
+   "ai": 0.69,
+   "ts": "2026-12-04T05:07:21.646755+00:00"
   }
  }
 }
