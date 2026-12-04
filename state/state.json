@@ -1,12 +1,5 @@
 {
  "seen": {
-  "293da44ede231067": "2026-11-27T10:07:23.174018+00:00",
-  "dec6987784f252fd": "2026-11-27T10:07:23.174018+00:00",
-  "02a1fb735391e34c": "2026-11-27T10:07:23.174018+00:00",
-  "ce897622e3d5e7c5": "2026-11-27T10:07:23.174018+00:00",
-  "21800f865bba1aea": "2026-11-27T10:07:23.174018+00:00",
-  "b62610b269a0a071": "2026-11-27T10:07:23.174018+00:00",
-  "ce2e0603d85ba78e": "2026-11-27T10:07:23.174018+00:00",
   "4de984943d7a5c88": "2026-11-27T11:07:22.911498+00:00",
   "da3caaaa1d63ed73": "2026-11-27T11:07:22.911498+00:00",
   "fb54a2063065a256": "2026-11-27T11:07:22.911498+00:00",
@@ -1667,13 +1660,20 @@
   "3ad6cb4cab54a9b6": "2026-12-04T09:07:31.793321+00:00",
   "4640e982cd95e8d4": "2026-12-04T09:07:31.793321+00:00",
   "4ffe6035cc77ea30": "2026-12-04T09:37:21.543575+00:00",
-  "ca008744f3215082": "2026-12-04T09:37:21.543575+00:00"
+  "ca008744f3215082": "2026-12-04T09:37:21.543575+00:00",
+  "f2c7f3260d3ae6c0": "2026-12-04T10:07:30.334422+00:00",
+  "e6928d919a04a2d5": "2026-12-04T10:07:30.334422+00:00",
+  "b76856441d214975": "2026-12-04T10:07:30.334422+00:00",
+  "1e601d858bddd349": "2026-12-04T10:07:30.334422+00:00",
+  "081b8191c44ddb7b": "2026-12-04T10:07:30.334422+00:00",
+  "09aaba6cdff3a947": "2026-12-04T10:07:30.334422+00:00",
+  "49a356cb277ea5a1": "2026-12-04T10:07:30.334422+00:00",
+  "b44bae7fc57f0421": "2026-12-04T10:07:30.334422+00:00",
+  "82d1b231411e0ac9": "2026-12-04T10:07:30.334422+00:00",
+  "536ac8fa3e63cb4d": "2026-12-04T10:07:30.334422+00:00",
+  "2d308aadc1ef82c4": "2026-12-04T10:07:30.334422+00:00"
  },
  "covered": [
-  {
-   "headline": "Nvidia unveils Nemotron 4 open AI model family",
-   "ts": "2026-12-02T10:07:24.729758+00:00"
-  },
   {
    "headline": "Jimeng launches Seed3D 3.0 for 3D model generation",
    "ts": "2026-12-02T10:37:22.288211+00:00"
@@ -2029,19 +2029,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4097714700239877?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "RBI issues final model risk guidelines with agentic AI safeguards",
+   "ts": "2026-12-04T10:07:30.334422+00:00",
+   "importance": 8,
+   "decision": 2.47,
+   "support": 0.89,
+   "post": "The Reserve Bank of India issued final model risk management guidelines requiring regulated entities to establish governance and risk management processes for AI models and agentic AI systems material to their business.",
+   "source": "MediaNama",
+   "url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 16
+  "count": 17
  },
  "pages": {
-  "https://www.anthropic.com/news/2026-usage-policy-update": {
-   "title": "2026 Usage Policy update",
-   "desc": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
-   "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-   "published": "2026-10-08T00:00:00.000Z"
-  },
   "https://www.anthropic.com/news/genesis-mission-commitment": {
    "title": "Building on our commitment to American scientific discovery",
    "desc": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
@@ -5027,6 +5032,12 @@
    "desc": "Illicit distillation allows model developers to copy frontier AI capabilities without creating proportionally robust safeguards. Here, we describe how we’ve reduced the rate of distillation by more than 90%.",
    "image": "https://assets.claude.com/8c43ae859fe55c00a4b42a1c71e269ad55f95f99.jpg",
    "published": "2026-10-12T00:00:00+00:00"
+  },
+  "https://www.anthropic.com/news/anthropic-cyber-mission": {
+   "title": "Introducing the Anthropic Cyber Mission",
+   "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "image": "https://assets.claude.com/5758e6c92662c56f208525e00acb800c702c79b6.jpg",
+   "published": "2026-10-08T00:00:00+00:00"
   }
  },
  "pending": [
@@ -5055,8 +5066,8 @@
    "first_seen_at": "2026-12-03T12:07:30.921775+00:00",
    "expires_at": "2026-12-05T00:00:03+00:00",
    "decision": 1.75,
-   "priority": 8.232727,
-   "selection_reason": "Editorial importance; waiting 21.5h"
+   "priority": 8.218771,
+   "selection_reason": "Editorial importance; waiting 22.0h"
   },
   {
    "id": "0d78936dcda000b3",
@@ -5084,8 +5095,8 @@
    "first_seen_at": "2026-12-03T10:07:29.868875+00:00",
    "expires_at": "2026-12-04T21:43:18+00:00",
    "decision": 1.86,
-   "priority": 8.206084,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 8.192127,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
    "id": "a9f6a7afde30601e",
@@ -5112,8 +5123,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T17:00:14+00:00",
    "decision": 1.5,
-   "priority": 7.955034,
-   "selection_reason": "Editorial importance; waiting 26.5h"
+   "priority": 7.941078,
+   "selection_reason": "Editorial importance; waiting 27.0h"
   },
   {
    "id": "36732b577b761e32",
@@ -5141,8 +5152,8 @@
    "first_seen_at": "2026-12-04T03:07:23.563362+00:00",
    "expires_at": "2026-12-05T14:49:31+00:00",
    "decision": 1.76,
-   "priority": 7.804066,
-   "selection_reason": "Time-sensitive story; waiting 6.5h"
+   "priority": 7.821512,
+   "selection_reason": "Time-sensitive story; waiting 7.0h"
   },
   {
    "id": "e3eb6b2fdd64de0b",
@@ -5170,8 +5181,8 @@
    "first_seen_at": "2026-12-04T03:07:23.563362+00:00",
    "expires_at": "2026-12-05T14:39:13+00:00",
    "decision": 1.76,
-   "priority": 7.799297,
-   "selection_reason": "Time-sensitive story; waiting 6.5h"
+   "priority": 7.816743,
+   "selection_reason": "Time-sensitive story; waiting 7.0h"
   },
   {
    "id": "f9a7bea7fab85b7a",
@@ -5198,8 +5209,8 @@
    "first_seen_at": "2026-12-04T09:07:31.793321+00:00",
    "expires_at": "2026-12-05T20:55:06+00:00",
    "decision": 1.75,
-   "priority": 7.594841,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.612287,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "6deaa9f7c9187beb",
@@ -5227,8 +5238,8 @@
    "first_seen_at": "2026-12-04T09:37:21.543575+00:00",
    "expires_at": "2026-12-05T21:08:16+00:00",
    "decision": 1.76,
-   "priority": 7.573198,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.590644,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "263dbc33cde716ec",
@@ -5256,8 +5267,8 @@
    "first_seen_at": "2026-12-04T09:07:31.793321+00:00",
    "expires_at": "2026-12-05T20:55:34+00:00",
    "decision": 1.59,
-   "priority": 7.541724,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.55917,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "edb6bb6acd572ad4",
@@ -5285,8 +5296,8 @@
    "first_seen_at": "2026-12-04T08:07:23.209564+00:00",
    "expires_at": "2026-12-05T19:09:24+00:00",
    "decision": 1.54,
-   "priority": 7.538555,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.556001,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "76da8c42fae6f0c9",
@@ -5314,8 +5325,8 @@
    "first_seen_at": "2026-12-04T05:07:21.646755+00:00",
    "expires_at": "2026-12-05T16:54:59+00:00",
    "decision": 1.11,
-   "priority": 7.520519,
-   "selection_reason": "Time-sensitive story; waiting 4.5h"
+   "priority": 7.537965,
+   "selection_reason": "Time-sensitive story; waiting 5.0h"
   },
   {
    "id": "490cd42427d15d20",
@@ -5343,8 +5354,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T13:39:44+00:00",
    "decision": 1.76,
-   "priority": 7.427903,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.445348,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "ff0aca37c29f922e",
@@ -5372,8 +5383,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T20:35:11+00:00",
    "decision": 1.07,
-   "priority": 7.39024,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.407686,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5400,8 +5411,36 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.230335,
-   "selection_reason": "Editorial importance; waiting 21.0h"
+   "priority": 7.216379,
+   "selection_reason": "Editorial importance; waiting 21.5h"
+  },
+  {
+   "id": "3d01fdb19e4f84d2",
+   "item": {
+    "id": "3d01fdb19e4f84d2",
+    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
+    "source": "South China Morning Post",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
+    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
+    "published": "2026-12-04T02:00:25+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Macau hosts global tech and AI robotics exhibition",
+   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
+   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
+   "support": 0.84,
+   "published_at": "2026-12-04T02:00:25+00:00",
+   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
+   "expires_at": "2026-12-05T14:00:25+00:00",
+   "decision": 1.2,
+   "priority": 7.17459,
+   "selection_reason": "Editorial importance; waiting 8.0h"
   },
   {
    "id": "be42788c461336d2",
@@ -5429,36 +5468,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.184517,
-   "selection_reason": "Editorial importance; waiting 25.0h"
-  },
-  {
-   "id": "3d01fdb19e4f84d2",
-   "item": {
-    "id": "3d01fdb19e4f84d2",
-    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
-    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
-    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
-    "published": "2026-12-04T02:00:25+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Macau hosts global tech and AI robotics exhibition",
-   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
-   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
-   "support": 0.84,
-   "published_at": "2026-12-04T02:00:25+00:00",
-   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
-   "expires_at": "2026-12-05T14:00:25+00:00",
-   "decision": 1.2,
-   "priority": 7.157144,
-   "selection_reason": "Editorial importance; waiting 7.5h"
+   "priority": 7.170561,
+   "selection_reason": "Editorial importance; waiting 25.5h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5487,8 +5498,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.093097,
-   "selection_reason": "Editorial importance; waiting 48.5h"
+   "priority": 7.087864,
+   "selection_reason": "Editorial importance; waiting 49.0h"
   },
   {
    "id": "b59737991e800a81",
@@ -5516,8 +5527,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 7.066724,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 7.052767,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5545,8 +5556,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 7.05917,
-   "selection_reason": "Editorial importance; waiting 27.0h"
+   "priority": 7.045213,
+   "selection_reason": "Editorial importance; waiting 27.5h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5573,8 +5584,8 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.981607,
-   "selection_reason": "Editorial importance; waiting 7.0h"
+   "priority": 6.999053,
+   "selection_reason": "Editorial importance; waiting 7.5h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -5602,8 +5613,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 6.858468,
-   "selection_reason": "Editorial importance; waiting 31.0h"
+   "priority": 6.844511,
+   "selection_reason": "Editorial importance; waiting 31.5h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5632,8 +5643,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.843097,
-   "selection_reason": "Editorial importance; waiting 52.5h"
+   "priority": 6.837864,
+   "selection_reason": "Editorial importance; waiting 53.0h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -5660,8 +5671,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 6.77105,
-   "selection_reason": "Editorial importance; waiting 42.5h"
+   "priority": 6.760583,
+   "selection_reason": "Editorial importance; waiting 43.0h"
   },
   {
    "id": "6e50bde3818874d4",
@@ -5688,8 +5699,8 @@
    "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
    "expires_at": "2026-12-04T15:00:38+00:00",
    "decision": 1.11,
-   "priority": 6.769664,
-   "selection_reason": "Editorial importance; waiting 30.5h"
+   "priority": 6.755707,
+   "selection_reason": "Editorial importance; waiting 31.0h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5716,8 +5727,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 6.629528,
-   "selection_reason": "Editorial importance; waiting 44.5h"
+   "priority": 6.619061,
+   "selection_reason": "Editorial importance; waiting 45.0h"
   }
  ],
  "details_queue": [],
@@ -6062,94 +6073,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia": "2026-12-04T07:08:05.584779+00:00",
   "https://mistral.ai/news/mistral-crash-dynamics": "2026-12-04T08:11:07.995893+00:00",
   "https://allenai.org/blog/molmo3": "2026-12-04T08:38:56.656466+00:00",
-  "https://economictimes.indiatimes.com/tech/information-tech/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29-hsbc/articleshow/136404560.cms": "2026-12-04T09:08:47.627502+00:00"
+  "https://economictimes.indiatimes.com/tech/information-tech/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29-hsbc/articleshow/136404560.cms": "2026-12-04T09:08:47.627502+00:00",
+  "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai": "2026-12-04T10:11:07.281399+00:00"
  },
  "details_daily": {
   "date": "2026-12-04",
   "count": 3,
-  "takes": 12
+  "takes": 13
  },
  "triage": {
-  "c0f2de19f05669ce": {
-   "imp": 1.73,
-   "ai": null,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "4a218a47efce6d99": {
-   "imp": 1.7,
-   "ai": null,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "b76fc7f338264189": {
-   "imp": 0.74,
-   "ai": 0.87,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "cba62b3be5f3e4ce": {
-   "imp": 0.95,
-   "ai": 0.58,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "c8a9ac36cda6e381": {
-   "imp": 1.8,
-   "ai": 0.96,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "47792f1d01309c90": {
-   "imp": 1.0,
-   "ai": 0.84,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "8b3180ce06516d67": {
-   "imp": 1.48,
-   "ai": 0.95,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "20d9450511bb0b4e": {
-   "imp": 2.0,
-   "ai": 0.95,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "d1af6e5ba1376c26": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "7e4f75d5d5066347": {
-   "imp": 0.08,
-   "ai": 0.03,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "a32b84550cdc043a": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "93e382623ac5514c": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "0fd77e28252c65c5": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "fd47e76dbf3f3439": {
-   "imp": 0.08,
-   "ai": 0.03,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "bfcfc60f0369c3d5": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
-  "9f59eee8948023fe": {
-   "imp": 0.27,
-   "ai": 0.05,
-   "ts": "2026-11-26T10:07:21.250534+00:00"
-  },
   "1818dd40d576d025": {
    "imp": 0.35,
    "ai": 0.15,
@@ -26004,6 +25936,151 @@
    "imp": 0.17,
    "ai": 0.03,
    "ts": "2026-12-04T09:37:21.543575+00:00"
+  },
+  "1e601d858bddd349": {
+   "imp": 1.69,
+   "ai": null,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "e6928d919a04a2d5": {
+   "imp": 2.27,
+   "ai": 0.96,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "081b8191c44ddb7b": {
+   "imp": 1.41,
+   "ai": 0.89,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "49a356cb277ea5a1": {
+   "imp": 1.08,
+   "ai": 0.87,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "536ac8fa3e63cb4d": {
+   "imp": 0.46,
+   "ai": 0.84,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "b44bae7fc57f0421": {
+   "imp": 1.09,
+   "ai": 0.97,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "82d1b231411e0ac9": {
+   "imp": 0.95,
+   "ai": 0.67,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "2d308aadc1ef82c4": {
+   "imp": 2.47,
+   "ai": 0.96,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "09aaba6cdff3a947": {
+   "imp": 1.29,
+   "ai": 0.93,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "82af9b42415c5758": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "97fca8ff86c5fb99": {
+   "imp": 0.1,
+   "ai": 0.04,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "83f39b261789a2ef": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "7c8ec955e133705c": {
+   "imp": 0.14,
+   "ai": 0.02,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "12e692bca4f06440": {
+   "imp": 0.14,
+   "ai": 0.08,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "43ef9adea715eed9": {
+   "imp": 0.15,
+   "ai": 0.02,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "6358fb3a9594e9ab": {
+   "imp": 0.27,
+   "ai": 0.04,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "781833b245b0c328": {
+   "imp": 0.22,
+   "ai": 0.01,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "7f95b757b555c16d": {
+   "imp": 0.19,
+   "ai": 0.02,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "fdb77f4d06682dbc": {
+   "imp": 0.11,
+   "ai": 0.01,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "f2c7f3260d3ae6c0": {
+   "imp": 2.59,
+   "ai": 0.98,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "d9d1f990480b2d3f": {
+   "imp": 1.23,
+   "ai": 0.68,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "b9aafa997f180e30": {
+   "imp": 0.15,
+   "ai": 0.03,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "b5576ee848eadf53": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "b76856441d214975": {
+   "imp": 1.93,
+   "ai": 0.99,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "a9a3ce036fd9dc01": {
+   "imp": 0.17,
+   "ai": 0.04,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "35ceea43e7a1ba00": {
+   "imp": 0.19,
+   "ai": 0.05,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "b39d52f51f59570a": {
+   "imp": 0.26,
+   "ai": 0.04,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "21a3f2710e388849": {
+   "imp": 0.3,
+   "ai": 0.06,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
+  },
+  "4137395d16e4c0fe": {
+   "imp": 0.17,
+   "ai": 0.03,
+   "ts": "2026-12-04T10:07:30.334422+00:00"
   }
  }
 }
