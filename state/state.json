@@ -1,12 +1,5 @@
 {
  "seen": {
-  "1468e19c0dcde595": "2026-11-27T05:37:25.885584+00:00",
-  "fe5804e60e7e473d": "2026-11-27T05:37:25.885584+00:00",
-  "2e1a19098694fea2": "2026-11-27T05:37:25.885584+00:00",
-  "e7edef2778ec27b3": "2026-11-27T05:37:25.885584+00:00",
-  "e5ad0122332ae693": "2026-11-27T05:37:25.885584+00:00",
-  "097cb3bb897df025": "2026-11-27T05:37:25.885584+00:00",
-  "1d68c48dbd5983b5": "2026-11-27T05:37:25.885584+00:00",
   "6a4696952513d4e6": "2026-11-27T06:07:24.327279+00:00",
   "a4efc93a02d20210": "2026-11-27T06:07:24.327279+00:00",
   "5ad0c83c5fe9110c": "2026-11-27T06:07:24.327279+00:00",
@@ -1674,13 +1667,17 @@
   "d06364e8c950393c": "2026-12-04T05:07:21.646755+00:00",
   "0d7388c730df94b7": "2026-12-04T05:07:21.646755+00:00",
   "d325a6458d4cc7df": "2026-12-04T05:07:21.646755+00:00",
-  "14b2080577c54f60": "2026-12-04T05:07:21.646755+00:00"
+  "14b2080577c54f60": "2026-12-04T05:07:21.646755+00:00",
+  "dcd2e5c73f0a3d5d": "2026-12-04T05:37:37.634401+00:00",
+  "015f7e01742be934": "2026-12-04T05:37:37.634401+00:00",
+  "eaf04edd2fd8d22d": "2026-12-04T05:37:37.634401+00:00",
+  "3b67e614b4d27ddc": "2026-12-04T05:37:37.634401+00:00",
+  "30ac29b6a58dbbca": "2026-12-04T05:37:37.634401+00:00",
+  "b2546c2e8f39a62a": "2026-12-04T05:37:37.634401+00:00",
+  "a0db19ea9685b824": "2026-12-04T05:37:37.634401+00:00",
+  "43083295acbff8d4": "2026-12-04T05:37:37.634401+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI in talks to deploy custom Jalapeño chips",
-   "ts": "2026-12-02T05:37:22.832207+00:00"
-  },
   {
    "headline": "NHS England to offer AI heart attack test",
    "ts": "2026-12-02T06:07:25.865738+00:00"
@@ -1995,11 +1992,22 @@
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety",
    "category": "news"
+  },
+  {
+   "headline": "US Senator seeks perjury investigation for Nvidia CEO testimony",
+   "ts": "2026-12-04T05:37:37.634401+00:00",
+   "importance": 8,
+   "decision": 2.03,
+   "support": 0.93,
+   "post": "Senator Elizabeth Warren stated she will initiate a Department of Justice perjury referral regarding Nvidia CEO Jensen Huang's testimony before the Senate Banking Committee.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/sen-warren-says-nvidia-ceo-demonstrably-lied-congress-seeks-criminal-referral",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 9
+  "count": 10
  },
  "pages": {
   "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
@@ -4997,57 +5005,32 @@
  },
  "pending": [
   {
-   "id": "b2546c2e8f39a62a",
+   "id": "53e14ea9303a4223",
    "item": {
-    "id": "b2546c2e8f39a62a",
-    "title": "Sen. Warren Says Nvidia CEO ‘Demonstrably Lied’ to Congress, Seeks Criminal Referral",
-    "url": "https://www.theinformation.com/briefings/sen-warren-says-nvidia-ceo-demonstrably-lied-congress-seeks-criminal-referral",
-    "source": "The Information",
+    "id": "53e14ea9303a4223",
+    "title": "DoorDash Says AI Used to Hack Customers in US, Canada, Australia",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
+    "source": "Bloomberg",
     "image": "",
-    "snippet": "Senator Elizabeth Warren on Thursday told MSNOW that she would start the process of referring Nvidia CEO Jensen Huang’s testimony before the Senate Banking Committee to the Department of Justice for a perjury investigation. She said Huang “demonstrably lied to Congress,” without saying what the ...",
-    "published": "2026-12-04T02:09:49+00:00",
+    "snippet": "DoorDash Inc. said that unauthorized actors had used artificial intelligence tools to access the physical addresses and contact information of its users across the US, Canada, Australia and New Zealand, underscoring the growing cybersecurity risks posed by increasingly powerful AI.",
+    "published": "2026-12-04T00:17:55+00:00",
     "images": true,
     "category": "news",
     "source_cap": 3
    },
-   "related": [
-    {
-     "id": "a0db19ea9685b824",
-     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-     "source": "CNBC",
-     "image": "",
-     "snippet": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
-     "published": "2026-12-04T01:57:58+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    },
-    {
-     "id": "43083295acbff8d4",
-     "title": "Nvidia’s Jensen Huang Faces Congress as Chip Stocks Rally",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-close-12-3-2026-video",
-     "source": "Bloomberg",
-     "image": "",
-     "snippet": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are US Trade Representative Jamieson Greer, CSIS Senior Fellow Henrietta Levin, CredtSights Global Head of Strategy Winnie Cisar, Duke University Professor of Finance Cam Harvey, SoFi Chief Market Strategist Liz Thomas, Gabelli Funds Growth …",
-     "published": "2026-12-03T22:50:48+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
+   "related": [],
    "importance": 8,
    "urgency": "timely",
-   "headline": "US Senator seeks perjury investigation for Nvidia CEO testimony",
-   "post": "Senator Elizabeth Warren stated she will initiate a Department of Justice perjury referral regarding Nvidia CEO Jensen Huang's testimony before the Senate Banking Committee.",
-   "editor_note": "Confirm the formal status and specifics of the DOJ referral process mentioned by the senator.",
-   "support": 0.93,
-   "published_at": "2026-12-03T22:50:48+00:00",
-   "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
-   "expires_at": "2026-12-05T10:50:48+00:00",
-   "decision": 2.03,
-   "priority": 8.658545,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "headline": "DoorDash reports AI-assisted cyberattacks compromise user data",
+   "post": "DoorDash stated that unauthorized actors used artificial intelligence tools to access customer physical addresses and contact information across the US, Canada, Australia, and New Zealand.",
+   "editor_note": "Confirm the affected regions and scope of the AI-assisted breach as disclosed by DoorDash.",
+   "support": 0.91,
+   "published_at": "2026-12-04T00:17:55+00:00",
+   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
+   "expires_at": "2026-12-05T12:17:55+00:00",
+   "decision": 1.52,
+   "priority": 8.577623,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "e6feb77fd1b322cc",
@@ -5087,36 +5070,8 @@
    "first_seen_at": "2026-12-03T14:07:31.908427+00:00",
    "expires_at": "2026-12-05T12:00:09+00:00",
    "decision": 2.04,
-   "priority": 8.57333,
-   "selection_reason": "Editorial importance; waiting 15.0h"
-  },
-  {
-   "id": "53e14ea9303a4223",
-   "item": {
-    "id": "53e14ea9303a4223",
-    "title": "DoorDash Says AI Used to Hack Customers in US, Canada, Australia",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "DoorDash Inc. said that unauthorized actors had used artificial intelligence tools to access the physical addresses and contact information of its users across the US, Canada, Australia and New Zealand, underscoring the growing cybersecurity risks posed by increasingly powerful AI.",
-    "published": "2026-12-04T00:17:55+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "DoorDash reports AI-assisted cyberattacks compromise user data",
-   "post": "DoorDash stated that unauthorized actors used artificial intelligence tools to access customer physical addresses and contact information across the US, Canada, Australia, and New Zealand.",
-   "editor_note": "Confirm the affected regions and scope of the AI-assisted breach as disclosed by DoorDash.",
-   "support": 0.91,
-   "published_at": "2026-12-04T00:17:55+00:00",
-   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
-   "expires_at": "2026-12-05T12:17:55+00:00",
-   "decision": 1.52,
-   "priority": 8.560108,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 8.56282,
+   "selection_reason": "Editorial importance; waiting 15.5h"
   },
   {
    "id": "77ae26fbcf8e8614",
@@ -5156,8 +5111,8 @@
    "first_seen_at": "2026-12-03T16:07:29.395099+00:00",
    "expires_at": "2026-12-05T08:00:00+00:00",
    "decision": 1.91,
-   "priority": 8.446611,
-   "selection_reason": "Editorial importance; waiting 13.0h"
+   "priority": 8.436102,
+   "selection_reason": "Editorial importance; waiting 13.5h"
   },
   {
    "id": "4640e982cd95e8d4",
@@ -5184,8 +5139,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T18:18:08+00:00",
    "decision": 2.41,
-   "priority": 8.419432,
-   "selection_reason": "Editorial importance; waiting 22.0h"
+   "priority": 8.405419,
+   "selection_reason": "Editorial importance; waiting 22.5h"
   },
   {
    "id": "3c0dd7e7ede42906",
@@ -5212,8 +5167,8 @@
    "first_seen_at": "2026-12-03T12:07:30.921775+00:00",
    "expires_at": "2026-12-05T00:00:03+00:00",
    "decision": 1.75,
-   "priority": 8.357726,
-   "selection_reason": "Editorial importance; waiting 17.0h"
+   "priority": 8.343714,
+   "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
    "id": "0d78936dcda000b3",
@@ -5241,8 +5196,8 @@
    "first_seen_at": "2026-12-03T10:07:29.868875+00:00",
    "expires_at": "2026-12-04T21:43:18+00:00",
    "decision": 1.86,
-   "priority": 8.331083,
-   "selection_reason": "Editorial importance; waiting 19.0h"
+   "priority": 8.317071,
+   "selection_reason": "Editorial importance; waiting 19.5h"
   },
   {
    "id": "a9f6a7afde30601e",
@@ -5269,8 +5224,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T17:00:14+00:00",
    "decision": 1.5,
-   "priority": 8.080034,
-   "selection_reason": "Editorial importance; waiting 22.0h"
+   "priority": 8.066021,
+   "selection_reason": "Editorial importance; waiting 22.5h"
   },
   {
    "id": "3833997be95fe08b",
@@ -5310,8 +5265,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 7.899944,
-   "selection_reason": "Editorial importance; waiting 37.0h"
+   "priority": 7.889435,
+   "selection_reason": "Editorial importance; waiting 37.5h"
   },
   {
    "id": "36732b577b761e32",
@@ -5339,8 +5294,8 @@
    "first_seen_at": "2026-12-04T03:07:23.563362+00:00",
    "expires_at": "2026-12-05T14:49:31+00:00",
    "decision": 1.76,
-   "priority": 7.647817,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 7.665332,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "e3eb6b2fdd64de0b",
@@ -5368,8 +5323,8 @@
    "first_seen_at": "2026-12-04T03:07:23.563362+00:00",
    "expires_at": "2026-12-05T14:39:13+00:00",
    "decision": 1.76,
-   "priority": 7.643048,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 7.660563,
+   "selection_reason": "Time-sensitive story; waiting 2.5h"
   },
   {
    "id": "76da8c42fae6f0c9",
@@ -5397,8 +5352,8 @@
    "first_seen_at": "2026-12-04T05:07:21.646755+00:00",
    "expires_at": "2026-12-05T16:54:59+00:00",
    "decision": 1.11,
-   "priority": 7.36427,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.381785,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5425,8 +5380,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.355335,
-   "selection_reason": "Editorial importance; waiting 16.5h"
+   "priority": 7.341322,
+   "selection_reason": "Editorial importance; waiting 17.0h"
   },
   {
    "id": "be42788c461336d2",
@@ -5454,8 +5409,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.309517,
-   "selection_reason": "Editorial importance; waiting 20.5h"
+   "priority": 7.295504,
+   "selection_reason": "Editorial importance; waiting 21.0h"
   },
   {
    "id": "b59737991e800a81",
@@ -5483,8 +5438,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 7.191723,
-   "selection_reason": "Editorial importance; waiting 18.0h"
+   "priority": 7.177711,
+   "selection_reason": "Editorial importance; waiting 18.5h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5512,8 +5467,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 7.184169,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 7.170157,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5542,8 +5497,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.139972,
-   "selection_reason": "Editorial importance; waiting 44.0h"
+   "priority": 7.134717,
+   "selection_reason": "Editorial importance; waiting 44.5h"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5570,8 +5525,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 7.000895,
-   "selection_reason": "Editorial importance; waiting 3.0h"
+   "priority": 7.018411,
+   "selection_reason": "Editorial importance; waiting 3.5h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -5599,8 +5554,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 6.983467,
-   "selection_reason": "Editorial importance; waiting 26.5h"
+   "priority": 6.969455,
+   "selection_reason": "Editorial importance; waiting 27.0h"
   },
   {
    "id": "6f2d070ccc93398c",
@@ -5627,36 +5582,8 @@
    "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
    "expires_at": "2026-12-04T08:15:37+00:00",
    "decision": 1.74,
-   "priority": 6.917156,
-   "selection_reason": "Editorial importance; waiting 27.0h"
-  },
-  {
-   "id": "6e50bde3818874d4",
-   "item": {
-    "id": "6e50bde3818874d4",
-    "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-    "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-    "source": "The Guardian",
-    "image": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=71edfc34b5309cd8ed4f61c6b42843d1",
-    "snippet": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. M…",
-    "published": "2026-12-03T03:00:38+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "China regulator introduces measures against vulgar AI microdramas",
-   "post": "China's broadcasting regulator has introduced new measures to curb vulgar and homogeneous AI-generated microdramas following a rapid surge in releases.",
-   "editor_note": "Verify the name of the specific regulator issuing the microdrama measures if available.",
-   "support": 0.94,
-   "published_at": "2026-12-03T03:00:38+00:00",
-   "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
-   "expires_at": "2026-12-04T15:00:38+00:00",
-   "decision": 1.11,
-   "priority": 6.894663,
-   "selection_reason": "Editorial importance; waiting 26.0h"
+   "priority": 6.903143,
+   "selection_reason": "Editorial importance; waiting 27.5h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5685,8 +5612,36 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.889972,
-   "selection_reason": "Editorial importance; waiting 48.0h"
+   "priority": 6.884717,
+   "selection_reason": "Editorial importance; waiting 48.5h"
+  },
+  {
+   "id": "6e50bde3818874d4",
+   "item": {
+    "id": "6e50bde3818874d4",
+    "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+    "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+    "source": "The Guardian",
+    "image": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=71edfc34b5309cd8ed4f61c6b42843d1",
+    "snippet": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. M…",
+    "published": "2026-12-03T03:00:38+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "China regulator introduces measures against vulgar AI microdramas",
+   "post": "China's broadcasting regulator has introduced new measures to curb vulgar and homogeneous AI-generated microdramas following a rapid surge in releases.",
+   "editor_note": "Verify the name of the specific regulator issuing the microdrama measures if available.",
+   "support": 0.94,
+   "published_at": "2026-12-03T03:00:38+00:00",
+   "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
+   "expires_at": "2026-12-04T15:00:38+00:00",
+   "decision": 1.11,
+   "priority": 6.880651,
+   "selection_reason": "Editorial importance; waiting 26.5h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -5713,8 +5668,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 6.864799,
-   "selection_reason": "Editorial importance; waiting 38.0h"
+   "priority": 6.85429,
+   "selection_reason": "Editorial importance; waiting 38.5h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5741,8 +5696,8 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.825358,
-   "selection_reason": "Editorial importance; waiting 2.5h"
+   "priority": 6.842873,
+   "selection_reason": "Editorial importance; waiting 3.0h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5769,8 +5724,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 6.723278,
-   "selection_reason": "Editorial importance; waiting 40.0h"
+   "priority": 6.712768,
+   "selection_reason": "Editorial importance; waiting 40.5h"
   }
  ],
  "details_queue": [],
@@ -6118,74 +6073,15 @@
   "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html": "2026-12-04T03:37:56.329869+00:00",
   "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology": "2026-12-04T04:08:01.160052+00:00",
   "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips": "2026-12-04T04:38:02.971943+00:00",
-  "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety": "2026-12-04T05:08:02.876942+00:00"
+  "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety": "2026-12-04T05:08:02.876942+00:00",
+  "https://www.theinformation.com/briefings/sen-warren-says-nvidia-ceo-demonstrably-lied-congress-seeks-criminal-referral": "2026-12-04T05:38:06.807016+00:00"
  },
  "details_daily": {
   "date": "2026-12-04",
   "count": 1,
-  "takes": 8
+  "takes": 9
  },
  "triage": {
-  "f1c36cafce2f47c3": {
-   "imp": 2.05,
-   "ai": 0.94,
-   "ts": "2026-11-26T05:37:21.103906+00:00"
-  },
-  "f6fb6761521759d3": {
-   "imp": 2.28,
-   "ai": 0.83,
-   "ts": "2026-11-26T05:37:21.103906+00:00"
-  },
-  "13879f4b345e8b73": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-26T05:37:21.103906+00:00"
-  },
-  "7495007ac118b060": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-11-26T05:37:21.103906+00:00"
-  },
-  "1f546d7dca315fab": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-26T05:37:21.103906+00:00"
-  },
-  "d61940e5eff6e1c9": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-11-26T05:37:21.103906+00:00"
-  },
-  "17ca8f4c72fa534e": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-11-26T05:37:21.103906+00:00"
-  },
-  "c0e963ef0a305025": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-26T05:37:21.103906+00:00"
-  },
-  "4a007c76a0ec802e": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-26T05:37:21.103906+00:00"
-  },
-  "0cfc33d04c2b2503": {
-   "imp": 0.4,
-   "ai": 0.08,
-   "ts": "2026-11-26T05:37:21.103906+00:00"
-  },
-  "098f0c9b4ed5d5e8": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-11-26T05:37:21.103906+00:00"
-  },
-  "c401156373567fdc": {
-   "imp": 1.1,
-   "ai": 0.09,
-   "ts": "2026-11-26T05:37:21.103906+00:00"
-  },
   "0769f64cce62a11f": {
    "imp": 1.07,
    "ai": 0.67,
@@ -26090,6 +25986,81 @@
    "imp": 1.45,
    "ai": 0.69,
    "ts": "2026-12-04T05:07:21.646755+00:00"
+  },
+  "015f7e01742be934": {
+   "imp": 1.49,
+   "ai": 0.9,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "30ac29b6a58dbbca": {
+   "imp": 0.51,
+   "ai": 0.79,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "eaf04edd2fd8d22d": {
+   "imp": 1.24,
+   "ai": 0.8,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "3b67e614b4d27ddc": {
+   "imp": 0.56,
+   "ai": 0.77,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "42c000bba2dc49c7": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "65a952eb8183e202": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "5640caef4a4b5759": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "c1540faa8bcf79d9": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "15d7be592f4cadfd": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "e61befc818285dc7": {
+   "imp": 0.09,
+   "ai": 0.04,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "ec79c2d1acfd6e60": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "a96136eaa2decee8": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "ae1ff88bee26d2cf": {
+   "imp": 0.14,
+   "ai": 0.05,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "2a966b7b45ec85b1": {
+   "imp": 0.11,
+   "ai": 0.04,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
+  },
+  "0271ddaa1d2c3632": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-04T05:37:37.634401+00:00"
   }
  }
 }
