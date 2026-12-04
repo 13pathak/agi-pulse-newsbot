@@ -1,11 +1,5 @@
 {
  "seen": {
-  "f5d26055137351c2": "2026-11-27T02:37:20.843733+00:00",
-  "e0217fc1c1e81e15": "2026-11-27T02:37:20.843733+00:00",
-  "c61ef3fe27f468c8": "2026-11-27T02:37:20.843733+00:00",
-  "808b899acf63ada7": "2026-11-27T02:37:20.843733+00:00",
-  "7a7b00f86f3dc83f": "2026-11-27T02:37:20.843733+00:00",
-  "242edb948acd8745": "2026-11-27T02:37:20.843733+00:00",
   "b9ca1cb8816a5465": "2026-11-27T03:07:21.295891+00:00",
   "8251248b39cf3846": "2026-11-27T03:07:21.295891+00:00",
   "aa2130fdced2f383": "2026-11-27T03:07:21.295891+00:00",
@@ -1657,13 +1651,22 @@
   "bb7e9286e02df226": "2026-12-04T02:07:24.905960+00:00",
   "2833071dcbe62fd5": "2026-12-04T02:07:24.905960+00:00",
   "20e06bbc9ff73c86": "2026-12-04T02:07:24.905960+00:00",
-  "dcc6b0f89b289416": "2026-12-04T02:07:24.905960+00:00"
+  "dcc6b0f89b289416": "2026-12-04T02:07:24.905960+00:00",
+  "ec369d05fcb5b35d": "2026-12-04T02:37:23.861020+00:00",
+  "0cb5df212f61aa16": "2026-12-04T02:37:23.861020+00:00",
+  "806805b829adc2c8": "2026-12-04T02:37:23.861020+00:00",
+  "1df54bc682f269a4": "2026-12-04T02:37:23.861020+00:00",
+  "b43f3f9587056a39": "2026-12-04T02:37:23.861020+00:00",
+  "2462808300bdc5fc": "2026-12-04T02:37:23.861020+00:00",
+  "aba984733988ad7c": "2026-12-04T02:37:23.861020+00:00",
+  "e19b5bfe30e07388": "2026-12-04T02:37:23.861020+00:00",
+  "f1e1f54f28ec9ac8": "2026-12-04T02:37:23.861020+00:00",
+  "4a6cbfe237d5f95a": "2026-12-04T02:37:23.861020+00:00",
+  "6f2b748fa5d5c0f9": "2026-12-04T02:37:23.861020+00:00",
+  "dbb2285f26a4166a": "2026-12-04T02:37:23.861020+00:00",
+  "f194be7a7197eb68": "2026-12-04T02:37:23.861020+00:00"
  },
  "covered": [
-  {
-   "headline": "Amazon releases Ergo open-weight reasoning model",
-   "ts": "2026-12-02T02:37:22.996053+00:00"
-  },
   {
    "headline": "US Justice Department subpoenas Nvidia regarding chip smuggling",
    "ts": "2026-12-02T03:07:22.520570+00:00"
@@ -1936,19 +1939,24 @@
    "source": "The Verge",
    "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
    "category": "news"
+  },
+  {
+   "headline": "Qwen releases Qwen4-35B-A3B open multimodal model",
+   "ts": "2026-12-04T02:37:23.861020+00:00",
+   "importance": 9,
+   "decision": 2.71,
+   "support": 0.96,
+   "post": "The Qwen team released Qwen4-35B-A3B, an Apache-2.0 licensed multimodal Mixture-of-Experts model with ~35B main parameters, 3.8B active parameters per token, and a 1M token context window supporting text, image, and video inputs.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 3
+  "count": 4
  },
  "pages": {
-  "https://www.anthropic.com/news/public-benefit-fund": {
-   "title": "Investing in the public benefit",
-   "desc": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
-   "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/85648c93880ac27347f8e6a4008650a65c12ede8-1200x630.jpg",
-   "published": "2026-10-18T00:00:00.000Z"
-  },
   "https://www.anthropic.com/news/s1-sec": {
    "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
    "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
@@ -4933,6 +4941,13 @@
   },
   "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
    "card": "Qwen4-35B-A3B [!Note] This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. [!Tip] For users seeking managed, scalable inference without infrastructure maintenance, the official Qwen API service is provided by Qwen Cloud. In particular, Qwen4-35B-A3B is served under the model name qwen4-35b-a3b , with more production features, e.g., official built-in tools. The APIs will be avaible at Qwen Cloud soon. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment. Meanwhile, we've been pushing hard to unlock the full potential of this next-generation architecture, culminating in Qwen4-Max, the flagship of the Qwen4 series: an ultra-sparse model designed for long-horizon agentic applications, with cost-effectiveness optimized across the board. Building on the same architect…"
+  },
+  "https://huggingface.co/blog/qwen4": {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+   "published": "2026-12-04T00:00:00.782000+00:00",
+   "excerpt": "Following the architectural preview in Qwen3.8-Flash-Next, Qwen4-35B-A3B brings Qwen's full next-generation hybrid design into production. It is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main parameters and ~3.8B active parameters per token and ~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total). It supports native text, image, and video inputs, a 1M token context window, and is licensed under Apache-2.0. We collaborated with the Qwen Team to ship day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints. This post walks through the salient features of the architecture, how to run it, and how to fine-tune it for your own tasks. Qwen4-35B-A3B is a multimodal mixture-of-experts model with 1M-token…"
   }
  },
  "pending": [
@@ -4975,8 +4990,8 @@
    "first_seen_at": "2026-12-04T01:07:33.441422+00:00",
    "expires_at": "2026-12-05T13:02:39+00:00",
    "decision": 2.07,
-   "priority": 8.722368,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 8.739719,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "b8e7109c391ec953",
@@ -5003,7 +5018,7 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T13:58:00+00:00",
    "decision": 2.02,
-   "priority": 8.668974,
+   "priority": 8.686326,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -5044,8 +5059,61 @@
    "first_seen_at": "2026-12-03T14:07:31.908427+00:00",
    "expires_at": "2026-12-05T12:00:09+00:00",
    "decision": 2.04,
-   "priority": 8.635689,
-   "selection_reason": "Editorial importance; waiting 12.0h"
+   "priority": 8.6254,
+   "selection_reason": "Editorial importance; waiting 12.5h"
+  },
+  {
+   "id": "b2546c2e8f39a62a",
+   "item": {
+    "id": "b2546c2e8f39a62a",
+    "title": "Sen. Warren Says Nvidia CEO ‘Demonstrably Lied’ to Congress, Seeks Criminal Referral",
+    "url": "https://www.theinformation.com/briefings/sen-warren-says-nvidia-ceo-demonstrably-lied-congress-seeks-criminal-referral",
+    "source": "The Information",
+    "image": "",
+    "snippet": "Senator Elizabeth Warren on Thursday told MSNOW that she would start the process of referring Nvidia CEO Jensen Huang’s testimony before the Senate Banking Committee to the Department of Justice for a perjury investigation. She said Huang “demonstrably lied to Congress,” without saying what the ...",
+    "published": "2026-12-04T02:09:49+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [
+    {
+     "id": "a0db19ea9685b824",
+     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+     "source": "CNBC",
+     "image": "",
+     "snippet": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+     "published": "2026-12-04T01:57:58+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    },
+    {
+     "id": "43083295acbff8d4",
+     "title": "Nvidia’s Jensen Huang Faces Congress as Chip Stocks Rally",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-close-12-3-2026-video",
+     "source": "Bloomberg",
+     "image": "",
+     "snippet": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are US Trade Representative Jamieson Greer, CSIS Senior Fellow Henrietta Levin, CredtSights Global Head of Strategy Winnie Cisar, Duke University Professor of Finance Cam Harvey, SoFi Chief Market Strategist Liz Thomas, Gabelli Funds Growth …",
+     "published": "2026-12-03T22:50:48+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "US Senator seeks perjury investigation for Nvidia CEO testimony",
+   "post": "Senator Elizabeth Warren stated she will initiate a Department of Justice perjury referral regarding Nvidia CEO Jensen Huang's testimony before the Senate Banking Committee.",
+   "editor_note": "Confirm the formal status and specifics of the DOJ referral process mentioned by the senator.",
+   "support": 0.93,
+   "published_at": "2026-12-03T22:50:48+00:00",
+   "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
+   "expires_at": "2026-12-05T10:50:48+00:00",
+   "decision": 2.03,
+   "priority": 8.57176,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "4640e982cd95e8d4",
@@ -5072,8 +5140,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T18:18:08+00:00",
    "decision": 2.41,
-   "priority": 8.50274,
-   "selection_reason": "Editorial importance; waiting 19.0h"
+   "priority": 8.488859,
+   "selection_reason": "Editorial importance; waiting 19.5h"
   },
   {
    "id": "53e14ea9303a4223",
@@ -5100,7 +5168,7 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T12:17:55+00:00",
    "decision": 1.52,
-   "priority": 8.455973,
+   "priority": 8.473324,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -5128,37 +5196,8 @@
    "first_seen_at": "2026-12-03T12:07:30.921775+00:00",
    "expires_at": "2026-12-05T00:00:03+00:00",
    "decision": 1.75,
-   "priority": 8.441035,
-   "selection_reason": "Editorial importance; waiting 14.0h"
-  },
-  {
-   "id": "0d78936dcda000b3",
-   "item": {
-    "id": "0d78936dcda000b3",
-    "title": "奥数双金牌级推理落地，端侧AI成本曲线再下探",
-    "url": "https://36kr.com/newsflashes/4096311269278215?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "面壁智能MiniCPM5-15B-A2.5B在2026年全国中学生数学奥林匹克竞赛（CMO）决赛AI测试中取得123分（满分126分），获官方金牌认定。叠加此前IMO测试达到金牌线，这是首个拿下双奥数金牌的端侧模型。据悉，该模型为首个原生端侧智能体基座，仅15B总参数、单次激活2.5B，可在手机、PC本地运行，推理成本不随调用量线性上涨。业内认为，这再次验证“密度定律”，AI推理加速向终端迁移，端侧芯片、终端厂商有望受益。",
-    "published": "2026-12-03T09:43:18+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "ModelMiniCPM5-15B-A2.5B wins math olympiad",
-   "post": "MiniCPM5-15B-A2.5B achieved 123 out of 126 points in the Chinese Mathematical Olympiad final AI test, receiving official gold medal recognition. The 15B total parameter model activates 2.5B parameters per run for local execution.",
-   "editor_note": "Confirm that the math competition test conditions align with standard independent evaluations for edge models.",
-   "support": 0.96,
-   "published_at": "2026-12-03T09:43:18+00:00",
-   "first_seen_at": "2026-12-03T10:07:29.868875+00:00",
-   "expires_at": "2026-12-04T21:43:18+00:00",
-   "decision": 1.86,
-   "priority": 8.414391,
-   "selection_reason": "Editorial importance; waiting 16.0h"
+   "priority": 8.427154,
+   "selection_reason": "Editorial importance; waiting 14.5h"
   },
   {
    "id": "77ae26fbcf8e8614",
@@ -5198,8 +5237,37 @@
    "first_seen_at": "2026-12-03T16:07:29.395099+00:00",
    "expires_at": "2026-12-05T08:00:00+00:00",
    "decision": 1.91,
-   "priority": 8.384014,
-   "selection_reason": "Editorial importance; waiting 10.0h"
+   "priority": 8.404835,
+   "selection_reason": "Editorial importance; waiting 10.5h"
+  },
+  {
+   "id": "0d78936dcda000b3",
+   "item": {
+    "id": "0d78936dcda000b3",
+    "title": "奥数双金牌级推理落地，端侧AI成本曲线再下探",
+    "url": "https://36kr.com/newsflashes/4096311269278215?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "面壁智能MiniCPM5-15B-A2.5B在2026年全国中学生数学奥林匹克竞赛（CMO）决赛AI测试中取得123分（满分126分），获官方金牌认定。叠加此前IMO测试达到金牌线，这是首个拿下双奥数金牌的端侧模型。据悉，该模型为首个原生端侧智能体基座，仅15B总参数、单次激活2.5B，可在手机、PC本地运行，推理成本不随调用量线性上涨。业内认为，这再次验证“密度定律”，AI推理加速向终端迁移，端侧芯片、终端厂商有望受益。",
+    "published": "2026-12-03T09:43:18+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "ModelMiniCPM5-15B-A2.5B wins math olympiad",
+   "post": "MiniCPM5-15B-A2.5B achieved 123 out of 126 points in the Chinese Mathematical Olympiad final AI test, receiving official gold medal recognition. The 15B total parameter model activates 2.5B parameters per run for local execution.",
+   "editor_note": "Confirm that the math competition test conditions align with standard independent evaluations for edge models.",
+   "support": 0.96,
+   "published_at": "2026-12-03T09:43:18+00:00",
+   "first_seen_at": "2026-12-03T10:07:29.868875+00:00",
+   "expires_at": "2026-12-04T21:43:18+00:00",
+   "decision": 1.86,
+   "priority": 8.40051,
+   "selection_reason": "Editorial importance; waiting 16.5h"
   },
   {
    "id": "a9f6a7afde30601e",
@@ -5226,8 +5294,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T17:00:14+00:00",
    "decision": 1.5,
-   "priority": 8.163342,
-   "selection_reason": "Editorial importance; waiting 19.0h"
+   "priority": 8.149461,
+   "selection_reason": "Editorial importance; waiting 19.5h"
   },
   {
    "id": "3833997be95fe08b",
@@ -5267,49 +5335,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 7.962425,
-   "selection_reason": "Editorial importance; waiting 34.0h"
-  },
-  {
-   "id": "ec369d05fcb5b35d",
-   "item": {
-    "id": "ec369d05fcb5b35d",
-    "title": "Axis Bank targets 200 deeptech startups as it expands lending portfolio",
-    "url": "https://yourstory.com/2026/12/axis-bank-targets-200-deeptech-startups-expands-lending-portfolio",
-    "source": "YourStory",
-    "image": "",
-    "snippet": "With a Rs 3,000 crore startup credit book, the bank plans to increase its deeptech exposure, focusing on AI, space-tech, defence-tech and semiconductors over the next two to three years.",
-    "published": "2026-12-02T14:36:24+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [
-    {
-     "id": "0cb5df212f61aa16",
-     "title": "Axis Bank To Target Deeptech Startups To Fuel Its Next Growth Chapter",
-     "url": "https://inc42.com/buzz/axis-bank-to-target-deeptech-startups-to-fuel-its-next-growth-chapter/",
-     "source": "Inc42",
-     "image": "",
-     "snippet": "Axis Bank sees new-age tech ventures as its next frontier of growth. The bank has set its sights on onboarding 1,200 Series A and above funded startups over the next two to three years as it deepens its focus on India’s deeptech ecosystem. In a statement, the private sector lender said that it is sharpening its focus on startups across AI, spacetech, defence tech, semiconductors, climate tech and …",
-     "published": "2026-12-03T03:03:48+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Axis Bank expands lending portfolio for deeptech startups",
-   "post": "Axis Bank plans to increase its deeptech exposure over the next two to three years, targeting 200 startups across AI, semiconductor, space-tech, and defence-tech sectors from a 3,000 crore rupee credit book.",
-   "editor_note": "Check the exact timeline and portfolio details reported by YourStory.",
-   "support": 0.92,
-   "published_at": "2026-12-02T14:36:24+00:00",
-   "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
-   "expires_at": "2026-12-04T02:36:24+00:00",
-   "decision": 1.66,
-   "priority": 7.816752,
-   "selection_reason": "Editorial importance; waiting 35.0h"
+   "priority": 7.952015,
+   "selection_reason": "Editorial importance; waiting 34.5h"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5336,8 +5363,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.438643,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 7.424762,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "be42788c461336d2",
@@ -5365,8 +5392,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.392825,
-   "selection_reason": "Editorial importance; waiting 17.5h"
+   "priority": 7.378944,
+   "selection_reason": "Editorial importance; waiting 18.0h"
   },
   {
    "id": "b59737991e800a81",
@@ -5394,8 +5421,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 7.275032,
-   "selection_reason": "Editorial importance; waiting 15.0h"
+   "priority": 7.261151,
+   "selection_reason": "Editorial importance; waiting 15.5h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5423,8 +5450,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 7.267478,
-   "selection_reason": "Editorial importance; waiting 19.5h"
+   "priority": 7.253597,
+   "selection_reason": "Editorial importance; waiting 20.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5453,8 +5480,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.171213,
-   "selection_reason": "Editorial importance; waiting 41.0h"
+   "priority": 7.166007,
+   "selection_reason": "Editorial importance; waiting 41.5h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -5482,8 +5509,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 7.066775,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 7.052895,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
    "id": "6f2d070ccc93398c",
@@ -5510,8 +5537,8 @@
    "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
    "expires_at": "2026-12-04T08:15:37+00:00",
    "decision": 1.74,
-   "priority": 7.000464,
-   "selection_reason": "Editorial importance; waiting 24.0h"
+   "priority": 6.986583,
+   "selection_reason": "Editorial importance; waiting 24.5h"
   },
   {
    "id": "6e50bde3818874d4",
@@ -5538,8 +5565,8 @@
    "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
    "expires_at": "2026-12-04T15:00:38+00:00",
    "decision": 1.11,
-   "priority": 6.977971,
-   "selection_reason": "Editorial importance; waiting 23.0h"
+   "priority": 6.964091,
+   "selection_reason": "Editorial importance; waiting 23.5h"
   },
   {
    "id": "1892b127ca8ef8d1",
@@ -5566,8 +5593,8 @@
    "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
    "expires_at": "2026-12-04T15:06:47+00:00",
    "decision": 1.22,
-   "priority": 6.927281,
-   "selection_reason": "Editorial importance; waiting 35.0h"
+   "priority": 6.91687,
+   "selection_reason": "Editorial importance; waiting 35.5h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5596,8 +5623,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.921213,
-   "selection_reason": "Editorial importance; waiting 45.0h"
+   "priority": 6.916007,
+   "selection_reason": "Editorial importance; waiting 45.5h"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5624,7 +5651,7 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 6.89676,
+   "priority": 6.914111,
    "selection_reason": "Editorial importance"
   },
   {
@@ -5652,8 +5679,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T04:00:00+00:00",
    "decision": 1.56,
-   "priority": 6.822123,
-   "selection_reason": "Editorial importance; waiting 34.0h"
+   "priority": 6.808242,
+   "selection_reason": "Editorial importance; waiting 34.5h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5680,13 +5707,40 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 6.785759,
-   "selection_reason": "Editorial importance; waiting 37.0h"
+   "priority": 6.775348,
+   "selection_reason": "Editorial importance; waiting 37.5h"
+  },
+  {
+   "id": "bd7d884a1fc45be7",
+   "item": {
+    "id": "bd7d884a1fc45be7",
+    "title": "AI literacy emerges as top workplace skill, 82% of employers expect demand to rise by 2032: WEF",
+    "url": "https://www.livemint.com/technology/ai-literacy-emerges-as-top-workplace-skill-82-of-employers-expect-demand-to-rise-by-2032-wef-11796350795717.html",
+    "source": "Mint",
+    "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
+    "snippet": "AI literacy has emerged as the most widely recognised core skill among employers, with 82 per cent expecting demand for it to increase by 2032, as businesses place greater emphasis on technology knowledge alongside creative thinking, resilience and analytical abilities, according to the World Economic Forum's Future of Jobs Report 2027.",
+    "published": "2026-12-04T02:19:55+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "WEF report projects rising employer demand for AI literacy",
+   "post": "According to the World Economic Forum's Future of Jobs Report 2027, 82 percent of employers expect demand for AI literacy to increase by 2032.",
+   "editor_note": "Check the exact methodology and sample size used in the WEF Future of Jobs Report 2027.",
+   "support": 0.97,
+   "published_at": "2026-12-04T02:19:55+00:00",
+   "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
+   "expires_at": "2026-12-05T14:19:55+00:00",
+   "decision": 0.74,
+   "priority": 6.738574,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.theinformation.com/articles/nvidia-nears-acquisition-diffusion-ai-developer-500-million": "2026-11-20T02:08:53.528961+00:00",
   "https://economictimes.indiatimes.com/tech/technology/tsmc-tightens-china-ai-chip-curbs-as-new-us-rules-close-manufacturing-loophole-sources-say/articleshow/136009973.cms": "2026-11-20T02:38:28.056741+00:00",
   "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin": "2026-11-20T03:08:03.620519+00:00",
   "https://www.bloomberg.com/news/articles/2026-11-19/mas-warns-ai-agents-could-move-money-faster-raise-finance-risks": "2026-11-20T03:38:19.470672+00:00",
@@ -6030,79 +6084,15 @@
   "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1": "2026-12-03T16:37:57.495636+00:00",
   "https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation": "2026-12-04T01:10:23.054273+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues": "2026-12-04T01:38:07.191721+00:00",
-  "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": "2026-12-04T02:07:55.592008+00:00"
+  "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": "2026-12-04T02:07:55.592008+00:00",
+  "https://huggingface.co/blog/qwen4": "2026-12-04T02:37:52.771181+00:00"
  },
  "details_daily": {
   "date": "2026-12-04",
-  "count": 0,
+  "count": 1,
   "takes": 3
  },
  "triage": {
-  "29a4517b0de17efc": {
-   "imp": 0.82,
-   "ai": 0.37,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
-  "fe4abc560f0a68d4": {
-   "imp": 1.34,
-   "ai": 0.87,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
-  "9dae65f29927adc3": {
-   "imp": 1.48,
-   "ai": 0.84,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
-  "fccf28166bb962a7": {
-   "imp": 1.0,
-   "ai": 0.19,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
-  "f25c474d1110490a": {
-   "imp": 0.3,
-   "ai": 0.12,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
-  "6948be7e2f4ad936": {
-   "imp": 0.14,
-   "ai": 0.08,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
-  "30babf200e12ba0d": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
-  "a7f242f6c05f0871": {
-   "imp": 0.61,
-   "ai": 0.12,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
-  "5c48404b9afca37b": {
-   "imp": 0.84,
-   "ai": 0.16,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
-  "5b18ba49e760385f": {
-   "imp": 0.25,
-   "ai": 0.1,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
-  "182a71e6964470fc": {
-   "imp": 0.77,
-   "ai": 0.11,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
-  "beff4078d5ffd3f9": {
-   "imp": 0.92,
-   "ai": 0.54,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
-  "168a46c4c11ae559": {
-   "imp": 0.16,
-   "ai": 0.04,
-   "ts": "2026-11-26T02:37:22.945067+00:00"
-  },
   "c569bc411236abfe": {
    "imp": 1.72,
    "ai": 0.92,
@@ -25992,6 +25982,111 @@
    "imp": 0.13,
    "ai": 0.03,
    "ts": "2026-12-04T02:07:24.905960+00:00"
+  },
+  "a0db19ea9685b824": {
+   "imp": 1.48,
+   "ai": 0.93,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "b2546c2e8f39a62a": {
+   "imp": 2.03,
+   "ai": 0.83,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "5328e85937e36964": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "f194be7a7197eb68": {
+   "imp": 2.71,
+   "ai": 0.98,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "e19b5bfe30e07388": {
+   "imp": 2.38,
+   "ai": 0.98,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "bd7d884a1fc45be7": {
+   "imp": 0.74,
+   "ai": 0.71,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "6f2b748fa5d5c0f9": {
+   "imp": 1.48,
+   "ai": 0.8,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "f1e1f54f28ec9ac8": {
+   "imp": 1.67,
+   "ai": 0.71,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "2462808300bdc5fc": {
+   "imp": 2.01,
+   "ai": 0.97,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "dbb2285f26a4166a": {
+   "imp": 2.15,
+   "ai": null,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "806805b829adc2c8": {
+   "imp": 1.61,
+   "ai": null,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "b43f3f9587056a39": {
+   "imp": 1.32,
+   "ai": null,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "1df54bc682f269a4": {
+   "imp": 1.37,
+   "ai": null,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "80fa88875e147ca1": {
+   "imp": 1.71,
+   "ai": 0.67,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "2f4f2a4396f7f080": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "fc3603857c116778": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "aa92ed7b85145cb7": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "5082169d486e23a4": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "ffca898b1adb024f": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "8b0d7935f3fc0a42": {
+   "imp": 1.59,
+   "ai": 0.56,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "4f8bc7226d30b90d": {
+   "imp": 0.17,
+   "ai": 0.04,
+   "ts": "2026-12-04T02:37:23.861020+00:00"
   }
  }
 }
