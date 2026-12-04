@@ -1,17 +1,5 @@
 {
  "seen": {
-  "b9ca1cb8816a5465": "2026-11-27T03:07:21.295891+00:00",
-  "8251248b39cf3846": "2026-11-27T03:07:21.295891+00:00",
-  "aa2130fdced2f383": "2026-11-27T03:07:21.295891+00:00",
-  "93e45d54ad57f623": "2026-11-27T03:07:21.295891+00:00",
-  "28bd863eb73841b9": "2026-11-27T03:07:21.295891+00:00",
-  "4e441f702fe8cb81": "2026-11-27T03:07:21.295891+00:00",
-  "21a2fab8efa83368": "2026-11-27T03:07:21.295891+00:00",
-  "d7c47f2c419d7ddd": "2026-11-27T03:07:21.295891+00:00",
-  "f9aeceb71a6ce6e4": "2026-11-27T03:07:21.295891+00:00",
-  "81e160bef9cef1fe": "2026-11-27T03:07:21.295891+00:00",
-  "4a772f7cdce961ae": "2026-11-27T03:07:21.295891+00:00",
-  "31156cbb2f5e8b4a": "2026-11-27T03:07:21.295891+00:00",
   "203556b122598783": "2026-11-27T03:37:30.698446+00:00",
   "ff3a298875f81830": "2026-11-27T03:37:30.698446+00:00",
   "e6cce6cb6175e450": "2026-11-27T04:07:21.527796+00:00",
@@ -1664,13 +1652,15 @@
   "4a6cbfe237d5f95a": "2026-12-04T02:37:23.861020+00:00",
   "6f2b748fa5d5c0f9": "2026-12-04T02:37:23.861020+00:00",
   "dbb2285f26a4166a": "2026-12-04T02:37:23.861020+00:00",
-  "f194be7a7197eb68": "2026-12-04T02:37:23.861020+00:00"
+  "f194be7a7197eb68": "2026-12-04T02:37:23.861020+00:00",
+  "6dd0d1a669457545": "2026-12-04T03:07:23.563362+00:00",
+  "eed67cc479415a69": "2026-12-04T03:07:23.563362+00:00",
+  "10b489abd431656a": "2026-12-04T03:07:23.563362+00:00",
+  "83b2162f33825598": "2026-12-04T03:07:23.563362+00:00",
+  "229d116f467eecb3": "2026-12-04T03:07:23.563362+00:00",
+  "eb0d828e49cf2232": "2026-12-04T03:07:23.563362+00:00"
  },
  "covered": [
-  {
-   "headline": "US Justice Department subpoenas Nvidia regarding chip smuggling",
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
   {
    "headline": "MossCode raises hundreds of millions of yuan",
    "ts": "2026-12-02T03:37:22.412982+00:00"
@@ -1950,19 +1940,24 @@
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/qwen4",
    "category": "primary"
+  },
+  {
+   "headline": "Anthropic to be added to Nasdaq 100 index",
+   "ts": "2026-12-04T03:07:23.563362+00:00",
+   "importance": 8,
+   "decision": 2.07,
+   "support": 0.94,
+   "post": "Nasdaq announced that Anthropic will join the Nasdaq 100 index through its rapid inclusion mechanism for new publicly traded companies, with the change taking effect before market open on December 21.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4097215036212224?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 4
+  "count": 5
  },
  "pages": {
-  "https://www.anthropic.com/news/s1-sec": {
-   "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-   "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-   "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-   "published": "2026-10-26T00:00:00.000Z"
-  },
   "https://www.anthropic.com/news/features": {
    "title": "Features",
    "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
@@ -4948,51 +4943,15 @@
    "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
    "published": "2026-12-04T00:00:00.782000+00:00",
    "excerpt": "Following the architectural preview in Qwen3.8-Flash-Next, Qwen4-35B-A3B brings Qwen's full next-generation hybrid design into production. It is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main parameters and ~3.8B active parameters per token and ~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total). It supports native text, image, and video inputs, a 1M token context window, and is licensed under Apache-2.0. We collaborated with the Qwen Team to ship day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints. This post walks through the salient features of the architecture, how to run it, and how to fine-tune it for your own tasks. Qwen4-35B-A3B is a multimodal mixture-of-experts model with 1M-token…"
+  },
+  "https://www.anthropic.com/news/public-benefit-fund": {
+   "title": "Investing in the public benefit",
+   "desc": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
+   "image": "https://assets.claude.com/f3afec5c5951eebed280125c907ef53524024eba.jpg",
+   "published": "2026-10-18T00:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "229d116f467eecb3",
-   "item": {
-    "id": "229d116f467eecb3",
-    "title": "Anthropic将于12月21日纳入纳斯达克100指数",
-    "url": "https://36kr.com/newsflashes/4097215036212224?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "当地时间12月3日，纳斯达克宣布，人工智能公司Anthropic将成为纳斯达克100指数成分股，纳入安排将与指数年度12月调整同步进行，并于12月21日开盘前生效。此次纳入依据纳斯达克100指数编制规则中的快速纳入机制，适用于符合相关资格要求的新上市公司。年度调整的完整结果，包括其他成分股的新增与剔除名单，将于12月11日收盘后公布。（界面）",
-    "published": "2026-12-04T01:02:39+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [
-    {
-     "id": "eb0d828e49cf2232",
-     "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-     "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-     "source": "CNBC",
-     "image": "",
-     "snippet": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
-     "published": "2026-12-04T01:49:17+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Anthropic to be added to Nasdaq 100 index",
-   "post": "Nasdaq announced that Anthropic will join the Nasdaq 100 index through its rapid inclusion mechanism for new publicly traded companies, with the change taking effect before market open on December 21.",
-   "editor_note": "Check that the effective date matches Nasdaq's formal rollout schedule.",
-   "support": 0.94,
-   "published_at": "2026-12-04T01:02:39+00:00",
-   "first_seen_at": "2026-12-04T01:07:33.441422+00:00",
-   "expires_at": "2026-12-05T13:02:39+00:00",
-   "decision": 2.07,
-   "priority": 8.739719,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
-  },
   {
    "id": "b8e7109c391ec953",
    "item": {
@@ -5018,8 +4977,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T13:58:00+00:00",
    "decision": 2.02,
-   "priority": 8.686326,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.703684,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "e6feb77fd1b322cc",
@@ -5059,8 +5018,8 @@
    "first_seen_at": "2026-12-03T14:07:31.908427+00:00",
    "expires_at": "2026-12-05T12:00:09+00:00",
    "decision": 2.04,
-   "priority": 8.6254,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "priority": 8.614985,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "b2546c2e8f39a62a",
@@ -5112,36 +5071,8 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T10:50:48+00:00",
    "decision": 2.03,
-   "priority": 8.57176,
+   "priority": 8.589119,
    "selection_reason": "Time-sensitive story"
-  },
-  {
-   "id": "4640e982cd95e8d4",
-   "item": {
-    "id": "4640e982cd95e8d4",
-    "title": "AI to impact up to 75% of Indian IT business by FY27-end, growth recovery likely from FY29: HSBC",
-    "url": "https://economictimes.indiatimes.com/tech/information-tech/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29-hsbc/articleshow/136404560.cms",
-    "source": "The Economic Times",
-    "image": "https://img.etimg.com/photo/msid-136404560,imgsize-254700.cms",
-    "snippet": "Artificial intelligence (AI) is expected to affect up to 75 per cent of the business of Indian IT services companies by the end of FY27, with sector growth likely to recover to mid-single digits from FY29 as the impact of AI-led deflation eases, according to a report by HSBC.",
-    "published": "2026-12-03T06:18:08+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "routine",
-   "headline": "HSBC report projects widespread IT sector impact",
-   "post": "Artificial intelligence is expected to affect up to 75 percent of Indian IT services business by the end of fiscal year 2027, according to an HSBC report projecting sector growth recovery from fiscal year 2029.",
-   "editor_note": "Check the HSBC report methodology for estimating AI-led deflation across Indian IT services.",
-   "support": 0.94,
-   "published_at": "2026-12-03T06:18:08+00:00",
-   "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
-   "expires_at": "2026-12-04T18:18:08+00:00",
-   "decision": 2.41,
-   "priority": 8.488859,
-   "selection_reason": "Editorial importance; waiting 19.5h"
   },
   {
    "id": "53e14ea9303a4223",
@@ -5168,36 +5099,36 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T12:17:55+00:00",
    "decision": 1.52,
-   "priority": 8.473324,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.490682,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
-   "id": "3c0dd7e7ede42906",
+   "id": "4640e982cd95e8d4",
    "item": {
-    "id": "3c0dd7e7ede42906",
-    "title": "Andreessen Horowitz Leads $50 Million Funding for AI Detection Startup Pangram",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "Pangram Labs Inc., a startup that develops artificial intelligence content detection technology, has raised $50 million in a Series A funding round led by Andreessen Horowitz.",
-    "published": "2026-12-03T12:00:03+00:00",
+    "id": "4640e982cd95e8d4",
+    "title": "AI to impact up to 75% of Indian IT business by FY27-end, growth recovery likely from FY29: HSBC",
+    "url": "https://economictimes.indiatimes.com/tech/information-tech/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29-hsbc/articleshow/136404560.cms",
+    "source": "The Economic Times",
+    "image": "https://img.etimg.com/photo/msid-136404560,imgsize-254700.cms",
+    "snippet": "Artificial intelligence (AI) is expected to affect up to 75 per cent of the business of Indian IT services companies by the end of FY27, with sector growth likely to recover to mid-single digits from FY29 as the impact of AI-led deflation eases, according to a report by HSBC.",
+    "published": "2026-12-03T06:18:08+00:00",
     "images": true,
     "category": "news",
     "source_cap": 3
    },
    "related": [],
    "importance": 8,
-   "urgency": "timely",
-   "headline": "Pangram Labs raises $50 million in Series A",
-   "post": "AI content detection startup Pangram Labs has secured $50 million in a Series A funding round led by Andreessen Horowitz.",
-   "editor_note": "Check funding round designation and lead investor.",
-   "support": 0.97,
-   "published_at": "2026-12-03T12:00:03+00:00",
-   "first_seen_at": "2026-12-03T12:07:30.921775+00:00",
-   "expires_at": "2026-12-05T00:00:03+00:00",
-   "decision": 1.75,
-   "priority": 8.427154,
-   "selection_reason": "Editorial importance; waiting 14.5h"
+   "urgency": "routine",
+   "headline": "HSBC report projects widespread IT sector impact",
+   "post": "Artificial intelligence is expected to affect up to 75 percent of Indian IT services business by the end of fiscal year 2027, according to an HSBC report projecting sector growth recovery from fiscal year 2029.",
+   "editor_note": "Check the HSBC report methodology for estimating AI-led deflation across Indian IT services.",
+   "support": 0.94,
+   "published_at": "2026-12-03T06:18:08+00:00",
+   "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
+   "expires_at": "2026-12-04T18:18:08+00:00",
+   "decision": 2.41,
+   "priority": 8.474973,
+   "selection_reason": "Editorial importance; waiting 20.0h"
   },
   {
    "id": "77ae26fbcf8e8614",
@@ -5237,8 +5168,36 @@
    "first_seen_at": "2026-12-03T16:07:29.395099+00:00",
    "expires_at": "2026-12-05T08:00:00+00:00",
    "decision": 1.91,
-   "priority": 8.404835,
-   "selection_reason": "Editorial importance; waiting 10.5h"
+   "priority": 8.425665,
+   "selection_reason": "Editorial importance; waiting 11.0h"
+  },
+  {
+   "id": "3c0dd7e7ede42906",
+   "item": {
+    "id": "3c0dd7e7ede42906",
+    "title": "Andreessen Horowitz Leads $50 Million Funding for AI Detection Startup Pangram",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "Pangram Labs Inc., a startup that develops artificial intelligence content detection technology, has raised $50 million in a Series A funding round led by Andreessen Horowitz.",
+    "published": "2026-12-03T12:00:03+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Pangram Labs raises $50 million in Series A",
+   "post": "AI content detection startup Pangram Labs has secured $50 million in a Series A funding round led by Andreessen Horowitz.",
+   "editor_note": "Check funding round designation and lead investor.",
+   "support": 0.97,
+   "published_at": "2026-12-03T12:00:03+00:00",
+   "first_seen_at": "2026-12-03T12:07:30.921775+00:00",
+   "expires_at": "2026-12-05T00:00:03+00:00",
+   "decision": 1.75,
+   "priority": 8.413267,
+   "selection_reason": "Editorial importance; waiting 15.0h"
   },
   {
    "id": "0d78936dcda000b3",
@@ -5266,8 +5225,8 @@
    "first_seen_at": "2026-12-03T10:07:29.868875+00:00",
    "expires_at": "2026-12-04T21:43:18+00:00",
    "decision": 1.86,
-   "priority": 8.40051,
-   "selection_reason": "Editorial importance; waiting 16.5h"
+   "priority": 8.386624,
+   "selection_reason": "Editorial importance; waiting 17.0h"
   },
   {
    "id": "a9f6a7afde30601e",
@@ -5294,8 +5253,8 @@
    "first_seen_at": "2026-12-03T07:07:23.135425+00:00",
    "expires_at": "2026-12-04T17:00:14+00:00",
    "decision": 1.5,
-   "priority": 8.149461,
-   "selection_reason": "Editorial importance; waiting 19.5h"
+   "priority": 8.135574,
+   "selection_reason": "Editorial importance; waiting 20.0h"
   },
   {
    "id": "3833997be95fe08b",
@@ -5335,8 +5294,66 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T08:00:00+00:00",
    "decision": 1.77,
-   "priority": 7.952015,
-   "selection_reason": "Editorial importance; waiting 34.5h"
+   "priority": 7.9416,
+   "selection_reason": "Editorial importance; waiting 35.0h"
+  },
+  {
+   "id": "36732b577b761e32",
+   "item": {
+    "id": "36732b577b761e32",
+    "title": "阿里巴巴向全球科学家开放科研大模型服务",
+    "url": "https://36kr.com/newsflashes/4097320081785857?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，阿里巴巴12月4日宣布，开放其研发的“百慕大”科研大模型系统，为全球科学家提供服务，推动跨学科知识融合，加速科学发现与创新进程。",
+    "published": "2026-12-04T02:49:31+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Alibaba opens Bermuda scientific AI model system globally",
+   "post": "Alibaba has opened its Bermuda scientific AI model system to researchers worldwide, aiming to support interdisciplinary research and accelerate scientific discovery.",
+   "editor_note": "Verify access requirements and specific model capabilities for Alibaba's Bermuda system.",
+   "support": 0.92,
+   "published_at": "2026-12-04T02:49:31+00:00",
+   "first_seen_at": "2026-12-04T03:07:23.563362+00:00",
+   "expires_at": "2026-12-05T14:49:31+00:00",
+   "decision": 1.76,
+   "priority": 7.578391,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "e3eb6b2fdd64de0b",
+   "item": {
+    "id": "e3eb6b2fdd64de0b",
+    "title": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
+    "url": "https://36kr.com/p/4097308810003457?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "作者 | 乔钰杰 编辑 | 袁斯来 本文约2900字，建议阅读7分钟 硬氪获悉，北京维泛智能科技有限公司（以下简称“维泛智能”）近日完成数亿元天使轮融资。本轮融资主要投资方包括老股东燕创集团（连续三轮投资）、乐聚系投资人，以及新股东同新汇金、中关村科学城、海棠基金、正轩资本、清流资本等。 维泛智能成立于2025年5月，孵化自北京大学类脑芯片实验室（PAICORE Lab），专注于具身智能“大小脑”融合芯片研发，致力于打造全国产化的机器人核心计算方案。 联合创始人殷积磊毕业于北京大学，拥有超过20年半导体行业经验，曾任知存科技COO兼研发副总裁，以及IBM、GlobalFoundries芯片研发总监，并曾在MTK、VIA等企业从事芯片研发工作。团队核心成员来自IBM、华为、腾讯等企业。 殷积磊向硬氪介绍，目前，机器人计算系统普遍采用“大脑+小脑”的分层架构。大脑主要负责环境感知、视觉理解和任务决策等AI计算，小脑则负责运动控制、关节控制和实时响应，两者承担不同类型的计算任务。硬件选型上，小脑通常采用国产运动控制芯片，大脑则更多依赖英伟达的计算平台。 这种分层架构意味着，两套系统分别部署在不同的计算板卡上，再通过接口进行连接，部分方案还需要额外配置算力背包或算力卡。“不仅增加了硬件成本，也会带来额外的功耗、系统延迟和软硬件适配复杂度。”殷积磊表示。 针对这一问题，维泛智能提出了“大小脑融合一体”的技术方案，希望将机器人的AI计算与运动控制整合到统一的硬件和软件架构中，减少不同计算系统之间的协同开销。 在底层硬件上，公司的核心产品是自研BiGPU芯片。该芯片基于RISC-V架构开发，…",
+    "published": "2026-12-04T02:39:13+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Weifan Intelligence raises angel funding for robotics AI chip",
+   "post": "Peking University spin-off Weifan Intelligence raised hundreds of millions of yuan in angel funding to develop RISC-V-based chips combining AI decision-making and motion control for embodied robots.",
+   "editor_note": "Verify lead investors and specific launch timeline for the BiGPU chip architecture.",
+   "support": 0.93,
+   "published_at": "2026-12-04T02:39:13+00:00",
+   "first_seen_at": "2026-12-04T03:07:23.563362+00:00",
+   "expires_at": "2026-12-05T14:39:13+00:00",
+   "decision": 1.76,
+   "priority": 7.573622,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5363,8 +5380,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.424762,
-   "selection_reason": "Editorial importance; waiting 14.0h"
+   "priority": 7.410875,
+   "selection_reason": "Editorial importance; waiting 14.5h"
   },
   {
    "id": "be42788c461336d2",
@@ -5392,8 +5409,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.378944,
-   "selection_reason": "Editorial importance; waiting 18.0h"
+   "priority": 7.365057,
+   "selection_reason": "Editorial importance; waiting 18.5h"
   },
   {
    "id": "b59737991e800a81",
@@ -5421,8 +5438,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 7.261151,
-   "selection_reason": "Editorial importance; waiting 15.5h"
+   "priority": 7.247264,
+   "selection_reason": "Editorial importance; waiting 16.0h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5450,8 +5467,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 7.253597,
-   "selection_reason": "Editorial importance; waiting 20.0h"
+   "priority": 7.23971,
+   "selection_reason": "Editorial importance; waiting 20.5h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5480,8 +5497,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.166007,
-   "selection_reason": "Editorial importance; waiting 41.5h"
+   "priority": 7.1608,
+   "selection_reason": "Editorial importance; waiting 42.0h"
   },
   {
    "id": "205bccb8d37a0339",
@@ -5509,8 +5526,8 @@
    "first_seen_at": "2026-12-03T02:37:26.297866+00:00",
    "expires_at": "2026-12-04T14:07:39+00:00",
    "decision": 1.45,
-   "priority": 7.052895,
-   "selection_reason": "Editorial importance; waiting 24.0h"
+   "priority": 7.039008,
+   "selection_reason": "Editorial importance; waiting 24.5h"
   },
   {
    "id": "6f2d070ccc93398c",
@@ -5537,8 +5554,8 @@
    "first_seen_at": "2026-12-03T02:07:23.071983+00:00",
    "expires_at": "2026-12-04T08:15:37+00:00",
    "decision": 1.74,
-   "priority": 6.986583,
-   "selection_reason": "Editorial importance; waiting 24.5h"
+   "priority": 6.972696,
+   "selection_reason": "Editorial importance; waiting 25.0h"
   },
   {
    "id": "6e50bde3818874d4",
@@ -5565,36 +5582,36 @@
    "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
    "expires_at": "2026-12-04T15:00:38+00:00",
    "decision": 1.11,
-   "priority": 6.964091,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 6.950204,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
-   "id": "1892b127ca8ef8d1",
+   "id": "3d01fdb19e4f84d2",
    "item": {
-    "id": "1892b127ca8ef8d1",
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "source": "Hugging Face",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
-    "snippet": "Most existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]. Enterprise voice agents, however, frequently serve callers in many languages, where they face challenges that never arise in English. An agent may confuse a letter with a digit that shares its pronunciation, use a verb form that does not match its configured gender, or alter an English product name that a caller spells out in Hindi. An English-only evaluation never presents an agent with these situations, so it cannot measure how well the voice agent handles them. Today we are releasing a multilingual extension of EVA-Bench, EVA-Multilingual, that covers all 213 enterprise scenarios in 9 languages, English and 8 others. This article describes language-specific challenge…",
-    "published": "2026-12-02T15:06:47+00:00",
+    "id": "3d01fdb19e4f84d2",
+    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
+    "source": "South China Morning Post",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
+    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
+    "published": "2026-12-04T02:00:25+00:00",
     "images": true,
-    "category": "primary",
-    "source_cap": 4
+    "category": "news",
+    "source_cap": 3
    },
    "related": [],
    "importance": 7,
-   "urgency": "timely",
-   "headline": "Hugging Face releases multilingual extension for EVA-Bench",
-   "post": "Hugging Face released EVA-Multilingual, expanding its enterprise voice agent benchmark to 213 scenarios across nine languages, including English and eight others.",
-   "editor_note": "Confirm the exact language count and benchmark parameters in the Hugging Face release.",
-   "support": 0.95,
-   "published_at": "2026-12-02T15:06:47+00:00",
-   "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
-   "expires_at": "2026-12-04T15:06:47+00:00",
-   "decision": 1.22,
-   "priority": 6.91687,
-   "selection_reason": "Editorial importance; waiting 35.5h"
+   "urgency": "routine",
+   "headline": "Macau hosts global tech and AI robotics exhibition",
+   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
+   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
+   "support": 0.84,
+   "published_at": "2026-12-04T02:00:25+00:00",
+   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
+   "expires_at": "2026-12-05T14:00:25+00:00",
+   "decision": 1.2,
+   "priority": 6.931469,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5623,36 +5640,36 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.916007,
-   "selection_reason": "Editorial importance; waiting 45.5h"
+   "priority": 6.9108,
+   "selection_reason": "Editorial importance; waiting 46.0h"
   },
   {
-   "id": "3d01fdb19e4f84d2",
+   "id": "1892b127ca8ef8d1",
    "item": {
-    "id": "3d01fdb19e4f84d2",
-    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
-    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
-    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
-    "published": "2026-12-04T02:00:25+00:00",
+    "id": "1892b127ca8ef8d1",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "source": "Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+    "snippet": "Most existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]. Enterprise voice agents, however, frequently serve callers in many languages, where they face challenges that never arise in English. An agent may confuse a letter with a digit that shares its pronunciation, use a verb form that does not match its configured gender, or alter an English product name that a caller spells out in Hindi. An English-only evaluation never presents an agent with these situations, so it cannot measure how well the voice agent handles them. Today we are releasing a multilingual extension of EVA-Bench, EVA-Multilingual, that covers all 213 enterprise scenarios in 9 languages, English and 8 others. This article describes language-specific challenge…",
+    "published": "2026-12-02T15:06:47+00:00",
     "images": true,
-    "category": "news",
-    "source_cap": 3
+    "category": "primary",
+    "source_cap": 4
    },
    "related": [],
    "importance": 7,
-   "urgency": "routine",
-   "headline": "Macau hosts global tech and AI robotics exhibition",
-   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
-   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
-   "support": 0.84,
-   "published_at": "2026-12-04T02:00:25+00:00",
-   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
-   "expires_at": "2026-12-05T14:00:25+00:00",
-   "decision": 1.2,
-   "priority": 6.914111,
-   "selection_reason": "Editorial importance"
+   "urgency": "timely",
+   "headline": "Hugging Face releases multilingual extension for EVA-Bench",
+   "post": "Hugging Face released EVA-Multilingual, expanding its enterprise voice agent benchmark to 213 scenarios across nine languages, including English and eight others.",
+   "editor_note": "Confirm the exact language count and benchmark parameters in the Hugging Face release.",
+   "support": 0.95,
+   "published_at": "2026-12-02T15:06:47+00:00",
+   "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
+   "expires_at": "2026-12-04T15:06:47+00:00",
+   "decision": 1.22,
+   "priority": 6.906455,
+   "selection_reason": "Editorial importance; waiting 36.0h"
   },
   {
    "id": "d34106b09ab5a0bd",
@@ -5679,8 +5696,8 @@
    "first_seen_at": "2026-12-02T16:07:39.770515+00:00",
    "expires_at": "2026-12-04T04:00:00+00:00",
    "decision": 1.56,
-   "priority": 6.808242,
-   "selection_reason": "Editorial importance; waiting 34.5h"
+   "priority": 6.794355,
+   "selection_reason": "Editorial importance; waiting 35.0h"
   },
   {
    "id": "9ad1938fb76a7da4",
@@ -5707,8 +5724,8 @@
    "first_seen_at": "2026-12-02T13:07:28.836232+00:00",
    "expires_at": "2026-12-04T12:00:00+00:00",
    "decision": 0.99,
-   "priority": 6.775348,
-   "selection_reason": "Editorial importance; waiting 37.5h"
+   "priority": 6.764933,
+   "selection_reason": "Editorial importance; waiting 38.0h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5735,14 +5752,12 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.738574,
+   "priority": 6.755932,
    "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://economictimes.indiatimes.com/tech/technology/tsmc-tightens-china-ai-chip-curbs-as-new-us-rules-close-manufacturing-loophole-sources-say/articleshow/136009973.cms": "2026-11-20T02:38:28.056741+00:00",
-  "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin": "2026-11-20T03:08:03.620519+00:00",
   "https://www.bloomberg.com/news/articles/2026-11-19/mas-warns-ai-agents-could-move-money-faster-raise-finance-risks": "2026-11-20T03:38:19.470672+00:00",
   "https://huggingface.co/tencent/Hy4-flash": "2026-11-20T04:09:40.664011+00:00",
   "https://www.theinformation.com/briefings/apple-developing-ai-agent-rival-meta-openai": "2026-11-20T04:39:29.759597+00:00",
@@ -6085,99 +6100,15 @@
   "https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation": "2026-12-04T01:10:23.054273+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues": "2026-12-04T01:38:07.191721+00:00",
   "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": "2026-12-04T02:07:55.592008+00:00",
-  "https://huggingface.co/blog/qwen4": "2026-12-04T02:37:52.771181+00:00"
+  "https://huggingface.co/blog/qwen4": "2026-12-04T02:37:52.771181+00:00",
+  "https://36kr.com/newsflashes/4097215036212224?f=rss": "2026-12-04T03:10:26.936395+00:00"
  },
  "details_daily": {
   "date": "2026-12-04",
   "count": 1,
-  "takes": 3
+  "takes": 4
  },
  "triage": {
-  "c569bc411236abfe": {
-   "imp": 1.72,
-   "ai": 0.92,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "1f465765c1e89ed4": {
-   "imp": 0.94,
-   "ai": 0.65,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "29c0e18e1a1ed635": {
-   "imp": 1.42,
-   "ai": 0.92,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "71f328a8b5d816fa": {
-   "imp": 0.26,
-   "ai": 0.11,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "9256bb2cdaa4472c": {
-   "imp": 0.82,
-   "ai": 0.24,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "4820802c6f890da0": {
-   "imp": 1.59,
-   "ai": 0.9,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "c79000149a2e6b41": {
-   "imp": 1.81,
-   "ai": 0.87,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "5725805983580780": {
-   "imp": 1.8,
-   "ai": 0.96,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "cee332037157bbe1": {
-   "imp": 1.31,
-   "ai": 0.86,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "9ea8e2ce7fe8c176": {
-   "imp": 0.44,
-   "ai": 0.14,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "539421e05867a65d": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "dfe690d32ee9064d": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "27b5ac7c3a486173": {
-   "imp": 0.64,
-   "ai": 0.16,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "251f1f91d86547ec": {
-   "imp": 0.89,
-   "ai": 0.2,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "287e73caa2e48c1d": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "b0581b44e46590d5": {
-   "imp": 0.17,
-   "ai": 0.04,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
-  "cfb5f281ab2cf114": {
-   "imp": 1.37,
-   "ai": 0.57,
-   "ts": "2026-11-26T03:07:21.485326+00:00"
-  },
   "9a8ea3491fbdcd6d": {
    "imp": 1.73,
    "ai": 0.87,
@@ -26087,6 +26018,61 @@
    "imp": 0.17,
    "ai": 0.04,
    "ts": "2026-12-04T02:37:23.861020+00:00"
+  },
+  "6dd0d1a669457545": {
+   "imp": 1.91,
+   "ai": 0.84,
+   "ts": "2026-12-04T03:07:23.563362+00:00"
+  },
+  "e3eb6b2fdd64de0b": {
+   "imp": 1.76,
+   "ai": 0.97,
+   "ts": "2026-12-04T03:07:23.563362+00:00"
+  },
+  "36732b577b761e32": {
+   "imp": 1.76,
+   "ai": 0.96,
+   "ts": "2026-12-04T03:07:23.563362+00:00"
+  },
+  "83b2162f33825598": {
+   "imp": 0.74,
+   "ai": 0.28,
+   "ts": "2026-12-04T03:07:23.563362+00:00"
+  },
+  "10b489abd431656a": {
+   "imp": 1.54,
+   "ai": 0.7,
+   "ts": "2026-12-04T03:07:23.563362+00:00"
+  },
+  "eed67cc479415a69": {
+   "imp": 1.91,
+   "ai": 0.88,
+   "ts": "2026-12-04T03:07:23.563362+00:00"
+  },
+  "5e18deb13561cd69": {
+   "imp": 0.16,
+   "ai": 0.04,
+   "ts": "2026-12-04T03:07:23.563362+00:00"
+  },
+  "0599e750a46a86c8": {
+   "imp": 1.08,
+   "ai": 0.39,
+   "ts": "2026-12-04T03:07:23.563362+00:00"
+  },
+  "87a03b4aec0a5793": {
+   "imp": 0.59,
+   "ai": 0.15,
+   "ts": "2026-12-04T03:07:23.563362+00:00"
+  },
+  "a2705528522aa846": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-04T03:07:23.563362+00:00"
+  },
+  "893477a542ec7396": {
+   "imp": 0.03,
+   "ai": 0.03,
+   "ts": "2026-12-04T03:07:23.563362+00:00"
   }
  }
 }
