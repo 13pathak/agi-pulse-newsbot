@@ -1,9 +1,5 @@
 {
  "seen": {
-  "bad7b4e320a32d28": "2026-11-27T15:07:23.594927+00:00",
-  "742a4dc85d150158": "2026-11-27T15:07:23.594927+00:00",
-  "420300a57caf7831": "2026-11-27T15:07:23.594927+00:00",
-  "0f316b663c9a5e45": "2026-11-27T15:07:23.594927+00:00",
   "ce17b50be0053c86": "2026-11-27T15:37:22.541851+00:00",
   "1cbafb2225ea483d": "2026-11-27T16:07:24.910320+00:00",
   "e7792bf08cf97349": "2026-11-27T16:07:24.910320+00:00",
@@ -1702,13 +1698,19 @@
   "c769947509e92efe": "2026-12-04T14:37:27.144646+00:00",
   "b0e6af31d40c7630": "2026-12-04T14:37:27.144646+00:00",
   "d3e93ae8c6dd8fe8": "2026-12-04T14:37:27.144646+00:00",
-  "f9a7bea7fab85b7a": "2026-12-04T14:37:27.144646+00:00"
+  "f9a7bea7fab85b7a": "2026-12-04T14:37:27.144646+00:00",
+  "1892b127ca8ef8d1": "2026-12-04T15:07:23.268296+00:00",
+  "6e50bde3818874d4": "2026-12-04T15:07:23.268296+00:00",
+  "cff372674c424ed8": "2026-12-04T15:07:23.268296+00:00",
+  "b1ae5b194c0de337": "2026-12-04T15:07:23.268296+00:00",
+  "a601abfe164591b5": "2026-12-04T15:07:23.268296+00:00",
+  "f6f71d1a89245cdf": "2026-12-04T15:07:23.268296+00:00",
+  "f5f5abbf11ed1074": "2026-12-04T15:07:23.268296+00:00",
+  "a9466afaccfac863": "2026-12-04T15:07:23.268296+00:00",
+  "8cf5b5a2e6812351": "2026-12-04T15:07:23.268296+00:00",
+  "6deaa9f7c9187beb": "2026-12-04T15:07:23.268296+00:00"
  },
  "covered": [
-  {
-   "headline": "Azim Premji commits 1.5 billion dollars",
-   "ts": "2026-12-02T15:07:24.604390+00:00"
-  },
   {
    "headline": "Former Google AI scientist Jeff Dean raises $1.2 billion",
    "ts": "2026-12-02T15:37:28.329753+00:00"
@@ -2134,11 +2136,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru",
    "category": "news"
+  },
+  {
+   "headline": "Intel qualifies three HBM suppliers and starts AI packaging production",
+   "ts": "2026-12-04T15:07:23.268296+00:00",
+   "importance": 7,
+   "decision": 1.76,
+   "support": 0.96,
+   "post": "Intel Foundry qualified High Bandwidth Memory from Samsung Electronics, SK Hynix, and Micron. The company also started mass production of a 9-reticle-size AI chip package using its EMIB technology.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4097692415706371?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 26
+  "count": 27
  },
  "pages": {
   "https://www.anthropic.com/news/life-sciences-verification-program": {
@@ -5136,35 +5149,6 @@
  },
  "pending": [
   {
-   "id": "6deaa9f7c9187beb",
-   "item": {
-    "id": "6deaa9f7c9187beb",
-    "title": "英特尔认证三家HBM供应商，启动先进封装生产",
-    "url": "https://36kr.com/newsflashes/4097692415706371?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "英特尔晶圆代工业务已完成三星电子、SK海力士和美光三家厂商高带宽内存（HBM）的认证，并开始量产一款9倍掩模版尺寸的AI芯片封装，规模约为行业常规标准的两倍。在台积电先进封装产能难以满足需求的背景下，英特尔计划依托嵌入式多芯片互连桥接（EMIB）技术，进一步发力AI基础设施市场。英特尔晶圆代工高级副总裁李锡熙在线上说明会上表示：“我们已经完成全部三家内存厂商HBM的认证，用来打造这款9倍掩模版尺寸的产品。”掩模版指单次光刻曝光所能覆盖的最大面积。“相关测试已经完成，三款厂商的产品我们都会采用。”英特尔同时披露了这款9倍掩模版封装的投产进度、基板良率以及马来西亚槟城的投资规划。（新浪财经）",
-    "published": "2026-12-04T09:08:16+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Intel qualifies three HBM suppliers and starts AI packaging production",
-   "post": "Intel Foundry qualified High Bandwidth Memory from Samsung Electronics, SK Hynix, and Micron. The company also started mass production of a 9-reticle-size AI chip package using its EMIB technology.",
-   "editor_note": "Verify specific AI chip models utilizing Intel's 9-reticle EMIB packaging and memory delivery timelines.",
-   "support": 0.96,
-   "published_at": "2026-12-04T09:08:16+00:00",
-   "first_seen_at": "2026-12-04T09:37:21.543575+00:00",
-   "expires_at": "2026-12-05T21:08:16+00:00",
-   "decision": 1.76,
-   "priority": 7.746863,
-   "selection_reason": "Time-sensitive story; waiting 5.0h"
-  },
-  {
    "id": "263dbc33cde716ec",
    "item": {
     "id": "263dbc33cde716ec",
@@ -5190,8 +5174,8 @@
    "first_seen_at": "2026-12-04T09:07:31.793321+00:00",
    "expires_at": "2026-12-05T20:55:34+00:00",
    "decision": 1.59,
-   "priority": 7.715389,
-   "selection_reason": "Time-sensitive story; waiting 5.5h"
+   "priority": 7.732713,
+   "selection_reason": "Time-sensitive story; waiting 6.0h"
   },
   {
    "id": "edb6bb6acd572ad4",
@@ -5219,8 +5203,8 @@
    "first_seen_at": "2026-12-04T08:07:23.209564+00:00",
    "expires_at": "2026-12-05T19:09:24+00:00",
    "decision": 1.54,
-   "priority": 7.71222,
-   "selection_reason": "Time-sensitive story; waiting 6.5h"
+   "priority": 7.729544,
+   "selection_reason": "Time-sensitive story; waiting 7.0h"
   },
   {
    "id": "76da8c42fae6f0c9",
@@ -5248,8 +5232,8 @@
    "first_seen_at": "2026-12-04T05:07:21.646755+00:00",
    "expires_at": "2026-12-05T16:54:59+00:00",
    "decision": 1.11,
-   "priority": 7.694184,
-   "selection_reason": "Time-sensitive story; waiting 9.5h"
+   "priority": 7.711508,
+   "selection_reason": "Time-sensitive story; waiting 10.0h"
   },
   {
    "id": "0b2713b1e3f47bdf",
@@ -5276,8 +5260,8 @@
    "first_seen_at": "2026-12-04T12:07:24.710241+00:00",
    "expires_at": "2026-12-05T23:38:39+00:00",
    "decision": 1.7,
-   "priority": 7.64018,
-   "selection_reason": "Time-sensitive story; waiting 2.5h"
+   "priority": 7.657504,
+   "selection_reason": "Time-sensitive story; waiting 3.0h"
   },
   {
    "id": "ff0aca37c29f922e",
@@ -5305,8 +5289,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T20:35:11+00:00",
    "decision": 1.07,
-   "priority": 7.563906,
-   "selection_reason": "Time-sensitive story; waiting 6.0h"
+   "priority": 7.581229,
+   "selection_reason": "Time-sensitive story; waiting 6.5h"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5333,8 +5317,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 7.29952,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "priority": 7.285662,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5361,8 +5345,8 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 7.155215,
-   "selection_reason": "Editorial importance; waiting 12.0h"
+   "priority": 7.141356,
+   "selection_reason": "Editorial importance; waiting 12.5h"
   },
   {
    "id": "490cd42427d15d20",
@@ -5390,8 +5374,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T13:39:44+00:00",
    "decision": 1.76,
-   "priority": 7.101568,
-   "selection_reason": "Editorial importance; waiting 6.0h"
+   "priority": 7.118891,
+   "selection_reason": "Editorial importance; waiting 6.5h"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5418,37 +5402,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.091403,
-   "selection_reason": "Editorial importance; waiting 26.0h"
-  },
-  {
-   "id": "be42788c461336d2",
-   "item": {
-    "id": "be42788c461336d2",
-    "title": "由英伟达提供支持的31亿美元AI芯片贷款陷入停滞",
-    "url": "https://36kr.com/newsflashes/4096237163528967?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "一笔由英伟达支持的31亿美元芯片贷款在向贷款机构推介时遇阻，导致此前被视为相对安全的贷款分销活动延迟。据知情人士透露，这笔贷款原计划在10月底前完成向其他承销商和簿记行的银团分销，但迄今尚未完成。贷款资金将用于印尼人工智能基础设施公司Zankore购买英伟达图形处理器（GPU），其算力将供美国金融科技公司使用。知情人士此前表示，英伟达此前同意通过一项为期六年的合同为这笔交易提供支持，购买最多100兆瓦未售出的算力。不过，参与当前谈判的知情人士透露，该协议的具体条款尚未最终敲定。知情人士并称，Zankore尚未批准贷款机构获得信贷审批所需的最终财务模型。Zankore和英伟达均未回应置评请求。（新浪财经）",
-    "published": "2026-12-03T08:27:55+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Nvidia-backed 3.1 billion dollar AI chip loan stalls",
-   "post": "A $3.1 billion loan backed by Nvidia to help Indonesian firm Zankore purchase GPUs has stalled during bank syndication, 36Kr reported. Nvidia agreed to buy up to 100 megawatts of unsold capacity, though final terms are incomplete.",
-   "editor_note": "Confirm Zankore's financial model approval status and Nvidia's off-take agreement details.",
-   "support": 0.94,
-   "published_at": "2026-12-03T08:27:55+00:00",
-   "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
-   "expires_at": "2026-12-04T20:27:55+00:00",
-   "decision": 1.9,
-   "priority": 7.045585,
-   "selection_reason": "Editorial importance; waiting 30.0h"
+   "priority": 7.077544,
+   "selection_reason": "Editorial importance; waiting 26.5h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5477,8 +5432,37 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.040998,
-   "selection_reason": "Editorial importance; waiting 53.5h"
+   "priority": 7.035801,
+   "selection_reason": "Editorial importance; waiting 54.0h"
+  },
+  {
+   "id": "be42788c461336d2",
+   "item": {
+    "id": "be42788c461336d2",
+    "title": "由英伟达提供支持的31亿美元AI芯片贷款陷入停滞",
+    "url": "https://36kr.com/newsflashes/4096237163528967?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "一笔由英伟达支持的31亿美元芯片贷款在向贷款机构推介时遇阻，导致此前被视为相对安全的贷款分销活动延迟。据知情人士透露，这笔贷款原计划在10月底前完成向其他承销商和簿记行的银团分销，但迄今尚未完成。贷款资金将用于印尼人工智能基础设施公司Zankore购买英伟达图形处理器（GPU），其算力将供美国金融科技公司使用。知情人士此前表示，英伟达此前同意通过一项为期六年的合同为这笔交易提供支持，购买最多100兆瓦未售出的算力。不过，参与当前谈判的知情人士透露，该协议的具体条款尚未最终敲定。知情人士并称，Zankore尚未批准贷款机构获得信贷审批所需的最终财务模型。Zankore和英伟达均未回应置评请求。（新浪财经）",
+    "published": "2026-12-03T08:27:55+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Nvidia-backed 3.1 billion dollar AI chip loan stalls",
+   "post": "A $3.1 billion loan backed by Nvidia to help Indonesian firm Zankore purchase GPUs has stalled during bank syndication, 36Kr reported. Nvidia agreed to buy up to 100 megawatts of unsold capacity, though final terms are incomplete.",
+   "editor_note": "Confirm Zankore's financial model approval status and Nvidia's off-take agreement details.",
+   "support": 0.94,
+   "published_at": "2026-12-03T08:27:55+00:00",
+   "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
+   "expires_at": "2026-12-04T20:27:55+00:00",
+   "decision": 1.9,
+   "priority": 7.031726,
+   "selection_reason": "Editorial importance; waiting 30.5h"
   },
   {
    "id": "b59737991e800a81",
@@ -5506,8 +5490,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 6.927792,
-   "selection_reason": "Editorial importance; waiting 27.5h"
+   "priority": 6.913933,
+   "selection_reason": "Editorial importance; waiting 28.0h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5535,8 +5519,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 6.920238,
-   "selection_reason": "Editorial importance; waiting 32.0h"
+   "priority": 6.906379,
+   "selection_reason": "Editorial importance; waiting 32.5h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5565,69 +5549,12 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.790998,
-   "selection_reason": "Editorial importance; waiting 57.5h"
-  },
-  {
-   "id": "1892b127ca8ef8d1",
-   "item": {
-    "id": "1892b127ca8ef8d1",
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "source": "Hugging Face",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
-    "snippet": "Most existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]. Enterprise voice agents, however, frequently serve callers in many languages, where they face challenges that never arise in English. An agent may confuse a letter with a digit that shares its pronunciation, use a verb form that does not match its configured gender, or alter an English product name that a caller spells out in Hindi. An English-only evaluation never presents an agent with these situations, so it cannot measure how well the voice agent handles them. Today we are releasing a multilingual extension of EVA-Bench, EVA-Multilingual, that covers all 213 enterprise scenarios in 9 languages, English and 8 others. This article describes language-specific challenge…",
-    "published": "2026-12-02T15:06:47+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Hugging Face releases multilingual extension for EVA-Bench",
-   "post": "Hugging Face released EVA-Multilingual, expanding its enterprise voice agent benchmark to 213 scenarios across nine languages, including English and eight others.",
-   "editor_note": "Confirm the exact language count and benchmark parameters in the Hugging Face release.",
-   "support": 0.95,
-   "published_at": "2026-12-02T15:06:47+00:00",
-   "first_seen_at": "2026-12-02T15:07:24.604390+00:00",
-   "expires_at": "2026-12-04T15:06:47+00:00",
-   "decision": 1.22,
-   "priority": 6.666851,
-   "selection_reason": "Editorial importance; waiting 47.5h"
-  },
-  {
-   "id": "6e50bde3818874d4",
-   "item": {
-    "id": "6e50bde3818874d4",
-    "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-    "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-    "source": "The Guardian",
-    "image": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=71edfc34b5309cd8ed4f61c6b42843d1",
-    "snippet": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. M…",
-    "published": "2026-12-03T03:00:38+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "China regulator introduces measures against vulgar AI microdramas",
-   "post": "China's broadcasting regulator has introduced new measures to curb vulgar and homogeneous AI-generated microdramas following a rapid surge in releases.",
-   "editor_note": "Verify the name of the specific regulator issuing the microdrama measures if available.",
-   "support": 0.94,
-   "published_at": "2026-12-03T03:00:38+00:00",
-   "first_seen_at": "2026-12-03T03:07:23.221267+00:00",
-   "expires_at": "2026-12-04T15:00:38+00:00",
-   "decision": 1.11,
-   "priority": 6.630732,
-   "selection_reason": "Editorial importance; waiting 35.5h"
+   "priority": 6.785801,
+   "selection_reason": "Editorial importance; waiting 58.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://inc42.com/buzz/anthropics-nasdaq-debut-sparks-buying-rush-among-indian-retail-investors": "2026-11-20T14:38:40.381436+00:00",
   "https://www.cnbc.com/2026/11/20/cursor-chinese-ai-models-geopolitical-risk.html": "2026-11-20T15:10:27.040417+00:00",
   "https://www.theinformation.com/briefings/google-selects-bezos-blue-origin-data-center-satellite-test": "2026-11-20T16:37:48.750287+00:00",
   "https://the-decoder.com/bloomberg-analysis-of-10-million-job-postings-shows-ai-exposed-roles-in-china-fell-10-percentage-points-faster-than-others": "2026-11-20T17:08:08.909883+00:00",
@@ -5969,54 +5896,15 @@
   "https://36kr.com/p/4097308810003457?f=rss": "2026-12-04T13:08:46.875838+00:00",
   "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption": "2026-12-04T13:40:06.943643+00:00",
   "https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1": "2026-12-04T14:09:34.500225+00:00",
-  "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru": "2026-12-04T14:38:23.404554+00:00"
+  "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru": "2026-12-04T14:38:23.404554+00:00",
+  "https://36kr.com/newsflashes/4097692415706371?f=rss": "2026-12-04T15:07:51.518112+00:00"
  },
  "details_daily": {
   "date": "2026-12-04",
   "count": 3,
-  "takes": 22
+  "takes": 23
  },
  "triage": {
-  "158dc1e62be2210a": {
-   "imp": 1.87,
-   "ai": 0.98,
-   "ts": "2026-11-26T15:07:22.700193+00:00"
-  },
-  "51665dc4dd626ab8": {
-   "imp": 1.83,
-   "ai": 0.94,
-   "ts": "2026-11-26T15:07:22.700193+00:00"
-  },
-  "f94e6a84e113c85a": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-11-26T15:07:22.700193+00:00"
-  },
-  "026ec6ce6078b521": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-26T15:07:22.700193+00:00"
-  },
-  "6868855355c7cde2": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-26T15:07:22.700193+00:00"
-  },
-  "693c36168dd6a62a": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-11-26T15:07:22.700193+00:00"
-  },
-  "eef7cbfa54709b0d": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-26T15:07:22.700193+00:00"
-  },
-  "6b3cfd8dc1de0066": {
-   "imp": 0.42,
-   "ai": 0.08,
-   "ts": "2026-11-26T15:07:22.700193+00:00"
-  },
   "069f94445fa0f593": {
    "imp": 0.37,
    "ai": 0.89,
@@ -25986,6 +25874,61 @@
    "imp": 1.75,
    "ai": 0.91,
    "ts": "2026-12-04T14:37:27.144646+00:00"
+  },
+  "b1ae5b194c0de337": {
+   "imp": 2.46,
+   "ai": 0.98,
+   "ts": "2026-12-04T15:07:23.268296+00:00"
+  },
+  "a9466afaccfac863": {
+   "imp": 2.0,
+   "ai": 0.96,
+   "ts": "2026-12-04T15:07:23.268296+00:00"
+  },
+  "f6f71d1a89245cdf": {
+   "imp": 1.51,
+   "ai": null,
+   "ts": "2026-12-04T15:07:23.268296+00:00"
+  },
+  "8cf5b5a2e6812351": {
+   "imp": 1.53,
+   "ai": null,
+   "ts": "2026-12-04T15:07:23.268296+00:00"
+  },
+  "f5f5abbf11ed1074": {
+   "imp": 1.36,
+   "ai": 0.92,
+   "ts": "2026-12-04T15:07:23.268296+00:00"
+  },
+  "a601abfe164591b5": {
+   "imp": 1.5,
+   "ai": 0.95,
+   "ts": "2026-12-04T15:07:23.268296+00:00"
+  },
+  "cff372674c424ed8": {
+   "imp": 1.15,
+   "ai": null,
+   "ts": "2026-12-04T15:07:23.268296+00:00"
+  },
+  "0c9a08aa4e15b0e6": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-04T15:07:23.268296+00:00"
+  },
+  "0733d2e2a4071673": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-04T15:07:23.268296+00:00"
+  },
+  "c7e1380b71bd92c4": {
+   "imp": 0.29,
+   "ai": 0.05,
+   "ts": "2026-12-04T15:07:23.268296+00:00"
+  },
+  "36fd20141333d32c": {
+   "imp": 0.15,
+   "ai": 0.03,
+   "ts": "2026-12-04T15:07:23.268296+00:00"
   }
  }
 }
