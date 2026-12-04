@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ce17b50be0053c86": "2026-11-27T15:37:22.541851+00:00",
   "1cbafb2225ea483d": "2026-11-27T16:07:24.910320+00:00",
   "e7792bf08cf97349": "2026-11-27T16:07:24.910320+00:00",
   "d2aa545b6c5c7a6c": "2026-11-27T16:07:24.910320+00:00",
@@ -1708,13 +1707,15 @@
   "f5f5abbf11ed1074": "2026-12-04T15:07:23.268296+00:00",
   "a9466afaccfac863": "2026-12-04T15:07:23.268296+00:00",
   "8cf5b5a2e6812351": "2026-12-04T15:07:23.268296+00:00",
-  "6deaa9f7c9187beb": "2026-12-04T15:07:23.268296+00:00"
+  "6deaa9f7c9187beb": "2026-12-04T15:07:23.268296+00:00",
+  "dcee3352f1db797c": "2026-12-04T15:37:23.477659+00:00",
+  "71cb74184da90c01": "2026-12-04T15:37:23.477659+00:00",
+  "4dea2566f7709578": "2026-12-04T15:37:23.477659+00:00",
+  "06e59bac2b226d56": "2026-12-04T15:37:23.477659+00:00",
+  "d5cb5070fac90e65": "2026-12-04T15:37:23.477659+00:00",
+  "263dbc33cde716ec": "2026-12-04T15:37:23.477659+00:00"
  },
  "covered": [
-  {
-   "headline": "Former Google AI scientist Jeff Dean raises $1.2 billion",
-   "ts": "2026-12-02T15:37:28.329753+00:00"
-  },
   {
    "headline": "OpenAI argues Indian copyright law does not apply overseas",
    "ts": "2026-12-02T16:07:39.770515+00:00"
@@ -2147,19 +2148,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4097692415706371?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Amazon in talks with Samsung and SK Hynix for Trainium4 memory",
+   "ts": "2026-12-04T15:37:23.477659+00:00",
+   "importance": 7,
+   "decision": 1.59,
+   "support": 0.18,
+   "post": "Amazon is in talks with Samsung Electronics and SK Hynix to procure HBM4 and HBM4E memory for its custom Trainium4 AI chip, Annapurna Labs announced. Amazon plans to release the Trainium4 series in the second half of next year.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4097649637098756?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 27
+  "count": 28
  },
  "pages": {
-  "https://www.anthropic.com/news/life-sciences-verification-program": {
-   "title": "Introducing the Life Sciences Verification Program",
-   "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-   "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-   "published": "2026-09-17T00:00:00.000Z"
-  },
   "https://huggingface.co/moonshotai/Kimi-K3.1-Pro": {
    "card": "📰 Tech Blog | 🚀 API Quickstart 1. Model Introduction Kimi K3.1 Pro is an open-weight, natively multimodal agentic model, and our most capable 3T-class model to date. Post-trained from Kimi K3 with large-scale joint reinforcement learning across hundreds of downstream domains, it is the first model in the K3.1 series. With a 1-million-token context window, Kimi K3.1 Pro delivers substantial improvements in coding, 3D creation, financial research, factual accuracy, and other agentic capabilities. 2. Model Summary Architecture Mixture-of-Experts (MoE) Total Parameters 2.8T Activated Parameters 104B Number of Layers 93 Number of Dense Layers 1 Attention-Layer Composition 69 KDA + 24 Gated DSA Attention Hidden Dimension 7168 Number of Attention Heads 96 DSA Index Head Dimension 128 DSA Index Number of Heads 32 DSA Index Top-K 2048 Latent MoE Dimension 3584 MoE Hidden Dimension (per Expert) 3072 Number of Experts 896 Selected Experts per Token 16 Number of Shared Experts 2 Vocabulary Size 160K Context Length 1048576 Attention Mechanism KDA & Gated DSA Activation Function SiTU-GLU Vision Encoder MoonViT-V2 Parameters of Vision Encoder 401M Quantization MXFP4 weights / MXFP8 activations (q…"
   },
@@ -5145,38 +5151,16 @@
    "desc": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.",
    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "published": "2026-10-01T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "desc": "A Blog post by Multiverse Computing on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+   "published": "2026-12-04T15:30:06.171000+00:00",
+   "excerpt": "While a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot. All of these compete for computing and memory on a board already busy enough running the controller's stack (movement, perception, energy management etc.). The cloud is the usual workaround, but it ties every decision to a network link that adds delay and can drop out. Our solution? Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original. Each scores higher on public benchmarks and run…"
   }
  },
  "pending": [
-  {
-   "id": "263dbc33cde716ec",
-   "item": {
-    "id": "263dbc33cde716ec",
-    "title": "亚马逊正与三星电子、SK海力士洽谈采购先进存储组件",
-    "url": "https://36kr.com/newsflashes/4097649637098756?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "据报道，亚马逊正与韩国存储大厂三星电子、SK海力士洽谈，为自研AI芯片采购先进存储组件。亚马逊Annapurna Labs芯片部门联合创始人纳菲亚・布沙拉在re：Invent大会间隙接受采访时表示，亚马逊下一代AI芯片Trainium4将采用HBM4、HBM4E两代最新高带宽内存。报道称双方谈判仍在推进，尚未签署供货协议。Trainium4系列计划于明年下半年推出。（新浪财经）",
-    "published": "2026-12-04T08:55:34+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Amazon in talks with Samsung and SK Hynix for Trainium4 memory",
-   "post": "Amazon is in talks with Samsung Electronics and SK Hynix to procure HBM4 and HBM4E memory for its custom Trainium4 AI chip, Annapurna Labs announced. Amazon plans to release the Trainium4 series in the second half of next year.",
-   "editor_note": "Confirm whether supply contracts with Samsung Electronics and SK Hynix are signed or still under negotiation.",
-   "support": 0.18,
-   "published_at": "2026-12-04T08:55:34+00:00",
-   "first_seen_at": "2026-12-04T09:07:31.793321+00:00",
-   "expires_at": "2026-12-05T20:55:34+00:00",
-   "decision": 1.59,
-   "priority": 7.732713,
-   "selection_reason": "Time-sensitive story; waiting 6.0h"
-  },
   {
    "id": "edb6bb6acd572ad4",
    "item": {
@@ -5203,8 +5187,8 @@
    "first_seen_at": "2026-12-04T08:07:23.209564+00:00",
    "expires_at": "2026-12-05T19:09:24+00:00",
    "decision": 1.54,
-   "priority": 7.729544,
-   "selection_reason": "Time-sensitive story; waiting 7.0h"
+   "priority": 7.746907,
+   "selection_reason": "Time-sensitive story; waiting 7.5h"
   },
   {
    "id": "76da8c42fae6f0c9",
@@ -5232,8 +5216,8 @@
    "first_seen_at": "2026-12-04T05:07:21.646755+00:00",
    "expires_at": "2026-12-05T16:54:59+00:00",
    "decision": 1.11,
-   "priority": 7.711508,
-   "selection_reason": "Time-sensitive story; waiting 10.0h"
+   "priority": 7.728871,
+   "selection_reason": "Time-sensitive story; waiting 10.5h"
   },
   {
    "id": "0b2713b1e3f47bdf",
@@ -5260,8 +5244,8 @@
    "first_seen_at": "2026-12-04T12:07:24.710241+00:00",
    "expires_at": "2026-12-05T23:38:39+00:00",
    "decision": 1.7,
-   "priority": 7.657504,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.674867,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "ff0aca37c29f922e",
@@ -5289,8 +5273,36 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T20:35:11+00:00",
    "decision": 1.07,
-   "priority": 7.581229,
-   "selection_reason": "Time-sensitive story; waiting 6.5h"
+   "priority": 7.598592,
+   "selection_reason": "Time-sensitive story; waiting 7.0h"
+  },
+  {
+   "id": "294380d1fa5d8b93",
+   "item": {
+    "id": "294380d1fa5d8b93",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source": "Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+    "snippet": "While a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot. All of these compete for computing and memory on a board already busy enough running the controller's stack (movement, perception, energy management etc.). The cloud is the usual workaround, but it ties every decision to a network link that adds delay and can drop out. Our solution? Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original. Each scores higher on public benchmarks and run…",
+    "published": "2026-12-04T15:30:06+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Hugging Face releases Ash compact vision-language-action robotics models",
+   "post": "Hugging Face introduced Ash, a vision-language-action robotics model built by applying CompactifAI technology to Physical Intelligence's pi0.5. Its Ash-Droid and Ash-Libero variants are 60% smaller than the original model.",
+   "editor_note": "Verify specific benchmark claims and edge hardware latency metrics for Ash-Droid and Ash-Libero.",
+   "support": 0.92,
+   "published_at": "2026-12-04T15:30:06+00:00",
+   "first_seen_at": "2026-12-04T15:37:23.477659+00:00",
+   "expires_at": "2026-12-06T15:30:06+00:00",
+   "decision": 1.35,
+   "priority": 7.447468,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5317,36 +5329,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 7.285662,
-   "selection_reason": "Editorial importance; waiting 13.0h"
-  },
-  {
-   "id": "bd7d884a1fc45be7",
-   "item": {
-    "id": "bd7d884a1fc45be7",
-    "title": "AI literacy emerges as top workplace skill, 82% of employers expect demand to rise by 2032: WEF",
-    "url": "https://www.livemint.com/technology/ai-literacy-emerges-as-top-workplace-skill-82-of-employers-expect-demand-to-rise-by-2032-wef-11796350795717.html",
-    "source": "Mint",
-    "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
-    "snippet": "AI literacy has emerged as the most widely recognised core skill among employers, with 82 per cent expecting demand for it to increase by 2032, as businesses place greater emphasis on technology knowledge alongside creative thinking, resilience and analytical abilities, according to the World Economic Forum's Future of Jobs Report 2027.",
-    "published": "2026-12-04T02:19:55+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "WEF report projects rising employer demand for AI literacy",
-   "post": "According to the World Economic Forum's Future of Jobs Report 2027, 82 percent of employers expect demand for AI literacy to increase by 2032.",
-   "editor_note": "Check the exact methodology and sample size used in the WEF Future of Jobs Report 2027.",
-   "support": 0.97,
-   "published_at": "2026-12-04T02:19:55+00:00",
-   "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
-   "expires_at": "2026-12-05T14:19:55+00:00",
-   "decision": 0.74,
-   "priority": 7.141356,
-   "selection_reason": "Editorial importance; waiting 12.5h"
+   "priority": 7.271771,
+   "selection_reason": "Editorial importance; waiting 13.5h"
   },
   {
    "id": "490cd42427d15d20",
@@ -5374,8 +5358,36 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T13:39:44+00:00",
    "decision": 1.76,
-   "priority": 7.118891,
-   "selection_reason": "Editorial importance; waiting 6.5h"
+   "priority": 7.136254,
+   "selection_reason": "Editorial importance; waiting 7.0h"
+  },
+  {
+   "id": "bd7d884a1fc45be7",
+   "item": {
+    "id": "bd7d884a1fc45be7",
+    "title": "AI literacy emerges as top workplace skill, 82% of employers expect demand to rise by 2032: WEF",
+    "url": "https://www.livemint.com/technology/ai-literacy-emerges-as-top-workplace-skill-82-of-employers-expect-demand-to-rise-by-2032-wef-11796350795717.html",
+    "source": "Mint",
+    "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
+    "snippet": "AI literacy has emerged as the most widely recognised core skill among employers, with 82 per cent expecting demand for it to increase by 2032, as businesses place greater emphasis on technology knowledge alongside creative thinking, resilience and analytical abilities, according to the World Economic Forum's Future of Jobs Report 2027.",
+    "published": "2026-12-04T02:19:55+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "WEF report projects rising employer demand for AI literacy",
+   "post": "According to the World Economic Forum's Future of Jobs Report 2027, 82 percent of employers expect demand for AI literacy to increase by 2032.",
+   "editor_note": "Check the exact methodology and sample size used in the WEF Future of Jobs Report 2027.",
+   "support": 0.97,
+   "published_at": "2026-12-04T02:19:55+00:00",
+   "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
+   "expires_at": "2026-12-05T14:19:55+00:00",
+   "decision": 0.74,
+   "priority": 7.127465,
+   "selection_reason": "Editorial importance; waiting 13.0h"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5402,8 +5414,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.077544,
-   "selection_reason": "Editorial importance; waiting 26.5h"
+   "priority": 7.063654,
+   "selection_reason": "Editorial importance; waiting 27.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5432,8 +5444,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.035801,
-   "selection_reason": "Editorial importance; waiting 54.0h"
+   "priority": 7.030592,
+   "selection_reason": "Editorial importance; waiting 54.5h"
   },
   {
    "id": "be42788c461336d2",
@@ -5461,8 +5473,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.031726,
-   "selection_reason": "Editorial importance; waiting 30.5h"
+   "priority": 7.017836,
+   "selection_reason": "Editorial importance; waiting 31.0h"
   },
   {
    "id": "b59737991e800a81",
@@ -5490,8 +5502,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 6.913933,
-   "selection_reason": "Editorial importance; waiting 28.0h"
+   "priority": 6.900043,
+   "selection_reason": "Editorial importance; waiting 28.5h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5519,8 +5531,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 6.906379,
-   "selection_reason": "Editorial importance; waiting 32.5h"
+   "priority": 6.892489,
+   "selection_reason": "Editorial importance; waiting 33.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5549,13 +5561,12 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.785801,
-   "selection_reason": "Editorial importance; waiting 58.0h"
+   "priority": 6.780592,
+   "selection_reason": "Editorial importance; waiting 58.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.cnbc.com/2026/11/20/cursor-chinese-ai-models-geopolitical-risk.html": "2026-11-20T15:10:27.040417+00:00",
   "https://www.theinformation.com/briefings/google-selects-bezos-blue-origin-data-center-satellite-test": "2026-11-20T16:37:48.750287+00:00",
   "https://the-decoder.com/bloomberg-analysis-of-10-million-job-postings-shows-ai-exposed-roles-in-china-fell-10-percentage-points-faster-than-others": "2026-11-20T17:08:08.909883+00:00",
   "https://www.qbitai.com/2026/11/511722.html": "2026-11-20T17:08:08.909883+00:00",
@@ -5897,39 +5908,15 @@
   "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption": "2026-12-04T13:40:06.943643+00:00",
   "https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1": "2026-12-04T14:09:34.500225+00:00",
   "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru": "2026-12-04T14:38:23.404554+00:00",
-  "https://36kr.com/newsflashes/4097692415706371?f=rss": "2026-12-04T15:07:51.518112+00:00"
+  "https://36kr.com/newsflashes/4097692415706371?f=rss": "2026-12-04T15:07:51.518112+00:00",
+  "https://36kr.com/newsflashes/4097649637098756?f=rss": "2026-12-04T15:38:08.460410+00:00"
  },
  "details_daily": {
   "date": "2026-12-04",
   "count": 3,
-  "takes": 23
+  "takes": 24
  },
  "triage": {
-  "069f94445fa0f593": {
-   "imp": 0.37,
-   "ai": 0.89,
-   "ts": "2026-11-26T15:37:22.228345+00:00"
-  },
-  "4faaa3acd738f3c5": {
-   "imp": 0.87,
-   "ai": 0.85,
-   "ts": "2026-11-26T15:37:22.228345+00:00"
-  },
-  "6cd463d080759cb4": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-11-26T15:37:22.228345+00:00"
-  },
-  "cdb93677ed737f6e": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-11-26T15:37:22.228345+00:00"
-  },
-  "a94df4f7d68436d8": {
-   "imp": 0.63,
-   "ai": 0.11,
-   "ts": "2026-11-26T15:37:22.228345+00:00"
-  },
   "71794be21f2cba90": {
    "imp": 2.17,
    "ai": 0.93,
@@ -25929,6 +25916,61 @@
    "imp": 0.15,
    "ai": 0.03,
    "ts": "2026-12-04T15:07:23.268296+00:00"
+  },
+  "4dea2566f7709578": {
+   "imp": 1.6,
+   "ai": 0.71,
+   "ts": "2026-12-04T15:37:23.477659+00:00"
+  },
+  "71cb74184da90c01": {
+   "imp": 1.69,
+   "ai": null,
+   "ts": "2026-12-04T15:37:23.477659+00:00"
+  },
+  "06e59bac2b226d56": {
+   "imp": 0.26,
+   "ai": null,
+   "ts": "2026-12-04T15:37:23.477659+00:00"
+  },
+  "d5cb5070fac90e65": {
+   "imp": 0.27,
+   "ai": 0.43,
+   "ts": "2026-12-04T15:37:23.477659+00:00"
+  },
+  "294380d1fa5d8b93": {
+   "imp": 1.35,
+   "ai": null,
+   "ts": "2026-12-04T15:37:23.477659+00:00"
+  },
+  "dcee3352f1db797c": {
+   "imp": 1.93,
+   "ai": 0.9,
+   "ts": "2026-12-04T15:37:23.477659+00:00"
+  },
+  "585cdbaa64ffcf19": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-04T15:37:23.477659+00:00"
+  },
+  "29424667c99ebe85": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-04T15:37:23.477659+00:00"
+  },
+  "bc07bfdcbeb8232e": {
+   "imp": 0.82,
+   "ai": 0.65,
+   "ts": "2026-12-04T15:37:23.477659+00:00"
+  },
+  "f0e0ac9f1d80da07": {
+   "imp": 1.21,
+   "ai": 0.55,
+   "ts": "2026-12-04T15:37:23.477659+00:00"
+  },
+  "aa0640808b575b6d": {
+   "imp": 0.26,
+   "ai": 0.05,
+   "ts": "2026-12-04T15:37:23.477659+00:00"
   }
  }
 }
