@@ -1,6 +1,5 @@
 {
  "seen": {
-  "6aa339a9d53659f7": "2026-11-27T16:37:22.822072+00:00",
   "4d4018e508b60f14": "2026-11-27T17:07:24.388361+00:00",
   "08bd369f9e6c837a": "2026-11-27T17:07:24.388361+00:00",
   "dd9cc9909f74175b": "2026-11-27T17:07:24.388361+00:00",
@@ -1710,13 +1709,13 @@
   "1034c10819e05eb6": "2026-12-04T16:07:23.071165+00:00",
   "8fe2b7c1ffd0a371": "2026-12-04T16:07:23.071165+00:00",
   "bde957c759a50f4d": "2026-12-04T16:07:23.071165+00:00",
-  "edb6bb6acd572ad4": "2026-12-04T16:07:23.071165+00:00"
+  "edb6bb6acd572ad4": "2026-12-04T16:07:23.071165+00:00",
+  "9d20888656615720": "2026-12-04T16:37:21.413540+00:00",
+  "2f4c9c47f44a3342": "2026-12-04T16:37:21.413540+00:00",
+  "74fad682b232ec6d": "2026-12-04T16:37:21.413540+00:00",
+  "76da8c42fae6f0c9": "2026-12-04T16:37:21.413540+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic and mathematician claim Riemann hypothesis proof",
-   "ts": "2026-12-02T16:37:27.878729+00:00"
-  },
   {
    "headline": "Eternal launches Ether enterprise AI platform",
    "ts": "2026-12-02T17:07:27.218760+00:00"
@@ -2163,16 +2162,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4097575566509064?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Volcano Engine warns against unauthorized Seedance API reselling",
+   "ts": "2026-12-04T16:37:21.413540+00:00",
+   "importance": 7,
+   "decision": 1.11,
+   "support": 0.95,
+   "post": "ByteDance's Volcano Engine stated that official channels are the only legal way to access Seedance APIs, following police reports of fraud involving unauthorized third-party resellers.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4097443428975621?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 29
+  "count": 30
  },
  "pages": {
-  "https://huggingface.co/moonshotai/Kimi-K3.1-Pro": {
-   "card": "📰 Tech Blog | 🚀 API Quickstart 1. Model Introduction Kimi K3.1 Pro is an open-weight, natively multimodal agentic model, and our most capable 3T-class model to date. Post-trained from Kimi K3 with large-scale joint reinforcement learning across hundreds of downstream domains, it is the first model in the K3.1 series. With a 1-million-token context window, Kimi K3.1 Pro delivers substantial improvements in coding, 3D creation, financial research, factual accuracy, and other agentic capabilities. 2. Model Summary Architecture Mixture-of-Experts (MoE) Total Parameters 2.8T Activated Parameters 104B Number of Layers 93 Number of Dense Layers 1 Attention-Layer Composition 69 KDA + 24 Gated DSA Attention Hidden Dimension 7168 Number of Attention Heads 96 DSA Index Head Dimension 128 DSA Index Number of Heads 32 DSA Index Top-K 2048 Latent MoE Dimension 3584 MoE Hidden Dimension (per Expert) 3072 Number of Experts 896 Selected Experts per Token 16 Number of Shared Experts 2 Vocabulary Size 160K Context Length 1048576 Attention Mechanism KDA & Gated DSA Activation Function SiTU-GLU Vision Encoder MoonViT-V2 Parameters of Vision Encoder 401M Quantization MXFP4 weights / MXFP8 activations (q…"
-  },
   "https://www.anthropic.com/claude-opus-5-5": {
    "title": "Introducing Claude Opus 5.5",
    "desc": "Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
@@ -5162,38 +5169,15 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
    "published": "2026-12-04T15:30:06.171000+00:00",
    "excerpt": "While a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot. All of these compete for computing and memory on a board already busy enough running the controller's stack (movement, perception, energy management etc.). The cloud is the usual workaround, but it ties every decision to a network link that adds delay and can drop out. Our solution? Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original. Each scores higher on public benchmarks and run…"
+  },
+  "https://openai.com/index/expanding-ai-access-california-government": {
+   "title": "Expanding AI access for California’s public servants",
+   "desc": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-09-10T00:00:00-07:00"
   }
  },
  "pending": [
-  {
-   "id": "76da8c42fae6f0c9",
-   "item": {
-    "id": "76da8c42fae6f0c9",
-    "title": "火山引擎：官方渠道是当前可提供Seedance API接入服务的唯一合法途径",
-    "url": "https://36kr.com/newsflashes/4097443428975621?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "36氪获悉，火山引擎发布Seedance API转售事件声明称，近期，公司收到上海警方的协查通知，有群众因购买非官方的Seedance API被诈骗700余万。特此提醒终端客户：接入未经官方授权的模型API，存在较大的数据隐私、商业秘密、资金诈骗和内容安全风险，目前已有多家终端客户因此遭到较大损失及纠纷。市场上任何出现以“火山 Seedance 模型接口”“Seedance 低价中转接口”“代充代调 Seedance API”等名义提供服务的公司，并非火山引擎官方授权的接入方式，也不代表字节跳动或火山引擎提供任何服务承诺。任何声称提供Seedance API服务的行为，均构成对火山引擎及Seedance的侵权行为。如需获得相关模型的API接入，应通过火山引擎官方渠道完成申请、签约、开通与调用；官方渠道是当前可提供该类API接入服务的唯一合法途径。",
-    "published": "2026-12-04T04:54:59+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Volcano Engine warns against unauthorized Seedance API reselling",
-   "post": "ByteDance's Volcano Engine stated that official channels are the only legal way to access Seedance APIs, following police reports of fraud involving unauthorized third-party resellers.",
-   "editor_note": "Check if specific platforms have been formally blocked or if the warning is strictly advisory regarding police notifications.",
-   "support": 0.95,
-   "published_at": "2026-12-04T04:54:59+00:00",
-   "first_seen_at": "2026-12-04T05:07:21.646755+00:00",
-   "expires_at": "2026-12-05T16:54:59+00:00",
-   "decision": 1.11,
-   "priority": 7.746228,
-   "selection_reason": "Time-sensitive story; waiting 11.0h"
-  },
   {
    "id": "3c7f40e790ca7b4e",
    "item": {
@@ -5219,7 +5203,7 @@
    "first_seen_at": "2026-12-04T16:07:23.071165+00:00",
    "expires_at": "2026-12-06T04:00:54+00:00",
    "decision": 2.24,
-   "priority": 7.743665,
+   "priority": 7.76101,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -5247,8 +5231,8 @@
    "first_seen_at": "2026-12-04T12:07:24.710241+00:00",
    "expires_at": "2026-12-05T23:38:39+00:00",
    "decision": 1.7,
-   "priority": 7.692224,
-   "selection_reason": "Time-sensitive story; waiting 4.0h"
+   "priority": 7.709569,
+   "selection_reason": "Time-sensitive story; waiting 4.5h"
   },
   {
    "id": "ff0aca37c29f922e",
@@ -5276,8 +5260,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T20:35:11+00:00",
    "decision": 1.07,
-   "priority": 7.61595,
-   "selection_reason": "Time-sensitive story; waiting 7.5h"
+   "priority": 7.633295,
+   "selection_reason": "Time-sensitive story; waiting 8.0h"
   },
   {
    "id": "294380d1fa5d8b93",
@@ -5304,8 +5288,8 @@
    "first_seen_at": "2026-12-04T15:37:23.477659+00:00",
    "expires_at": "2026-12-06T15:30:06+00:00",
    "decision": 1.35,
-   "priority": 7.468297,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.489111,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5332,8 +5316,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 7.257885,
-   "selection_reason": "Editorial importance; waiting 14.0h"
+   "priority": 7.244009,
+   "selection_reason": "Editorial importance; waiting 14.5h"
   },
   {
    "id": "490cd42427d15d20",
@@ -5361,8 +5345,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T13:39:44+00:00",
    "decision": 1.76,
-   "priority": 7.153612,
-   "selection_reason": "Editorial importance; waiting 7.5h"
+   "priority": 7.170957,
+   "selection_reason": "Editorial importance; waiting 8.0h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5389,8 +5373,8 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 7.11358,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 7.099704,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5417,8 +5401,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.049768,
-   "selection_reason": "Editorial importance; waiting 27.5h"
+   "priority": 7.035892,
+   "selection_reason": "Editorial importance; waiting 28.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5447,8 +5431,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.025385,
-   "selection_reason": "Editorial importance; waiting 55.0h"
+   "priority": 7.020181,
+   "selection_reason": "Editorial importance; waiting 55.5h"
   },
   {
    "id": "be42788c461336d2",
@@ -5476,8 +5460,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.00395,
-   "selection_reason": "Editorial importance; waiting 31.5h"
+   "priority": 6.990074,
+   "selection_reason": "Editorial importance; waiting 32.0h"
   },
   {
    "id": "b59737991e800a81",
@@ -5505,8 +5489,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 6.886157,
-   "selection_reason": "Editorial importance; waiting 29.0h"
+   "priority": 6.872281,
+   "selection_reason": "Editorial importance; waiting 29.5h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5534,8 +5518,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 6.878603,
-   "selection_reason": "Editorial importance; waiting 33.5h"
+   "priority": 6.864727,
+   "selection_reason": "Editorial importance; waiting 34.0h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5564,13 +5548,12 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.775385,
-   "selection_reason": "Editorial importance; waiting 59.0h"
+   "priority": 6.770181,
+   "selection_reason": "Editorial importance; waiting 59.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.theinformation.com/briefings/google-selects-bezos-blue-origin-data-center-satellite-test": "2026-11-20T16:37:48.750287+00:00",
   "https://the-decoder.com/bloomberg-analysis-of-10-million-job-postings-shows-ai-exposed-roles-in-china-fell-10-percentage-points-faster-than-others": "2026-11-20T17:08:08.909883+00:00",
   "https://www.qbitai.com/2026/11/511722.html": "2026-11-20T17:08:08.909883+00:00",
   "https://36kr.com/newsflashes/4077871040926595?f=rss": "2026-11-21T01:11:21.684174+00:00",
@@ -5920,21 +5903,6 @@
   "takes": 24
  },
  "triage": {
-  "6567ed95c801ee98": {
-   "imp": 2.0,
-   "ai": 0.89,
-   "ts": "2026-11-26T16:37:22.979658+00:00"
-  },
-  "150292064de9f074": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-11-26T16:37:22.979658+00:00"
-  },
-  "6ffd309fca6a7159": {
-   "imp": 0.8,
-   "ai": 0.2,
-   "ts": "2026-11-26T16:37:22.979658+00:00"
-  },
   "6d461eaccbb82e34": {
    "imp": 0.38,
    "ai": 0.21,
@@ -25959,6 +25927,46 @@
    "imp": 0.13,
    "ai": 0.03,
    "ts": "2026-12-04T16:07:23.071165+00:00"
+  },
+  "74fad682b232ec6d": {
+   "imp": 1.02,
+   "ai": 0.68,
+   "ts": "2026-12-04T16:37:21.413540+00:00"
+  },
+  "9d20888656615720": {
+   "imp": 1.35,
+   "ai": null,
+   "ts": "2026-12-04T16:37:21.413540+00:00"
+  },
+  "b60e11f96613ede2": {
+   "imp": 1.51,
+   "ai": 0.51,
+   "ts": "2026-12-04T16:37:21.413540+00:00"
+  },
+  "be9f8bf9dc8270f9": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-04T16:37:21.413540+00:00"
+  },
+  "f213eae56b03046b": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-04T16:37:21.413540+00:00"
+  },
+  "c7a435bfa34cd2e2": {
+   "imp": 0.15,
+   "ai": 0.03,
+   "ts": "2026-12-04T16:37:21.413540+00:00"
+  },
+  "e0be836c50a23267": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-04T16:37:21.413540+00:00"
+  },
+  "2f4c9c47f44a3342": {
+   "imp": 1.52,
+   "ai": 0.95,
+   "ts": "2026-12-04T16:37:21.413540+00:00"
   }
  }
 }
