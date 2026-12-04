@@ -1,13 +1,5 @@
 {
  "seen": {
-  "1cbafb2225ea483d": "2026-11-27T16:07:24.910320+00:00",
-  "e7792bf08cf97349": "2026-11-27T16:07:24.910320+00:00",
-  "d2aa545b6c5c7a6c": "2026-11-27T16:07:24.910320+00:00",
-  "63f7c1abbb4c9b31": "2026-11-27T16:07:24.910320+00:00",
-  "81b97ad62cf00926": "2026-11-27T16:07:24.910320+00:00",
-  "bbc0807bea8e6884": "2026-11-27T16:07:24.910320+00:00",
-  "aced9ea9d06e7c1d": "2026-11-27T16:07:24.910320+00:00",
-  "63bc89be998f9e5d": "2026-11-27T16:07:24.910320+00:00",
   "6aa339a9d53659f7": "2026-11-27T16:37:22.822072+00:00",
   "4d4018e508b60f14": "2026-11-27T17:07:24.388361+00:00",
   "08bd369f9e6c837a": "2026-11-27T17:07:24.388361+00:00",
@@ -1713,13 +1705,14 @@
   "4dea2566f7709578": "2026-12-04T15:37:23.477659+00:00",
   "06e59bac2b226d56": "2026-12-04T15:37:23.477659+00:00",
   "d5cb5070fac90e65": "2026-12-04T15:37:23.477659+00:00",
-  "263dbc33cde716ec": "2026-12-04T15:37:23.477659+00:00"
+  "263dbc33cde716ec": "2026-12-04T15:37:23.477659+00:00",
+  "fbb2fc1e71c485b3": "2026-12-04T16:07:23.071165+00:00",
+  "1034c10819e05eb6": "2026-12-04T16:07:23.071165+00:00",
+  "8fe2b7c1ffd0a371": "2026-12-04T16:07:23.071165+00:00",
+  "bde957c759a50f4d": "2026-12-04T16:07:23.071165+00:00",
+  "edb6bb6acd572ad4": "2026-12-04T16:07:23.071165+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI argues Indian copyright law does not apply overseas",
-   "ts": "2026-12-02T16:07:39.770515+00:00"
-  },
   {
    "headline": "Anthropic and mathematician claim Riemann hypothesis proof",
    "ts": "2026-12-02T16:37:27.878729+00:00"
@@ -2159,11 +2152,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4097649637098756?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "China AI and robotics investment grows 212% in Q1-Q3",
+   "ts": "2026-12-04T16:07:23.071165+00:00",
+   "importance": 7,
+   "decision": 1.54,
+   "support": 0.95,
+   "post": "Equity investment in China's AI and robotics sectors grew 212% year-over-year to over 400 billion yuan across more than 2,000 deals in the first three quarters of the year, according to reported market data.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4097575566509064?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-04",
-  "count": 28
+  "count": 29
  },
  "pages": {
   "https://huggingface.co/moonshotai/Kimi-K3.1-Pro": {
@@ -5162,35 +5166,6 @@
  },
  "pending": [
   {
-   "id": "edb6bb6acd572ad4",
-   "item": {
-    "id": "edb6bb6acd572ad4",
-    "title": "前三季度我国股权投资市场投资超9300亿元，AI与机器人领域投资暴涨超200%",
-    "url": "https://36kr.com/newsflashes/4097575566509064?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "最新数据显示，今年前三季度，我国股权投资市场共完成9195起投资案例，投资金额约9364.13亿元，同比增长27.5%。从数据上来看，创投资金的流向显著分化，前三季度AI与机器人领域的投资同比增长212%，投资案例超2000起，金额超4000亿元，不少热门项目在数月内完成多轮融资，估值快速上涨，资金向头部企业集中的趋势更加明显。多位投资人表示，进入下半年以来，创投市场逐渐回归理性，创投资本更加重视技术的商业化落地能力，同时开始寻找共识之外的新机会。（央视财经）",
-    "published": "2026-12-04T07:09:24+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "China AI and robotics investment grows 212% in Q1-Q3",
-   "post": "Equity investment in China's AI and robotics sectors grew 212% year-over-year to over 400 billion yuan across more than 2,000 deals in the first three quarters of the year, according to reported market data.",
-   "editor_note": "Verify the primary dataset source cited in the report and exact scope of the robotics figures.",
-   "support": 0.95,
-   "published_at": "2026-12-04T07:09:24+00:00",
-   "first_seen_at": "2026-12-04T08:07:23.209564+00:00",
-   "expires_at": "2026-12-05T19:09:24+00:00",
-   "decision": 1.54,
-   "priority": 7.746907,
-   "selection_reason": "Time-sensitive story; waiting 7.5h"
-  },
-  {
    "id": "76da8c42fae6f0c9",
    "item": {
     "id": "76da8c42fae6f0c9",
@@ -5216,8 +5191,36 @@
    "first_seen_at": "2026-12-04T05:07:21.646755+00:00",
    "expires_at": "2026-12-05T16:54:59+00:00",
    "decision": 1.11,
-   "priority": 7.728871,
-   "selection_reason": "Time-sensitive story; waiting 10.5h"
+   "priority": 7.746228,
+   "selection_reason": "Time-sensitive story; waiting 11.0h"
+  },
+  {
+   "id": "3c7f40e790ca7b4e",
+   "item": {
+    "id": "3c7f40e790ca7b4e",
+    "title": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip",
+    "url": "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip",
+    "source": "The Information",
+    "image": "",
+    "snippet": "With the financial wind at its back, Amazon Web Services this week pushed deeper in two areas where it has been a laggard: AI chips and models. Its unveiling of a server chip system for powering AI apps faster than its other chips do, and an open-weight model to create such apps, drew some positive attention from typically fickle software developers who attended the company’s annual event for cust…",
+    "published": "2026-12-04T16:00:54+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Amazon Web Services unveils new AI inference chip system",
+   "post": "Amazon Web Services unveiled an AI server chip system designed to process inference faster than its previous chips, alongside an open-weight model, at its annual event.",
+   "editor_note": "The source excerpt does not specify the official chip or model names, exact benchmark gains, pricing, or availability dates.",
+   "support": 0.93,
+   "published_at": "2026-12-04T16:00:54+00:00",
+   "first_seen_at": "2026-12-04T16:07:23.071165+00:00",
+   "expires_at": "2026-12-06T04:00:54+00:00",
+   "decision": 2.24,
+   "priority": 7.743665,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "0b2713b1e3f47bdf",
@@ -5244,8 +5247,8 @@
    "first_seen_at": "2026-12-04T12:07:24.710241+00:00",
    "expires_at": "2026-12-05T23:38:39+00:00",
    "decision": 1.7,
-   "priority": 7.674867,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
+   "priority": 7.692224,
+   "selection_reason": "Time-sensitive story; waiting 4.0h"
   },
   {
    "id": "ff0aca37c29f922e",
@@ -5273,8 +5276,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T20:35:11+00:00",
    "decision": 1.07,
-   "priority": 7.598592,
-   "selection_reason": "Time-sensitive story; waiting 7.0h"
+   "priority": 7.61595,
+   "selection_reason": "Time-sensitive story; waiting 7.5h"
   },
   {
    "id": "294380d1fa5d8b93",
@@ -5301,7 +5304,7 @@
    "first_seen_at": "2026-12-04T15:37:23.477659+00:00",
    "expires_at": "2026-12-06T15:30:06+00:00",
    "decision": 1.35,
-   "priority": 7.447468,
+   "priority": 7.468297,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -5329,8 +5332,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 7.271771,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 7.257885,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "490cd42427d15d20",
@@ -5358,8 +5361,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T13:39:44+00:00",
    "decision": 1.76,
-   "priority": 7.136254,
-   "selection_reason": "Editorial importance; waiting 7.0h"
+   "priority": 7.153612,
+   "selection_reason": "Editorial importance; waiting 7.5h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5386,8 +5389,8 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 7.127465,
-   "selection_reason": "Editorial importance; waiting 13.0h"
+   "priority": 7.11358,
+   "selection_reason": "Editorial importance; waiting 13.5h"
   },
   {
    "id": "4d97cc87bb52e018",
@@ -5414,8 +5417,8 @@
    "first_seen_at": "2026-12-03T12:37:23.383266+00:00",
    "expires_at": "2026-12-05T00:30:53+00:00",
    "decision": 1.7,
-   "priority": 7.063654,
-   "selection_reason": "Editorial importance; waiting 27.0h"
+   "priority": 7.049768,
+   "selection_reason": "Editorial importance; waiting 27.5h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5444,8 +5447,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 7.030592,
-   "selection_reason": "Editorial importance; waiting 54.5h"
+   "priority": 7.025385,
+   "selection_reason": "Editorial importance; waiting 55.0h"
   },
   {
    "id": "be42788c461336d2",
@@ -5473,8 +5476,8 @@
    "first_seen_at": "2026-12-03T08:37:36.293032+00:00",
    "expires_at": "2026-12-04T20:27:55+00:00",
    "decision": 1.9,
-   "priority": 7.017836,
-   "selection_reason": "Editorial importance; waiting 31.0h"
+   "priority": 7.00395,
+   "selection_reason": "Editorial importance; waiting 31.5h"
   },
   {
    "id": "b59737991e800a81",
@@ -5502,8 +5505,8 @@
    "first_seen_at": "2026-12-03T11:07:34.347642+00:00",
    "expires_at": "2026-12-04T23:03:53+00:00",
    "decision": 1.33,
-   "priority": 6.900043,
-   "selection_reason": "Editorial importance; waiting 28.5h"
+   "priority": 6.886157,
+   "selection_reason": "Editorial importance; waiting 29.0h"
   },
   {
    "id": "86a4cdb129006807",
@@ -5531,8 +5534,8 @@
    "first_seen_at": "2026-12-03T06:37:34.741444+00:00",
    "expires_at": "2026-12-04T18:35:34+00:00",
    "decision": 1.68,
-   "priority": 6.892489,
-   "selection_reason": "Editorial importance; waiting 33.0h"
+   "priority": 6.878603,
+   "selection_reason": "Editorial importance; waiting 33.5h"
   },
   {
    "id": "9f9bbf8b86375a47",
@@ -5561,8 +5564,8 @@
    "first_seen_at": "2026-12-02T05:07:25.019630+00:00",
    "expires_at": "2026-12-05T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.780592,
-   "selection_reason": "Editorial importance; waiting 58.5h"
+   "priority": 6.775385,
+   "selection_reason": "Editorial importance; waiting 59.0h"
   }
  ],
  "details_queue": [],
@@ -5917,61 +5920,6 @@
   "takes": 24
  },
  "triage": {
-  "71794be21f2cba90": {
-   "imp": 2.17,
-   "ai": 0.93,
-   "ts": "2026-11-26T16:07:24.987187+00:00"
-  },
-  "ec74e9ba21876128": {
-   "imp": 1.34,
-   "ai": null,
-   "ts": "2026-11-26T16:07:24.987187+00:00"
-  },
-  "5320f5d21a0968a3": {
-   "imp": 1.72,
-   "ai": null,
-   "ts": "2026-11-26T16:07:24.987187+00:00"
-  },
-  "84279315ce6baa68": {
-   "imp": 2.08,
-   "ai": 0.93,
-   "ts": "2026-11-26T16:07:24.987187+00:00"
-  },
-  "0168d37e92dae009": {
-   "imp": 1.82,
-   "ai": 0.92,
-   "ts": "2026-11-26T16:07:24.987187+00:00"
-  },
-  "a9a0d77b488e5aa9": {
-   "imp": 0.89,
-   "ai": 0.33,
-   "ts": "2026-11-26T16:07:24.987187+00:00"
-  },
-  "964aec50090d1f10": {
-   "imp": 0.15,
-   "ai": 0.02,
-   "ts": "2026-11-26T16:07:24.987187+00:00"
-  },
-  "5bd5f36004d8a909": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-11-26T16:07:24.987187+00:00"
-  },
-  "99f52b4e0ccc9825": {
-   "imp": 0.87,
-   "ai": 0.16,
-   "ts": "2026-11-26T16:07:24.987187+00:00"
-  },
-  "8e2b090e5751ec3e": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-26T16:07:24.987187+00:00"
-  },
-  "5db65e4bd01148a4": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-11-26T16:07:24.987187+00:00"
-  },
   "6567ed95c801ee98": {
    "imp": 2.0,
    "ai": 0.89,
@@ -25971,6 +25919,46 @@
    "imp": 0.26,
    "ai": 0.05,
    "ts": "2026-12-04T15:37:23.477659+00:00"
+  },
+  "bde957c759a50f4d": {
+   "imp": 0.51,
+   "ai": 0.83,
+   "ts": "2026-12-04T16:07:23.071165+00:00"
+  },
+  "8fe2b7c1ffd0a371": {
+   "imp": 1.33,
+   "ai": 0.75,
+   "ts": "2026-12-04T16:07:23.071165+00:00"
+  },
+  "1034c10819e05eb6": {
+   "imp": 1.67,
+   "ai": 0.9,
+   "ts": "2026-12-04T16:07:23.071165+00:00"
+  },
+  "3c7f40e790ca7b4e": {
+   "imp": 2.24,
+   "ai": 0.97,
+   "ts": "2026-12-04T16:07:23.071165+00:00"
+  },
+  "fbb2fc1e71c485b3": {
+   "imp": 0.7,
+   "ai": null,
+   "ts": "2026-12-04T16:07:23.071165+00:00"
+  },
+  "77ec516edb2bcb9f": {
+   "imp": 0.09,
+   "ai": 0.04,
+   "ts": "2026-12-04T16:07:23.071165+00:00"
+  },
+  "c3869c82e8cce7cb": {
+   "imp": 0.38,
+   "ai": 0.12,
+   "ts": "2026-12-04T16:07:23.071165+00:00"
+  },
+  "88da6c319d2b1973": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-04T16:07:23.071165+00:00"
   }
  }
 }
