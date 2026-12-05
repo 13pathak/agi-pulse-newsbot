@@ -92,6 +92,14 @@ recap:
   brand: "AI NEWS TODAY"   # small label at the top of every card
   handle: ""               # e.g. "@yourhandle": shown on the closing card
 
+# What's hot (TRENDING.md): once a day, the AI topics tech people are discussing on
+# Hacker News and Hugging Face, with posts written from each topic's page.
+trending:
+  enabled: true
+  at_ist: "18:00"          # sent by the first news run at or after this time (IST)
+  topics: 3                # at most; Gemini may pick fewer, or none on a quiet day
+  hn_min_points: 60        # Hacker News stories need at least this many points
+
 # The voice Gemini writes in. Edit to match the account.
 # Who to tag: a name Gemini lists in a draft's "Tag" line shows as a tap-to-copy @handle
 # when it is here (case doesn't matter); any other name links to an X people search.
