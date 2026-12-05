@@ -1,9 +1,5 @@
 {
  "seen": {
-  "7234bb85963c49fa": "2026-11-28T02:07:23.708443+00:00",
-  "9fc37b514cff2912": "2026-11-28T02:07:23.708443+00:00",
-  "ff5c7a258315a0a5": "2026-11-28T02:07:23.708443+00:00",
-  "78ee1360f5ba17c8": "2026-11-28T02:07:23.708443+00:00",
   "86b16d1b32dcca07": "2026-11-28T02:37:22.196909+00:00",
   "d0382bcd018877ec": "2026-11-28T02:37:22.196909+00:00",
   "90b1588dee6a3d55": "2026-11-28T04:37:21.961579+00:00",
@@ -1757,13 +1753,18 @@
   "786b6616b7f85da6": "2026-12-05T01:37:23.460973+00:00",
   "068ddfc946a5c590": "2026-12-05T01:37:23.460973+00:00",
   "3b1f8dc082676c3b": "2026-12-05T01:37:23.460973+00:00",
-  "294380d1fa5d8b93": "2026-12-05T01:37:23.460973+00:00"
+  "294380d1fa5d8b93": "2026-12-05T01:37:23.460973+00:00",
+  "8da69b1bc103879b": "2026-12-05T02:07:20.260232+00:00",
+  "79eb75eb9d887487": "2026-12-05T02:07:20.260232+00:00",
+  "ab62d82e0975170f": "2026-12-05T02:07:20.260232+00:00",
+  "cd06b11df59583ad": "2026-12-05T02:07:20.260232+00:00",
+  "d7c02c73c1e588a5": "2026-12-05T02:07:20.260232+00:00",
+  "d8eca06fda5a7ab0": "2026-12-05T02:07:20.260232+00:00",
+  "31b99fd201e50913": "2026-12-05T02:07:20.260232+00:00",
+  "0eac8c8f87fe046a": "2026-12-05T02:07:20.260232+00:00",
+  "5d4a949398f74a96": "2026-12-05T02:07:20.260232+00:00"
  },
  "covered": [
-  {
-   "headline": "Chinese companies use desktop Nvidia chips for AI training",
-   "ts": "2026-12-03T02:07:23.071983+00:00"
-  },
   {
    "headline": "OpenAI models to be integrated into Grok Build",
    "ts": "2026-12-03T02:37:26.297866+00:00"
@@ -2238,25 +2239,24 @@
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "category": "primary"
+  },
+  {
+   "headline": "YouTube ends subscription royalties for AI-generated music",
+   "ts": "2026-12-05T02:07:20.260232+00:00",
+   "importance": 7,
+   "decision": 1.72,
+   "support": 0.95,
+   "post": "YouTube will stop paying subscription royalties for AI-generated music, stating that low-effort tracks have been drawing revenue away from human artists.",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 2
+  "count": 3
  },
  "pages": {
-  "https://www.sarvam.ai/blogs/knowledge-fabric-enterprise-agents": {
-   "title": "Knowledge fabric for enterprise AI agents | Sarvam AI",
-   "desc": "Sarvam's knowledge fabric turns enterprise documents into a knowledge tree and domain ontology, so agents are more accurate and cheaper to run than with RAG.",
-   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/5e43c24fcd35835f3ec68d2f5013267e046e3dfc-2160x1360.png",
-   "published": "2026-10-26T00:00:00+00:00"
-  },
-  "https://www.sarvam.ai/blogs/bulbul-v4-flash": {
-   "title": "Introducing Bulbul V4 Flash text-to-speech for India | Sarvam AI",
-   "desc": "Bulbul V4 Flash brings expressive, native-sounding speech in 11 Indian languages with under 250 ms time-to-first-audio, at ₹20 per 10,000 characters.",
-   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/f1489eb4cc72109b73bcfff300d89894cdb1d645-3840x2160.png",
-   "published": "2026-10-13T00:00:00+00:00"
-  },
   "https://www.sarvam.ai/blogs/introducing-saaras-v4": {
    "title": "Introducing Saaras V4 speech recognition | Sarvam AI",
    "desc": "Introducing Saaras V4, the next leap in ASR for a multilingual world, with stronger accuracy across Indian languages and real-world audio.",
@@ -5234,37 +5234,21 @@
    "desc": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
    "image": "https://assets.claude.com/5619ded000325e6b4aceb24fae6d4f9b5f9859e2.jpg",
    "published": ""
+  },
+  "https://www.sarvam.ai/blogs/sarvam-prism": {
+   "title": "Sarvam Prism: a decision model built on Sarvam 105B | Sarvam AI",
+   "desc": "Sarvam Prism returns a calibrated probability for every option in one pass, in about 44 ms. How it scores, why its confidence holds, and how we made it fast.",
+   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/9de24f0346149d6c43848c8d4bb5b2611badf37a-1535x1025.png?rect=0,30,1535,768",
+   "published": "2026-11-03T00:00:00+00:00"
+  },
+  "https://www.sarvam.ai/blogs/sarvam-hq-ids-mou": {
+   "title": "Sarvam and Ministry of Defence sign AI MoU | Sarvam AI",
+   "desc": "Sarvam has signed an MoU with HQ IDS, Ministry of Defence, setting up a framework for AI projects across the Indian Army, Navy and Air Force.",
+   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/a3a5f8505ad6cab5c30842e00317c560050ae623-3676x2214.png",
+   "published": "2026-10-27T00:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "5d4a949398f74a96",
-   "item": {
-    "id": "5d4a949398f74a96",
-    "title": "YouTube to stop paying subscription royalties for AI-made music",
-    "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "image": "",
-    "snippet": "Platform says ‘low-effort music’ has been drawing money away from ‘human artists’",
-    "published": "2026-12-04T21:34:18+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "YouTube ends subscription royalties for AI-generated music",
-   "post": "YouTube will stop paying subscription royalties for AI-generated music, stating that low-effort tracks have been drawing revenue away from human artists.",
-   "editor_note": "Check implementation timeline and specific definitions YouTube uses to classify low-effort AI music.",
-   "support": 0.95,
-   "published_at": "2026-12-04T21:34:18+00:00",
-   "first_seen_at": "2026-12-05T01:37:23.460973+00:00",
-   "expires_at": "2026-12-06T09:34:18+00:00",
-   "decision": 1.72,
-   "priority": 7.460791,
-   "selection_reason": "Time-sensitive story"
-  },
   {
    "id": "1c7ba3f6968afe79",
    "item": {
@@ -5290,8 +5274,8 @@
    "first_seen_at": "2026-12-05T01:07:21.019342+00:00",
    "expires_at": "2026-12-06T05:56:52+00:00",
    "decision": 1.87,
-   "priority": 7.44142,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "priority": 7.45875,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "0b2713b1e3f47bdf",
@@ -5318,8 +5302,8 @@
    "first_seen_at": "2026-12-04T12:07:24.710241+00:00",
    "expires_at": "2026-12-05T23:38:39+00:00",
    "decision": 1.7,
-   "priority": 7.428361,
-   "selection_reason": "Editorial importance; waiting 13.5h"
+   "priority": 7.414496,
+   "selection_reason": "Editorial importance; waiting 14.0h"
   },
   {
    "id": "490cd42427d15d20",
@@ -5347,8 +5331,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T13:39:44+00:00",
    "decision": 1.76,
-   "priority": 7.171084,
-   "selection_reason": "Editorial importance; waiting 17.0h"
+   "priority": 7.15722,
+   "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
    "id": "ff0aca37c29f922e",
@@ -5376,8 +5360,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T20:35:11+00:00",
    "decision": 1.07,
-   "priority": 7.133422,
-   "selection_reason": "Editorial importance; waiting 17.0h"
+   "priority": 7.119558,
+   "selection_reason": "Editorial importance; waiting 17.5h"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5404,8 +5388,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 6.993993,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 6.980129,
+   "selection_reason": "Editorial importance; waiting 24.0h"
   },
   {
    "id": "4627e3adc3234e12",
@@ -5434,8 +5418,8 @@
    "first_seen_at": "2026-12-05T01:07:21.019342+00:00",
    "expires_at": "2026-12-11T09:17:50+00:00",
    "decision": 1.54,
-   "priority": 6.947447,
-   "selection_reason": "Editorial importance; waiting 0.5h"
+   "priority": 6.975671,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5464,8 +5448,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.926425,
-   "selection_reason": "Editorial importance; waiting 64.5h"
+   "priority": 6.921226,
+   "selection_reason": "Editorial importance; waiting 65.0h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5492,13 +5476,12 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.849688,
-   "selection_reason": "Editorial importance; waiting 23.0h"
+   "priority": 6.835824,
+   "selection_reason": "Editorial importance; waiting 23.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.bloomberg.com/news/articles/2026-11-20/cognition-in-talks-for-75-billion-value-with-new-funding": "2026-11-21T02:08:06.599110+00:00",
   "https://36kr.com/newsflashes/4078897791784068?f=rss": "2026-11-21T02:39:47.619068+00:00",
   "https://36kr.com/newsflashes/4078915481179273?f=rss": "2026-11-21T03:10:33.710414+00:00",
   "https://economictimes.indiatimes.com/tech/technology/nvidias-accounting-is-a-focus-of-us-sec-investigation-sources-say/articleshow/136043101.cms": "2026-11-21T03:38:01.497736+00:00",
@@ -5837,89 +5820,15 @@
   "https://36kr.com/newsflashes/4097649637098756?f=rss": "2026-12-04T15:38:08.460410+00:00",
   "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip": "2026-12-04T17:08:21.591380+00:00",
   "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china": "2026-12-05T01:08:38.347936+00:00",
-  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": "2026-12-05T01:38:20.604342+00:00"
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": "2026-12-05T01:38:20.604342+00:00",
+  "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1": "2026-12-05T02:08:06.704645+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 1,
-  "takes": 1
+  "takes": 2
  },
  "triage": {
-  "1dcfc0290b15addb": {
-   "imp": 1.37,
-   "ai": 0.91,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "70f29b9c667b314f": {
-   "imp": 1.57,
-   "ai": 0.95,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "1a7b99d223ca1674": {
-   "imp": 1.47,
-   "ai": 0.95,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "614acbe64a0a360b": {
-   "imp": 1.61,
-   "ai": 0.94,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "fd11efde3b580ec6": {
-   "imp": 1.32,
-   "ai": 0.93,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "4e18a95a69232bc1": {
-   "imp": 0.51,
-   "ai": 0.29,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "7533a8217dfb4c1b": {
-   "imp": 0.57,
-   "ai": 0.26,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "12400f6020fa67c9": {
-   "imp": 0.08,
-   "ai": 0.04,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "054afc7fad6cc7ee": {
-   "imp": 0.08,
-   "ai": 0.03,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "a701a010a1b5073d": {
-   "imp": 0.16,
-   "ai": 0.05,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "b3fbbab3d39a9244": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "b1b68591b19821d7": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "22e244bcd2a7706d": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "2d287cfe940bc022": {
-   "imp": 0.1,
-   "ai": 0.04,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
-  "6c45a5f7fffa0984": {
-   "imp": 1.02,
-   "ai": 0.66,
-   "ts": "2026-11-27T02:07:33.621328+00:00"
-  },
   "26bad94fdad1be05": {
    "imp": 0.34,
    "ai": 0.06,
@@ -26089,6 +25998,26 @@
    "imp": 0.16,
    "ai": 0.02,
    "ts": "2026-12-05T01:37:23.460973+00:00"
+  },
+  "0eac8c8f87fe046a": {
+   "imp": 0.47,
+   "ai": 0.95,
+   "ts": "2026-12-05T02:07:20.260232+00:00"
+  },
+  "79eb75eb9d887487": {
+   "imp": 1.37,
+   "ai": 0.94,
+   "ts": "2026-12-05T02:07:20.260232+00:00"
+  },
+  "ab62d82e0975170f": {
+   "imp": 1.2,
+   "ai": 0.81,
+   "ts": "2026-12-05T02:07:20.260232+00:00"
+  },
+  "a4f9dc2a799ecf39": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-05T02:07:20.260232+00:00"
   }
  }
 }
