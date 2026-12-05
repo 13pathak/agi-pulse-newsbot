@@ -1,6 +1,5 @@
 {
  "seen": {
-  "6d38ebd6009289fa": "2026-11-28T01:37:23.020449+00:00",
   "7234bb85963c49fa": "2026-11-28T02:07:23.708443+00:00",
   "9fc37b514cff2912": "2026-11-28T02:07:23.708443+00:00",
   "ff5c7a258315a0a5": "2026-11-28T02:07:23.708443+00:00",
@@ -1741,13 +1740,26 @@
   "8a585589d4ec323b": "2026-12-05T01:07:21.019342+00:00",
   "0863f33da74619a2": "2026-12-05T01:07:21.019342+00:00",
   "190a7b57b8e54d45": "2026-12-05T01:07:21.019342+00:00",
-  "d9a001803e72d3ce": "2026-12-05T01:07:21.019342+00:00"
+  "d9a001803e72d3ce": "2026-12-05T01:07:21.019342+00:00",
+  "b1dd3df2a8df5512": "2026-12-05T01:37:23.460973+00:00",
+  "c042bfba0eb2b8e5": "2026-12-05T01:37:23.460973+00:00",
+  "6695d9f2716db257": "2026-12-05T01:37:23.460973+00:00",
+  "90870a9ddfccf6ec": "2026-12-05T01:37:23.460973+00:00",
+  "1df613d9bd9b396b": "2026-12-05T01:37:23.460973+00:00",
+  "4143a8c80a97eb25": "2026-12-05T01:37:23.460973+00:00",
+  "27e58e9ec7ebdf37": "2026-12-05T01:37:23.460973+00:00",
+  "792a9220823770d0": "2026-12-05T01:37:23.460973+00:00",
+  "78818eea7e650f8b": "2026-12-05T01:37:23.460973+00:00",
+  "284c5ac538baeea3": "2026-12-05T01:37:23.460973+00:00",
+  "6bc3a33dca11c45c": "2026-12-05T01:37:23.460973+00:00",
+  "de80ce686baebf16": "2026-12-05T01:37:23.460973+00:00",
+  "9b7d6063d2363e23": "2026-12-05T01:37:23.460973+00:00",
+  "786b6616b7f85da6": "2026-12-05T01:37:23.460973+00:00",
+  "068ddfc946a5c590": "2026-12-05T01:37:23.460973+00:00",
+  "3b1f8dc082676c3b": "2026-12-05T01:37:23.460973+00:00",
+  "294380d1fa5d8b93": "2026-12-05T01:37:23.460973+00:00"
  },
  "covered": [
-  {
-   "headline": "IndiaAI Mission offers grants for AI cancer care solutions",
-   "ts": "2026-12-03T01:37:22.018017+00:00"
-  },
   {
    "headline": "Chinese companies use desktop Nvidia chips for AI training",
    "ts": "2026-12-03T02:07:23.071983+00:00"
@@ -2215,31 +2227,24 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
    "category": "news"
+  },
+  {
+   "headline": "Hugging Face releases Ash compact vision-language-action robotics models",
+   "ts": "2026-12-05T01:37:23.460973+00:00",
+   "importance": 7,
+   "decision": 1.35,
+   "support": 0.92,
+   "post": "Hugging Face introduced Ash, a vision-language-action robotics model built by applying CompactifAI technology to Physical Intelligence's pi0.5. Its Ash-Droid and Ash-Libero variants are 60% smaller than the original model.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 1
+  "count": 2
  },
  "pages": {
-  "https://www.anthropic.com/claude-fable-and-mythos-5-1": {
-   "title": "Introducing Claude Fable 5.1 and Claude Mythos 5.1",
-   "desc": "Our most advanced models for coding and knowledge work. Their research capabilities also offer an early glimpse of how AI models will contribute to scientific progress.",
-   "image": "https://assets.claude.com/dde6495ae7f7b4e35858b5691ab379db2fd1bd81.jpg",
-   "published": ""
-  },
-  "https://www.sarvam.ai/blogs/sarvam-prism": {
-   "title": "Sarvam Prism: a decision model built on Sarvam 105B | Sarvam AI",
-   "desc": "Sarvam Prism returns a calibrated probability for every option in one pass, in about 44 ms. How it scores, why its confidence holds, and how we made it fast.",
-   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/9de24f0346149d6c43848c8d4bb5b2611badf37a-1535x1025.png?rect=0,30,1535,768",
-   "published": "2026-11-03T00:00:00+00:00"
-  },
-  "https://www.sarvam.ai/blogs/sarvam-hq-ids-mou": {
-   "title": "Sarvam and Ministry of Defence sign AI MoU | Sarvam AI",
-   "desc": "Sarvam has signed an MoU with HQ IDS, Ministry of Defence, setting up a framework for AI projects across the Indian Army, Navy and Air Force.",
-   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/a3a5f8505ad6cab5c30842e00317c560050ae623-3676x2214.png",
-   "published": "2026-10-27T00:00:00+00:00"
-  },
   "https://www.sarvam.ai/blogs/knowledge-fabric-enterprise-agents": {
    "title": "Knowledge fabric for enterprise AI agents | Sarvam AI",
    "desc": "Sarvam's knowledge fabric turns enterprise documents into a knowledge tree and domain ontology, so agents are more accurate and cheaper to run than with RAG.",
@@ -5211,47 +5216,37 @@
    "desc": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
    "published": "2026-05-29T12:00:00+00:00"
+  },
+  "https://www.anthropic.com/claude-haiku-5-5": {
+   "title": "Introducing Claude Haiku 5.5",
+   "desc": "Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+   "image": "https://assets.claude.com/6aaf2f35841b538d109e18d32e68b53e412be6b9.jpg",
+   "published": "2026-10-07T00:00:00+00:00"
+  },
+  "https://www.anthropic.com/claude-opus-5-5": {
+   "title": "Introducing Claude Opus 5.5",
+   "desc": "Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+   "image": "https://assets.claude.com/f4d37a1d1f582f53f4e89440062b649b6273a093.jpg",
+   "published": ""
+  },
+  "https://www.anthropic.com/claude-sonnet-5-5": {
+   "title": "Introducing Claude Sonnet 5.5",
+   "desc": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work.",
+   "image": "https://assets.claude.com/5619ded000325e6b4aceb24fae6d4f9b5f9859e2.jpg",
+   "published": ""
   }
  },
  "pending": [
   {
-   "id": "294380d1fa5d8b93",
+   "id": "5d4a949398f74a96",
    "item": {
-    "id": "294380d1fa5d8b93",
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "source": "Hugging Face",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
-    "snippet": "While a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot. All of these compete for computing and memory on a board already busy enough running the controller's stack (movement, perception, energy management etc.). The cloud is the usual workaround, but it ties every decision to a network link that adds delay and can drop out. Our solution? Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original. Each scores higher on public benchmarks and run…",
-    "published": "2026-12-04T15:30:06+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Hugging Face releases Ash compact vision-language-action robotics models",
-   "post": "Hugging Face introduced Ash, a vision-language-action robotics model built by applying CompactifAI technology to Physical Intelligence's pi0.5. Its Ash-Droid and Ash-Libero variants are 60% smaller than the original model.",
-   "editor_note": "Verify specific benchmark claims and edge hardware latency metrics for Ash-Droid and Ash-Libero.",
-   "support": 0.92,
-   "published_at": "2026-12-04T15:30:06+00:00",
-   "first_seen_at": "2026-12-04T15:37:23.477659+00:00",
-   "expires_at": "2026-12-06T15:30:06+00:00",
-   "decision": 1.35,
-   "priority": 7.843273,
-   "selection_reason": "Time-sensitive story; waiting 9.5h"
-  },
-  {
-   "id": "0b2713b1e3f47bdf",
-   "item": {
-    "id": "0b2713b1e3f47bdf",
-    "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
-    "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
-    "source": "The Decoder",
+    "id": "5d4a949398f74a96",
+    "title": "YouTube to stop paying subscription royalties for AI-made music",
+    "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
+    "source": "Financial Times",
     "image": "",
-    "snippet": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is error-prone. The article Meta blocks unlabeled AI content from Instagram recommendations as synthetic in…",
-    "published": "2026-12-04T11:38:39+00:00",
+    "snippet": "Platform says ‘low-effort music’ has been drawing money away from ‘human artists’",
+    "published": "2026-12-04T21:34:18+00:00",
     "images": true,
     "category": "news",
     "source_cap": 3
@@ -5259,16 +5254,16 @@
    "related": [],
    "importance": 7,
    "urgency": "timely",
-   "headline": "Meta blocks unlabeled AI content from Instagram recommendations",
-   "post": "Meta will block unlabeled photorealistic AI content on Instagram from recommendations and expand labeling rules for AI images. Accounts with repeat violations will have their profiles removed from recommendations.",
-   "editor_note": "Meta acknowledged in the announcement that its automated AI detection technology remains error-prone.",
-   "support": 0.94,
-   "published_at": "2026-12-04T11:38:39+00:00",
-   "first_seen_at": "2026-12-04T12:07:24.710241+00:00",
-   "expires_at": "2026-12-05T23:38:39+00:00",
-   "decision": 1.7,
-   "priority": 7.442268,
-   "selection_reason": "Editorial importance; waiting 13.0h"
+   "headline": "YouTube ends subscription royalties for AI-generated music",
+   "post": "YouTube will stop paying subscription royalties for AI-generated music, stating that low-effort tracks have been drawing revenue away from human artists.",
+   "editor_note": "Check implementation timeline and specific definitions YouTube uses to classify low-effort AI music.",
+   "support": 0.95,
+   "published_at": "2026-12-04T21:34:18+00:00",
+   "first_seen_at": "2026-12-05T01:37:23.460973+00:00",
+   "expires_at": "2026-12-06T09:34:18+00:00",
+   "decision": 1.72,
+   "priority": 7.460791,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "1c7ba3f6968afe79",
@@ -5295,8 +5290,36 @@
    "first_seen_at": "2026-12-05T01:07:21.019342+00:00",
    "expires_at": "2026-12-06T05:56:52+00:00",
    "decision": 1.87,
-   "priority": 7.424035,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.44142,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
+  },
+  {
+   "id": "0b2713b1e3f47bdf",
+   "item": {
+    "id": "0b2713b1e3f47bdf",
+    "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+    "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is error-prone. The article Meta blocks unlabeled AI content from Instagram recommendations as synthetic in…",
+    "published": "2026-12-04T11:38:39+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Meta blocks unlabeled AI content from Instagram recommendations",
+   "post": "Meta will block unlabeled photorealistic AI content on Instagram from recommendations and expand labeling rules for AI images. Accounts with repeat violations will have their profiles removed from recommendations.",
+   "editor_note": "Meta acknowledged in the announcement that its automated AI detection technology remains error-prone.",
+   "support": 0.94,
+   "published_at": "2026-12-04T11:38:39+00:00",
+   "first_seen_at": "2026-12-04T12:07:24.710241+00:00",
+   "expires_at": "2026-12-05T23:38:39+00:00",
+   "decision": 1.7,
+   "priority": 7.428361,
+   "selection_reason": "Editorial importance; waiting 13.5h"
   },
   {
    "id": "490cd42427d15d20",
@@ -5324,8 +5347,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T13:39:44+00:00",
    "decision": 1.76,
-   "priority": 7.184992,
-   "selection_reason": "Editorial importance; waiting 16.5h"
+   "priority": 7.171084,
+   "selection_reason": "Editorial importance; waiting 17.0h"
   },
   {
    "id": "ff0aca37c29f922e",
@@ -5353,8 +5376,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T20:35:11+00:00",
    "decision": 1.07,
-   "priority": 7.14733,
-   "selection_reason": "Editorial importance; waiting 16.5h"
+   "priority": 7.133422,
+   "selection_reason": "Editorial importance; waiting 17.0h"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5381,38 +5404,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 7.007901,
-   "selection_reason": "Editorial importance; waiting 23.0h"
-  },
-  {
-   "id": "a4e36b23cff6e135",
-   "item": {
-    "id": "a4e36b23cff6e135",
-    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-    "url": "https://arxiv.org/abs/2612.02442",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: Microsoft Research. Upvotes: 84. Abstract: The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
-    "published": "2026-12-02T00:00:00+00:00",
-    "upvotes": 84,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Microsoft Research introduces Freehand agent harness",
-   "post": "Researchers at Microsoft Research introduced Freehand, an agent harness that outscored native harnesses for Codex, Claude Code, and Gemini CLI across 11 test settings by 5.1 points on average while lowering costs by 49%.",
-   "editor_note": "Verify baseline harness parameters and test settings specified in the paper.",
-   "support": 0.93,
-   "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
-   "expires_at": "2026-12-06T00:00:00+00:00",
-   "decision": 1.33,
-   "priority": 6.931641,
-   "selection_reason": "Editorial importance; waiting 64.0h"
+   "priority": 6.993993,
+   "selection_reason": "Editorial importance; waiting 23.5h"
   },
   {
    "id": "4627e3adc3234e12",
@@ -5441,8 +5434,38 @@
    "first_seen_at": "2026-12-05T01:07:21.019342+00:00",
    "expires_at": "2026-12-11T09:17:50+00:00",
    "decision": 1.54,
-   "priority": 6.919135,
-   "selection_reason": "Editorial importance"
+   "priority": 6.947447,
+   "selection_reason": "Editorial importance; waiting 0.5h"
+  },
+  {
+   "id": "a4e36b23cff6e135",
+   "item": {
+    "id": "a4e36b23cff6e135",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.02442",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: Microsoft Research. Upvotes: 84. Abstract: The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+    "published": "2026-12-02T00:00:00+00:00",
+    "upvotes": 84,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Microsoft Research introduces Freehand agent harness",
+   "post": "Researchers at Microsoft Research introduced Freehand, an agent harness that outscored native harnesses for Codex, Claude Code, and Gemini CLI across 11 test settings by 5.1 points on average while lowering costs by 49%.",
+   "editor_note": "Verify baseline harness parameters and test settings specified in the paper.",
+   "support": 0.93,
+   "published_at": "2026-12-02T00:00:00+00:00",
+   "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
+   "expires_at": "2026-12-06T00:00:00+00:00",
+   "decision": 1.33,
+   "priority": 6.926425,
+   "selection_reason": "Editorial importance; waiting 64.5h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5469,15 +5492,12 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.863596,
-   "selection_reason": "Editorial importance; waiting 22.5h"
+   "priority": 6.849688,
+   "selection_reason": "Editorial importance; waiting 23.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://36kr.com/newsflashes/4077871040926595?f=rss": "2026-11-21T01:11:21.684174+00:00",
-  "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem": "2026-11-21T01:11:21.684174+00:00",
-  "https://www.nytimes.com/2026/11/20/us/politics/trump-data-centers-ban.html": "2026-11-21T01:38:12.196710+00:00",
   "https://www.bloomberg.com/news/articles/2026-11-20/cognition-in-talks-for-75-billion-value-with-new-funding": "2026-11-21T02:08:06.599110+00:00",
   "https://36kr.com/newsflashes/4078897791784068?f=rss": "2026-11-21T02:39:47.619068+00:00",
   "https://36kr.com/newsflashes/4078915481179273?f=rss": "2026-11-21T03:10:33.710414+00:00",
@@ -5816,64 +5836,15 @@
   "https://36kr.com/newsflashes/4097692415706371?f=rss": "2026-12-04T15:07:51.518112+00:00",
   "https://36kr.com/newsflashes/4097649637098756?f=rss": "2026-12-04T15:38:08.460410+00:00",
   "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip": "2026-12-04T17:08:21.591380+00:00",
-  "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china": "2026-12-05T01:08:38.347936+00:00"
+  "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china": "2026-12-05T01:08:38.347936+00:00",
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": "2026-12-05T01:38:20.604342+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
-  "count": 0,
+  "count": 1,
   "takes": 1
  },
  "triage": {
-  "4a59c408fca93c23": {
-   "imp": 1.19,
-   "ai": 0.96,
-   "ts": "2026-11-27T01:37:22.221989+00:00"
-  },
-  "979537701aab32eb": {
-   "imp": 0.93,
-   "ai": 0.74,
-   "ts": "2026-11-27T01:37:22.221989+00:00"
-  },
-  "8efa6deb488badf7": {
-   "imp": 0.26,
-   "ai": 0.11,
-   "ts": "2026-11-27T01:37:22.221989+00:00"
-  },
-  "fa3977588de7b079": {
-   "imp": 0.47,
-   "ai": 0.08,
-   "ts": "2026-11-27T01:37:22.221989+00:00"
-  },
-  "76bbdb411437beca": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-27T01:37:22.221989+00:00"
-  },
-  "fcc3163fd2d18e66": {
-   "imp": 0.23,
-   "ai": 0.08,
-   "ts": "2026-11-27T01:37:22.221989+00:00"
-  },
-  "2aa2e9cfe05988ec": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-11-27T01:37:22.221989+00:00"
-  },
-  "ad0346c7b1f5a50d": {
-   "imp": 0.25,
-   "ai": 0.18,
-   "ts": "2026-11-27T01:37:22.221989+00:00"
-  },
-  "a6530a0aa7cc802c": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-11-27T01:37:22.221989+00:00"
-  },
-  "0cb930984b36ee80": {
-   "imp": 0.07,
-   "ai": 0.04,
-   "ts": "2026-11-27T01:37:22.221989+00:00"
-  },
   "1dcfc0290b15addb": {
    "imp": 1.37,
    "ai": 0.91,
@@ -26078,6 +26049,46 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-05T01:07:21.019342+00:00"
+  },
+  "1df613d9bd9b396b": {
+   "imp": 1.49,
+   "ai": null,
+   "ts": "2026-12-05T01:37:23.460973+00:00"
+  },
+  "5501559500e821b4": {
+   "imp": 1.38,
+   "ai": 0.1,
+   "ts": "2026-12-05T01:37:23.460973+00:00"
+  },
+  "b1dd3df2a8df5512": {
+   "imp": 2.44,
+   "ai": 0.97,
+   "ts": "2026-12-05T01:37:23.460973+00:00"
+  },
+  "27e58e9ec7ebdf37": {
+   "imp": 1.37,
+   "ai": 0.28,
+   "ts": "2026-12-05T01:37:23.460973+00:00"
+  },
+  "4143a8c80a97eb25": {
+   "imp": 1.54,
+   "ai": 0.57,
+   "ts": "2026-12-05T01:37:23.460973+00:00"
+  },
+  "b5d235b6c8649c86": {
+   "imp": 1.15,
+   "ai": 0.18,
+   "ts": "2026-12-05T01:37:23.460973+00:00"
+  },
+  "ca6fbaed316282ba": {
+   "imp": 0.1,
+   "ai": 0.01,
+   "ts": "2026-12-05T01:37:23.460973+00:00"
+  },
+  "3a3dfde63119ef46": {
+   "imp": 0.16,
+   "ai": 0.02,
+   "ts": "2026-12-05T01:37:23.460973+00:00"
   }
  }
 }
