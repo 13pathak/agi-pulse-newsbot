@@ -1,6 +1,5 @@
 {
  "seen": {
-  "3a426d2594b75db9": "2026-11-28T12:07:24.204072+00:00",
   "53997f7a93f04996": "2026-11-28T12:37:22.095541+00:00",
   "ae2e90e03a2d6d77": "2026-11-28T13:07:21.869278+00:00",
   "22d1000c05f84238": "2026-11-28T13:07:21.869278+00:00",
@@ -1794,13 +1793,13 @@
   "e438e231074d5202": "2026-12-05T11:37:21.496218+00:00",
   "7571e61f8e0095b1": "2026-12-05T11:37:21.496218+00:00",
   "c0917fae5f51cdec": "2026-12-05T11:37:21.496218+00:00",
-  "9d848c5de039792c": "2026-12-05T11:37:21.496218+00:00"
+  "9d848c5de039792c": "2026-12-05T11:37:21.496218+00:00",
+  "1b32be3b009791b9": "2026-12-05T12:07:21.550109+00:00",
+  "577b2de0959322ed": "2026-12-05T12:07:21.550109+00:00",
+  "5a87f9b021353996": "2026-12-05T12:07:21.550109+00:00",
+  "5e637bc432df041f": "2026-12-05T12:07:21.550109+00:00"
  },
  "covered": [
-  {
-   "headline": "Gnani AI launches Evon v3.5 supporting 30 Indian languages",
-   "ts": "2026-12-03T12:07:30.921775+00:00"
-  },
   {
    "headline": "Isomorph AI secures $3.5 million seed funding",
    "ts": "2026-12-03T12:37:23.383266+00:00"
@@ -2415,11 +2414,22 @@
    "source": "Business Insider",
    "url": "https://www.businessinsider.com/nvidia-gins-team-to-confront-chip-smuggling-2026-12",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic reveals Claude pre-training loss curves and compute",
+   "ts": "2026-12-05T12:07:21.550109+00:00",
+   "importance": 7,
+   "decision": 1.76,
+   "support": 0.78,
+   "post": "Anthropic has released pre-training loss curves across generations of Claude models. The data reveals that the compute consumed during training was significantly lower than previously estimated.",
+   "source": "QbitAI",
+   "url": "https://www.qbitai.com/2026/12/515539.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 22
+  "count": 23
  },
  "pages": {
   "https://claude.com/resources/articles/claude-enterprise-security-updates": {
@@ -5415,33 +5425,32 @@
  },
  "pending": [
   {
-   "id": "5e637bc432df041f",
+   "id": "2f18305de17f1478",
    "item": {
-    "id": "5e637bc432df041f",
-    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-    "url": "https://www.qbitai.com/2026/12/515539.html",
-    "source": "QbitAI",
-    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-    "snippet": "Anthropic公开历代Claude训练底牌",
-    "published": "2026-12-05T09:19:34+00:00",
-    "images": false,
+    "id": "2f18305de17f1478",
+    "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+    "source": "Tom's Hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/B7hqdFSaj86RQFLWofVmGo-1920-80.jpg",
+    "snippet": "The pipeline feeding xAI's Colossus 2 data center vented 219 tonnes of natural gas to the atmosphere, as loss of air pressure in safety systems triggered emergency discharge",
+    "published": "2026-12-05T12:00:00+00:00",
+    "images": true,
     "category": "news",
-    "language": "zh",
     "source_cap": 3
    },
    "related": [],
    "importance": 7,
    "urgency": "routine",
-   "headline": "Anthropic reveals Claude pre-training loss curves and compute",
-   "post": "Anthropic has released pre-training loss curves across generations of Claude models. The data reveals that the compute consumed during training was significantly lower than previously estimated.",
-   "editor_note": "Check exact compute figures and specific Claude model versions included in the released training data.",
-   "support": 0.78,
-   "published_at": "2026-12-05T09:19:34+00:00",
-   "first_seen_at": "2026-12-05T10:07:24.537162+00:00",
-   "expires_at": "2026-12-06T21:19:34+00:00",
-   "decision": 1.76,
-   "priority": 7.116571,
-   "selection_reason": "Editorial importance; waiting 1.5h"
+   "headline": "xAI Colossus 2 pipeline vents 219 tonnes of natural gas",
+   "post": "A pipeline supplying xAI's Colossus 2 data center vented 219 tonnes of natural gas in 20 minutes after a loss of air pressure in safety systems triggered an emergency discharge.",
+   "editor_note": "Verify the pipeline operator, exact facility location, and whether data center operations or power generation were disrupted.",
+   "support": 0.95,
+   "published_at": "2026-12-05T12:00:00+00:00",
+   "first_seen_at": "2026-12-05T12:07:21.550109+00:00",
+   "expires_at": "2026-12-07T00:00:00+00:00",
+   "decision": 1.38,
+   "priority": 6.956593,
+   "selection_reason": "Editorial importance"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5468,8 +5477,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 6.716231,
-   "selection_reason": "Editorial importance; waiting 33.5h"
+   "priority": 6.702341,
+   "selection_reason": "Editorial importance; waiting 34.0h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5496,13 +5505,12 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.571925,
-   "selection_reason": "Editorial importance; waiting 33.0h"
+   "priority": 6.558036,
+   "selection_reason": "Editorial importance; waiting 33.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft": "2026-11-21T11:39:05.432453+00:00",
   "https://inc42.com/buzz/scaler-cofounder-anshuman-singh-unveils-ai-training-data-venture-arcfront": "2026-11-21T12:09:08.224532+00:00",
   "https://inc42.com/features/sarvams-token-factory-raises-indias-ai-inference-stakes": "2026-11-21T12:38:37.983175+00:00",
   "https://www.bloomberg.com/news/articles/2026-11-21/china-plans-to-strengthen-ai-token-standards-in-computing-push": "2026-11-21T13:08:22.777995+00:00",
@@ -5842,129 +5850,15 @@
   "https://www.qbitai.com/2026/12/515507.html": "2026-12-05T10:08:00.578430+00:00",
   "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help": "2026-12-05T10:38:06.191342+00:00",
   "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing": "2026-12-05T11:08:28.019766+00:00",
-  "https://www.businessinsider.com/nvidia-gins-team-to-confront-chip-smuggling-2026-12": "2026-12-05T11:38:52.043291+00:00"
+  "https://www.businessinsider.com/nvidia-gins-team-to-confront-chip-smuggling-2026-12": "2026-12-05T11:38:52.043291+00:00",
+  "https://www.qbitai.com/2026/12/515539.html": "2026-12-05T12:08:01.268755+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 1,
-  "takes": 20
+  "takes": 21
  },
  "triage": {
-  "ded9ada8f6c6759e": {
-   "imp": 1.46,
-   "ai": 0.93,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "440a596a64e0f066": {
-   "imp": 1.89,
-   "ai": 0.94,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "15495bc32015e578": {
-   "imp": 0.54,
-   "ai": 0.38,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "29e437c8d80431a2": {
-   "imp": 1.42,
-   "ai": 0.93,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "a42017c91feac68a": {
-   "imp": 1.35,
-   "ai": 0.91,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "63bc89be998f9e5d": {
-   "imp": 1.48,
-   "ai": 0.92,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "c91421484ee283e1": {
-   "imp": 0.15,
-   "ai": 0.12,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "97d8feb475bcf427": {
-   "imp": 0.25,
-   "ai": 0.77,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "2d7f8b4f8454af31": {
-   "imp": 1.27,
-   "ai": null,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "7ab6caabc2bc165c": {
-   "imp": 0.11,
-   "ai": 0.08,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "024f3dc83a36bd33": {
-   "imp": 0.62,
-   "ai": 0.3,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "194fcecdefb30f66": {
-   "imp": 0.45,
-   "ai": 0.07,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "117fe6a19c3ec84b": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "e1c1a507c80b45b1": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "fdb18f34d7e1c3a4": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "1877bd2a3ad0127c": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "f713bbcc14cf6bf1": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "3e7ba0e0bcfb965c": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "d2e6c90d9c20f893": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "65ee674966c9040e": {
-   "imp": 0.23,
-   "ai": 0.08,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "734ad0000f9c7e57": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "238faa8c4c6bc499": {
-   "imp": 0.24,
-   "ai": 0.05,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
-  "8089a91276fc2dec": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-11-27T12:07:37.445339+00:00"
-  },
   "dcf9162e5162c383": {
    "imp": 1.13,
    "ai": null,
@@ -24924,6 +24818,26 @@
    "imp": 0.16,
    "ai": 0.05,
    "ts": "2026-12-05T11:37:21.496218+00:00"
+  },
+  "1b32be3b009791b9": {
+   "imp": 0.94,
+   "ai": null,
+   "ts": "2026-12-05T12:07:21.550109+00:00"
+  },
+  "577b2de0959322ed": {
+   "imp": 0.87,
+   "ai": 0.85,
+   "ts": "2026-12-05T12:07:21.550109+00:00"
+  },
+  "2f18305de17f1478": {
+   "imp": 1.38,
+   "ai": 0.86,
+   "ts": "2026-12-05T12:07:21.550109+00:00"
+  },
+  "5a87f9b021353996": {
+   "imp": 0.87,
+   "ai": 0.85,
+   "ts": "2026-12-05T12:07:21.550109+00:00"
   }
  }
 }
