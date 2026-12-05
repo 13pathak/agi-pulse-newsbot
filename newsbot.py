@@ -187,6 +187,38 @@ def compose_post(body: str, source: str, url: str, include_link: bool,
     return trim_to(body, X_LIMIT - x_len(suffix)) + suffix
 
 
+# Words in a row a draft may share with its source before it counts as copied. X labels
+# clusters of near-identical posts COPYPASTA_SPAM and downranks them (xai-org/x-algorithm,
+# botmaker-rules/scarecrow/bot/BBQDuplicateTextProd.bot), and copying a press release's
+# sentence is how many accounts end up posting the same words.
+COPIED_RUN = 8
+WORD_RE = re.compile(r"[\w$%]+(?:[.,'’][\w$%]+)*")
+QUOTED_RE = re.compile(r'"[^"\n]*"|“[^”\n]*”')   # a quote or a quoted title is not copying
+
+
+def word_grams(text: str, n: int = COPIED_RUN) -> set[tuple[str, ...]]:
+    words = WORD_RE.findall(text.casefold())
+    return {tuple(words[i:i + n]) for i in range(len(words) - n + 1)}
+
+
+def copied_run(text: str, source: str | set, n: int = COPIED_RUN) -> int:
+    """The longest run of consecutive words `text` shares with `source` (a text, or its
+    word_grams), or 0 when no run of `n` words is shared. Words inside quotation marks
+    are skipped: quoting someone, or naming a paper by its full title, is fine."""
+    grams = source if isinstance(source, set) else word_grams(source, n)
+    longest = 0
+    for part in QUOTED_RE.split(text.casefold()):   # the text between quotes, piece by piece
+        words, streak = WORD_RE.findall(part), 0
+        for i in range(len(words) - n + 1):
+            streak = streak + 1 if tuple(words[i:i + n]) in grams else 0
+            longest = max(longest, streak + n - 1 if streak else 0)
+    return longest
+
+
+def copied_note(words: int) -> str:
+    return f"✏️ reword: {words} words in a row copied from the source"
+
+
 # ───────────────────────── 1. fetch feeds ─────────────────────────
 
 def fetch_hf_papers(feed: dict) -> list[dict]:
@@ -889,6 +921,8 @@ POST RULES (straight news only)
 - Do not solicit likes, replies, follows, bookmarks or reposts; no "Agree?",
   "Thoughts?" or other canned engagement questions.
 - Do NOT include a URL or trailing "via …" credit; the app handles those settings.
+- Use your own words: never reuse a sentence or eight or more words in a row from the
+  source text. X downranks near-identical posts, and many accounts copy the same line.
 
 EDITOR NOTE (separate from the X post, shown only in Telegram)
 - For each pick, supply editor_note: one short, story-specific fact for the human
@@ -1476,7 +1510,7 @@ def takes_for_thread(state: dict, pick: dict, settings: dict, now: datetime) -> 
 
 # The parts of a takes pack the thread message uses; the rest is not worth keeping in state.
 THREAD_PACK_KEYS = ("url", "source", "posts", "details", "check", "checklist", "summary_only", "written_by",
-                    "long_post")
+                    "long_post", "long_copied")
 
 
 def decision_adjustment(pick: dict, settings: dict) -> float:
@@ -1634,13 +1668,14 @@ def copyable(text: str) -> str:
 THREAD_LEADS = ("take", "news")
 
 
-def long_lines(text: str) -> list[str]:
+def long_lines(text: str, copied: int = 0) -> list[str]:
     """A longer single post, offered instead of the thread for big stories."""
     if not text:
         return []
+    note = f"; {copied_note(copied)}" if copied else ""
     return ["", "📝 <b>Long version</b> · one post instead of the thread. Over 280 characters needs "
                 "X Premium; the first two lines show before \"Show more\".",
-            copyable(text), f"<i>({x_len(text)} characters)</i>"]
+            copyable(text), f"<i>({x_len(text)} characters{note})</i>"]
 
 
 def thread_lines(takes: dict, post: str, with_details: bool = True, lead: str = "take",
@@ -1650,7 +1685,8 @@ def thread_lines(takes: dict, post: str, with_details: bool = True, lead: str = 
     optional reply: X's For You ranking rewards a point of view people reply to, quote or
     pass on, far more than a headline they like and scroll past. Lead "news" reverses it."""
     esc = html.escape
-    choices = [f"{letter}. {copyable(t['text'])} <i>({x_len(t['text'])}/280)</i>"
+    choices = [f"{letter}. {copyable(t['text'])} <i>({x_len(t['text'])}/280"
+               + (f"; {copied_note(t['copied'])}" if t.get("copied") else "") + ")</i>"
                for letter, t in zip("ABCDEFGH", takes["posts"])]
     news = [copyable(post), f"<i>({x_len(post)}/280)</i>"]
     if lead == "news":
@@ -1662,9 +1698,11 @@ def thread_lines(takes: dict, post: str, with_details: bool = True, lead: str = 
         lines += ["", "<b>Facts for another reply</b> · tap to copy"]
         for detail in takes["details"]:
             flag = " <i>(⚠️ not found in the article text, verify)</i>" if detail.get("unverified") else ""
+            if detail.get("copied"):
+                flag += f" <i>({copied_note(detail['copied'])})</i>"
             lines.append(f"• {copyable(detail['text'])}{flag}")
     if with_long:
-        lines += long_lines(takes.get("long_post", ""))
+        lines += long_lines(takes.get("long_post", ""), takes.get("long_copied", 0))
     lines.append("")
     if takes.get("summary_only"):
         lines.append("⚠️ Takes written from the summary only: the full article could not be read.")
@@ -1736,6 +1774,8 @@ def draft_text(pick: dict, post: str, has_photo: bool, takes: dict | None = None
         lines += ["<b>AI-assisted draft — review before posting</b> · tap it to copy", copyable(post),
                   f"<i>({x_len(post)}/280)</i>", ""]
     lines.append("Read the source and add your own perspective before posting.")
+    if copied := copied_run(post, " ".join([it.get("title") or "", it.get("snippet") or ""])):
+        lines.append(f"{copied_note(copied)} (the news post). Many accounts post that same line.")
     if pick.get("editor_note"):
         lines.append("Editor note (not posted): " + html.escape(pick["editor_note"]))
     if tag_line(pick.get("tag") or [], handles):

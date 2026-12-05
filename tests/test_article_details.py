@@ -93,8 +93,8 @@ def raw():
 def test_validate_drops_invented_numbers_and_decorative_pictures():
     pack = ad.validate(raw(), article(), images())
     assert [i["id"] for i in pack["album"]] == ["i2"]
-    assert pack["details"] == [{"text": "Costs $8 per million input tokens", "picture": None, "unverified": False},
-                               {"text": "Tops rivals on agentic coding", "picture": 1, "unverified": False}]
+    assert pack["details"] == [{"text": "Costs $8 per million input tokens", "picture": None, "unverified": False, "copied": 0},
+                               {"text": "Tops rivals on agentic coding", "picture": 1, "unverified": False, "copied": 0}]
     assert [p["text"] for p in pack["posts"]] == ["The model costs $8 per million tokens.",
                                                   "I think 30% faster matters more than the score.",
                                                   "It scores 88.1% on the hardest test."]

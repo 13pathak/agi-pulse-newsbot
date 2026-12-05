@@ -58,6 +58,21 @@ characters, only numbers from the article, and none of the machine-written patte
 below. No extra Gemini request is made. Takes written from a summary get no long
 version.
 
+**Copied wording.** X labels groups of posts with near-identical text `COPYPASTA_SPAM`
+and ranks them lower (`botmaker-rules/scarecrow/bot/BBQDuplicateTextProd.bot` in the same
+repository). Copying a sentence from the press release is how many accounts end up
+posting the same words. So the prompts ask for the writer's own words, and the bot
+checks every draft for 8 or more words in a row taken from the article
+(`COPIED_RUN`). Words inside quotation marks don't count, so quoting someone or giving a
+paper's full title in quotes is fine.
+
+- a take that copies is dropped if at least two others are left; otherwise it is
+  shown last, marked **✏️ reword**;
+- a long version that copies is used only if the other one fails, and is marked
+  **✏️ reword**;
+- a fact that copies is shown with **✏️ reword**;
+- the news post gets the same note when it copies the story's title or summary.
+
 An X posting link can fill only one post, and a reply needs the ID of a published
 post, which the bot cannot know without the X API. So the thread is put together by
 hand: tap a post in Telegram to copy it, paste it into X, then tap **+** in X's

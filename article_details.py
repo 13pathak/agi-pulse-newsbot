@@ -450,6 +450,8 @@ AVOID (a post with any of these reads as machine-written and is discarded)
   or click ("Thoughts?", "Agree?", "Let me know", "Repost if you"). Ending a post
   on a question counts too.
 - The words "the article" or "the post".
+- Eight or more words in a row copied from the article. Other accounts copy the same
+  sentence, and X downranks near-identical posts. Say it in your own words.
 
 - Set "image" to the id of the picture that best supports the post, or null.
 - Set "from_chart" to true if any number in the post was read from a picture
@@ -573,7 +575,9 @@ NO_LONG_SECTION = '- Not wanted for this article: set "long_posts" to [].'
 
 def pick_long_post(raw: dict, source_text: str) -> str:
     """The first long version that is the right length, uses only numbers from the
-    article and has no machine tells; empty when none qualifies."""
+    article and has no machine tells; empty when none qualifies. One that copies a run of
+    words from the article is used only when no other qualifies (render marks it)."""
+    copying = ""
     for entry in raw.get("long_posts") or []:
         if not isinstance(entry, str):
             continue
@@ -582,10 +586,13 @@ def pick_long_post(raw: dict, source_text: str) -> str:
         problems = machine_tells(text) + [f"number {n}" for n in unsupported_numbers(text, source_text)]
         if not LONG_MIN <= nb.x_len(text) <= LONG_MAX:
             problems.append(f"{nb.x_len(text)} characters")
-        if not problems:
+        if not problems and not nb.copied_run(text, source_text):
             return text
-        log.info("long post left out: %s", ", ".join(problems))
-    return ""
+        if not problems:
+            copying = copying or text
+            problems.append(f"{nb.copied_run(text, source_text)} words copied from the article")
+        log.info("long post set aside: %s", ", ".join(problems))
+    return copying
 
 
 def validate(raw: dict, article: dict, images: list[dict], keep: int = 5, max_details: int = 6) -> dict:
@@ -602,12 +609,14 @@ def validate(raw: dict, article: dict, images: list[dict], keep: int = 5, max_de
     visual = {i for i in album if kinds[i][0] in ("chart", "table", "diagram", "screenshot")}
     source_text = " ".join([article["title"], article["desc"], article["text"]])
 
+    source_grams = nb.word_grams(source_text)
     details = []
     for entry in raw.get("details") or []:
         if isinstance(entry, dict) and (text := nb.clean_text(str(entry.get("text") or ""), 240)):
             picture = number.get(entry.get("image"))
             details.append({"text": text, "picture": picture,
-                            "unverified": not picture and bool(unsupported_numbers(text, source_text))})
+                            "unverified": not picture and bool(unsupported_numbers(text, source_text)),
+                            "copied": nb.copied_run(text, source_grams)})
 
     posts, dropped = [], 0
     for entry in raw.get("posts") or []:
@@ -627,11 +636,16 @@ def validate(raw: dict, article: dict, images: list[dict], keep: int = 5, max_de
                       "picture": number.get(image_id), "verify_chart": from_chart and image_id in visual})
     if not posts:
         raise DetailsError("Gemini produced no usable drafts for this article.")
-    clean = [post for post in posts if not machine_tells(post["text"])]
+    def flawed(post: dict) -> bool:   # machine tells, or a sentence lifted from the article
+        return bool(machine_tells(post["text"])) or bool(nb.copied_run(post["text"], source_grams))
+    clean = [post for post in posts if not flawed(post)]
     if len(clean) >= 2:
-        posts = clean  # enough natural drafts: discard the ones with machine tells
+        posts = clean  # enough natural drafts: discard the flawed ones
     else:
-        posts.sort(key=lambda post: bool(machine_tells(post["text"])))
+        posts.sort(key=flawed)
+        for post in posts:   # kept anyway: say which ones need rewording
+            if copied := nb.copied_run(post["text"], source_grams):
+                post["copied"] = copied
     names = proper_nouns(source_text)
     posts.sort(key=lambda post: not has_context(post["text"], names))  # drafts that say what the news is, first
     return {"details": details[:max_details], "posts": posts[:keep], "dropped": dropped,
@@ -830,13 +844,17 @@ def build_pack(url: str, api_key: str, settings: dict, source: str = "", light: 
     if raw.get("written_by"):
         pack["written_by"] = raw["written_by"]
     if long:
-        pack["long_post"] = pick_long_post(raw, " ".join([article["title"], article["desc"], article["text"]]))
+        source_text = " ".join([article["title"], article["desc"], article["text"]])
+        pack["long_post"] = pick_long_post(raw, source_text)
+        if copied := nb.copied_run(pack["long_post"], source_text):
+            pack["long_copied"] = copied
     if settings.get("takes_judge", True) and len(pack["posts"]) > keep:
         notes = {}
         judge(pack["posts"], api_key, models, f"{article['title']}\n{article['text']}",
               settings.get("decision_model") or "", settings.get("account_profile") or "", notes)
         if not summary_only:   # a summary is too short to say what the article leaves out
             pack["checklist"] = notes.get("checklist") or []
+    pack["posts"].sort(key=lambda post: "copied" in post)   # any copied take goes last, whatever the judge said
     pack["posts"] = pack["posts"][:keep]
     pack.update(url=article["url"], title=article["title"], source=source, preview=article["preview"],
                 light=light, summary_only=summary_only)
@@ -875,6 +893,8 @@ def render(pack: dict) -> tuple[str, list[list[dict]]]:
             notes.append(f"goes with picture {post['picture']}")
         if post["verify_chart"]:
             notes.append("⚠️ number read from a chart, verify")
+        if post.get("copied"):
+            notes.append(nb.copied_note(post["copied"]))
         drafts.append(f"{n}. 💭 {esc(post['text'])} <i>({'; '.join(notes)})</i>")
     tail = []
     if pack["check"]:
@@ -885,7 +905,7 @@ def render(pack: dict) -> tuple[str, list[list[dict]]]:
         tail.append(f"Pictures are from the article. Credit them, e.g. \"Chart: {esc(pack['source'])}\".")
     if pack["dropped"]:
         tail.append(f"{pack['dropped']} draft(s) removed: they used numbers not found in the article.")
-    long = nb.long_lines(pack.get("long_post", ""))
+    long = nb.long_lines(pack.get("long_post", ""), pack.get("long_copied", 0))
     if long and len("\n".join(head + drafts + long + tail)) <= TELEGRAM_LIMIT - 40:
         drafts += long   # left out when it would push the message past Telegram's limit
 
@@ -895,6 +915,8 @@ def render(pack: dict) -> tuple[str, list[list[dict]]]:
         line = f"{letter}. {esc(detail['text'])}" + (f" <i>(picture {detail['picture']})</i>" if detail["picture"] else "")
         if detail["unverified"]:
             line += " <i>(⚠️ figure not found in the article text, verify)</i>"
+        if detail.get("copied"):
+            line += f" <i>({nb.copied_note(detail['copied'])})</i>"
         if len("\n".join(head + facts + [line] + drafts + tail)) > TELEGRAM_LIMIT - 40:
             break
         facts.append(line)
