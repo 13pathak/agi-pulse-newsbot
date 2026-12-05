@@ -1,7 +1,5 @@
 {
  "seen": {
-  "efda994b05727f87": "2026-11-28T11:07:21.232659+00:00",
-  "964c87b5f05255b6": "2026-11-28T11:07:21.232659+00:00",
   "2d66b9a2f223d46e": "2026-11-28T11:37:27.673275+00:00",
   "3a426d2594b75db9": "2026-11-28T12:07:24.204072+00:00",
   "53997f7a93f04996": "2026-11-28T12:37:22.095541+00:00",
@@ -1788,13 +1786,13 @@
   "4afda85687d2eb5e": "2026-12-05T10:37:22.310891+00:00",
   "f1ef9dab3b446bff": "2026-12-05T10:37:22.310891+00:00",
   "978c38b9bdf2f15e": "2026-12-05T10:37:22.310891+00:00",
-  "cbb1a4f0811584d7": "2026-12-05T10:37:22.310891+00:00"
+  "cbb1a4f0811584d7": "2026-12-05T10:37:22.310891+00:00",
+  "ac261975db694c73": "2026-12-05T11:07:24.956211+00:00",
+  "5aa6a1e3d3317973": "2026-12-05T11:07:24.956211+00:00",
+  "34b712404ebeec2a": "2026-12-05T11:07:24.956211+00:00",
+  "0d110e9354efd7cd": "2026-12-05T11:07:24.956211+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI holds acquisition talks with AI startup Cowboy Labs",
-   "ts": "2026-12-03T11:07:34.347642+00:00"
-  },
   {
    "headline": "Anthropic to establish applied frontier AI lab in India",
    "ts": "2026-12-03T11:37:22.126869+00:00"
@@ -2395,11 +2393,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia delays quarterly filing over control weaknesses and board probe",
+   "ts": "2026-12-05T11:07:24.956211+00:00",
+   "importance": 8,
+   "decision": 2.02,
+   "support": 0.95,
+   "post": "Nvidia delayed filing its quarterly Form 10-Q after identifying material weaknesses in internal financial reporting controls. The delay comes alongside a board investigation into CEO Jensen Huang and potential US export control violations.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 20
+  "count": 21
  },
  "pages": {
   "https://claude.com/resources/articles/claude-enterprise-security-updates": {
@@ -5395,34 +5404,6 @@
  },
  "pending": [
   {
-   "id": "0d110e9354efd7cd",
-   "item": {
-    "id": "0d110e9354efd7cd",
-    "title": "Nvidia crisis deepens as ‘material weaknesses’ in financial controls emerge, delays filing",
-    "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/4f350efd-8391-40c6-929f-2bf5c45bf640_12ef4599.jpg?itok=oZGDkQHW&v=1796463996",
-    "snippet": "Nvidia has delayed filing its quarterly report, known as Form 10-Q, after identifying “material weaknesses” in its internal controls over financial reporting, as a board investigation into chief executive Jensen Huang’s conduct also examines potential violations of US export controls. The artificial intelligence (AI) chip giant also disclosed that it was reassessing certain shipments of controlled…",
-    "published": "2026-12-05T10:19:00+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Nvidia delays quarterly filing over control weaknesses and board probe",
-   "post": "Nvidia delayed filing its quarterly Form 10-Q after identifying material weaknesses in internal financial reporting controls. The delay comes alongside a board investigation into CEO Jensen Huang and potential US export control violations.",
-   "editor_note": "Verify Nvidia's SEC disclosure regarding the nature of the internal control weaknesses and scope of the board inquiry.",
-   "support": 0.95,
-   "published_at": "2026-12-05T10:19:00+00:00",
-   "first_seen_at": "2026-12-05T10:37:22.310891+00:00",
-   "expires_at": "2026-12-06T22:19:00+00:00",
-   "decision": 2.02,
-   "priority": 8.664828,
-   "selection_reason": "Time-sensitive story"
-  },
-  {
    "id": "9d848c5de039792c",
    "item": {
     "id": "9d848c5de039792c",
@@ -5447,8 +5428,8 @@
    "first_seen_at": "2026-12-05T10:07:24.537162+00:00",
    "expires_at": "2026-12-06T22:00:01+00:00",
    "decision": 1.57,
-   "priority": 7.537251,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.554637,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "5e637bc432df041f",
@@ -5476,8 +5457,8 @@
    "first_seen_at": "2026-12-05T10:07:24.537162+00:00",
    "expires_at": "2026-12-06T21:19:34+00:00",
    "decision": 1.76,
-   "priority": 7.081857,
-   "selection_reason": "Editorial importance"
+   "priority": 7.099244,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5504,8 +5485,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 6.744002,
-   "selection_reason": "Editorial importance; waiting 32.5h"
+   "priority": 6.730093,
+   "selection_reason": "Editorial importance; waiting 33.0h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5532,13 +5513,12 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.599697,
-   "selection_reason": "Editorial importance; waiting 32.0h"
+   "priority": 6.585787,
+   "selection_reason": "Editorial importance; waiting 32.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://the-decoder.com/new-open-model-inkling-2-mini-thinks-in-loops-to-solve-problems-with-fewer-words-and-still-runs-on-a-laptop": "2026-11-21T10:39:37.999245+00:00",
   "https://inc42.com/buzz/google-commits-5-mn-to-sundar-pichais-alma-mater-iit-kharagpur": "2026-11-21T11:09:49.310340+00:00",
   "https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft": "2026-11-21T11:39:05.432453+00:00",
   "https://inc42.com/buzz/scaler-cofounder-anshuman-singh-unveils-ai-training-data-venture-arcfront": "2026-11-21T12:09:08.224532+00:00",
@@ -5878,104 +5858,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger": "2026-12-05T09:08:09.597585+00:00",
   "https://arxiv.org/abs/2612.02442": "2026-12-05T09:39:32.125046+00:00",
   "https://www.qbitai.com/2026/12/515507.html": "2026-12-05T10:08:00.578430+00:00",
-  "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help": "2026-12-05T10:38:06.191342+00:00"
+  "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help": "2026-12-05T10:38:06.191342+00:00",
+  "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing": "2026-12-05T11:08:28.019766+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 1,
-  "takes": 18
+  "takes": 19
  },
  "triage": {
-  "cdd1f201a285fd04": {
-   "imp": 0.73,
-   "ai": 0.88,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "5f0317ae2a34eb2e": {
-   "imp": 0.64,
-   "ai": 0.84,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "395088a8263008e3": {
-   "imp": 1.12,
-   "ai": 0.53,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "8e7bcbb08914f0b4": {
-   "imp": 2.34,
-   "ai": 0.98,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "fb54a2063065a256": {
-   "imp": 1.62,
-   "ai": 0.92,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "2c1360955c289a92": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "69f5cb11dcb83d47": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "ad866e7b2f779c6c": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "3314463231bd6762": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "88a3814d825d02ee": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "ce0bc924c0d09ba5": {
-   "imp": 1.37,
-   "ai": 0.48,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "6eb235f827b38054": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "c9957ba9d08dc525": {
-   "imp": 0.11,
-   "ai": 0.01,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "8a7d6919ec8fbae3": {
-   "imp": 0.11,
-   "ai": 0.01,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "ff6cdc357260422c": {
-   "imp": 0.18,
-   "ai": 0.04,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "48b40cbd9068463e": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "1b8a177b629c2243": {
-   "imp": 0.53,
-   "ai": 0.35,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
-  "04e294620efcecb3": {
-   "imp": 0.15,
-   "ai": 0.02,
-   "ts": "2026-11-27T11:07:22.911498+00:00"
-  },
   "96bc09789e60d3f2": {
    "imp": 1.1,
    "ai": 0.69,
@@ -25075,6 +24966,46 @@
    "imp": 0.08,
    "ai": 0.02,
    "ts": "2026-12-05T10:37:22.310891+00:00"
+  },
+  "ac261975db694c73": {
+   "imp": 1.22,
+   "ai": null,
+   "ts": "2026-12-05T11:07:24.956211+00:00"
+  },
+  "5aa6a1e3d3317973": {
+   "imp": 1.12,
+   "ai": 0.71,
+   "ts": "2026-12-05T11:07:24.956211+00:00"
+  },
+  "34b712404ebeec2a": {
+   "imp": 0.59,
+   "ai": 0.51,
+   "ts": "2026-12-05T11:07:24.956211+00:00"
+  },
+  "6226e2dc15918012": {
+   "imp": 0.36,
+   "ai": 0.17,
+   "ts": "2026-12-05T11:07:24.956211+00:00"
+  },
+  "3c326ebd45700017": {
+   "imp": 0.25,
+   "ai": 0.07,
+   "ts": "2026-12-05T11:07:24.956211+00:00"
+  },
+  "c2c847b81d8bbe0a": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-05T11:07:24.956211+00:00"
+  },
+  "004ccc8f83bd8686": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-05T11:07:24.956211+00:00"
+  },
+  "245dc4deb057a62f": {
+   "imp": 0.5,
+   "ai": 0.31,
+   "ts": "2026-12-05T11:07:24.956211+00:00"
   }
  }
 }
