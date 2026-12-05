@@ -1402,24 +1402,57 @@ def remember_story(state: dict, pick: dict, now: datetime) -> None:
         state["seen"][item["id"]] = now.isoformat()
 
 
-def queue_details(state: dict, pick: dict, settings: dict, now: datetime) -> None:
-    """Note a delivered story for a follow-up from its full article (article_details.py):
-    a detail pack for important official-source stories, opinion takes for the rest.
-    Inactive unless details_min_importance or takes_for_all_stories is configured."""
+def followup_entry(pick: dict, settings: dict, now: datetime) -> dict | None:
+    """The follow-up a story gets from its full article (article_details.py): a detail
+    pack for important official-source stories, opinion takes for the rest.
+    None unless details_min_importance or takes_for_all_stories is configured."""
     official = next((i for i in story_items(pick) if i.get("category") == "primary" and i.get("url")), None)
     if official and pick["importance"] >= settings.get("details_min_importance", 11):
         item, kind = official, "pack"
     elif settings.get("takes_for_all_stories") and (official or pick["item"]).get("url"):
         item, kind = official or pick["item"], "takes"
     else:
-        return
+        return None
     # Other outlets on the same story, tried in turn if this page cannot be read (paywall, block).
     alternates = [{"url": i["url"], "source": i["source"]} for i in story_items(pick)
                   if i.get("url") and i["url"] != item["url"]][:3]
-    state.setdefault("details_queue", []).append(
-        {"url": item["url"], "source": item["source"], "kind": kind, "title": item.get("title", ""),
-         "summary": clean_text(item.get("snippet", ""), 1500), "queued_at": now.isoformat(),
-         **({"alternates": alternates} if alternates else {})})
+    return {"url": item["url"], "source": item["source"], "kind": kind, "title": item.get("title", ""),
+            "summary": clean_text(item.get("snippet", ""), 1500), "queued_at": now.isoformat(),
+            **({"alternates": alternates} if alternates else {})}
+
+
+def queue_details(state: dict, pick: dict, settings: dict, now: datetime) -> None:
+    """Note a delivered story for its follow-up, sent by the next workflow step."""
+    entry = followup_entry(pick, settings, now)
+    if entry:
+        state.setdefault("details_queue", []).append(entry)
+
+
+def takes_for_thread(state: dict, pick: dict, settings: dict, now: datetime) -> dict | None:
+    """Opinion takes to send in the same message as the news draft, or None (no takes for
+    this story, the daily cap is reached or they could not be written in time). Kept on
+    the queued draft, so a failed Telegram send does not pay for them twice."""
+    if pick.get("takes_pack"):
+        return pick["takes_pack"]
+    entry = followup_entry(pick, settings, now)
+    if not entry:
+        return None
+    import article_details   # imported late: it imports this module
+    if entry["kind"] == "pack":
+        # A full pack stays separate, but past the daily pack limit an official story
+        # gets takes instead, and those belong in the thread like any other.
+        packs = article_details.daily_counts(state, now)["count"]
+        if packs < settings.get("details_max_per_day", 3):
+            return None
+    pack = article_details.thread_takes(entry, state, settings, now, os.environ.get("GEMINI_API_KEY", ""))
+    if pack:
+        pick["takes_pack"] = {**{key: pack[key] for key in THREAD_PACK_KEYS if key in pack},
+                              "entry_url": entry["url"]}
+    return pick.get("takes_pack")
+
+
+# The parts of a takes pack the thread message uses; the rest is not worth keeping in state.
+THREAD_PACK_KEYS = ("url", "source", "posts", "details", "check", "checklist", "summary_only", "written_by")
 
 
 def decision_adjustment(pick: dict, settings: dict) -> float:
@@ -1558,14 +1591,58 @@ def fact_warning(pick: dict) -> str:
             "Compare it with the source.")
 
 
-def telegram_message(pick: dict, post: str, has_photo: bool = False) -> str:
+TELEGRAM_TEXT_LIMIT = 4096
+
+
+def thread_lines(takes: dict, with_details: bool = True) -> list[str]:
+    """The reply half of a thread message: takes and facts as tap-to-copy text, since
+    an X posting link can fill only one post."""
+    esc = html.escape
+    lines = ["", "<b>2/ Reply</b> · tap a take to copy it, then tap <b>+</b> under post 1 in X and paste"]
+    for letter, post in zip("ABCDEFGH", takes["posts"]):
+        lines.append(f"{letter}. <code>{esc(post['text'])}</code> <i>({x_len(post['text'])}/280)</i>")
+    if with_details and takes.get("details"):
+        lines += ["", "<b>Facts for another reply</b> · tap to copy"]
+        for detail in takes["details"]:
+            flag = " <i>(⚠️ not found in the article text, verify)</i>" if detail.get("unverified") else ""
+            lines.append(f"• <code>{esc(detail['text'])}</code>{flag}")
+    lines.append("")
+    if takes.get("summary_only"):
+        lines.append("⚠️ Takes written from the summary only: the full article could not be read.")
+    if takes.get("written_by"):
+        lines.append("Takes: " + fallback_note(takes["written_by"]))
+    if takes.get("check"):
+        lines.append(f"🔎 <b>Check:</b> {esc(takes['check'])}")
+    if takes.get("checklist"):
+        lines.append("🧾 <b>In the article:</b> " + " · ".join(takes["checklist"]))
+    return lines
+
+
+def telegram_message(pick: dict, post: str, has_photo: bool = False, takes: dict | None = None) -> str:
+    """The Telegram draft. With `takes`, a thread: the news draft as post 1 and the
+    takes as reply options below it. Facts are left out if the message would be too long."""
+    if takes:
+        full = draft_text(pick, post, has_photo, takes, True)
+        return full if len(full) <= TELEGRAM_TEXT_LIMIT else draft_text(pick, post, has_photo, takes, False)
+    return draft_text(pick, post, has_photo)
+
+
+def draft_text(pick: dict, post: str, has_photo: bool, takes: dict | None = None,
+                           with_details: bool = True) -> str:
     it = pick["item"]
     others = sorted({r["source"] for r in pick["related"]} - {it["source"]})
     second = f" · decision model {pick['decision']:.1f}/3" if pick.get("decision") is not None else ""
     lines = [f"📰 <b>{html.escape(it['source'])}</b> · importance {pick['importance']}/10{second}",
-             f"<i>{html.escape(pick.get('headline') or it['title'])}</i>", "",
-             "<b>AI-assisted draft — review before posting</b>", html.escape(post), "",
-             f"<code>{x_len(post)}/280 characters</code>"]
+             f"<i>{html.escape(pick.get('headline') or it['title'])}</i>", ""]
+    if takes:
+        lines += ["🧵 <b>AI-assisted thread — review before posting</b>", "",
+                  "<b>1/ News</b> · the Post button opens X with this", html.escape(post),
+                  f"<i>{x_len(post)}/280 characters</i>", *thread_lines(takes, with_details)]
+        if lines[-1]:
+            lines.append("")
+    else:
+        lines += ["<b>AI-assisted draft — review before posting</b>", html.escape(post), "",
+                  f"<code>{x_len(post)}/280 characters</code>"]
     lines.append("Read the source and add your own perspective before posting.")
     if pick.get("editor_note"):
         lines.append("Editor note (not posted): " + html.escape(pick["editor_note"]))
@@ -1663,9 +1740,16 @@ def send_telegram(token: str, chat_id: str, text: str, buttons: list[list[dict]]
         if not (error.photo_rejected or error.rejected):
             raise error
         log.warning("Telegram rejected the picture (%s); sending text only", error)
+        preview = {"is_disabled": True}
+    elif photo:
+        # Too long for a caption (a thread message): show the picture as a large link
+        # preview above the text. If Telegram cannot fetch it, the text arrives without it.
+        preview = {"url": photo, "prefer_large_media": True, "show_above_text": True}
+    else:
+        preview = {"is_disabled": True}
     r = requests.post(f"{api}/sendMessage", timeout=20, json={
         "chat_id": chat_id, "text": text, "parse_mode": "HTML",
-        "link_preview_options": {"is_disabled": True},
+        "link_preview_options": preview,
         "reply_markup": {"inline_keyboard": buttons},
     })
     if not r.ok:
@@ -1840,10 +1924,27 @@ def run(dry_run: bool = False, now: datetime | None = None,
                 print(f"image: {photo}" + (f" (from {pick['photo_from']})" if pick.get("photo_from") else ""))
             delivered += 1
             continue
-        buttons = [[{"text": "✅ Post on X", "url": intent_url(post)}],
+        # The takes go in the same message, as a thread: news draft first, takes as replies.
+        takes = takes_for_thread(state, pick, s, now)
+        text = telegram_message(pick, post, bool(photo), takes)
+        if takes and len(text) > TELEGRAM_TEXT_LIMIT:
+            log.warning("thread message too long; sending the news draft alone: %s", pick["headline"])
+            takes, text = None, telegram_message(pick, post, bool(photo))
+        buttons = [[{"text": "✅ Post 1/ on X" if takes else "✅ Post on X", "url": intent_url(post)}],
                    [{"text": "📖 Read article", "url": it["url"]}]]
         try:
-            send_telegram(token, chat_id, telegram_message(pick, post, bool(photo)), buttons, photo)
+            try:
+                send_telegram(token, chat_id, text, buttons, photo)
+            except TelegramError as e:
+                if not (takes and e.rejected):
+                    raise
+                # Something in the takes made Telegram refuse the message: the news draft
+                # must still go out, and its takes follow separately.
+                log.warning("thread message rejected (%s); sending the news draft alone", e)
+                takes = None
+                pick.pop("takes_pack", None)
+                buttons[0][0]["text"] = "✅ Post on X"
+                send_telegram(token, chat_id, telegram_message(pick, post, bool(photo)), buttons, photo)
         except (TelegramError, requests.RequestException) as e:
             pick["delivery_attempts"] = pick.get("delivery_attempts", 0) + 1
             exit_code = 1   # fail the run so the problem is visible in Actions
@@ -1872,7 +1973,11 @@ def run(dry_run: bool = False, now: datetime | None = None,
         state["daily"]["count"] += 1
         delivered += 1
         remember_story(state, pick, now)
-        queue_details(state, pick, s, now)
+        if takes:
+            import article_details   # imported late: it imports this module
+            article_details.record_takes(state, takes.get("entry_url") or takes["url"], now)
+        else:
+            queue_details(state, pick, s, now)
         state["pending"].remove(pick)
         save_state(state, now, state_path)  # preserve earlier successes if a later send fails
 

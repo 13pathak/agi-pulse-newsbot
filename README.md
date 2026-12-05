@@ -12,7 +12,7 @@ An automated AI-news desk. It monitors 58 enabled sources across news outlets, l
 
 ## Features
 
-- **Opinion takes for every story:** each delivered news draft is followed by three takes written from the full article, in a conversational voice ([details](ARTICLE_DETAILS.md)). The news draft itself stays straight news.
+- **Thread-ready drafts with opinion takes:** each news draft arrives in one Telegram message laid out as an X thread: the news draft as post 1, then three takes written from the full article, in a conversational voice, as reply options to copy ([details](ARTICLE_DETAILS.md#takes-for-every-other-story-as-a-thread)). The news draft itself stays straight news.
 - **Detail packs:** official announcements scoring 7/10 or higher are followed by a [detail pack](ARTICLE_DETAILS.md): facts and figures from the full article, five drafts and the article's own charts. Send the bot any link in Telegram to get a pack for it straight away ([setup](ARTICLE_DETAILS.md#sending-links-from-telegram-one-time-setup)).
 - **Podcast clips:** new AI episodes from a channel watchlist, or any YouTube link you send, are watched by Gemini and cut into 3–5 subtitled video clips with draft posts, ready to upload to X ([details](PODCAST_MOMENTS.md)).
 - **Daily recap video:** every evening (21:00 IST by default) the day's five strongest delivered stories become one silent, captioned video of under a minute, sent to Telegram with a ready-made X post. The words on screen are your reviewed headlines and drafts, so it makes no extra Gemini request ([details](DAILY_RECAP.md)).

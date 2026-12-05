@@ -23,15 +23,38 @@ Telegram and attach it to the post yourself. The pictures belong to the
 publisher: credit them (for example "Chart: Anthropic") and reuse them at your
 own judgement.
 
-## Takes for every other story
+## Takes for every other story, as a thread
 
-With `takes_for_all_stories: true`, each news draft that does not get a full pack is
-followed by a shorter **💭 Takes** message: three opinion takes written from the full
-article, up to three details, no pictures. The news draft itself stays a straight
-summary, so you can see what happened and then choose a take to post.
+With `takes_for_all_stories: true`, each news draft that does not get a full pack
+arrives together with three opinion takes written from the full article, in **one
+Telegram message laid out as an X thread**:
 
+- **1/ News**: the straight news draft. **✅ Post 1/ on X** opens X with it filled in.
+- **2/ Reply**: the three takes, A to C, as tap-to-copy text, plus up to three facts
+  from the article for a further reply.
+- The editor note, the claim to check and the launch checklist, as before.
+
+An X posting link can fill only one post, and a reply needs the ID of a published
+post, which the bot cannot know without the X API. So the thread is put together by
+hand: tap **Post 1/ on X**, tap a take in Telegram to copy it, then tap **+** under
+post 1 in X's composer and paste it.
+
+- The takes are written by the news run just before it sends the draft: one attempt,
+  waited on for at most 150 seconds (`THREAD_TAKES_WAIT`). If they cannot be written
+  in that time (Gemini busy, an error), the news draft goes out on its own as before
+  and the takes follow as a separate **💭 Takes** message from the next workflow
+  step, which retries.
+- A story never waits on its takes and is never lost over them: if Telegram refuses
+  the combined message, the news draft is sent alone and its takes follow separately.
+- If the message would pass Telegram's 4,096-character limit, the facts are left
+  out; if it is still too long, the news draft goes alone.
+- With a picture, the message is too long for a photo caption (1,024 characters), so
+  the picture is shown as a large preview above the text. If Telegram cannot fetch
+  it, the text arrives without it.
 - Official stories below the pack threshold, or past the daily pack limit, get
-  takes instead of a pack.
+  takes in the thread instead of a pack. Stories that get a full pack still receive it as separate
+  messages after the news draft: a pack (pictures, 5–6 details and 5 drafts) is too
+  much for one message.
 - If the article cannot be read (paywall, login, browser-only page), the takes are
   written from the feed's summary and the message says so. Treat those as thinner.
 - At most `takes_max_per_day` (30) per IST day. Each one is two extra Gemini

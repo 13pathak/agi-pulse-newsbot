@@ -21,6 +21,7 @@ import os
 import random
 import re
 import sys
+import threading
 import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
@@ -44,6 +45,7 @@ QUEUE_TTL_HOURS = 12
 MAX_ATTEMPTS = 3
 PACKS_PER_RUN = 2
 RETRY_WAITS = (45, 60)         # seconds to wait before retrying a pack when Gemini is busy
+THREAD_TAKES_WAIT = 150        # seconds a news draft waits for its takes before going alone
 RETRY_BUDGET = 300             # no new wait once the queue step has run this long (step limit: 9 min)
 TELEGRAM_LIMIT = 4096
 IMAGE_TYPES = {"image/jpeg": "jpg", "image/png": "png", "image/webp": "webp"}
@@ -881,6 +883,50 @@ def build_patiently(builder, entry: dict, api_key: str, settings: dict, light: b
             sleep(wait)
 
 
+def daily_counts(state: dict, now: datetime) -> dict:
+    """Today's (IST) pack and takes counts, reset when the day changes."""
+    today = now.astimezone(nb.IST).date().isoformat()
+    daily = state.setdefault("details_daily", {"date": today, "count": 0})
+    if daily.get("date") != today:
+        daily.update(date=today, count=0, takes=0)
+    daily.setdefault("takes", 0)
+    return daily
+
+
+def thread_takes(entry: dict, state: dict, settings: dict, now: datetime, api_key: str,
+                 builder=None, wait: float = THREAD_TAKES_WAIT) -> dict | None:
+    """Takes for a news draft about to be sent, so both go out as one thread-ready
+    message. One attempt, waited on for at most `wait` seconds: on any failure or delay
+    the news bot sends the draft on its own and queues the takes for the follow-up step,
+    which retries as before. A late build is abandoned (it runs in a daemon thread)."""
+    if nb.normalize_url(entry["url"]) in state.get("details_done", {}):
+        return None
+    if daily_counts(state, now)["takes"] >= settings.get("takes_max_per_day", 30):
+        return None
+    outcome = {}
+
+    def build():
+        try:
+            outcome["pack"] = (builder or build_for_entry)(entry, api_key, settings, True)
+        except Exception as e:   # never hold up the news draft for its takes
+            outcome["error"] = e
+    worker = threading.Thread(target=build, daemon=True)
+    worker.start()
+    worker.join(wait)
+    if worker.is_alive():
+        log.warning("takes not ready after %ds; they follow separately", wait)
+        return None
+    if "error" in outcome:
+        log.warning("takes not ready for the thread (%s); they follow separately", outcome["error"])
+    return outcome.get("pack")
+
+
+def record_takes(state: dict, url: str, now: datetime) -> None:
+    """Count takes that went out inside a news message, so they are not sent again."""
+    state.setdefault("details_done", {})[nb.normalize_url(url)] = now.isoformat()
+    daily_counts(state, now)["takes"] += 1
+
+
 def process_queue(state: dict, settings: dict, now: datetime, token: str, chat_id: str, api_key: str,
                   builder=build_for_entry, sender=send_pack, persist=lambda: None, sleep=time.sleep) -> int:
     """Send follow-ups for delivered stories: detail packs for official ones, takes
@@ -891,15 +937,11 @@ def process_queue(state: dict, settings: dict, now: datetime, token: str, chat_i
     for url, stamp in list(done.items()):
         if datetime.fromisoformat(stamp) < now - timedelta(days=14):
             del done[url]
-    today = now.astimezone(nb.IST).date().isoformat()
-    daily = state.setdefault("details_daily", {"date": today, "count": 0})
-    if daily.get("date") != today:
-        daily.update(date=today, count=0, takes=0)
+    daily = daily_counts(state, now)
     if nb.in_quiet_hours(now.astimezone(nb.IST), settings.get("quiet_hours_ist")):
         return 0
     pack_limit = settings.get("details_max_per_day", 3)
     takes_limit = settings.get("takes_max_per_day", 30)
-    daily.setdefault("takes", 0)
     sent = 0
     for entry in list(queue):
         key = nb.normalize_url(entry["url"])
