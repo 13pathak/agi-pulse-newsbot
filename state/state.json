@@ -1,6 +1,5 @@
 {
  "seen": {
-  "2d66b9a2f223d46e": "2026-11-28T11:37:27.673275+00:00",
   "3a426d2594b75db9": "2026-11-28T12:07:24.204072+00:00",
   "53997f7a93f04996": "2026-11-28T12:37:22.095541+00:00",
   "ae2e90e03a2d6d77": "2026-11-28T13:07:21.869278+00:00",
@@ -1790,13 +1789,14 @@
   "ac261975db694c73": "2026-12-05T11:07:24.956211+00:00",
   "5aa6a1e3d3317973": "2026-12-05T11:07:24.956211+00:00",
   "34b712404ebeec2a": "2026-12-05T11:07:24.956211+00:00",
-  "0d110e9354efd7cd": "2026-12-05T11:07:24.956211+00:00"
+  "0d110e9354efd7cd": "2026-12-05T11:07:24.956211+00:00",
+  "3e786faff5df5256": "2026-12-05T11:37:21.496218+00:00",
+  "e438e231074d5202": "2026-12-05T11:37:21.496218+00:00",
+  "7571e61f8e0095b1": "2026-12-05T11:37:21.496218+00:00",
+  "c0917fae5f51cdec": "2026-12-05T11:37:21.496218+00:00",
+  "9d848c5de039792c": "2026-12-05T11:37:21.496218+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic to establish applied frontier AI lab in India",
-   "ts": "2026-12-03T11:37:22.126869+00:00"
-  },
   {
    "headline": "Gnani AI launches Evon v3.5 supporting 30 Indian languages",
    "ts": "2026-12-03T12:07:30.921775+00:00"
@@ -2404,11 +2404,22 @@
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia creates intelligence team to address chip smuggling",
+   "ts": "2026-12-05T11:37:21.496218+00:00",
+   "importance": 7,
+   "decision": 1.57,
+   "support": 0.95,
+   "post": "Nvidia is forming an internal team named GINS, staffed by former US intelligence officials, to track chip smuggling and assess national security risks. The unit reports to CEO Jensen Huang and will liaise with the US government.",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/nvidia-gins-team-to-confront-chip-smuggling-2026-12",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 21
+  "count": 22
  },
  "pages": {
   "https://claude.com/resources/articles/claude-enterprise-security-updates": {
@@ -5404,34 +5415,6 @@
  },
  "pending": [
   {
-   "id": "9d848c5de039792c",
-   "item": {
-    "id": "9d848c5de039792c",
-    "title": "Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know.",
-    "url": "https://www.businessinsider.com/nvidia-gins-team-to-confront-chip-smuggling-2026-12",
-    "source": "Business Insider",
-    "image": "https://i.insider.com/6b131d2c18e77727cb0caf70?format=jpeg",
-    "snippet": "Nvidia is recruiting US intelligence veterans for a new team dubbed GINS. It will assess national security risks posed by Nvidia and liaise with the government. The team will report directly to CEO Jensen Huang. Nvidia is bringing former US intelligence officials inside the company as it grapples with mounting concerns over chip smuggling. The company has formed a new team dubbed GINS — short for …",
-    "published": "2026-12-05T10:00:01+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Nvidia creates intelligence team to address chip smuggling",
-   "post": "Nvidia is forming an internal team named GINS, staffed by former US intelligence officials, to track chip smuggling and assess national security risks. The unit reports to CEO Jensen Huang and will liaise with the US government.",
-   "editor_note": "Verify the full acronym for GINS and any official statement from Nvidia regarding the team's operational scope.",
-   "support": 0.95,
-   "published_at": "2026-12-05T10:00:01+00:00",
-   "first_seen_at": "2026-12-05T10:07:24.537162+00:00",
-   "expires_at": "2026-12-06T22:00:01+00:00",
-   "decision": 1.57,
-   "priority": 7.554637,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
-  },
-  {
    "id": "5e637bc432df041f",
    "item": {
     "id": "5e637bc432df041f",
@@ -5457,8 +5440,8 @@
    "first_seen_at": "2026-12-05T10:07:24.537162+00:00",
    "expires_at": "2026-12-06T21:19:34+00:00",
    "decision": 1.76,
-   "priority": 7.099244,
-   "selection_reason": "Editorial importance; waiting 1.0h"
+   "priority": 7.116571,
+   "selection_reason": "Editorial importance; waiting 1.5h"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5485,8 +5468,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 6.730093,
-   "selection_reason": "Editorial importance; waiting 33.0h"
+   "priority": 6.716231,
+   "selection_reason": "Editorial importance; waiting 33.5h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5513,13 +5496,12 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.585787,
-   "selection_reason": "Editorial importance; waiting 32.5h"
+   "priority": 6.571925,
+   "selection_reason": "Editorial importance; waiting 33.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://inc42.com/buzz/google-commits-5-mn-to-sundar-pichais-alma-mater-iit-kharagpur": "2026-11-21T11:09:49.310340+00:00",
   "https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft": "2026-11-21T11:39:05.432453+00:00",
   "https://inc42.com/buzz/scaler-cofounder-anshuman-singh-unveils-ai-training-data-venture-arcfront": "2026-11-21T12:09:08.224532+00:00",
   "https://inc42.com/features/sarvams-token-factory-raises-indias-ai-inference-stakes": "2026-11-21T12:38:37.983175+00:00",
@@ -5859,109 +5841,15 @@
   "https://arxiv.org/abs/2612.02442": "2026-12-05T09:39:32.125046+00:00",
   "https://www.qbitai.com/2026/12/515507.html": "2026-12-05T10:08:00.578430+00:00",
   "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help": "2026-12-05T10:38:06.191342+00:00",
-  "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing": "2026-12-05T11:08:28.019766+00:00"
+  "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing": "2026-12-05T11:08:28.019766+00:00",
+  "https://www.businessinsider.com/nvidia-gins-team-to-confront-chip-smuggling-2026-12": "2026-12-05T11:38:52.043291+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 1,
-  "takes": 19
+  "takes": 20
  },
  "triage": {
-  "96bc09789e60d3f2": {
-   "imp": 1.1,
-   "ai": 0.69,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "496b6f326f12ae87": {
-   "imp": 0.62,
-   "ai": 0.33,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "16a997cb9ac7a974": {
-   "imp": 1.4,
-   "ai": 0.26,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "ad1e15d66a01752a": {
-   "imp": 1.11,
-   "ai": 0.84,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "3ba3ccc66e5e23c4": {
-   "imp": 2.19,
-   "ai": 0.94,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "9f4b9573e2514c4a": {
-   "imp": 0.22,
-   "ai": 0.06,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "1079e592491c5072": {
-   "imp": 0.37,
-   "ai": 0.33,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "67c069d5db9398aa": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "14ee73fe6eaa6a48": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "b090fc23e9f51547": {
-   "imp": 0.27,
-   "ai": 0.03,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "97e6c4c02fbd2543": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "f34024ab7eb67542": {
-   "imp": 0.19,
-   "ai": 0.04,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "d1fb37db5f8f1f8a": {
-   "imp": 0.26,
-   "ai": 0.26,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "e6f7a3b2b04a17a6": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "a8e2db6af3602798": {
-   "imp": 0.14,
-   "ai": 0.02,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "7e73b701fceb3f9f": {
-   "imp": 0.11,
-   "ai": 0.04,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "3edcc9fc4d3c92c9": {
-   "imp": 0.12,
-   "ai": 0.01,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "fef7f9152df8acc0": {
-   "imp": 0.3,
-   "ai": 0.05,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
-  "5d5579b22f46d38a": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-11-27T11:37:30.723154+00:00"
-  },
   "ded9ada8f6c6759e": {
    "imp": 1.46,
    "ai": 0.93,
@@ -25006,6 +24894,36 @@
    "imp": 0.5,
    "ai": 0.31,
    "ts": "2026-12-05T11:07:24.956211+00:00"
+  },
+  "3e786faff5df5256": {
+   "imp": 1.34,
+   "ai": null,
+   "ts": "2026-12-05T11:37:21.496218+00:00"
+  },
+  "c0917fae5f51cdec": {
+   "imp": 0.86,
+   "ai": 0.95,
+   "ts": "2026-12-05T11:37:21.496218+00:00"
+  },
+  "7571e61f8e0095b1": {
+   "imp": 1.18,
+   "ai": 0.83,
+   "ts": "2026-12-05T11:37:21.496218+00:00"
+  },
+  "e438e231074d5202": {
+   "imp": 1.27,
+   "ai": 0.78,
+   "ts": "2026-12-05T11:37:21.496218+00:00"
+  },
+  "6df6b2e6f01b1876": {
+   "imp": 0.23,
+   "ai": 0.05,
+   "ts": "2026-12-05T11:37:21.496218+00:00"
+  },
+  "b46d390660059e0e": {
+   "imp": 0.16,
+   "ai": 0.05,
+   "ts": "2026-12-05T11:37:21.496218+00:00"
   }
  }
 }
