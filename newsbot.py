@@ -901,7 +901,12 @@ TAG (separate from the X post, shown only in Telegram)
 - For each pick, supply tag: up to 3 names of the organisations or people at the
   centre of the story whom the editor could mention on X: the company or lab that
   announced it, a named executive or researcher, a paper's first author. Plain names
-  in English ("OpenAI", "Sam Altman"), never @handles or guesses at handles. Leave out outlets that only reported the story. [] if nobody fits.
+  in English ("OpenAI", "Sam Altman"), never @handles or guesses at handles.
+
+REGION
+- For each pick, supply region: "india" or "china" when the story is mainly about
+  that country's AI companies, labs, government, people or market; otherwise
+  "global". An Indian or Chinese outlet reporting a US launch is "global". Leave out outlets that only reported the story. [] if nobody fits.
 
 PAPER POSTS (items with "kind": "paper")
 - Base the post ONLY on the abstract in the blurb. Explain it in plain English
@@ -934,7 +939,7 @@ Reply with JSON only, in exactly this shape:
   "urgency": "timely", "pending_id": null, "supersedes_pending_ids": [],
   "headline": "neutral 6–10 word summary of the story", "post": "the X post",
   "editor_note": "one concrete check or angle for the human editor",
-  "tag": ["OpenAI"]}}]}}
+  "tag": ["OpenAI"], "region": "global"}}]}}
 Order picks from most to least important. Return {{"picks": []}} if nothing qualifies.
 """
 
@@ -1357,6 +1362,9 @@ def validate_draft_language(pick: dict) -> None:
             raise TranslationIncomplete(f"untranslated Chinese in {field} for {pick['item']['id']}")
 
 
+REGIONS = ("india", "china", "global")
+
+
 def select_picks(result: dict, cands: list[dict], min_importance: int, limit: int) -> list[dict]:
     by_id = {f"c{i}": c for i, c in enumerate(cands)}
     picks = []
@@ -1386,6 +1394,7 @@ def select_picks(result: dict, cands: list[dict], min_importance: int, limit: in
                       "headline": (p.get("headline") or primary["title"]).strip(), "post": post,
                       "editor_note": clean_text(note, 180) if isinstance(note, str) else "",
                       "tag": list(dict.fromkeys(t for t in tag if t))[:3],
+                      "region": p.get("region") if p.get("region") in REGIONS else "global",
                       **({"written_by": result["written_by"]} if result.get("written_by") else {})})
         validate_draft_language(picks[-1])
     picks.sort(key=lambda p: p["importance"], reverse=True)
@@ -1492,9 +1501,15 @@ def story_priority(pick: dict, now: datetime, settings: dict) -> tuple[float, st
     if dated and not urgent and pick["urgency"] in ("timely", "breaking") and age < window * 2:
         urgent = 0.5
     wait_boost = 0.75 * min(1, waiting / max(1, float(settings.get("waiting_boost_hours", 12))))
+    # Few accounts cover these regions, so a post about them faces less competition
+    # from near-identical posts in readers' feeds (X spreads out similar posts).
+    niche = pick.get("region") in (settings.get("niche_regions") or [])
+    niche_boost = float(settings.get("niche_boost", 0)) if niche else 0.0
     score = (pick["importance"] + decision_adjustment(pick, settings) + urgent + wait_boost
-             - min(1, age / lifetime))
+             + niche_boost - min(1, age / lifetime))
     reason = "Breaking development" if urgent == 2 else "Time-sensitive story" if urgent else "Editorial importance"
+    if niche_boost:
+        reason += f"; {pick['region'].title()} story, few accounts cover it"
     if waiting >= 0.5:
         reason += f"; waiting {waiting:.1f}h"
     return round(score, 6), reason
@@ -1557,7 +1572,8 @@ def enqueue_picks(state: dict, picks: list[dict], now: datetime, settings: dict)
             # Prefer a newly discovered primary source, while retaining the original clock.
             if candidate_category(item) == "primary" and candidate_category(existing["item"]) != "primary":
                 existing.update(item=item, headline=pick["headline"], post=pick["post"],
-                                editor_note=pick.get("editor_note", ""), tag=pick.get("tag", []))
+                                editor_note=pick.get("editor_note", ""), tag=pick.get("tag", []),
+                                region=pick.get("region", "global"))
                 for key in ("support", "written_by"):   # these describe the replaced draft
                     existing.pop(key, None)
                     if key in pick:
@@ -1582,6 +1598,7 @@ def enqueue_picks(state: dict, picks: list[dict], now: datetime, settings: dict)
         pending.append({"id": item["id"], "item": item, "related": related, "importance": pick["importance"],
                         "urgency": pick["urgency"], "headline": pick["headline"], "post": pick["post"],
                         "editor_note": pick.get("editor_note", ""), "tag": pick.get("tag", []),
+                        "region": pick.get("region", "global"),
                         **{key: pick[key] for key in ("support", "written_by") if key in pick},
                         "published_at": date_string(published),
                         "first_seen_at": now.isoformat(), "expires_at": expires.isoformat()})
@@ -1611,13 +1628,23 @@ def copyable(text: str) -> str:
     return f"<code>{html.escape(text)}</code>"
 
 
-def thread_lines(takes: dict, with_details: bool = True) -> list[str]:
-    """The reply half of a thread message: takes and facts as tap-to-copy text, since
-    an X posting link can fill only one post."""
+THREAD_LEADS = ("take", "news")
+
+
+def thread_lines(takes: dict, post: str, with_details: bool = True, lead: str = "take") -> list[str]:
+    """The posts of a thread message, all tap-to-copy since an X posting link can fill
+    only one post. With lead "take" (the default) a take is post 1 and the news summary an
+    optional reply: X's For You ranking rewards a point of view people reply to, quote or
+    pass on, far more than a headline they like and scroll past. Lead "news" reverses it."""
     esc = html.escape
-    lines = ["", "<b>2/ Reply</b> · pick a take"]
-    for letter, post in zip("ABCDEFGH", takes["posts"]):
-        lines.append(f"{letter}. {copyable(post['text'])} <i>({x_len(post['text'])}/280)</i>")
+    choices = [f"{letter}. {copyable(t['text'])} <i>({x_len(t['text'])}/280)</i>"
+               for letter, t in zip("ABCDEFGH", takes["posts"])]
+    news = [copyable(post), f"<i>({x_len(post)}/280)</i>"]
+    if lead == "news":
+        lines = ["<b>1/ News</b> · or use the Post button", *news, "", "<b>2/ Reply</b> · pick a take", *choices]
+    else:
+        lines = ["<b>1/ Your post</b> · pick a take (each carries the news), or use its Post button",
+                 *choices, "", "<b>2/ Reply</b> · the news in brief, if you want it", *news]
     if with_details and takes.get("details"):
         lines += ["", "<b>Facts for another reply</b> · tap to copy"]
         for detail in takes["details"]:
@@ -1653,17 +1680,29 @@ def tag_line(names: list[str], handles: dict | None) -> str:
 
 
 def telegram_message(pick: dict, post: str, has_photo: bool = False, takes: dict | None = None,
-                     handles: dict | None = None) -> str:
-    """The Telegram draft. With `takes`, a thread: the news draft as post 1 and the
-    takes as reply options below it. Facts are left out if the message would be too long."""
+                     handles: dict | None = None, lead: str = "take") -> str:
+    """The Telegram draft. With `takes`, a thread (see thread_lines for the order).
+    Facts are left out if the message would be too long."""
     if takes:
-        full = draft_text(pick, post, has_photo, takes, True, handles)
-        return full if len(full) <= TELEGRAM_TEXT_LIMIT else draft_text(pick, post, has_photo, takes, False, handles)
+        full = draft_text(pick, post, has_photo, takes, True, handles, lead)
+        return (full if len(full) <= TELEGRAM_TEXT_LIMIT
+                else draft_text(pick, post, has_photo, takes, False, handles, lead))
     return draft_text(pick, post, has_photo, handles=handles)
 
 
+def thread_buttons(post: str, takes: dict | None, lead: str, url: str) -> list[list[dict]]:
+    """Post buttons for whatever is post 1, then Read article. An X posting link opens a
+    new post, so only post 1 gets buttons; replies are copied from the message."""
+    if takes and lead != "news":
+        first = [{"text": f"✅ Post {letter} on X", "url": intent_url(t["text"])}
+                 for letter, t in zip("ABCDEFGH", takes["posts"])]
+    else:
+        first = [{"text": "✅ Post 1/ on X" if takes else "✅ Post on X", "url": intent_url(post)}]
+    return [first, [{"text": "📖 Read article", "url": url}]]
+
+
 def draft_text(pick: dict, post: str, has_photo: bool, takes: dict | None = None,
-               with_details: bool = True, handles: dict | None = None) -> str:
+               with_details: bool = True, handles: dict | None = None, lead: str = "take") -> str:
     it = pick["item"]
     others = sorted({r["source"] for r in pick["related"]} - {it["source"]})
     second = f" · decision model {pick['decision']:.1f}/3" if pick.get("decision") is not None else ""
@@ -1672,8 +1711,7 @@ def draft_text(pick: dict, post: str, has_photo: bool, takes: dict | None = None
     if takes:
         lines += ["🧵 <b>AI-assisted thread — review before posting</b>",
                   "Tap any post to copy it. In X, tap <b>+</b> to add the next one.", "",
-                  "<b>1/ News</b> · or use the Post button", copyable(post),
-                  f"<i>({x_len(post)}/280)</i>", *thread_lines(takes, with_details)]
+                  *thread_lines(takes, post, with_details, lead)]
         if lines[-1]:
             lines.append("")
     else:
@@ -2006,12 +2044,12 @@ def run(dry_run: bool = False, now: datetime | None = None,
         # The takes go in the same message, as a thread: news draft first, takes as replies.
         takes = takes_for_thread(state, pick, s, now)
         handles = config.get("x_handles") or {}
-        text = telegram_message(pick, post, bool(photo), takes, handles)
+        lead = s.get("thread_lead", "take") if s.get("thread_lead", "take") in THREAD_LEADS else "take"
+        text = telegram_message(pick, post, bool(photo), takes, handles, lead)
         if takes and len(text) > TELEGRAM_TEXT_LIMIT:
             log.warning("thread message too long; sending the news draft alone: %s", pick["headline"])
             takes, text = None, telegram_message(pick, post, bool(photo), handles=handles)
-        buttons = [[{"text": "✅ Post 1/ on X" if takes else "✅ Post on X", "url": intent_url(post)}],
-                   [{"text": "📖 Read article", "url": it["url"]}]]
+        buttons = thread_buttons(post, takes, lead, it["url"])
         try:
             try:
                 send_telegram(token, chat_id, text, buttons, photo)
@@ -2023,7 +2061,7 @@ def run(dry_run: bool = False, now: datetime | None = None,
                 log.warning("thread message rejected (%s); sending the news draft alone", e)
                 takes = None
                 pick.pop("takes_pack", None)
-                buttons[0][0]["text"] = "✅ Post on X"
+                buttons = thread_buttons(post, None, lead, it["url"])
                 if getattr(e, "photo_delivered", False):
                     photo = ""   # the picture already went out above the refused message
                 send_telegram(token, chat_id, telegram_message(pick, post, bool(photo), handles=handles),

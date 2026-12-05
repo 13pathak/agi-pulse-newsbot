@@ -422,6 +422,10 @@ POSTS (exactly {posts_count} opinion takes; the best {keep} are kept)
 - Each post follows its own shape and length from this plan, so no two read alike:
 {shape_plan}
 - Word the news differently in each post and pick a different detail each time.
+- Many accounts will post this story today. Choose angles most of them will miss:
+  the detail below the headline, what it means for builders or users in India, or
+  the question nobody in the press release answers. A post that only restates the
+  headline with an adjective is wrong.
 - Opinion only: never invent personal experience ("I tested", "I built") and
   never present a vendor's claim as independently proven.
 - At most 270 characters in total.
@@ -630,15 +634,24 @@ HUMAN_LEVELS = [
 
 
 # The decision model's guess at how the account's followers would respond, lowest first.
-# It has no engagement data: this rewards a specific, relevant point, not hype.
+# It has no engagement data: this rewards a specific, relevant point, not hype. The
+# levels follow what X's open-source For You ranking weighs most (xai-org/x-algorithm,
+# home-mixer/params/param.rs): copying the link, replies, quotes and DM shares count
+# far more than likes, and time spent reading counts too.
 REACH_LEVELS = [
     "Scrolled past: nothing specific and no stake for the reader.",
-    "Weak: accurate but flat, with no reason to react, or it asks readers to reply, share or click.",
-    "Average for this account.",
-    "Strong: a concrete figure or name up front, and a point this audience would reply to or repost.",
-    "Very strong: surprising, specific and directly relevant to this audience, with a point many "
-    "would share.",
+    "Weak: accurate but flat, or it asks readers to reply, share or click. At most a like.",
+    "Average for this account: read to the end, maybe liked.",
+    "Strong: a concrete figure or name up front and a point people would reply to, quote or "
+    "send to a friend.",
+    "Very strong: surprising, specific and directly relevant to this audience; people would quote "
+    "it with their own view or copy the link to pass it on.",
 ]
+# Extra terms in a draft's score: a point other accounts will not make, and the risk that a
+# reader taps "not interested" or mutes (X weighs those at about -56 and -59, against +0.7
+# for a like).
+DISTINCT_WEIGHT = 2.0
+TURNOFF_WEIGHT = 4.0
 DEFAULT_PROFILE = "An X account that covers AI news for a global audience with a focus on India."
 
 # Asked about the article itself. The first decides whether the rest are shown.
@@ -689,7 +702,15 @@ def decision_scores(posts: list[dict], article_text: str, api_key: str, model: s
         questions[f"reach{n}"] = {
             "type": "score", "criteria": REACH_LEVELS,
             "instructions": f"How strongly would the followers of the account described at the top "
-                            f"respond to draft {n} (replies, reposts, likes)?"}
+                            f"respond to draft {n} (replies, quotes, sending it on, reading to the end)?"}
+        questions[f"distinct{n}"] = {
+            "type": "noul",
+            "instructions": f"Many accounts will post about this news today. Does draft {n} make a "
+                            "point most of them would not make, rather than restating the headline?"}
+        questions[f"turnoff{n}"] = {
+            "type": "noul",
+            "instructions": f"Would a typical follower react to draft {n} by tapping 'not interested' "
+                            "or muting the account: generic, repetitive, preachy or machine-written?"}
     answers = nb.call_decisions(f"ACCOUNT: {(profile or DEFAULT_PROFILE).strip()}\n\nARTICLE:\n{article_text}"
                                 f"\n\nDRAFT POSTS FOR X:\n{drafts}", questions, api_key, model)
     if notes is not None:
@@ -698,8 +719,12 @@ def decision_scores(posts: list[dict], article_text: str, api_key: str, model: s
     for n in range(1, len(posts) + 1):
         facts, clear = float(answers[f"facts{n}"]["noul"]), float(answers[f"clear{n}"]["noul"])
         human, reach = float(answers[f"human{n}"]["score"]), float(answers[f"reach{n}"]["score"])
-        log.info("draft %d: facts %.2f, clear %.2f, human %.1f/4, reach %.1f/4", n, facts, clear, human, reach)
-        scores[n] = (facts >= nb.FACT_SUPPORT_MIN, clear >= 0.5, human + reach)
+        distinct = float(answers.get(f"distinct{n}", {}).get("noul", 0.5))
+        turnoff = float(answers.get(f"turnoff{n}", {}).get("noul", 0.0))
+        log.info("draft %d: facts %.2f, clear %.2f, human %.1f/4, reach %.1f/4, distinct %.2f, turn-off %.2f",
+                 n, facts, clear, human, reach, distinct, turnoff)
+        scores[n] = (facts >= nb.FACT_SUPPORT_MIN, clear >= 0.5,
+                     human + reach + DISTINCT_WEIGHT * distinct - TURNOFF_WEIGHT * turnoff)
     return scores
 
 

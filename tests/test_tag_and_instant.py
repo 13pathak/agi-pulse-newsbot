@@ -78,3 +78,21 @@ def test_fresh_big_stories_go_out_beyond_the_per_run_limit(env, monkeypatch):
     assert len(env["sent"]) == 1 + newsbot.INSTANT_EXTRA_PER_RUN     # the limit, plus at most 3 more
     left = json.loads(env["state"].read_text())["pending"]
     assert sorted(p["importance"] for p in left) == [7, 9]           # the routine story still waits
+
+
+def test_india_and_china_stories_get_a_niche_boost():
+    cands = [candidate("Lab", 1, "primary"), candidate("Lab", 2, "primary")]
+    result = {"picks": [{"primary_id": "c0", "importance": 8, "post": "Sarvam did a thing.", "region": "india"},
+                        {"primary_id": "c1", "importance": 8, "post": "Someone did a thing.", "region": "mars"}]}
+    picks = newsbot.select_picks(result, cands, 6, 5)
+    assert [p["region"] for p in picks] == ["india", "global"]          # unknown regions become global
+    queue = state()
+    settings = {"min_importance": 6, "niche_regions": ["india", "china"], "niche_boost": 0.5}
+    newsbot.enqueue_picks(queue, picks, NOW, settings)
+    india, other = sorted(queue["pending"], key=lambda p: p["region"] != "india")
+    gap = newsbot.story_priority(india, NOW, settings)[0] - newsbot.story_priority(other, NOW, settings)[0]
+    assert abs(gap - 0.5) < 1e-6
+    assert "India story, few accounts cover it" in newsbot.story_priority(india, NOW, settings)[1]
+    assert newsbot.story_priority(india, NOW, {"min_importance": 6})[0] == newsbot.story_priority(
+        other, NOW, {"min_importance": 6})[0]                              # off without the setting
+    assert '"region": "global"' in newsbot.PROMPT

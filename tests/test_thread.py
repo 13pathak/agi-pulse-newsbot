@@ -44,13 +44,15 @@ def test_news_and_takes_arrive_as_one_thread_message(env, monkeypatch):
     assert run(env) == 0
     assert len(env["sent"]) == 2 and len(calls) == 2         # one message per story, not two
     text = env["sent"][0]["text"]
-    assert "1/ News" in text and "2/ Reply" in text
+    assert text.index("1/ Your post") < text.index("A. <code>Take one") < text.index("2/ Reply")
+    assert text.index("2/ Reply") < text.index("<code>OpenAI announced GPT-6.")   # the news is the reply
     assert "A. <code>Take one about GPT-6.</code>" in text
     assert "<code>Take two &amp; &lt;more&gt;.</code>" in text   # escaped for Telegram
     assert "<code>GPT-6 costs $20 a month.</code>" in text and "Is it available today?" in text
     assert "Editor note (not posted)" in text
     keyboard = env["sent"][0]["reply_markup"]["inline_keyboard"]
-    assert keyboard[0][0]["text"] == "✅ Post 1/ on X" and len(keyboard) == 2
+    assert [b["text"] for b in keyboard[0]] == ["✅ Post A on X", "✅ Post B on X", "✅ Post C on X"]
+    assert "Take%20one%20about%20GPT-6." in keyboard[0][0]["url"] and len(keyboard) == 2
     state = json.loads(env["state"].read_text())
     assert state.get("details_queue", []) == []              # nothing left for the follow-up step
     assert state["details_daily"]["takes"] == 2
@@ -62,7 +64,7 @@ def test_failed_takes_send_the_news_alone_and_queue_them(env, monkeypatch):
     builder(monkeypatch, ad.DetailsError("paywall"))
     assert run(env) == 0
     text = env["sent"][0]["text"]
-    assert "1/ News" not in text and "AI-assisted draft" in text
+    assert "2/ Reply" not in text and "AI-assisted draft" in text
     assert env["sent"][0]["reply_markup"]["inline_keyboard"][0][0]["text"] == "✅ Post on X"
     queue = json.loads(env["state"].read_text())["details_queue"]
     assert [e["kind"] for e in queue] == ["takes", "takes"]  # the follow-up step tries again
@@ -73,7 +75,7 @@ def test_daily_takes_cap_sends_the_news_alone(env, monkeypatch):
     calls = builder(monkeypatch)
     assert run(env) == 0
     assert len(calls) == 1
-    assert "1/ News" in env["sent"][0]["text"] and "1/ News" not in env["sent"][1]["text"]
+    assert "2/ Reply" in env["sent"][0]["text"] and "2/ Reply" not in env["sent"][1]["text"]
 
 
 def test_rejected_thread_still_delivers_the_news_draft(env, monkeypatch):
@@ -207,3 +209,12 @@ def test_slow_takes_do_not_hold_up_the_news_draft():
     assert ad.thread_takes(entry, {}, {}, NOW, "k", builder=slow, wait=0.05) is None
     release.set()
     assert ad.thread_takes(entry, {}, {}, NOW, "k", builder=lambda *a: TAKES, wait=1) is TAKES
+
+
+def test_news_can_still_lead_the_thread(env, monkeypatch):
+    takes_on(env, thread_lead="news")
+    builder(monkeypatch)
+    assert run(env) == 0
+    text = env["sent"][0]["text"]
+    assert text.index("1/ News") < text.index("<code>OpenAI announced GPT-6.") < text.index("2/ Reply")
+    assert env["sent"][0]["reply_markup"]["inline_keyboard"][0][0]["text"] == "✅ Post 1/ on X"

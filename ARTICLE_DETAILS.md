@@ -29,13 +29,19 @@ With `takes_for_all_stories: true`, each news draft that does not get a full pac
 arrives together with three opinion takes written from the full article, in **one
 Telegram message laid out as an X thread**:
 
-- **1/ News**: the straight news draft. Tap it to copy it, or tap **✅ Post 1/ on X**
-  to open X with it filled in.
-- **2/ Reply**: the three takes, A to C, plus up to three facts from the article for a
-  further reply.
+- **1/ Your post**: the three takes, A to C. Each carries the news, so it stands on
+  its own. Tap one to copy it, or tap **✅ Post A/B/C on X** to open X with it filled in.
+- **2/ Reply**: the straight news summary, if you want to add it, plus up to three
+  facts from the article for a further reply.
 - Every post and fact is tap-to-copy text (shown in monospace), so you can take any of
   them in any order.
 - The editor note, the claim to check and the launch checklist, as before.
+
+Your take leads because X's open-source For You ranking
+([xai-org/x-algorithm](https://github.com/xai-org/x-algorithm), `home-mixer/params/param.rs`)
+weighs replies, quotes, DM shares and copied links far above likes, and also counts time
+spent reading. A point of view earns those; a headline mostly gets scrolled past.
+Set `thread_lead: news` in `config.yaml` to put the news summary first again.
 
 An X posting link can fill only one post, and a reply needs the ID of a published
 post, which the bot cannot know without the X API. So the thread is put together by
@@ -96,11 +102,15 @@ The aim is drafts that read as written by a person, and that do not all look ali
   A second Gemini request scores the survivors, and the top three (takes) or five
   (packs) are kept. That request goes to the model named in `decision_model`
   (`gemini-decision-1`), which does not write: it returns a probability for each
-  question. It reads the article next to the drafts and answers four questions
+  question. It reads the article next to the drafts and answers six questions
   per draft: are its facts supported by the article, is the news clear, how human
-  does it read, and how would the account's followers respond. Drafts with
+  does it read, how would the account's followers respond (replies, quotes, sending
+  it on, reading to the end), does it make a point most other accounts posting the
+  story would not, and would a follower tap "not interested" or mute. Drafts with
   unsupported facts are ranked last, then unclear ones; the rest are ordered by
-  the human and response scores added together. The response score is a guess
+  human + response + 2 × distinct − 4 × turn-off. These follow X's ranking: near-
+  identical posts are spread apart in a reader's feed, and "not interested" and mute
+  weigh about −56 and −59 against +0.7 for a like. The response score is a guess
   from the wording and from `account_profile` in `config.yaml`: the model has no
   engagement data from X. If that model fails or `decision_model` is empty, the writing model judges
   instead, without the fact check. If that fails too, the first-pass order is

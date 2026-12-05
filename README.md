@@ -47,6 +47,7 @@ Priority = importance (1–10) + urgency boost + waiting boost − age penalty:
 - **Urgency:** a dated, major breaking story (importance at least 8) gets +2 during its first 6 hours. Timely stories get +0.5 during their first 12 hours; breaking stories fall to that same boost after 6 hours. All urgency boosts then disappear. Unknown or future publication dates receive no urgency boost.
 - **Waiting:** grows from 0 to +0.75 over 12 hours in the queue, then stops growing. This helps comparable stories without making weak stories important simply because they waited.
 - **Age:** subtracts up to 1 point over the story's lifetime. Ordinary news expires after 36 hours, primary announcements after 48, policy after 72, research/papers after 96 and open-model releases after 168. Expiry starts at publication, or discovery if undated; future dates cannot extend it. Duplicate coverage never restarts the clock.
+- **Niche stories:** a story mainly about India or China (Gemini marks each story's region) gets `niche_boost` (+0.5). Few accounts cover these, so a post faces less competition: X's ranking spreads out near-identical posts in a reader's feed, so the twentieth summary of the same launch rarely surfaces.
 - **Fast lane:** a fresh story (published within `breaking_window_hours`) with importance at least `instant_min_importance` (9), or marked breaking, goes out in the run that finds it even when `max_drafts_per_run` is used up, up to three extra per run. Everything else waits its turn.
 - **Ties:** higher importance, then earlier queue entry, then a stable article ID. Expired, explicitly superseded and below-threshold stories are retired. If the queue exceeds 40 stories, retain the highest-priority ones and log the evictions.
 
@@ -193,6 +194,8 @@ All settings live in [`config.yaml`](config.yaml).
 | `max_summary_fetches` | `12` | Maximum extra article-metadata requests per run, after shortlisting. |
 | `fetch_workers` | `6` | Concurrent source fetches, bounded to 1–8. |
 | `quiet_hours_ist` | `[]` | No quiet hours. A window such as `["23:00", "06:30"]` pauses drafts (IST); the backlog is handled afterwards. |
+| `niche_regions` / `niche_boost` | `[india, china]` / `0.5` | Queue bonus for stories mainly about these regions. |
+| `thread_lead` | `take` | `take`: your take is post 1 and the news summary the reply. `news`: the reverse. |
 | `instant_min_importance` | `9` | Fresh stories at or above this, and fresh breaking ones, skip the per-run limit. Remove to turn off. |
 | `show_source` | `false` | End posts with "via <Outlet>". |
 | `include_link` | `false` | End posts with the article link. |

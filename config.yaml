@@ -4,6 +4,8 @@
 
 settings:
   max_drafts_per_run: 1        # 1 draft per run (every 30 min) gives you time to review
+  niche_regions: [india, china]   # stories mainly about these regions get niche_boost in the queue:
+  niche_boost: 0.5                # few accounts cover them, so a post faces less competition on X
   instant_min_importance: 9    # fresh stories at or above this, and fresh breaking ones, go out in the run that
                                # finds them, on top of max_drafts_per_run (remove to turn off)
   max_drafts_per_day: 0        # 0 = no daily limit; set a number (e.g. 10) to cap drafts per day
@@ -11,6 +13,7 @@ settings:
   details_min_importance: 7    # official-source stories at or above this also get a detail pack (remove to turn off)
   details_max_per_day: 6       # automatic detail packs per IST day (each has 5 drafts)
   takes_for_all_stories: true  # every other delivered story gets 3 opinion takes written from its full article
+  thread_lead: take             # take = your take is post 1 and the news summary the reply; news = the reverse
   takes_max_per_day: 50        # takes per IST day (a full day of drafts); each costs 2 Gemini requests
   takes_judge: true            # second Gemini request (decision_model below) picks the best drafts (false = skip it)
   # takes_voice: |            # optional: replace the built-in writing voice for detail-pack drafts
@@ -71,7 +74,9 @@ settings:
     An X account that covers AI news for a global audience with a focus on India.
     Followers are developers, founders, students and investors who follow AI closely.
     They respond to concrete numbers, new model releases, Indian AI news and a clear,
-    sceptical point of view. They ignore hype and vague commentary.
+    sceptical point of view. They ignore hype and vague commentary, and the same
+    headline they have already seen from bigger accounts. They follow people with a view,
+    and pass on posts that tell them something the press release does not.
 
 # Daily recap video (DAILY_RECAP.md): the strongest stories delivered since the last recap,
 # as one silent, captioned video sent to Telegram with a ready-made X post.

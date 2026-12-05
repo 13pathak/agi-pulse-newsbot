@@ -442,7 +442,7 @@ def test_decision_judge_puts_unsupported_drafts_last_and_falls_back(monkeypatch)
     notes = {}
     assert ad.judge(posts, "k", ["m"], "Article body.", "gemini-decision-1", "AI news for Indian founders.", notes)
     assert [p["text"] for p in posts] == ["a", "c", "b"]      # b reads best but its facts are unsupported
-    assert asked["model"] == "gemini-decision-1" and len(asked["questions"]) == 4 * 3 + len(ad.CHECKS)
+    assert asked["model"] == "gemini-decision-1" and len(asked["questions"]) == 6 * 3 + len(ad.CHECKS)
     assert "Article body." in asked["text"] and "DRAFT 2: b" in asked["text"]
     assert asked["text"].startswith("ACCOUNT: AI news for Indian founders.")
     assert notes["checklist"] == ["✅ price stated", "❌ available now", "❔ independent test cited",
@@ -501,3 +501,17 @@ def test_voice_can_be_set_in_config(monkeypatch):
     assert "Write like a pirate." in seen["prompt"] and "types a thought on their phone" not in seen["prompt"]
     ad.build_pack("https://x.test/a", "k", {})
     assert "types a thought on their phone" in seen["prompt"]
+
+
+def test_judge_prefers_distinct_drafts_and_penalises_turn_offs(monkeypatch):
+    def decisions(text, questions, key, model):
+        answer = {"facts": [0.9] * 3, "clear": [0.9] * 3, "human": [3.0] * 3, "reach": [3.0] * 3,
+                  "distinct": [0.1, 0.9, 0.9], "turnoff": [0.0, 0.0, 0.8]}
+        return {**{key: {"noul": 0.5} for key, _, _ in ad.CHECKS},
+                **{f"{name}{n}": {"score" if name in ("human", "reach") else "noul": values[n - 1]}
+                   for name, values in answer.items() for n in (1, 2, 3)}}
+    monkeypatch.setattr(nb, "call_decisions", decisions)
+    posts = [{"text": "a"}, {"text": "b"}, {"text": "c"}]
+    assert ad.judge(posts, "k", ["m"], "Article.", "gemini-decision-1")
+    assert [p["text"] for p in posts] == ["b", "a", "c"]   # c stands out but would make people mute
+    assert "angles most of them will miss" in ad.PROMPT
