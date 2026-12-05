@@ -1,9 +1,5 @@
 {
  "seen": {
-  "5b2ee32ea0133875": "2026-11-28T05:07:24.226279+00:00",
-  "81bc0dfa0e90fd06": "2026-11-28T05:07:24.226279+00:00",
-  "1b1ad1135220e483": "2026-11-28T05:07:24.226279+00:00",
-  "256cd61e1a96beca": "2026-11-28T05:07:24.226279+00:00",
   "42c95b28f1680f1a": "2026-11-28T05:37:21.638571+00:00",
   "43944cf20373f345": "2026-11-28T06:07:24.237350+00:00",
   "efb5b2d5617cf826": "2026-11-28T06:37:21.927444+00:00",
@@ -1771,13 +1767,16 @@
   "0b2713b1e3f47bdf": "2026-12-05T04:07:22.043776+00:00",
   "e0cba4f0f0c6d28b": "2026-12-05T04:37:20.552036+00:00",
   "df7ec576ff875788": "2026-12-05T04:37:20.552036+00:00",
-  "4053e32988f39017": "2026-12-05T04:37:20.552036+00:00"
+  "4053e32988f39017": "2026-12-05T04:37:20.552036+00:00",
+  "e4cba1386fa41ae8": "2026-12-05T05:07:25.089555+00:00",
+  "bb1cfe6e90e14346": "2026-12-05T05:07:25.089555+00:00",
+  "6fafef463a6922d4": "2026-12-05T05:07:25.089555+00:00",
+  "d2be09f8e73d8562": "2026-12-05T05:07:25.089555+00:00",
+  "3e03039b76d33f8a": "2026-12-05T05:07:25.089555+00:00",
+  "eb9fd521e5fa7ff7": "2026-12-05T05:07:25.089555+00:00",
+  "4627e3adc3234e12": "2026-12-05T05:07:25.089555+00:00"
  },
  "covered": [
-  {
-   "headline": "Tesla and SpaceX venture Terafab plans ASML order",
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
   {
    "headline": "CXMT invests in domestic edge AI chip designer",
    "ts": "2026-12-03T05:37:27.134810+00:00"
@@ -2294,11 +2293,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales",
    "category": "news"
+  },
+  {
+   "headline": "Black Forest Labs releases FLUNG 8B language flow model",
+   "ts": "2026-12-05T05:07:25.089555+00:00",
+   "importance": 7,
+   "decision": 1.54,
+   "support": 0.97,
+   "post": "Black Forest Labs has released FLUNG 8B, a 7.9-billion parameter open-weight language model using variational flow matching. The model drafts 128 text tokens at once and refines them in parallel, under a non-commercial CC BY-NC 4.0 license.",
+   "source": "Hugging Face Models",
+   "url": "https://huggingface.co/black-forest-labs/flung-8b",
+   "category": "model"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://x.ai/news/grok-bot-sales": {
@@ -5294,36 +5304,6 @@
  },
  "pending": [
   {
-   "id": "4627e3adc3234e12",
-   "item": {
-    "id": "4627e3adc3234e12",
-    "title": "black-forest-labs releases flung-8b on Hugging Face",
-    "url": "https://huggingface.co/black-forest-labs/flung-8b",
-    "source": "Hugging Face Models",
-    "kind": "model",
-    "snippet": "Open model black-forest-labs/flung-8b by black-forest-labs. Task: text-generation. Likes: 105. Model card: FLUNG 8B FLUNG is our first step into language modeling. It brings the flow models behind FLUX to text: instead of writing one token at a time, FLUNG drafts 128 tokens at once as noise and refines all of them in parallel, decoding up to 6.5 tokens per forward pass. FLUNG 8B is a 7.9B parameter (9.0B including embeddings) language flow transformer, trained with variational flow matching on about 1T tokens of open-source data and post-trained for chat. It is competitive with open-source discrete diffusion models on math, code and instruction following, and runs on a single GPU. Released as a research artifact under CC BY-NC 4.0 with the paper Towards Training Your Language Flow Model from Scratch (Abdessaied et al., Black Forest Labs, 2026). It is not intended for commercial use or production deployment. Key features 1. A flow model that works as a general-purpose language model at 8B scale , trained from scratch on open-source data only. 2. Parallel decoding: 4.8 tokens per forward pass with the default sampler and 6.5 at 32 steps with early stop, within 2 points of full 64-step denoising on every benchmark below. 3. Weights released for non-commercial research under CC BY-NC 4.0. U…",
-    "published": "2026-12-04T09:17:50+00:00",
-    "trend": 74,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/black-forest-labs/flung-8b.png",
-    "images": true,
-    "category": "model",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Black Forest Labs releases FLUNG 8B language flow model",
-   "post": "Black Forest Labs has released FLUNG 8B, a 7.9-billion parameter open-weight language model using variational flow matching. The model drafts 128 text tokens at once and refines them in parallel, under a non-commercial CC BY-NC 4.0 license.",
-   "editor_note": "Verify hardware requirements and non-commercial license terms in the accompanying research paper.",
-   "support": 0.97,
-   "published_at": "2026-12-04T09:17:50+00:00",
-   "first_seen_at": "2026-12-05T01:07:21.019342+00:00",
-   "expires_at": "2026-12-11T09:17:50+00:00",
-   "decision": 1.54,
-   "priority": 7.117045,
-   "selection_reason": "Editorial importance; waiting 3.5h"
-  },
-  {
    "id": "490cd42427d15d20",
    "item": {
     "id": "490cd42427d15d20",
@@ -5349,8 +5329,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T13:39:44+00:00",
    "decision": 1.76,
-   "priority": 7.087774,
-   "selection_reason": "Editorial importance; waiting 20.0h"
+   "priority": 7.07385,
+   "selection_reason": "Editorial importance; waiting 20.5h"
   },
   {
    "id": "ff0aca37c29f922e",
@@ -5378,8 +5358,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T20:35:11+00:00",
    "decision": 1.07,
-   "priority": 7.050111,
-   "selection_reason": "Editorial importance; waiting 20.0h"
+   "priority": 7.036188,
+   "selection_reason": "Editorial importance; waiting 20.5h"
   },
   {
    "id": "41393ee386eda607",
@@ -5407,8 +5387,8 @@
    "first_seen_at": "2026-12-05T04:37:20.552036+00:00",
    "expires_at": "2026-12-06T16:12:07+00:00",
    "decision": 1.28,
-   "priority": 6.914988,
-   "selection_reason": "Editorial importance"
+   "priority": 6.932393,
+   "selection_reason": "Editorial importance; waiting 0.5h"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5435,8 +5415,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 6.910682,
-   "selection_reason": "Editorial importance; waiting 26.5h"
+   "priority": 6.896759,
+   "selection_reason": "Editorial importance; waiting 27.0h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5465,8 +5445,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.895184,
-   "selection_reason": "Editorial importance; waiting 67.5h"
+   "priority": 6.889962,
+   "selection_reason": "Editorial importance; waiting 68.0h"
   },
   {
    "id": "3f0e92942e30fcb8",
@@ -5495,8 +5475,8 @@
    "first_seen_at": "2026-12-05T02:37:20.049728+00:00",
    "expires_at": "2026-12-08T00:00:00+00:00",
    "decision": 1.45,
-   "priority": 6.810192,
-   "selection_reason": "Editorial importance; waiting 2.0h"
+   "priority": 6.8363,
+   "selection_reason": "Editorial importance; waiting 2.5h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5523,13 +5503,12 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.766377,
-   "selection_reason": "Editorial importance; waiting 26.0h"
+   "priority": 6.752453,
+   "selection_reason": "Editorial importance; waiting 26.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://arxiv.org/abs/2611.26409": "2026-11-21T04:37:55.374825+00:00",
   "https://economictimes.indiatimes.com/tech/startups/databricks-in-early-talks-to-raise-funds-at-225-billion-valuation-wsj/articleshow/136044631.cms": "2026-11-21T05:09:19.371257+00:00",
   "https://www.leiphone.com/category/yanxishe/zjw3hyGGqzhBaPj7.html": "2026-11-21T05:39:24.851560+00:00",
   "https://arxiv.org/abs/2611.21373": "2026-11-21T06:07:57.427571+00:00",
@@ -5869,114 +5848,15 @@
   "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015": "2026-12-05T03:07:55.615944+00:00",
   "https://36kr.com/newsflashes/4098651695973634?f=rss": "2026-12-05T03:37:56.558536+00:00",
   "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform": "2026-12-05T04:09:28.782554+00:00",
-  "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales": "2026-12-05T04:37:52.957909+00:00"
+  "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales": "2026-12-05T04:37:52.957909+00:00",
+  "https://huggingface.co/black-forest-labs/flung-8b": "2026-12-05T05:07:51.577931+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 1,
-  "takes": 7
+  "takes": 8
  },
  "triage": {
-  "1ae1eb8bc35b2a79": {
-   "imp": 1.44,
-   "ai": 0.94,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "7a328ea30cbf3304": {
-   "imp": 1.28,
-   "ai": 0.93,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "04e0d10dd2a0f9de": {
-   "imp": 1.6,
-   "ai": 0.91,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "864e83f4c143b355": {
-   "imp": 2.47,
-   "ai": 0.97,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "60cdb4c2cd54e523": {
-   "imp": 1.38,
-   "ai": 0.76,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "b52c0f242857b22e": {
-   "imp": 0.75,
-   "ai": 0.56,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "408cd74b10ed61a1": {
-   "imp": 0.15,
-   "ai": 0.04,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "18028c0bea0f94fd": {
-   "imp": 0.22,
-   "ai": 0.04,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "9a07ba0a0761e53e": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "d7ad646fcd9d103d": {
-   "imp": 0.14,
-   "ai": 0.01,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "4e8d4a29f38decba": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "b3770d46c147bc88": {
-   "imp": 0.2,
-   "ai": 0.02,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "18c374c886c713c3": {
-   "imp": 0.19,
-   "ai": 0.03,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "e4354596f3533e51": {
-   "imp": 0.72,
-   "ai": 0.48,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "ab6fce24bc68fbb8": {
-   "imp": 0.23,
-   "ai": 0.04,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "5d4e8a3a8f90079a": {
-   "imp": 0.11,
-   "ai": 0.01,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "c348231f820d8bfe": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "961c35462ccccb46": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "bd4980e9dc7ad868": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
-  "a0eb5e07104b9309": {
-   "imp": 1.8,
-   "ai": 0.28,
-   "ts": "2026-11-27T05:07:24.732633+00:00"
-  },
   "e5ad0122332ae693": {
    "imp": 0.64,
    "ai": 0.78,
@@ -25896,6 +25776,51 @@
    "imp": 0.08,
    "ai": 0.03,
    "ts": "2026-12-05T04:37:20.552036+00:00"
+  },
+  "eb9fd521e5fa7ff7": {
+   "imp": 0.42,
+   "ai": 0.24,
+   "ts": "2026-12-05T05:07:25.089555+00:00"
+  },
+  "3e03039b76d33f8a": {
+   "imp": 0.87,
+   "ai": 0.79,
+   "ts": "2026-12-05T05:07:25.089555+00:00"
+  },
+  "6fafef463a6922d4": {
+   "imp": 1.39,
+   "ai": 0.83,
+   "ts": "2026-12-05T05:07:25.089555+00:00"
+  },
+  "594917ee722c2b6f": {
+   "imp": 0.41,
+   "ai": 0.11,
+   "ts": "2026-12-05T05:07:25.089555+00:00"
+  },
+  "bb1cfe6e90e14346": {
+   "imp": 1.74,
+   "ai": 0.99,
+   "ts": "2026-12-05T05:07:25.089555+00:00"
+  },
+  "e4cba1386fa41ae8": {
+   "imp": 2.11,
+   "ai": 0.95,
+   "ts": "2026-12-05T05:07:25.089555+00:00"
+  },
+  "d2be09f8e73d8562": {
+   "imp": 1.1,
+   "ai": 0.89,
+   "ts": "2026-12-05T05:07:25.089555+00:00"
+  },
+  "fbcb4697fefdcfba": {
+   "imp": 0.35,
+   "ai": 0.08,
+   "ts": "2026-12-05T05:07:25.089555+00:00"
+  },
+  "eb2056a2ae74a1d1": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-05T05:07:25.089555+00:00"
   }
  }
 }
