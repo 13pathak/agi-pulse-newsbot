@@ -1594,18 +1594,23 @@ def fact_warning(pick: dict) -> str:
 TELEGRAM_TEXT_LIMIT = 4096
 
 
+def copyable(text: str) -> str:
+    """Text Telegram copies with one tap (monospace), escaped for its HTML."""
+    return f"<code>{html.escape(text)}</code>"
+
+
 def thread_lines(takes: dict, with_details: bool = True) -> list[str]:
     """The reply half of a thread message: takes and facts as tap-to-copy text, since
     an X posting link can fill only one post."""
     esc = html.escape
-    lines = ["", "<b>2/ Reply</b> · tap a take to copy it, then tap <b>+</b> under post 1 in X and paste"]
+    lines = ["", "<b>2/ Reply</b> · pick a take"]
     for letter, post in zip("ABCDEFGH", takes["posts"]):
-        lines.append(f"{letter}. <code>{esc(post['text'])}</code> <i>({x_len(post['text'])}/280)</i>")
+        lines.append(f"{letter}. {copyable(post['text'])} <i>({x_len(post['text'])}/280)</i>")
     if with_details and takes.get("details"):
         lines += ["", "<b>Facts for another reply</b> · tap to copy"]
         for detail in takes["details"]:
             flag = " <i>(⚠️ not found in the article text, verify)</i>" if detail.get("unverified") else ""
-            lines.append(f"• <code>{esc(detail['text'])}</code>{flag}")
+            lines.append(f"• {copyable(detail['text'])}{flag}")
     lines.append("")
     if takes.get("summary_only"):
         lines.append("⚠️ Takes written from the summary only: the full article could not be read.")
@@ -1635,14 +1640,15 @@ def draft_text(pick: dict, post: str, has_photo: bool, takes: dict | None = None
     lines = [f"📰 <b>{html.escape(it['source'])}</b> · importance {pick['importance']}/10{second}",
              f"<i>{html.escape(pick.get('headline') or it['title'])}</i>", ""]
     if takes:
-        lines += ["🧵 <b>AI-assisted thread — review before posting</b>", "",
-                  "<b>1/ News</b> · the Post button opens X with this", html.escape(post),
-                  f"<i>{x_len(post)}/280 characters</i>", *thread_lines(takes, with_details)]
+        lines += ["🧵 <b>AI-assisted thread — review before posting</b>",
+                  "Tap any post to copy it. In X, tap <b>+</b> to add the next one.", "",
+                  "<b>1/ News</b> · or use the Post button", copyable(post),
+                  f"<i>({x_len(post)}/280)</i>", *thread_lines(takes, with_details)]
         if lines[-1]:
             lines.append("")
     else:
-        lines += ["<b>AI-assisted draft — review before posting</b>", html.escape(post), "",
-                  f"<code>{x_len(post)}/280 characters</code>"]
+        lines += ["<b>AI-assisted draft — review before posting</b> · tap it to copy", copyable(post),
+                  f"<i>({x_len(post)}/280)</i>", ""]
     lines.append("Read the source and add your own perspective before posting.")
     if pick.get("editor_note"):
         lines.append("Editor note (not posted): " + html.escape(pick["editor_note"]))
@@ -1726,7 +1732,17 @@ def send_telegram(token: str, chat_id: str, text: str, buttons: list[list[dict]]
     A transport timeout has an unknown delivery outcome, so don't immediately send twice.
     """
     api = f"https://api.telegram.org/bot{token}"
-    if photo and len(text) <= 1024:   # Telegram's caption limit
+    if photo and len(text) > 1024:
+        # Too long for a caption (a thread message): the picture goes as its own photo
+        # just above the text, so it can be saved or copied like any Telegram photo.
+        send_photo_alone(api, chat_id, photo)
+        try:
+            send_text(api, chat_id, text, buttons)
+        except (TelegramError, requests.RequestException) as e:
+            e.photo_delivered = True   # don't send the picture again with the retry
+            raise
+        return
+    if photo:
         try:
             r = requests.post(f"{api}/sendPhoto", timeout=30, json={
                 "chat_id": chat_id, "photo": photo, "caption": text, "parse_mode": "HTML",
@@ -1740,20 +1756,34 @@ def send_telegram(token: str, chat_id: str, text: str, buttons: list[list[dict]]
         if not (error.photo_rejected or error.rejected):
             raise error
         log.warning("Telegram rejected the picture (%s); sending text only", error)
-        preview = {"is_disabled": True}
-    elif photo:
-        # Too long for a caption (a thread message): show the picture as a large link
-        # preview above the text. If Telegram cannot fetch it, the text arrives without it.
-        preview = {"url": photo, "prefer_large_media": True, "show_above_text": True}
-    else:
-        preview = {"is_disabled": True}
+    send_text(api, chat_id, text, buttons)
+
+
+def send_text(api: str, chat_id: str, text: str, buttons: list[list[dict]]) -> None:
     r = requests.post(f"{api}/sendMessage", timeout=20, json={
         "chat_id": chat_id, "text": text, "parse_mode": "HTML",
-        "link_preview_options": preview,
+        "link_preview_options": {"is_disabled": True},
         "reply_markup": {"inline_keyboard": buttons},
     })
     if not r.ok:
         raise TelegramError.from_response(r)
+
+
+def send_photo_alone(api: str, chat_id: str, photo: str) -> None:
+    """A picture without caption, ahead of a long draft. A picture problem never stops
+    the draft: a rejected or slow picture is logged and the text goes on its own.
+    Destination, rate-limit and service errors still stop delivery, as for any send."""
+    try:
+        r = requests.post(f"{api}/sendPhoto", timeout=30, json={"chat_id": chat_id, "photo": photo})
+    except requests.ReadTimeout:
+        log.warning("picture send timed out (it may still arrive); sending the draft")
+        return
+    if r.ok:
+        return
+    error = TelegramError.from_response(r)
+    if not (error.photo_rejected or error.rejected):
+        raise error
+    log.warning("Telegram rejected the picture (%s); sending the draft without it", error)
 
 
 def retire_undeliverable(state: dict, pick: dict, now: datetime, error: Exception) -> None:
@@ -1944,6 +1974,8 @@ def run(dry_run: bool = False, now: datetime | None = None,
                 takes = None
                 pick.pop("takes_pack", None)
                 buttons[0][0]["text"] = "✅ Post on X"
+                if getattr(e, "photo_delivered", False):
+                    photo = ""   # the picture already went out above the refused message
                 send_telegram(token, chat_id, telegram_message(pick, post, bool(photo)), buttons, photo)
         except (TelegramError, requests.RequestException) as e:
             pick["delivery_attempts"] = pick.get("delivery_attempts", 0) + 1
@@ -1952,6 +1984,8 @@ def run(dry_run: bool = False, now: datetime | None = None,
                 retire_undeliverable(state, pick, now, e)
                 save_state(state, now, state_path)
                 continue   # this draft is the problem; try the next one
+            if getattr(e, "photo_delivered", False):
+                pick["text_only"] = True   # the picture went out; the retry sends only the text
             if isinstance(e, PhotoTimeout):
                 # The picture may have been delivered, so don't resend now; next run
                 # sends text only, so a bad image host can't block the queue.

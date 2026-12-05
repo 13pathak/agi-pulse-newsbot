@@ -29,15 +29,18 @@ With `takes_for_all_stories: true`, each news draft that does not get a full pac
 arrives together with three opinion takes written from the full article, in **one
 Telegram message laid out as an X thread**:
 
-- **1/ News**: the straight news draft. **✅ Post 1/ on X** opens X with it filled in.
-- **2/ Reply**: the three takes, A to C, as tap-to-copy text, plus up to three facts
-  from the article for a further reply.
+- **1/ News**: the straight news draft. Tap it to copy it, or tap **✅ Post 1/ on X**
+  to open X with it filled in.
+- **2/ Reply**: the three takes, A to C, plus up to three facts from the article for a
+  further reply.
+- Every post and fact is tap-to-copy text (shown in monospace), so you can take any of
+  them in any order.
 - The editor note, the claim to check and the launch checklist, as before.
 
 An X posting link can fill only one post, and a reply needs the ID of a published
 post, which the bot cannot know without the X API. So the thread is put together by
-hand: tap **Post 1/ on X**, tap a take in Telegram to copy it, then tap **+** under
-post 1 in X's composer and paste it.
+hand: tap a post in Telegram to copy it, paste it into X, then tap **+** in X's
+composer for the next one.
 
 - The takes are written by the news run just before it sends the draft: one attempt,
   waited on for at most 150 seconds (`THREAD_TAKES_WAIT`). If they cannot be written
@@ -49,8 +52,9 @@ post 1 in X's composer and paste it.
 - If the message would pass Telegram's 4,096-character limit, the facts are left
   out; if it is still too long, the news draft goes alone.
 - With a picture, the message is too long for a photo caption (1,024 characters), so
-  the picture is shown as a large preview above the text. If Telegram cannot fetch
-  it, the text arrives without it.
+  the picture arrives as its own photo just above the message, ready to save or
+  copy. A rejected or slow picture never holds up the text, and if the text fails
+  after the picture went out, the retry sends only the text.
 - Official stories below the pack threshold, or past the daily pack limit, get
   takes in the thread instead of a pack. Stories that get a full pack still receive it as separate
   messages after the news draft: a pack (pictures, 5–6 details and 5 drafts) is too
