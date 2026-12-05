@@ -1,6 +1,5 @@
 {
  "seen": {
-  "43944cf20373f345": "2026-11-28T06:07:24.237350+00:00",
   "efb5b2d5617cf826": "2026-11-28T06:37:21.927444+00:00",
   "1d17e03a65e60c91": "2026-11-28T07:07:20.887265+00:00",
   "895ea84045eb13ea": "2026-11-28T07:07:20.887265+00:00",
@@ -1775,13 +1774,11 @@
   "eb9fd521e5fa7ff7": "2026-12-05T05:07:25.089555+00:00",
   "4627e3adc3234e12": "2026-12-05T05:07:25.089555+00:00",
   "9d768a6de0568fb6": "2026-12-05T05:37:31.834909+00:00",
-  "490cd42427d15d20": "2026-12-05T05:37:31.834909+00:00"
+  "490cd42427d15d20": "2026-12-05T05:37:31.834909+00:00",
+  "b38dc8f8c4e06d2e": "2026-12-05T06:07:29.092917+00:00",
+  "b84b2f2bf12b8ec5": "2026-12-05T06:07:29.092917+00:00"
  },
  "covered": [
-  {
-   "headline": "Premji Invest launches $1.5 billion fund for AI and hardware",
-   "ts": "2026-12-03T06:07:23.820296+00:00"
-  },
   {
    "headline": "Tech coalition urges urgent migration to post-quantum cryptography",
    "ts": "2026-12-03T06:37:34.741444+00:00"
@@ -2312,11 +2309,22 @@
    "source": "QbitAI",
    "url": "https://www.qbitai.com/2026/12/514888.html",
    "category": "news"
+  },
+  {
+   "headline": "Crypto markets drop $200B after NSA artificial intelligence warning",
+   "ts": "2026-12-05T06:07:29.092917+00:00",
+   "importance": 7,
+   "decision": 1.6,
+   "support": 0.93,
+   "post": "Cryptocurrency assets fell by $200 billion following an NSA warning over AI threats to encryption. Industry executives urged immediate system upgrades while attempting to calm investor concerns about near-term security risks.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 10
+  "count": 11
  },
  "pages": {
   "https://x.ai/news/grok-bot-sales": {
@@ -5337,8 +5345,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T20:35:11+00:00",
    "decision": 1.07,
-   "priority": 7.022247,
-   "selection_reason": "Editorial importance; waiting 21.0h"
+   "priority": 7.008379,
+   "selection_reason": "Editorial importance; waiting 21.5h"
   },
   {
    "id": "41393ee386eda607",
@@ -5366,66 +5374,8 @@
    "first_seen_at": "2026-12-05T04:37:20.552036+00:00",
    "expires_at": "2026-12-06T16:12:07+00:00",
    "decision": 1.28,
-   "priority": 6.949819,
-   "selection_reason": "Editorial importance; waiting 1.0h"
-  },
-  {
-   "id": "a4e36b23cff6e135",
-   "item": {
-    "id": "a4e36b23cff6e135",
-    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-    "url": "https://arxiv.org/abs/2612.02442",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: Microsoft Research. Upvotes: 84. Abstract: The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
-    "published": "2026-12-02T00:00:00+00:00",
-    "upvotes": 84,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Microsoft Research introduces Freehand agent harness",
-   "post": "Researchers at Microsoft Research introduced Freehand, an agent harness that outscored native harnesses for Codex, Claude Code, and Gemini CLI across 11 test settings by 5.1 points on average while lowering costs by 49%.",
-   "editor_note": "Verify baseline harness parameters and test settings specified in the paper.",
-   "support": 0.93,
-   "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
-   "expires_at": "2026-12-06T00:00:00+00:00",
-   "decision": 1.33,
-   "priority": 6.884734,
-   "selection_reason": "Editorial importance; waiting 68.5h"
-  },
-  {
-   "id": "3d01fdb19e4f84d2",
-   "item": {
-    "id": "3d01fdb19e4f84d2",
-    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
-    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
-    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
-    "published": "2026-12-04T02:00:25+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Macau hosts global tech and AI robotics exhibition",
-   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
-   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
-   "support": 0.84,
-   "published_at": "2026-12-04T02:00:25+00:00",
-   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
-   "expires_at": "2026-12-05T14:00:25+00:00",
-   "decision": 1.2,
-   "priority": 6.882818,
-   "selection_reason": "Editorial importance; waiting 27.5h"
+   "priority": 6.967154,
+   "selection_reason": "Editorial importance; waiting 1.5h"
   },
   {
    "id": "3f0e92942e30fcb8",
@@ -5454,8 +5404,66 @@
    "first_seen_at": "2026-12-05T02:37:20.049728+00:00",
    "expires_at": "2026-12-08T00:00:00+00:00",
    "decision": 1.45,
-   "priority": 6.862439,
-   "selection_reason": "Editorial importance; waiting 3.0h"
+   "priority": 6.888441,
+   "selection_reason": "Editorial importance; waiting 3.5h"
+  },
+  {
+   "id": "a4e36b23cff6e135",
+   "item": {
+    "id": "a4e36b23cff6e135",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.02442",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: Microsoft Research. Upvotes: 84. Abstract: The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+    "published": "2026-12-02T00:00:00+00:00",
+    "upvotes": 84,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Microsoft Research introduces Freehand agent harness",
+   "post": "Researchers at Microsoft Research introduced Freehand, an agent harness that outscored native harnesses for Codex, Claude Code, and Gemini CLI across 11 test settings by 5.1 points on average while lowering costs by 49%.",
+   "editor_note": "Verify baseline harness parameters and test settings specified in the paper.",
+   "support": 0.93,
+   "published_at": "2026-12-02T00:00:00+00:00",
+   "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
+   "expires_at": "2026-12-06T00:00:00+00:00",
+   "decision": 1.33,
+   "priority": 6.879534,
+   "selection_reason": "Editorial importance; waiting 69.0h"
+  },
+  {
+   "id": "3d01fdb19e4f84d2",
+   "item": {
+    "id": "3d01fdb19e4f84d2",
+    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
+    "source": "South China Morning Post",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
+    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
+    "published": "2026-12-04T02:00:25+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Macau hosts global tech and AI robotics exhibition",
+   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
+   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
+   "support": 0.84,
+   "published_at": "2026-12-04T02:00:25+00:00",
+   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
+   "expires_at": "2026-12-05T14:00:25+00:00",
+   "decision": 1.2,
+   "priority": 6.86895,
+   "selection_reason": "Editorial importance; waiting 28.0h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5482,14 +5490,12 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.738512,
-   "selection_reason": "Editorial importance; waiting 27.0h"
+   "priority": 6.724644,
+   "selection_reason": "Editorial importance; waiting 27.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.leiphone.com/category/yanxishe/zjw3hyGGqzhBaPj7.html": "2026-11-21T05:39:24.851560+00:00",
-  "https://arxiv.org/abs/2611.21373": "2026-11-21T06:07:57.427571+00:00",
   "https://metr.org/blog/2026-11-20-q4-2026-capability-update": "2026-11-21T06:40:51.162892+00:00",
   "https://www.indiatoday.in/technology/news/story/google-gives-iit-kharagpur-5-million-for-ai-research-sundar-pichai-shares-emotional-link-3043759-2026-11-21": "2026-11-21T07:07:58.959798+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-helped-amd-improve-its-upcoming-flagship-gpu-design-by-14-percent-ppa-gpt-models-also-helping-lisa-sus-outfit-boost-its-new-cpus": "2026-11-21T07:37:34.338779+00:00",
@@ -5828,109 +5834,15 @@
   "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform": "2026-12-05T04:09:28.782554+00:00",
   "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales": "2026-12-05T04:37:52.957909+00:00",
   "https://huggingface.co/black-forest-labs/flung-8b": "2026-12-05T05:07:51.577931+00:00",
-  "https://www.qbitai.com/2026/12/514888.html": "2026-12-05T05:37:59.293919+00:00"
+  "https://www.qbitai.com/2026/12/514888.html": "2026-12-05T05:37:59.293919+00:00",
+  "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning": "2026-12-05T06:08:42.768382+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 1,
-  "takes": 9
+  "takes": 10
  },
  "triage": {
-  "22df109b65d8d992": {
-   "imp": 0.49,
-   "ai": 0.84,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "5ad0c83c5fe9110c": {
-   "imp": 0.7,
-   "ai": 0.96,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "a4efc93a02d20210": {
-   "imp": 1.54,
-   "ai": 0.95,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "6a4696952513d4e6": {
-   "imp": 1.63,
-   "ai": 0.87,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "ac96762828e7aac4": {
-   "imp": 0.47,
-   "ai": 0.21,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "81c7402b92ff6c29": {
-   "imp": 1.32,
-   "ai": null,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "9b5c59fab9abf8f9": {
-   "imp": 0.36,
-   "ai": 0.09,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "8b47cad7c9aff199": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "755aa823de8d9095": {
-   "imp": 1.64,
-   "ai": 0.97,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "296638941dd313b5": {
-   "imp": 0.19,
-   "ai": 0.04,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "5496f9bd56ef5d0a": {
-   "imp": 0.35,
-   "ai": 0.11,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "c563053a693442f0": {
-   "imp": 0.19,
-   "ai": 0.06,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "4caa774fe8ab25d3": {
-   "imp": 1.7,
-   "ai": 0.97,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "3a647f1c5d1497ce": {
-   "imp": 0.16,
-   "ai": 0.04,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "f2c3e94bb420347d": {
-   "imp": 0.56,
-   "ai": 0.21,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "653ba49dcea18a76": {
-   "imp": 0.19,
-   "ai": 0.04,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "05fe386cadbecb54": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "17bbf00fec643014": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
-  "2801e48e10f1dadf": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-27T06:07:24.327279+00:00"
-  },
   "b275d9614dbbfbc1": {
    "imp": 1.06,
    "ai": 0.45,
@@ -25675,6 +25587,31 @@
    "imp": 0.12,
    "ai": 0.03,
    "ts": "2026-12-05T05:37:31.834909+00:00"
+  },
+  "b84b2f2bf12b8ec5": {
+   "imp": 1.6,
+   "ai": 0.52,
+   "ts": "2026-12-05T06:07:29.092917+00:00"
+  },
+  "b38dc8f8c4e06d2e": {
+   "imp": 1.58,
+   "ai": 0.91,
+   "ts": "2026-12-05T06:07:29.092917+00:00"
+  },
+  "b2db167687b4322b": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-05T06:07:29.092917+00:00"
+  },
+  "9954c8bc76abf2fc": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-05T06:07:29.092917+00:00"
+  },
+  "7f859eecb37f9f14": {
+   "imp": 0.1,
+   "ai": 0.01,
+   "ts": "2026-12-05T06:07:29.092917+00:00"
   }
  }
 }
