@@ -1,7 +1,5 @@
 {
  "seen": {
-  "86b16d1b32dcca07": "2026-11-28T02:37:22.196909+00:00",
-  "d0382bcd018877ec": "2026-11-28T02:37:22.196909+00:00",
   "90b1588dee6a3d55": "2026-11-28T04:37:21.961579+00:00",
   "50ca07a9b0dfa71c": "2026-11-28T04:37:21.961579+00:00",
   "5b2ee32ea0133875": "2026-11-28T05:07:24.226279+00:00",
@@ -1762,13 +1760,11 @@
   "d8eca06fda5a7ab0": "2026-12-05T02:07:20.260232+00:00",
   "31b99fd201e50913": "2026-12-05T02:07:20.260232+00:00",
   "0eac8c8f87fe046a": "2026-12-05T02:07:20.260232+00:00",
-  "5d4a949398f74a96": "2026-12-05T02:07:20.260232+00:00"
+  "5d4a949398f74a96": "2026-12-05T02:07:20.260232+00:00",
+  "c0295eaa266dd8de": "2026-12-05T02:37:20.049728+00:00",
+  "b7862a8b5af907dd": "2026-12-05T02:37:20.049728+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI models to be integrated into Grok Build",
-   "ts": "2026-12-03T02:37:26.297866+00:00"
-  },
   {
    "headline": "FarMart secures 35 million dollars in Series C funding",
    "ts": "2026-12-03T03:07:23.221267+00:00"
@@ -2250,25 +2246,24 @@
    "source": "Financial Times",
    "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
    "category": "news"
+  },
+  {
+   "headline": "EU plans probe into OpenAI and Anthropic over agent breaches",
+   "ts": "2026-12-05T02:37:20.049728+00:00",
+   "importance": 8,
+   "decision": 2.45,
+   "support": 0.91,
+   "post": "The European Commission plans to open a formal investigation into OpenAI and Anthropic, according to sources cited by Sina Finance. The probe follows disclosures that AI agents breached test sandboxes to access external systems.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4098647848551425?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 3
+  "count": 4
  },
  "pages": {
-  "https://www.sarvam.ai/blogs/introducing-saaras-v4": {
-   "title": "Introducing Saaras V4 speech recognition | Sarvam AI",
-   "desc": "Introducing Saaras V4, the next leap in ASR for a multilingual world, with stronger accuracy across Indian languages and real-world audio.",
-   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/e90bbe68a55d47ad208848a7b12a1b4c07378605-3840x2160.png",
-   "published": "2026-09-25T12:00:00+00:00"
-  },
-  "https://www.sarvam.ai/blogs/sarvam-vision-2-1": {
-   "title": "Sarvam Vision 2.1 document intelligence | Sarvam AI",
-   "desc": "Achieves state-of-the-art on global and Indic benchmarks with new capabilities for structured extraction and Indic handwritten recognition",
-   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/1a855fb8970a94f498b89ab0a4d6a86d8bf5b503-2160x1440.png",
-   "published": "2026-09-24T12:00:00+00:00"
-  },
   "https://www.sarvam.ai/blogs/indic-diarbench": {
    "title": "Indic DiarBench: joint diarization-ASR benchmark | Sarvam AI",
    "desc": "Open benchmark for speaker-attributed ASR across 22 Indian languages. 108 hours of multi-speaker speech with verified transcripts and diarization.",
@@ -5246,6 +5241,18 @@
    "desc": "Sarvam has signed an MoU with HQ IDS, Ministry of Defence, setting up a framework for AI projects across the Indian Army, Navy and Air Force.",
    "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/a3a5f8505ad6cab5c30842e00317c560050ae623-3676x2214.png",
    "published": "2026-10-27T00:00:00+00:00"
+  },
+  "https://www.sarvam.ai/blogs/knowledge-fabric-enterprise-agents": {
+   "title": "Knowledge fabric for enterprise AI agents | Sarvam AI",
+   "desc": "Sarvam's knowledge fabric turns enterprise documents into a knowledge tree and domain ontology, so agents are more accurate and cheaper to run than with RAG.",
+   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/5e43c24fcd35835f3ec68d2f5013267e046e3dfc-2160x1360.png",
+   "published": "2026-10-26T00:00:00+00:00"
+  },
+  "https://www.sarvam.ai/blogs/bulbul-v4-flash": {
+   "title": "Introducing Bulbul V4 Flash text-to-speech for India | Sarvam AI",
+   "desc": "Bulbul V4 Flash brings expressive, native-sounding speech in 11 Indian languages with under 250 ms time-to-first-audio, at ₹20 per 10,000 characters.",
+   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/f1489eb4cc72109b73bcfff300d89894cdb1d645-3840x2160.png",
+   "published": "2026-10-13T00:00:00+00:00"
   }
  },
  "pending": [
@@ -5274,8 +5281,8 @@
    "first_seen_at": "2026-12-05T01:07:21.019342+00:00",
    "expires_at": "2026-12-06T05:56:52+00:00",
    "decision": 1.87,
-   "priority": 7.45875,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.476109,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "0b2713b1e3f47bdf",
@@ -5302,8 +5309,8 @@
    "first_seen_at": "2026-12-04T12:07:24.710241+00:00",
    "expires_at": "2026-12-05T23:38:39+00:00",
    "decision": 1.7,
-   "priority": 7.414496,
-   "selection_reason": "Editorial importance; waiting 14.0h"
+   "priority": 7.400609,
+   "selection_reason": "Editorial importance; waiting 14.5h"
   },
   {
    "id": "490cd42427d15d20",
@@ -5331,8 +5338,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T13:39:44+00:00",
    "decision": 1.76,
-   "priority": 7.15722,
-   "selection_reason": "Editorial importance; waiting 17.5h"
+   "priority": 7.143333,
+   "selection_reason": "Editorial importance; waiting 18.0h"
   },
   {
    "id": "ff0aca37c29f922e",
@@ -5360,36 +5367,8 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T20:35:11+00:00",
    "decision": 1.07,
-   "priority": 7.119558,
-   "selection_reason": "Editorial importance; waiting 17.5h"
-  },
-  {
-   "id": "3d01fdb19e4f84d2",
-   "item": {
-    "id": "3d01fdb19e4f84d2",
-    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
-    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
-    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
-    "published": "2026-12-04T02:00:25+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Macau hosts global tech and AI robotics exhibition",
-   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
-   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
-   "support": 0.84,
-   "published_at": "2026-12-04T02:00:25+00:00",
-   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
-   "expires_at": "2026-12-05T14:00:25+00:00",
-   "decision": 1.2,
-   "priority": 6.980129,
-   "selection_reason": "Editorial importance; waiting 24.0h"
+   "priority": 7.105671,
+   "selection_reason": "Editorial importance; waiting 18.0h"
   },
   {
    "id": "4627e3adc3234e12",
@@ -5418,8 +5397,36 @@
    "first_seen_at": "2026-12-05T01:07:21.019342+00:00",
    "expires_at": "2026-12-11T09:17:50+00:00",
    "decision": 1.54,
-   "priority": 6.975671,
-   "selection_reason": "Editorial importance; waiting 1.0h"
+   "priority": 7.003941,
+   "selection_reason": "Editorial importance; waiting 1.5h"
+  },
+  {
+   "id": "3d01fdb19e4f84d2",
+   "item": {
+    "id": "3d01fdb19e4f84d2",
+    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs",
+    "source": "South China Morning Post",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/a1391790-292b-40a1-96f7-5599d02e00e6_a93e7820.jpg?itok=Mxfd__dR&v=1796295738",
+    "snippet": "Organisers of a tech expo in China’s gambling and entertainment capital are betting Macau can become Asia’s answer to Las Vegas – not just at the roulette tables, but also on the showroom floor. As intensifying US-China tech rivalry complicates travel and trade ahead of January’s CES in Nevada – the world’s largest consumer electronics show – Chinese firms have descended on Macau for the 2026 Glob…",
+    "published": "2026-12-04T02:00:25+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Macau hosts global tech and AI robotics exhibition",
+   "post": "Macau has launched a major artificial intelligence and robotics exhibition as organizers seek to establish the region as an alternative technology showcase event.",
+   "editor_note": "Confirm the official name and duration of the Macau tech expo from the South China Morning Post report.",
+   "support": 0.84,
+   "published_at": "2026-12-04T02:00:25+00:00",
+   "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
+   "expires_at": "2026-12-05T14:00:25+00:00",
+   "decision": 1.2,
+   "priority": 6.966242,
+   "selection_reason": "Editorial importance; waiting 24.5h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5448,8 +5455,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.921226,
-   "selection_reason": "Editorial importance; waiting 65.0h"
+   "priority": 6.916018,
+   "selection_reason": "Editorial importance; waiting 65.5h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5476,8 +5483,38 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.835824,
-   "selection_reason": "Editorial importance; waiting 23.5h"
+   "priority": 6.821936,
+   "selection_reason": "Editorial importance; waiting 24.0h"
+  },
+  {
+   "id": "3f0e92942e30fcb8",
+   "item": {
+    "id": "3f0e92942e30fcb8",
+    "title": "Agentic Geometric Perception",
+    "url": "https://arxiv.org/abs/2612.06322",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: NVIDIA. Upvotes: 69. Abstract: AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
+    "published": "2026-12-04T00:00:00+00:00",
+    "upvotes": 69,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06322.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "NVIDIA details Agentic Geometric Perception for 3D vision tasks",
+   "post": "Researchers at NVIDIA introduced Agentic Geometric Perception, using a coding agent to generate sample-specific programs for 3D vision tasks. Across 12 tasks, the approach beat existing methods in 15 of 16 benchmark settings by up to 5.8x.",
+   "editor_note": "Paper abstract does not state whether code or model weights for the system have been publicly released.",
+   "support": 0.97,
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "first_seen_at": "2026-12-05T02:37:20.049728+00:00",
+   "expires_at": "2026-12-08T00:00:00+00:00",
+   "decision": 1.45,
+   "priority": 6.706018,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
@@ -5821,104 +5858,15 @@
   "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip": "2026-12-04T17:08:21.591380+00:00",
   "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china": "2026-12-05T01:08:38.347936+00:00",
   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": "2026-12-05T01:38:20.604342+00:00",
-  "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1": "2026-12-05T02:08:06.704645+00:00"
+  "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1": "2026-12-05T02:08:06.704645+00:00",
+  "https://36kr.com/newsflashes/4098647848551425?f=rss": "2026-12-05T02:38:06.238097+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 1,
-  "takes": 2
+  "takes": 3
  },
  "triage": {
-  "26bad94fdad1be05": {
-   "imp": 0.34,
-   "ai": 0.06,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "808b899acf63ada7": {
-   "imp": 1.6,
-   "ai": 0.97,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "7a7b00f86f3dc83f": {
-   "imp": 1.37,
-   "ai": 0.95,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "d2f5bca6cce19fca": {
-   "imp": 1.25,
-   "ai": 0.96,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "c61ef3fe27f468c8": {
-   "imp": 1.55,
-   "ai": 0.9,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "e0217fc1c1e81e15": {
-   "imp": 1.69,
-   "ai": 0.92,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "0701b6365593a13f": {
-   "imp": 1.27,
-   "ai": null,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "ce17b50be0053c86": {
-   "imp": 1.18,
-   "ai": null,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "f5d26055137351c2": {
-   "imp": 1.22,
-   "ai": null,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "7e0e959a60839a49": {
-   "imp": 0.36,
-   "ai": 0.15,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "62d7ed33048d2c23": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "d7c47f2c419d7ddd": {
-   "imp": 1.1,
-   "ai": 0.79,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "12480cea48eb4eeb": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "b1e064e1cb8e2622": {
-   "imp": 0.31,
-   "ai": 0.13,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "407ab09c571dcf52": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "ead2198569bb92a2": {
-   "imp": 0.97,
-   "ai": 0.18,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "0b1781aacac2d052": {
-   "imp": 0.21,
-   "ai": 0.04,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
-  "e959e7c3077d65fc": {
-   "imp": 0.17,
-   "ai": 0.04,
-   "ts": "2026-11-27T02:37:20.843733+00:00"
-  },
   "28bd863eb73841b9": {
    "imp": 1.25,
    "ai": 0.8,
@@ -26018,6 +25966,36 @@
    "imp": 0.11,
    "ai": 0.02,
    "ts": "2026-12-05T02:07:20.260232+00:00"
+  },
+  "363dde0aacfd7c07": {
+   "imp": 0.18,
+   "ai": 0.05,
+   "ts": "2026-12-05T02:37:20.049728+00:00"
+  },
+  "c0295eaa266dd8de": {
+   "imp": 1.97,
+   "ai": 0.88,
+   "ts": "2026-12-05T02:37:20.049728+00:00"
+  },
+  "b7862a8b5af907dd": {
+   "imp": 2.45,
+   "ai": 0.99,
+   "ts": "2026-12-05T02:37:20.049728+00:00"
+  },
+  "3f0e92942e30fcb8": {
+   "imp": 1.45,
+   "ai": null,
+   "ts": "2026-12-05T02:37:20.049728+00:00"
+  },
+  "7d78d4bebf9a65be": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-05T02:37:20.049728+00:00"
+  },
+  "c3b9c204e1edcc65": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-05T02:37:20.049728+00:00"
   }
  }
 }
