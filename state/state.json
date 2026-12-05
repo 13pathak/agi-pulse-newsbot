@@ -1,7 +1,5 @@
 {
  "seen": {
-  "34005275b42ced13": "2026-11-28T09:37:22.666016+00:00",
-  "f980b513a8d8b9ce": "2026-11-28T09:37:22.666016+00:00",
   "880873a713285f8d": "2026-11-28T10:07:20.845365+00:00",
   "35b91976f4406b51": "2026-11-28T10:07:20.845365+00:00",
   "1ff01c74df81557f": "2026-11-28T10:37:31.762576+00:00",
@@ -1783,13 +1781,11 @@
   "191b5d7a6dcdbd51": "2026-12-05T09:07:21.188353+00:00",
   "49e8d2e4f10f6438": "2026-12-05T09:07:21.188353+00:00",
   "0505a76e57d26268": "2026-12-05T09:07:21.188353+00:00",
-  "076efb34acb6e42b": "2026-12-05T09:07:21.188353+00:00"
+  "076efb34acb6e42b": "2026-12-05T09:07:21.188353+00:00",
+  "a63a04832944f1d9": "2026-12-05T09:37:24.002197+00:00",
+  "a4e36b23cff6e135": "2026-12-05T09:37:24.002197+00:00"
  },
  "covered": [
-  {
-   "headline": "Tech Mahindra deploys Google Gemini for 50,000 employees",
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
   {
    "headline": "Meta to lease Google TPU compute from Crux",
    "ts": "2026-12-03T10:07:29.868875+00:00"
@@ -2369,19 +2365,24 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
    "category": "news"
+  },
+  {
+   "headline": "Microsoft Research introduces Freehand agent harness",
+   "ts": "2026-12-05T09:37:24.002197+00:00",
+   "importance": 7,
+   "decision": 1.33,
+   "support": 0.93,
+   "post": "Researchers at Microsoft Research introduced Freehand, an agent harness that outscored native harnesses for Codex, Claude Code, and Gemini CLI across 11 test settings by 5.1 points on average while lowering costs by 49%.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.02442",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 17
+  "count": 18
  },
  "pages": {
-  "https://x.ai/news/team-bots": {
-   "title": "Team Bots: shared AI teammates that learn as they work",
-   "desc": "Give a Grok Bot the files, apps, and expertise it needs, then share it so your whole team can work from the same context.",
-   "image": "https://media.x.ai/v1/website/team-bots-og-d3e412bc.webp",
-   "published": "2026-09-28T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-bot-customer-support": {
    "title": "How SpaceXSI is using Grok Bot to scale customer support",
    "desc": "We rebuilt the combined SpaceXSI and Cursor support operation around Grok Bot, expanding to a much broader product portfolio without adding headcount.",
@@ -5365,39 +5366,15 @@
    "desc": "全日制博士生可获18万/年助学金",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://x.ai/news/partnernetworkannouncement": {
+   "title": "Introducing the SpaceX Super Intelligence Partner Network",
+   "desc": "Our official program for companies building products, solutions, and services with Grok for our joint prospects and customers.",
+   "image": "https://spacexsi.com/images/news-covers/og/partnernetworkannouncement.png",
+   "published": "2026-10-22T00:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "a4e36b23cff6e135",
-   "item": {
-    "id": "a4e36b23cff6e135",
-    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-    "url": "https://arxiv.org/abs/2612.02442",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: Microsoft Research. Upvotes: 84. Abstract: The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
-    "published": "2026-12-02T00:00:00+00:00",
-    "upvotes": 84,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Microsoft Research introduces Freehand agent harness",
-   "post": "Researchers at Microsoft Research introduced Freehand, an agent harness that outscored native harnesses for Codex, Claude Code, and Gemini CLI across 11 test settings by 5.1 points on average while lowering costs by 49%.",
-   "editor_note": "Verify baseline harness parameters and test settings specified in the paper.",
-   "support": 0.93,
-   "published_at": "2026-12-02T00:00:00+00:00",
-   "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
-   "expires_at": "2026-12-06T00:00:00+00:00",
-   "decision": 1.33,
-   "priority": 6.848307,
-   "selection_reason": "Editorial importance; waiting 72.0h"
-  },
   {
    "id": "3d01fdb19e4f84d2",
    "item": {
@@ -5423,8 +5400,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 6.785678,
-   "selection_reason": "Editorial importance; waiting 31.0h"
+   "priority": 6.771767,
+   "selection_reason": "Editorial importance; waiting 31.5h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5451,8 +5428,8 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.641372,
-   "selection_reason": "Editorial importance; waiting 30.5h"
+   "priority": 6.627461,
+   "selection_reason": "Editorial importance; waiting 31.0h"
   }
  ],
  "details_queue": [],
@@ -5796,104 +5773,15 @@
   "https://arxiv.org/abs/2612.06322": "2026-12-05T07:37:47.257656+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review": "2026-12-05T08:09:36.975256+00:00",
   "https://36kr.com/newsflashes/4098968222598408?f=rss": "2026-12-05T08:38:22.590071+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger": "2026-12-05T09:08:09.597585+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger": "2026-12-05T09:08:09.597585+00:00",
+  "https://arxiv.org/abs/2612.02442": "2026-12-05T09:39:32.125046+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 1,
-  "takes": 15
+  "takes": 16
  },
  "triage": {
-  "6ef866bf4749b6f9": {
-   "imp": 0.91,
-   "ai": 0.93,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "6803928be9d6f17f": {
-   "imp": 0.27,
-   "ai": 0.03,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "f41ca0f95fc32099": {
-   "imp": 1.01,
-   "ai": 0.87,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "477e284e01e1af9b": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "281ed284c2a23676": {
-   "imp": 0.18,
-   "ai": 0.04,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "ef43144cb262f8b1": {
-   "imp": 0.91,
-   "ai": 0.41,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "1c2d965f37bd727d": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "8855f4ecd4988f47": {
-   "imp": 0.25,
-   "ai": 0.03,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "1cece13cf52b1c9c": {
-   "imp": 0.33,
-   "ai": 0.16,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "b86c50e7c71cb113": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "05be372d2ee6d843": {
-   "imp": 0.11,
-   "ai": 0.01,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "8407cba0a2638884": {
-   "imp": 0.82,
-   "ai": 0.33,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "2ee0b0ef7f3bcf06": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "642eb789b39cd163": {
-   "imp": 0.14,
-   "ai": 0.02,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "4cd3031148dc55b7": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "afee4ca0ec181146": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "2d570dd56a89a9bc": {
-   "imp": 0.1,
-   "ai": 0.01,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
-  "8a3e3b1f2fe7c7ef": {
-   "imp": 0.28,
-   "ai": 0.03,
-   "ts": "2026-11-27T09:37:35.287154+00:00"
-  },
   "21800f865bba1aea": {
    "imp": 1.2,
    "ai": null,
@@ -25258,6 +25146,31 @@
    "imp": 0.13,
    "ai": 0.05,
    "ts": "2026-12-05T09:07:21.188353+00:00"
+  },
+  "a63a04832944f1d9": {
+   "imp": 0.36,
+   "ai": 0.79,
+   "ts": "2026-12-05T09:37:24.002197+00:00"
+  },
+  "aed516926c7522ed": {
+   "imp": 0.15,
+   "ai": 0.03,
+   "ts": "2026-12-05T09:37:24.002197+00:00"
+  },
+  "8eb5276e359101b7": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-05T09:37:24.002197+00:00"
+  },
+  "4ed347d9afb2563c": {
+   "imp": 0.17,
+   "ai": 0.04,
+   "ts": "2026-12-05T09:37:24.002197+00:00"
+  },
+  "7065a3f67dfe538d": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-05T09:37:24.002197+00:00"
   }
  }
 }
