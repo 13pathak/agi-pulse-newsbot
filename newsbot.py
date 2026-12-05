@@ -1437,9 +1437,11 @@ def followup_entry(pick: dict, settings: dict, now: datetime) -> dict | None:
     # Other outlets on the same story, tried in turn if this page cannot be read (paywall, block).
     alternates = [{"url": i["url"], "source": i["source"]} for i in story_items(pick)
                   if i.get("url") and i["url"] != item["url"]][:3]
+    # Big stories also get one longer single post (article_details.LONG_SECTION).
+    long = pick["importance"] >= settings.get("long_post_min_importance", 11)
     return {"url": item["url"], "source": item["source"], "kind": kind, "title": item.get("title", ""),
             "summary": clean_text(item.get("snippet", ""), 1500), "queued_at": now.isoformat(),
-            **({"alternates": alternates} if alternates else {})}
+            **({"alternates": alternates} if alternates else {}), **({"long": True} if long else {})}
 
 
 def queue_details(state: dict, pick: dict, settings: dict, now: datetime) -> None:
@@ -1473,7 +1475,8 @@ def takes_for_thread(state: dict, pick: dict, settings: dict, now: datetime) -> 
 
 
 # The parts of a takes pack the thread message uses; the rest is not worth keeping in state.
-THREAD_PACK_KEYS = ("url", "source", "posts", "details", "check", "checklist", "summary_only", "written_by")
+THREAD_PACK_KEYS = ("url", "source", "posts", "details", "check", "checklist", "summary_only", "written_by",
+                    "long_post")
 
 
 def decision_adjustment(pick: dict, settings: dict) -> float:
@@ -1631,7 +1634,17 @@ def copyable(text: str) -> str:
 THREAD_LEADS = ("take", "news")
 
 
-def thread_lines(takes: dict, post: str, with_details: bool = True, lead: str = "take") -> list[str]:
+def long_lines(text: str) -> list[str]:
+    """A longer single post, offered instead of the thread for big stories."""
+    if not text:
+        return []
+    return ["", "📝 <b>Long version</b> · one post instead of the thread. Over 280 characters needs "
+                "X Premium; the first two lines show before \"Show more\".",
+            copyable(text), f"<i>({x_len(text)} characters)</i>"]
+
+
+def thread_lines(takes: dict, post: str, with_details: bool = True, lead: str = "take",
+                 with_long: bool = True) -> list[str]:
     """The posts of a thread message, all tap-to-copy since an X posting link can fill
     only one post. With lead "take" (the default) a take is post 1 and the news summary an
     optional reply: X's For You ranking rewards a point of view people reply to, quote or
@@ -1650,6 +1663,8 @@ def thread_lines(takes: dict, post: str, with_details: bool = True, lead: str = 
         for detail in takes["details"]:
             flag = " <i>(⚠️ not found in the article text, verify)</i>" if detail.get("unverified") else ""
             lines.append(f"• {copyable(detail['text'])}{flag}")
+    if with_long:
+        lines += long_lines(takes.get("long_post", ""))
     lines.append("")
     if takes.get("summary_only"):
         lines.append("⚠️ Takes written from the summary only: the full article could not be read.")
@@ -1683,10 +1698,12 @@ def telegram_message(pick: dict, post: str, has_photo: bool = False, takes: dict
                      handles: dict | None = None, lead: str = "take") -> str:
     """The Telegram draft. With `takes`, a thread (see thread_lines for the order).
     Facts are left out if the message would be too long."""
-    if takes:
-        full = draft_text(pick, post, has_photo, takes, True, handles, lead)
-        return (full if len(full) <= TELEGRAM_TEXT_LIMIT
-                else draft_text(pick, post, has_photo, takes, False, handles, lead))
+    if takes:   # past Telegram's limit, leave out the facts, then the long version
+        for with_details, with_long in ((True, True), (False, True), (False, False)):
+            text = draft_text(pick, post, has_photo, takes, with_details, handles, lead, with_long)
+            if len(text) <= TELEGRAM_TEXT_LIMIT:
+                break
+        return text
     return draft_text(pick, post, has_photo, handles=handles)
 
 
@@ -1702,7 +1719,8 @@ def thread_buttons(post: str, takes: dict | None, lead: str, url: str) -> list[l
 
 
 def draft_text(pick: dict, post: str, has_photo: bool, takes: dict | None = None,
-               with_details: bool = True, handles: dict | None = None, lead: str = "take") -> str:
+               with_details: bool = True, handles: dict | None = None, lead: str = "take",
+               with_long: bool = True) -> str:
     it = pick["item"]
     others = sorted({r["source"] for r in pick["related"]} - {it["source"]})
     second = f" · decision model {pick['decision']:.1f}/3" if pick.get("decision") is not None else ""
@@ -1711,7 +1729,7 @@ def draft_text(pick: dict, post: str, has_photo: bool, takes: dict | None = None
     if takes:
         lines += ["🧵 <b>AI-assisted thread — review before posting</b>",
                   "Tap any post to copy it. In X, tap <b>+</b> to add the next one.", "",
-                  *thread_lines(takes, post, with_details, lead)]
+                  *thread_lines(takes, post, with_details, lead, with_long)]
         if lines[-1]:
             lines.append("")
     else:

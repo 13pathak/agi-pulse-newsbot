@@ -195,6 +195,7 @@ All settings live in [`config.yaml`](config.yaml).
 | `fetch_workers` | `6` | Concurrent source fetches, bounded to 1–8. |
 | `quiet_hours_ist` | `[]` | No quiet hours. A window such as `["23:00", "06:30"]` pauses drafts (IST); the backlog is handled afterwards. |
 | `niche_regions` / `niche_boost` | `[india, china]` / `0.5` | Queue bonus for stories mainly about these regions. |
+| `long_post_min_importance` | `8` | Stories at or above this also get one long single post (needs X Premium). Remove to turn off. |
 | `thread_lead` | `take` | `take`: your take is post 1 and the news summary the reply. `news`: the reverse. |
 | `instant_min_importance` | `9` | Fresh stories at or above this, and fresh breaking ones, skip the per-run limit. Remove to turn off. |
 | `show_source` | `false` | End posts with "via <Outlet>". |

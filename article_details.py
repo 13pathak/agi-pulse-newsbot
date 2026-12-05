@@ -401,7 +401,8 @@ Return JSON only, in exactly this shape:
   "details": [{{"text": "one specific fact or figure, max 220 chars", "image": null}}],
   "posts": [{{"text": "draft post", "image": "i1", "from_chart": false}}],
   "images": [{{"id": "i1", "kind": "chart", "caption": "what it shows, max 120 chars"}}],
-  "check": "the one claim most worth verifying before posting, and why, max 200 chars"
+  "check": "the one claim most worth verifying before posting, and why, max 200 chars",
+  "long_posts": []
 }}
 
 DETAILS ({details_count})
@@ -458,6 +459,9 @@ IMAGES (one entry for every attached picture)
 - "kind" is one of: chart, table, diagram, screenshot, photo, decorative.
   Use "decorative" for hero art, abstract illustrations and portraits that carry
   no information.
+
+LONG POSTS
+{long_section}
 
 Never invent numbers. If the article is thin, return fewer details and posts.
 
@@ -547,6 +551,41 @@ def has_context(post: str, names: set[str]) -> bool:
     from the article, so it still makes sense to a reader who has not seen the story."""
     words = set(re.findall(r"[A-Z][A-Za-z0-9-]{2,}", post))
     return bool(words & names)
+
+
+# A longer single post for big stories: X's For You ranking counts time spent and,
+# since October 2026, favours posts read all the way through, while only the first
+# post of a thread can reach non-followers. Over 280 characters needs X Premium.
+LONG_MIN, LONG_MAX = 500, 1100   # characters, as X counts them
+LONG_SECTION = """- Also write "long_posts": two different versions of ONE longer post, each 600 to
+  1,000 characters, for readers who will read it all. It is posted on its own instead
+  of a thread, so it must carry the whole story.
+- The first two lines decide whether anyone taps "Show more": open with what
+  happened and your view of it, with the company and key figure named.
+- Then two or three concrete details from the article, and what is unproven, missing
+  or hard. End on a statement.
+- Short paragraphs of one to three sentences, with a blank line between them. No
+  bullet points, headings or numbered lists.
+- The same VOICE and AVOID rules as the posts apply, and every number must come from
+  the article text."""
+NO_LONG_SECTION = '- Not wanted for this article: set "long_posts" to [].'
+
+
+def pick_long_post(raw: dict, source_text: str) -> str:
+    """The first long version that is the right length, uses only numbers from the
+    article and has no machine tells; empty when none qualifies."""
+    for entry in raw.get("long_posts") or []:
+        if not isinstance(entry, str):
+            continue
+        paragraphs = [nb.clean_text(line, 1200) for line in entry.splitlines() if line.strip()]
+        text = "\n\n".join(p for p in paragraphs if p)
+        problems = machine_tells(text) + [f"number {n}" for n in unsupported_numbers(text, source_text)]
+        if not LONG_MIN <= nb.x_len(text) <= LONG_MAX:
+            problems.append(f"{nb.x_len(text)} characters")
+        if not problems:
+            return text
+        log.info("long post left out: %s", ", ".join(problems))
+    return ""
 
 
 def validate(raw: dict, article: dict, images: list[dict], keep: int = 5, max_details: int = 6) -> dict:
@@ -761,9 +800,11 @@ def judge(posts: list[dict], api_key: str, models: list[str], article_text: str 
 
 
 def build_pack(url: str, api_key: str, settings: dict, source: str = "", light: bool = False,
-               summary: dict | None = None, rng: random.Random | None = None) -> dict:
+               summary: dict | None = None, rng: random.Random | None = None, long: bool = False) -> dict:
     """A full detail pack, or with `light` three opinion takes and no pictures.
-    A light pack falls back to `summary` ({"title", "text"}) when the page cannot be read."""
+    A light pack falls back to `summary` ({"title", "text"}) when the page cannot be read.
+    With `long`, also one longer single post (see LONG_SECTION), unless only the summary
+    could be read."""
     summary_only = False
     try:
         article = fetch_article(url)
@@ -773,6 +814,7 @@ def build_pack(url: str, api_key: str, settings: dict, source: str = "", light: 
         article = {"url": url, "title": summary["title"], "desc": "", "preview": "",
                    "text": summary["text"], "images": []}
         summary_only = True
+        long = False   # a summary is too thin for a long post
     source = source or urllib.parse.urlsplit(article["url"]).netloc.removeprefix("www.")
     images = [] if light else download_images(article["images"])
     keep = 3 if light else 5
@@ -780,12 +822,15 @@ def build_pack(url: str, api_key: str, settings: dict, source: str = "", light: 
     prompt = PROMPT.format(source=source, title=article["title"] or "unknown", text=article["text"],
                            voice=(settings.get("takes_voice") or DEFAULT_VOICE).strip(),
                            details_count="3" if light else "5 or 6", posts_count=wanted, keep=keep,
-                           shape_plan=shape_plan(wanted, rng or random.Random()))
+                           shape_plan=shape_plan(wanted, rng or random.Random()),
+                           long_section=LONG_SECTION if long else NO_LONG_SECTION)
     models = gemini_models(settings)
     raw = call_gemini(prompt, images, api_key, models)
     pack = validate(raw, article, images, keep=wanted, max_details=0 if summary_only else 3 if light else 6)
     if raw.get("written_by"):
         pack["written_by"] = raw["written_by"]
+    if long:
+        pack["long_post"] = pick_long_post(raw, " ".join([article["title"], article["desc"], article["text"]]))
     if settings.get("takes_judge", True) and len(pack["posts"]) > keep:
         notes = {}
         judge(pack["posts"], api_key, models, f"{article['title']}\n{article['text']}",
@@ -805,10 +850,12 @@ def build_for_entry(entry: dict, api_key: str, settings: dict, light: bool) -> d
     # page moves on to the next outlet that covered it. Only then fall back to the summary.
     for choice in ([entry, *entry["alternates"]] if entry.get("alternates") else []):
         try:
-            return build_pack(choice["url"], api_key, settings, choice.get("source", ""), light)
+            return build_pack(choice["url"], api_key, settings, choice.get("source", ""), light,
+                              long=bool(entry.get("long")))
         except DetailsError as e:
             log.info("could not read %s (%s)", choice.get("source") or choice["url"], e)
-    return build_pack(entry["url"], api_key, settings, entry.get("source", ""), light, summary)
+    return build_pack(entry["url"], api_key, settings, entry.get("source", ""), light, summary,
+                      long=bool(entry.get("long")))
 
 
 # ───────────────────────── Telegram ─────────────────────────
@@ -838,6 +885,9 @@ def render(pack: dict) -> tuple[str, list[list[dict]]]:
         tail.append(f"Pictures are from the article. Credit them, e.g. \"Chart: {esc(pack['source'])}\".")
     if pack["dropped"]:
         tail.append(f"{pack['dropped']} draft(s) removed: they used numbers not found in the article.")
+    long = nb.long_lines(pack.get("long_post", ""))
+    if long and len("\n".join(head + drafts + long + tail)) <= TELEGRAM_LIMIT - 40:
+        drafts += long   # left out when it would push the message past Telegram's limit
 
     facts = ["", "<b>Details worth posting</b>"] if pack["details"] else []
     shown = []   # details that fit in the message; each gets its own Post button

@@ -36,12 +36,27 @@ Telegram message laid out as an X thread**:
 - Every post and fact is tap-to-copy text (shown in monospace), so you can take any of
   them in any order.
 - The editor note, the claim to check and the launch checklist, as before.
+- **📝 Long version** (stories with importance of at least `long_post_min_importance`,
+  8): one post of 600–1,000 characters to post on its own instead of the thread. It
+  opens with the news and your view, since only the first lines show before "Show
+  more", then gives two or three details and what is missing. Posts over 280
+  characters need X Premium.
 
 Your take leads because X's open-source For You ranking
 ([xai-org/x-algorithm](https://github.com/xai-org/x-algorithm), `home-mixer/params/param.rs`)
 weighs replies, quotes, DM shares and copied links far above likes, and also counts time
 spent reading. A point of view earns those; a headline mostly gets scrolled past.
 Set `thread_lead: news` in `config.yaml` to put the news summary first again.
+
+The long version exists for the same reason. Only the first post of a thread can reach
+people who don't follow you: X drops replies from accounts a reader doesn't follow
+before ranking, and shows one post per conversation. Time spent on a post counts, and
+since October 2026 X favours posts read all the way through. So one long post can earn
+more reach than a thread, if it holds attention to the end. Gemini writes two versions
+in the same request as the takes, and the first that passes keeps it: 500–1,100
+characters, only numbers from the article, and none of the machine-written patterns
+below. No extra Gemini request is made. Takes written from a summary get no long
+version.
 
 An X posting link can fill only one post, and a reply needs the ID of a published
 post, which the bot cannot know without the X API. So the thread is put together by
