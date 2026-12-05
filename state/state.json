@@ -1,7 +1,5 @@
 {
  "seen": {
-  "880873a713285f8d": "2026-11-28T10:07:20.845365+00:00",
-  "35b91976f4406b51": "2026-11-28T10:07:20.845365+00:00",
   "1ff01c74df81557f": "2026-11-28T10:37:31.762576+00:00",
   "efda994b05727f87": "2026-11-28T11:07:21.232659+00:00",
   "964c87b5f05255b6": "2026-11-28T11:07:21.232659+00:00",
@@ -1783,13 +1781,12 @@
   "0505a76e57d26268": "2026-12-05T09:07:21.188353+00:00",
   "076efb34acb6e42b": "2026-12-05T09:07:21.188353+00:00",
   "a63a04832944f1d9": "2026-12-05T09:37:24.002197+00:00",
-  "a4e36b23cff6e135": "2026-12-05T09:37:24.002197+00:00"
+  "a4e36b23cff6e135": "2026-12-05T09:37:24.002197+00:00",
+  "d0e82f4f66a34888": "2026-12-05T10:07:24.537162+00:00",
+  "41fc9f5eef6a52ea": "2026-12-05T10:07:24.537162+00:00",
+  "a3523a556e6891ba": "2026-12-05T10:07:24.537162+00:00"
  },
  "covered": [
-  {
-   "headline": "Meta to lease Google TPU compute from Crux",
-   "ts": "2026-12-03T10:07:29.868875+00:00"
-  },
   {
    "headline": "Shanghai Chuangzhi Institute trains 100B open model",
    "ts": "2026-12-03T10:37:26.654287+00:00"
@@ -2376,31 +2373,24 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.02442",
    "category": "paper"
+  },
+  {
+   "headline": "OpenAI claims disproof of smooth four-dimensional Poincaré conjecture",
+   "ts": "2026-12-05T10:07:24.537162+00:00",
+   "importance": 8,
+   "decision": 1.98,
+   "support": 0.72,
+   "post": "OpenAI announced it has found counterexamples disproving the smooth four-dimensional Poincaré conjecture. The lab reported using two technical approaches to search for counterexamples in four-dimensional space.",
+   "source": "QbitAI",
+   "url": "https://www.qbitai.com/2026/12/515507.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 18
+  "count": 19
  },
  "pages": {
-  "https://x.ai/news/grok-bot-customer-support": {
-   "title": "How SpaceXSI is using Grok Bot to scale customer support",
-   "desc": "We rebuilt the combined SpaceXSI and Cursor support operation around Grok Bot, expanding to a much broader product portfolio without adding headcount.",
-   "image": "https://x.ai/images/news/grok-bot-customer-support-og.webp",
-   "published": "2026-09-22T00:00:00+00:00"
-  },
-  "https://x.ai/news/grok-4-7": {
-   "title": "Introducing Grok 4.7",
-   "desc": "SpaceXSI's most powerful model for coding and knowledge work. Twice as fast, at half the price of comparable models.",
-   "image": "https://x.ai/images/news/grok-4-7-og.webp",
-   "published": "2026-09-21T00:00:00+00:00"
-  },
-  "https://x.ai/news/grok-voice-transcribe-2": {
-   "title": "Introducing Grok Voice Transcribe 2.0",
-   "desc": "Announcing SpaceXSI's newest speech-to-text model, with unparalleled accuracy and cost effectiveness.",
-   "image": "https://x.ai/images/news/og-grok-voice-transcribe-2-0.webp",
-   "published": "2026-09-18T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-build-memory": {
    "title": "Memory in Grok Build",
    "desc": "Grok Build now carries conventions, decisions, and project facts from one session to the next. Notes are written in the background as you work and read back when you return to the project.",
@@ -5372,9 +5362,84 @@
    "desc": "Our official program for companies building products, solutions, and services with Grok for our joint prospects and customers.",
    "image": "https://spacexsi.com/images/news-covers/og/partnernetworkannouncement.png",
    "published": "2026-10-22T00:00:00+00:00"
+  },
+  "https://www.qbitai.com/2026/12/515507.html": {
+   "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+   "desc": "两条技术路线，寻找四维空间的反例",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/515539.html": {
+   "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+   "desc": "Anthropic公开历代Claude训练底牌",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/515552.html": {
+   "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+   "desc": "循环放进编码器，真的更有用吗？",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [
+  {
+   "id": "9d848c5de039792c",
+   "item": {
+    "id": "9d848c5de039792c",
+    "title": "Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know.",
+    "url": "https://www.businessinsider.com/nvidia-gins-team-to-confront-chip-smuggling-2026-12",
+    "source": "Business Insider",
+    "image": "https://i.insider.com/6b131d2c18e77727cb0caf70?format=jpeg",
+    "snippet": "Nvidia is recruiting US intelligence veterans for a new team dubbed GINS. It will assess national security risks posed by Nvidia and liaise with the government. The team will report directly to CEO Jensen Huang. Nvidia is bringing former US intelligence officials inside the company as it grapples with mounting concerns over chip smuggling. The company has formed a new team dubbed GINS — short for …",
+    "published": "2026-12-05T10:00:01+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Nvidia creates intelligence team to address chip smuggling",
+   "post": "Nvidia is forming an internal team named GINS, staffed by former US intelligence officials, to track chip smuggling and assess national security risks. The unit reports to CEO Jensen Huang and will liaise with the US government.",
+   "editor_note": "Verify the full acronym for GINS and any official statement from Nvidia regarding the team's operational scope.",
+   "support": 0.95,
+   "published_at": "2026-12-05T10:00:01+00:00",
+   "first_seen_at": "2026-12-05T10:07:24.537162+00:00",
+   "expires_at": "2026-12-06T22:00:01+00:00",
+   "decision": 1.57,
+   "priority": 7.519911,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "5e637bc432df041f",
+   "item": {
+    "id": "5e637bc432df041f",
+    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "url": "https://www.qbitai.com/2026/12/515539.html",
+    "source": "QbitAI",
+    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "snippet": "Anthropic公开历代Claude训练底牌",
+    "published": "2026-12-05T09:19:34+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Anthropic reveals Claude pre-training loss curves and compute",
+   "post": "Anthropic has released pre-training loss curves across generations of Claude models. The data reveals that the compute consumed during training was significantly lower than previously estimated.",
+   "editor_note": "Check exact compute figures and specific Claude model versions included in the released training data.",
+   "support": 0.78,
+   "published_at": "2026-12-05T09:19:34+00:00",
+   "first_seen_at": "2026-12-05T10:07:24.537162+00:00",
+   "expires_at": "2026-12-06T21:19:34+00:00",
+   "decision": 1.76,
+   "priority": 7.064517,
+   "selection_reason": "Editorial importance"
+  },
   {
    "id": "3d01fdb19e4f84d2",
    "item": {
@@ -5400,8 +5465,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 6.771767,
-   "selection_reason": "Editorial importance; waiting 31.5h"
+   "priority": 6.757874,
+   "selection_reason": "Editorial importance; waiting 32.0h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5428,13 +5493,12 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.627461,
-   "selection_reason": "Editorial importance; waiting 31.0h"
+   "priority": 6.613568,
+   "selection_reason": "Editorial importance; waiting 31.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model": "2026-11-21T09:40:52.998713+00:00",
   "https://www.qbitai.com/2026/11/511779.html": "2026-11-21T10:08:11.844310+00:00",
   "https://the-decoder.com/new-open-model-inkling-2-mini-thinks-in-loops-to-solve-problems-with-fewer-words-and-still-runs-on-a-laptop": "2026-11-21T10:39:37.999245+00:00",
   "https://inc42.com/buzz/google-commits-5-mn-to-sundar-pichais-alma-mater-iit-kharagpur": "2026-11-21T11:09:49.310340+00:00",
@@ -5774,114 +5838,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review": "2026-12-05T08:09:36.975256+00:00",
   "https://36kr.com/newsflashes/4098968222598408?f=rss": "2026-12-05T08:38:22.590071+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger": "2026-12-05T09:08:09.597585+00:00",
-  "https://arxiv.org/abs/2612.02442": "2026-12-05T09:39:32.125046+00:00"
+  "https://arxiv.org/abs/2612.02442": "2026-12-05T09:39:32.125046+00:00",
+  "https://www.qbitai.com/2026/12/515507.html": "2026-12-05T10:08:00.578430+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 1,
-  "takes": 16
+  "takes": 17
  },
  "triage": {
-  "21800f865bba1aea": {
-   "imp": 1.2,
-   "ai": null,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "b62610b269a0a071": {
-   "imp": 0.46,
-   "ai": null,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "dec6987784f252fd": {
-   "imp": 1.73,
-   "ai": null,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "293da44ede231067": {
-   "imp": 2.26,
-   "ai": 0.91,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "02a1fb735391e34c": {
-   "imp": 1.52,
-   "ai": 0.86,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "a9cfa4a5ebcde1e9": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "18932f22ed9f5943": {
-   "imp": 0.46,
-   "ai": 0.13,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "ce897622e3d5e7c5": {
-   "imp": 1.36,
-   "ai": 0.97,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "bb654ecadb25e647": {
-   "imp": 0.05,
-   "ai": 0.03,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "25f210e382b62046": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "48642f4c0643170a": {
-   "imp": 0.17,
-   "ai": 0.05,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "2172fd14f85f27ce": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "496ab7b7c7182ed3": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "e2c47333ffe00f96": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "9646209f2bbf55e8": {
-   "imp": 0.05,
-   "ai": 0.03,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "2f2c4173f9b60045": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "be83e4bbde846f20": {
-   "imp": 0.08,
-   "ai": 0.04,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "56115fc91e040be3": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "67ae9943ab29a786": {
-   "imp": 0.2,
-   "ai": 0.04,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
-  "d0a5267e0ebcf801": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-11-27T10:07:23.174018+00:00"
-  },
   "3bd879b42b4e7a9d": {
    "imp": 1.79,
    "ai": 0.96,
@@ -25171,6 +25136,51 @@
    "imp": 0.1,
    "ai": 0.03,
    "ts": "2026-12-05T09:37:24.002197+00:00"
+  },
+  "d0e82f4f66a34888": {
+   "imp": 1.66,
+   "ai": 0.93,
+   "ts": "2026-12-05T10:07:24.537162+00:00"
+  },
+  "9d848c5de039792c": {
+   "imp": 1.57,
+   "ai": 0.93,
+   "ts": "2026-12-05T10:07:24.537162+00:00"
+  },
+  "41fc9f5eef6a52ea": {
+   "imp": 1.54,
+   "ai": 0.97,
+   "ts": "2026-12-05T10:07:24.537162+00:00"
+  },
+  "5e637bc432df041f": {
+   "imp": 1.76,
+   "ai": 0.98,
+   "ts": "2026-12-05T10:07:24.537162+00:00"
+  },
+  "978c38b9bdf2f15e": {
+   "imp": 1.03,
+   "ai": 0.9,
+   "ts": "2026-12-05T10:07:24.537162+00:00"
+  },
+  "a3523a556e6891ba": {
+   "imp": 1.98,
+   "ai": 0.82,
+   "ts": "2026-12-05T10:07:24.537162+00:00"
+  },
+  "d5986a935e457aaf": {
+   "imp": 0.73,
+   "ai": 0.11,
+   "ts": "2026-12-05T10:07:24.537162+00:00"
+  },
+  "da353a2ffb0ab414": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-05T10:07:24.537162+00:00"
+  },
+  "b3843c2d9995b64d": {
+   "imp": 0.19,
+   "ai": 0.03,
+   "ts": "2026-12-05T10:07:24.537162+00:00"
   }
  }
 }
