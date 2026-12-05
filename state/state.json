@@ -1804,7 +1804,8 @@
   "0c92568705192579": "2026-12-05T16:15:46.138885+00:00",
   "235cef4ce188a92f": "2026-12-05T16:31:00.487175+00:00",
   "7a8762607f9674f7": "2026-12-05T16:45:44.596467+00:00",
-  "e60e38ec0b08d98a": "2026-12-05T17:31:00.225861+00:00"
+  "e60e38ec0b08d98a": "2026-12-05T17:31:00.225861+00:00",
+  "e3090b11ad553bce": "2026-12-05T17:45:44.985225+00:00"
  },
  "covered": [
   {
@@ -2477,11 +2478,22 @@
    "source": "Anthropic",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "category": "primary"
+  },
+  {
+   "headline": "FBI warns of AI-automated cyberattacks on US targets",
+   "ts": "2026-12-05T17:45:44.985225+00:00",
+   "importance": 7,
+   "decision": 1.8,
+   "support": 0.96,
+   "post": "The Federal Bureau of Investigation warned that hackers are using artificial intelligence to automate cyberattacks against US government agencies and private businesses, scanning systems and stealing data faster than human operators.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 30
+  "count": 31
  },
  "pages": {
   "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace": {
@@ -5820,12 +5832,13 @@
   "https://machinelearning.apple.com/research/core-contextual-representations": "2026-12-05T15:07:22.242874+00:00",
   "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models": "2026-12-05T16:15:46.138885+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy": "2026-12-05T16:31:00.487175+00:00",
-  "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05T17:32:07.813149+00:00"
+  "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05T17:32:07.813149+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets": "2026-12-05T17:45:44.985225+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 2,
-  "takes": 27
+  "takes": 28
  },
  "triage": {
   "fc98ebea86d2766f": {
@@ -24582,6 +24595,11 @@
    "imp": 0.07,
    "ai": 0.02,
    "ts": "2026-12-05T17:31:00.225861+00:00"
+  },
+  "e3090b11ad553bce": {
+   "imp": 1.8,
+   "ai": 0.89,
+   "ts": "2026-12-05T17:45:44.985225+00:00"
   }
  }
 }
