@@ -37,7 +37,7 @@ Telegram message laid out as an X thread**:
   them in any order.
 - The editor note, the claim to check and the launch checklist, as before.
 - **📝 Long version** (stories with importance of at least `long_post_min_importance`,
-  8): one post of 600–1,000 characters to post on its own instead of the thread. It
+  7, which is every story): one post of 600–1,000 characters to post on its own instead of the thread. It
   opens with the news and your view, since only the first lines show before "Show
   more", then gives two or three details and what is missing. Posts over 280
   characters need X Premium.
@@ -166,10 +166,10 @@ written from the feed summary, and the message says so.
 
 ## When a pack is made
 
-**Automatically.** When the news bot delivers a draft that includes an official
-source (the `category: primary` feeds in `config.yaml`) and scored at least
-`details_min_importance` (7), a pack for that official article follows in the same
-run. At most `details_max_per_day` (6) per IST day, never during quiet hours (if any are set), and
+**Automatically (off by default).** With `details_min_importance` set in `config.yaml`,
+when the news bot delivers a draft that includes an official source (the
+`category: primary` feeds) and scored at least that much, a pack for that official
+article follows in the same run, as a separate message instead of the thread. At most `details_max_per_day` (6) per IST day, never during quiet hours (if any are set), and
 never twice for the same article.
 
 **On request, for any link.** Send the link to the bot in Telegram. The bot answers
@@ -261,7 +261,7 @@ handled, kept 14 days) and `details_daily` (today's count).
 
 ## Turning it off or removing it
 
-To pause automatic packs, delete `details_min_importance` from `config.yaml`.
+Automatic packs are off unless `details_min_importance` is set in `config.yaml`.
 
 To remove the feature: delete `article_details.py`, `tests/test_article_details.py`
 and this file; remove the **Detail packs for official stories** step from

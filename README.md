@@ -172,7 +172,7 @@ All settings live in [`config.yaml`](config.yaml).
 | `max_drafts_per_run` | `1` | Drafts sent per run. Keeping it at 1 spaces posts out. |
 | `max_drafts_per_day` | `0` | Daily cap; `0` means no limit. |
 | `min_importance` | `7` | Minimum Gemini score (1–10) for a story to be drafted. |
-| `details_min_importance` | `7` | Official-source stories at or above this also get a [detail pack](ARTICLE_DETAILS.md). Remove to turn off. |
+| `details_min_importance` | off | Set it (e.g. `7`) to give official-source stories at or above it a separate [detail pack](ARTICLE_DETAILS.md) instead of the thread. |
 | `details_max_per_day` | `6` | Automatic detail packs per IST day. |
 | `takes_for_all_stories` | `true` | Follow every other delivered draft with three opinion takes from its full article. |
 | `takes_max_per_day` | `30` | Daily cap on those takes messages. |
@@ -196,7 +196,7 @@ All settings live in [`config.yaml`](config.yaml).
 | `fetch_workers` | `6` | Concurrent source fetches, bounded to 1–8. |
 | `quiet_hours_ist` | `[]` | No quiet hours. A window such as `["23:00", "06:30"]` pauses drafts (IST); the backlog is handled afterwards. |
 | `niche_regions` / `niche_boost` | `[india, china]` / `0.5` | Queue bonus for stories mainly about these regions. |
-| `long_post_min_importance` | `8` | Stories at or above this also get one long single post (needs X Premium). Remove to turn off. |
+| `long_post_min_importance` | `7` | Stories at or above this also get one long single post (needs X Premium). Remove to turn off. |
 | `thread_lead` | `take` | `take`: your take is post 1 and the news summary the reply. `news`: the reverse. |
 | `instant_min_importance` | `9` | Fresh stories at or above this, and fresh breaking ones, skip the per-run limit. Remove to turn off. |
 | `show_source` | `false` | End posts with "via <Outlet>". |
