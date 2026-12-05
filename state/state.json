@@ -1,7 +1,5 @@
 {
  "seen": {
-  "90b1588dee6a3d55": "2026-11-28T04:37:21.961579+00:00",
-  "50ca07a9b0dfa71c": "2026-11-28T04:37:21.961579+00:00",
   "5b2ee32ea0133875": "2026-11-28T05:07:24.226279+00:00",
   "81bc0dfa0e90fd06": "2026-11-28T05:07:24.226279+00:00",
   "1b1ad1135220e483": "2026-11-28T05:07:24.226279+00:00",
@@ -1770,13 +1768,12 @@
   "8c10cf58761d494e": "2026-12-05T03:37:23.051176+00:00",
   "d62d9dbe579be4b2": "2026-12-05T03:37:23.051176+00:00",
   "e5c0075e62b603f0": "2026-12-05T03:37:23.051176+00:00",
-  "0b2713b1e3f47bdf": "2026-12-05T04:07:22.043776+00:00"
+  "0b2713b1e3f47bdf": "2026-12-05T04:07:22.043776+00:00",
+  "e0cba4f0f0c6d28b": "2026-12-05T04:37:20.552036+00:00",
+  "df7ec576ff875788": "2026-12-05T04:37:20.552036+00:00",
+  "4053e32988f39017": "2026-12-05T04:37:20.552036+00:00"
  },
  "covered": [
-  {
-   "headline": "Ex-Alibaba Qwen head startup adds new investors",
-   "ts": "2026-12-03T04:37:21.630736+00:00"
-  },
   {
    "headline": "Tesla and SpaceX venture Terafab plans ASML order",
    "ts": "2026-12-03T05:07:43.782109+00:00"
@@ -2286,11 +2283,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia CEO testimony transcript released from closed-door hearing",
+   "ts": "2026-12-05T04:37:20.552036+00:00",
+   "importance": 8,
+   "decision": 1.78,
+   "support": 0.91,
+   "post": "A released 253-page transcript from a closed-door hearing states that US President Donald Trump initially asked for a 50 percent share of Nvidia chip sales in China, according to CEO Jensen Huang.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://x.ai/news/grok-bot-sales": {
@@ -5286,35 +5294,6 @@
  },
  "pending": [
   {
-   "id": "490cd42427d15d20",
-   "item": {
-    "id": "490cd42427d15d20",
-    "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-    "url": "https://www.qbitai.com/2026/12/514888.html",
-    "source": "QbitAI",
-    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-    "snippet": "让认知与“感知行动”高效协作",
-    "published": "2026-12-04T01:39:44+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Tencent releases Apexio-1.0 embodied AI system",
-   "post": "Tencent has released Apexio-1.0, an embodied AI model designed to coordinate cognition with perception and action. Tencent reports the system reduces cognitive cost by 74% and achieves a 95% success rate on long-horizon tasks.",
-   "editor_note": "Verify benchmark conditions and task parameters for the 95% long-horizon task success rate.",
-   "support": 0.96,
-   "published_at": "2026-12-04T01:39:44+00:00",
-   "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
-   "expires_at": "2026-12-05T13:39:44+00:00",
-   "decision": 1.76,
-   "priority": 7.101651,
-   "selection_reason": "Editorial importance; waiting 19.5h"
-  },
-  {
    "id": "4627e3adc3234e12",
    "item": {
     "id": "4627e3adc3234e12",
@@ -5341,8 +5320,37 @@
    "first_seen_at": "2026-12-05T01:07:21.019342+00:00",
    "expires_at": "2026-12-11T09:17:50+00:00",
    "decision": 1.54,
-   "priority": 7.088794,
-   "selection_reason": "Editorial importance; waiting 3.0h"
+   "priority": 7.117045,
+   "selection_reason": "Editorial importance; waiting 3.5h"
+  },
+  {
+   "id": "490cd42427d15d20",
+   "item": {
+    "id": "490cd42427d15d20",
+    "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+    "url": "https://www.qbitai.com/2026/12/514888.html",
+    "source": "QbitAI",
+    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "snippet": "让认知与“感知行动”高效协作",
+    "published": "2026-12-04T01:39:44+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Tencent releases Apexio-1.0 embodied AI system",
+   "post": "Tencent has released Apexio-1.0, an embodied AI model designed to coordinate cognition with perception and action. Tencent reports the system reduces cognitive cost by 74% and achieves a 95% success rate on long-horizon tasks.",
+   "editor_note": "Verify benchmark conditions and task parameters for the 95% long-horizon task success rate.",
+   "support": 0.96,
+   "published_at": "2026-12-04T01:39:44+00:00",
+   "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
+   "expires_at": "2026-12-05T13:39:44+00:00",
+   "decision": 1.76,
+   "priority": 7.087774,
+   "selection_reason": "Editorial importance; waiting 20.0h"
   },
   {
    "id": "ff0aca37c29f922e",
@@ -5370,8 +5378,37 @@
    "first_seen_at": "2026-12-04T08:37:29.672873+00:00",
    "expires_at": "2026-12-05T20:35:11+00:00",
    "decision": 1.07,
-   "priority": 7.063989,
-   "selection_reason": "Editorial importance; waiting 19.5h"
+   "priority": 7.050111,
+   "selection_reason": "Editorial importance; waiting 20.0h"
+  },
+  {
+   "id": "41393ee386eda607",
+   "item": {
+    "id": "41393ee386eda607",
+    "title": "“杭州量安”完成超亿元B轮及B+轮融资",
+    "url": "https://36kr.com/newsflashes/4098807103996931?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "硬氪获悉，抗量子计算密码（PQC）技术公司“杭州量安”近期已完成超亿元B轮及B+轮融资。本轮投资方包括隧道股份建元基金、中国电气装备科创基金、财通资本、三花弘道、本坚基金、台州科创、洪山资本、上城资本及杭州金投。本轮融资将重点用于抗量子计算密码核心技术研发（包括高性能密码产品、抗量子计算密码芯片、密码安全大模型等）、行业解决方案完善及市场拓展。",
+    "published": "2026-12-05T04:12:07+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Quantum-resistant cryptography firm Hangzhou Liangan raises funding",
+   "post": "Chinese post-quantum cryptography company Hangzhou Liangan raised over 100 million yuan in Series B and B+ funding rounds to develop quantum-resistant security large models and chips.",
+   "editor_note": "Check currency conversion guidelines: 100 million yuan is noted directly without USD conversion.",
+   "support": 0.92,
+   "published_at": "2026-12-05T04:12:07+00:00",
+   "first_seen_at": "2026-12-05T04:37:20.552036+00:00",
+   "expires_at": "2026-12-06T16:12:07+00:00",
+   "decision": 1.28,
+   "priority": 6.914988,
+   "selection_reason": "Editorial importance"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5398,8 +5435,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 6.92456,
-   "selection_reason": "Editorial importance; waiting 26.0h"
+   "priority": 6.910682,
+   "selection_reason": "Editorial importance; waiting 26.5h"
   },
   {
    "id": "a4e36b23cff6e135",
@@ -5428,8 +5465,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.900388,
-   "selection_reason": "Editorial importance; waiting 67.0h"
+   "priority": 6.895184,
+   "selection_reason": "Editorial importance; waiting 67.5h"
   },
   {
    "id": "3f0e92942e30fcb8",
@@ -5458,8 +5495,8 @@
    "first_seen_at": "2026-12-05T02:37:20.049728+00:00",
    "expires_at": "2026-12-08T00:00:00+00:00",
    "decision": 1.45,
-   "priority": 6.784172,
-   "selection_reason": "Editorial importance; waiting 1.5h"
+   "priority": 6.810192,
+   "selection_reason": "Editorial importance; waiting 2.0h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5486,13 +5523,12 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.780254,
-   "selection_reason": "Editorial importance; waiting 25.5h"
+   "priority": 6.766377,
+   "selection_reason": "Editorial importance; waiting 26.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://36kr.com/newsflashes/4078896115241859?f=rss": "2026-11-21T04:10:11.935213+00:00",
   "https://arxiv.org/abs/2611.26409": "2026-11-21T04:37:55.374825+00:00",
   "https://economictimes.indiatimes.com/tech/startups/databricks-in-early-talks-to-raise-funds-at-225-billion-valuation-wsj/articleshow/136044631.cms": "2026-11-21T05:09:19.371257+00:00",
   "https://www.leiphone.com/category/yanxishe/zjw3hyGGqzhBaPj7.html": "2026-11-21T05:39:24.851560+00:00",
@@ -5832,84 +5868,15 @@
   "https://36kr.com/newsflashes/4098647848551425?f=rss": "2026-12-05T02:38:06.238097+00:00",
   "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015": "2026-12-05T03:07:55.615944+00:00",
   "https://36kr.com/newsflashes/4098651695973634?f=rss": "2026-12-05T03:37:56.558536+00:00",
-  "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform": "2026-12-05T04:09:28.782554+00:00"
+  "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform": "2026-12-05T04:09:28.782554+00:00",
+  "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales": "2026-12-05T04:37:52.957909+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 1,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "009f81f10cfa3132": {
-   "imp": 1.14,
-   "ai": 0.58,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "fca9ccd587610af3": {
-   "imp": 0.47,
-   "ai": 0.18,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "e01a04001d16d572": {
-   "imp": 1.36,
-   "ai": 0.95,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "4e6fb0ec623674ce": {
-   "imp": 1.27,
-   "ai": 0.96,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "b5e4296a7e437818": {
-   "imp": 0.98,
-   "ai": 0.92,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "b7806bf82e22e383": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "360bbe8f48178c9e": {
-   "imp": 0.15,
-   "ai": 0.04,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "d7cdc5508c8081b0": {
-   "imp": 1.53,
-   "ai": 0.96,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "844d0257e50e51fd": {
-   "imp": 1.45,
-   "ai": 0.95,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "2246da349ec9871b": {
-   "imp": 0.12,
-   "ai": 0.04,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "11490730f127716c": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "6e3238062446b187": {
-   "imp": 0.28,
-   "ai": 0.07,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "cc65ce798a8de227": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
-  "7d4937a2d7747403": {
-   "imp": 0.64,
-   "ai": 0.1,
-   "ts": "2026-11-27T04:37:20.169488+00:00"
-  },
   "1ae1eb8bc35b2a79": {
    "imp": 1.44,
    "ai": 0.94,
@@ -25884,6 +25851,51 @@
    "imp": 0.3,
    "ai": 0.11,
    "ts": "2026-12-05T04:07:22.043776+00:00"
+  },
+  "df7ec576ff875788": {
+   "imp": 1.78,
+   "ai": 0.86,
+   "ts": "2026-12-05T04:37:20.552036+00:00"
+  },
+  "4053e32988f39017": {
+   "imp": 1.25,
+   "ai": 0.72,
+   "ts": "2026-12-05T04:37:20.552036+00:00"
+  },
+  "e0cba4f0f0c6d28b": {
+   "imp": 1.77,
+   "ai": 0.87,
+   "ts": "2026-12-05T04:37:20.552036+00:00"
+  },
+  "41393ee386eda607": {
+   "imp": 1.28,
+   "ai": 0.27,
+   "ts": "2026-12-05T04:37:20.552036+00:00"
+  },
+  "294452c25efec2a5": {
+   "imp": 0.71,
+   "ai": 0.18,
+   "ts": "2026-12-05T04:37:20.552036+00:00"
+  },
+  "b065fd536d55d367": {
+   "imp": 0.17,
+   "ai": 0.06,
+   "ts": "2026-12-05T04:37:20.552036+00:00"
+  },
+  "2f1a9349dbfee58e": {
+   "imp": 1.17,
+   "ai": 0.11,
+   "ts": "2026-12-05T04:37:20.552036+00:00"
+  },
+  "e8c39171b790ff51": {
+   "imp": 0.65,
+   "ai": 0.12,
+   "ts": "2026-12-05T04:37:20.552036+00:00"
+  },
+  "ca31d3431e1a80a4": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-05T04:37:20.552036+00:00"
   }
  }
 }
