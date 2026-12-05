@@ -1,9 +1,5 @@
 {
  "seen": {
-  "df37b0d32de3b65d": "2026-11-28T16:07:22.752718+00:00",
-  "e8e1df333700d5f4": "2026-11-28T16:07:22.752718+00:00",
-  "c0d050025494f70d": "2026-11-28T16:07:22.752718+00:00",
-  "4368ae26f97153ee": "2026-11-28T16:07:22.752718+00:00",
   "9f84c2f7192e41f3": "2026-11-28T16:37:20.022299+00:00",
   "71c7aad5f1d4cec4": "2026-11-29T01:07:30.190842+00:00",
   "da0dc6110f1178a4": "2026-11-29T01:07:30.190842+00:00",
@@ -1803,13 +1799,12 @@
   "ab6efc768724c87e": "2026-12-05T15:07:22.242874+00:00",
   "da5cdb30a0974308": "2026-12-05T15:37:22.073452+00:00",
   "c24dd9d0be332682": "2026-12-05T15:37:22.073452+00:00",
-  "84099a80f39a3bf6": "2026-12-05T15:37:22.073452+00:00"
+  "84099a80f39a3bf6": "2026-12-05T15:37:22.073452+00:00",
+  "b61a4d35d9dd1fb0": "2026-12-05T16:15:46.138885+00:00",
+  "9f3f0adfccfb4b53": "2026-12-05T16:15:46.138885+00:00",
+  "0c92568705192579": "2026-12-05T16:15:46.138885+00:00"
  },
  "covered": [
-  {
-   "headline": "Goldman Sachs projects global AI investment to reach $1.8 trillion",
-   "ts": "2026-12-03T16:07:29.395099+00:00"
-  },
   {
    "headline": "China plans rules on companion robots and intimacy",
    "ts": "2026-12-03T16:37:23.972459+00:00"
@@ -2451,11 +2446,22 @@
    "source": "Apple ML Research",
    "url": "https://machinelearning.apple.com/research/core-contextual-representations",
    "category": "research"
+  },
+  {
+   "headline": "Chinese AI developers target Google Gemini 4 for distillation",
+   "ts": "2026-12-05T16:15:46.138885+00:00",
+   "importance": 7,
+   "decision": 1.86,
+   "support": 0.87,
+   "post": "Chinese AI developers are targeting Google's Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards, according to The Information.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 27
+  "count": 28
  },
  "pages": {
   "https://claude.com/resources/articles/claude-enterprise-security-updates": {
@@ -5449,7 +5455,40 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "235cef4ce188a92f",
+   "item": {
+    "id": "235cef4ce188a92f",
+    "title": "Why Growing AI Adoption Raises Alarms About Privacy",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "After a court battle, Alphabet Inc.’s Google won approval in November to pay $10 million for a trove of internal data from bankrupt Spirit Airlines — including employee emails, Microsoft Teams chats and calendars — that the tech giant plans to use to develop products and train AI models.",
+    "published": "2026-12-05T16:00:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Google buys Spirit Airlines internal data to train AI",
+   "post": "Google won court approval to pay $10 million for internal Spirit Airlines data—including employee emails, Microsoft Teams chats, and calendars—to train AI models, according to Bloomberg.",
+   "editor_note": "Verify bankruptcy court approval timeline and privacy restrictions on the employee communications dataset.",
+   "tag": [
+    "Google",
+    "Spirit Airlines"
+   ],
+   "support": 0.92,
+   "published_at": "2026-12-05T16:00:00+00:00",
+   "first_seen_at": "2026-12-05T16:15:46.138885+00:00",
+   "expires_at": "2026-12-07T04:00:00+00:00",
+   "decision": 1.23,
+   "priority": 6.9027,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://inc42.com/features/sarvams-token-factory-raises-indias-ai-inference-stakes": "2026-11-21T12:38:37.983175+00:00",
@@ -5795,119 +5834,15 @@
   "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge": "2026-12-05T12:37:38.335601+00:00",
   "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs": "2026-12-05T13:07:28.332951+00:00",
   "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half": "2026-12-05T14:07:20.020178+00:00",
-  "https://machinelearning.apple.com/research/core-contextual-representations": "2026-12-05T15:07:22.242874+00:00"
+  "https://machinelearning.apple.com/research/core-contextual-representations": "2026-12-05T15:07:22.242874+00:00",
+  "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models": "2026-12-05T16:15:46.138885+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 1,
-  "takes": 25
+  "takes": 26
  },
  "triage": {
-  "6aa339a9d53659f7": {
-   "imp": 1.29,
-   "ai": 0.94,
-   "ts": "2026-11-27T15:37:22.541851+00:00"
-  },
-  "3dcf52a094f6b605": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-11-27T15:37:22.541851+00:00"
-  },
-  "131b68db3239765a": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-27T15:37:22.541851+00:00"
-  },
-  "0ccc6ed196752fcf": {
-   "imp": 0.08,
-   "ai": 0.03,
-   "ts": "2026-11-27T15:37:22.541851+00:00"
-  },
-  "efc4cd2080d3d83b": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-11-27T15:37:22.541851+00:00"
-  },
-  "6446df8489b813b8": {
-   "imp": 0.07,
-   "ai": 0.04,
-   "ts": "2026-11-27T15:37:22.541851+00:00"
-  },
-  "aced9ea9d06e7c1d": {
-   "imp": 0.28,
-   "ai": null,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "1cbafb2225ea483d": {
-   "imp": 1.72,
-   "ai": null,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "63f7c1abbb4c9b31": {
-   "imp": 1.49,
-   "ai": null,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "2d9a12e5436fc7c4": {
-   "imp": 0.41,
-   "ai": 0.19,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "81b97ad62cf00926": {
-   "imp": 0.6,
-   "ai": 0.41,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "d2aa545b6c5c7a6c": {
-   "imp": 1.44,
-   "ai": 0.85,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "bbc0807bea8e6884": {
-   "imp": 0.53,
-   "ai": 0.42,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "e7792bf08cf97349": {
-   "imp": 1.54,
-   "ai": 0.96,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "648a304c1f345a36": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "f1c040d0e1123cb7": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "8d343d7adc5b3156": {
-   "imp": 0.16,
-   "ai": 0.04,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "005605341f6330c0": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "1de6b316110b326d": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "a82fc738fad21450": {
-   "imp": 0.1,
-   "ai": 0.04,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
-  "8157c2a43270b6d8": {
-   "imp": 0.14,
-   "ai": 0.03,
-   "ts": "2026-11-27T16:07:24.910320+00:00"
-  },
   "00efe3fd373b9ad1": {
    "imp": 0.01,
    "ai": 0.02,
@@ -24652,6 +24587,41 @@
    "imp": 0.23,
    "ai": 0.03,
    "ts": "2026-12-05T15:37:22.073452+00:00"
+  },
+  "0c92568705192579": {
+   "imp": 1.86,
+   "ai": null,
+   "ts": "2026-12-05T16:15:46.138885+00:00"
+  },
+  "235cef4ce188a92f": {
+   "imp": 1.23,
+   "ai": 0.64,
+   "ts": "2026-12-05T16:15:46.138885+00:00"
+  },
+  "92618afde7cc73ca": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-05T16:15:46.138885+00:00"
+  },
+  "b61a4d35d9dd1fb0": {
+   "imp": 1.63,
+   "ai": 0.77,
+   "ts": "2026-12-05T16:15:46.138885+00:00"
+  },
+  "9f3f0adfccfb4b53": {
+   "imp": 0.52,
+   "ai": 0.35,
+   "ts": "2026-12-05T16:15:46.138885+00:00"
+  },
+  "11f4c77b896a25af": {
+   "imp": 0.11,
+   "ai": 0.04,
+   "ts": "2026-12-05T16:15:46.138885+00:00"
+  },
+  "9a068256867f96d7": {
+   "imp": 0.04,
+   "ai": 0.02,
+   "ts": "2026-12-05T16:15:46.138885+00:00"
   }
  }
 }
