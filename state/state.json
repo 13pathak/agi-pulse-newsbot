@@ -1774,13 +1774,11 @@
   "2262d840865374ec": "2026-12-05T07:07:26.594190+00:00",
   "cf2e9b67560c24af": "2026-12-05T07:07:26.594190+00:00",
   "b225117fe4bb9a65": "2026-12-05T07:07:26.594190+00:00",
-  "41393ee386eda607": "2026-12-05T07:07:26.594190+00:00"
+  "41393ee386eda607": "2026-12-05T07:07:26.594190+00:00",
+  "59b1fdac94191de2": "2026-12-05T07:37:20.364348+00:00",
+  "3f0e92942e30fcb8": "2026-12-05T07:37:20.364348+00:00"
  },
  "covered": [
-  {
-   "headline": "Eternal opens Zomato-built enterprise AI platform globally",
-   "ts": "2026-12-03T07:37:24.426554+00:00"
-  },
   {
    "headline": "Zhipu launches GLM-5.4 flagship model on Baidu platform",
    "ts": "2026-12-03T08:07:34.983484+00:00"
@@ -2332,11 +2330,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4098807103996931?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "NVIDIA details Agentic Geometric Perception for 3D vision tasks",
+   "ts": "2026-12-05T07:37:20.364348+00:00",
+   "importance": 7,
+   "decision": 1.45,
+   "support": 0.97,
+   "post": "Researchers at NVIDIA introduced Agentic Geometric Perception, using a coding agent to generate sample-specific programs for 3D vision tasks. Across 12 tasks, the approach beat existing methods in 15 of 16 benchmark settings by up to 5.8x.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.06322",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-05",
-  "count": 13
+  "count": 14
  },
  "pages": {
   "https://x.ai/news/grok-bot-sales": {
@@ -5332,36 +5341,6 @@
  },
  "pending": [
   {
-   "id": "3f0e92942e30fcb8",
-   "item": {
-    "id": "3f0e92942e30fcb8",
-    "title": "Agentic Geometric Perception",
-    "url": "https://arxiv.org/abs/2612.06322",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: NVIDIA. Upvotes: 69. Abstract: AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
-    "published": "2026-12-04T00:00:00+00:00",
-    "upvotes": 69,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06322.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "NVIDIA details Agentic Geometric Perception for 3D vision tasks",
-   "post": "Researchers at NVIDIA introduced Agentic Geometric Perception, using a coding agent to generate sample-specific programs for 3D vision tasks. Across 12 tasks, the approach beat existing methods in 15 of 16 benchmark settings by up to 5.8x.",
-   "editor_note": "Paper abstract does not state whether code or model weights for the system have been publicly released.",
-   "support": 0.97,
-   "published_at": "2026-12-04T00:00:00+00:00",
-   "first_seen_at": "2026-12-05T02:37:20.049728+00:00",
-   "expires_at": "2026-12-08T00:00:00+00:00",
-   "decision": 1.45,
-   "priority": 6.940488,
-   "selection_reason": "Editorial importance; waiting 4.5h"
-  },
-  {
    "id": "a4e36b23cff6e135",
    "item": {
     "id": "a4e36b23cff6e135",
@@ -5388,8 +5367,8 @@
    "first_seen_at": "2026-12-02T09:07:37.898119+00:00",
    "expires_at": "2026-12-06T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.869124,
-   "selection_reason": "Editorial importance; waiting 70.0h"
+   "priority": 6.863934,
+   "selection_reason": "Editorial importance; waiting 70.5h"
   },
   {
    "id": "3d01fdb19e4f84d2",
@@ -5416,8 +5395,8 @@
    "first_seen_at": "2026-12-04T02:07:24.905960+00:00",
    "expires_at": "2026-12-05T14:00:25+00:00",
    "decision": 1.2,
-   "priority": 6.841191,
-   "selection_reason": "Editorial importance; waiting 29.0h"
+   "priority": 6.827351,
+   "selection_reason": "Editorial importance; waiting 29.5h"
   },
   {
    "id": "bd7d884a1fc45be7",
@@ -5444,14 +5423,12 @@
    "first_seen_at": "2026-12-04T02:37:23.861020+00:00",
    "expires_at": "2026-12-05T14:19:55+00:00",
    "decision": 0.74,
-   "priority": 6.696886,
-   "selection_reason": "Editorial importance; waiting 28.5h"
+   "priority": 6.683045,
+   "selection_reason": "Editorial importance; waiting 29.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.indiatoday.in/technology/news/story/google-gives-iit-kharagpur-5-million-for-ai-research-sundar-pichai-shares-emotional-link-3043759-2026-11-21": "2026-11-21T07:07:58.959798+00:00",
-  "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-helped-amd-improve-its-upcoming-flagship-gpu-design-by-14-percent-ppa-gpt-models-also-helping-lisa-sus-outfit-boost-its-new-cpus": "2026-11-21T07:37:34.338779+00:00",
   "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B": "2026-11-21T08:39:30.239066+00:00",
   "https://arxiv.org/abs/2611.22115": "2026-11-21T09:07:38.635983+00:00",
   "https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model": "2026-11-21T09:40:52.998713+00:00",
@@ -5789,124 +5766,15 @@
   "https://huggingface.co/black-forest-labs/flung-8b": "2026-12-05T05:07:51.577931+00:00",
   "https://www.qbitai.com/2026/12/514888.html": "2026-12-05T05:37:59.293919+00:00",
   "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning": "2026-12-05T06:08:42.768382+00:00",
-  "https://36kr.com/newsflashes/4097632555516932?f=rss": "2026-12-05T06:37:31.922248+00:00"
+  "https://36kr.com/newsflashes/4097632555516932?f=rss": "2026-12-05T06:37:31.922248+00:00",
+  "https://arxiv.org/abs/2612.06322": "2026-12-05T07:37:47.257656+00:00"
  },
  "details_daily": {
   "date": "2026-12-05",
   "count": 1,
-  "takes": 11
+  "takes": 12
  },
  "triage": {
-  "fcd5cac733221d83": {
-   "imp": 0.69,
-   "ai": 0.73,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "ce7dc8e48a6f2521": {
-   "imp": 0.8,
-   "ai": 0.51,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "fd4de13bf7603c5c": {
-   "imp": 0.59,
-   "ai": 0.09,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "24e25ef9fdfb54b2": {
-   "imp": 1.57,
-   "ai": 0.73,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "61b300967236e375": {
-   "imp": 1.24,
-   "ai": 0.9,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "28940328fc53174e": {
-   "imp": 0.78,
-   "ai": 0.93,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "c1a505d89a29d969": {
-   "imp": 0.46,
-   "ai": 0.17,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "2325d9cf88523334": {
-   "imp": 1.71,
-   "ai": 0.98,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "7fe64af9dea79eeb": {
-   "imp": 1.78,
-   "ai": 0.9,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "eb0a29c1e19e2961": {
-   "imp": 0.74,
-   "ai": 0.17,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "482d1c04b5acea2f": {
-   "imp": 0.15,
-   "ai": 0.05,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "983d2f94e82bf808": {
-   "imp": 0.17,
-   "ai": 0.02,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "ad516289c046c6e0": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "c38334cdb7521394": {
-   "imp": 0.47,
-   "ai": 0.18,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "2dc20bd7ebde3581": {
-   "imp": 0.21,
-   "ai": 0.04,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "7ec49555a8fe2911": {
-   "imp": 0.42,
-   "ai": 0.11,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "9f2d34798097c56c": {
-   "imp": 0.26,
-   "ai": 0.07,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "095ef0a62551f159": {
-   "imp": 0.34,
-   "ai": 0.15,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "c115b5c34291ce53": {
-   "imp": 0.79,
-   "ai": 0.25,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "93fb5528f79b57c9": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "0a12e2559c44837b": {
-   "imp": 0.2,
-   "ai": 0.05,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
-  "b01bc867c4a14c8f": {
-   "imp": 0.26,
-   "ai": 0.03,
-   "ts": "2026-11-27T07:37:22.585503+00:00"
-  },
   "b433d9f37f1a5a9b": {
    "imp": 0.85,
    "ai": 0.7,
@@ -25431,6 +25299,26 @@
    "imp": 0.39,
    "ai": 0.07,
    "ts": "2026-12-05T07:07:26.594190+00:00"
+  },
+  "59b1fdac94191de2": {
+   "imp": 0.49,
+   "ai": 0.24,
+   "ts": "2026-12-05T07:37:20.364348+00:00"
+  },
+  "495c167e11ca3e25": {
+   "imp": 0.14,
+   "ai": 0.03,
+   "ts": "2026-12-05T07:37:20.364348+00:00"
+  },
+  "6276611b8a635d68": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-05T07:37:20.364348+00:00"
+  },
+  "2d6936e159dd688e": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-05T07:37:20.364348+00:00"
   }
  }
 }
