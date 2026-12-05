@@ -25,6 +25,7 @@ An automated AI-news desk. It monitors 58 enabled sources across news outlets, l
 - **Human in the loop:** drafts go to Telegram with a one-tap **Post on X** button. No X API is used, so there are no API costs and every post is published by a person.
 - **Optional desktop tab reuse:** the [Brave/Chrome/Edge helper](desktop/x-tab-reuse/README.md) reuses an available X tab when a posting link opens. Install it in your desktop browser; Android's X app behavior is unchanged.
 - **Straight news drafts:** each post reports what happened with one useful concrete detail, without opinions, assessments or commentary. A separate editor note in Telegram flags one fact to verify. No fabricated personal experience or engagement bait.
+- **Who to tag:** each draft names up to three organisations or people at the centre of the story. A name on the `x_handles` list in `config.yaml` shows as a tap-to-copy @handle; any other name links to an X people search, because a guessed handle could be the wrong account. Paper drafts can name the first author.
 - **Editor notes:** each new draft requests one story-specific check or angle for you to investigate. The note appears in Telegram and dry runs, never in the X posting link. Read the source and contribute your own perspective before publishing.
 - **Optional reference images:** source pictures are off by default. You can enable them for reference; prefer your own visuals on X and check rights before reusing third-party images.
 - **Resilient:** retries when Gemini is busy, falls back to backup models, skips broken feeds, and remembers stories and their duplicate aliases to suppress repeat drafts.
@@ -46,6 +47,7 @@ Priority = importance (1–10) + urgency boost + waiting boost − age penalty:
 - **Urgency:** a dated, major breaking story (importance at least 8) gets +2 during its first 6 hours. Timely stories get +0.5 during their first 12 hours; breaking stories fall to that same boost after 6 hours. All urgency boosts then disappear. Unknown or future publication dates receive no urgency boost.
 - **Waiting:** grows from 0 to +0.75 over 12 hours in the queue, then stops growing. This helps comparable stories without making weak stories important simply because they waited.
 - **Age:** subtracts up to 1 point over the story's lifetime. Ordinary news expires after 36 hours, primary announcements after 48, policy after 72, research/papers after 96 and open-model releases after 168. Expiry starts at publication, or discovery if undated; future dates cannot extend it. Duplicate coverage never restarts the clock.
+- **Fast lane:** a fresh story (published within `breaking_window_hours`) with importance at least `instant_min_importance` (9), or marked breaking, goes out in the run that finds it even when `max_drafts_per_run` is used up, up to three extra per run. Everything else waits its turn.
 - **Ties:** higher importance, then earlier queue entry, then a stable article ID. Expired, explicitly superseded and below-threshold stories are retired. If the queue exceeds 40 stories, retain the highest-priority ones and log the evictions.
 
 For example, important older research can beat a routine new update, while a major breaking announcement can lead and leave that research queued. These weights are editorial defaults, not measured engagement predictions. The lookback controls discovery; queued stories have their own deadlines and remain available even when their feeds no longer list them.
@@ -190,7 +192,8 @@ All settings live in [`config.yaml`](config.yaml).
 | `candidate_slots` | see below | Category reservations; unused slots are reassigned. |
 | `max_summary_fetches` | `12` | Maximum extra article-metadata requests per run, after shortlisting. |
 | `fetch_workers` | `6` | Concurrent source fetches, bounded to 1–8. |
-| `quiet_hours_ist` | `["23:00", "06:30"]` | No drafts in this window (IST); the backlog is handled afterwards. |
+| `quiet_hours_ist` | `[]` | No quiet hours. A window such as `["23:00", "06:30"]` pauses drafts (IST); the backlog is handled afterwards. |
+| `instant_min_importance` | `9` | Fresh stories at or above this, and fresh breaking ones, skip the per-run limit. Remove to turn off. |
 | `show_source` | `false` | End posts with "via <Outlet>". |
 | `include_link` | `false` | End posts with the article link. |
 | `attach_images` | `true` | Attach the article's own picture (feed image, or the page's og:image) for sources marked `images: true`. This does not grant reuse rights. |

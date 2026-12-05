@@ -210,6 +210,8 @@ def fetch_hf_papers(feed: dict) -> list[dict]:
         # when it was listed on Daily Papers (not when it hit arXiv)
         when = p.get("submittedOnDailyAt") or entry.get("publishedAt") or p.get("publishedAt")
         org = (p.get("organization") or entry.get("organization") or {}).get("fullname", "")
+        authors = [clean_text(a.get("name", ""), 60) for a in p.get("authors") or [] if isinstance(a, dict)]
+        authors = [a for a in authors if a][:3]
         abstract = clean_text(p.get("summary", ""), feed.get("blurb_chars", 1500))
         link = f"https://arxiv.org/abs/{pid}"
         papers.append({
@@ -218,7 +220,8 @@ def fetch_hf_papers(feed: dict) -> list[dict]:
             "url": link,
             "source": feed["name"],
             "kind": "paper",
-            "snippet": (f"Lab: {org}. " if org else "") + f"Upvotes: {upvotes}. Abstract: {abstract}",
+            "snippet": (f"Lab: {org}. " if org else "") + (f"Authors: {', '.join(authors)}. " if authors else "")
+                       + f"Upvotes: {upvotes}. Abstract: {abstract}",
             "published": datetime.fromisoformat(when.replace("Z", "+00:00")) if when else None,
             "upvotes": upvotes,
             "image": entry.get("thumbnail") or "",   # Hugging Face's preview card for the paper
@@ -894,6 +897,12 @@ EDITOR NOTE (separate from the X post, shown only in Telegram)
   evidence limitation when relevant. Do not assert that missing information
   doesn't exist: we may only have an excerpt. This is not post text.
 
+TAG (separate from the X post, shown only in Telegram)
+- For each pick, supply tag: up to 3 names of the organisations or people at the
+  centre of the story whom the editor could mention on X: the company or lab that
+  announced it, a named executive or researcher, a paper's first author. Plain names
+  in English ("OpenAI", "Sam Altman"), never @handles or guesses at handles. Leave out outlets that only reported the story. [] if nobody fits.
+
 PAPER POSTS (items with "kind": "paper")
 - Base the post ONLY on the abstract in the blurb. Explain it in plain English
   for a non-researcher: what the researchers built or found, and the headline
@@ -924,7 +933,8 @@ Reply with JSON only, in exactly this shape:
 {{"picks": [{{"primary_id": "c0", "related_ids": ["c4"], "importance": 8,
   "urgency": "timely", "pending_id": null, "supersedes_pending_ids": [],
   "headline": "neutral 6–10 word summary of the story", "post": "the X post",
-  "editor_note": "one concrete check or angle for the human editor"}}]}}
+  "editor_note": "one concrete check or angle for the human editor",
+  "tag": ["OpenAI"]}}]}}
 Order picks from most to least important. Return {{"picks": []}} if nothing qualifies.
 """
 
@@ -1369,11 +1379,13 @@ def select_picks(result: dict, cands: list[dict], min_importance: int, limit: in
             urgency = "routine"
         supersedes = p.get("supersedes_pending_ids", [])
         note = p.get("editor_note")
+        tag = [clean_text(t, 60).lstrip("@").strip() for t in p.get("tag") or [] if isinstance(t, str)]
         picks.append({"item": primary, "related": related, "importance": score,
                       "urgency": urgency, "pending_id": p.get("pending_id"),
                       "supersedes_pending_ids": supersedes if isinstance(supersedes, list) else [],
                       "headline": (p.get("headline") or primary["title"]).strip(), "post": post,
                       "editor_note": clean_text(note, 180) if isinstance(note, str) else "",
+                      "tag": list(dict.fromkeys(t for t in tag if t))[:3],
                       **({"written_by": result["written_by"]} if result.get("written_by") else {})})
         validate_draft_language(picks[-1])
     picks.sort(key=lambda p: p["importance"], reverse=True)
@@ -1545,7 +1557,7 @@ def enqueue_picks(state: dict, picks: list[dict], now: datetime, settings: dict)
             # Prefer a newly discovered primary source, while retaining the original clock.
             if candidate_category(item) == "primary" and candidate_category(existing["item"]) != "primary":
                 existing.update(item=item, headline=pick["headline"], post=pick["post"],
-                                editor_note=pick.get("editor_note", ""))
+                                editor_note=pick.get("editor_note", ""), tag=pick.get("tag", []))
                 for key in ("support", "written_by"):   # these describe the replaced draft
                     existing.pop(key, None)
                     if key in pick:
@@ -1569,7 +1581,7 @@ def enqueue_picks(state: dict, picks: list[dict], now: datetime, settings: dict)
                 log.info("queue superseded: %s -> %s", superseded["headline"], pick["headline"])
         pending.append({"id": item["id"], "item": item, "related": related, "importance": pick["importance"],
                         "urgency": pick["urgency"], "headline": pick["headline"], "post": pick["post"],
-                        "editor_note": pick.get("editor_note", ""),
+                        "editor_note": pick.get("editor_note", ""), "tag": pick.get("tag", []),
                         **{key: pick[key] for key in ("support", "written_by") if key in pick},
                         "published_at": date_string(published),
                         "first_seen_at": now.isoformat(), "expires_at": expires.isoformat()})
@@ -1623,17 +1635,35 @@ def thread_lines(takes: dict, with_details: bool = True) -> list[str]:
     return lines
 
 
-def telegram_message(pick: dict, post: str, has_photo: bool = False, takes: dict | None = None) -> str:
+def tag_line(names: list[str], handles: dict | None) -> str:
+    """Who to mention on X. A name on the `x_handles` list in config.yaml becomes a
+    tap-to-copy @handle; any other name links to an X people search, since a guessed
+    handle could point to the wrong account."""
+    known = {name.casefold(): handle.lstrip("@") for name, handle in (handles or {}).items() if handle}
+    parts = []
+    for name in names:
+        handle = known.get(name.casefold())
+        if handle:   # the arrow opens the profile, to check the handle with one tap
+            profile = "https://x.com/" + urllib.parse.quote(handle, safe="")
+            parts.append(f'{copyable("@" + handle)} <a href="{html.escape(profile)}">↗</a>')
+        else:
+            search = "https://x.com/search?f=user&q=" + urllib.parse.quote(name, safe="")
+            parts.append(f'<a href="{html.escape(search)}">{html.escape(name)} 🔍</a>')
+    return "🏷 <b>Tag:</b> " + " · ".join(parts) if parts else ""
+
+
+def telegram_message(pick: dict, post: str, has_photo: bool = False, takes: dict | None = None,
+                     handles: dict | None = None) -> str:
     """The Telegram draft. With `takes`, a thread: the news draft as post 1 and the
     takes as reply options below it. Facts are left out if the message would be too long."""
     if takes:
-        full = draft_text(pick, post, has_photo, takes, True)
-        return full if len(full) <= TELEGRAM_TEXT_LIMIT else draft_text(pick, post, has_photo, takes, False)
-    return draft_text(pick, post, has_photo)
+        full = draft_text(pick, post, has_photo, takes, True, handles)
+        return full if len(full) <= TELEGRAM_TEXT_LIMIT else draft_text(pick, post, has_photo, takes, False, handles)
+    return draft_text(pick, post, has_photo, handles=handles)
 
 
 def draft_text(pick: dict, post: str, has_photo: bool, takes: dict | None = None,
-                           with_details: bool = True) -> str:
+               with_details: bool = True, handles: dict | None = None) -> str:
     it = pick["item"]
     others = sorted({r["source"] for r in pick["related"]} - {it["source"]})
     second = f" · decision model {pick['decision']:.1f}/3" if pick.get("decision") is not None else ""
@@ -1652,6 +1682,8 @@ def draft_text(pick: dict, post: str, has_photo: bool, takes: dict | None = None
     lines.append("Read the source and add your own perspective before posting.")
     if pick.get("editor_note"):
         lines.append("Editor note (not posted): " + html.escape(pick["editor_note"]))
+    if tag_line(pick.get("tag") or [], handles):
+        lines.append(tag_line(pick["tag"], handles))
     if fact_warning(pick):
         lines.append(fact_warning(pick))
     if pick.get("written_by"):
@@ -1834,6 +1866,20 @@ def inspect_candidates(config: dict, state: dict, now: datetime) -> int:
     return 0
 
 
+INSTANT_EXTRA_PER_RUN = 3   # fresh big stories a run may send beyond max_drafts_per_run
+
+
+def instant_story(pick: dict, settings: dict, now: datetime) -> bool:
+    """A fresh story too big to wait for the next run: importance at or above
+    `instant_min_importance`, or marked breaking (importance 8+), and published (or
+    first found, if undated) within `breaking_window_hours`. Off without the setting."""
+    threshold = settings.get("instant_min_importance")
+    if threshold is None or not (pick["importance"] >= threshold or pick.get("urgency") == "breaking"):
+        return False
+    since = article_date(pick.get("published_at")) or article_date(pick.get("first_seen_at"))
+    return bool(since) and timedelta(0) <= now - since <= timedelta(hours=float(settings.get("breaking_window_hours", 6)))
+
+
 def run(dry_run: bool = False, now: datetime | None = None,
         config_path: Path = CONFIG_PATH, state_path: Path = STATE_PATH) -> int:
     started = time.monotonic()
@@ -1908,10 +1954,11 @@ def run(dry_run: bool = False, now: datetime | None = None,
         log.error("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set")
         return 1
 
-    delivered, exit_code = 0, 0
+    delivered, instant_sent, exit_code = 0, 0, 0
     for pick in list(state["pending"]):   # highest priority first; skip past rejected drafts
-        if delivered >= room:
-            break
+        over_cap = delivered >= room
+        if over_cap and not (instant_story(pick, s, now) and instant_sent < INSTANT_EXTRA_PER_RUN):
+            continue   # only fresh big stories go out beyond the per-run limit
         try:
             validate_draft_language(pick)
         except TranslationIncomplete as e:
@@ -1946,6 +1993,8 @@ def run(dry_run: bool = False, now: datetime | None = None,
             print(f"({x_len(post)}/280)  {intent_url(post)[:90]}…")
             if pick.get("editor_note"):
                 print(f"Editor note (not posted): {pick['editor_note']}")
+            if pick.get("tag"):
+                print("Tag: " + ", ".join(pick["tag"]))
             if fact_warning(pick):
                 print(fact_warning(pick))
             if pick.get("written_by"):
@@ -1956,10 +2005,11 @@ def run(dry_run: bool = False, now: datetime | None = None,
             continue
         # The takes go in the same message, as a thread: news draft first, takes as replies.
         takes = takes_for_thread(state, pick, s, now)
-        text = telegram_message(pick, post, bool(photo), takes)
+        handles = config.get("x_handles") or {}
+        text = telegram_message(pick, post, bool(photo), takes, handles)
         if takes and len(text) > TELEGRAM_TEXT_LIMIT:
             log.warning("thread message too long; sending the news draft alone: %s", pick["headline"])
-            takes, text = None, telegram_message(pick, post, bool(photo))
+            takes, text = None, telegram_message(pick, post, bool(photo), handles=handles)
         buttons = [[{"text": "✅ Post 1/ on X" if takes else "✅ Post on X", "url": intent_url(post)}],
                    [{"text": "📖 Read article", "url": it["url"]}]]
         try:
@@ -1976,7 +2026,8 @@ def run(dry_run: bool = False, now: datetime | None = None,
                 buttons[0][0]["text"] = "✅ Post on X"
                 if getattr(e, "photo_delivered", False):
                     photo = ""   # the picture already went out above the refused message
-                send_telegram(token, chat_id, telegram_message(pick, post, bool(photo)), buttons, photo)
+                send_telegram(token, chat_id, telegram_message(pick, post, bool(photo), handles=handles),
+                              buttons, photo)
         except (TelegramError, requests.RequestException) as e:
             pick["delivery_attempts"] = pick.get("delivery_attempts", 0) + 1
             exit_code = 1   # fail the run so the problem is visible in Actions
@@ -2006,6 +2057,7 @@ def run(dry_run: bool = False, now: datetime | None = None,
             "url": it["url"], "category": candidate_category(it)})
         state["daily"]["count"] += 1
         delivered += 1
+        instant_sent += over_cap
         remember_story(state, pick, now)
         if takes:
             import article_details   # imported late: it imports this module

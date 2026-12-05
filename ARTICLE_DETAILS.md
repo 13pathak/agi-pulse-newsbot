@@ -61,7 +61,7 @@ composer for the next one.
   much for one message.
 - If the article cannot be read (paywall, login, browser-only page), the takes are
   written from the feed's summary and the message says so. Treat those as thinner.
-- At most `takes_max_per_day` (30) per IST day. Each one is two extra Gemini
+- At most `takes_max_per_day` (50) per IST day. Each one is two extra Gemini
   requests: one to write the drafts and one to pick the best.
 - Set `takes_for_all_stories: false` to turn this off and keep only the packs.
 
@@ -129,7 +129,7 @@ written from the feed summary, and the message says so.
 **Automatically.** When the news bot delivers a draft that includes an official
 source (the `category: primary` feeds in `config.yaml`) and scored at least
 `details_min_importance` (7), a pack for that official article follows in the same
-run. At most `details_max_per_day` (6) per IST day, never during quiet hours, and
+run. At most `details_max_per_day` (6) per IST day, never during quiet hours (if any are set), and
 never twice for the same article.
 
 **On request, for any link.** Send the link to the bot in Telegram. The bot answers
