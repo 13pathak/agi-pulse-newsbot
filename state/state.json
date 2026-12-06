@@ -1826,7 +1826,8 @@
   "f9c8f6bb2c9b4463": "2026-12-05T23:01:12.928760+00:00",
   "5230542e039aea27": "2026-12-05T23:45:45.263145+00:00",
   "34ef841fbb5f7fd2": "2026-12-06T00:30:55.613612+00:00",
-  "a388511cbc444454": "2026-12-06T00:30:55.613612+00:00"
+  "a388511cbc444454": "2026-12-06T00:30:55.613612+00:00",
+  "c8fd7a8bd007f4e8": "2026-12-06T00:45:41.474406+00:00"
  },
  "covered": [
   {
@@ -2517,12 +2518,6 @@
   "count": 0
  },
  "pages": {
-  "https://claude.com/resources/articles/message-threads": {
-   "title": "Make long-running agents faster with message threads",
-   "desc": "New in the Messages API, send your conversation once, and the API receives only what’s new with every turn.",
-   "image": "https://claude.com/resources/articles/message-threads/opengraph-image/og",
-   "published": "2026-11-02T00:00:00+00:00"
-  },
   "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets": {
    "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise",
    "desc": "Smart reports show what work is happening and where, surveys capture feedback on it, and pooled group budgets give each team one shared budget.",
@@ -5506,6 +5501,9 @@
    "desc": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-02T00:00:00-08:00"
+  },
+  "https://huggingface.co/microsoft/Sico-GUI-4B": {
+   "card": "Sico-GUI-4B An agent's interaction experience can become training data for a model you own and keep improving. In the Sico project, we explore Data–Model Co-Evolution —a closed-loop approach in which the model's interactions shape the next round of data, and the updated data refines the model for the next round. Repeating this loop lets data and model evolve together. We validate the approach in the GUI domain (paper) and release the Sico-GUI family at four sizes: 0.8B, 2B, 4B and 9B . Sico-GUI-4B is a multimodal GUI agent for Android . It observes the phone through screenshots and acts on the user's behalf by emitting structured actions—tap, type, scroll, navigate, answer—to complete tasks end-to-end. It is fine-tuned from Qwen3.5-4B over seven rounds of data–model co-evolution. Model family: Sico-GUI-0.8B · Sico-GUI-2B · Sico-GUI-4B · Sico-GUI-9B Model Details Data–Model Co-Evolution Each training round couples two processes: a stronger model explores further and produces more trajectories, which enrich each app's State Machine Graph (SMG) and yield more tasks and training data for the next round. Evaluation Task success rate (%) on AndroidWorld (116 tasks). Sico-GUI scores are t…"
   }
  },
  "pending": [],
@@ -24751,6 +24749,11 @@
    "imp": 0.78,
    "ai": 0.8,
    "ts": "2026-12-06T00:30:55.613612+00:00"
+  },
+  "c8fd7a8bd007f4e8": {
+   "imp": 1.19,
+   "ai": null,
+   "ts": "2026-12-06T00:45:41.474406+00:00"
   }
  }
 }
