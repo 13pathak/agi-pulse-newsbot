@@ -1,11 +1,5 @@
 {
  "seen": {
-  "f411ba12a8bc75c2": "2026-11-29T06:07:27.592456+00:00",
-  "79e5d3eb449cb4b5": "2026-11-29T06:07:27.592456+00:00",
-  "582666727b0a5dab": "2026-11-29T06:07:27.592456+00:00",
-  "40787273ed4f807f": "2026-11-29T06:07:27.592456+00:00",
-  "58ebb5fe78076b41": "2026-11-29T06:07:27.592456+00:00",
-  "b3c142fe97576cdb": "2026-11-29T06:07:27.592456+00:00",
   "0cd5c035d9b71a8a": "2026-11-29T06:37:21.325708+00:00",
   "45668749564305a1": "2026-11-29T06:37:21.325708+00:00",
   "fc643a4275b8ec78": "2026-11-29T07:07:23.117915+00:00",
@@ -1820,20 +1814,11 @@
   "71174e4ef883bda2": "2026-12-06T05:01:13.986757+00:00",
   "a51a45f2b043502f": "2026-12-06T05:30:57.205517+00:00",
   "0a9d961805325d0b": "2026-12-06T06:01:13.967076+00:00",
-  "2bdd4de40c495561": "2026-12-06T06:01:13.967076+00:00"
+  "2bdd4de40c495561": "2026-12-06T06:01:13.967076+00:00",
+  "f0fffa57881db223": "2026-12-06T06:15:44.722139+00:00",
+  "faf7f866426d4f38": "2026-12-06T06:15:44.722139+00:00"
  },
  "covered": [
-  {
-   "headline": "Google releases MedGemma 2 open-weight healthcare model",
-   "ts": "2026-12-04T06:07:24.597539+00:00",
-   "importance": 8,
-   "decision": 2.05,
-   "support": 0.96,
-   "post": "Google launched MedGemma 2, an open-weight healthcare AI model featuring native tool-calling and grounding capabilities for clinical tasks. Developers can access the model via Hugging Face, vLLM, Ollama, and other platforms.",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications",
-   "category": "news"
-  },
   {
    "headline": "DoorDash reports AI-assisted cyberattacks compromise user data",
    "ts": "2026-12-04T07:07:21.921753+00:00",
@@ -2394,11 +2379,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
    "category": "news"
+  },
+  {
+   "headline": "Chinese police find AI data issues at over 60% of inspected firms",
+   "ts": "2026-12-06T06:15:44.722139+00:00",
+   "importance": 7,
+   "decision": 1.58,
+   "support": 0.95,
+   "post": "Chinese police inspections found compliance issues related to AI training data sourcing, labeling, or use at more than 60% of audited companies, according to Bloomberg.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-06",
-  "count": 0
+  "count": 1
  },
  "pages": {
   "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company": {
@@ -5735,34 +5731,15 @@
   "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models": "2026-12-05T16:15:46.138885+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy": "2026-12-05T16:31:00.487175+00:00",
   "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05T17:32:07.813149+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets": "2026-12-05T17:45:44.985225+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets": "2026-12-05T17:45:44.985225+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected": "2026-12-06T06:15:44.722139+00:00"
  },
  "details_daily": {
-  "date": "2026-12-05",
-  "count": 2,
-  "takes": 28
+  "date": "2026-12-06",
+  "count": 0,
+  "takes": 1
  },
  "triage": {
-  "43944cf20373f345": {
-   "imp": 0.89,
-   "ai": 0.69,
-   "ts": "2026-11-28T06:07:24.237350+00:00"
-  },
-  "aee09e79c9f40cae": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-28T06:07:24.237350+00:00"
-  },
-  "fdd85f255012b4fd": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-28T06:07:24.237350+00:00"
-  },
-  "80242dd9ae8c0249": {
-   "imp": 0.25,
-   "ai": 0.05,
-   "ts": "2026-11-28T06:07:24.237350+00:00"
-  },
   "efb5b2d5617cf826": {
    "imp": 0.56,
    "ai": 0.32,
@@ -24372,6 +24349,16 @@
    "imp": 1.35,
    "ai": 0.95,
    "ts": "2026-12-06T06:01:13.967076+00:00"
+  },
+  "faf7f866426d4f38": {
+   "imp": 1.58,
+   "ai": 0.94,
+   "ts": "2026-12-06T06:15:44.722139+00:00"
+  },
+  "f0fffa57881db223": {
+   "imp": 1.73,
+   "ai": 0.96,
+   "ts": "2026-12-06T06:15:44.722139+00:00"
   }
  }
 }
