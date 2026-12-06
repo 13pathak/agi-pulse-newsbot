@@ -1819,7 +1819,9 @@
   "0014126096b844d7": "2026-12-06T01:30:57.769189+00:00",
   "ed268761b075b4cf": "2026-12-06T02:31:00.804035+00:00",
   "a51c4b1889a053ca": "2026-12-06T02:45:43.132944+00:00",
-  "660e01a430e4f71f": "2026-12-06T04:45:43.042312+00:00"
+  "660e01a430e4f71f": "2026-12-06T04:45:43.042312+00:00",
+  "d2969712c869554d": "2026-12-06T05:01:13.986757+00:00",
+  "71174e4ef883bda2": "2026-12-06T05:01:13.986757+00:00"
  },
  "covered": [
   {
@@ -2422,12 +2424,6 @@
   "count": 0
  },
  "pages": {
-  "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets": {
-   "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise",
-   "desc": "Smart reports show what work is happening and where, surveys capture feedback on it, and pooled group budgets give each team one shared budget.",
-   "image": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets/opengraph-image/og",
-   "published": "2026-10-28T00:00:00+00:00"
-  },
   "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company": {
    "title": "IDC brings Quanta into Claude and adopts Claude across the company",
    "desc": "IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business",
@@ -5408,6 +5404,12 @@
   },
   "https://huggingface.co/microsoft/Sico-GUI-4B": {
    "card": "Sico-GUI-4B An agent's interaction experience can become training data for a model you own and keep improving. In the Sico project, we explore Data–Model Co-Evolution —a closed-loop approach in which the model's interactions shape the next round of data, and the updated data refines the model for the next round. Repeating this loop lets data and model evolve together. We validate the approach in the GUI domain (paper) and release the Sico-GUI family at four sizes: 0.8B, 2B, 4B and 9B . Sico-GUI-4B is a multimodal GUI agent for Android . It observes the phone through screenshots and acts on the user's behalf by emitting structured actions—tap, type, scroll, navigate, answer—to complete tasks end-to-end. It is fine-tuned from Qwen3.5-4B over seven rounds of data–model co-evolution. Model family: Sico-GUI-0.8B · Sico-GUI-2B · Sico-GUI-4B · Sico-GUI-9B Model Details Data–Model Co-Evolution Each training round couples two processes: a stronger model explores further and produces more trajectories, which enrich each app's State Machine Graph (SMG) and yield more tasks and training data for the next round. Evaluation Task success rate (%) on AndroidWorld (116 tasks). Sico-GUI scores are t…"
+  },
+  "https://www.qbitai.com/2026/12/515585.html": {
+   "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+   "desc": "皮衣换成了夹克，没变的是面临的危机。",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -24393,6 +24395,21 @@
    "imp": 1.61,
    "ai": 0.94,
    "ts": "2026-12-06T04:45:43.042312+00:00"
+  },
+  "d2969712c869554d": {
+   "imp": 1.51,
+   "ai": 0.98,
+   "ts": "2026-12-06T05:01:13.986757+00:00"
+  },
+  "71174e4ef883bda2": {
+   "imp": 0.41,
+   "ai": 0.76,
+   "ts": "2026-12-06T05:01:13.986757+00:00"
+  },
+  "d3f4e6ca721e5aa1": {
+   "imp": 0.15,
+   "ai": 0.06,
+   "ts": "2026-12-06T05:01:13.986757+00:00"
   }
  }
 }
