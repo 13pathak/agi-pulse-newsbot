@@ -1,0 +1,4 @@
+# The X reader (x_signals.py), on your own PC only: never installed on GitHub Actions.
+# It drives your installed Brave (or Edge), so `playwright install` is not needed.
+-r requirements.txt
+playwright>=1.50,<2

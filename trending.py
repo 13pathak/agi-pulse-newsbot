@@ -3,8 +3,10 @@
 
 The sources are free and need no key: Hacker News (most-discussed stories of the last
 day) and Hugging Face (trending models). GitHub's new-repo search was tried and left
-out: its top results were mostly star-farmed repos. These are not X trends: X's own data needs its paid API. But AI talk on X mostly follows
-these places, so a topic hot here is usually being discussed there too.
+out: its top results were mostly star-farmed repos. With the X reader set up on your PC
+(x_signals.py, X_READER.md), the links shared on your own X timeline join them, and
+your timeline's talk and X's AI trends tell Gemini what is hot there. Without it, or
+when its data is stale, the message is made exactly as before.
 
 Gemini picks the topics worth a post for this account, skipping what the news bot
 already sent. Each topic's posts are then written from its full page, like the takes
@@ -25,6 +27,7 @@ import logging
 import os
 import re
 import sys
+import urllib.parse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -36,11 +39,16 @@ log = logging.getLogger("trending")
 
 ROOT = Path(__file__).resolve().parent
 MARKER_PATH = ROOT / "state" / "trending.json"   # {"date", "tries", "done", "sent": {url: iso time}}
-DEFAULTS = {"enabled": True, "at_ist": "18:00", "topics": 3, "hn_min_points": 60}
+DEFAULTS = {"enabled": True, "at_ist": "18:00", "topics": 3, "hn_min_points": 60,
+            "x_signals": True, "x_max_age_hours": 14}
 MAX_TRIES = 2          # runs per IST day that may try (and spend Gemini requests)
 REMEMBER_DAYS = 7      # a topic sent is not offered again for this long
 HTTP_TIMEOUT = 20
 UA = {"User-Agent": "agi-pulse-newsbot (trending)"}
+# The X reader's last good read on the PC it runs on (x_signals.py). On GitHub Actions the
+# same data arrives in the X_SIGNALS secret instead.
+X_LOCAL_FILE = Path(os.environ.get("LOCALAPPDATA") or Path.home() / ".local" / "share") / "agi-pulse-newsbot" / "x_signals.json"
+X_MAX_CANDIDATES = 12
 
 # A Hacker News title must look like AI to be a candidate; Gemini judges the rest.
 AI_WORDS = re.compile(
@@ -181,6 +189,131 @@ def gather(now: datetime, cfg: dict) -> list[dict]:
     return items
 
 
+# ───────────────────────── X (from the reader on your PC) ─────────────────────────
+
+# Tracking and personal share tokens (a gift link's accessToken works for anyone who has it).
+TRACKING = re.compile(r"^(utm_\w+|ref|ref_src|s|t|fbclid|gclid|mc_cid|mc_eid|cmpid|smid|source|leadsource|srnd|"
+                      r"accesstoken|share_token|sharetoken|gift|giftcode|unlocked_article_code|sh|si|igshid)$", re.I)
+
+
+def normalize_url(url: str) -> str:
+    """The same page whatever tracking a share added: no fragment, tracking parameters,
+    "www." or trailing slash, and a lower-case host."""
+    try:
+        parts = urllib.parse.urlsplit(url.strip())
+    except ValueError:
+        return url
+    query = urllib.parse.urlencode([(k, v) for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
+                                    if not TRACKING.match(k)])
+    host = parts.netloc.lower().removeprefix("www.")
+    return urllib.parse.urlunsplit(("https" if parts.scheme in ("http", "https") else parts.scheme,
+                                    host, parts.path.rstrip("/") or "/", query, ""))
+
+
+def load_x(now: datetime, cfg: dict, raw: str | None = None) -> tuple[dict | None, str]:
+    """The X reader's signals if they are fresh, and a note for the message when
+    something is wrong with the reader. (None, "") when it isn't set up."""
+    if not cfg.get("x_signals", True):
+        return None, ""
+    if raw is None:
+        raw = os.environ.get("X_SIGNALS") or ""
+        if not raw and not os.environ.get("GITHUB_ACTIONS"):
+            try:
+                raw = X_LOCAL_FILE.read_text(encoding="utf-8")
+            except OSError:
+                raw = ""
+    if not raw.strip():
+        return None, ""
+    try:
+        signals = json.loads(raw)
+        age = now - datetime.fromisoformat(signals["at"])
+    except (ValueError, TypeError, KeyError):
+        return None, "⚠️ The X reader's data could not be read."
+    status = signals.get("status")
+    fix = "On your PC, run: python x_signals.py --login"
+    if status == "logged_out":
+        return None, f"⚠️ The X reader on your PC is logged out of X. {fix}"
+    if status == "locked":
+        return None, f"⚠️ X wants the X reader's account to prove it's a person. {fix} and follow X's steps."
+    if status != "ok":
+        return None, f"⚠️ X reader: {signals.get('note') or status}"
+    hours = age.total_seconds() / 3600
+    if hours > float(cfg.get("x_max_age_hours") or 14):
+        return None, f"ℹ️ No fresh X data: the X reader last read X {hours:.0f} hours ago. Is the PC on?"
+    if signals.get("warning"):   # an earlier good read, kept after the latest one failed
+        note = {"logged_out": f"⚠️ The X reader on your PC is logged out of X. {fix}",
+                "locked": f"⚠️ X wants the X reader's account to prove it's a person. {fix}"}
+        return signals, note.get(signals["warning"], f"⚠️ X reader: {signals.get('note') or signals['warning']}")
+    return signals, ""
+
+
+def compact(n: int) -> str:
+    return f"{n / 1_000_000:.1f}M" if n >= 1_000_000 else f"{n / 1000:.1f}K" if n >= 10_000 else str(n)
+
+
+def x_text(signals: dict) -> str:
+    """Everything the timeline and trends say, for spotting a model or topic in them."""
+    parts = [link.get("snippet") or "" for link in signals.get("links") or []]
+    parts += [post.get("snippet") or "" for post in signals.get("talk") or []]
+    parts += [f"{trend.get('name') or ''} {trend.get('hook') or ''}" for trend in signals.get("trends") or []]
+    return " ".join(parts).casefold()
+
+
+def apply_x(items: list[dict], signals: dict) -> list[dict]:
+    """Marks Hacker News and Hugging Face items that are also on your X timeline, and adds
+    the other AI links shared there as X candidates."""
+    links = {normalize_url(str(link.get("url") or "")): link for link in signals.get("links") or [] if link.get("url")}
+    by_any = {normalize_url(str(also)): key for key, link in links.items() for also in link.get("also") or []}
+    by_any.update({key: key for key in links})   # a post's other links find the same entry
+    said = x_text(signals)
+    used = set()
+    for item in items:
+        key = by_any.get(normalize_url(item["url"]))
+        link = links.get(key) if key else None
+        if link:
+            used.add(key)
+            who = f"{link['shares']} accounts" if int(link.get("shares") or 1) > 1 else "an account"
+            item["signal"] += f" · shared by {who} on your X timeline"
+            item["score"] += 200 * int(link.get("shares") or 1)
+        elif item.get("key") and len(item["key"]) >= 4 and item["key"].casefold() in said:
+            item["signal"] += " · talked about on your X timeline"
+    added = []
+    for key, link in links.items():
+        text = str(link.get("snippet") or "")
+        if key in used or BLOCKED.search(text + " " + link["url"]):
+            continue
+        shares, likes = int(link.get("shares") or 1), int(link.get("likes") or 0)
+        handles = link.get("handles") or []
+        who = f" by {shares} accounts" if shares > 1 else f" by @{handles[0]}" if handles else ""
+        host = urllib.parse.urlsplit(link["url"]).netloc.removeprefix("www.")
+        added.append({"source": "X", "title": nb.clean_text(text, 160) or link["url"], "url": link["url"],
+                      "link_label": host or "link", "discussion": link.get("post") or "",
+                      "discussion_label": "post on X",
+                      "signal": f"shared{who} on your X timeline, {compact(likes)} likes",
+                      "score": int(link.get("score") or likes), "text": text})
+    added.sort(key=lambda item: -item["score"])
+    return items + added[:X_MAX_CANDIDATES]
+
+
+def x_context(signals: dict | None) -> str:
+    """What the pick prompt is told about X, or "" without X data."""
+    if not signals:
+        return ""
+    lines = []
+    trends = [f"  - {t['name']}" + (f" ({t['posts']})" if t.get("posts") else "")
+              + (f": {t['hook']}" if t.get("hook") else "") for t in (signals.get("trends") or [])[:12]]
+    if trends:
+        lines += ["Trending on X for this account (X's own summaries):", *trends]
+    talk = [f"  - @{p.get('handle')}: {p.get('snippet')} ({compact(int(p.get('likes') or 0))} likes)"
+            for p in (signals.get("talk") or [])[:8]]
+    if talk:
+        lines += ["Being discussed on its timeline without a link:", *talk]
+    if not lines:
+        return ""
+    return ("\nON THE ACCOUNT'S OWN X TIMELINE TODAY (what the people it follows are talking about;\n"
+            "use it to judge what is hot, not as facts):\n" + "\n".join(lines) + "\n")
+
+
 def fresh(items: list[dict], covered: list[dict], sent: dict) -> list[dict]:
     """Leave out what was offered in the last week and what the news bot already sent:
     the same URL, or a model or repository named in a delivered story."""
@@ -212,12 +345,14 @@ def interleave(items: list[dict]) -> list[dict]:
 
 # ───────────────────────── Gemini ─────────────────────────
 
+SOURCES = "Hacker News, Hugging Face trending"
+SOURCES_X = "Hacker News, Hugging Face trending, links shared on the account's own X timeline"
 PICK_PROMPT = """You help an X account about AI news find what to post about today.
 
 THE ACCOUNT
 {profile}
 
-Below is what tech people are discussing right now (Hacker News, Hugging Face trending),
+Below is what tech people are discussing right now ({sources}),
 with how much attention each has. Pick up to {topics} that
 are worth a post from this account today:
 - clearly about AI, and interesting to people who follow AI, not only to programmers;
@@ -226,7 +361,7 @@ are worth a post from this account today:
 {covered}
 - different from each other (not two items on the same thing).
 Fewer picks are better than weak ones; none is fine.
-
+{x_context}
 CANDIDATES
 {candidates}
 
@@ -235,12 +370,14 @@ Answer in JSON only:
 """
 
 
-def pick_topics(items: list[dict], covered: list[dict], cfg: dict, settings_: dict, api_key: str) -> list[dict]:
+def pick_topics(items: list[dict], covered: list[dict], cfg: dict, settings_: dict, api_key: str,
+                x: dict | None = None) -> list[dict]:
     import article_details as ad   # imported late: it imports newsbot
     lines = [f"{n}. [{item['source']}] {item['title']} ({item['signal']})" for n, item in enumerate(items, 1)]
     recent = "\n".join(f"  - {c.get('headline')}" for c in covered[-25:] if c.get("headline")) or "  (nothing)"
     prompt = PICK_PROMPT.format(profile=(settings_.get("account_profile") or "An X account about AI news.").strip(),
-                                topics=int(cfg["topics"]), covered=recent, candidates="\n".join(lines))
+                                topics=int(cfg["topics"]), covered=recent, candidates="\n".join(lines),
+                                sources=SOURCES_X if x else SOURCES, x_context=x_context(x))
     raw = ad.call_gemini(prompt, [], api_key, ad.gemini_models(settings_))
     picks, used = [], set()
     for entry in raw.get("picks") or []:
@@ -258,8 +395,8 @@ def write_posts(pick: dict, settings_: dict, api_key: str) -> dict | None:
     """Three takes written from the topic's page (a model's listing if its page can't be
     read), with every check the takes get. None if none came out."""
     import article_details as ad
-    # A Hacker News title alone can be a rumour, so its story is skipped if unreadable.
-    summary = None if pick["source"] == "Hacker News" else {"title": pick["title"], "text": pick["text"]}
+    # A Hacker News title or an X post alone can be a rumour, so its story is skipped if unreadable.
+    summary = None if pick["source"] in ("Hacker News", "X") else {"title": pick["title"], "text": pick["text"]}
     try:
         pack = ad.build_pack(pick["url"], api_key, settings_, pick["source"], light=True, summary=summary)
     except Exception as e:   # one topic failing must not cost the others
@@ -275,9 +412,9 @@ def topic_lines(n: int, pick: dict, pack: dict) -> list[str]:
     lines = [f"<b>{n}. {esc(pick['topic'] or pick['title'])}</b>"]
     if pick.get("why"):
         lines.append(esc(pick["why"]))
-    links = [f'<a href="{esc(pick["url"])}">{esc(pick["source"])}</a>']
+    links = [f'<a href="{esc(pick["url"])}">{esc(pick.get("link_label") or pick["source"])}</a>']
     if pick.get("discussion"):
-        links.append(f'<a href="{esc(pick["discussion"])}">discussion</a>')
+        links.append(f'<a href="{esc(pick["discussion"])}">{esc(pick.get("discussion_label") or "discussion")}</a>')
     lines.append(f"<i>{esc(pick['signal'])}</i> · " + " · ".join(links))
     if pack.get("summary_only"):
         lines.append("⚠️ The page could not be read: posts written from its listing only. Check before posting.")
@@ -289,11 +426,15 @@ def topic_lines(n: int, pick: dict, pack: dict) -> list[str]:
     return lines
 
 
-def message(topics: list[tuple[dict, dict]], now: datetime) -> tuple[str, list[list[dict]]]:
+def message(topics: list[tuple[dict, dict]], now: datetime, x_used: bool = False,
+            note: str = "") -> tuple[str, list[list[dict]]]:
     """The message, dropping topics from the end until it fits Telegram's limit."""
+    sources = ("From your X timeline and X's trends, Hacker News and Hugging Face." if x_used
+               else "From Hacker News and Hugging Face (not X's own trends).")
     head = ["🔥 <b>What tech people are discussing</b> · " + now.astimezone(nb.IST).strftime("%d %b"),
-            "<i>From Hacker News and Hugging Face (not X's own trends). "
-            "Tap a post to copy it; read the link before posting.</i>"]
+            f"<i>{sources} Tap a post to copy it; read the link before posting.</i>"]
+    if note:
+        head.append(html.escape(note))
     for count in range(len(topics), 0, -1):
         lines = list(head)
         for n, (pick, pack) in enumerate(topics[:count], 1):
@@ -305,6 +446,16 @@ def message(topics: list[tuple[dict, dict]], now: datetime) -> tuple[str, list[l
                        for n, (pick, pack) in enumerate(topics[:count], 1)]
             return text, buttons
     raise TrendingError("even one topic is too long for a Telegram message")
+
+
+def warn(token: str, chat_id: str, note: str) -> None:
+    """A problem with the X reader still reaches you on a day with no message."""
+    if not note.startswith("⚠️"):
+        return
+    try:
+        nb.send_telegram(token, chat_id, "🔥 <b>What's hot</b>: " + html.escape(note), [])
+    except (nb.TelegramError, requests.RequestException) as e:
+        log.warning("X reader warning not sent: %s", e)
 
 
 # ───────────────────────── main ─────────────────────────
@@ -329,8 +480,18 @@ def main(argv: list[str] | None = None) -> int:
 
     covered = nb.load_state(nb.STATE_PATH).get("covered") or []
     sent = recent_sent(marker, now)
-    items = interleave(fresh(dedupe_models(gather(now, cfg)), covered, sent))
+    x, x_note = load_x(now, cfg)
+    found = gather(now, cfg)
+    if x:   # counts only: the run logs of a public repo are public
+        found = apply_x(found, x)
+        log.info("X: %d links, %d trends, read %.1f hours ago", len(x.get("links") or []), len(x.get("trends") or []),
+                 (now - datetime.fromisoformat(x["at"])).total_seconds() / 3600)
+    elif x_note:
+        log.warning("X data not used (the reason is in the Telegram message)")
+    items = interleave(fresh(dedupe_models(found), covered, sent))
     if args.print_only:
+        if x_note:
+            sys.stdout.buffer.write(f"{x_note}\n".encode("utf-8"))
         for item in items:
             sys.stdout.buffer.write(f"[{item['source']}] {item['title']} ({item['signal']})\n  {item['url']}\n"
                                     .encode("utf-8"))
@@ -347,20 +508,23 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     if not items:
         log.info("nothing new to offer today")
+        warn(token, chat_id, x_note)
         save_marker({**marker, "done": True})
         return 0
     try:
-        picks = pick_topics(items[:30], covered, cfg, settings_, api_key)
+        picks = pick_topics(items[:30], covered, cfg, settings_, api_key, x)
     except Exception as e:   # Gemini busy or broken: a later run today may try again
         log.error("could not pick topics: %s", e)
         return 1
     topics = [(pick, pack) for pick in picks if (pack := write_posts(pick, settings_, api_key))]
     if not topics:
         log.info("no topic worth a post today (%d picked)", len(picks))
+        if not picks:
+            warn(token, chat_id, x_note)
         save_marker({**marker, "done": not picks})
         return 0
     try:
-        text, buttons = message(topics, now)
+        text, buttons = message(topics, now, x_used=bool(x), note=x_note)
         nb.send_telegram(token, chat_id, text, buttons)
     except (TrendingError, nb.TelegramError, requests.RequestException) as e:
         log.error("what's hot not sent: %s", e)

@@ -15,9 +15,17 @@ Two free sources, no key needed:
 - **Hugging Face**: the models trending right now. Re-packaged copies of a model
   (GGUF, FP8 and the like) count as the model itself.
 
-These are **not X's own trends**. Those need X's paid API (about $0.005 per post read)
-or xAI's X Search (about $5 per 1,000 posts). AI talk on X mostly follows these places,
-so a topic hot here is usually being discussed there too.
+With the [X reader](X_READER.md) set up on your PC, a third source joins them:
+
+- **Your X timeline**: AI links shared by the accounts you follow, with how many shared
+  them. Hacker News and Hugging Face topics that are also on your timeline are marked as
+  such. What people are saying without a link, and the AI trends X shows you, tell
+  Gemini what is hot on X today.
+
+Without the reader, or when its data is more than `x_max_age_hours` old, the topics are
+**not X's own trends**. Those need X's paid API (about $0.005 per post read) or xAI's X
+Search (about $5 per 1,000 posts). AI talk on X mostly follows Hacker News and Hugging
+Face, so a topic hot there is usually being discussed on X too.
 
 GitHub's new-repository search was tried and left out: in testing, its top AI results
 were mostly star-farmed "free API" and "community fork" repos, which an account should
@@ -25,7 +33,7 @@ never point people to. Notable repos still arrive through Hacker News.
 
 ## How a message is made
 
-1. Both sources are read; one failing leaves the other.
+1. The sources are read; one failing leaves the others.
 2. Topics are left out if the news bot already sent them (the same link, or a model
    named in a delivered story) or if What's hot offered them in the last 7 days.
 3. Gemini picks up to `topics` (3) that suit the account (the `account_profile` in
@@ -33,11 +41,12 @@ never point people to. Notable repos still arrive through Hacker News.
 4. Each topic's posts are written from its full page, exactly like the takes
    (`article_details.build_pack`): the same voice, number check, machine-tell filter
    and copied-wording check. If the page can't be read, a Hugging Face model is written
-   from its listing and the message says so; a Hacker News story is skipped, since a
-   title alone can be a rumour.
+   from its listing and the message says so; a Hacker News story or a link from X is
+   skipped, since a title or a post alone can be a rumour.
 5. One Telegram message: each topic with why people are talking about it, how much
-   attention it has, links to the source and the discussion, posts A to C (tap to copy)
-   and a ✅ Post button for each.
+   attention it has, links to the source and the discussion (the X post, for a link from
+   your timeline), posts A to C (tap to copy) and a ✅ Post button for each. A problem
+   with the X reader is noted at the top, or sent on its own on a day with no topics.
 
 Gemini requests: one to pick, then one or two per topic (writing, and the judge if
 `takes_judge` is on). These don't count against `takes_max_per_day`.
@@ -59,6 +68,8 @@ trending:
   at_ist: "18:00"
   topics: 3
   hn_min_points: 60
+  x_signals: true      # use the X reader's data (X_READER.md); false = ignore it
+  x_max_age_hours: 14  # older X data is ignored
 ```
 
 ## Running locally

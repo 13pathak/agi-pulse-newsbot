@@ -99,6 +99,8 @@ trending:
   at_ist: "18:00"          # sent by the first news run at or after this time (IST)
   topics: 3                # at most; Gemini may pick fewer, or none on a quiet day
   hn_min_points: 60        # Hacker News stories need at least this many points
+  x_signals: true          # use what the X reader on your PC saw (X_READER.md); false = ignore it
+  x_max_age_hours: 14      # older X data is ignored and the message says so
 
 # The voice Gemini writes in. Edit to match the account.
 # Who to tag: a name Gemini lists in a draft's "Tag" line shows as a tap-to-copy @handle

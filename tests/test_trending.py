@@ -98,6 +98,8 @@ def test_topics_are_dropped_from_the_end_to_fit_telegram():
 def run(monkeypatch, tmp_path, sources):
     sent = []
     monkeypatch.setattr(tr, "MARKER_PATH", tmp_path / "trending.json")
+    monkeypatch.setattr(tr, "X_LOCAL_FILE", tmp_path / "x_signals.json")   # never this PC's own X data
+    monkeypatch.delenv("X_SIGNALS", raising=False)
     monkeypatch.setattr(nb, "load_config", lambda: {"settings": {}, "trending": {}})
     monkeypatch.setattr(nb, "load_state", lambda path: {"covered": []})
     monkeypatch.setattr(nb, "send_telegram", lambda token, chat, text, buttons: sent.append(text))
