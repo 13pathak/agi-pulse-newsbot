@@ -1,7 +1,5 @@
 {
  "seen": {
-  "106e8026e9d65198": "2026-11-29T11:07:23.698455+00:00",
-  "2acd547e038bb843": "2026-11-29T11:07:23.698455+00:00",
   "9c2950516e79173b": "2026-11-29T11:37:23.307407+00:00",
   "2006240ca60ec0ee": "2026-11-29T12:37:32.070453+00:00",
   "d62fe7a33bd2e085": "2026-11-29T12:37:32.070453+00:00",
@@ -1820,20 +1818,10 @@
   "c7d90b84ff5e78b2": "2026-12-06T10:15:45.973107+00:00",
   "e9bbf077d115feb5": "2026-12-06T10:31:05.200574+00:00",
   "9240ca1a0ea96f86": "2026-12-06T10:45:48.882097+00:00",
-  "fc008fc4fb32855a": "2026-12-06T11:01:19.810926+00:00"
+  "fc008fc4fb32855a": "2026-12-06T11:01:19.810926+00:00",
+  "20de919849e7788f": "2026-12-06T11:15:46.077992+00:00"
  },
  "covered": [
-  {
-   "headline": "Pangram Labs raises $50 million in Series A",
-   "ts": "2026-12-04T11:07:22.267327+00:00",
-   "importance": 8,
-   "decision": 1.75,
-   "support": 0.97,
-   "post": "AI content detection startup Pangram Labs has secured $50 million in a Series A funding round led by Andreessen Horowitz.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram",
-   "category": "news"
-  },
   {
    "headline": "ModelMiniCPM5-15B-A2.5B wins math olympiad",
    "ts": "2026-12-04T11:37:24.038621+00:00",
@@ -2383,11 +2371,22 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
    "category": "news"
+  },
+  {
+   "headline": "Stanford researchers transfer internal representation signals across language models",
+   "ts": "2026-12-06T11:15:46.077992+00:00",
+   "importance": 7,
+   "decision": 1.86,
+   "support": 0.92,
+   "post": "Researchers at Stanford transferred internal signals across 12 language models spanning eight distinct model families without retraining. Using linear transformations, one model accessed stored facts via keys from a different model.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-06",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company": {
@@ -5381,7 +5380,6 @@
  "pending": [],
  "details_queue": [],
  "details_done": {
-  "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents": "2026-11-22T11:09:52.357930+00:00",
   "https://the-decoder.com/lean-and-mathlib-community-officially-confirms-levent-alpoges-proof-of-the-riemann-hypothesis-is-correct": "2026-11-22T11:39:57.954678+00:00",
   "https://www.tomshardware.com/tech-industry/data-centers/lenders-back-spacexs-usd43-billion-nvidia-gpu-deal-but-worry-the-collateral-could-end-up-in-orbit-making-it-impossible-to-reclaim-if-musk-defaults-five-year-hell-or-high-water-lease-may-lack-a-written-earth-only-guarantee": "2026-11-22T12:08:23.804425+00:00",
   "https://the-decoder.com/security-researchers-show-how-cheap-ai-inference-providers-steal-keys-and-snoop-on-users": "2026-11-22T12:38:52.915079+00:00",
@@ -5725,59 +5723,15 @@
   "https://36kr.com/newsflashes/4100499781698817?f=rss": "2026-12-06T08:45:42.409434+00:00",
   "https://36kr.com/newsflashes/4100539372061957?f=rss": "2026-12-06T09:31:05.683298+00:00",
   "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web": "2026-12-06T10:08:30.745997+00:00",
-  "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai": "2026-12-06T10:31:05.200574+00:00"
+  "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai": "2026-12-06T10:31:05.200574+00:00",
+  "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world": "2026-12-06T11:19:25.361161+00:00"
  },
  "details_daily": {
   "date": "2026-12-06",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "964c87b5f05255b6": {
-   "imp": 2.05,
-   "ai": null,
-   "ts": "2026-11-28T11:07:21.232659+00:00"
-  },
-  "efda994b05727f87": {
-   "imp": 0.74,
-   "ai": 0.71,
-   "ts": "2026-11-28T11:07:21.232659+00:00"
-  },
-  "8ad785863d63aee3": {
-   "imp": 0.17,
-   "ai": 0.05,
-   "ts": "2026-11-28T11:07:21.232659+00:00"
-  },
-  "9d9062a9f763bf7c": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-11-28T11:07:21.232659+00:00"
-  },
-  "1367a5870e572be6": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-11-28T11:07:21.232659+00:00"
-  },
-  "f090eea140b12adc": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-28T11:07:21.232659+00:00"
-  },
-  "daf70dcd46f07ae4": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-11-28T11:07:21.232659+00:00"
-  },
-  "eeb66a8ed6d6222f": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-11-28T11:07:21.232659+00:00"
-  },
-  "42f3ccda3cda5904": {
-   "imp": 0.63,
-   "ai": 0.17,
-   "ts": "2026-11-28T11:07:21.232659+00:00"
-  },
   "2d66b9a2f223d46e": {
    "imp": 1.97,
    "ai": null,
@@ -24317,6 +24271,16 @@
    "imp": 0.18,
    "ai": 0.09,
    "ts": "2026-12-06T11:01:19.810926+00:00"
+  },
+  "20de919849e7788f": {
+   "imp": 1.86,
+   "ai": null,
+   "ts": "2026-12-06T11:15:46.077992+00:00"
+  },
+  "ecd9186e62237a86": {
+   "imp": 0.03,
+   "ai": 0.03,
+   "ts": "2026-12-06T11:15:46.077992+00:00"
   }
  }
 }
