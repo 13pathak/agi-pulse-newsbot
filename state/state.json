@@ -1841,7 +1841,9 @@
   "969bf6af002b9e01": "2026-12-07T13:31:04.098028+00:00",
   "fd769bde305c4fd5": "2026-12-07T13:31:04.098028+00:00",
   "e55a4c1f2ee435fb": "2026-12-07T13:45:46.583472+00:00",
-  "55a31ebcfbf8ca73": "2026-12-07T13:45:46.583472+00:00"
+  "55a31ebcfbf8ca73": "2026-12-07T13:45:46.583472+00:00",
+  "b13c9990c1a1efe8": "2026-12-07T14:01:17.641180+00:00",
+  "d7591afb55561d8b": "2026-12-07T14:01:17.641180+00:00"
  },
  "covered": [
   {
@@ -2250,11 +2252,22 @@
    "source": "India Today",
    "url": "https://www.indiatoday.in/technology/news/story/ai-threatens-encryption-india-starts-pushing-post-quantum-cryptography-to-save-banks-3056052-2026-12-07?utm_source=rss",
    "category": "news"
+  },
+  {
+   "headline": "MiniMax delays M4 open release over AI encryption risks",
+   "ts": "2026-12-07T14:01:17.641180+00:00",
+   "importance": 7,
+   "decision": 1.69,
+   "support": 0.95,
+   "post": "Chinese AI lab MiniMax has restricted certain capabilities of its M4 model and delayed open-sourcing the system, citing concerns that AI advances could compromise encryption.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-07",
-  "count": 21
+  "count": 22
  },
  "pages": {
   "https://x.ai/news/designing-grok-bot": {
@@ -5247,38 +5260,6 @@
  },
  "pending": [
   {
-   "id": "d7591afb55561d8b",
-   "item": {
-    "id": "d7591afb55561d8b",
-    "title": "Restricted, closed-source AI may be needed amid encryption concerns: MiniMax safety head",
-    "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/07/4df487f0-5462-49e1-82f3-68147bda2140_06605562.jpg?itok=xqPuTGa-&v=1796648289",
-    "snippet": "Chinese artificial intelligence developer MiniMax has begun restricting access to certain capabilities of its latest model and delayed its open-sourcing amid growing fears that AI systems could compromise the advanced encryption systems underpinning global cyberspace, according to the company’s new head of AI safety. The assessment comes as MiniMax last week reported that its latest model M4 achie…",
-    "published": "2026-12-07T12:58:14+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "MiniMax delays M4 open release over AI encryption risks",
-   "post": "Chinese AI lab MiniMax has restricted certain capabilities of its M4 model and delayed open-sourcing the system, citing concerns that AI advances could compromise encryption.",
-   "editor_note": "Verify whether MiniMax specified a timeline or conditions for the delayed open-source release of M4.",
-   "tag": [
-    "MiniMax"
-   ],
-   "region": "china",
-   "support": 0.95,
-   "published_at": "2026-12-07T12:58:14+00:00",
-   "first_seen_at": "2026-12-07T13:15:58.822090+00:00",
-   "expires_at": "2026-12-09T00:58:14+00:00",
-   "decision": 1.69,
-   "priority": 8.07236,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
-  },
-  {
    "id": "3aea57c5a663c7d8",
    "item": {
     "id": "3aea57c5a663c7d8",
@@ -5308,8 +5289,8 @@
    "first_seen_at": "2026-12-07T12:01:15.275340+00:00",
    "expires_at": "2026-12-08T23:50:29+00:00",
    "decision": 2.03,
-   "priority": 7.732167,
-   "selection_reason": "Time-sensitive story; waiting 1.7h"
+   "priority": 7.741147,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "d78c8723b8644b86",
@@ -5342,8 +5323,8 @@
    "first_seen_at": "2026-12-07T12:31:05.596523+00:00",
    "expires_at": "2026-12-09T00:23:10+00:00",
    "decision": 1.72,
-   "priority": 7.612883,
-   "selection_reason": "Time-sensitive story; waiting 1.2h"
+   "priority": 7.621863,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "f0bff55b3361b4b4",
@@ -5376,7 +5357,7 @@
    "first_seen_at": "2026-12-07T13:45:46.583472+00:00",
    "expires_at": "2026-12-09T01:21:48+00:00",
    "decision": 1.17,
-   "priority": 7.3789,
+   "priority": 7.38788,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -5725,12 +5706,13 @@
   "https://www.medianama.com/2026/12/223-indiaai-cancer-ai-pilot-testing-hospitals": "2026-12-07T12:33:07.999188+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation": "2026-12-07T13:15:58.822090+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave": "2026-12-07T13:31:04.098028+00:00",
-  "https://www.indiatoday.in/technology/news/story/ai-threatens-encryption-india-starts-pushing-post-quantum-cryptography-to-save-banks-3056052-2026-12-07": "2026-12-07T13:45:46.583472+00:00"
+  "https://www.indiatoday.in/technology/news/story/ai-threatens-encryption-india-starts-pushing-post-quantum-cryptography-to-save-banks-3056052-2026-12-07": "2026-12-07T13:45:46.583472+00:00",
+  "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head": "2026-12-07T14:01:17.641180+00:00"
  },
  "details_daily": {
   "date": "2026-12-07",
   "count": 0,
-  "takes": 21
+  "takes": 22
  },
  "triage": {
   "681c340c9fe74865": {
@@ -26117,6 +26099,26 @@
    "imp": 0.08,
    "ai": 0.02,
    "ts": "2026-12-07T13:45:46.583472+00:00"
+  },
+  "b13c9990c1a1efe8": {
+   "imp": 1.67,
+   "ai": null,
+   "ts": "2026-12-07T14:01:17.641180+00:00"
+  },
+  "42ccf270f5f3638f": {
+   "imp": 0.08,
+   "ai": 0.04,
+   "ts": "2026-12-07T14:01:17.641180+00:00"
+  },
+  "bba2550c19764378": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-07T14:01:17.641180+00:00"
+  },
+  "c0490f6328238d07": {
+   "imp": 0.93,
+   "ai": 0.32,
+   "ts": "2026-12-07T14:01:17.641180+00:00"
   }
  }
 }
