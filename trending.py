@@ -6,7 +6,9 @@ day) and Hugging Face (trending models). GitHub's new-repo search was tried and 
 out: its top results were mostly star-farmed repos. With the X reader set up on your PC
 (x_signals.py, X_READER.md), the links shared on your own X timeline join them, and
 your timeline's talk and X's AI trends tell Gemini what is hot there. Without it, or
-when its data is stale, the message is made exactly as before.
+when its data is stale, the message is made exactly as before. With a Monid key
+(MONID_API_KEY), the hot posts in a few AI subreddits join too, through Monid's free
+tier: they mark the models Reddit is discussing and tell Gemini what is hot there.
 
 Gemini picks the topics worth a post for this account, skipping what the news bot
 already sent. Each topic's posts are then written from its full page, like the takes
@@ -17,6 +19,7 @@ Nothing is posted automatically. See TRENDING.md.
   python trending.py            send it if due, then remember the day
   python trending.py --force    send one now (topics sent are still remembered)
   python trending.py --print    list today's candidates; no Gemini, no Telegram
+  python trending.py --reddit-check   test the Monid key and show what its Reddit endpoint returns
 """
 from __future__ import annotations
 
@@ -27,6 +30,7 @@ import logging
 import os
 import re
 import sys
+import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -40,7 +44,9 @@ log = logging.getLogger("trending")
 ROOT = Path(__file__).resolve().parent
 MARKER_PATH = ROOT / "state" / "trending.json"   # {"date", "tries", "done", "sent": {url: iso time}}
 DEFAULTS = {"enabled": True, "at_ist": "18:00", "topics": 3, "hn_min_points": 60,
-            "x_signals": True, "x_max_age_hours": 14}
+            "x_signals": True, "x_max_age_hours": 14,
+            "reddit": True, "reddit_min_score": 100,
+            "reddit_subreddits": ["LocalLLaMA", "MachineLearning", "OpenAI", "ClaudeAI", "singularity"]}
 MAX_TRIES = 2          # runs per IST day that may try (and spend Gemini requests)
 REMEMBER_DAYS = 7      # a topic sent is not offered again for this long
 HTTP_TIMEOUT = 20
@@ -187,6 +193,280 @@ def gather(now: datetime, cfg: dict) -> list[dict]:
         log.info("%s: %d candidates", name, len(found))
         items += found[:12]
     return items
+
+
+# ───────────────────────── Reddit (through Monid's free tier) ─────────────────────────
+
+MONID_API = "https://api.monid.ai/v1"
+# Monid's free Reddit endpoint, run by its "Simple Free Tools" provider: up to 25 posts,
+# 50 calls an hour and 200 a day shared with its other free social tools. Only endpoints
+# under /free/ are ever called, so a wrong setting can never cost money.
+MONID_PROVIDER = "sft"
+MONID_ENDPOINT = "/free/reddit/subreddit-posts"
+MONID_WAIT = 90        # seconds for all the subreddits together; Monid runs can take a while
+MONID_POLL = 3
+REDDIT_MAX_CANDIDATES = 12
+# Links that aren't an article to write from: Reddit's own pages and media, images, videos, X.
+NOT_ARTICLE = re.compile(r"(^|\.)(reddit\.com|redd\.it|imgur\.com|gfycat\.com|x\.com|twitter\.com|"
+                         r"youtube\.com|youtu\.be)$", re.I)
+
+
+def reddit_input(subreddit: str) -> dict:
+    """One subreddit's hot posts: mostly from the last day, ranked by votes and age. (The
+    endpoint takes only subreddit, sort and limit; "top" has no time window to pick.)"""
+    return {"body": {"subreddit": subreddit, "sort": "hot", "limit": 25}}
+
+
+class MonidError(requests.RequestException):
+    """Monid refused or failed a call. `stop` means the other subreddits would fail the same
+    way (a bad key, the free limit). `detail` is Monid's answer, shown only by --reddit-check:
+    the run logs of a public repo are public."""
+
+    def __init__(self, message: str, stop: bool = False, detail: str = ""):
+        super().__init__(message)
+        self.stop, self.detail = stop, detail
+
+
+def monid_headers(key: str) -> dict:
+    return {**UA, "Authorization": f"Bearer {key}"}
+
+
+def monid_run(provider: str, endpoint: str, input_: dict, key: str, deadline: float):
+    """One Monid run's output. Monid answers 200 with the output, or 202 with a run id to
+    poll until it is done."""
+    if not endpoint.startswith("/free/"):
+        raise MonidError(f"{endpoint} is not one of Monid's free endpoints", stop=True)
+    response = requests.post(f"{MONID_API}/run", json={"provider": provider, "endpoint": endpoint, "input": input_},
+                             headers=monid_headers(key), timeout=HTTP_TIMEOUT)
+    if response.status_code >= 400:
+        hint = {401: "Monid refused the key (MONID_API_KEY)", 402: "Monid wants payment: is the free limit used up?",
+                429: "Monid's free limit is used up for now"}.get(response.status_code)
+        raise MonidError(hint or f"Monid answered {response.status_code}",
+                         stop=response.status_code in (401, 402, 403, 429), detail=response.text[:1500])
+    run = response.json()
+    while run.get("status") == "RUNNING":
+        if time.monotonic() > deadline:
+            raise MonidError("Monid took too long", stop=True)
+        time.sleep(MONID_POLL)
+        response = requests.get(f"{MONID_API}/runs/{urllib.parse.quote(str(run['runId']))}",
+                                headers=monid_headers(key), timeout=HTTP_TIMEOUT)
+        response.raise_for_status()
+        run = response.json()
+    detail = json.dumps(run, ensure_ascii=False)[:1500]
+    if run.get("status") != "COMPLETED":
+        raise MonidError(f"Monid's run ended {run.get('status')}", detail=detail)
+    code = (run.get("providerResponse") or {}).get("httpStatus")
+    if isinstance(code, int) and not 200 <= code < 300:
+        raise MonidError(f"Reddit's side answered {code}", detail=detail)
+    return run.get("output")
+
+
+def reddit_posts(output) -> list[dict]:
+    """Everything in Monid's answer shaped like a Reddit post, whatever it is wrapped in."""
+    found = []
+
+    def visit(node):
+        if isinstance(node, dict):
+            if node.get("title") and any(k in node for k in ("permalink", "subreddit", "likes", "score", "ups",
+                                                               "upvotes", "num_comments", "numComments")):
+                found.append(node)
+                return
+            for value in node.values():
+                visit(value)
+        elif isinstance(node, list):
+            for value in node:
+                visit(value)
+
+    visit(output)
+    return found
+
+
+def first_of(post: dict, *keys: str):
+    """The first of these fields that has a value. A true/false is no value here: Reddit's
+    own "likes" is the reader's vote, not a count."""
+    for key in keys:
+        if post.get(key) not in (None, "") and not isinstance(post.get(key), bool):
+            return post[key]
+    return None
+
+
+def to_int(value) -> int:
+    try:
+        return int(float(value))
+    except (TypeError, ValueError):
+        return 0
+
+
+def age_hours(raw, now: datetime) -> float | None:
+    """How old a post is, from a Unix time (seconds or milliseconds) or an ISO date."""
+    try:
+        if isinstance(raw, (int, float)) and not isinstance(raw, bool):
+            when = datetime.fromtimestamp(raw / 1000 if raw > 1e11 else raw, timezone.utc)
+        elif isinstance(raw, str):
+            when = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+            when = when if when.tzinfo else when.replace(tzinfo=timezone.utc)
+        else:
+            return None
+    except (ValueError, OverflowError, OSError):
+        return None
+    return (now - when).total_seconds() / 3600
+
+
+def reddit_items(posts: list[dict], subreddit: str, now: datetime, min_score: int) -> tuple[list[dict], list[dict]]:
+    """A subreddit's posts of the last day with at least `min_score` upvotes: those linking
+    to an article are candidates, the rest (text, images, videos) are talk."""
+    items, talk = [], []
+    for post in posts:
+        title = nb.clean_text(str(post.get("title") or ""), 200)
+        if not title or BLOCKED.search(title) or post.get("stickied") or post.get("over_18") or post.get("nsfw"):
+            continue
+        score = to_int(first_of(post, "likes", "score", "ups", "upvotes"))
+        comments = to_int(first_of(post, "comments", "num_comments", "numComments"))
+        age = age_hours(first_of(post, "postedAt", "created_utc", "createdUtc", "created_at", "createdAt",
+                                 "created"), now)
+        if score < min_score or (age is not None and age > 24):
+            continue
+        sub = str(first_of(post, "subreddit", "subreddit_name") or subreddit).removeprefix("r/")
+        permalink = str(post.get("permalink") or "")
+        discussion = (permalink if permalink.startswith("http")
+                      else f"https://www.reddit.com{permalink}" if permalink.startswith("/") else "")
+        url = str(first_of(post, "url_overridden_by_dest", "url", "link", "external_url") or "")
+        host = urllib.parse.urlsplit(url).netloc.lower().removeprefix("www.") if url.startswith("http") else ""
+        signal = f"{compact(score)} upvotes, {compact(comments)} comments on r/{sub}"
+        if host and not NOT_ARTICLE.search(host) and not post.get("is_self"):
+            items.append({"source": "Reddit", "title": title, "url": url, "link_label": host,
+                          "discussion": discussion, "discussion_label": f"r/{sub}", "signal": signal,
+                          "score": score + 2 * comments, "text": title, "reddit": signal})
+        else:
+            talk.append({"subreddit": sub, "title": title, "score": score, "comments": comments,
+                         "url": discussion or url})
+    return items, talk
+
+
+def load_reddit(now: datetime, cfg: dict) -> tuple[list[dict], list[dict]]:
+    """The AI subreddits' link candidates and talk, or nothing without a Monid key. A
+    failing subreddit leaves the others; Reddit failing leaves What's hot as it was."""
+    key = os.environ.get("MONID_API_KEY", "").strip()
+    if not cfg.get("reddit", True) or not key:
+        return [], []
+    deadline = time.monotonic() + MONID_WAIT
+    items, talk = [], []
+    for sub in cfg.get("reddit_subreddits") or []:
+        if time.monotonic() > deadline:
+            log.warning("Reddit: out of time before r/%s", sub)
+            break
+        try:
+            output = monid_run(MONID_PROVIDER, MONID_ENDPOINT, reddit_input(sub), key, deadline)
+        except (requests.RequestException, ValueError, TypeError, KeyError, AttributeError) as e:
+            log.warning("Reddit r/%s skipped: %s", sub, e)   # never Monid's answer: the logs are public
+            if getattr(e, "stop", False):
+                break
+            continue
+        found, said = reddit_items(reddit_posts(output), sub, now, int(cfg["reddit_min_score"]))
+        items += found
+        talk += said
+    best = {}   # one entry per link, the most upvoted
+    for item in items:
+        key_ = normalize_url(item["url"])
+        if key_ not in best or item["score"] > best[key_]["score"]:
+            best[key_] = item
+    items = sorted(best.values(), key=lambda item: -item["score"])[:REDDIT_MAX_CANDIDATES]
+    talk = sorted({(p["subreddit"], p["title"]): p for p in talk}.values(), key=lambda post: -post["score"])
+    log.info("Reddit: %d links, %d other posts", len(items), len(talk))
+    return items, talk
+
+
+def merge_reddit(items: list[dict], reddit: list[dict]) -> list[dict]:
+    """A Reddit link that is already a candidate adds its upvotes to that one; the rest
+    join as Reddit candidates."""
+    by_url = {normalize_url(item["url"]): item for item in items}
+    added = []
+    for item in reddit:
+        same = by_url.get(normalize_url(item["url"]))
+        if same:
+            same["signal"] += f" · {item['reddit']}"
+            same["score"] += item["score"]
+        else:
+            added.append(item)
+    return items + added
+
+
+def apply_reddit_talk(items: list[dict], talk: list[dict]) -> list[dict]:
+    """Marks the candidates whose model or repository a top Reddit post names. (Monid's free
+    endpoint gives each post's Reddit page, not the article it links to, so this is how
+    most of Reddit's attention reaches the candidates.)"""
+    for item in items:
+        name = (item.get("key") or "").casefold()
+        if len(name) < 4:
+            continue
+        posts = [p for p in talk if name in p["title"].casefold()]
+        if posts:
+            subs = sorted({p["subreddit"] for p in posts})
+            item["signal"] += f" · {len(posts)} top post{'s' if len(posts) > 1 else ''} on " + ", ".join(
+                f"r/{s}" for s in subs)
+            item["score"] += sum(p["score"] for p in posts)
+    return items
+
+
+def reddit_context(talk: list[dict]) -> str:
+    """What the pick prompt is told about Reddit's text posts, or "" without any."""
+    if not talk:
+        return ""
+    lines = [f"  - r/{p['subreddit']}: {p['title']} ({compact(p['score'])} upvotes, {compact(p['comments'])} comments)"
+             for p in talk[:10]]
+    return ("\nTOP POSTS IN AI SUBREDDITS TODAY (use them to judge what is hot,\n"
+            "not as facts):\n" + "\n".join(lines) + "\n")
+
+
+def reddit_check() -> int:
+    """Tests the Monid key: what Monid lists for Reddit, the endpoint's inputs, and one
+    real call. The key itself is never printed."""
+    def out(text: str) -> None:
+        sys.stdout.buffer.write((text + "\n").encode("utf-8"))
+        sys.stdout.flush()
+
+    key = os.environ.get("MONID_API_KEY", "").strip()
+    if not key:
+        out("MONID_API_KEY is not set in this terminal.")
+        return 1
+    response = requests.post(f"{MONID_API}/discover", json={"query": "free reddit subreddit posts", "limit": 10},
+                             headers=monid_headers(key), timeout=HTTP_TIMEOUT)
+    out(f"discover: HTTP {response.status_code}")
+    if response.status_code != 200:
+        out(response.text[:500])
+        return 1
+    results = response.json().get("results") or []
+    for result in results:
+        out(f"  {result.get('provider')}  {result.get('endpoint')}  {json.dumps(result.get('price'))}")
+    match = next((r for r in results if r.get("endpoint") == MONID_ENDPOINT), None)
+    provider = str(match.get("provider")) if match else MONID_PROVIDER
+    out(f"provider of {MONID_ENDPOINT}: {provider}" + ("" if match else " (not listed: trying the built-in one)"))
+    response = requests.post(f"{MONID_API}/inspect", json={"provider": provider, "endpoint": MONID_ENDPOINT},
+                             headers=monid_headers(key), timeout=HTTP_TIMEOUT)
+    out(f"inspect: HTTP {response.status_code}")
+    try:
+        out(json.dumps(response.json(), indent=1, ensure_ascii=False)[:4000])
+    except ValueError:
+        out(response.text[:1000])
+    cfg = settings(nb.load_config())
+    sub = (cfg.get("reddit_subreddits") or ["LocalLLaMA"])[0]
+    try:
+        output = monid_run(provider, MONID_ENDPOINT, reddit_input(sub), key, time.monotonic() + MONID_WAIT)
+    except (requests.RequestException, ValueError, TypeError, KeyError) as e:
+        out(f"run r/{sub} with {json.dumps(reddit_input(sub))}: failed: {e}")
+        if getattr(e, "detail", ""):
+            out(e.detail)
+        return 1
+    posts = reddit_posts(output)
+    out(f"run r/{sub}: {len(posts)} posts in the answer")
+    out("answer starts: " + json.dumps(output, ensure_ascii=False)[:2500])
+    if posts:
+        out("fields of a post: " + ", ".join(sorted(posts[0])))
+    items, talk = reddit_items(posts, sub, datetime.now(timezone.utc), int(cfg["reddit_min_score"]))
+    out(f"after filtering: {len(items)} article links, {len(talk)} other posts")
+    for item in items[:5]:
+        out(f"  {item['title']} ({item['signal']})\n    {item['url']}")
+    return 0
 
 
 # ───────────────────────── X (from the reader on your PC) ─────────────────────────
@@ -345,8 +625,12 @@ def interleave(items: list[dict]) -> list[dict]:
 
 # ───────────────────────── Gemini ─────────────────────────
 
-SOURCES = "Hacker News, Hugging Face trending"
-SOURCES_X = "Hacker News, Hugging Face trending, links shared on the account's own X timeline"
+def prompt_sources(x_used: bool, reddit_used: bool) -> str:
+    return ", ".join(["Hacker News", "Hugging Face trending"]
+                     + (["the top posts in AI subreddits"] if reddit_used else [])
+                     + (["links shared on the account's own X timeline"] if x_used else []))
+
+
 PICK_PROMPT = """You help an X account about AI news find what to post about today.
 
 THE ACCOUNT
@@ -371,13 +655,15 @@ Answer in JSON only:
 
 
 def pick_topics(items: list[dict], covered: list[dict], cfg: dict, settings_: dict, api_key: str,
-                x: dict | None = None) -> list[dict]:
+                x: dict | None = None, reddit_talk: list[dict] | None = None,
+                reddit_used: bool = False) -> list[dict]:
     import article_details as ad   # imported late: it imports newsbot
     lines = [f"{n}. [{item['source']}] {item['title']} ({item['signal']})" for n, item in enumerate(items, 1)]
     recent = "\n".join(f"  - {c.get('headline')}" for c in covered[-25:] if c.get("headline")) or "  (nothing)"
     prompt = PICK_PROMPT.format(profile=(settings_.get("account_profile") or "An X account about AI news.").strip(),
                                 topics=int(cfg["topics"]), covered=recent, candidates="\n".join(lines),
-                                sources=SOURCES_X if x else SOURCES, x_context=x_context(x))
+                                sources=prompt_sources(bool(x), reddit_used),
+                                x_context=x_context(x) + reddit_context(reddit_talk or []))
     raw = ad.call_gemini(prompt, [], api_key, ad.gemini_models(settings_))
     picks, used = [], set()
     for entry in raw.get("picks") or []:
@@ -395,8 +681,8 @@ def write_posts(pick: dict, settings_: dict, api_key: str) -> dict | None:
     """Three takes written from the topic's page (a model's listing if its page can't be
     read), with every check the takes get. None if none came out."""
     import article_details as ad
-    # A Hacker News title or an X post alone can be a rumour, so its story is skipped if unreadable.
-    summary = None if pick["source"] in ("Hacker News", "X") else {"title": pick["title"], "text": pick["text"]}
+    # A Hacker News or Reddit title or an X post alone can be a rumour, so its story is skipped if unreadable.
+    summary = None if pick["source"] in ("Hacker News", "Reddit", "X") else {"title": pick["title"], "text": pick["text"]}
     try:
         pack = ad.build_pack(pick["url"], api_key, settings_, pick["source"], light=True, summary=summary)
     except Exception as e:   # one topic failing must not cost the others
@@ -427,10 +713,11 @@ def topic_lines(n: int, pick: dict, pack: dict) -> list[str]:
 
 
 def message(topics: list[tuple[dict, dict]], now: datetime, x_used: bool = False,
-            note: str = "") -> tuple[str, list[list[dict]]]:
+            note: str = "", reddit_used: bool = False) -> tuple[str, list[list[dict]]]:
     """The message, dropping topics from the end until it fits Telegram's limit."""
-    sources = ("From your X timeline and X's trends, Hacker News and Hugging Face." if x_used
-               else "From Hacker News and Hugging Face (not X's own trends).")
+    names = "Hacker News, Hugging Face and Reddit" if reddit_used else "Hacker News and Hugging Face"
+    sources = (f"From your X timeline and X's trends, {names}." if x_used
+               else f"From {names} (not X's own trends).")
     head = ["🔥 <b>What tech people are discussing</b> · " + now.astimezone(nb.IST).strftime("%d %b"),
             f"<i>{sources} Tap a post to copy it; read the link before posting.</i>"]
     if note:
@@ -465,8 +752,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--due", action="store_true", help="exit 0 if the message is due now, else 1")
     ap.add_argument("--force", action="store_true", help="send one now")
     ap.add_argument("--print", dest="print_only", action="store_true", help="list candidates; no Gemini, no Telegram")
+    ap.add_argument("--reddit-check", action="store_true", help="test the Monid key and its Reddit endpoint")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    if args.reddit_check:
+        return reddit_check()
 
     config = nb.load_config()
     cfg, settings_ = settings(config), config.get("settings") or {}
@@ -482,6 +772,9 @@ def main(argv: list[str] | None = None) -> int:
     sent = recent_sent(marker, now)
     x, x_note = load_x(now, cfg)
     found = gather(now, cfg)
+    reddit, reddit_talk = load_reddit(now, cfg)
+    reddit_used = bool(reddit or reddit_talk)
+    found = apply_reddit_talk(merge_reddit(found, reddit), reddit_talk)
     if x:   # counts only: the run logs of a public repo are public
         found = apply_x(found, x)
         log.info("X: %d links, %d trends, read %.1f hours ago", len(x.get("links") or []), len(x.get("trends") or []),
@@ -512,7 +805,7 @@ def main(argv: list[str] | None = None) -> int:
         save_marker({**marker, "done": True})
         return 0
     try:
-        picks = pick_topics(items[:30], covered, cfg, settings_, api_key, x)
+        picks = pick_topics(items[:30], covered, cfg, settings_, api_key, x, reddit_talk, reddit_used)
     except Exception as e:   # Gemini busy or broken: a later run today may try again
         log.error("could not pick topics: %s", e)
         return 1
@@ -524,7 +817,7 @@ def main(argv: list[str] | None = None) -> int:
         save_marker({**marker, "done": not picks})
         return 0
     try:
-        text, buttons = message(topics, now, x_used=bool(x), note=x_note)
+        text, buttons = message(topics, now, x_used=bool(x), note=x_note, reddit_used=reddit_used)
         nb.send_telegram(token, chat_id, text, buttons)
     except (TrendingError, nb.TelegramError, requests.RequestException) as e:
         log.error("what's hot not sent: %s", e)

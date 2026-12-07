@@ -1,4 +1,4 @@
-"""What's hot: the daily message of AI topics from Hacker News and Hugging Face."""
+﻿"""What's hot: the daily message of AI topics from Hacker News and Hugging Face."""
 from datetime import datetime, timedelta, timezone
 
 import pytest
@@ -100,6 +100,7 @@ def run(monkeypatch, tmp_path, sources):
     monkeypatch.setattr(tr, "MARKER_PATH", tmp_path / "trending.json")
     monkeypatch.setattr(tr, "X_LOCAL_FILE", tmp_path / "x_signals.json")   # never this PC's own X data
     monkeypatch.delenv("X_SIGNALS", raising=False)
+    monkeypatch.delenv("MONID_API_KEY", raising=False)   # never a real Monid call
     monkeypatch.setattr(nb, "load_config", lambda: {"settings": {}, "trending": {}})
     monkeypatch.setattr(nb, "load_state", lambda path: {"covered": []})
     monkeypatch.setattr(nb, "send_telegram", lambda token, chat, text, buttons: sent.append(text))
@@ -145,3 +146,130 @@ def test_an_unreadable_hacker_news_story_is_skipped_but_a_model_uses_its_listing
     tr.write_posts({"source": "Hacker News", "title": "Rumour", "url": "u", "text": "Rumour", "why": "w" * 200}, {}, "k")
     tr.write_posts({"source": "Hugging Face", "title": "m", "url": "v", "text": "Open model m."}, {}, "k")
     assert calls == [None, {"title": "m", "text": "Open model m."}]
+
+
+# ───────── Reddit through Monid ─────────
+# The shape of a real answer from Monid's free endpoint (sft /free/reddit/subreddit-posts),
+# seen with --reddit-check on 8 Dec 2026, trimmed and with made-up posts. `url` is the
+# post's own Reddit page, never the article it links to; `text` is always null here.
+HOUR = 3600
+
+
+def at(hours_ago):
+    return (NOW - timedelta(hours=hours_ago)).isoformat().replace("+00:00", "Z")
+
+
+def post(pid, title, likes, comments, hours_ago=3, **extra):
+    return {"id": pid, "url": f"https://www.reddit.com/r/LocalLLaMA/comments/{pid}/",
+            "author": {"handle": "someone", "displayName": None}, "title": title, "subreddit": "LocalLLaMA",
+            "text": None, "likes": likes, "comments": comments, "postedAt": at(hours_ago), "thumbnailUrl": None, **extra}
+
+
+REDDIT = {"subreddit": "LocalLLaMA", "posts": [
+    post("a1", "Qwen4-35B-A3B was updated with a better MTP module", 480, 107),
+    post("a2", "What do you run locally?", 400, 300, 5),
+    post("a3", "An uncensored RP merge is out", 900, 100),        # blocked words
+    post("a4", "Low score", 20, 1),
+    post("a5", "Old news", 3000, 1, 30),
+    post("a6", "Pinned rules", 3000, 1, stickied=True),
+]}
+# Reddit's own listing shape, where a link post does carry the article's URL.
+LINKED = {"data": {"children": [{"kind": "t3", "data": {
+    "title": "New open model beats GPT-6 on coding", "subreddit": "LocalLLaMA", "score": 900, "num_comments": 200,
+    "likes": True, "url": "https://lab.test/blog/model?utm_source=reddit", "permalink": "/r/LocalLLaMA/comments/b1/x/",
+    "created_utc": NOW.timestamp() - 3 * HOUR}}]}}
+
+
+def test_monids_reddit_posts_become_talk_after_the_filters():
+    items, talk = tr.reddit_items(tr.reddit_posts(REDDIT), "LocalLLaMA", NOW, 100)
+    assert items == []   # every url is the post's own Reddit page
+    assert [p["title"] for p in talk] == ["Qwen4-35B-A3B was updated with a better MTP module", "What do you run locally?"]
+    assert talk[0]["url"] == "https://www.reddit.com/r/LocalLLaMA/comments/a1/" and talk[0]["score"] == 480
+
+
+def test_a_post_linking_to_an_article_becomes_a_candidate():
+    items, _ = tr.reddit_items(tr.reddit_posts(LINKED), "LocalLLaMA", NOW, 100)
+    assert items[0]["url"] == "https://lab.test/blog/model?utm_source=reddit" and items[0]["link_label"] == "lab.test"
+    assert items[0]["score"] == 1300   # "likes": True is the reader's vote, not a count
+    assert items[0]["discussion"] == "https://www.reddit.com/r/LocalLLaMA/comments/b1/x/"
+    assert items[0]["signal"] == "900 upvotes, 200 comments on r/LocalLLaMA"
+
+
+def test_a_model_named_in_top_reddit_posts_is_marked():
+    talk = [{"subreddit": "LocalLLaMA", "title": "Qwen4-35B-A3B was updated", "score": 480, "comments": 107},
+            {"subreddit": "singularity", "title": "qwen4-35b-a3b is great", "score": 100, "comments": 5}]
+    items = [{"source": "Hugging Face", "key": "Qwen4-35B-A3B", "signal": "trending", "score": 10},
+             {"source": "Hacker News", "signal": "300 points", "score": 300}]
+    marked = tr.apply_reddit_talk(items, talk)
+    assert marked[0]["signal"] == "trending · 2 top posts on r/LocalLLaMA, r/singularity" and marked[0]["score"] == 590
+    assert marked[1]["signal"] == "300 points"
+
+
+class Answer:
+    def __init__(self, status, body):
+        self.status_code, self.body, self.text = status, body, str(body)
+
+    def json(self):
+        return self.body
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise nb.requests.HTTPError(str(self.status_code))
+
+
+def test_a_monid_run_is_polled_until_done(monkeypatch):
+    polls = [Answer(200, {"status": "RUNNING", "runId": "r1"}),
+             Answer(200, {"status": "COMPLETED", "providerResponse": {"httpStatus": 200}, "output": REDDIT})]
+    monkeypatch.setattr(tr.requests, "post", lambda *a, **k: Answer(202, {"status": "RUNNING", "runId": "r1"}))
+    monkeypatch.setattr(tr.requests, "get", lambda *a, **k: polls.pop(0))
+    monkeypatch.setattr(tr, "MONID_POLL", 0)
+    assert tr.monid_run("p", "/free/reddit/x", {}, "k", tr.time.monotonic() + 10) == REDDIT
+
+
+def test_only_free_endpoints_are_ever_called(monkeypatch):
+    monkeypatch.setattr(tr.requests, "post", lambda *a, **k: pytest.fail("called a paid endpoint"))
+    with pytest.raises(tr.MonidError):
+        tr.monid_run("litescrape", "/reddit/subreddit-posts", {}, "k", tr.time.monotonic() + 10)
+
+
+def test_a_provider_error_inside_a_completed_run_is_a_failure(monkeypatch):
+    monkeypatch.setattr(tr.requests, "post", lambda *a, **k: Answer(200, {
+        "status": "COMPLETED", "providerResponse": {"httpStatus": 404}, "output": {"error": "no such subreddit"}}))
+    with pytest.raises(tr.MonidError) as e:
+        tr.monid_run("p", "/free/reddit/x", {}, "k", tr.time.monotonic() + 10)
+    assert "404" in str(e.value) and "no such subreddit" not in str(e.value)   # Monid's answer stays out of logs
+
+
+def test_reddit_is_left_out_without_a_key_and_stops_on_a_bad_one(monkeypatch):
+    monkeypatch.delenv("MONID_API_KEY", raising=False)
+    assert tr.load_reddit(NOW, CFG) == ([], [])
+    calls = []
+    monkeypatch.setenv("MONID_API_KEY", "bad")
+    monkeypatch.setattr(tr.requests, "post", lambda *a, **k: calls.append(1) or Answer(401, {"code": 401}))
+    assert tr.load_reddit(NOW, CFG) == ([], []) and len(calls) == 1
+
+
+def test_a_reddit_link_already_on_hacker_news_adds_to_it(monkeypatch):
+    monkeypatch.setenv("MONID_API_KEY", "k")
+    monkeypatch.setattr(tr, "monid_run", lambda *a: LINKED)
+    reddit, talk = tr.load_reddit(NOW, {**CFG, "reddit_subreddits": ["LocalLLaMA", "OpenAI"]})
+    assert len(reddit) == 1 and talk == []   # the same link in two subreddits counts once
+    hn = [{"source": "Hacker News", "url": "https://lab.test/blog/model", "signal": "300 points", "score": 300}]
+    merged = tr.merge_reddit(hn, reddit)
+    assert len(merged) == 1 and "900 upvotes" in merged[0]["signal"] and merged[0]["score"] > 300
+    assert len(tr.merge_reddit([], reddit)) == 1
+
+
+def test_reddit_shows_in_the_prompt_and_message_only_when_used():
+    assert "subreddits" not in tr.prompt_sources(False, False)
+    assert "subreddits" in tr.prompt_sources(True, True)
+    pick = {"topic": "T", "why": "w", "source": "Reddit", "url": "https://x.test", "signal": "s"}
+    assert "Hacker News, Hugging Face and Reddit" in tr.message([(pick, pack("A."))], NOW, reddit_used=True)[0]
+    assert "Reddit" not in tr.message([(pick, pack("A."))], NOW)[0].split("\n")[1]
+
+
+def test_an_unreadable_reddit_link_is_skipped(monkeypatch):
+    calls = []
+    monkeypatch.setattr(ad, "build_pack", lambda url, key, s, source, light, summary: calls.append(summary) or pack("x"))
+    tr.write_posts({"source": "Reddit", "title": "Claim", "url": "u", "text": "Claim"}, {}, "k")
+    assert calls == [None]

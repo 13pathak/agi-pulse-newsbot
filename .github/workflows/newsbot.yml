@@ -124,6 +124,8 @@ jobs:
           # Optional: what the X reader on your PC saw on your timeline (X_READER.md). A secret,
           # not a variable: variables are printed in the public run log, secrets are masked.
           X_SIGNALS: ${{ secrets.X_SIGNALS }}
+          # Optional: a Monid key for the top posts in AI subreddits (TRENDING.md).
+          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
         run: |
           if [ "${{ github.event.inputs.mode }}" = "trending-now" ]; then
             python trending.py --force
