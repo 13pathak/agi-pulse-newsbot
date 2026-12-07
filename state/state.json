@@ -1832,7 +1832,9 @@
   "9f4d02c551338741": "2026-12-07T14:45:48.750808+00:00",
   "4c56423b6e981330": "2026-12-07T14:45:48.750808+00:00",
   "d78c8723b8644b86": "2026-12-07T14:45:48.750808+00:00",
-  "89b592d2572d180b": "2026-12-07T14:45:48.750808+00:00"
+  "89b592d2572d180b": "2026-12-07T14:45:48.750808+00:00",
+  "a7fa05d711e445b2": "2026-12-07T15:01:14.764055+00:00",
+  "0ea8f623b9d82e4b": "2026-12-07T15:01:14.764055+00:00"
  },
  "covered": [
   {
@@ -2263,11 +2265,22 @@
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
    "category": "news"
+  },
+  {
+   "headline": "MiniMax claims M4 on Huawei Ascend matches rivals on Nvidia GB300",
+   "ts": "2026-12-07T15:01:14.764055+00:00",
+   "importance": 7,
+   "decision": 1.77,
+   "support": 0.91,
+   "post": "MiniMax states that its M4 model running on Huawei Ascend 950DT processors reaches token-per-chip performance comparable to rival systems using Nvidia GB300 hardware.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-07",
-  "count": 24
+  "count": 25
  },
  "pages": {
   "https://x.ai/news/designing-grok-bot": {
@@ -5290,8 +5303,8 @@
    "first_seen_at": "2026-12-07T13:45:46.583472+00:00",
    "expires_at": "2026-12-09T01:21:48+00:00",
    "decision": 1.17,
-   "priority": 7.413643,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.422574,
+   "selection_reason": "Time-sensitive story; waiting 1.3h"
   }
  ],
  "details_queue": [],
@@ -5640,12 +5653,13 @@
   "https://www.indiatoday.in/technology/news/story/ai-threatens-encryption-india-starts-pushing-post-quantum-cryptography-to-save-banks-3056052-2026-12-07": "2026-12-07T13:45:46.583472+00:00",
   "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head": "2026-12-07T14:01:17.641180+00:00",
   "https://36kr.com/newsflashes/4102084874618373?f=rss": "2026-12-07T14:15:45.607269+00:00",
-  "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html": "2026-12-07T14:46:49.394166+00:00"
+  "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html": "2026-12-07T14:46:49.394166+00:00",
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits": "2026-12-07T15:02:11.193514+00:00"
  },
  "details_daily": {
   "date": "2026-12-07",
   "count": 0,
-  "takes": 24
+  "takes": 25
  },
  "triage": {
   "c5cb967b5923c248": {
@@ -26102,6 +26116,16 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-07T14:45:48.750808+00:00"
+  },
+  "a7fa05d711e445b2": {
+   "imp": 0.57,
+   "ai": 0.42,
+   "ts": "2026-12-07T15:01:14.764055+00:00"
+  },
+  "0ea8f623b9d82e4b": {
+   "imp": 1.77,
+   "ai": 0.95,
+   "ts": "2026-12-07T15:01:14.764055+00:00"
   }
  }
 }
