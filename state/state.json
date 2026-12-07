@@ -1864,7 +1864,10 @@
   "7baa63113bf3bade": "2026-12-07T20:15:51.204766+00:00",
   "f96b3f688f567d1d": "2026-12-07T20:30:58.979783+00:00",
   "8e8c2c00b599c8ef": "2026-12-07T20:30:58.979783+00:00",
-  "3be711fd50846c26": "2026-12-07T20:45:47.068092+00:00"
+  "3be711fd50846c26": "2026-12-07T20:45:47.068092+00:00",
+  "efa09eb4f9bb97af": "2026-12-07T21:31:02.399939+00:00",
+  "4112c28d9d910214": "2026-12-07T21:31:02.399939+00:00",
+  "38ecf11138dedfba": "2026-12-07T21:31:02.399939+00:00"
  },
  "covered": [
   {
@@ -2328,11 +2331,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
    "category": "news"
+  },
+  {
+   "headline": "Frontier AI models show learning gains on board games",
+   "ts": "2026-12-07T21:31:02.399939+00:00",
+   "importance": 7,
+   "decision": 1.94,
+   "support": 0.95,
+   "post": "Epoch AI reports that Gemini 4 Neon, Gemini 4 Carbon, and Fable 5.2 are the first models to show substantial improvement over ten board game playthroughs on EBR-bench.",
+   "source": "Epoch AI",
+   "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
+   "category": "research"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 1
+  "count": 2
  },
  "pages": {
   "https://x.ai/news/grok-4-6-github-copilot": {
@@ -5318,7 +5332,40 @@
    "published": "2026-08-19T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "d081aecc0d0f2cbd",
+   "item": {
+    "id": "d081aecc0d0f2cbd",
+    "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+    "source": "AWS AI",
+    "image": "",
+    "snippet": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+    "published": "2026-12-07T21:20:42+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 2
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "AWS updates SageMaker HyperPod with new integration features",
+   "post": "Amazon Web Services added training job submission, model deployment, and observability features to Amazon SageMaker Studio for SageMaker HyperPod EKS.",
+   "editor_note": "Confirm the availability of SageMaker HyperPod EKS features across AWS regions.",
+   "tag": [
+    "Amazon Web Services"
+   ],
+   "region": "global",
+   "support": 0.92,
+   "published_at": "2026-12-07T21:20:42+00:00",
+   "first_seen_at": "2026-12-07T21:31:02.399939+00:00",
+   "expires_at": "2026-12-09T21:20:42+00:00",
+   "decision": 0.79,
+   "priority": 6.759743,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.sarvam.ai/blogs/sarvam-dictate": "2026-11-24T01:08:09.201213+00:00",
@@ -5672,12 +5719,13 @@
   "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii": "2026-12-07T16:31:00.874508+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful": "2026-12-07T17:16:49.548077+00:00",
   "https://huggingface.co/CohereLabs/cohere-transcribe-2.0": "2026-12-07T17:46:16.818920+00:00",
-  "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks": "2026-12-07T19:01:12.572823+00:00"
+  "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks": "2026-12-07T19:01:12.572823+00:00",
+  "https://epoch.ai/data-insights/ebr-bench-learning-from-practice": "2026-12-07T21:31:02.399939+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 1
+  "takes": 2
  },
  "triage": {
   "eb7cc825ef0766f7": {
@@ -26584,6 +26632,31 @@
    "imp": 0.18,
    "ai": 0.05,
    "ts": "2026-12-07T21:15:47.444312+00:00"
+  },
+  "efa09eb4f9bb97af": {
+   "imp": 2.36,
+   "ai": null,
+   "ts": "2026-12-07T21:31:02.399939+00:00"
+  },
+  "4112c28d9d910214": {
+   "imp": 1.31,
+   "ai": 0.8,
+   "ts": "2026-12-07T21:31:02.399939+00:00"
+  },
+  "d081aecc0d0f2cbd": {
+   "imp": 0.79,
+   "ai": null,
+   "ts": "2026-12-07T21:31:02.399939+00:00"
+  },
+  "38ecf11138dedfba": {
+   "imp": 1.94,
+   "ai": null,
+   "ts": "2026-12-07T21:31:02.399939+00:00"
+  },
+  "29706b0962c4bc39": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-07T21:31:02.399939+00:00"
   }
  }
 }
