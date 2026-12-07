@@ -1,18 +1,5 @@
 {
  "seen": {
-  "4c3d2e765fd8af7b": "2026-11-30T16:07:23.673081+00:00",
-  "693f77e5358923a8": "2026-11-30T16:07:23.673081+00:00",
-  "e8e8e75816ef408c": "2026-11-30T16:07:23.673081+00:00",
-  "54fec935fed4ce99": "2026-11-30T16:07:23.673081+00:00",
-  "e0ed43f9d6e92f00": "2026-11-30T16:07:23.673081+00:00",
-  "ad74d8dca694f67b": "2026-11-30T16:07:23.673081+00:00",
-  "7b6f9dc9e8cf04d3": "2026-11-30T16:07:23.673081+00:00",
-  "0cfad3f0695b6c5a": "2026-11-30T16:07:23.673081+00:00",
-  "bce8acca81d32af2": "2026-11-30T16:07:23.673081+00:00",
-  "ac72309461667571": "2026-11-30T16:07:23.673081+00:00",
-  "ac5dde24e71d4dd2": "2026-11-30T16:07:23.673081+00:00",
-  "c4b2cdefe169e95d": "2026-11-30T16:07:23.673081+00:00",
-  "26ae9d15fdd5e4d4": "2026-11-30T16:07:23.673081+00:00",
   "fa1af3715a5f8430": "2026-11-30T16:37:25.283960+00:00",
   "dee0d1bce5823375": "2026-11-30T16:37:25.283960+00:00",
   "9a409556b36f403d": "2026-11-30T16:37:25.283960+00:00",
@@ -1832,20 +1819,18 @@
   "40bcf391c440e771": "2026-12-07T15:45:55.246655+00:00",
   "2d20729840891fb5": "2026-12-07T15:45:55.246655+00:00",
   "96bf7f60b7ae4393": "2026-12-07T15:45:55.246655+00:00",
-  "ace235f7c03f888c": "2026-12-07T15:45:55.246655+00:00"
+  "ace235f7c03f888c": "2026-12-07T15:45:55.246655+00:00",
+  "89f09913d4a8f461": "2026-12-07T16:15:44.835490+00:00",
+  "89e57fcc67f90251": "2026-12-07T16:15:44.835490+00:00",
+  "ea9c4bd2f15ce2ed": "2026-12-07T16:15:44.835490+00:00",
+  "241e487248552a42": "2026-12-07T16:15:44.835490+00:00",
+  "676a00cb079e256b": "2026-12-07T16:15:44.835490+00:00",
+  "0716557ec858c623": "2026-12-07T16:15:44.835490+00:00",
+  "dde32f4c696f7d72": "2026-12-07T16:15:44.835490+00:00",
+  "608487160f31d4f5": "2026-12-07T16:15:44.835490+00:00",
+  "8634a0c22f97d2ca": "2026-12-07T16:15:44.835490+00:00"
  },
  "covered": [
-  {
-   "headline": "Chinese AI developers target Google Gemini 4 for distillation",
-   "ts": "2026-12-05T16:15:46.138885+00:00",
-   "importance": 7,
-   "decision": 1.86,
-   "support": 0.87,
-   "post": "Chinese AI developers are targeting Google's Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards, according to The Information.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
-   "category": "news"
-  },
   {
    "headline": "Google buys Spirit Airlines internal data to train AI",
    "ts": "2026-12-05T16:31:00.487175+00:00",
@@ -2285,19 +2270,24 @@
    "source": "The Hindu",
    "url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece",
    "category": "news"
+  },
+  {
+   "headline": "Nato chief warns AI could break military encryption",
+   "ts": "2026-12-07T16:15:44.835490+00:00",
+   "importance": 8,
+   "decision": 1.83,
+   "support": 0.95,
+   "post": "Nato chief Mark Rutte stated that the alliance is taking the threat of AI breaking military encryption sooner than previously expected extremely seriously.",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-07",
-  "count": 27
+  "count": 28
  },
  "pages": {
-  "https://x.ai/news/biosafety-at-the-frontier": {
-   "title": "Biosecurity at the frontier",
-   "desc": "LatchBio evaluated Grok's performance on biosecurity monitoring and adversarial biological tasks. They found that Grok 4.6 detects and refuses dangerous queries more reliably than any other frontier system.",
-   "image": "https://media.x.ai/v1/website/biosec_frontier-1584260e.png",
-   "published": "2026-09-01T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-bot-and-x": {
    "title": "Grok Bot now works with X",
    "desc": "Grok Bot now has a tighter integration with X.",
@@ -5279,12 +5269,83 @@
    "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
    "published": "2026-12-07T00:00:00.783000+00:00",
    "excerpt": "The community is training harness adapters to make open-weight models work better in the tools people already use. We’ll show what we learned from training Inkling 2 Mini adapters for six harnesses, how we chose tasks and evaluated the results, and how to use the same recipe to train an adapter for your own model and harness. Harness adapters are small sets of weights that you add to a language model to help it use a particular harness. They can improve performance in specific domains and help the model use the harness’s tools more efficiently. When an open-weight model has had little practice with your harness, it can spend more time figuring out how to use its tools by trial and error. For example, on Terminal-Bench 2.1, the Inkling 2 Mini Pi adapter solved 70.8% of the 89 tasks in at le…"
+  },
+  "https://huggingface.co/CohereLabs/cohere-transcribe-2.0": {
+   "card": "Cohere Transcribe 2 Cohere Transcribe 2 is an open-weight 2B-parameter speech recognition (ASR) model for 14 languages, and the successor to cohere-transcribe-03-2026 . It adds word-level timestamps, detects the spoken language, and can produce either verbatim (as spoken) or clean transcripts. It is also a forced aligner. Its smaller sibling, Cohere Transcribe 2 Nano, has 450M parameters and the same features. Developed by: Cohere and Cohere Labs. @scope { th, td { text-align: left; padding: 0.375rem 0.625rem; letter-spacing: 0; vertical-align: top; line-height: 133.3333%; border: 1px solid e0e0e0; } ul { list-style-type: disc; margin: 0; padding-left: 1em; li { margin: 0.25rem 0 0; line-height: 133.3333%; } } } Name cohere-transcribe-2.0 Architecture Conformer-based encoder-decoder Input audio waveform → log-Mel spectrogram. Files and URLs are resampled to 16 kHz when loaded, and multi-channel audio is averaged to mono. Output transcribed text, with optional word-level timestamps Model size 2B Model a FastConformer encoder (with rotary position embeddings, QK normalization, SwiGLU and RMSNorm) extracts acoustic representations, and a lightweight Transformer decoder with grouped-qu…"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "9492e2eb14fd6645",
+   "item": {
+    "id": "9492e2eb14fd6645",
+    "title": "Shravin Bharti Mittal-founded Unbound raises $200M in Fund III",
+    "url": "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii",
+    "source": "YourStory",
+    "image": "",
+    "snippet": "Unbound, the growth equity firm founded by Shravin Bharti Mittal, son of Bharti Enterprises founder Sunil Bharti Mittal, has announced the closing of Fund III at $200 million. Founded in 2017 backing B2B fintech, enterprise software and AI companies primarily across the US and India, it participates in Series B and C stages of funding. A large share of this fund will be dedicated to India. Domicil…",
+    "published": "2026-12-07T15:52:19+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "routine",
+   "headline": "Unbound closes Fund III at 200 million dollars",
+   "post": "Growth equity firm Unbound closed its Fund III at $200 million, with a large share dedicated to backing AI, enterprise software, and B2B fintech companies primarily across India and the United States.",
+   "editor_note": "Confirm the exact allocation percentage dedicated to Indian startups versus US firms.",
+   "tag": [
+    "Unbound",
+    "Shravin Bharti Mittal"
+   ],
+   "region": "india",
+   "support": 0.95,
+   "published_at": "2026-12-07T15:52:19+00:00",
+   "first_seen_at": "2026-12-07T16:15:44.835490+00:00",
+   "expires_at": "2026-12-09T03:52:19+00:00",
+   "decision": 1.13,
+   "priority": 8.365819,
+   "selection_reason": "Editorial importance; India story, few accounts cover it"
+  },
+  {
+   "id": "efa3ee19f2b544e1",
+   "item": {
+    "id": "efa3ee19f2b544e1",
+    "title": "CohereLabs releases cohere-transcribe-2.0 on Hugging Face",
+    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "source": "Hugging Face Models",
+    "kind": "model",
+    "snippet": "Open model CohereLabs/cohere-transcribe-2.0 by CohereLabs. Task: automatic-speech-recognition. Likes: 46. Model card: Cohere Transcribe 2 Cohere Transcribe 2 is an open-weight 2B-parameter speech recognition (ASR) model for 14 languages, and the successor to cohere-transcribe-03-2026 . It adds word-level timestamps, detects the spoken language, and can produce either verbatim (as spoken) or clean transcripts. It is also a forced aligner. Its smaller sibling, Cohere Transcribe 2 Nano, has 450M parameters and the same features. Developed by: Cohere and Cohere Labs. @scope { th, td { text-align: left; padding: 0.375rem 0.625rem; letter-spacing: 0; vertical-align: top; line-height: 133.3333%; border: 1px solid e0e0e0; } ul { list-style-type: disc; margin: 0; padding-left: 1em; li { margin: 0.25rem 0 0; line-height: 133.3333%; } } } Name cohere-transcribe-2.0 Architecture Conformer-based encoder-decoder Input audio waveform → log-Mel spectrogram. Files and URLs are resampled to 16 kHz when loaded, and multi-channel audio is averaged to mono. Output transcribed text, with optional word-level timestamps Model size 2B Model a FastConformer encoder (with rotary position embeddings, QK normalization, SwiGLU and RMSNorm) extracts acoustic representations, and a lightweight Transformer decoder with grouped-qu…",
+    "published": "2026-12-04T16:26:20+00:00",
+    "trend": 43,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/CohereLabs/cohere-transcribe-2.0.png",
+    "images": true,
+    "category": "model",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "CohereLabs releases open-weight 2B speech recognition model",
+   "post": "CohereLabs released cohere-transcribe-2.0, an open-weight 2 billion parameter speech recognition model supporting 14 languages with word-level timestamps and verbatim or clean transcripts. A smaller 450 million parameter variant, Cohere Transcribe 2 Nano, is also available.",
+   "editor_note": "Verify the Apache or custom open-weight license terms on Hugging Face before deployment.",
+   "tag": [
+    "CohereLabs",
+    "Cohere"
+   ],
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-04T16:26:20+00:00",
+   "first_seen_at": "2026-12-07T16:15:44.835490+00:00",
+   "expires_at": "2026-12-11T16:26:20+00:00",
+   "decision": 1.38,
+   "priority": 7.532479,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
-  "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair": "2026-11-23T15:08:42.966977+00:00",
   "https://www.sarvam.ai/blogs/sarvam-dictate": "2026-11-24T01:08:09.201213+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday": "2026-11-24T01:08:09.201213+00:00",
   "https://analyticsindiamag.com/ai-news/lt-technology-services-launches-ai-toolchain-for-software-defined-vehicles": "2026-11-24T01:38:19.191837+00:00",
@@ -5631,34 +5692,15 @@
   "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html": "2026-12-07T14:46:49.394166+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits": "2026-12-07T15:02:11.193514+00:00",
   "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1": "2026-12-07T15:15:46.444455+00:00",
-  "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece": "2026-12-07T15:45:55.246655+00:00"
+  "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece": "2026-12-07T15:45:55.246655+00:00",
+  "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1": "2026-12-07T16:17:13.294128+00:00"
  },
  "details_daily": {
   "date": "2026-12-07",
   "count": 0,
-  "takes": 27
+  "takes": 28
  },
  "triage": {
-  "a852a8e7390b0ef8": {
-   "imp": 1.82,
-   "ai": null,
-   "ts": "2026-11-29T16:07:22.333632+00:00"
-  },
-  "b98e2cffec373ebb": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-11-29T16:07:22.333632+00:00"
-  },
-  "ce376bd4cd54a42d": {
-   "imp": 0.03,
-   "ai": 0.02,
-   "ts": "2026-11-29T16:07:22.333632+00:00"
-  },
-  "4ebd853988ce373e": {
-   "imp": 0.04,
-   "ai": 0.03,
-   "ts": "2026-11-29T16:07:22.333632+00:00"
-  },
   "c4c76b70333479cd": {
    "imp": 1.26,
    "ai": 0.9,
@@ -26168,6 +26210,81 @@
    "imp": 2.27,
    "ai": 0.87,
    "ts": "2026-12-07T16:01:14.038507+00:00"
+  },
+  "0716557ec858c623": {
+   "imp": 1.74,
+   "ai": null,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "d74d6d9ea896dfed": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "9492e2eb14fd6645": {
+   "imp": 1.13,
+   "ai": 0.21,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "efa3ee19f2b544e1": {
+   "imp": 1.38,
+   "ai": null,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "89e57fcc67f90251": {
+   "imp": 0.63,
+   "ai": null,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "3d4a1f5ce88b9888": {
+   "imp": 0.36,
+   "ai": null,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "c98b6d0aad62a24b": {
+   "imp": 0.32,
+   "ai": null,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "96d9bee915f14916": {
+   "imp": 0.26,
+   "ai": null,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "ea9c4bd2f15ce2ed": {
+   "imp": 0.57,
+   "ai": null,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "0fc19f959561cd4a": {
+   "imp": 0.51,
+   "ai": null,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "399dec7e486b6dae": {
+   "imp": 0.42,
+   "ai": null,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "241e487248552a42": {
+   "imp": 1.32,
+   "ai": null,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "d06ee8febccb03db": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "279c28cb9dcd00f2": {
+   "imp": 0.33,
+   "ai": 0.08,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "230c0aa3078c5c21": {
+   "imp": 0.18,
+   "ai": 0.03,
+   "ts": "2026-12-07T16:15:44.835490+00:00"
   }
  }
 }
