@@ -1880,7 +1880,14 @@
   "bba2cd38dc6034ed": "2026-12-07T22:45:44.621203+00:00",
   "6f50897a9b79f7fb": "2026-12-07T23:15:42.750582+00:00",
   "9d5dd0732a810ae5": "2026-12-07T23:15:42.750582+00:00",
-  "6aecbb30050a0c8c": "2026-12-07T23:15:42.750582+00:00"
+  "6aecbb30050a0c8c": "2026-12-07T23:15:42.750582+00:00",
+  "7f97220b93e464e8": "2026-12-07T23:31:00.966557+00:00",
+  "d1a6715865efef9b": "2026-12-07T23:31:00.966557+00:00",
+  "2343c14ddcd14833": "2026-12-07T23:31:00.966557+00:00",
+  "bd4cf2ede474fb74": "2026-12-07T23:31:00.966557+00:00",
+  "36e64ecd2e8c02ee": "2026-12-07T23:31:00.966557+00:00",
+  "61474ca5f3c1f097": "2026-12-07T23:31:00.966557+00:00",
+  "a69184f0613e60ce": "2026-12-07T23:31:00.966557+00:00"
  },
  "covered": [
   {
@@ -2377,11 +2384,22 @@
    "source": "Inc42",
    "url": "https://inc42.com/buzz/cortex-to-invest-%e2%82%b960000-cr-to-build-ai-data-centres-in-maharashtra/",
    "category": "news"
+  },
+  {
+   "headline": "Alibaba releases HappyWan video generation model",
+   "ts": "2026-12-07T23:31:00.966557+00:00",
+   "importance": 8,
+   "decision": 2.34,
+   "support": 0.96,
+   "post": "Alibaba released the HappyWan video generation model, which supports single-generation lengths of up to 45 seconds, 70 multimodal reference sets, multilingual input across dozens of languages, and timestamp-based editing.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4102765133907720?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://x.ai/news/grok-4-6-github-copilot": {
@@ -5367,41 +5385,7 @@
    "published": "2026-08-19T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "a69184f0613e60ce",
-   "item": {
-    "id": "a69184f0613e60ce",
-    "title": "阿里巴巴新一代视频生成大模型HappyWan正式发布",
-    "url": "https://36kr.com/newsflashes/4102765133907720?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "36氪获悉，阿里巴巴新一代视频生成大模型HappyWan正式发布。据介绍，HappyWan在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级，可单次直出45秒视频，支持70组全模态参考，覆盖数十种语言与方言，支持时间戳精准编辑。",
-    "published": "2026-12-07T23:08:31+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Alibaba releases HappyWan video generation model",
-   "post": "Alibaba released the HappyWan video generation model, which supports single-generation lengths of up to 45 seconds, 70 multimodal reference sets, multilingual input across dozens of languages, and timestamp-based editing.",
-   "editor_note": "Check model availability, licensing terms, and technical specifications in the release documentation.",
-   "tag": [
-    "Alibaba"
-   ],
-   "region": "china",
-   "support": 0.96,
-   "published_at": "2026-12-07T23:08:31+00:00",
-   "first_seen_at": "2026-12-07T23:15:42.750582+00:00",
-   "expires_at": "2026-12-09T11:08:31+00:00",
-   "decision": 2.34,
-   "priority": 9.276669,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.sarvam.ai/blogs/sarvam-dictate": "2026-11-24T01:08:09.201213+00:00",
@@ -5758,12 +5742,13 @@
   "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks": "2026-12-07T19:01:12.572823+00:00",
   "https://epoch.ai/data-insights/ebr-bench-learning-from-practice": "2026-12-07T21:31:02.399939+00:00",
   "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": "2026-12-07T21:45:47.439224+00:00",
-  "https://inc42.com/buzz/cortex-to-invest-%e2%82%b960000-cr-to-build-ai-data-centres-in-maharashtra": "2026-12-07T23:15:42.750582+00:00"
+  "https://inc42.com/buzz/cortex-to-invest-%e2%82%b960000-cr-to-build-ai-data-centres-in-maharashtra": "2026-12-07T23:15:42.750582+00:00",
+  "https://36kr.com/newsflashes/4102765133907720?f=rss": "2026-12-07T23:31:00.966557+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 4
+  "takes": 5
  },
  "triage": {
   "eb7cc825ef0766f7": {
@@ -26850,6 +26835,46 @@
    "imp": 0.71,
    "ai": 0.07,
    "ts": "2026-12-07T23:15:42.750582+00:00"
+  },
+  "2343c14ddcd14833": {
+   "imp": 1.47,
+   "ai": null,
+   "ts": "2026-12-07T23:31:00.966557+00:00"
+  },
+  "61474ca5f3c1f097": {
+   "imp": 0.56,
+   "ai": 0.71,
+   "ts": "2026-12-07T23:31:00.966557+00:00"
+  },
+  "d1a6715865efef9b": {
+   "imp": 2.3,
+   "ai": 0.98,
+   "ts": "2026-12-07T23:31:00.966557+00:00"
+  },
+  "7f97220b93e464e8": {
+   "imp": 0.92,
+   "ai": null,
+   "ts": "2026-12-07T23:31:00.966557+00:00"
+  },
+  "bd4cf2ede474fb74": {
+   "imp": 1.66,
+   "ai": 0.87,
+   "ts": "2026-12-07T23:31:00.966557+00:00"
+  },
+  "36e64ecd2e8c02ee": {
+   "imp": 1.59,
+   "ai": 0.88,
+   "ts": "2026-12-07T23:31:00.966557+00:00"
+  },
+  "6345d9dc30d1d063": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-07T23:31:00.966557+00:00"
+  },
+  "7f67da51bac2f2c2": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-07T23:31:00.966557+00:00"
   }
  }
 }
