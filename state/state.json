@@ -1,12 +1,5 @@
 {
  "seen": {
-  "bd96956b67623f62": "2026-11-30T13:37:26.063526+00:00",
-  "b497ed89e6c3d6e9": "2026-11-30T13:37:26.063526+00:00",
-  "e833af375b813bad": "2026-11-30T13:37:26.063526+00:00",
-  "007047ad1987379a": "2026-11-30T13:37:26.063526+00:00",
-  "47c2846ec4c42ad5": "2026-11-30T13:37:26.063526+00:00",
-  "bc4bcb6ff5559ca8": "2026-11-30T13:37:26.063526+00:00",
-  "747bd7082e80d8be": "2026-11-30T13:37:26.063526+00:00",
   "74bd35bb1a96fcd8": "2026-11-30T14:07:34.912330+00:00",
   "39c5aa0c0843bc0f": "2026-11-30T14:07:34.912330+00:00",
   "55ddde73d91cda0e": "2026-11-30T14:07:34.912330+00:00",
@@ -1846,7 +1839,9 @@
   "7ed5970c5b75f1bf": "2026-12-07T13:15:58.822090+00:00",
   "c816834fbab31874": "2026-12-07T13:31:04.098028+00:00",
   "969bf6af002b9e01": "2026-12-07T13:31:04.098028+00:00",
-  "fd769bde305c4fd5": "2026-12-07T13:31:04.098028+00:00"
+  "fd769bde305c4fd5": "2026-12-07T13:31:04.098028+00:00",
+  "e55a4c1f2ee435fb": "2026-12-07T13:45:46.583472+00:00",
+  "55a31ebcfbf8ca73": "2026-12-07T13:45:46.583472+00:00"
  },
  "covered": [
   {
@@ -2244,11 +2239,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
    "category": "news"
+  },
+  {
+   "headline": "India pushes post-quantum cryptography for banks amid AI risks",
+   "ts": "2026-12-07T13:45:46.583472+00:00",
+   "importance": 7,
+   "decision": 2.05,
+   "support": 0.76,
+   "post": "India has started promoting post-quantum cryptography adoption across its banking sector to defend financial infrastructure against potential artificial intelligence decryption threats.",
+   "source": "India Today",
+   "url": "https://www.indiatoday.in/technology/news/story/ai-threatens-encryption-india-starts-pushing-post-quantum-cryptography-to-save-banks-3056052-2026-12-07?utm_source=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-07",
-  "count": 20
+  "count": 21
  },
  "pages": {
   "https://x.ai/news/designing-grok-bot": {
@@ -5241,38 +5247,6 @@
  },
  "pending": [
   {
-   "id": "55a31ebcfbf8ca73",
-   "item": {
-    "id": "55a31ebcfbf8ca73",
-    "title": "AI threatens encryption, India starts pushing post-quantum cryptography to save banks",
-    "url": "https://www.indiatoday.in/technology/news/story/ai-threatens-encryption-india-starts-pushing-post-quantum-cryptography-to-save-banks-3056052-2026-12-07?utm_source=rss",
-    "source": "India Today",
-    "image": "",
-    "snippet": "AI threatens encryption, India starts pushing post-quantum cryptography to save banks",
-    "published": "2026-12-07T12:50:50+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "India pushes post-quantum cryptography for banks amid AI risks",
-   "post": "India has started promoting post-quantum cryptography adoption across its banking sector to defend financial infrastructure against potential artificial intelligence decryption threats.",
-   "editor_note": "Check which specific Indian ministry or regulator issued the post-quantum cryptography guidance for banks.",
-   "tag": [
-    "Government of India"
-   ],
-   "region": "india",
-   "support": 0.76,
-   "published_at": "2026-12-07T12:50:50+00:00",
-   "first_seen_at": "2026-12-07T13:15:58.822090+00:00",
-   "expires_at": "2026-12-09T00:50:50+00:00",
-   "decision": 2.05,
-   "priority": 8.180423,
-   "selection_reason": "Time-sensitive story; India story, few accounts cover it"
-  },
-  {
    "id": "d7591afb55561d8b",
    "item": {
     "id": "d7591afb55561d8b",
@@ -5301,7 +5275,7 @@
    "first_seen_at": "2026-12-07T13:15:58.822090+00:00",
    "expires_at": "2026-12-09T00:58:14+00:00",
    "decision": 1.69,
-   "priority": 8.063849,
+   "priority": 8.07236,
    "selection_reason": "Time-sensitive story; China story, few accounts cover it"
   },
   {
@@ -5334,8 +5308,8 @@
    "first_seen_at": "2026-12-07T12:01:15.275340+00:00",
    "expires_at": "2026-12-08T23:50:29+00:00",
    "decision": 2.03,
-   "priority": 7.723656,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.732167,
+   "selection_reason": "Time-sensitive story; waiting 1.7h"
   },
   {
    "id": "d78c8723b8644b86",
@@ -5368,8 +5342,42 @@
    "first_seen_at": "2026-12-07T12:31:05.596523+00:00",
    "expires_at": "2026-12-09T00:23:10+00:00",
    "decision": 1.72,
-   "priority": 7.604371,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.612883,
+   "selection_reason": "Time-sensitive story; waiting 1.2h"
+  },
+  {
+   "id": "f0bff55b3361b4b4",
+   "item": {
+    "id": "f0bff55b3361b4b4",
+    "title": "Crypto companies accelerate plans to tackle AI security threat",
+    "url": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "image": "",
+    "snippet": "Coinbase, Binance and OKX step up move to post-quantum cryptography after NSA warning",
+    "published": "2026-12-07T13:21:48+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Crypto exchanges accelerate post-quantum cryptography transition",
+   "post": "Coinbase, Binance, and OKX are accelerating transitions to post-quantum encryption following NSA warnings about AI security threats.",
+   "editor_note": "Verify specific timelines or technical standards adopted by Coinbase, Binance, and OKX.",
+   "tag": [
+    "Coinbase",
+    "Binance",
+    "OKX"
+   ],
+   "region": "global",
+   "support": 0.8,
+   "published_at": "2026-12-07T13:21:48+00:00",
+   "first_seen_at": "2026-12-07T13:45:46.583472+00:00",
+   "expires_at": "2026-12-09T01:21:48+00:00",
+   "decision": 1.17,
+   "priority": 7.3789,
+   "selection_reason": "Time-sensitive story"
   }
  ],
  "details_queue": [],
@@ -5716,29 +5724,15 @@
   "https://analyticsindiamag.com/ai-news/adani-group-to-invest-rs-1-lakh-crore-in-telangana-data-centres-over-five-years": "2026-12-07T12:01:15.275340+00:00",
   "https://www.medianama.com/2026/12/223-indiaai-cancer-ai-pilot-testing-hospitals": "2026-12-07T12:33:07.999188+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation": "2026-12-07T13:15:58.822090+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave": "2026-12-07T13:31:04.098028+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave": "2026-12-07T13:31:04.098028+00:00",
+  "https://www.indiatoday.in/technology/news/story/ai-threatens-encryption-india-starts-pushing-post-quantum-cryptography-to-save-banks-3056052-2026-12-07": "2026-12-07T13:45:46.583472+00:00"
  },
  "details_daily": {
   "date": "2026-12-07",
   "count": 0,
-  "takes": 20
+  "takes": 21
  },
  "triage": {
-  "9266a4621cdc9c58": {
-   "imp": 0.18,
-   "ai": 0.04,
-   "ts": "2026-11-29T13:37:23.103473+00:00"
-  },
-  "77c795ca2011bdab": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-11-29T13:37:23.103473+00:00"
-  },
-  "aedec4740f388e2a": {
-   "imp": 0.05,
-   "ai": 0.03,
-   "ts": "2026-11-29T13:37:23.103473+00:00"
-  },
   "681c340c9fe74865": {
    "imp": 0.89,
    "ai": null,
@@ -26103,6 +26097,26 @@
    "imp": 0.12,
    "ai": 0.08,
    "ts": "2026-12-07T13:31:04.098028+00:00"
+  },
+  "f0bff55b3361b4b4": {
+   "imp": 1.17,
+   "ai": 0.52,
+   "ts": "2026-12-07T13:45:46.583472+00:00"
+  },
+  "e55a4c1f2ee435fb": {
+   "imp": 1.4,
+   "ai": 0.86,
+   "ts": "2026-12-07T13:45:46.583472+00:00"
+  },
+  "e435613ca8f9958c": {
+   "imp": 0.32,
+   "ai": 0.06,
+   "ts": "2026-12-07T13:45:46.583472+00:00"
+  },
+  "9e32a86ae53a44f7": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-07T13:45:46.583472+00:00"
   }
  }
 }
