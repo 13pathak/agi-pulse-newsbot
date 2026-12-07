@@ -1867,7 +1867,10 @@
   "3be711fd50846c26": "2026-12-07T20:45:47.068092+00:00",
   "efa09eb4f9bb97af": "2026-12-07T21:31:02.399939+00:00",
   "4112c28d9d910214": "2026-12-07T21:31:02.399939+00:00",
-  "38ecf11138dedfba": "2026-12-07T21:31:02.399939+00:00"
+  "38ecf11138dedfba": "2026-12-07T21:31:02.399939+00:00",
+  "36f181b10f355316": "2026-12-07T21:45:47.439224+00:00",
+  "eca6e43868df49bc": "2026-12-07T21:45:47.439224+00:00",
+  "d081aecc0d0f2cbd": "2026-12-07T21:45:47.439224+00:00"
  },
  "covered": [
   {
@@ -2342,11 +2345,22 @@
    "source": "Epoch AI",
    "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
    "category": "research"
+  },
+  {
+   "headline": "AWS updates SageMaker HyperPod with new integration features",
+   "ts": "2026-12-07T21:45:47.439224+00:00",
+   "importance": 7,
+   "decision": 0.79,
+   "support": 0.92,
+   "post": "Amazon Web Services added training job submission, model deployment, and observability features to Amazon SageMaker Studio for SageMaker HyperPod EKS.",
+   "source": "AWS AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 2
+  "count": 3
  },
  "pages": {
   "https://x.ai/news/grok-4-6-github-copilot": {
@@ -5332,40 +5346,7 @@
    "published": "2026-08-19T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "d081aecc0d0f2cbd",
-   "item": {
-    "id": "d081aecc0d0f2cbd",
-    "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
-    "source": "AWS AI",
-    "image": "",
-    "snippet": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
-    "published": "2026-12-07T21:20:42+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 2
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "AWS updates SageMaker HyperPod with new integration features",
-   "post": "Amazon Web Services added training job submission, model deployment, and observability features to Amazon SageMaker Studio for SageMaker HyperPod EKS.",
-   "editor_note": "Confirm the availability of SageMaker HyperPod EKS features across AWS regions.",
-   "tag": [
-    "Amazon Web Services"
-   ],
-   "region": "global",
-   "support": 0.92,
-   "published_at": "2026-12-07T21:20:42+00:00",
-   "first_seen_at": "2026-12-07T21:31:02.399939+00:00",
-   "expires_at": "2026-12-09T21:20:42+00:00",
-   "decision": 0.79,
-   "priority": 6.759743,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.sarvam.ai/blogs/sarvam-dictate": "2026-11-24T01:08:09.201213+00:00",
@@ -5720,12 +5701,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful": "2026-12-07T17:16:49.548077+00:00",
   "https://huggingface.co/CohereLabs/cohere-transcribe-2.0": "2026-12-07T17:46:16.818920+00:00",
   "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks": "2026-12-07T19:01:12.572823+00:00",
-  "https://epoch.ai/data-insights/ebr-bench-learning-from-practice": "2026-12-07T21:31:02.399939+00:00"
+  "https://epoch.ai/data-insights/ebr-bench-learning-from-practice": "2026-12-07T21:31:02.399939+00:00",
+  "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": "2026-12-07T21:45:47.439224+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 2
+  "takes": 3
  },
  "triage": {
   "eb7cc825ef0766f7": {
@@ -26657,6 +26639,26 @@
    "imp": 0.06,
    "ai": 0.02,
    "ts": "2026-12-07T21:31:02.399939+00:00"
+  },
+  "eca6e43868df49bc": {
+   "imp": 0.56,
+   "ai": 0.77,
+   "ts": "2026-12-07T21:45:47.439224+00:00"
+  },
+  "36f181b10f355316": {
+   "imp": 0.76,
+   "ai": 0.82,
+   "ts": "2026-12-07T21:45:47.439224+00:00"
+  },
+  "59297168ed6ce7aa": {
+   "imp": 0.59,
+   "ai": 0.34,
+   "ts": "2026-12-07T21:45:47.439224+00:00"
+  },
+  "2f93473209f51f9b": {
+   "imp": 0.2,
+   "ai": 0.07,
+   "ts": "2026-12-07T21:45:47.439224+00:00"
   }
  }
 }
