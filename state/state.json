@@ -1840,7 +1840,10 @@
   "0dd9242442a0ffe5": "2026-12-07T18:01:11.618902+00:00",
   "2e23d440f5ea182d": "2026-12-07T18:01:11.618902+00:00",
   "1a185777888c2b3a": "2026-12-07T18:01:11.618902+00:00",
-  "4b36e7cb761986e7": "2026-12-07T18:01:11.618902+00:00"
+  "4b36e7cb761986e7": "2026-12-07T18:01:11.618902+00:00",
+  "c98b6d0aad62a24b": "2026-12-07T18:15:45.941750+00:00",
+  "96d9bee915f14916": "2026-12-07T18:15:45.941750+00:00",
+  "27161809fe456d22": "2026-12-07T18:15:45.941750+00:00"
  },
  "covered": [
   {
@@ -2300,12 +2303,6 @@
   "count": 31
  },
  "pages": {
-  "https://x.ai/news/grok-4-6-microsoft-foundry": {
-   "title": "Grok 4.6 on Microsoft Foundry",
-   "desc": "Grok 4.6 is now available via Microsoft Foundry.",
-   "image": "https://x.ai/images/news/og-4-6-on-foundry.webp",
-   "published": "2026-08-26T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-bot-more-plans": {
    "title": "Grok Bot is now included with more plans",
    "desc": "Grok Bot is now available for SuperGrok, Cursor Pro, and all Cursor Teams plans.",
@@ -5284,6 +5281,9 @@
    "desc": "LatchBio evaluated Grok's performance on biosecurity monitoring and adversarial biological tasks. They found that Grok 4.6 detects and refuses dangerous queries more reliably than any other frontier system.",
    "image": "https://spacexsi.com/images/news-covers/og/biosafety-at-the-frontier.png",
    "published": "2026-09-01T00:00:00+00:00"
+  },
+  "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano": {
+   "card": "Cohere Transcribe 2 Nano Cohere Transcribe 2 Nano is an open-weight 450M-parameter speech recognition (ASR) model for 14 languages. It adds word-level timestamps, detects the spoken language, and can produce either verbatim (as spoken) or clean transcripts. It is also a forced aligner. It is the smaller sibling of Cohere Transcribe 2, with the same features, and it outperforms the previous release, cohere-transcribe-03-2026 , on average across all 14 languages with a quarter of its parameters. Developed by: Cohere and Cohere Labs. @scope { th, td { text-align: left; padding: 0.375rem 0.625rem; letter-spacing: 0; vertical-align: top; line-height: 133.3333%; border: 1px solid e0e0e0; } ul { list-style-type: disc; margin: 0; padding-left: 1em; li { margin: 0.25rem 0 0; line-height: 133.3333%; } } } Name cohere-transcribe-2.0-nano Architecture Conformer-based encoder-decoder Input audio waveform → log-Mel spectrogram. Files and URLs are resampled to 16 kHz when loaded, and multi-channel audio is averaged to mono. Output transcribed text, with optional word-level timestamps Model size 450M Model a FastConformer encoder (with rotary position embeddings, QK normalization, SwiGLU and RMSNo…"
   }
  },
  "pending": [],
@@ -26396,6 +26396,16 @@
    "imp": 0.09,
    "ai": 0.03,
    "ts": "2026-12-07T18:01:11.618902+00:00"
+  },
+  "27161809fe456d22": {
+   "imp": 1.18,
+   "ai": null,
+   "ts": "2026-12-07T18:15:45.941750+00:00"
+  },
+  "742036a70a21bc40": {
+   "imp": 1.05,
+   "ai": 0.55,
+   "ts": "2026-12-07T18:15:45.941750+00:00"
   }
  }
 }
