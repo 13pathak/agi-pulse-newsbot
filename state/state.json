@@ -1,14 +1,5 @@
 {
  "seen": {
-  "edc6d3799d6043c0": "2026-11-30T15:07:33.769866+00:00",
-  "67f92cf63d2479d3": "2026-11-30T15:07:33.769866+00:00",
-  "220a84b332651504": "2026-11-30T15:07:33.769866+00:00",
-  "58c3eaa7e74f68a1": "2026-11-30T15:07:33.769866+00:00",
-  "272293a0d751cca7": "2026-11-30T15:07:33.769866+00:00",
-  "b576d60ae48d5e26": "2026-11-30T15:07:33.769866+00:00",
-  "dda3f5e94f62e3c1": "2026-11-30T15:07:33.769866+00:00",
-  "92c33e8d36d3f811": "2026-11-30T15:07:33.769866+00:00",
-  "5061806588bf27c0": "2026-11-30T15:07:33.769866+00:00",
   "4c3d2e765fd8af7b": "2026-11-30T16:07:23.673081+00:00",
   "693f77e5358923a8": "2026-11-30T16:07:23.673081+00:00",
   "e8e8e75816ef408c": "2026-11-30T16:07:23.673081+00:00",
@@ -1834,20 +1825,11 @@
   "d78c8723b8644b86": "2026-12-07T14:45:48.750808+00:00",
   "89b592d2572d180b": "2026-12-07T14:45:48.750808+00:00",
   "a7fa05d711e445b2": "2026-12-07T15:01:14.764055+00:00",
-  "0ea8f623b9d82e4b": "2026-12-07T15:01:14.764055+00:00"
+  "0ea8f623b9d82e4b": "2026-12-07T15:01:14.764055+00:00",
+  "4e6fbefe7311081c": "2026-12-07T15:15:46.444455+00:00",
+  "f0bff55b3361b4b4": "2026-12-07T15:15:46.444455+00:00"
  },
  "covered": [
-  {
-   "headline": "Apple researchers introduce CoRe model for multimodal generation and understanding",
-   "ts": "2026-12-05T15:07:22.242874+00:00",
-   "importance": 7,
-   "decision": 1.56,
-   "support": 0.92,
-   "post": "Researchers at Apple introduced CoRe, a 383M-parameter model that jointly learns representations for image and text understanding and generation from scratch, eliminating the need for pretrained language models or VAEs at inference.",
-   "source": "Apple ML Research",
-   "url": "https://machinelearning.apple.com/research/core-contextual-representations",
-   "category": "research"
-  },
   {
    "headline": "Chinese AI developers target Google Gemini 4 for distillation",
    "ts": "2026-12-05T16:15:46.138885+00:00",
@@ -2276,11 +2258,22 @@
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
    "category": "news"
+  },
+  {
+   "headline": "Crypto exchanges accelerate post-quantum cryptography transition",
+   "ts": "2026-12-07T15:15:46.444455+00:00",
+   "importance": 7,
+   "decision": 1.17,
+   "support": 0.8,
+   "post": "Coinbase, Binance, and OKX are accelerating transitions to post-quantum encryption following NSA warnings about AI security threats.",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-07",
-  "count": 25
+  "count": 26
  },
  "pages": {
   "https://x.ai/news/designing-grok-bot": {
@@ -5271,42 +5264,7 @@
    "published": "2026-02-13T12:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "f0bff55b3361b4b4",
-   "item": {
-    "id": "f0bff55b3361b4b4",
-    "title": "Crypto companies accelerate plans to tackle AI security threat",
-    "url": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "image": "",
-    "snippet": "Coinbase, Binance and OKX step up move to post-quantum cryptography after NSA warning",
-    "published": "2026-12-07T13:21:48+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Crypto exchanges accelerate post-quantum cryptography transition",
-   "post": "Coinbase, Binance, and OKX are accelerating transitions to post-quantum encryption following NSA warnings about AI security threats.",
-   "editor_note": "Verify specific timelines or technical standards adopted by Coinbase, Binance, and OKX.",
-   "tag": [
-    "Coinbase",
-    "Binance",
-    "OKX"
-   ],
-   "region": "global",
-   "support": 0.8,
-   "published_at": "2026-12-07T13:21:48+00:00",
-   "first_seen_at": "2026-12-07T13:45:46.583472+00:00",
-   "expires_at": "2026-12-09T01:21:48+00:00",
-   "decision": 1.17,
-   "priority": 7.422574,
-   "selection_reason": "Time-sensitive story; waiting 1.3h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair": "2026-11-23T15:08:42.966977+00:00",
@@ -5654,49 +5612,15 @@
   "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head": "2026-12-07T14:01:17.641180+00:00",
   "https://36kr.com/newsflashes/4102084874618373?f=rss": "2026-12-07T14:15:45.607269+00:00",
   "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html": "2026-12-07T14:46:49.394166+00:00",
-  "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits": "2026-12-07T15:02:11.193514+00:00"
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits": "2026-12-07T15:02:11.193514+00:00",
+  "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1": "2026-12-07T15:15:46.444455+00:00"
  },
  "details_daily": {
   "date": "2026-12-07",
   "count": 0,
-  "takes": 25
+  "takes": 26
  },
  "triage": {
-  "c5cb967b5923c248": {
-   "imp": 0.41,
-   "ai": null,
-   "ts": "2026-11-29T15:07:27.961938+00:00"
-  },
-  "b533416a01051d6a": {
-   "imp": 0.93,
-   "ai": 0.93,
-   "ts": "2026-11-29T15:07:27.961938+00:00"
-  },
-  "250b87931dc5c392": {
-   "imp": 1.56,
-   "ai": 0.97,
-   "ts": "2026-11-29T15:07:27.961938+00:00"
-  },
-  "b21637d0620b788a": {
-   "imp": 0.02,
-   "ai": 0.02,
-   "ts": "2026-11-29T15:07:27.961938+00:00"
-  },
-  "a8c077f0a77398cb": {
-   "imp": 0.03,
-   "ai": 0.02,
-   "ts": "2026-11-29T15:07:27.961938+00:00"
-  },
-  "13e81fcbbc562933": {
-   "imp": 0.16,
-   "ai": 0.05,
-   "ts": "2026-11-29T15:07:27.961938+00:00"
-  },
-  "60321a3c6550f557": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-11-29T15:07:27.961938+00:00"
-  },
   "bd47087ce50da699": {
    "imp": 2.43,
    "ai": null,
@@ -26126,6 +26050,26 @@
    "imp": 1.77,
    "ai": 0.95,
    "ts": "2026-12-07T15:01:14.764055+00:00"
+  },
+  "4e6fbefe7311081c": {
+   "imp": 2.08,
+   "ai": 0.94,
+   "ts": "2026-12-07T15:15:46.444455+00:00"
+  },
+  "b84244c9c3d0247f": {
+   "imp": 0.15,
+   "ai": 0.04,
+   "ts": "2026-12-07T15:15:46.444455+00:00"
+  },
+  "99a28e8faabc511c": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-07T15:15:46.444455+00:00"
+  },
+  "083cc162c716de80": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-07T15:15:46.444455+00:00"
   }
  }
 }
