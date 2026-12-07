@@ -1825,20 +1825,14 @@
   "a7de7ea9a028cb87": "2026-12-07T17:15:54.204461+00:00",
   "7e7c43fd560a8721": "2026-12-07T17:15:54.204461+00:00",
   "c8bdbc12928beb0c": "2026-12-07T17:15:54.204461+00:00",
-  "81ebd6d6bb04a6c3": "2026-12-07T17:15:54.204461+00:00"
+  "81ebd6d6bb04a6c3": "2026-12-07T17:15:54.204461+00:00",
+  "871e7b1ed8e64258": "2026-12-07T17:31:02.247177+00:00",
+  "0fc19f959561cd4a": "2026-12-07T17:31:02.247177+00:00",
+  "44630347482ecfa6": "2026-12-07T17:31:02.247177+00:00",
+  "4d9f4febe2f96e80": "2026-12-07T17:31:02.247177+00:00",
+  "efa3ee19f2b544e1": "2026-12-07T17:31:02.247177+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic and OpenAI issue joint statement on cryptography advances",
-   "ts": "2026-12-05T17:31:00.225861+00:00",
-   "importance": 7,
-   "decision": 1.31,
-   "support": 0.95,
-   "post": "Anthropic and OpenAI have published a joint statement regarding recent advances in cryptography.",
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "category": "primary"
-  },
   {
    "headline": "FBI warns of AI-automated cyberattacks on US targets",
    "ts": "2026-12-05T17:45:44.985225+00:00",
@@ -2289,11 +2283,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
    "category": "news"
+  },
+  {
+   "headline": "CohereLabs releases open-weight 2B speech recognition model",
+   "ts": "2026-12-07T17:31:02.247177+00:00",
+   "importance": 8,
+   "decision": 1.38,
+   "support": 0.97,
+   "post": "CohereLabs released cohere-transcribe-2.0, an open-weight 2 billion parameter speech recognition model supporting 14 languages with word-level timestamps and verbatim or clean transcripts. A smaller 450 million parameter variant, Cohere Transcribe 2 Nano, is also available.",
+   "source": "Hugging Face Models",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "category": "model"
   }
  ],
  "daily": {
   "date": "2026-12-07",
-  "count": 30
+  "count": 31
  },
  "pages": {
   "https://x.ai/news/grok-4-6-microsoft-foundry": {
@@ -5282,44 +5287,19 @@
    "published": "2026-09-01T00:00:00+00:00"
   }
  },
- "pending": [
+ "pending": [],
+ "details_queue": [
   {
-   "id": "efa3ee19f2b544e1",
-   "item": {
-    "id": "efa3ee19f2b544e1",
-    "title": "CohereLabs releases cohere-transcribe-2.0 on Hugging Face",
-    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-    "source": "Hugging Face Models",
-    "kind": "model",
-    "snippet": "Open model CohereLabs/cohere-transcribe-2.0 by CohereLabs. Task: automatic-speech-recognition. Likes: 46. Model card: Cohere Transcribe 2 Cohere Transcribe 2 is an open-weight 2B-parameter speech recognition (ASR) model for 14 languages, and the successor to cohere-transcribe-03-2026 . It adds word-level timestamps, detects the spoken language, and can produce either verbatim (as spoken) or clean transcripts. It is also a forced aligner. Its smaller sibling, Cohere Transcribe 2 Nano, has 450M parameters and the same features. Developed by: Cohere and Cohere Labs. @scope { th, td { text-align: left; padding: 0.375rem 0.625rem; letter-spacing: 0; vertical-align: top; line-height: 133.3333%; border: 1px solid e0e0e0; } ul { list-style-type: disc; margin: 0; padding-left: 1em; li { margin: 0.25rem 0 0; line-height: 133.3333%; } } } Name cohere-transcribe-2.0 Architecture Conformer-based encoder-decoder Input audio waveform → log-Mel spectrogram. Files and URLs are resampled to 16 kHz when loaded, and multi-channel audio is averaged to mono. Output transcribed text, with optional word-level timestamps Model size 2B Model a FastConformer encoder (with rotary position embeddings, QK normalization, SwiGLU and RMSNorm) extracts acoustic representations, and a lightweight Transformer decoder with grouped-qu…",
-    "published": "2026-12-04T16:26:20+00:00",
-    "trend": 43,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/CohereLabs/cohere-transcribe-2.0.png",
-    "images": true,
-    "category": "model",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "CohereLabs releases open-weight 2B speech recognition model",
-   "post": "CohereLabs released cohere-transcribe-2.0, an open-weight 2 billion parameter speech recognition model supporting 14 languages with word-level timestamps and verbatim or clean transcripts. A smaller 450 million parameter variant, Cohere Transcribe 2 Nano, is also available.",
-   "editor_note": "Verify the Apache or custom open-weight license terms on Hugging Face before deployment.",
-   "tag": [
-    "CohereLabs",
-    "Cohere"
-   ],
-   "region": "global",
-   "support": 0.97,
-   "published_at": "2026-12-04T16:26:20+00:00",
-   "first_seen_at": "2026-12-07T16:15:44.835490+00:00",
-   "expires_at": "2026-12-11T16:26:20+00:00",
-   "decision": 1.38,
-   "priority": 7.589174,
-   "selection_reason": "Editorial importance; waiting 1.0h"
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "source": "Hugging Face Models",
+   "kind": "takes",
+   "title": "CohereLabs releases cohere-transcribe-2.0 on Hugging Face",
+   "summary": "Open model CohereLabs/cohere-transcribe-2.0 by CohereLabs. Task: automatic-speech-recognition. Likes: 46. Model card: Cohere Transcribe 2 Cohere Transcribe 2 is an open-weight 2B-parameter speech recognition (ASR) model for 14 languages, and the successor to cohere-transcribe-03-2026 . It adds word-level timestamps, detects the spoken language, and can produce either verbatim (as spoken) or clean transcripts. It is also a forced aligner. Its smaller sibling, Cohere Transcribe 2 Nano, has 450M parameters and the same features. Developed by: Cohere and Cohere Labs. @scope { th, td { text-align: left; padding: 0.375rem 0.625rem; letter-spacing: 0; vertical-align: top; line-height: 133.3333%; border: 1px solid e0e0e0; } ul { list-style-type: disc; margin: 0; padding-left: 1em; li { margin: 0.25rem 0 0; line-height: 133.3333%; } } } Name cohere-transcribe-2.0 Architecture Conformer-based encoder-decoder Input audio waveform → log-Mel spectrogram. Files and URLs are resampled to 16 kHz when loaded, and multi-channel audio is averaged to mono. Output transcribed text, with optional word-level timestamps Model size 2B Model a FastConformer encoder (with rotary position embeddings, QK normalization, SwiGLU and RMSNorm) extracts acoustic representations, and a lightweight Transformer decoder with grouped-qu…",
+   "queued_at": "2026-12-07T17:31:02.247177+00:00",
+   "long": true,
+   "attempts": 1
   }
  ],
- "details_queue": [],
  "details_done": {
   "https://www.sarvam.ai/blogs/sarvam-dictate": "2026-11-24T01:08:09.201213+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday": "2026-11-24T01:08:09.201213+00:00",
@@ -26357,6 +26337,16 @@
    "imp": 0.48,
    "ai": null,
    "ts": "2026-12-07T17:15:54.204461+00:00"
+  },
+  "4d9f4febe2f96e80": {
+   "imp": 0.02,
+   "ai": null,
+   "ts": "2026-12-07T17:31:02.247177+00:00"
+  },
+  "59ab3e514acbce16": {
+   "imp": 0.01,
+   "ai": 0.03,
+   "ts": "2026-12-07T17:31:02.247177+00:00"
   }
  }
 }
