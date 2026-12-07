@@ -1827,7 +1827,12 @@
   "a7fa05d711e445b2": "2026-12-07T15:01:14.764055+00:00",
   "0ea8f623b9d82e4b": "2026-12-07T15:01:14.764055+00:00",
   "4e6fbefe7311081c": "2026-12-07T15:15:46.444455+00:00",
-  "f0bff55b3361b4b4": "2026-12-07T15:15:46.444455+00:00"
+  "f0bff55b3361b4b4": "2026-12-07T15:15:46.444455+00:00",
+  "411c5993032371a8": "2026-12-07T15:45:55.246655+00:00",
+  "40bcf391c440e771": "2026-12-07T15:45:55.246655+00:00",
+  "2d20729840891fb5": "2026-12-07T15:45:55.246655+00:00",
+  "96bf7f60b7ae4393": "2026-12-07T15:45:55.246655+00:00",
+  "ace235f7c03f888c": "2026-12-07T15:45:55.246655+00:00"
  },
  "covered": [
   {
@@ -2269,19 +2274,24 @@
    "source": "Financial Times",
    "url": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
    "category": "news"
+  },
+  {
+   "headline": "India AI compute voucher model sees limited success",
+   "ts": "2026-12-07T15:45:55.246655+00:00",
+   "importance": 8,
+   "decision": 2.11,
+   "support": 0.88,
+   "post": "Ministry of Electronics and Information Technology Secretary S. Krishnan stated that the AI compute voucher model has experienced limited success, citing data confidentiality and cybersecurity concerns as barriers to enterprise adoption.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-07",
-  "count": 26
+  "count": 27
  },
  "pages": {
-  "https://x.ai/news/grok-bot-for-enterprise": {
-   "title": "Grok Bot for Enterprise",
-   "desc": "Grok Bot is now available for enterprises. Grok and Cursor Enterprise customers have free usage for the next two weeks, and can invite their whole organization, including people without an existing seat.",
-   "image": "https://x.ai/images/news/grok-bot-for-enterprise-og-split.webp",
-   "published": "2026-09-03T00:00:00+00:00"
-  },
   "https://x.ai/news/biosafety-at-the-frontier": {
    "title": "Biosecurity at the frontier",
    "desc": "LatchBio evaluated Grok's performance on biosecurity monitoring and adversarial biological tasks. They found that Grok 4.6 detects and refuses dangerous queries more reliably than any other frontier system.",
@@ -5262,6 +5272,13 @@
    "desc": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
    "image": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/opengraph-image/og",
    "published": "2026-12-07T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/harness-adapters-for-all": {
+   "title": "Harness Adapters for All, Now!",
+   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+   "published": "2026-12-07T00:00:00.783000+00:00",
+   "excerpt": "The community is training harness adapters to make open-weight models work better in the tools people already use. We’ll show what we learned from training Inkling 2 Mini adapters for six harnesses, how we chose tasks and evaluated the results, and how to use the same recipe to train an adapter for your own model and harness. Harness adapters are small sets of weights that you add to a language model to help it use a particular harness. They can improve performance in specific domains and help the model use the harness’s tools more efficiently. When an open-weight model has had little practice with your harness, it can spend more time figuring out how to use its tools by trial and error. For example, on Terminal-Bench 2.1, the Inkling 2 Mini Pi adapter solved 70.8% of the 89 tasks in at le…"
   }
  },
  "pending": [],
@@ -5613,29 +5630,15 @@
   "https://36kr.com/newsflashes/4102084874618373?f=rss": "2026-12-07T14:15:45.607269+00:00",
   "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html": "2026-12-07T14:46:49.394166+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits": "2026-12-07T15:02:11.193514+00:00",
-  "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1": "2026-12-07T15:15:46.444455+00:00"
+  "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1": "2026-12-07T15:15:46.444455+00:00",
+  "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece": "2026-12-07T15:45:55.246655+00:00"
  },
  "details_daily": {
   "date": "2026-12-07",
   "count": 0,
-  "takes": 26
+  "takes": 27
  },
  "triage": {
-  "bd47087ce50da699": {
-   "imp": 2.43,
-   "ai": null,
-   "ts": "2026-11-29T15:37:20.726429+00:00"
-  },
-  "1fd642c933d28fc3": {
-   "imp": 1.53,
-   "ai": 0.95,
-   "ts": "2026-11-29T15:37:20.726429+00:00"
-  },
-  "e305055557ef9b0d": {
-   "imp": 0.03,
-   "ai": 0.03,
-   "ts": "2026-11-29T15:37:20.726429+00:00"
-  },
   "a852a8e7390b0ef8": {
    "imp": 1.82,
    "ai": null,
@@ -26090,6 +26093,31 @@
    "imp": 0.05,
    "ai": 0.03,
    "ts": "2026-12-07T15:31:00.034987+00:00"
+  },
+  "2d20729840891fb5": {
+   "imp": 1.04,
+   "ai": null,
+   "ts": "2026-12-07T15:45:55.246655+00:00"
+  },
+  "6e7b7e38455d569f": {
+   "imp": 0.45,
+   "ai": 0.09,
+   "ts": "2026-12-07T15:45:55.246655+00:00"
+  },
+  "ace235f7c03f888c": {
+   "imp": 2.11,
+   "ai": 0.98,
+   "ts": "2026-12-07T15:45:55.246655+00:00"
+  },
+  "40bcf391c440e771": {
+   "imp": 0.69,
+   "ai": null,
+   "ts": "2026-12-07T15:45:55.246655+00:00"
+  },
+  "2bad7380fd2f124d": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-07T15:45:55.246655+00:00"
   }
  }
 }
