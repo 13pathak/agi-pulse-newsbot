@@ -1828,20 +1828,16 @@
   "0716557ec858c623": "2026-12-07T16:15:44.835490+00:00",
   "dde32f4c696f7d72": "2026-12-07T16:15:44.835490+00:00",
   "608487160f31d4f5": "2026-12-07T16:15:44.835490+00:00",
-  "8634a0c22f97d2ca": "2026-12-07T16:15:44.835490+00:00"
+  "8634a0c22f97d2ca": "2026-12-07T16:15:44.835490+00:00",
+  "2b3ff94d57d2d714": "2026-12-07T16:31:00.874508+00:00",
+  "5d94d1309a87ee52": "2026-12-07T16:31:00.874508+00:00",
+  "edd33ae5f1c4203b": "2026-12-07T16:31:00.874508+00:00",
+  "9670c5327bcff901": "2026-12-07T16:31:00.874508+00:00",
+  "51aa43d555025525": "2026-12-07T16:31:00.874508+00:00",
+  "d61a1e50e1b7ee66": "2026-12-07T16:31:00.874508+00:00",
+  "9492e2eb14fd6645": "2026-12-07T16:31:00.874508+00:00"
  },
  "covered": [
-  {
-   "headline": "Google buys Spirit Airlines internal data to train AI",
-   "ts": "2026-12-05T16:31:00.487175+00:00",
-   "importance": 7,
-   "decision": 1.23,
-   "support": 0.92,
-   "post": "Google won court approval to pay $10 million for internal Spirit Airlines data—including employee emails, Microsoft Teams chats, and calendars—to train AI models, according to Bloomberg.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
-   "category": "news"
-  },
   {
    "headline": "Anthropic and OpenAI issue joint statement on cryptography advances",
    "ts": "2026-12-05T17:31:00.225861+00:00",
@@ -2281,19 +2277,24 @@
    "source": "Financial Times",
    "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
    "category": "news"
+  },
+  {
+   "headline": "Unbound closes Fund III at 200 million dollars",
+   "ts": "2026-12-07T16:31:00.874508+00:00",
+   "importance": 8,
+   "decision": 1.13,
+   "support": 0.95,
+   "post": "Growth equity firm Unbound closed its Fund III at $200 million, with a large share dedicated to backing AI, enterprise software, and B2B fintech companies primarily across India and the United States.",
+   "source": "YourStory",
+   "url": "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-07",
-  "count": 28
+  "count": 29
  },
  "pages": {
-  "https://x.ai/news/grok-bot-and-x": {
-   "title": "Grok Bot now works with X",
-   "desc": "Grok Bot now has a tighter integration with X.",
-   "image": "https://x.ai/images/news/grok-bot-and-x-og.webp",
-   "published": "2026-08-29T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-4-6-microsoft-foundry": {
    "title": "Grok 4.6 on Microsoft Foundry",
    "desc": "Grok 4.6 is now available via Microsoft Foundry.",
@@ -5272,42 +5273,15 @@
   },
   "https://huggingface.co/CohereLabs/cohere-transcribe-2.0": {
    "card": "Cohere Transcribe 2 Cohere Transcribe 2 is an open-weight 2B-parameter speech recognition (ASR) model for 14 languages, and the successor to cohere-transcribe-03-2026 . It adds word-level timestamps, detects the spoken language, and can produce either verbatim (as spoken) or clean transcripts. It is also a forced aligner. Its smaller sibling, Cohere Transcribe 2 Nano, has 450M parameters and the same features. Developed by: Cohere and Cohere Labs. @scope { th, td { text-align: left; padding: 0.375rem 0.625rem; letter-spacing: 0; vertical-align: top; line-height: 133.3333%; border: 1px solid e0e0e0; } ul { list-style-type: disc; margin: 0; padding-left: 1em; li { margin: 0.25rem 0 0; line-height: 133.3333%; } } } Name cohere-transcribe-2.0 Architecture Conformer-based encoder-decoder Input audio waveform → log-Mel spectrogram. Files and URLs are resampled to 16 kHz when loaded, and multi-channel audio is averaged to mono. Output transcribed text, with optional word-level timestamps Model size 2B Model a FastConformer encoder (with rotary position embeddings, QK normalization, SwiGLU and RMSNorm) extracts acoustic representations, and a lightweight Transformer decoder with grouped-qu…"
+  },
+  "https://x.ai/news/biosafety-at-the-frontier": {
+   "title": "Biosecurity at the frontier",
+   "desc": "LatchBio evaluated Grok's performance on biosecurity monitoring and adversarial biological tasks. They found that Grok 4.6 detects and refuses dangerous queries more reliably than any other frontier system.",
+   "image": "https://spacexsi.com/images/news-covers/og/biosafety-at-the-frontier.png",
+   "published": "2026-09-01T00:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "9492e2eb14fd6645",
-   "item": {
-    "id": "9492e2eb14fd6645",
-    "title": "Shravin Bharti Mittal-founded Unbound raises $200M in Fund III",
-    "url": "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii",
-    "source": "YourStory",
-    "image": "",
-    "snippet": "Unbound, the growth equity firm founded by Shravin Bharti Mittal, son of Bharti Enterprises founder Sunil Bharti Mittal, has announced the closing of Fund III at $200 million. Founded in 2017 backing B2B fintech, enterprise software and AI companies primarily across the US and India, it participates in Series B and C stages of funding. A large share of this fund will be dedicated to India. Domicil…",
-    "published": "2026-12-07T15:52:19+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "routine",
-   "headline": "Unbound closes Fund III at 200 million dollars",
-   "post": "Growth equity firm Unbound closed its Fund III at $200 million, with a large share dedicated to backing AI, enterprise software, and B2B fintech companies primarily across India and the United States.",
-   "editor_note": "Confirm the exact allocation percentage dedicated to Indian startups versus US firms.",
-   "tag": [
-    "Unbound",
-    "Shravin Bharti Mittal"
-   ],
-   "region": "india",
-   "support": 0.95,
-   "published_at": "2026-12-07T15:52:19+00:00",
-   "first_seen_at": "2026-12-07T16:15:44.835490+00:00",
-   "expires_at": "2026-12-09T03:52:19+00:00",
-   "decision": 1.13,
-   "priority": 8.365819,
-   "selection_reason": "Editorial importance; India story, few accounts cover it"
-  },
   {
    "id": "efa3ee19f2b544e1",
    "item": {
@@ -5340,7 +5314,7 @@
    "first_seen_at": "2026-12-07T16:15:44.835490+00:00",
    "expires_at": "2026-12-11T16:26:20+00:00",
    "decision": 1.38,
-   "priority": 7.532479,
+   "priority": 7.546868,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -5693,12 +5667,13 @@
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits": "2026-12-07T15:02:11.193514+00:00",
   "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1": "2026-12-07T15:15:46.444455+00:00",
   "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece": "2026-12-07T15:45:55.246655+00:00",
-  "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1": "2026-12-07T16:17:13.294128+00:00"
+  "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1": "2026-12-07T16:17:13.294128+00:00",
+  "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii": "2026-12-07T16:31:00.874508+00:00"
  },
  "details_daily": {
   "date": "2026-12-07",
   "count": 0,
-  "takes": 28
+  "takes": 29
  },
  "triage": {
   "c4c76b70333479cd": {
@@ -26285,6 +26260,66 @@
    "imp": 0.18,
    "ai": 0.03,
    "ts": "2026-12-07T16:15:44.835490+00:00"
+  },
+  "d61a1e50e1b7ee66": {
+   "imp": 1.73,
+   "ai": 0.95,
+   "ts": "2026-12-07T16:31:00.874508+00:00"
+  },
+  "51aa43d555025525": {
+   "imp": 1.11,
+   "ai": null,
+   "ts": "2026-12-07T16:31:00.874508+00:00"
+  },
+  "007e03f65aa51228": {
+   "imp": 0.15,
+   "ai": null,
+   "ts": "2026-12-07T16:31:00.874508+00:00"
+  },
+  "3512e873a6fb1ed4": {
+   "imp": 0.29,
+   "ai": null,
+   "ts": "2026-12-07T16:31:00.874508+00:00"
+  },
+  "44da750797d36d67": {
+   "imp": 0.27,
+   "ai": null,
+   "ts": "2026-12-07T16:31:00.874508+00:00"
+  },
+  "edd33ae5f1c4203b": {
+   "imp": 0.56,
+   "ai": null,
+   "ts": "2026-12-07T16:31:00.874508+00:00"
+  },
+  "9670c5327bcff901": {
+   "imp": 0.59,
+   "ai": null,
+   "ts": "2026-12-07T16:31:00.874508+00:00"
+  },
+  "4945a78c422effa8": {
+   "imp": 0.58,
+   "ai": null,
+   "ts": "2026-12-07T16:31:00.874508+00:00"
+  },
+  "5d94d1309a87ee52": {
+   "imp": 0.76,
+   "ai": null,
+   "ts": "2026-12-07T16:31:00.874508+00:00"
+  },
+  "871e7b1ed8e64258": {
+   "imp": 0.76,
+   "ai": null,
+   "ts": "2026-12-07T16:31:00.874508+00:00"
+  },
+  "2b3ff94d57d2d714": {
+   "imp": 0.9,
+   "ai": null,
+   "ts": "2026-12-07T16:31:00.874508+00:00"
+  },
+  "298fa499bc04a4d7": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-07T16:31:00.874508+00:00"
   }
  }
 }
