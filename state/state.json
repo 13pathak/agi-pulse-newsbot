@@ -1,11 +1,5 @@
 {
  "seen": {
-  "5530869e6e397259": "2026-11-30T05:07:25.045527+00:00",
-  "3fb0a95b7c9b16cf": "2026-11-30T05:07:25.045527+00:00",
-  "c3dd2d86a646081c": "2026-11-30T05:07:25.045527+00:00",
-  "8f0563b4c87137c2": "2026-11-30T05:07:25.045527+00:00",
-  "13c8d1c6410329fd": "2026-11-30T05:07:25.045527+00:00",
-  "2bacb6baa75d27b7": "2026-11-30T05:07:25.045527+00:00",
   "f5651616f43279a1": "2026-11-30T05:37:23.277857+00:00",
   "d087751d8fa83c6c": "2026-11-30T05:37:23.277857+00:00",
   "5a94706e695d8767": "2026-11-30T05:37:23.277857+00:00",
@@ -1837,20 +1831,11 @@
   "fa5dbc7c60db8b31": "2026-12-07T04:31:05.055567+00:00",
   "73234af34e5e7779": "2026-12-07T04:45:57.203508+00:00",
   "41d356aa3a7bfc18": "2026-12-07T05:01:23.673153+00:00",
-  "c3d9f31d40b9699b": "2026-12-07T05:01:23.673153+00:00"
+  "c3d9f31d40b9699b": "2026-12-07T05:01:23.673153+00:00",
+  "60a800c5f298ea57": "2026-12-07T05:15:46.007536+00:00",
+  "f3e30d8cdb28d16f": "2026-12-07T05:15:46.007536+00:00"
  },
  "covered": [
-  {
-   "headline": "Black Forest Labs releases FLUNG 8B language flow model",
-   "ts": "2026-12-05T05:07:25.089555+00:00",
-   "importance": 7,
-   "decision": 1.54,
-   "support": 0.97,
-   "post": "Black Forest Labs has released FLUNG 8B, a 7.9-billion parameter open-weight language model using variational flow matching. The model drafts 128 text tokens at once and refines them in parallel, under a non-commercial CC BY-NC 4.0 license.",
-   "source": "Hugging Face Models",
-   "url": "https://huggingface.co/black-forest-labs/flung-8b",
-   "category": "model"
-  },
   {
    "headline": "Tencent releases Apexio-1.0 embodied AI system",
    "ts": "2026-12-05T05:37:31.834909+00:00",
@@ -2297,12 +2282,6 @@
   "count": 8
  },
  "pages": {
-  "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1": {
-   "title": "Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5",
-   "desc": "Google’s Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5, and second only to Claude Opus 5.5 on the Artificial Analysis Coding Agent Index",
-   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/ce3b883faa25c57a8672817086d2da1d248fbbfa-1254x1254.png?w=1200&auto=format",
-   "published": "2026-10-28T00:00:00+00:00"
-  },
   "https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost": {
    "title": "GitHub Copilot Fusion orchestrates Anthropic and OpenAI models to balance performance and cost",
    "desc": "itHub has released Copilot Fusion in GitHub Copilot, which orchestrates between Anthropic and OpenAI models. It scores 2 points below Opus 5.5 in Claude Code at half the Cost per Task in the Coding Agent Index",
@@ -5283,6 +5262,12 @@
    "desc": "Thinking Machines has released Inkling 2 Small, scoring 31 on the Artificial Analysis Intelligence Index - their plan to release its weights would make it the highest-scoring open weights model developed outside China based on current rankings",
    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/2958253cb80c532d774dfbc286ec21794c55525d-1440x1440.png?w=1200&auto=format",
    "published": "2026-11-05T00:00:00+00:00"
+  },
+  "https://www.qbitai.com/2026/12/515669.html": {
+   "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+   "desc": "模型、数据、训练框架都开源了",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -5641,26 +5626,6 @@
   "takes": 8
  },
  "triage": {
-  "57613bedcd284749": {
-   "imp": 1.29,
-   "ai": 0.93,
-   "ts": "2026-11-29T05:07:20.553644+00:00"
-  },
-  "71513c522a1e581f": {
-   "imp": 1.59,
-   "ai": 0.97,
-   "ts": "2026-11-29T05:07:20.553644+00:00"
-  },
-  "464bf8011b77f162": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-11-29T05:07:20.553644+00:00"
-  },
-  "ac155ead3b893d40": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-29T05:07:20.553644+00:00"
-  },
   "807f4a09a9845b22": {
    "imp": 2.16,
    "ai": 0.92,
@@ -24820,6 +24785,51 @@
    "imp": 0.04,
    "ai": 0.03,
    "ts": "2026-12-07T05:01:23.673153+00:00"
+  },
+  "60a800c5f298ea57": {
+   "imp": 1.72,
+   "ai": 0.96,
+   "ts": "2026-12-07T05:15:46.007536+00:00"
+  },
+  "f3e30d8cdb28d16f": {
+   "imp": 1.5,
+   "ai": 0.96,
+   "ts": "2026-12-07T05:15:46.007536+00:00"
+  },
+  "17e46e5408b6deaf": {
+   "imp": 0.39,
+   "ai": 0.1,
+   "ts": "2026-12-07T05:15:46.007536+00:00"
+  },
+  "59dc01852aadfe57": {
+   "imp": 0.19,
+   "ai": 0.12,
+   "ts": "2026-12-07T05:15:46.007536+00:00"
+  },
+  "db491f977708cddc": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-07T05:15:46.007536+00:00"
+  },
+  "e40f83cbf15d6a96": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-07T05:15:46.007536+00:00"
+  },
+  "df12090bb3aacfe9": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-07T05:15:46.007536+00:00"
+  },
+  "36b6fcccf829493c": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-07T05:15:46.007536+00:00"
+  },
+  "a628f74c8b66701e": {
+   "imp": 0.24,
+   "ai": 0.04,
+   "ts": "2026-12-07T05:15:46.007536+00:00"
   }
  }
 }
