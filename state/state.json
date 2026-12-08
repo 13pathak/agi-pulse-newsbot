@@ -1806,7 +1806,10 @@
   "1b56e5ce4b7c3eb3": "2026-12-08T20:15:45.821378+00:00",
   "ca2eae14d62eb631": "2026-12-08T20:15:45.821378+00:00",
   "58019c7e2bace4cc": "2026-12-08T20:15:45.821378+00:00",
-  "e76e2cccc9cdb5cb": "2026-12-08T20:15:45.821378+00:00"
+  "e76e2cccc9cdb5cb": "2026-12-08T20:15:45.821378+00:00",
+  "bf430d9d9955fd88": "2026-12-08T20:31:07.310895+00:00",
+  "c03879ec9b22c25f": "2026-12-08T20:31:07.310895+00:00",
+  "7f54199f24ceec73": "2026-12-08T20:31:07.310895+00:00"
  },
  "covered": [
   {
@@ -2688,11 +2691,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai",
    "category": "news"
+  },
+  {
+   "headline": "Ai2 releases SPECTER3 embedding models for scientific search",
+   "ts": "2026-12-08T20:31:07.310895+00:00",
+   "importance": 7,
+   "decision": 1.28,
+   "support": 0.94,
+   "post": "Ai2 released SPECTER3, a family of open embedding models built for scientific paper and patent search. The release includes SPECTER-Bench for evaluating retrieval tasks.",
+   "source": "Ai2",
+   "url": "https://allenai.org/blog/specter3",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://x.ai/news/grok-4-5-everywhere": {
@@ -5677,54 +5691,25 @@
    "excerpt": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code | 📊 Experimental Results Today, we’re introducing SPECTER3, a family of embedding models for scientific papers and patents, alongside SPECTER-Bench, a collection of datasets and tasks for training and evaluating scientific search and patent retrieval systems. Embedding models turn text into numerical vectors that search systems can compare across a large corpus of papers, patents, and other documents. The systems judge relevance based on proximity between the vectors, so better embeddings lead the systems to return more relevant documents. SPECTER3 adapts modern large language model–based embedders and their training approaches to the kinds of searches scientists – and the AI research agents they use – regularly perform. Before a research agent ca…"
   }
  },
- "pending": [
+ "pending": [],
+ "details_queue": [
   {
-   "id": "c03879ec9b22c25f",
-   "item": {
-    "id": "c03879ec9b22c25f",
-    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "url": "https://allenai.org/blog/specter3",
-    "source": "Ai2",
-    "image": "",
-    "snippet": "SPECTER3 is a family of open embedding models for scientific papers and patents, released alongside SPECTER-Bench for training and evaluating scientific search and patent retrieval systems.",
-    "published": "2026-12-08T08:00:00+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 3
-   },
-   "related": [
+   "url": "https://allenai.org/blog/specter3",
+   "source": "Ai2",
+   "kind": "takes",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "summary": "SPECTER3 is a family of open embedding models for scientific papers and patents, released alongside SPECTER-Bench for training and evaluating scientific search and patent retrieval systems.",
+   "queued_at": "2026-12-08T20:31:07.310895+00:00",
+   "alternates": [
     {
-     "id": "7f54199f24ceec73",
-     "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
      "url": "https://huggingface.co/blog/allenai/specter3",
-     "source": "Hugging Face",
-     "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
-     "snippet": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code | 📊 Experimental Results Today, we’re introducing SPECTER3, a family of embedding models for scientific papers and patents, alongside SPECTER-Bench, a collection of datasets and tasks for training and evaluating scientific search and patent retrieval systems. Embedding models turn text into numerical vectors that search systems can compare across a large corpus of papers, patents, and other documents. The systems judge relevance based on proximity between the vectors, so better embeddings lead the systems to return more relevant documents. SPECTER3 adapts modern large language model–based embedders and their training approaches to the kinds of searches scientists – and the AI research agents they use – regularly perform. Before a research agent ca…",
-     "published": "2026-12-08T20:06:21+00:00",
-     "images": true,
-     "category": "primary",
-     "source_cap": 4
+     "source": "Hugging Face"
     }
    ],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Ai2 releases SPECTER3 embedding models for scientific search",
-   "post": "Ai2 released SPECTER3, a family of open embedding models built for scientific paper and patent search. The release includes SPECTER-Bench for evaluating retrieval tasks.",
-   "editor_note": "Verify open license terms and model availability on Hugging Face.",
-   "tag": [
-    "Ai2"
-   ],
-   "region": "global",
-   "support": 0.94,
-   "published_at": "2026-12-08T08:00:00+00:00",
-   "first_seen_at": "2026-12-08T20:15:45.821378+00:00",
-   "expires_at": "2026-12-10T08:00:00+00:00",
-   "decision": 1.28,
-   "priority": 6.671193,
-   "selection_reason": "Editorial importance"
+   "long": true,
+   "attempts": 1
   }
  ],
- "details_queue": [],
  "details_done": {
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-25T01:08:40.490209+00:00",
   "https://www.leiphone.com/category/industrynews/HXbRi8ascVBkUsJP.html": "2026-11-25T02:08:17.726136+00:00",
@@ -27649,6 +27634,31 @@
    "imp": 0.14,
    "ai": 0.02,
    "ts": "2026-12-08T20:15:45.821378+00:00"
+  },
+  "bf430d9d9955fd88": {
+   "imp": 1.44,
+   "ai": 0.89,
+   "ts": "2026-12-08T20:31:07.310895+00:00"
+  },
+  "2a18cc786f9fa078": {
+   "imp": 0.15,
+   "ai": 0.03,
+   "ts": "2026-12-08T20:31:07.310895+00:00"
+  },
+  "afd43b6c77c900ed": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-08T20:31:07.310895+00:00"
+  },
+  "cdc8cd400da8f375": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-08T20:31:07.310895+00:00"
+  },
+  "7d5ecd0563a9fbf1": {
+   "imp": 0.03,
+   "ai": 0.02,
+   "ts": "2026-12-08T20:31:07.310895+00:00"
   }
  }
 }
