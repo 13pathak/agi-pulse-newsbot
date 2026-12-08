@@ -1,21 +1,5 @@
 {
  "seen": {
-  "63c1a6bc34181006": "2026-12-01T10:37:23.367102+00:00",
-  "d1e5c84e59e957fe": "2026-12-01T10:37:23.367102+00:00",
-  "980f5a5347002d7c": "2026-12-01T10:37:23.367102+00:00",
-  "d96938e434284f61": "2026-12-01T10:37:23.367102+00:00",
-  "eff7b10b0218d79b": "2026-12-01T10:37:23.367102+00:00",
-  "02ee262636faffc4": "2026-12-01T10:37:23.367102+00:00",
-  "57c73dda2d297ba8": "2026-12-01T10:37:23.367102+00:00",
-  "e578fb168dbc6b44": "2026-12-01T10:37:23.367102+00:00",
-  "ab55ebcb78ed0571": "2026-12-01T10:37:23.367102+00:00",
-  "738df6855220cd52": "2026-12-01T10:37:23.367102+00:00",
-  "61b65b779a9d4803": "2026-12-01T10:37:23.367102+00:00",
-  "cacf8c479b2a5f7f": "2026-12-01T10:37:23.367102+00:00",
-  "347eaab9bb1071a4": "2026-12-01T10:37:23.367102+00:00",
-  "b7087aba76804e4b": "2026-12-01T10:37:23.367102+00:00",
-  "4e04eb1845bd483b": "2026-12-01T10:37:23.367102+00:00",
-  "e16f5a575d89517a": "2026-12-01T10:37:23.367102+00:00",
   "29773c990f06204c": "2026-12-01T11:07:25.958796+00:00",
   "8048c6442552f2aa": "2026-12-01T11:07:25.958796+00:00",
   "65db090a116598d2": "2026-12-01T11:07:25.958796+00:00",
@@ -1792,7 +1776,11 @@
   "8310804d165d338b": "2026-12-08T10:31:05.880024+00:00",
   "748f5558635abb4a": "2026-12-08T10:31:05.880024+00:00",
   "a9281414a7b6ddfa": "2026-12-08T10:31:05.880024+00:00",
-  "ca0016297fab8b1c": "2026-12-08T10:31:05.880024+00:00"
+  "ca0016297fab8b1c": "2026-12-08T10:31:05.880024+00:00",
+  "ae858e62ee709dd2": "2026-12-08T10:45:46.098274+00:00",
+  "237a9c775ad47421": "2026-12-08T10:45:46.098274+00:00",
+  "23b8e7101af194e3": "2026-12-08T10:45:46.098274+00:00",
+  "124f4c43fbd4e4bf": "2026-12-08T10:45:46.098274+00:00"
  },
  "covered": [
   {
@@ -2454,19 +2442,24 @@
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
    "category": "news"
+  },
+  {
+   "headline": "Tencent WorkBuddy integrates Apple office suite via MCP",
+   "ts": "2026-12-08T10:45:46.098274+00:00",
+   "importance": 7,
+   "decision": 1.55,
+   "support": 0.93,
+   "post": "Tencent integrated WorkBuddy with Apple Keynote, Pages, and Numbers using Model Context Protocol, enabling users to edit documents directly in dialogue windows.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4103388528346625?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 26
+  "count": 27
  },
  "pages": {
-  "https://artificialanalysis.ai/articles/reflection-beam": {
-   "title": "Reflection has released Beam, their first model launch",
-   "desc": "Reflection’s first model, Beam, scores 30 on the Artificial Analysis Intelligence Index, placing it #2 among US open weights models",
-   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/5e08c92ba5e4ff7032dfea1572ab0277e454fc22-1079x1079.png?w=1200&auto=format",
-   "published": "2026-10-16T00:00:00+00:00"
-  },
   "https://www.sarvam.ai/blogs/partnerships-with-indian-states": {
    "title": "Sovereign AI partnerships with Indian states | Sarvam AI",
    "desc": "Sarvam partners with Odisha and Tamil Nadu on sovereign AI: compute at scale, Indian-language models, and public-service adoption at population scale.",
@@ -5443,42 +5436,12 @@
    "desc": "The highest-scoring agents score 98% on 52 office tasks in Excel, Word, and PowerPoint for the web, which they see only as screenshots. GPT-6.1 Terra (max), Claude Opus 5.5 (max), GPT-6.1 Sol (max), Claude Haiku 5.5 (max), and Gemini 4 Argon (high) lose no points to browser actions. The points that agents lose come mostly from values misread on the screen, and their own reports usually do not show these losses.",
    "image": "https://artificialanalysiscdn.com/article-assets/2026/ai-agents-office-work-browser-v2.jpg",
    "published": "2026-12-08T00:00:00+00:00"
+  },
+  "https://huggingface.co/facebook/loopmap": {
+   "card": ""
   }
  },
  "pending": [
-  {
-   "id": "124f4c43fbd4e4bf",
-   "item": {
-    "id": "124f4c43fbd4e4bf",
-    "title": "WorkBuddy官宣接入苹果办公三件套",
-    "url": "https://36kr.com/newsflashes/4103388528346625?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "36氪获悉，腾讯WorkBuddy宣布成为国内首个接入苹果办公三件套（Keynote讲演、Pages文稿、Numbers表格）的办公智能体。借助Apple提供的 MCP（模型上下文协议），用户在Mac上完成授权后，即可让WorkBuddy直接读取和编辑已在对应App中打开的文稿；在对话中提出的修改，会实时显示在原App窗口内，无需将内容来回粘贴。",
-    "published": "2026-12-08T09:42:39+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Tencent WorkBuddy integrates Apple office suite via MCP",
-   "post": "Tencent integrated WorkBuddy with Apple Keynote, Pages, and Numbers using Model Context Protocol, enabling users to edit documents directly in dialogue windows.",
-   "editor_note": "Confirm that WorkBuddy is currently restricted to macOS and Apple MCP authorization requirements.",
-   "tag": [
-    "Tencent"
-   ],
-   "region": "global",
-   "support": 0.93,
-   "published_at": "2026-12-08T09:42:39+00:00",
-   "first_seen_at": "2026-12-08T09:45:48.070298+00:00",
-   "expires_at": "2026-12-09T21:42:39+00:00",
-   "decision": 1.55,
-   "priority": 7.541421,
-   "selection_reason": "Time-sensitive story; waiting 0.8h"
-  },
   {
    "id": "3d4472f8051de403",
    "item": {
@@ -5509,8 +5472,8 @@
    "first_seen_at": "2026-12-08T09:45:48.070298+00:00",
    "expires_at": "2026-12-09T21:36:46+00:00",
    "decision": 1.79,
-   "priority": 7.118697,
-   "selection_reason": "Editorial importance; waiting 0.8h"
+   "priority": 7.127187,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   },
   {
    "id": "d17efb7db1f902b7",
@@ -5545,13 +5508,12 @@
    "first_seen_at": "2026-12-08T07:45:49.144714+00:00",
    "expires_at": "2026-12-12T00:00:00+00:00",
    "decision": 1.52,
-   "priority": 7.069267,
-   "selection_reason": "Editorial importance; waiting 2.8h"
+   "priority": 7.082001,
+   "selection_reason": "Editorial importance; waiting 3.0h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.wired.com/story/ai-solved-maths-most-famous-problem": "2026-11-24T10:38:15.756600+00:00",
   "https://36kr.com/newsflashes/4083638440356233?f=rss": "2026-11-24T11:38:29.890613+00:00",
   "https://analyticsindiamag.com/ai-news/crowdstrike-to-buy-zscaler-for-44-billion-as-ai-raises-stakes-for-cyber-defence": "2026-11-24T12:07:53.307646+00:00",
   "https://analyticsindiamag.com/ai-news/google-launches-momentum-initiative-to-support-indias-startups": "2026-11-24T12:37:53.446407+00:00",
@@ -5905,139 +5867,15 @@
   "https://www.medianama.com/2026/12/223-ai-startup-comify-funding-lenskart-us": "2026-12-08T09:15:50.497228+00:00",
   "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark": "2026-12-08T09:45:48.070298+00:00",
   "https://36kr.com/newsflashes/4103417378850310?f=rss": "2026-12-08T10:20:07.432408+00:00",
-  "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html": "2026-12-08T10:33:25.815112+00:00"
+  "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html": "2026-12-08T10:33:25.815112+00:00",
+  "https://36kr.com/newsflashes/4103388528346625?f=rss": "2026-12-08T10:48:16.530914+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 24
+  "takes": 25
  },
  "triage": {
-  "5c07723381f685d8": {
-   "imp": 0.62,
-   "ai": null,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "d598b88610db65f9": {
-   "imp": 0.44,
-   "ai": 0.27,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "24d52098438810c0": {
-   "imp": 1.04,
-   "ai": 0.87,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "c3b654b955573508": {
-   "imp": 1.22,
-   "ai": 0.91,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "e2994507f1f2bda2": {
-   "imp": 1.73,
-   "ai": 0.94,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "1f145a4a7025e7e5": {
-   "imp": 0.66,
-   "ai": 0.87,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "b2a791c8bd5cd40d": {
-   "imp": 1.75,
-   "ai": 0.85,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "db6e8bb02d7237cb": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "dc760103e0f62650": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "c2f03ccc1b8c8b46": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "0c468b21643879ad": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "3795a1829552dd72": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "3bd96485f08a04a9": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "8f48e38dbcef60be": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "5c11ff02cd235847": {
-   "imp": 0.1,
-   "ai": 0.01,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "0c3f4905c7030654": {
-   "imp": 0.98,
-   "ai": 0.58,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "16752c3896b55f63": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "9bcc8ed80a94f955": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "89f5311cfeff78db": {
-   "imp": 0.15,
-   "ai": 0.07,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "7500cd1777cfa1cf": {
-   "imp": 0.13,
-   "ai": 0.04,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "88b02e17f20a47fd": {
-   "imp": 0.13,
-   "ai": 0.04,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "87297d19a75a48a3": {
-   "imp": 0.23,
-   "ai": 0.03,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "93d6edf40b6242df": {
-   "imp": 0.24,
-   "ai": 0.05,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "6722b0a3462675a2": {
-   "imp": 0.15,
-   "ai": 0.04,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
-  "4d8e15741e67f042": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-11-30T10:37:26.037963+00:00"
-  },
   "dc2ee63d6156510e": {
    "imp": 1.0,
    "ai": 0.66,
@@ -27292,6 +27130,41 @@
    "imp": 0.55,
    "ai": 0.1,
    "ts": "2026-12-08T10:31:05.880024+00:00"
+  },
+  "237a9c775ad47421": {
+   "imp": 1.23,
+   "ai": 0.96,
+   "ts": "2026-12-08T10:45:46.098274+00:00"
+  },
+  "23b8e7101af194e3": {
+   "imp": 0.82,
+   "ai": 0.94,
+   "ts": "2026-12-08T10:45:46.098274+00:00"
+  },
+  "ae858e62ee709dd2": {
+   "imp": 0.89,
+   "ai": null,
+   "ts": "2026-12-08T10:45:46.098274+00:00"
+  },
+  "f925b10d691f4435": {
+   "imp": 0.14,
+   "ai": 0.07,
+   "ts": "2026-12-08T10:45:46.098274+00:00"
+  },
+  "9d1d4e19a79a9804": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-08T10:45:46.098274+00:00"
+  },
+  "b47f7828ec097847": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-08T10:45:46.098274+00:00"
+  },
+  "8e457b632cab5c4f": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-08T10:45:46.098274+00:00"
   }
  }
 }
