@@ -1798,7 +1798,15 @@
   "b24393802793c0f0": "2026-12-08T20:01:26.951817+00:00",
   "acf59a98276e4001": "2026-12-08T20:01:26.951817+00:00",
   "6ee2db711f2dcb5d": "2026-12-08T20:01:26.951817+00:00",
-  "34908e4f426c9803": "2026-12-08T20:01:26.951817+00:00"
+  "34908e4f426c9803": "2026-12-08T20:01:26.951817+00:00",
+  "01364f2b70e809b8": "2026-12-08T20:15:45.821378+00:00",
+  "58d43a2cd77d027c": "2026-12-08T20:15:45.821378+00:00",
+  "12de874bbb95a722": "2026-12-08T20:15:45.821378+00:00",
+  "8c07e2c3acb7bc59": "2026-12-08T20:15:45.821378+00:00",
+  "1b56e5ce4b7c3eb3": "2026-12-08T20:15:45.821378+00:00",
+  "ca2eae14d62eb631": "2026-12-08T20:15:45.821378+00:00",
+  "58019c7e2bace4cc": "2026-12-08T20:15:45.821378+00:00",
+  "e76e2cccc9cdb5cb": "2026-12-08T20:15:45.821378+00:00"
  },
  "covered": [
   {
@@ -2669,19 +2677,24 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
    "category": "news"
+  },
+  {
+   "headline": "Canva launches Cora design AI agent",
+   "ts": "2026-12-08T20:15:45.821378+00:00",
+   "importance": 7,
+   "decision": 1.98,
+   "support": 0.92,
+   "post": "Canva launched an AI assistant named Cora. The agent operates across the design platform to generate presentations, documents, websites, and videos.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 7
+  "count": 8
  },
  "pages": {
-  "https://x.ai/news/workflows": {
-   "title": "Workflows in Grok Build",
-   "desc": "Grok Build can now write and run workflows: orchestration scripts that fan a task out across hundreds of parallel agents, verify the results, and report back in one background run.",
-   "image": "https://media.x.ai/v1/website/workflows-og-de52eecb.png",
-   "published": "2026-07-23T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-4-5-everywhere": {
    "title": "Bringing Grok 4.5 to iOS, Android, Web, and X",
    "desc": "Grok 4.5, our most intelligent model yet, is now on grok.com, X, iOS, and Android.",
@@ -5655,77 +5668,60 @@
    "desc": "Grok 4.5, our smartest coding model, is now available in GitHub Copilot.",
    "image": "https://spacexsi.com/images/news-covers/og/grok-github-copilot.png",
    "published": "2026-07-28T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/allenai/specter3": {
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "desc": "A Blog post by Ai2 on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+   "published": "2026-12-08T20:06:21.322000+00:00",
+   "excerpt": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code | 📊 Experimental Results Today, we’re introducing SPECTER3, a family of embedding models for scientific papers and patents, alongside SPECTER-Bench, a collection of datasets and tasks for training and evaluating scientific search and patent retrieval systems. Embedding models turn text into numerical vectors that search systems can compare across a large corpus of papers, patents, and other documents. The systems judge relevance based on proximity between the vectors, so better embeddings lead the systems to return more relevant documents. SPECTER3 adapts modern large language model–based embedders and their training approaches to the kinds of searches scientists – and the AI research agents they use – regularly perform. Before a research agent ca…"
   }
  },
  "pending": [
   {
-   "id": "1b56e5ce4b7c3eb3",
+   "id": "c03879ec9b22c25f",
    "item": {
-    "id": "1b56e5ce4b7c3eb3",
-    "title": "Canva Unveils New AI Agent in Bid to Defend Business From OpenAI",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai",
-    "source": "Bloomberg",
+    "id": "c03879ec9b22c25f",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "url": "https://allenai.org/blog/specter3",
+    "source": "Ai2",
     "image": "",
-    "snippet": "Canva Inc. launched a new AI agent it says is cheaper and more efficient to run than previous tools, part of an effort by the Australian software company to overhaul its business and stave off artificial intelligence from Anthropic PBC and OpenAI.",
-    "published": "2026-12-08T18:00:00+00:00",
+    "snippet": "SPECTER3 is a family of open embedding models for scientific papers and patents, released alongside SPECTER-Bench for training and evaluating scientific search and patent retrieval systems.",
+    "published": "2026-12-08T08:00:00+00:00",
     "images": true,
-    "category": "news",
+    "category": "primary",
     "source_cap": 3
    },
    "related": [
     {
-     "id": "ca2eae14d62eb631",
-     "title": "Canva unveils design generating AI assistant Cora, to take on frontier rivals",
-     "url": "https://www.thehindu.com/sci-tech/technology/canva-unveils-design-generating-ai-assistant-cora-to-take-on-frontier-rivals/article71790096.ece",
-     "source": "The Hindu",
-     "image": "https://th-i.thgim.com/public/sci-tech/technology/1ece4d/article71790124.ece/alternates/LANDSCAPE_1200/Copy%20of%20Cora_KeyVisual_3.png",
-     "snippet": "Canva’s pivot to focus on AI assistance via Cora comes after the graphic design platform announced it was laying off about 22% of its global workforce, or over 1,000 employees",
-     "published": "2026-12-08T05:28:15+00:00",
+     "id": "7f54199f24ceec73",
+     "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+     "url": "https://huggingface.co/blog/allenai/specter3",
+     "source": "Hugging Face",
+     "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+     "snippet": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code | 📊 Experimental Results Today, we’re introducing SPECTER3, a family of embedding models for scientific papers and patents, alongside SPECTER-Bench, a collection of datasets and tasks for training and evaluating scientific search and patent retrieval systems. Embedding models turn text into numerical vectors that search systems can compare across a large corpus of papers, patents, and other documents. The systems judge relevance based on proximity between the vectors, so better embeddings lead the systems to return more relevant documents. SPECTER3 adapts modern large language model–based embedders and their training approaches to the kinds of searches scientists – and the AI research agents they use – regularly perform. Before a research agent ca…",
+     "published": "2026-12-08T20:06:21+00:00",
      "images": true,
-     "category": "news",
-     "source_cap": 3
-    },
-    {
-     "id": "58019c7e2bace4cc",
-     "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-     "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-     "source": "TechCrunch",
-     "image": "",
-     "snippet": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-     "published": "2026-12-08T18:00:00+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    },
-    {
-     "id": "e76e2cccc9cdb5cb",
-     "title": "Canva’s new AI agent can design across its entire platform",
-     "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-     "source": "The Verge",
-     "image": "",
-     "snippet": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]",
-     "published": "2026-12-08T18:00:00+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
+     "category": "primary",
+     "source_cap": 4
     }
    ],
    "importance": 7,
    "urgency": "timely",
-   "headline": "Canva launches Cora design AI agent",
-   "post": "Canva launched an AI assistant named Cora. The agent operates across the design platform to generate presentations, documents, websites, and videos.",
-   "editor_note": "Check if pricing or efficiency metrics are detailed beyond the general platform announcement.",
+   "headline": "Ai2 releases SPECTER3 embedding models for scientific search",
+   "post": "Ai2 released SPECTER3, a family of open embedding models built for scientific paper and patent search. The release includes SPECTER-Bench for evaluating retrieval tasks.",
+   "editor_note": "Verify open license terms and model availability on Hugging Face.",
    "tag": [
-    "Canva"
+    "Ai2"
    ],
    "region": "global",
-   "support": 0.92,
-   "published_at": "2026-12-08T05:28:15+00:00",
-   "first_seen_at": "2026-12-08T18:31:10.253137+00:00",
-   "expires_at": "2026-12-09T17:28:15+00:00",
-   "decision": 1.98,
-   "priority": 6.849781,
-   "selection_reason": "Editorial importance; waiting 1.5h"
+   "support": 0.94,
+   "published_at": "2026-12-08T08:00:00+00:00",
+   "first_seen_at": "2026-12-08T20:15:45.821378+00:00",
+   "expires_at": "2026-12-10T08:00:00+00:00",
+   "decision": 1.28,
+   "priority": 6.671193,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
@@ -6095,12 +6091,13 @@
   "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1": "2026-12-08T19:15:46.805242+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-08/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped": "2026-12-08T19:31:02.723982+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography": "2026-12-08T19:45:51.380890+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips": "2026-12-08T20:01:26.951817+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips": "2026-12-08T20:01:26.951817+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai": "2026-12-08T20:15:45.821378+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 7
+  "takes": 8
  },
  "triage": {
   "a7f779bf445a4aec": {
@@ -27612,6 +27609,46 @@
    "imp": 0.06,
    "ai": 0.02,
    "ts": "2026-12-08T20:01:26.951817+00:00"
+  },
+  "8c07e2c3acb7bc59": {
+   "imp": 0.53,
+   "ai": null,
+   "ts": "2026-12-08T20:15:45.821378+00:00"
+  },
+  "12de874bbb95a722": {
+   "imp": 1.4,
+   "ai": 0.54,
+   "ts": "2026-12-08T20:15:45.821378+00:00"
+  },
+  "e182768da424072f": {
+   "imp": 0.19,
+   "ai": 0.03,
+   "ts": "2026-12-08T20:15:45.821378+00:00"
+  },
+  "58d43a2cd77d027c": {
+   "imp": 1.73,
+   "ai": 0.93,
+   "ts": "2026-12-08T20:15:45.821378+00:00"
+  },
+  "01364f2b70e809b8": {
+   "imp": 1.77,
+   "ai": 0.96,
+   "ts": "2026-12-08T20:15:45.821378+00:00"
+  },
+  "7f54199f24ceec73": {
+   "imp": 1.25,
+   "ai": null,
+   "ts": "2026-12-08T20:15:45.821378+00:00"
+  },
+  "c03879ec9b22c25f": {
+   "imp": 1.28,
+   "ai": null,
+   "ts": "2026-12-08T20:15:45.821378+00:00"
+  },
+  "9c01b5473b949706": {
+   "imp": 0.14,
+   "ai": 0.02,
+   "ts": "2026-12-08T20:15:45.821378+00:00"
   }
  }
 }
