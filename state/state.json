@@ -1757,7 +1757,10 @@
   "5356b7cf09b61cde": "2026-12-08T17:15:48.204640+00:00",
   "681e416e3d0b2e26": "2026-12-08T17:15:48.204640+00:00",
   "6ba31eae9ec854e0": "2026-12-08T17:15:48.204640+00:00",
-  "e29100b7fac762d3": "2026-12-08T17:15:48.204640+00:00"
+  "e29100b7fac762d3": "2026-12-08T17:15:48.204640+00:00",
+  "4e1f3dede36d1858": "2026-12-08T17:45:48.636332+00:00",
+  "d5e781b822b1798c": "2026-12-08T17:45:48.636332+00:00",
+  "5ccdff7ac16d74e3": "2026-12-08T17:45:48.636332+00:00"
  },
  "covered": [
   {
@@ -2540,11 +2543,22 @@
    "source": "Google DeepMind",
    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
    "category": "primary"
+  },
+  {
+   "headline": "ByteDance CEO takes direct control of AI division",
+   "ts": "2026-12-08T17:45:48.636332+00:00",
+   "importance": 8,
+   "decision": 2.1,
+   "support": 0.95,
+   "post": "ByteDance CEO Rubo Liang took direct charge of the company's Seed AI unit to oversee model development and catch up with competitors.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 40
+  "count": 41
  },
  "pages": {
   "https://x.ai/news/grok-imagine-video-1-5-references": {
@@ -5530,39 +5544,6 @@
  },
  "pending": [
   {
-   "id": "5ccdff7ac16d74e3",
-   "item": {
-    "id": "5ccdff7ac16d74e3",
-    "title": "ByteDance CEO Takes Direct Control of AI Division Amid Push to Catch Up With Rivals",
-    "url": "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals",
-    "source": "The Information",
-    "image": "",
-    "snippet": "ByteDance CEO Rubo Liang is taking charge of AI development for the company as it tries to catch up to rivals such as Moonshot AI and DeepSeek. Liang is taking over as the head of Seed, the name of ByteDance’s AI unit, and will oversee AI model development at ByteDance, according to a memo sent to staff Tuesday and seen by The Information. Seed’s current head, Wu Yonghui, a 17-year Google veteran …",
-    "published": "2026-12-08T16:52:55+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "ByteDance CEO takes direct control of AI division",
-   "post": "ByteDance CEO Rubo Liang took direct charge of the company's Seed AI unit to oversee model development and catch up with competitors.",
-   "editor_note": "Verify memo details regarding the leadership transition from Wu Yonghui to Rubo Liang.",
-   "tag": [
-    "ByteDance",
-    "Rubo Liang"
-   ],
-   "region": "china",
-   "support": 0.95,
-   "published_at": "2026-12-08T16:52:55+00:00",
-   "first_seen_at": "2026-12-08T17:15:48.204640+00:00",
-   "expires_at": "2026-12-10T04:52:55+00:00",
-   "decision": 2.1,
-   "priority": 9.198269,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
-  },
-  {
    "id": "749c5dc272712a4a",
    "item": {
     "id": "749c5dc272712a4a",
@@ -5576,7 +5557,44 @@
     "category": "news",
     "source_cap": 3
    },
-   "related": [],
+   "related": [
+    {
+     "id": "8433b21d747e5498",
+     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+     "source": "CNBC",
+     "image": "",
+     "snippet": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+     "published": "2026-12-08T17:20:05+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    },
+    {
+     "id": "8a2789cbe9d5f025",
+     "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+     "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
+     "source": "The Wall Street Journal",
+     "image": "https://images.wsj.net/im-94377173",
+     "snippet": "Charges are first chip-smuggling prosecution since Jensen Huang’s affair with Alice Huang became public.",
+     "published": "2026-12-08T17:22:00+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    },
+    {
+     "id": "aca48ad804130474",
+     "title": "US says Super Micro executive conspired with Megaspeed to smuggle Nvidia chips",
+     "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "image": "",
+     "snippet": "Justice department links US-listed electronics group to chip export scandal that has engulfed Jensen Huang",
+     "published": "2026-12-08T17:15:41+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
    "importance": 7,
    "urgency": "timely",
    "headline": "US charges three men with smuggling Nvidia GPUs",
@@ -5590,8 +5608,72 @@
    "published_at": "2026-12-08T17:00:38+00:00",
    "first_seen_at": "2026-12-08T17:15:48.204640+00:00",
    "expires_at": "2026-12-10T05:00:38+00:00",
-   "decision": 1.48,
-   "priority": 7.495175,
+   "decision": 2.12,
+   "priority": 7.717009,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
+  },
+  {
+   "id": "696c49d8460370ba",
+   "item": {
+    "id": "696c49d8460370ba",
+    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "source": "MIT Technology Review",
+    "image": "",
+    "snippet": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+    "published": "2026-12-08T17:00:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Niantic Spatial unveils Vega 3D map model",
+   "post": "Niantic Spatial announced Vega, an artificial intelligence model that converts photos and sensor data into 3D real-world maps to assist machine navigation.",
+   "editor_note": "Check processing speed claims and targeted deployment hardware mentioned in the release.",
+   "tag": [
+    "Niantic Spatial"
+   ],
+   "region": "global",
+   "support": 0.93,
+   "published_at": "2026-12-08T17:00:00+00:00",
+   "first_seen_at": "2026-12-08T17:45:48.636332+00:00",
+   "expires_at": "2026-12-10T05:00:00+00:00",
+   "decision": 1.98,
+   "priority": 7.638791,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "51dbdfa377c414f5",
+   "item": {
+    "id": "51dbdfa377c414f5",
+    "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
+    "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "image": "",
+    "snippet": "Statement comes amid growing concerns over cyber security",
+    "published": "2026-12-08T17:36:02+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "NSA warns foreign actors target US AI labs",
+   "post": "The US National Security Agency stated that foreign actors are actively targeting leading American artificial intelligence companies.",
+   "editor_note": "Confirm specific threat vectors or targets cited in the NSA statement.",
+   "tag": [
+    "NSA"
+   ],
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-08T17:36:02+00:00",
+   "first_seen_at": "2026-12-08T17:45:48.636332+00:00",
+   "expires_at": "2026-12-10T05:36:02+00:00",
+   "decision": 1.92,
+   "priority": 7.635473,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -5954,12 +6036,13 @@
   "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us": "2026-12-08T16:01:15.987244+00:00",
   "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry": "2026-12-08T16:15:48.564167+00:00",
   "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": "2026-12-08T16:32:53.207357+00:00",
-  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": "2026-12-08T17:16:25.791353+00:00"
+  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": "2026-12-08T17:16:25.791353+00:00",
+  "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals": "2026-12-08T17:45:48.636332+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 38
+  "takes": 39
  },
  "triage": {
   "a7f779bf445a4aec": {
@@ -27206,6 +27289,31 @@
    "imp": 2.12,
    "ai": 0.92,
    "ts": "2026-12-08T17:31:07.274884+00:00"
+  },
+  "d5e781b822b1798c": {
+   "imp": 2.38,
+   "ai": 0.98,
+   "ts": "2026-12-08T17:45:48.636332+00:00"
+  },
+  "51dbdfa377c414f5": {
+   "imp": 1.92,
+   "ai": 0.95,
+   "ts": "2026-12-08T17:45:48.636332+00:00"
+  },
+  "aca48ad804130474": {
+   "imp": 1.94,
+   "ai": 0.94,
+   "ts": "2026-12-08T17:45:48.636332+00:00"
+  },
+  "b480b3056412baa9": {
+   "imp": 0.03,
+   "ai": 0.02,
+   "ts": "2026-12-08T17:45:48.636332+00:00"
+  },
+  "d80c05b1e0e0cd2f": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-08T17:45:48.636332+00:00"
   }
  }
 }
