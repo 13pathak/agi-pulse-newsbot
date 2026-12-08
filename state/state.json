@@ -1818,7 +1818,11 @@
   "085e8ace2e031dac": "2026-12-08T21:15:47.012254+00:00",
   "85cf07db3615298b": "2026-12-08T21:15:47.012254+00:00",
   "301e3a90028125e2": "2026-12-08T21:15:47.012254+00:00",
-  "90d20c4134a37e1b": "2026-12-08T21:31:06.009293+00:00"
+  "90d20c4134a37e1b": "2026-12-08T21:31:06.009293+00:00",
+  "31e35f207ae44b6f": "2026-12-08T21:45:44.614292+00:00",
+  "e94cbfe696748877": "2026-12-08T21:45:44.614292+00:00",
+  "771e42693022c5cb": "2026-12-08T21:45:44.614292+00:00",
+  "e4507a5db64452d1": "2026-12-08T21:45:44.614292+00:00"
  },
  "covered": [
   {
@@ -2700,11 +2704,22 @@
    "source": "Ai2",
    "url": "https://allenai.org/blog/specter3",
    "category": "primary"
+  },
+  {
+   "headline": "Odyssey migrates world model inference to Amazon EC2 P6-B200",
+   "ts": "2026-12-08T21:45:44.614292+00:00",
+   "importance": 7,
+   "decision": 0.97,
+   "support": 0.88,
+   "post": "Odyssey migrated real-time world model inference to Amazon EC2 P6-B200 instances using Nvidia B200 chips. AWS reported the migration improved the speedup over Hopper instances from 1.6x to 2.1x.",
+   "source": "AWS AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 9
+  "count": 10
  },
  "pages": {
   "https://x.ai/news/introducing-outlook-addin": {
@@ -6059,12 +6074,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography": "2026-12-08T19:45:51.380890+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips": "2026-12-08T20:01:26.951817+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai": "2026-12-08T20:15:45.821378+00:00",
-  "https://allenai.org/blog/specter3": "2026-12-08T20:46:17.843143+00:00"
+  "https://allenai.org/blog/specter3": "2026-12-08T20:46:17.843143+00:00",
+  "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": "2026-12-08T21:45:44.614292+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 9
+  "takes": 10
  },
  "triage": {
   "a7f779bf445a4aec": {
@@ -27706,6 +27722,26 @@
    "imp": 0.73,
    "ai": 0.63,
    "ts": "2026-12-08T21:31:06.009293+00:00"
+  },
+  "e94cbfe696748877": {
+   "imp": 1.97,
+   "ai": null,
+   "ts": "2026-12-08T21:45:44.614292+00:00"
+  },
+  "31e35f207ae44b6f": {
+   "imp": 2.01,
+   "ai": 0.95,
+   "ts": "2026-12-08T21:45:44.614292+00:00"
+  },
+  "771e42693022c5cb": {
+   "imp": 1.6,
+   "ai": 0.94,
+   "ts": "2026-12-08T21:45:44.614292+00:00"
+  },
+  "e4507a5db64452d1": {
+   "imp": 0.97,
+   "ai": null,
+   "ts": "2026-12-08T21:45:44.614292+00:00"
   }
  }
 }
