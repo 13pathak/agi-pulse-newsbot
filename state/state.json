@@ -1,14 +1,5 @@
 {
  "seen": {
-  "574d73863e278ecf": "2026-12-01T17:07:25.683899+00:00",
-  "6c1f442dff00b5bf": "2026-12-01T17:07:25.683899+00:00",
-  "8035566cfd047676": "2026-12-01T17:07:25.683899+00:00",
-  "2793ed5ed6fba823": "2026-12-01T17:07:25.683899+00:00",
-  "3dfd0700651498df": "2026-12-01T17:07:25.683899+00:00",
-  "97a5f89d8b476aac": "2026-12-01T17:07:25.683899+00:00",
-  "00f587ce7542641c": "2026-12-01T17:07:25.683899+00:00",
-  "f5b4375853fea0e5": "2026-12-01T17:07:25.683899+00:00",
-  "32f300015a9033fe": "2026-12-01T17:07:25.683899+00:00",
   "713dd92f83198f8c": "2026-12-02T01:07:21.120807+00:00",
   "c44a329c9c852055": "2026-12-02T01:07:21.120807+00:00",
   "8b5c671d2ff05c64": "2026-12-02T01:07:21.120807+00:00",
@@ -1756,7 +1747,17 @@
   "85de188ac3390d13": "2026-12-08T16:31:02.553514+00:00",
   "c04126a69788601a": "2026-12-08T16:31:02.553514+00:00",
   "33569646fdf52947": "2026-12-08T16:46:00.018894+00:00",
-  "5e66fe1c49745670": "2026-12-08T16:46:00.018894+00:00"
+  "5e66fe1c49745670": "2026-12-08T16:46:00.018894+00:00",
+  "04cd69e36341112a": "2026-12-08T17:15:48.204640+00:00",
+  "2aa63819db6b2c5b": "2026-12-08T17:15:48.204640+00:00",
+  "7ef2a203fd5a6723": "2026-12-08T17:15:48.204640+00:00",
+  "fc20999e4c72583e": "2026-12-08T17:15:48.204640+00:00",
+  "274f8a0eec5db77b": "2026-12-08T17:15:48.204640+00:00",
+  "dae8af6d855396c0": "2026-12-08T17:15:48.204640+00:00",
+  "5356b7cf09b61cde": "2026-12-08T17:15:48.204640+00:00",
+  "681e416e3d0b2e26": "2026-12-08T17:15:48.204640+00:00",
+  "6ba31eae9ec854e0": "2026-12-08T17:15:48.204640+00:00",
+  "e29100b7fac762d3": "2026-12-08T17:15:48.204640+00:00"
  },
  "covered": [
   {
@@ -2528,19 +2529,24 @@
    "source": "NVIDIA",
    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
    "category": "primary"
+  },
+  {
+   "headline": "Google releases Nano Banana 3 image generation model",
+   "ts": "2026-12-08T17:15:48.204640+00:00",
+   "importance": 9,
+   "decision": 2.64,
+   "support": 0.92,
+   "post": "Google released Nano Banana 3, an image generation and editing model featuring transparent backgrounds, multi-turn editing, custom styles, and support for object layers.",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 39
+  "count": 40
  },
  "pages": {
-  "https://x.ai/news/grok-imagine-image-2": {
-   "title": "Imagine Image 2.0",
-   "desc": "Precise image generation and editing, built for real creative work.",
-   "image": "https://media.x.ai/v1/website/imagine_image_2-b3560597.jpg",
-   "published": "2026-08-07T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-imagine-video-1-5-references": {
    "title": "Imagine Video 1.5 with References",
    "desc": "Our best video model, now with text, image, and voice references — generating up to 1080p.",
@@ -5514,13 +5520,83 @@
    "desc": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
    "published": "2026-12-08T17:00:00+00:00"
+  },
+  "https://www.sarvam.ai/blogs/building-ai-agents": {
+   "title": "Building AI Agents: A First-Principles Guide | Sarvam AI",
+   "desc": "A first-principles guide to building AI agents: system prompts, tools, skills, memory and domain knowledge, with a worked support-agent example.",
+   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/1020011357258ab4e51e44bc32aea95826c4cd25-2160x1360.png",
+   "published": "2026-09-29T09:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "5ccdff7ac16d74e3",
+   "item": {
+    "id": "5ccdff7ac16d74e3",
+    "title": "ByteDance CEO Takes Direct Control of AI Division Amid Push to Catch Up With Rivals",
+    "url": "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals",
+    "source": "The Information",
+    "image": "",
+    "snippet": "ByteDance CEO Rubo Liang is taking charge of AI development for the company as it tries to catch up to rivals such as Moonshot AI and DeepSeek. Liang is taking over as the head of Seed, the name of ByteDance’s AI unit, and will oversee AI model development at ByteDance, according to a memo sent to staff Tuesday and seen by The Information. Seed’s current head, Wu Yonghui, a 17-year Google veteran …",
+    "published": "2026-12-08T16:52:55+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "ByteDance CEO takes direct control of AI division",
+   "post": "ByteDance CEO Rubo Liang took direct charge of the company's Seed AI unit to oversee model development and catch up with competitors.",
+   "editor_note": "Verify memo details regarding the leadership transition from Wu Yonghui to Rubo Liang.",
+   "tag": [
+    "ByteDance",
+    "Rubo Liang"
+   ],
+   "region": "china",
+   "support": 0.95,
+   "published_at": "2026-12-08T16:52:55+00:00",
+   "first_seen_at": "2026-12-08T17:15:48.204640+00:00",
+   "expires_at": "2026-12-10T04:52:55+00:00",
+   "decision": 2.1,
+   "priority": 9.189404,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+  },
+  {
+   "id": "749c5dc272712a4a",
+   "item": {
+    "id": "749c5dc272712a4a",
+    "title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
+    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "source": "TechCrunch",
+    "image": "",
+    "snippet": "The men are charged with violating the Export Control Reform Act, conspiracy to smuggle goods, and conspiracy to defraud the United States.",
+    "published": "2026-12-08T17:00:38+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "US charges three men with smuggling Nvidia GPUs",
+   "post": "United States authorities charged three men with violating the Export Control Reform Act and conspiring to smuggle Nvidia graphics processing units to Megaspeed.",
+   "editor_note": "Check court filing details for specific export control violations and quantities involved.",
+   "tag": [
+    "Nvidia"
+   ],
+   "region": "global",
+   "support": 0.95,
+   "published_at": "2026-12-08T17:00:38+00:00",
+   "first_seen_at": "2026-12-08T17:15:48.204640+00:00",
+   "expires_at": "2026-12-10T05:00:38+00:00",
+   "decision": 1.48,
+   "priority": 7.48631,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
-  "https://www.sarvam.ai/blogs/extract-api": "2026-11-24T17:07:50.892341+00:00",
-  "https://36kr.com/newsflashes/4083176083788931?f=rss": "2026-11-24T17:07:50.892341+00:00",
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-25T01:08:40.490209+00:00",
   "https://www.leiphone.com/category/industrynews/HXbRi8ascVBkUsJP.html": "2026-11-25T02:08:17.726136+00:00",
   "https://www.livemint.com/technology/ai-agents-set-to-reshape-indian-workplaces-as-93-of-leaders-plan-adoption-kpmg-cii-report-11795573803148.html": "2026-11-25T02:38:38.592369+00:00",
@@ -5877,69 +5953,15 @@
   "https://arxiv.org/abs/2612.11533": "2026-12-08T14:01:21.844133+00:00",
   "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us": "2026-12-08T16:01:15.987244+00:00",
   "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry": "2026-12-08T16:15:48.564167+00:00",
-  "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": "2026-12-08T16:32:53.207357+00:00"
+  "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": "2026-12-08T16:32:53.207357+00:00",
+  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": "2026-12-08T17:16:25.791353+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 37
+  "takes": 38
  },
  "triage": {
-  "3888b3c78a88695f": {
-   "imp": 1.53,
-   "ai": 0.92,
-   "ts": "2026-11-30T17:07:31.304679+00:00"
-  },
-  "bb93a523288f8647": {
-   "imp": 1.92,
-   "ai": null,
-   "ts": "2026-11-30T17:07:31.304679+00:00"
-  },
-  "b9f86688f0e4ef39": {
-   "imp": 1.58,
-   "ai": null,
-   "ts": "2026-11-30T17:07:31.304679+00:00"
-  },
-  "274e258bfc751ecb": {
-   "imp": 1.48,
-   "ai": null,
-   "ts": "2026-11-30T17:07:31.304679+00:00"
-  },
-  "843a41f18ef206b9": {
-   "imp": 1.8,
-   "ai": 0.94,
-   "ts": "2026-11-30T17:07:31.304679+00:00"
-  },
-  "b9352a732319cd1c": {
-   "imp": 1.63,
-   "ai": 0.99,
-   "ts": "2026-11-30T17:07:31.304679+00:00"
-  },
-  "25afb0d89a61d8c2": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-11-30T17:07:31.304679+00:00"
-  },
-  "97e90d4ccb1a49a9": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-11-30T17:07:31.304679+00:00"
-  },
-  "eb57b81ca2f5a610": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-11-30T17:07:31.304679+00:00"
-  },
-  "2efa15102eb401f6": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-11-30T17:07:31.304679+00:00"
-  },
-  "1094b160183d222b": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-11-30T17:07:31.304679+00:00"
-  },
   "a7f779bf445a4aec": {
    "imp": 1.59,
    "ai": 0.85,
@@ -27124,6 +27146,46 @@
    "imp": 0.03,
    "ai": 0.02,
    "ts": "2026-12-08T17:01:17.443335+00:00"
+  },
+  "fc20999e4c72583e": {
+   "imp": 0.85,
+   "ai": 0.82,
+   "ts": "2026-12-08T17:15:48.204640+00:00"
+  },
+  "2aa63819db6b2c5b": {
+   "imp": 1.17,
+   "ai": 0.74,
+   "ts": "2026-12-08T17:15:48.204640+00:00"
+  },
+  "e29100b7fac762d3": {
+   "imp": 1.81,
+   "ai": null,
+   "ts": "2026-12-08T17:15:48.204640+00:00"
+  },
+  "7ef2a203fd5a6723": {
+   "imp": 1.04,
+   "ai": 0.75,
+   "ts": "2026-12-08T17:15:48.204640+00:00"
+  },
+  "5356b7cf09b61cde": {
+   "imp": 1.87,
+   "ai": null,
+   "ts": "2026-12-08T17:15:48.204640+00:00"
+  },
+  "04cd69e36341112a": {
+   "imp": 0.4,
+   "ai": null,
+   "ts": "2026-12-08T17:15:48.204640+00:00"
+  },
+  "274f8a0eec5db77b": {
+   "imp": 0.8,
+   "ai": 0.74,
+   "ts": "2026-12-08T17:15:48.204640+00:00"
+  },
+  "2ef559489b62cd6a": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-08T17:15:48.204640+00:00"
   }
  }
 }
