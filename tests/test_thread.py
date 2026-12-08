@@ -254,3 +254,28 @@ def test_waiting_for_takes_is_capped_over_a_whole_run(monkeypatch):
     assert 90 < waits[0] <= 100                              # less than the full wait: the budget is nearly spent
     assert newsbot.takes_for_thread({}, pick(), settings, NOW, newsbot.time.monotonic() + 30) is None
     assert len(waits) == 1                                   # too little time left: the takes follow separately
+
+
+def test_takes_wait_out_a_moment_when_every_model_is_busy():
+    # Every model refusing at once is usually a per-minute quota: the separate step used to
+    # succeed a minute later, after the news draft had already gone out alone.
+    calls, naps = [], []
+
+    def busy_then_fine(entry, api_key, settings, light):
+        calls.append(1)
+        if len(calls) < 3:
+            raise newsbot.GeminiUnavailable("gemini-flash-latest: HTTP 429")
+        return TAKES
+    assert ad.thread_takes({"url": "https://verge.test/a"}, {}, {}, NOW, "k",
+                           builder=busy_then_fine, sleep=naps.append) is TAKES
+    assert naps == [45, 60] and len(calls) == 3
+
+
+def test_takes_do_not_retry_without_time_for_gemini_to_answer():
+    naps = []
+
+    def busy(entry, api_key, settings, light):
+        raise newsbot.GeminiUnavailable("gemini-flash-latest: HTTP 429")
+    assert ad.thread_takes({"url": "https://verge.test/a"}, {}, {}, NOW, "k",
+                           builder=busy, wait=80, sleep=naps.append) is None
+    assert naps == []        # 45s of waiting would leave too little of the 80s for an answer

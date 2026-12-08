@@ -82,7 +82,9 @@ composer for the next one.
   waited on for at most 210 seconds (`THREAD_TAKES_WAIT`). Inside this attempt the
   first Gemini model gets one try instead of two, so a slow reply (a 90-second
   timeout) moves straight on to a backup model while there is still time for it to
-  answer. One run waits at most 360 seconds in all (`THREAD_RUN_BUDGET`) over its
+  answer. When every model refuses at once (a per-minute quota, which clears within a
+  minute), it waits 45 seconds, then 60, and tries again, as long as at least 45
+  seconds of the wait are left for Gemini to answer. One run waits at most 360 seconds in all (`THREAD_RUN_BUDGET`) over its
   drafts, so several slow stories can't push the run past its time limit. If the
   takes cannot be written in time (Gemini busy, an error), the news draft goes out on
   its own as before and the takes follow as a separate **💭 Takes** message from the

@@ -48,6 +48,7 @@ RETRY_WAITS = (45, 60)         # seconds to wait before retrying a pack when Gem
 THREAD_TAKES_WAIT = 210        # seconds a news draft waits for its takes before going alone
 THREAD_RUN_BUDGET = 360        # total seconds one news run may wait on takes, over all its drafts
 THREAD_MIN_WAIT = 60           # with less of the budget left, the takes follow separately
+THREAD_ANSWER_TIME = 45        # a retry starts only if this long is left for Gemini to answer it
 RETRY_BUDGET = 300             # no new wait once the queue step has run this long (step limit: 9 min)
 TELEGRAM_LIMIT = 4096
 IMAGE_TYPES = {"image/jpeg": "jpg", "image/png": "png", "image/webp": "webp"}
@@ -987,14 +988,15 @@ def send_pack(token: str, chat_id: str, pack: dict) -> None:
 # ───────────────────────── follow-ups for delivered official stories ─────────────────────────
 
 def build_patiently(builder, entry: dict, api_key: str, settings: dict, light: bool, started: float,
-                    sleep=time.sleep) -> dict:
+                    sleep=time.sleep, budget: float | None = None) -> dict:
     """Build a pack, waiting out a brief Gemini overload inside this run. Without this
-    the follow-up would arrive with the next run, half an hour after its news draft."""
+    the follow-up would arrive with the next run, half an hour after its news draft.
+    No new wait starts once `budget` (default RETRY_BUDGET) seconds from `started` would be passed."""
     for wait in (*RETRY_WAITS, None):
         try:
             return builder(entry, api_key, settings, light)
         except nb.GeminiUnavailable as e:
-            if wait is None or time.monotonic() - started + wait > RETRY_BUDGET:
+            if wait is None or time.monotonic() - started + wait > (RETRY_BUDGET if budget is None else budget):
                 raise
             log.warning("Gemini unavailable (%s); retrying in %ds", e, wait)
             sleep(wait)
@@ -1011,13 +1013,15 @@ def daily_counts(state: dict, now: datetime) -> dict:
 
 
 def thread_takes(entry: dict, state: dict, settings: dict, now: datetime, api_key: str,
-                 builder=None, wait: float = THREAD_TAKES_WAIT) -> dict | None:
+                 builder=None, wait: float = THREAD_TAKES_WAIT, sleep=time.sleep) -> dict | None:
     """Takes for a news draft about to be sent, so both go out as one thread-ready
-    message. One attempt, waited on for at most `wait` seconds: on any failure or delay
-    the news bot sends the draft on its own and queues the takes for the follow-up step,
-    which retries as before. A late build is abandoned (it runs in a daemon thread).
+    message, waited on for at most `wait` seconds: on any failure or delay the news bot
+    sends the draft on its own and queues the takes for the follow-up step, which
+    retries as before. A late build is abandoned (it runs in a daemon thread).
     The first Gemini model gets one try, not two, so a slow reply (a 90s timeout) moves
-    on to a backup model while there is still time for it to answer."""
+    on to a backup model while there is still time for it to answer. When every model
+    is busy at once (a per-minute quota, which clears within a minute), the build waits
+    45s, then 60s, and tries again, as long as that leaves Gemini time to answer."""
     if nb.normalize_url(entry["url"]) in state.get("details_done", {}):
         return None
     if daily_counts(state, now)["takes"] >= settings.get("takes_max_per_day", 30):
@@ -1026,9 +1030,12 @@ def thread_takes(entry: dict, state: dict, settings: dict, now: datetime, api_ke
 
     def build():
         try:
-            outcome["pack"] = (builder or build_for_entry)(entry, api_key, {**settings, "first_model_tries": 1}, True)
+            outcome["pack"] = build_patiently(builder or build_for_entry, entry, api_key,
+                                              {**settings, "first_model_tries": 1}, True, started,
+                                              sleep, budget=wait - THREAD_ANSWER_TIME)
         except Exception as e:   # never hold up the news draft for its takes
             outcome["error"] = e
+    started = time.monotonic()
     worker = threading.Thread(target=build, daemon=True)
     worker.start()
     worker.join(wait)
