@@ -2487,12 +2487,6 @@
   "count": 34
  },
  "pages": {
-  "https://www.sarvam.ai/blogs/bulbul-v3": {
-   "title": "Bulbul V3: natural, expressive TTS | Sarvam AI",
-   "desc": "Introducing Bulbul V3, best-in-class Indian text-to-speech with natural, expressive, production-ready voices.",
-   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/f1886176a02e480a4b5feafe49f836f70186c9a4-1800x1350.png",
-   "published": "2026-02-07T00:00:00+00:00"
-  },
   "https://www.sarvam.ai/blogs/sarvam-vision": {
    "title": "Sarvam Vision multimodal document AI | Sarvam AI",
    "desc": "Sarvam Vision delivers leading performance on global benchmarks with best-in-class accuracy for Indian-language document intelligence.",
@@ -5466,6 +5460,12 @@
    "desc": "Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects.",
    "image": "https://claude.com/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og",
    "published": "2026-12-08T00:00:00+00:00"
+  },
+  "https://openai.com/index/millennium-expands-openai-access": {
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "desc": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-02T01:05:00+00:00"
   }
  },
  "pending": [
@@ -5502,22 +5502,11 @@
    "first_seen_at": "2026-12-08T07:45:49.144714+00:00",
    "expires_at": "2026-12-12T00:00:00+00:00",
    "decision": 1.52,
-   "priority": 7.2124,
-   "selection_reason": "Editorial importance; waiting 5.5h"
+   "priority": 7.225506,
+   "selection_reason": "Editorial importance; waiting 5.8h"
   }
  ],
- "details_queue": [
-  {
-   "url": "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html",
-   "source": "LeiPhone",
-   "kind": "takes",
-   "title": "深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？",
-   "summary": "16 层读取完整历史支撑百万上下文，DSpark 将生成速度提升近 3 倍。 作者丨 郑佳美 编辑丨岑 峰 刚刚，亚马逊正式发布了开放权重模型 Amazon Ergo。 这次发布有一组很有意思的数字：模型总参数达到 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿，上下文窗口达到 100 万 Token，标准服务生成速度超过每秒 400 Token，面向软件工程和 Agent 工作流提供服务。 亚马逊给它的定位也相当明确，希望让模型承担过去需要旗舰级模型才能完成的复杂编程、工具调用和长流程任务，同时把持续运行的成本降下来。而这件事放在 Coding Agent 的使用场景中，意义会更加直观。 一个 Agent 完成软件开发任务，可能需要读取整个代码仓库，理解不同文件之间的依赖，修改代码、运行测试，再根据报错继续调整。模型需要具备足够强的推理能力，也需要在整个过程中反复生成 Token。如果每一步调用的成本都很高，Agent 的工作链条越长，最终账单就越难控制。 Ergo 给出的方案，是把模型容量和单次计算量分开设计。1.1 万亿参数负责提供庞大的专家知识储备，稀疏路由让每个 Token 只调用部分专家，混合注意力减少长上下文的显存负担，专门设计的推理内核再把这些结构优势转化成实际吞吐量。 这里有一个贯穿整个架构的技术思路：模型可以拥有很大的计算容量，但每次执行任务时，只需要调动当前真正需要的资源。沿着这条思路，Ergo 的技术设计可以从三个层面展开。 01 让不同专家以可控的方式协作 Ergo 采用 64 层稀疏 MoE Decoder，隐藏维度为 8192，词…",
-   "queued_at": "2026-12-08T13:15:59.240159+00:00",
-   "long": true,
-   "attempts": 1
-  }
- ],
+ "details_queue": [],
  "details_done": {
   "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input": "2026-11-24T13:37:54.431674+00:00",
   "https://inc42.com/buzz/aidenai-nets-32-mn-to-scale-enterprise-ai-workflows": "2026-11-24T15:38:19.247143+00:00",
@@ -5875,12 +5864,13 @@
   "https://analyticsindiamag.com/ai-features/meesho-finds-its-data-genie-in-databricks": "2026-12-08T12:01:16.937558+00:00",
   "https://36kr.com/newsflashes/4103352387012101?f=rss": "2026-12-08T12:16:35.556651+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities": "2026-12-08T12:31:05.642392+00:00",
-  "https://analyticsindiamag.com/ai-news/infosys-partners-with-titan-group-on-ai-led-digital-transformation": "2026-12-08T12:45:46.209630+00:00"
+  "https://analyticsindiamag.com/ai-news/infosys-partners-with-titan-group-on-ai-led-digital-transformation": "2026-12-08T12:45:46.209630+00:00",
+  "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html": "2026-12-08T13:33:02.035368+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 31
+  "takes": 32
  },
  "triage": {
   "b497ed89e6c3d6e9": {
@@ -27292,6 +27282,51 @@
    "imp": 0.09,
    "ai": 0.02,
    "ts": "2026-12-08T13:15:59.240159+00:00"
+  },
+  "bc78c6b4153f00ea": {
+   "imp": 1.75,
+   "ai": 0.97,
+   "ts": "2026-12-08T13:31:05.167970+00:00"
+  },
+  "de422f8beca9d910": {
+   "imp": 1.78,
+   "ai": 0.97,
+   "ts": "2026-12-08T13:31:05.167970+00:00"
+  },
+  "9d8294588bf0e28a": {
+   "imp": 1.4,
+   "ai": null,
+   "ts": "2026-12-08T13:31:05.167970+00:00"
+  },
+  "b6da31d4e0eab96b": {
+   "imp": 0.14,
+   "ai": 0.04,
+   "ts": "2026-12-08T13:31:05.167970+00:00"
+  },
+  "11941d2310dd68e2": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-08T13:31:05.167970+00:00"
+  },
+  "ceb2b84289ad2339": {
+   "imp": 0.35,
+   "ai": 0.05,
+   "ts": "2026-12-08T13:31:05.167970+00:00"
+  },
+  "b23256a2dbf0f2f0": {
+   "imp": 0.72,
+   "ai": 0.41,
+   "ts": "2026-12-08T13:31:05.167970+00:00"
+  },
+  "303973b857c2b92f": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-08T13:31:05.167970+00:00"
+  },
+  "6cf076add72a7e80": {
+   "imp": 0.15,
+   "ai": 0.03,
+   "ts": "2026-12-08T13:31:05.167970+00:00"
   }
  }
 }
