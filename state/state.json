@@ -1,14 +1,5 @@
 {
  "seen": {
-  "c783b5e346ad2fd0": "2026-12-01T13:07:25.317784+00:00",
-  "80fafb4eb339e2e2": "2026-12-01T13:07:25.317784+00:00",
-  "87b7d18bd6655164": "2026-12-01T13:07:25.317784+00:00",
-  "8764e9e7b6912f00": "2026-12-01T13:07:25.317784+00:00",
-  "966911e18fb87ae4": "2026-12-01T13:07:25.317784+00:00",
-  "e522ef1f91e320e6": "2026-12-01T13:07:25.317784+00:00",
-  "9b5deb6e2004cd7a": "2026-12-01T13:07:25.317784+00:00",
-  "8b628674e0c74854": "2026-12-01T13:07:25.317784+00:00",
-  "0190c526c1846a10": "2026-12-01T13:07:25.317784+00:00",
   "edc6c7cb3bb89809": "2026-12-01T13:37:24.946044+00:00",
   "62ad41a383d184e7": "2026-12-01T13:37:24.946044+00:00",
   "87b2088ff437e6c3": "2026-12-01T13:37:24.946044+00:00",
@@ -1766,7 +1757,13 @@
   "e0ab44a13fc4509b": "2026-12-08T12:31:05.642392+00:00",
   "25217bdb3a42f8e3": "2026-12-08T12:45:46.209630+00:00",
   "c51222498630f28b": "2026-12-08T12:45:46.209630+00:00",
-  "c2df824f49c1b842": "2026-12-08T12:45:46.209630+00:00"
+  "c2df824f49c1b842": "2026-12-08T12:45:46.209630+00:00",
+  "6a3f06860746f427": "2026-12-08T13:15:59.240159+00:00",
+  "60abed1305c582de": "2026-12-08T13:15:59.240159+00:00",
+  "4ea9b58bde8f7406": "2026-12-08T13:15:59.240159+00:00",
+  "21c324720312820b": "2026-12-08T13:15:59.240159+00:00",
+  "c06e0feab8be9a53": "2026-12-08T13:15:59.240159+00:00",
+  "0ea63a1ebb817250": "2026-12-08T13:15:59.240159+00:00"
  },
  "covered": [
   {
@@ -2472,19 +2469,24 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/infosys-partners-with-titan-group-on-ai-led-digital-transformation",
    "category": "news"
+  },
+  {
+   "headline": "Amazon releases Amazon Ergo open-weight model with 1.1 trillion total parameters",
+   "ts": "2026-12-08T13:15:59.240159+00:00",
+   "importance": 8,
+   "decision": 2.73,
+   "support": 0.96,
+   "post": "Amazon released the Amazon Ergo open-weight model featuring 1.1 trillion total parameters with 55 billion active parameters per token, a one million token context window, and a MoE decoder architecture.",
+   "source": "LeiPhone",
+   "url": "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 33
+  "count": 34
  },
  "pages": {
-  "https://www.sarvam.ai/blogs/partnerships-with-indian-states": {
-   "title": "Sovereign AI partnerships with Indian states | Sarvam AI",
-   "desc": "Sarvam partners with Odisha and Tamil Nadu on sovereign AI: compute at scale, Indian-language models, and public-service adoption at population scale.",
-   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/c6bde3aacacbad4a0e1e0633f71305eca9677bd2-2400x1800.png",
-   "published": "2026-02-09T00:00:00+00:00"
-  },
   "https://www.sarvam.ai/blogs/bulbul-v3": {
    "title": "Bulbul V3: natural, expressive TTS | Sarvam AI",
    "desc": "Introducing Bulbul V3, best-in-class Indian text-to-speech with natural, expressive, production-ready voices.",
@@ -5458,6 +5460,12 @@
   },
   "https://huggingface.co/facebook/loopmap": {
    "card": ""
+  },
+  "https://claude.com/resources/articles/intuit-quickbooks-in-claude": {
+   "title": "Bringing QuickBooks Financial Platform into Claude",
+   "desc": "Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects.",
+   "image": "https://claude.com/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og",
+   "published": "2026-12-08T00:00:00+00:00"
   }
  },
  "pending": [
@@ -5494,14 +5502,23 @@
    "first_seen_at": "2026-12-08T07:45:49.144714+00:00",
    "expires_at": "2026-12-12T00:00:00+00:00",
    "decision": 1.52,
-   "priority": 7.19963,
-   "selection_reason": "Editorial importance; waiting 5.3h"
+   "priority": 7.2124,
+   "selection_reason": "Editorial importance; waiting 5.5h"
   }
  ],
- "details_queue": [],
+ "details_queue": [
+  {
+   "url": "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html",
+   "source": "LeiPhone",
+   "kind": "takes",
+   "title": "深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？",
+   "summary": "16 层读取完整历史支撑百万上下文，DSpark 将生成速度提升近 3 倍。 作者丨 郑佳美 编辑丨岑 峰 刚刚，亚马逊正式发布了开放权重模型 Amazon Ergo。 这次发布有一组很有意思的数字：模型总参数达到 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿，上下文窗口达到 100 万 Token，标准服务生成速度超过每秒 400 Token，面向软件工程和 Agent 工作流提供服务。 亚马逊给它的定位也相当明确，希望让模型承担过去需要旗舰级模型才能完成的复杂编程、工具调用和长流程任务，同时把持续运行的成本降下来。而这件事放在 Coding Agent 的使用场景中，意义会更加直观。 一个 Agent 完成软件开发任务，可能需要读取整个代码仓库，理解不同文件之间的依赖，修改代码、运行测试，再根据报错继续调整。模型需要具备足够强的推理能力，也需要在整个过程中反复生成 Token。如果每一步调用的成本都很高，Agent 的工作链条越长，最终账单就越难控制。 Ergo 给出的方案，是把模型容量和单次计算量分开设计。1.1 万亿参数负责提供庞大的专家知识储备，稀疏路由让每个 Token 只调用部分专家，混合注意力减少长上下文的显存负担，专门设计的推理内核再把这些结构优势转化成实际吞吐量。 这里有一个贯穿整个架构的技术思路：模型可以拥有很大的计算容量，但每次执行任务时，只需要调动当前真正需要的资源。沿着这条思路，Ergo 的技术设计可以从三个层面展开。 01 让不同专家以可控的方式协作 Ergo 采用 64 层稀疏 MoE Decoder，隐藏维度为 8192，词…",
+   "queued_at": "2026-12-08T13:15:59.240159+00:00",
+   "long": true,
+   "attempts": 1
+  }
+ ],
  "details_done": {
-  "https://analyticsindiamag.com/ai-news/google-launches-momentum-initiative-to-support-indias-startups": "2026-11-24T12:37:53.446407+00:00",
-  "https://analyticsindiamag.com/ai-news/cashfree-launches-wallet-letting-ai-agents-pay-for-indian-users": "2026-11-24T13:07:55.321508+00:00",
   "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input": "2026-11-24T13:37:54.431674+00:00",
   "https://inc42.com/buzz/aidenai-nets-32-mn-to-scale-enterprise-ai-workflows": "2026-11-24T15:38:19.247143+00:00",
   "https://analyticsindiamag.com/ai-news/openai-and-cisco-launch-shirudo-to-protect-linux-systems-from-exploits": "2026-11-24T16:07:52.144351+00:00",
@@ -5866,96 +5883,6 @@
   "takes": 31
  },
  "triage": {
-  "5878378a1e6a1e6a": {
-   "imp": 0.64,
-   "ai": 0.7,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "489d8107eb2247a8": {
-   "imp": 0.14,
-   "ai": 0.1,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "4deaa3bba2e7b602": {
-   "imp": 1.58,
-   "ai": 0.97,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "124ca039da5dbca8": {
-   "imp": 1.11,
-   "ai": 0.96,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "07517da660c3bfa7": {
-   "imp": 1.58,
-   "ai": 0.95,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "856bd96076a95669": {
-   "imp": 2.04,
-   "ai": 0.97,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "713dd92f83198f8c": {
-   "imp": 1.74,
-   "ai": 0.96,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "e9b8f47e0f7d1ef3": {
-   "imp": 0.17,
-   "ai": 0.06,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "e1f4cd3a8ab2e25e": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "8b0d7cc289e52245": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "85ae0178497342b1": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "2e5fd08116a22c2b": {
-   "imp": 0.16,
-   "ai": 0.08,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "d63566a671945609": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "a80a24abdcc47325": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "091516b7edf9ad33": {
-   "imp": 0.28,
-   "ai": 0.19,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "d1d103702239fe0c": {
-   "imp": 0.18,
-   "ai": 0.11,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "e61b36e8f994d6c4": {
-   "imp": 0.17,
-   "ai": 0.04,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
-  "cd08598d8d1ecbbf": {
-   "imp": 0.94,
-   "ai": 0.13,
-   "ts": "2026-11-30T13:07:22.481619+00:00"
-  },
   "b497ed89e6c3d6e9": {
    "imp": 2.08,
    "ai": null,
@@ -27330,6 +27257,41 @@
    "imp": 0.25,
    "ai": 0.1,
    "ts": "2026-12-08T13:01:16.584307+00:00"
+  },
+  "c06e0feab8be9a53": {
+   "imp": 1.35,
+   "ai": null,
+   "ts": "2026-12-08T13:15:59.240159+00:00"
+  },
+  "4ea9b58bde8f7406": {
+   "imp": 1.15,
+   "ai": 0.86,
+   "ts": "2026-12-08T13:15:59.240159+00:00"
+  },
+  "6a3f06860746f427": {
+   "imp": 1.28,
+   "ai": null,
+   "ts": "2026-12-08T13:15:59.240159+00:00"
+  },
+  "2670e71d49c10d28": {
+   "imp": 0.1,
+   "ai": 0.01,
+   "ts": "2026-12-08T13:15:59.240159+00:00"
+  },
+  "f32b98347eaefdc7": {
+   "imp": 0.64,
+   "ai": 0.07,
+   "ts": "2026-12-08T13:15:59.240159+00:00"
+  },
+  "d9815991cc59687b": {
+   "imp": 0.17,
+   "ai": 0.04,
+   "ts": "2026-12-08T13:15:59.240159+00:00"
+  },
+  "8840814025dd3009": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-08T13:15:59.240159+00:00"
   }
  }
 }
