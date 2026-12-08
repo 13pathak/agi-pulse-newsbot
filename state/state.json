@@ -1839,20 +1839,12 @@
   "73a3a13fd4747807": "2026-12-08T23:15:48.438866+00:00",
   "7d2d9fe0a0262cf7": "2026-12-08T23:15:48.438866+00:00",
   "fcfedb23a40420ba": "2026-12-08T23:31:01.520311+00:00",
-  "6122b70e6d097486": "2026-12-08T23:31:01.520311+00:00"
+  "6122b70e6d097486": "2026-12-08T23:31:01.520311+00:00",
+  "0436feb8b459b97a": "2026-12-08T23:45:47.174126+00:00",
+  "1bb6c676a24d918a": "2026-12-08T23:45:47.174126+00:00",
+  "b7a779eece6f0559": "2026-12-08T23:45:47.174126+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic and OpenAI accelerate post-quantum cryptography migration timelines",
-   "ts": "2026-12-06T23:31:01.649946+00:00",
-   "importance": 8,
-   "decision": 1.61,
-   "support": 0.93,
-   "post": "Anthropic and OpenAI announced plans to accelerate the migration of their systems to post-quantum cryptography standards by the first half of 2027.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4101362012963846?f=rss",
-   "category": "news"
-  },
   {
    "headline": "US Justice Department finds no evidence against Nvidia and Jensen Huang",
    "ts": "2026-12-07T01:01:10.588642+00:00",
@@ -2743,11 +2735,22 @@
    "source": "Artificial Analysis",
    "url": "https://artificialanalysis.ai/articles/muse-ember-1-1",
    "category": "research"
+  },
+  {
+   "headline": "OpenAI and Microsoft address .NET Framework vulnerability",
+   "ts": "2026-12-08T23:45:47.174126+00:00",
+   "importance": 7,
+   "decision": 1.82,
+   "support": 0.95,
+   "post": "OpenAI stated that Microsoft fixed a critical .NET Framework vulnerability found using Codex and the Daybreak model. OpenAI coordinated the response while the Searchlight team submitted leads.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4104165583783425?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 11
+  "count": 12
  },
  "pages": {
   "https://x.ai/news/introducing-excel-addin": {
@@ -5732,7 +5735,40 @@
    "published": "2026-12-08T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "79ac1566422e6065",
+   "item": {
+    "id": "79ac1566422e6065",
+    "title": "Anthropic job post revealed it's building robots. It was yanked after we asked about it.",
+    "url": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
+    "source": "Business Insider",
+    "image": "https://i.insider.com/6b1876bae826e23b6a9b70c8?format=jpeg",
+    "snippet": "Anthropic sought a security researcher to help protect what it calls \"our in-house robot builds\" and third-party robots. The company is willing to pay more than $400,000 for the role. The listing didn't say what the in-house robots are for or how much of the hardware Anthropic designs itself. Anthropic is building robots in-house, according to a job listing that the company pulled down after Busin…",
+    "published": "2026-12-08T23:40:37+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Anthropic posted job listing for robot security role",
+   "post": "Anthropic sought a security researcher for in-house robot builds with a salary over 400,000 dollars. The company removed the listing after inquiries regarding the hardware.",
+   "editor_note": "Verify if Anthropic has provided any official comment on its in-house robotics work since removing the job post.",
+   "tag": [
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.9,
+   "published_at": "2026-12-08T23:40:37+00:00",
+   "first_seen_at": "2026-12-08T23:45:47.174126+00:00",
+   "expires_at": "2026-12-10T11:40:37+00:00",
+   "decision": 1.78,
+   "priority": 7.09094,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-25T01:08:40.490209+00:00",
@@ -6104,12 +6140,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai": "2026-12-08T20:15:45.821378+00:00",
   "https://allenai.org/blog/specter3": "2026-12-08T20:46:17.843143+00:00",
   "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": "2026-12-08T21:45:44.614292+00:00",
-  "https://artificialanalysis.ai/articles/muse-ember-1-1": "2026-12-08T22:31:11.347001+00:00"
+  "https://artificialanalysis.ai/articles/muse-ember-1-1": "2026-12-08T22:31:11.347001+00:00",
+  "https://36kr.com/newsflashes/4104165583783425?f=rss": "2026-12-08T23:45:47.174126+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 11
+  "takes": 12
  },
  "triage": {
   "a7f779bf445a4aec": {
@@ -27946,6 +27983,56 @@
    "imp": 0.74,
    "ai": 0.65,
    "ts": "2026-12-08T23:31:01.520311+00:00"
+  },
+  "f1e4e42e4c3fecb5": {
+   "imp": 0.47,
+   "ai": 0.2,
+   "ts": "2026-12-08T23:45:47.174126+00:00"
+  },
+  "79ac1566422e6065": {
+   "imp": 1.78,
+   "ai": 0.95,
+   "ts": "2026-12-08T23:45:47.174126+00:00"
+  },
+  "0436feb8b459b97a": {
+   "imp": 1.56,
+   "ai": 0.65,
+   "ts": "2026-12-08T23:45:47.174126+00:00"
+  },
+  "d1f32f9b0298815a": {
+   "imp": 0.2,
+   "ai": 0.07,
+   "ts": "2026-12-08T23:45:47.174126+00:00"
+  },
+  "b7a779eece6f0559": {
+   "imp": 1.82,
+   "ai": 0.89,
+   "ts": "2026-12-08T23:45:47.174126+00:00"
+  },
+  "2994ea7217a56d86": {
+   "imp": 0.11,
+   "ai": 0.01,
+   "ts": "2026-12-08T23:45:47.174126+00:00"
+  },
+  "1ee8a4b90a8b5b54": {
+   "imp": 1.56,
+   "ai": 0.49,
+   "ts": "2026-12-08T23:45:47.174126+00:00"
+  },
+  "14d84b9b9942113d": {
+   "imp": 1.18,
+   "ai": 0.16,
+   "ts": "2026-12-08T23:45:47.174126+00:00"
+  },
+  "1bb6c676a24d918a": {
+   "imp": 1.65,
+   "ai": 0.81,
+   "ts": "2026-12-08T23:45:47.174126+00:00"
+  },
+  "e705cf39a428b142": {
+   "imp": 0.16,
+   "ai": 0.06,
+   "ts": "2026-12-08T23:45:47.174126+00:00"
   }
  }
 }
