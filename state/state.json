@@ -1809,20 +1809,12 @@
   "e76e2cccc9cdb5cb": "2026-12-08T20:15:45.821378+00:00",
   "bf430d9d9955fd88": "2026-12-08T20:31:07.310895+00:00",
   "c03879ec9b22c25f": "2026-12-08T20:31:07.310895+00:00",
-  "7f54199f24ceec73": "2026-12-08T20:31:07.310895+00:00"
+  "7f54199f24ceec73": "2026-12-08T20:31:07.310895+00:00",
+  "76aebb5ab19fb19e": "2026-12-08T20:45:46.507743+00:00",
+  "55e667c252598f98": "2026-12-08T20:45:46.507743+00:00",
+  "68ab7cd517f7c92d": "2026-12-08T20:45:46.507743+00:00"
  },
  "covered": [
-  {
-   "headline": "NSA considers restrictions on AI cryptography research",
-   "ts": "2026-12-06T20:45:49.252286+00:00",
-   "importance": 7,
-   "decision": 2.17,
-   "support": 0.9,
-   "post": "The US National Security Agency is considering broad restrictions on AI-driven cryptography research conducted by AI companies, according to a Reuters report citing two people familiar with the discussions.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
-   "category": "news"
-  },
   {
    "headline": "Anthropic and OpenAI accelerate post-quantum cryptography migration timelines",
    "ts": "2026-12-06T23:31:01.649946+00:00",
@@ -5692,24 +5684,7 @@
   }
  },
  "pending": [],
- "details_queue": [
-  {
-   "url": "https://allenai.org/blog/specter3",
-   "source": "Ai2",
-   "kind": "takes",
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "summary": "SPECTER3 is a family of open embedding models for scientific papers and patents, released alongside SPECTER-Bench for training and evaluating scientific search and patent retrieval systems.",
-   "queued_at": "2026-12-08T20:31:07.310895+00:00",
-   "alternates": [
-    {
-     "url": "https://huggingface.co/blog/allenai/specter3",
-     "source": "Hugging Face"
-    }
-   ],
-   "long": true,
-   "attempts": 1
-  }
- ],
+ "details_queue": [],
  "details_done": {
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-25T01:08:40.490209+00:00",
   "https://www.leiphone.com/category/industrynews/HXbRi8ascVBkUsJP.html": "2026-11-25T02:08:17.726136+00:00",
@@ -6077,12 +6052,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-08/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped": "2026-12-08T19:31:02.723982+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography": "2026-12-08T19:45:51.380890+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips": "2026-12-08T20:01:26.951817+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai": "2026-12-08T20:15:45.821378+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai": "2026-12-08T20:15:45.821378+00:00",
+  "https://allenai.org/blog/specter3": "2026-12-08T20:46:17.843143+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 8
+  "takes": 9
  },
  "triage": {
   "a7f779bf445a4aec": {
@@ -27659,6 +27635,31 @@
    "imp": 0.03,
    "ai": 0.02,
    "ts": "2026-12-08T20:31:07.310895+00:00"
+  },
+  "55e667c252598f98": {
+   "imp": 1.59,
+   "ai": null,
+   "ts": "2026-12-08T20:45:46.507743+00:00"
+  },
+  "68ab7cd517f7c92d": {
+   "imp": 0.87,
+   "ai": null,
+   "ts": "2026-12-08T20:45:46.507743+00:00"
+  },
+  "e96c9448d2cfd76f": {
+   "imp": 0.45,
+   "ai": 0.11,
+   "ts": "2026-12-08T20:45:46.507743+00:00"
+  },
+  "76aebb5ab19fb19e": {
+   "imp": 0.41,
+   "ai": null,
+   "ts": "2026-12-08T20:45:46.507743+00:00"
+  },
+  "2daa7fc6c6c84693": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-08T20:45:46.507743+00:00"
   }
  }
 }
