@@ -1,11 +1,5 @@
 {
  "seen": {
-  "210bdc6ce25ccd1b": "2026-12-01T02:37:22.734942+00:00",
-  "6b131195f554b9da": "2026-12-01T02:37:22.734942+00:00",
-  "179ce343cab0b543": "2026-12-01T02:37:22.734942+00:00",
-  "95cf7ae838eaa1e9": "2026-12-01T02:37:22.734942+00:00",
-  "ded63754395022f9": "2026-12-01T02:37:22.734942+00:00",
-  "771079704fae568d": "2026-12-01T02:37:22.734942+00:00",
   "54001897bb3ac364": "2026-12-01T03:07:32.532087+00:00",
   "481270e4fed2350f": "2026-12-01T03:07:32.532087+00:00",
   "6a5482aa860dc8c6": "2026-12-01T03:07:32.532087+00:00",
@@ -1852,7 +1846,9 @@
   "9c6311eb697f0f48": "2026-12-08T02:01:10.721710+00:00",
   "e9ca8dc5406f66d4": "2026-12-08T02:01:10.721710+00:00",
   "abf8d04730eda93c": "2026-12-08T02:15:43.864081+00:00",
-  "cf6dd9b3b34ab865": "2026-12-08T02:30:56.950924+00:00"
+  "cf6dd9b3b34ab865": "2026-12-08T02:30:56.950924+00:00",
+  "5ede775f9387ca79": "2026-12-08T02:45:52.096910+00:00",
+  "da9db286ffc1530d": "2026-12-08T02:45:52.096910+00:00"
  },
  "covered": [
   {
@@ -2371,11 +2367,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4102882328905473?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Tsinghua University researchers present Vidu S3 models",
+   "ts": "2026-12-08T02:45:52.096910+00:00",
+   "importance": 7,
+   "decision": 1.67,
+   "support": 0.82,
+   "post": "Researchers at Tsinghua University released Vidu S3, a model family for real-time character interaction, video editing, and code-driven gaming on consumer hardware. Model weights become available on Hugging Face and GitHub starting December 7, 2026.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.05429",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://claude.com/resources/articles/claude-for-financial-advisors": {
@@ -5720,49 +5727,15 @@
   "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": "2026-12-07T21:45:47.439224+00:00",
   "https://inc42.com/buzz/cortex-to-invest-%e2%82%b960000-cr-to-build-ai-data-centres-in-maharashtra": "2026-12-07T23:15:42.750582+00:00",
   "https://36kr.com/newsflashes/4102765133907720?f=rss": "2026-12-07T23:31:00.966557+00:00",
-  "https://36kr.com/newsflashes/4102882328905473?f=rss": "2026-12-08T01:15:44.442051+00:00"
+  "https://36kr.com/newsflashes/4102882328905473?f=rss": "2026-12-08T01:15:44.442051+00:00",
+  "https://arxiv.org/abs/2612.05429": "2026-12-08T02:45:52.096910+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "27876bbcf1c8941f": {
-   "imp": 0.68,
-   "ai": 0.31,
-   "ts": "2026-11-30T02:37:23.242004+00:00"
-  },
-  "47d098257c6a07e4": {
-   "imp": 0.48,
-   "ai": 0.11,
-   "ts": "2026-11-30T02:37:23.242004+00:00"
-  },
-  "99760977f60a861e": {
-   "imp": 1.54,
-   "ai": 0.87,
-   "ts": "2026-11-30T02:37:23.242004+00:00"
-  },
-  "e1f31feb0cc5dad7": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-11-30T02:37:23.242004+00:00"
-  },
-  "0e58a7d4da9e978b": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-30T02:37:23.242004+00:00"
-  },
-  "cf460b2143f81150": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-11-30T02:37:23.242004+00:00"
-  },
-  "b6ab64479bee5287": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-11-30T02:37:23.242004+00:00"
-  },
   "3ef57e776704b985": {
    "imp": 1.03,
    "ai": 0.62,
@@ -26912,6 +26885,26 @@
    "imp": 0.08,
    "ai": 0.01,
    "ts": "2026-12-08T02:30:56.950924+00:00"
+  },
+  "5ede775f9387ca79": {
+   "imp": 1.56,
+   "ai": 0.92,
+   "ts": "2026-12-08T02:45:52.096910+00:00"
+  },
+  "da9db286ffc1530d": {
+   "imp": 1.67,
+   "ai": null,
+   "ts": "2026-12-08T02:45:52.096910+00:00"
+  },
+  "c12aadf35077211d": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-08T02:45:52.096910+00:00"
+  },
+  "6538123f49d8a5c3": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-08T02:45:52.096910+00:00"
   }
  }
 }
