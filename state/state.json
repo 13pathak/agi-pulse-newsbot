@@ -1778,7 +1778,8 @@
   "696c49d8460370ba": "2026-12-08T18:45:55.237695+00:00",
   "3218823c9bcd185a": "2026-12-08T19:01:19.047712+00:00",
   "fe36ac68ee422852": "2026-12-08T19:01:19.047712+00:00",
-  "754c6dfe620cbc6c": "2026-12-08T19:01:19.047712+00:00"
+  "754c6dfe620cbc6c": "2026-12-08T19:01:19.047712+00:00",
+  "51dbdfa377c414f5": "2026-12-08T19:15:46.805242+00:00"
  },
  "covered": [
   {
@@ -2605,19 +2606,24 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say",
    "category": "news"
+  },
+  {
+   "headline": "NSA warns foreign actors target US AI labs",
+   "ts": "2026-12-08T19:15:46.805242+00:00",
+   "importance": 7,
+   "decision": 1.92,
+   "support": 0.97,
+   "post": "The US National Security Agency stated that foreign actors are actively targeting leading American artificial intelligence companies.",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 3
+  "count": 4
  },
  "pages": {
-  "https://x.ai/news/introducing-google-workspace-addon": {
-   "title": "Grok in Google Workspace",
-   "desc": "Use the Grok add-on for Google Workspace to work directly in Sheets, Slides, and Docs.",
-   "image": "https://media.x.ai/v1/website/grok-in-google-workspace-og-129ad993.png",
-   "published": "2026-07-24T00:00:00+00:00"
-  },
   "https://x.ai/news/workflows": {
    "title": "Workflows in Grok Build",
    "desc": "Grok Build can now write and run workflows: orchestration scripts that fan a task out across hundreds of parallel agents, verify the results, and report back in one background run.",
@@ -5591,41 +5597,15 @@
    "desc": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.",
    "image": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og",
    "published": "2026-12-08T00:00:00+00:00"
+  },
+  "https://x.ai/news/grok-github-copilot": {
+   "title": "Grok 4.5 in GitHub Copilot",
+   "desc": "Grok 4.5, our smartest coding model, is now available in GitHub Copilot.",
+   "image": "https://spacexsi.com/images/news-covers/og/grok-github-copilot.png",
+   "published": "2026-07-28T00:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "51dbdfa377c414f5",
-   "item": {
-    "id": "51dbdfa377c414f5",
-    "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
-    "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "image": "",
-    "snippet": "Statement comes amid growing concerns over cyber security",
-    "published": "2026-12-08T17:36:02+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "NSA warns foreign actors target US AI labs",
-   "post": "The US National Security Agency stated that foreign actors are actively targeting leading American artificial intelligence companies.",
-   "editor_note": "Confirm specific threat vectors or targets cited in the NSA statement.",
-   "tag": [
-    "NSA"
-   ],
-   "region": "global",
-   "support": 0.97,
-   "published_at": "2026-12-08T17:36:02+00:00",
-   "first_seen_at": "2026-12-08T17:45:48.636332+00:00",
-   "expires_at": "2026-12-10T05:36:02+00:00",
-   "decision": 1.92,
-   "priority": 7.67917,
-   "selection_reason": "Time-sensitive story; waiting 1.3h"
-  },
   {
    "id": "3c523a7e3fec39c2",
    "item": {
@@ -5655,8 +5635,8 @@
    "first_seen_at": "2026-12-08T18:31:10.253137+00:00",
    "expires_at": "2026-12-10T06:18:55+00:00",
    "decision": 1.91,
-   "priority": 7.648439,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "priority": 7.656809,
+   "selection_reason": "Time-sensitive story; waiting 0.7h"
   },
   {
    "id": "9a6c375ee8b7d18c",
@@ -5687,7 +5667,7 @@
    "first_seen_at": "2026-12-08T18:45:55.237695+00:00",
    "expires_at": "2026-12-10T06:31:40+00:00",
    "decision": 1.86,
-   "priority": 7.622311,
+   "priority": 7.630681,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -5720,7 +5700,7 @@
    "first_seen_at": "2026-12-08T19:01:19.047712+00:00",
    "expires_at": "2026-12-10T04:52:55+00:00",
    "decision": 1.67,
-   "priority": 7.497222,
+   "priority": 7.505591,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -5789,8 +5769,8 @@
    "first_seen_at": "2026-12-08T18:31:10.253137+00:00",
    "expires_at": "2026-12-09T17:28:15+00:00",
    "decision": 1.98,
-   "priority": 6.814983,
-   "selection_reason": "Editorial importance; waiting 0.5h"
+   "priority": 6.823352,
+   "selection_reason": "Editorial importance; waiting 0.7h"
   }
  ],
  "details_queue": [],
@@ -6156,12 +6136,13 @@
   "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals": "2026-12-08T17:45:48.636332+00:00",
   "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed": "2026-12-08T18:31:10.253137+00:00",
   "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world": "2026-12-08T18:46:22.753630+00:00",
-  "https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say": "2026-12-08T19:01:19.047712+00:00"
+  "https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say": "2026-12-08T19:01:19.047712+00:00",
+  "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1": "2026-12-08T19:15:46.805242+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 3
+  "takes": 4
  },
  "triage": {
   "a7f779bf445a4aec": {
