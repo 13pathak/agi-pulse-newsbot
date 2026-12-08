@@ -1766,7 +1766,11 @@
   "de422f8beca9d910": "2026-12-08T13:45:47.243081+00:00",
   "0dbc1a0270e7c997": "2026-12-08T13:45:47.243081+00:00",
   "1d57f0c6bde26bb9": "2026-12-08T13:45:47.243081+00:00",
-  "d17efb7db1f902b7": "2026-12-08T13:45:47.243081+00:00"
+  "d17efb7db1f902b7": "2026-12-08T13:45:47.243081+00:00",
+  "54be3289509de371": "2026-12-08T14:01:21.844133+00:00",
+  "6ef683c0e465a972": "2026-12-08T14:01:21.844133+00:00",
+  "adb0fe41808b9299": "2026-12-08T14:01:21.844133+00:00",
+  "664af87e9b32d275": "2026-12-08T14:01:21.844133+00:00"
  },
  "covered": [
   {
@@ -2494,11 +2498,22 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.07585",
    "category": "paper"
+  },
+  {
+   "headline": "LoopMax speculative decoding framework for looped Transformers",
+   "ts": "2026-12-08T14:01:21.844133+00:00",
+   "importance": 7,
+   "decision": 1.37,
+   "support": 0.96,
+   "post": "Researchers at the National University of Singapore introduced LoopMax, a speculative decoding framework for looped Transformers that reuses pretrained weights and prefix KV cache to accelerate decoding.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.11533",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 35
+  "count": 36
  },
  "pages": {
   "https://www.sarvam.ai/blogs/sarvam-vision": {
@@ -5482,43 +5497,7 @@
    "published": "2026-12-02T01:05:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "664af87e9b32d275",
-   "item": {
-    "id": "664af87e9b32d275",
-    "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
-    "url": "https://arxiv.org/abs/2612.11533",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: National University of Singapore. Authors: Haiquan Lu, Zigeng Chen, Xinchao Wang. Upvotes: 35. Abstract: Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but mismatches between draft predictions and the full-depth target can shorten the accepted prefix and limit speedups. In this paper, we introduce LoopMax, a new speculative decoding framework designed specifically for looped Transformers. Our core idea is to reuse the target model's pretrained weights and final-loop prefix KV cache to draft multiple tokens in parallel at shallow depth. We also introduce speculative verification across recurrent depths in looped transformers, which allows the drafter to propose several blocks for a single full-depth verification pass and substantially increases the mean acceptance length. Across three looped transformers and seven benchmarks, LoopMax accelerates auto-regressive decoding by 9.9x on average, achieving 1.9x the speedup of DFlash and 2.8x that of LoopSpec. Its mean acceptance length exceeds 16 tokens, 2.8x and 3.5x those of DFlash and LoopSpec, respectively.",
-    "published": "2026-12-08T00:00:00+00:00",
-    "upvotes": 35,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11533.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "LoopMax speculative decoding framework for looped Transformers",
-   "post": "Researchers at the National University of Singapore introduced LoopMax, a speculative decoding framework for looped Transformers that reuses pretrained weights and prefix KV cache to accelerate decoding.",
-   "editor_note": "Verify the claimed 9.9x average decoding speedup and testing benchmarks from the abstract.",
-   "tag": [
-    "National University of Singapore",
-    "Haiquan Lu"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-08T00:00:00+00:00",
-   "first_seen_at": "2026-12-08T13:45:47.243081+00:00",
-   "expires_at": "2026-12-12T00:00:00+00:00",
-   "decision": 1.37,
-   "priority": 6.813301,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://inc42.com/buzz/aidenai-nets-32-mn-to-scale-enterprise-ai-workflows": "2026-11-24T15:38:19.247143+00:00",
@@ -5878,12 +5857,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities": "2026-12-08T12:31:05.642392+00:00",
   "https://analyticsindiamag.com/ai-news/infosys-partners-with-titan-group-on-ai-led-digital-transformation": "2026-12-08T12:45:46.209630+00:00",
   "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html": "2026-12-08T13:33:02.035368+00:00",
-  "https://arxiv.org/abs/2612.07585": "2026-12-08T13:46:33.860193+00:00"
+  "https://arxiv.org/abs/2612.07585": "2026-12-08T13:46:33.860193+00:00",
+  "https://arxiv.org/abs/2612.11533": "2026-12-08T14:01:21.844133+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 33
+  "takes": 34
  },
  "triage": {
   "55ddde73d91cda0e": {
@@ -27305,6 +27285,31 @@
    "imp": 0.07,
    "ai": 0.02,
    "ts": "2026-12-08T13:45:47.243081+00:00"
+  },
+  "6ef683c0e465a972": {
+   "imp": 1.28,
+   "ai": null,
+   "ts": "2026-12-08T14:01:21.844133+00:00"
+  },
+  "adb0fe41808b9299": {
+   "imp": 1.05,
+   "ai": 0.85,
+   "ts": "2026-12-08T14:01:21.844133+00:00"
+  },
+  "54be3289509de371": {
+   "imp": 2.44,
+   "ai": 0.97,
+   "ts": "2026-12-08T14:01:21.844133+00:00"
+  },
+  "c5872c553682d796": {
+   "imp": 0.1,
+   "ai": 0.07,
+   "ts": "2026-12-08T14:01:21.844133+00:00"
+  },
+  "edf84d4eca959658": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-08T14:01:21.844133+00:00"
   }
  }
 }
