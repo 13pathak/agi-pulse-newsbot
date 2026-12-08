@@ -1123,16 +1123,22 @@ def call_gemini(prompt: str, api_key: str, models: list[str]) -> dict:
             log.warning("Gemini model %s not found (retired or misspelled) — update config.yaml", model)
             continue
         r.raise_for_status()
-        break
-    else:
-        if missing and not problems:
-            raise RuntimeError(f"none of the configured Gemini models exist: {', '.join(missing)}")
-        raise GeminiUnavailable("; ".join(problems + [f"{m}: not found" for m in missing]))
-    data = r.json()
-    parts = data["candidates"][0]["content"]["parts"]
-    text = "".join(p.get("text", "") for p in parts).strip()
-    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
-    return json.loads(text)
+        # A reply that isn't one JSON object (a backup model once sent a bare list) counts
+        # as this model failing: try the next one rather than crash the run.
+        try:
+            parts = r.json()["candidates"][0]["content"]["parts"]
+            text = "".join(p.get("text", "") for p in parts).strip()
+            data = json.loads(re.sub(r"^```(?:json)?\s*|\s*```$", "", text))
+        except (KeyError, IndexError, TypeError, AttributeError, ValueError):
+            problems.append(f"{model}: incomplete response")
+        else:
+            if isinstance(data, dict):
+                return data
+            problems.append(f"{model}: unexpected JSON ({type(data).__name__})")
+        log.warning("%s; trying the next model", problems[-1])
+    if missing and not problems:
+        raise RuntimeError(f"none of the configured Gemini models exist: {', '.join(missing)}")
+    raise GeminiUnavailable("; ".join(problems + [f"{m}: not found" for m in missing]))
 
 
 DECISIONS_URL = "https://generativelanguage.googleapis.com/v1beta/decisions"

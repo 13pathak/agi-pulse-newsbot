@@ -587,6 +587,24 @@ def test_gemini_all_models_retired_fails_loudly(monkeypatch):
         newsbot.call_gemini("p", "k", ["old1", "old2", "old1", None])
 
 
+def test_a_reply_that_is_not_one_json_object_moves_on_to_the_next_model(monkeypatch):
+    # A backup model once answered with a bare list, which crashed the run in select_picks.
+    def reply(text):
+        return Resp(payload={"candidates": [{"content": {"parts": [{"text": text}]}}]})
+    replies = {"lister": reply('[{"n": 1}]'), "broken": reply("{not json"), "good": reply('{"picks": []}')}
+    calls = []
+
+    def post(url, **kw):
+        model = url.split("/models/")[1].split(":")[0]
+        calls.append(model)
+        return replies[model]
+    monkeypatch.setattr(newsbot.requests, "post", post)
+    assert newsbot.call_gemini("p", "k", ["lister", "broken", "good"]) == {"picks": []}
+    assert calls == ["lister", "broken", "good"]
+    with pytest.raises(newsbot.GeminiUnavailable, match="unexpected JSON"):
+        newsbot.call_gemini("p", "k", ["lister", "broken"])   # the run keeps its candidates for next time
+
+
 HF_PAYLOAD = [
     {"publishedAt": "2026-11-06T05:00:00.000Z",
      "paper": {"id": "2611.00001", "title": "Tiny Model Beats Giant", "upvotes": 85,
