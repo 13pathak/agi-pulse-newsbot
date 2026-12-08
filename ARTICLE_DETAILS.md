@@ -94,9 +94,11 @@ composer for the next one.
 - If the message would pass Telegram's 4,096-character limit, the facts are left
   out; if it is still too long, the news draft goes alone.
 - With a picture, the message is too long for a photo caption (1,024 characters), so
-  the picture arrives as its own photo just above the message, ready to save or
-  copy. A rejected or slow picture never holds up the text, and if the text fails
-  after the picture went out, the retry sends only the text.
+  the picture is shown as a large link preview at the top of the same message: each
+  story is one message. Tap the preview to open the picture full size and save it.
+  Telegram fetches the picture itself; if it refuses it, the text goes out without
+  it, and if Telegram can't load it, the message simply has no preview. Short drafts
+  still come as a photo with the draft as its caption.
 - Official stories below the pack threshold, or past the daily pack limit, get
   takes in the thread instead of a pack. Stories that get a full pack still receive it as separate
   messages after the news draft: a pack (pictures, 5–6 details and 5 drafts) is too

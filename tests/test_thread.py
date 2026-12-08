@@ -126,34 +126,33 @@ def test_facts_are_dropped_before_the_message_gets_too_long():
     assert "Facts for another reply" in short and "verify" in short
 
 
-def test_long_message_sends_its_picture_as_a_photo_above_it(monkeypatch):
+def test_long_message_shows_its_picture_large_at_the_top_of_one_message(monkeypatch):
     calls = []
     monkeypatch.setattr(newsbot.requests, "post", lambda url, **kw: calls.append((url, kw["json"])) or Resp())
     newsbot.send_telegram("t", "1", "x" * 1500, [], photo="https://img.test/a.png")
-    assert [url.rsplit("/", 1)[1] for url, _ in calls] == ["sendPhoto", "sendMessage"]
-    assert calls[0][1] == {"chat_id": "1", "photo": "https://img.test/a.png"}   # no caption
-    assert calls[1][1]["link_preview_options"] == {"is_disabled": True}
+    assert [url.rsplit("/", 1)[1] for url, _ in calls] == ["sendMessage"]    # one message, not photo + text
+    assert calls[0][1]["link_preview_options"] == {"url": "https://img.test/a.png", "prefer_large_media": True,
+                                                   "show_above_text": True}
     newsbot.send_telegram("t", "1", "short", [], photo="https://img.test/a.png")
-    assert calls[2][0].endswith("/sendPhoto") and calls[2][1]["caption"] == "short"   # short drafts: caption
+    assert calls[1][0].endswith("/sendPhoto") and calls[1][1]["caption"] == "short"   # short drafts: caption
+    newsbot.send_telegram("t", "1", "x" * 1500, [])
+    assert calls[2][1]["link_preview_options"] == {"is_disabled": True}             # no picture: no preview
 
 
-def test_a_bad_picture_never_stops_a_long_message(monkeypatch):
-    calls = []
+def test_a_refused_picture_preview_never_stops_a_long_message(monkeypatch):
+    sent = []
 
     def post(url, json=None, **kw):
-        calls.append(url.rsplit("/", 1)[1])
-        if url.endswith("/sendPhoto"):
-            if len(calls) == 1:
-                raise newsbot.requests.ReadTimeout("slow image host")
+        sent.append(json["link_preview_options"])
+        if "url" in json["link_preview_options"]:
             return Resp(status=400, payload={"description": "Bad Request: wrong type of the web page content"})
         return Resp()
     monkeypatch.setattr(newsbot.requests, "post", post)
-    newsbot.send_telegram("t", "1", "x" * 1500, [], photo="https://slow.test/a.png")
     newsbot.send_telegram("t", "1", "x" * 1500, [], photo="https://bad.test/a.png")
-    assert calls == ["sendPhoto", "sendMessage", "sendPhoto", "sendMessage"]
+    assert sent[-1] == {"is_disabled": True} and len(sent) == 2      # the text went out without the picture
 
 
-def test_picture_is_not_sent_twice_when_the_text_fails(env, monkeypatch):
+def test_a_dropped_long_message_is_sent_again_whole_next_run(env, monkeypatch):
     from test_queue import pick as queued_pick, state as empty_state
     takes_on(env, max_drafts_per_run=1, attach_images=True, picture_check=False)
     builder(monkeypatch, {**TAKES, "check": "A long claim to verify. " * 40})   # past the caption limit
@@ -166,16 +165,15 @@ def test_picture_is_not_sent_twice_when_the_text_fails(env, monkeypatch):
     calls = []
 
     def post(url, json=None, **kw):
-        calls.append(url.rsplit("/", 1)[1])
-        if calls == ["sendPhoto", "sendMessage"]:
+        calls.append((url.rsplit("/", 1)[1], json["link_preview_options"].get("url")))
+        if len(calls) == 1:
             raise newsbot.requests.ConnectionError("dropped")
         return Resp()
     monkeypatch.setattr(newsbot.requests, "post", post)
-    code = run(env)
-    assert calls[:2] == ["sendPhoto", "sendMessage"] and code == 1
-    assert json.loads(env["state"].read_text())["pending"][0]["text_only"] is True
+    assert run(env) == 1
+    assert "text_only" not in json.loads(env["state"].read_text())["pending"][0]
     assert run(env, NOW + timedelta(minutes=30)) == 0
-    assert calls == ["sendPhoto", "sendMessage", "sendMessage"]   # the retry sends only the text
+    assert calls == [("sendMessage", "https://img.test/a.png")] * 2   # one message each time, picture included
 
 
 def test_every_post_is_tap_to_copy():

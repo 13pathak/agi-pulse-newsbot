@@ -1919,14 +1919,18 @@ def send_telegram(token: str, chat_id: str, text: str, buttons: list[list[dict]]
     """
     api = f"https://api.telegram.org/bot{token}"
     if photo and len(text) > 1024:
-        # Too long for a caption (a thread message): the picture goes as its own photo
-        # just above the text, so it can be saved or copied like any Telegram photo.
-        send_photo_alone(api, chat_id, photo)
+        # Too long for a caption (a thread message): the picture is shown as a large
+        # preview at the top of the same message, so each story is one message. Telegram
+        # fetches the picture itself; if it can't, the text arrives without it.
         try:
+            send_text(api, chat_id, text, buttons, preview=photo)
+        except TelegramError as e:
+            # Any other refusal may be the picture (Telegram's preview errors vary): try once
+            # without it. If the text itself was the problem, that send fails the same way.
+            if e.destination_or_throttle or e.status != 400:
+                raise
+            log.warning("Telegram refused the picture preview (%s); sending text only", e)
             send_text(api, chat_id, text, buttons)
-        except (TelegramError, requests.RequestException) as e:
-            e.photo_delivered = True   # don't send the picture again with the retry
-            raise
         return
     if photo:
         try:
@@ -1945,31 +1949,18 @@ def send_telegram(token: str, chat_id: str, text: str, buttons: list[list[dict]]
     send_text(api, chat_id, text, buttons)
 
 
-def send_text(api: str, chat_id: str, text: str, buttons: list[list[dict]]) -> None:
+def send_text(api: str, chat_id: str, text: str, buttons: list[list[dict]], preview: str = "") -> None:
+    """A text message. With `preview` (a picture's URL), that picture is shown large
+    above the text; otherwise link previews are off."""
+    options = ({"url": preview, "prefer_large_media": True, "show_above_text": True} if preview
+               else {"is_disabled": True})
     r = requests.post(f"{api}/sendMessage", timeout=20, json={
         "chat_id": chat_id, "text": text, "parse_mode": "HTML",
-        "link_preview_options": {"is_disabled": True},
+        "link_preview_options": options,
         "reply_markup": {"inline_keyboard": buttons},
     })
     if not r.ok:
         raise TelegramError.from_response(r)
-
-
-def send_photo_alone(api: str, chat_id: str, photo: str) -> None:
-    """A picture without caption, ahead of a long draft. A picture problem never stops
-    the draft: a rejected or slow picture is logged and the text goes on its own.
-    Destination, rate-limit and service errors still stop delivery, as for any send."""
-    try:
-        r = requests.post(f"{api}/sendPhoto", timeout=30, json={"chat_id": chat_id, "photo": photo})
-    except requests.ReadTimeout:
-        log.warning("picture send timed out (it may still arrive); sending the draft")
-        return
-    if r.ok:
-        return
-    error = TelegramError.from_response(r)
-    if not (error.photo_rejected or error.rejected):
-        raise error
-    log.warning("Telegram rejected the picture (%s); sending the draft without it", error)
 
 
 def retire_undeliverable(state: dict, pick: dict, now: datetime, error: Exception) -> None:
@@ -2180,8 +2171,6 @@ def run(dry_run: bool = False, now: datetime | None = None,
                 takes = None
                 pick.pop("takes_pack", None)
                 buttons = thread_buttons(post, None, lead, it["url"])
-                if getattr(e, "photo_delivered", False):
-                    photo = ""   # the picture already went out above the refused message
                 send_telegram(token, chat_id, telegram_message(pick, post, bool(photo), handles=handles),
                               buttons, photo)
         except (TelegramError, requests.RequestException) as e:
@@ -2191,8 +2180,6 @@ def run(dry_run: bool = False, now: datetime | None = None,
                 retire_undeliverable(state, pick, now, e)
                 save_state(state, now, state_path)
                 continue   # this draft is the problem; try the next one
-            if getattr(e, "photo_delivered", False):
-                pick["text_only"] = True   # the picture went out; the retry sends only the text
             if isinstance(e, PhotoTimeout):
                 # The picture may have been delivered, so don't resend now; next run
                 # sends text only, so a bad image host can't block the queue.
