@@ -1,18 +1,5 @@
 {
  "seen": {
-  "cce51b08c361fdd1": "2026-12-01T10:07:26.254712+00:00",
-  "f3a7aa9007af7694": "2026-12-01T10:07:26.254712+00:00",
-  "7b1dc8f5bd373d7e": "2026-12-01T10:07:26.254712+00:00",
-  "492bc18c8a326d95": "2026-12-01T10:07:26.254712+00:00",
-  "b4253bec739ebb3e": "2026-12-01T10:07:26.254712+00:00",
-  "c9a863d71d7c7002": "2026-12-01T10:07:26.254712+00:00",
-  "03d1001125ea0fa5": "2026-12-01T10:07:26.254712+00:00",
-  "e3d96adeae71e185": "2026-12-01T10:07:26.254712+00:00",
-  "e6459442774622fb": "2026-12-01T10:07:26.254712+00:00",
-  "b1f0317478cb5748": "2026-12-01T10:07:26.254712+00:00",
-  "f53c8a8fcfa56ce1": "2026-12-01T10:07:26.254712+00:00",
-  "02909e8a738df338": "2026-12-01T10:07:26.254712+00:00",
-  "f03f75f8b3d38afb": "2026-12-01T10:07:26.254712+00:00",
   "63c1a6bc34181006": "2026-12-01T10:37:23.367102+00:00",
   "d1e5c84e59e957fe": "2026-12-01T10:37:23.367102+00:00",
   "980f5a5347002d7c": "2026-12-01T10:37:23.367102+00:00",
@@ -1799,7 +1786,9 @@
   "4fb5b2539444f827": "2026-12-08T09:45:48.070298+00:00",
   "d174a837ef90e1b7": "2026-12-08T10:01:16.280353+00:00",
   "e64ae9f35a39bb80": "2026-12-08T10:01:16.280353+00:00",
-  "3c6d110b49adab05": "2026-12-08T10:01:16.280353+00:00"
+  "3c6d110b49adab05": "2026-12-08T10:01:16.280353+00:00",
+  "3cee33bdee097900": "2026-12-08T10:15:50.580504+00:00",
+  "fba14da24240759b": "2026-12-08T10:15:50.580504+00:00"
  },
  "covered": [
   {
@@ -2450,11 +2439,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4103158546187776?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Beijing launches pilot commercial insurance for L2 to L4 autonomous vehicles",
+   "ts": "2026-12-08T10:15:50.580504+00:00",
+   "importance": 7,
+   "decision": 1.14,
+   "support": 0.84,
+   "post": "Beijing launched China's first commercial insurance pilot for intelligent connected vehicles, covering Level 2 to Level 4 autonomous driving across 372 models from eight automakers, including Xiaomi, Li Auto, and Nio.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4103417378850310?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 24
+  "count": 25
  },
  "pages": {
   "https://artificialanalysis.ai/articles/reflection-beam": {
@@ -5443,6 +5443,38 @@
  },
  "pending": [
   {
+   "id": "ca0016297fab8b1c",
+   "item": {
+    "id": "ca0016297fab8b1c",
+    "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+    "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+    "source": "The New York Times",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08SCI-AI-MONITORING-pzhl/08SCI-AI-MONITORING-pzhl-mediumSquareAt3X.jpg",
+    "snippet": "OpenAI recently created what it calls a “Control Room,” which is designed to automatically shut down training runs and tests when unwanted behavior is detected.",
+    "published": "2026-12-08T10:01:57+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "OpenAI builds automated Control Room to halt unsafe model training",
+   "post": "OpenAI created an internal system called Control Room that automatically halts model training and testing whenever unexpected agent actions are flagged, according to The New York Times.",
+   "editor_note": "Verify whether Control Room is currently operational across all training workloads or still in testing.",
+   "tag": [
+    "OpenAI"
+   ],
+   "region": "global",
+   "support": 0.93,
+   "published_at": "2026-12-08T10:01:57+00:00",
+   "first_seen_at": "2026-12-08T10:15:50.580504+00:00",
+   "expires_at": "2026-12-09T22:01:57+00:00",
+   "decision": 2.33,
+   "priority": 7.770235,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
    "id": "124f4c43fbd4e4bf",
    "item": {
     "id": "124f4c43fbd4e4bf",
@@ -5472,8 +5504,8 @@
    "first_seen_at": "2026-12-08T09:45:48.070298+00:00",
    "expires_at": "2026-12-09T21:42:39+00:00",
    "decision": 1.55,
-   "priority": 7.52416,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.532593,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "3d4472f8051de403",
@@ -5505,8 +5537,8 @@
    "first_seen_at": "2026-12-08T09:45:48.070298+00:00",
    "expires_at": "2026-12-09T21:36:46+00:00",
    "decision": 1.79,
-   "priority": 7.101437,
-   "selection_reason": "Editorial importance"
+   "priority": 7.109869,
+   "selection_reason": "Editorial importance; waiting 0.5h"
   },
   {
    "id": "d17efb7db1f902b7",
@@ -5541,13 +5573,12 @@
    "first_seen_at": "2026-12-08T07:45:49.144714+00:00",
    "expires_at": "2026-12-12T00:00:00+00:00",
    "decision": 1.52,
-   "priority": 7.043375,
-   "selection_reason": "Editorial importance; waiting 2.3h"
+   "priority": 7.056024,
+   "selection_reason": "Editorial importance; waiting 2.5h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://36kr.com/newsflashes/4083586155833729?f=rss": "2026-11-24T10:09:47.982718+00:00",
   "https://www.wired.com/story/ai-solved-maths-most-famous-problem": "2026-11-24T10:38:15.756600+00:00",
   "https://36kr.com/newsflashes/4083638440356233?f=rss": "2026-11-24T11:38:29.890613+00:00",
   "https://analyticsindiamag.com/ai-news/crowdstrike-to-buy-zscaler-for-44-billion-as-ai-raises-stakes-for-cyber-defence": "2026-11-24T12:07:53.307646+00:00",
@@ -5900,109 +5931,15 @@
   "https://36kr.com/newsflashes/4103283688130056?f=rss": "2026-12-08T08:45:48.005439+00:00",
   "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai": "2026-12-08T09:01:21.557340+00:00",
   "https://www.medianama.com/2026/12/223-ai-startup-comify-funding-lenskart-us": "2026-12-08T09:15:50.497228+00:00",
-  "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark": "2026-12-08T09:45:48.070298+00:00"
+  "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark": "2026-12-08T09:45:48.070298+00:00",
+  "https://36kr.com/newsflashes/4103417378850310?f=rss": "2026-12-08T10:20:07.432408+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 22
+  "takes": 23
  },
  "triage": {
-  "6a6234a440863864": {
-   "imp": 1.29,
-   "ai": 0.93,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "e617d292c20fbb41": {
-   "imp": 1.09,
-   "ai": 0.55,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "f28c4842429fceda": {
-   "imp": 1.36,
-   "ai": 0.95,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "a3157ab76c73003b": {
-   "imp": 1.68,
-   "ai": 0.98,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "c1e60cbdbe39f27a": {
-   "imp": 1.74,
-   "ai": 0.95,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "853ed19fb136e89a": {
-   "imp": 1.92,
-   "ai": 0.95,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "c2a7d7c98b57e2b3": {
-   "imp": 0.05,
-   "ai": 0.03,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "83a238c0195db818": {
-   "imp": 0.05,
-   "ai": 0.03,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "a3ec3f02972293e2": {
-   "imp": 0.04,
-   "ai": 0.03,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "d4018df1971f7dd5": {
-   "imp": 0.05,
-   "ai": 0.03,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "fff1d6a6afef6b78": {
-   "imp": 0.37,
-   "ai": 0.07,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "fa50e6a98e652c18": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "a3d2e80e1036ba04": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "365c2f1432b9f333": {
-   "imp": 0.21,
-   "ai": 0.04,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "5fb3aa07d5b7659b": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "fbee0cf2224ccdb0": {
-   "imp": 0.04,
-   "ai": 0.03,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "f895693f16fdcff1": {
-   "imp": 0.65,
-   "ai": 0.13,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "5c2badf45af02b71": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
-  "9eee100eb7961e0c": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-11-30T10:07:24.628552+00:00"
-  },
   "5c07723381f685d8": {
    "imp": 0.62,
    "ai": null,
@@ -27242,6 +27179,96 @@
    "imp": 0.14,
    "ai": 0.03,
    "ts": "2026-12-08T10:01:16.280353+00:00"
+  },
+  "ca0016297fab8b1c": {
+   "imp": 2.33,
+   "ai": 0.98,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "3cee33bdee097900": {
+   "imp": 1.14,
+   "ai": 0.72,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "aa27d22275b01208": {
+   "imp": 0.18,
+   "ai": 0.05,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "fba14da24240759b": {
+   "imp": 1.14,
+   "ai": 0.62,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "3bf468492bc5b81c": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "3fe2da04d7065fe5": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "f89406112815256d": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "f98da8417ed13c51": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "2ea1f839e13716fd": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "d78a702584281298": {
+   "imp": 0.11,
+   "ai": 0.01,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "3df7a66eb3bc7b72": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "27705dc983544b0c": {
+   "imp": 0.15,
+   "ai": 0.04,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "7ed425d8a42d30c7": {
+   "imp": 0.15,
+   "ai": 0.02,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "66bf39a7ed0dc1ff": {
+   "imp": 0.19,
+   "ai": 0.05,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "bd46faa5ffac688d": {
+   "imp": 0.1,
+   "ai": 0.04,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "f66f3cf377a1d7c5": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "cd8a318059eb5e0a": {
+   "imp": 0.37,
+   "ai": 0.13,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
+  },
+  "2bb451ede44b68b6": {
+   "imp": 0.2,
+   "ai": 0.06,
+   "ts": "2026-12-08T10:15:50.580504+00:00"
   }
  }
 }
