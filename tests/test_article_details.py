@@ -197,7 +197,7 @@ def test_light_pack_uses_summary_when_article_is_unreadable(monkeypatch):
 
     monkeypatch.setattr(ad, "fetch_article", unreadable)
     monkeypatch.setattr(ad, "download_images", lambda c: pytest.fail("takes send no pictures"))
-    monkeypatch.setattr(ad, "call_gemini", lambda prompt, imgs, key, models: seen.update(prompt=prompt) or raw())
+    monkeypatch.setattr(ad, "call_gemini", lambda prompt, imgs, key, models, first_tries=2: seen.update(prompt=prompt) or raw())
     item = {"url": "https://paywall.test/a", "source": "Paper", "title": "Model 5.2 launch",
             "summary": "It costs $8 per million tokens, is 30% faster and scores 69.9% on Coding v2, the firm says."}
     result = ad.build_for_entry(item, "k", {}, True)
@@ -221,7 +221,7 @@ def test_takes_are_written_from_the_first_outlet_that_can_be_read(monkeypatch):
         return {**article(), "url": url, "images": []}
 
     monkeypatch.setattr(ad, "fetch_article", fetch)
-    monkeypatch.setattr(ad, "call_gemini", lambda *a: {"posts": [{"text": "Model 5.2 costs $8. Is that enough?"}]})
+    monkeypatch.setattr(ad, "call_gemini", lambda *a, **kw: {"posts": [{"text": "Model 5.2 costs $8. Is that enough?"}]})
     item = {"url": "https://paywalled.test/a", "source": "Paper", "title": "Model 5.2 launch",
             "summary": "Model 5.2 costs $8 per million tokens, the company says. " * 3,
             "alternates": [{"url": "https://paywalled.test/b", "source": "Other paper"},
@@ -410,9 +410,9 @@ def test_judge_reorders_and_survives_failures(monkeypatch):
     posts = [{"text": "a"}, {"text": "b"}, {"text": "c"}]
     scores = {"scores": [{"n": 1, "human": 9, "clear": False}, {"n": 2, "human": 4, "clear": True},
                          {"n": 3, "human": 8, "clear": True}]}
-    monkeypatch.setattr(ad, "call_gemini", lambda prompt, imgs, key, models: scores)
+    monkeypatch.setattr(ad, "call_gemini", lambda prompt, imgs, key, models, first_tries=2: scores)
     assert ad.judge(posts, "k", ["m"]) and [p["text"] for p in posts] == ["c", "b", "a"]
-    monkeypatch.setattr(ad, "call_gemini", lambda *a: {"scores": [{"n": 1, "human": 9}]})   # incomplete
+    monkeypatch.setattr(ad, "call_gemini", lambda *a, **kw: {"scores": [{"n": 1, "human": 9}]})   # incomplete
     assert not ad.judge(posts, "k", ["m"]) and [p["text"] for p in posts] == ["c", "b", "a"]
 
     def busy(*a):
@@ -453,7 +453,7 @@ def test_decision_judge_puts_unsupported_drafts_last_and_falls_back(monkeypatch)
     def down(*a):
         raise nb.GeminiUnavailable("gemini-decision-1: HTTP 404")
     monkeypatch.setattr(nb, "call_decisions", down)
-    monkeypatch.setattr(ad, "call_gemini", lambda *a: {"scores": [{"n": n, "human": n, "clear": True}
+    monkeypatch.setattr(ad, "call_gemini", lambda *a, **kw: {"scores": [{"n": n, "human": n, "clear": True}
                                                                    for n in (1, 2, 3)]})
     assert ad.judge(posts, "k", ["m"], "Article body.", "gemini-decision-1")
     assert [p["text"] for p in posts] == ["b", "c", "a"]      # judged by the writing model instead
@@ -463,7 +463,7 @@ def test_build_pack_judges_only_when_there_is_a_choice(monkeypatch):
     prompts = []
     many = {"posts": [{"text": f"Model 5.2 costs $8. Not sure point {n} holds."} for n in "abcdefg"], "check": ""}
 
-    def gemini(prompt, imgs, key, models):
+    def gemini(prompt, imgs, key, models, first_tries=2):
         prompts.append(prompt)
         if "DRAFTS:" in prompt:
             return {"scores": [{"n": n, "human": n, "clear": True} for n in range(1, 8)]}
@@ -496,7 +496,7 @@ def test_voice_can_be_set_in_config(monkeypatch):
     seen = {}
     monkeypatch.setattr(ad, "fetch_article", lambda url: {**article(), "images": []})
     monkeypatch.setattr(ad, "download_images", lambda candidates: [])
-    monkeypatch.setattr(ad, "call_gemini", lambda prompt, imgs, key, models: seen.update(prompt=prompt) or raw())
+    monkeypatch.setattr(ad, "call_gemini", lambda prompt, imgs, key, models, first_tries=2: seen.update(prompt=prompt) or raw())
     ad.build_pack("https://x.test/a", "k", {"takes_voice": "Write like a pirate."})
     assert "Write like a pirate." in seen["prompt"] and "types a thought on their phone" not in seen["prompt"]
     ad.build_pack("https://x.test/a", "k", {})

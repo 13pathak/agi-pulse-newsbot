@@ -79,10 +79,14 @@ hand: tap a post in Telegram to copy it, paste it into X, then tap **+** in X's
 composer for the next one.
 
 - The takes are written by the news run just before it sends the draft: one attempt,
-  waited on for at most 150 seconds (`THREAD_TAKES_WAIT`). If they cannot be written
-  in that time (Gemini busy, an error), the news draft goes out on its own as before
-  and the takes follow as a separate **💭 Takes** message from the next workflow
-  step, which retries.
+  waited on for at most 210 seconds (`THREAD_TAKES_WAIT`). Inside this attempt the
+  first Gemini model gets one try instead of two, so a slow reply (a 90-second
+  timeout) moves straight on to a backup model while there is still time for it to
+  answer. One run waits at most 360 seconds in all (`THREAD_RUN_BUDGET`) over its
+  drafts, so several slow stories can't push the run past its time limit. If the
+  takes cannot be written in time (Gemini busy, an error), the news draft goes out on
+  its own as before and the takes follow as a separate **💭 Takes** message from the
+  next workflow step, which retries.
 - A story never waits on its takes and is never lost over them: if Telegram refuses
   the combined message, the news draft is sent alone and its takes follow separately.
 - If the message would pass Telegram's 4,096-character limit, the facts are left

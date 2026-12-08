@@ -218,3 +218,39 @@ def test_news_can_still_lead_the_thread(env, monkeypatch):
     text = env["sent"][0]["text"]
     assert text.index("1/ News") < text.index("<code>OpenAI announced GPT-6.") < text.index("2/ Reply")
     assert env["sent"][0]["reply_markup"]["inline_keyboard"][0][0]["text"] == "✅ Post 1/ on X"
+
+
+def test_thread_takes_give_the_first_gemini_model_one_try(monkeypatch):
+    # Two tries at 90s each would use up the whole wait before any backup model is asked.
+    seen = []
+    monkeypatch.setattr(ad, "build_for_entry", lambda entry, key, settings, light: seen.append(settings) or TAKES)
+    assert ad.thread_takes({"url": "https://verge.test/a"}, {}, {"takes_judge": True}, NOW, "k") is TAKES
+    assert seen[0]["first_model_tries"] == 1 and seen[0]["takes_judge"]
+
+
+def test_a_slow_first_model_moves_on_to_a_backup_after_one_try(monkeypatch):
+    tries = []
+
+    def post(url, body, key, model, tries_):
+        tries.append((model, tries_))
+        if model == "slow":
+            raise newsbot.GeminiUnavailable("slow: ReadTimeout")
+        return type("R", (), {"ok": True, "json": lambda self: {"candidates": [
+            {"content": {"parts": [{"text": '{"posts": []}'}]}}]}})()
+    monkeypatch.setattr(newsbot, "_post_gemini", lambda url, body, key, model, tries: post(url, body, key, model, tries))
+    ad.call_gemini("p", [], "k", ["slow", "backup"], first_tries=1)
+    assert tries == [("slow", 1), ("backup", 1)]
+    tries.clear()
+    ad.call_gemini("p", [], "k", ["slow", "backup"])          # outside a news run: two tries as before
+    assert tries[0] == ("slow", 2)
+
+
+def test_waiting_for_takes_is_capped_over_a_whole_run(monkeypatch):
+    waits = []
+    monkeypatch.setattr(ad, "thread_takes", lambda entry, state, s, now, key, wait: waits.append(wait) or TAKES)
+    settings = {"takes_for_all_stories": True}
+    deadline = newsbot.time.monotonic() + 100
+    assert newsbot.takes_for_thread({}, pick(), settings, NOW, deadline)
+    assert 90 < waits[0] <= 100                              # less than the full wait: the budget is nearly spent
+    assert newsbot.takes_for_thread({}, pick(), settings, NOW, newsbot.time.monotonic() + 30) is None
+    assert len(waits) == 1                                   # too little time left: the takes follow separately

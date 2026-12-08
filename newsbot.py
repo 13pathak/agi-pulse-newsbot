@@ -1485,10 +1485,13 @@ def queue_details(state: dict, pick: dict, settings: dict, now: datetime) -> Non
         state.setdefault("details_queue", []).append(entry)
 
 
-def takes_for_thread(state: dict, pick: dict, settings: dict, now: datetime) -> dict | None:
+def takes_for_thread(state: dict, pick: dict, settings: dict, now: datetime,
+                     deadline: float | None = None) -> dict | None:
     """Opinion takes to send in the same message as the news draft, or None (no takes for
     this story, the daily cap is reached or they could not be written in time). Kept on
-    the queued draft, so a failed Telegram send does not pay for them twice."""
+    the queued draft, so a failed Telegram send does not pay for them twice.
+    `deadline` (time.monotonic()) caps the waiting over all of a run's drafts, so several
+    slow builds can't push the run past its time limit (which would skip saving state)."""
     if pick.get("takes_pack"):
         return pick["takes_pack"]
     entry = followup_entry(pick, settings, now)
@@ -1501,7 +1504,14 @@ def takes_for_thread(state: dict, pick: dict, settings: dict, now: datetime) -> 
         packs = article_details.daily_counts(state, now)["count"]
         if packs < settings.get("details_max_per_day", 3):
             return None
-    pack = article_details.thread_takes(entry, state, settings, now, os.environ.get("GEMINI_API_KEY", ""))
+    wait = article_details.THREAD_TAKES_WAIT
+    if deadline is not None:
+        wait = min(wait, deadline - time.monotonic())
+        if wait < article_details.THREAD_MIN_WAIT:
+            log.info("no time left in this run to wait for takes; they follow separately: %s", pick["headline"])
+            return None
+    pack = article_details.thread_takes(entry, state, settings, now, os.environ.get("GEMINI_API_KEY", ""),
+                                        wait=wait)
     if pack:
         pick["takes_pack"] = {**{key: pack[key] for key in THREAD_PACK_KEYS if key in pack},
                               "entry_url": entry["url"]}
@@ -2051,6 +2061,8 @@ def run(dry_run: bool = False, now: datetime | None = None,
         return 1
 
     delivered, instant_sent, exit_code = 0, 0, 0
+    import article_details   # imported late: it imports this module
+    takes_deadline = time.monotonic() + article_details.THREAD_RUN_BUDGET
     for pick in list(state["pending"]):   # highest priority first; skip past rejected drafts
         over_cap = delivered >= room
         if over_cap and not (instant_story(pick, s, now) and instant_sent < INSTANT_EXTRA_PER_RUN):
@@ -2100,7 +2112,7 @@ def run(dry_run: bool = False, now: datetime | None = None,
             delivered += 1
             continue
         # The takes go in the same message, as a thread: news draft first, takes as replies.
-        takes = takes_for_thread(state, pick, s, now)
+        takes = takes_for_thread(state, pick, s, now, takes_deadline)
         handles = config.get("x_handles") or {}
         lead = s.get("thread_lead", "take") if s.get("thread_lead", "take") in THREAD_LEADS else "take"
         text = telegram_message(pick, post, bool(photo), takes, handles, lead)

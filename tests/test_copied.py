@@ -81,7 +81,7 @@ def test_a_copying_long_version_is_a_last_resort_and_is_marked():
 
 
 def test_copied_flags_survive_build_pack(monkeypatch):
-    def gemini(prompt, imgs, key, models):
+    def gemini(prompt, imgs, key, models, first_tries=2):
         return {"posts": [{"text": COPIED}, {"text": OWN}], "check": "", "long_posts": [LONG_COPYING],
                 "details": [{"text": COPIED}]}
     monkeypatch.setattr(ad, "fetch_article", lambda url: {

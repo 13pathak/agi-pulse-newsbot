@@ -30,7 +30,7 @@ def test_the_first_clean_long_version_is_kept():
 def test_long_version_is_asked_for_only_on_big_stories(monkeypatch):
     prompts = []
 
-    def gemini(prompt, imgs, key, models):
+    def gemini(prompt, imgs, key, models, first_tries=2):
         prompts.append(prompt)
         return {"posts": [{"text": f"Model 5.2 costs $8. Not sure point {n} holds."} for n in "abc"],
                 "check": "", "long_posts": [GOOD]}

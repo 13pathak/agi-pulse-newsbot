@@ -45,7 +45,9 @@ QUEUE_TTL_HOURS = 12
 MAX_ATTEMPTS = 3
 PACKS_PER_RUN = 2
 RETRY_WAITS = (45, 60)         # seconds to wait before retrying a pack when Gemini is busy
-THREAD_TAKES_WAIT = 150        # seconds a news draft waits for its takes before going alone
+THREAD_TAKES_WAIT = 210        # seconds a news draft waits for its takes before going alone
+THREAD_RUN_BUDGET = 360        # total seconds one news run may wait on takes, over all its drafts
+THREAD_MIN_WAIT = 60           # with less of the budget left, the takes follow separately
 RETRY_BUDGET = 300             # no new wait once the queue step has run this long (step limit: 9 min)
 TELEGRAM_LIMIT = 4096
 IMAGE_TYPES = {"image/jpeg": "jpg", "image/png": "png", "image/webp": "webp"}
@@ -478,7 +480,10 @@ def gemini_models(settings: dict) -> list[str]:
     return list(dict.fromkeys(m for m in models if m))
 
 
-def call_gemini(prompt: str, images: list[dict], api_key: str, models: list[str]) -> dict:
+def call_gemini(prompt: str, images: list[dict], api_key: str, models: list[str],
+                first_tries: int = 2) -> dict:
+    """Try each model in order: the first gets `first_tries` attempts, backups one each.
+    One attempt moves on to a backup ~90s sooner when the first model is slow."""
     parts = [{"text": prompt}]
     for image in images:
         label = f"PICTURE {image['id']}" + (f" (caption: {image['caption'] or image['alt']})"
@@ -499,7 +504,7 @@ def call_gemini(prompt: str, images: list[dict], api_key: str, models: list[str]
                 continue
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
-            r = nb._post_gemini(url, body, api_key, model, tries=2 if i == 0 else 1)
+            r = nb._post_gemini(url, body, api_key, model, tries=first_tries if i == 0 else 1)
         except nb.GeminiUnavailable as e:
             problems.append(str(e))
             continue
@@ -782,7 +787,8 @@ def decision_scores(posts: list[dict], article_text: str, api_key: str, model: s
 
 
 def judge(posts: list[dict], api_key: str, models: list[str], article_text: str = "",
-          decision_model: str = "", profile: str = "", notes: dict | None = None) -> bool:
+          decision_model: str = "", profile: str = "", notes: dict | None = None,
+          first_tries: int = 2) -> bool:
     """Second pass: reorder `posts` so the clearest, most natural drafts come first.
     With a decision model, drafts whose facts the article does not support go last, and
     the rest are ordered by how human they read plus how the account's followers would
@@ -798,7 +804,7 @@ def judge(posts: list[dict], api_key: str, models: list[str], article_text: str 
     if not scores:
         drafts = "\n".join(f"{n}. {post['text']}" for n, post in enumerate(posts, 1))
         try:
-            result = call_gemini(JUDGE_PROMPT.format(drafts=drafts), [], api_key, models)
+            result = call_gemini(JUDGE_PROMPT.format(drafts=drafts), [], api_key, models, first_tries=first_tries)
         except Exception as e:  # the judge is optional; never lose a pack over it
             log.warning("draft judge skipped (%s)", type(e).__name__)
             return False
@@ -839,7 +845,8 @@ def build_pack(url: str, api_key: str, settings: dict, source: str = "", light: 
                            shape_plan=shape_plan(wanted, rng or random.Random()),
                            long_section=LONG_SECTION if long else NO_LONG_SECTION)
     models = gemini_models(settings)
-    raw = call_gemini(prompt, images, api_key, models)
+    first_tries = int(settings.get("first_model_tries", 2))   # 1 inside a news run (thread_takes)
+    raw = call_gemini(prompt, images, api_key, models, first_tries=first_tries)
     pack = validate(raw, article, images, keep=wanted, max_details=0 if summary_only else 3 if light else 6)
     if raw.get("written_by"):
         pack["written_by"] = raw["written_by"]
@@ -851,7 +858,7 @@ def build_pack(url: str, api_key: str, settings: dict, source: str = "", light: 
     if settings.get("takes_judge", True) and len(pack["posts"]) > keep:
         notes = {}
         judge(pack["posts"], api_key, models, f"{article['title']}\n{article['text']}",
-              settings.get("decision_model") or "", settings.get("account_profile") or "", notes)
+              settings.get("decision_model") or "", settings.get("account_profile") or "", notes, first_tries)
         if not summary_only:   # a summary is too short to say what the article leaves out
             pack["checklist"] = notes.get("checklist") or []
     pack["posts"].sort(key=lambda post: "copied" in post)   # any copied take goes last, whatever the judge said
@@ -995,7 +1002,9 @@ def thread_takes(entry: dict, state: dict, settings: dict, now: datetime, api_ke
     """Takes for a news draft about to be sent, so both go out as one thread-ready
     message. One attempt, waited on for at most `wait` seconds: on any failure or delay
     the news bot sends the draft on its own and queues the takes for the follow-up step,
-    which retries as before. A late build is abandoned (it runs in a daemon thread)."""
+    which retries as before. A late build is abandoned (it runs in a daemon thread).
+    The first Gemini model gets one try, not two, so a slow reply (a 90s timeout) moves
+    on to a backup model while there is still time for it to answer."""
     if nb.normalize_url(entry["url"]) in state.get("details_done", {}):
         return None
     if daily_counts(state, now)["takes"] >= settings.get("takes_max_per_day", 30):
@@ -1004,7 +1013,7 @@ def thread_takes(entry: dict, state: dict, settings: dict, now: datetime, api_ke
 
     def build():
         try:
-            outcome["pack"] = (builder or build_for_entry)(entry, api_key, settings, True)
+            outcome["pack"] = (builder or build_for_entry)(entry, api_key, {**settings, "first_model_tries": 1}, True)
         except Exception as e:   # never hold up the news draft for its takes
             outcome["error"] = e
     worker = threading.Thread(target=build, daemon=True)
