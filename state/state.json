@@ -1775,7 +1775,10 @@
   "8a2789cbe9d5f025": "2026-12-08T18:31:10.253137+00:00",
   "aca48ad804130474": "2026-12-08T18:31:10.253137+00:00",
   "cc87b25e86111816": "2026-12-08T18:45:55.237695+00:00",
-  "696c49d8460370ba": "2026-12-08T18:45:55.237695+00:00"
+  "696c49d8460370ba": "2026-12-08T18:45:55.237695+00:00",
+  "3218823c9bcd185a": "2026-12-08T19:01:19.047712+00:00",
+  "fe36ac68ee422852": "2026-12-08T19:01:19.047712+00:00",
+  "754c6dfe620cbc6c": "2026-12-08T19:01:19.047712+00:00"
  },
  "covered": [
   {
@@ -2591,25 +2594,24 @@
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI and Anthropic discover encryption weaknesses",
+   "ts": "2026-12-08T19:01:19.047712+00:00",
+   "importance": 8,
+   "decision": 2.22,
+   "support": 0.84,
+   "post": "OpenAI and Anthropic discovered weaknesses in elliptic curve cryptography, a common standard used to secure private information. Anthropic restricted its Claude models from working on cryptography-breaking tasks following the findings.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 2
+  "count": 3
  },
  "pages": {
-  "https://x.ai/news/grok-build-mode": {
-   "title": "Introducing Build Mode",
-   "desc": "Create and share websites, apps, games, and interactive dashboards. Now in Early Beta for SuperGrok Heavy subscribers on grok.com, iOS, and Android.",
-   "image": "https://media.x.ai/v1/website/grok-build-mode-og-1454d1ce.png",
-   "published": "2026-07-28T00:00:00+00:00"
-  },
-  "https://x.ai/news/grok-github-copilot": {
-   "title": "Grok 4.5 in GitHub Copilot",
-   "desc": "Grok 4.5, our smartest coding model, is now available in GitHub Copilot.",
-   "image": "https://media.x.ai/v1/website/og-github-copilot-603406c4.webp",
-   "published": "2026-07-28T00:00:00+00:00"
-  },
   "https://x.ai/news/introducing-google-workspace-addon": {
    "title": "Grok in Google Workspace",
    "desc": "Use the Grok add-on for Google Workspace to work directly in Sheets, Slides, and Docs.",
@@ -5577,6 +5579,18 @@
    "desc": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
    "published": "2026-12-04T00:00:00+00:00"
+  },
+  "https://x.ai/news/grok-voice-think-fast-2": {
+   "title": "Introducing Grok Voice 2.0",
+   "desc": "Introducing our most capable speech-to-speech voice model.",
+   "image": "https://spacexsi.com/images/news-covers/og/grok-voice-think-fast-2.png",
+   "published": "2026-07-29T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/claude-tag-generally-available-in-slack": {
+   "title": "Claude Tag is now generally available on Slack",
+   "desc": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.",
+   "image": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og",
+   "published": "2026-12-08T00:00:00+00:00"
   }
  },
  "pending": [
@@ -5609,8 +5623,8 @@
    "first_seen_at": "2026-12-08T17:45:48.636332+00:00",
    "expires_at": "2026-12-10T05:36:02+00:00",
    "decision": 1.92,
-   "priority": 7.670259,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
+   "priority": 7.67917,
+   "selection_reason": "Time-sensitive story; waiting 1.3h"
   },
   {
    "id": "3c523a7e3fec39c2",
@@ -5641,8 +5655,8 @@
    "first_seen_at": "2026-12-08T18:31:10.253137+00:00",
    "expires_at": "2026-12-10T06:18:55+00:00",
    "decision": 1.91,
-   "priority": 7.639529,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.648439,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "9a6c375ee8b7d18c",
@@ -5673,7 +5687,40 @@
    "first_seen_at": "2026-12-08T18:45:55.237695+00:00",
    "expires_at": "2026-12-10T06:31:40+00:00",
    "decision": 1.86,
-   "priority": 7.613401,
+   "priority": 7.622311,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "34908e4f426c9803",
+   "item": {
+    "id": "34908e4f426c9803",
+    "title": "US Says Chinese CEO Acted on Megaspeed Behalf to Divert AI Chips",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "The US Justice Department accused a Chinese executive of conspiring with other businessmen to work on behalf of Megaspeed International Pte. in efforts to divert computer servers that contain Nvidia Corp.’s high-powered chips to China.",
+    "published": "2026-12-08T16:52:55+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "US charges executive over diverted Nvidia chips",
+   "post": "The US Justice Department accused a Chinese executive of conspiring to divert computer servers containing Nvidia high-powered chips to China on behalf of Megaspeed International.",
+   "editor_note": "Verify the name of the company and specific charges filed by the US Justice Department.",
+   "tag": [
+    "Nvidia",
+    "Megaspeed International"
+   ],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-08T16:52:55+00:00",
+   "first_seen_at": "2026-12-08T19:01:19.047712+00:00",
+   "expires_at": "2026-12-10T04:52:55+00:00",
+   "decision": 1.67,
+   "priority": 7.497222,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -5742,8 +5789,8 @@
    "first_seen_at": "2026-12-08T18:31:10.253137+00:00",
    "expires_at": "2026-12-09T17:28:15+00:00",
    "decision": 1.98,
-   "priority": 6.806072,
-   "selection_reason": "Editorial importance"
+   "priority": 6.814983,
+   "selection_reason": "Editorial importance; waiting 0.5h"
   }
  ],
  "details_queue": [],
@@ -6108,12 +6155,13 @@
   "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": "2026-12-08T17:16:25.791353+00:00",
   "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals": "2026-12-08T17:45:48.636332+00:00",
   "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed": "2026-12-08T18:31:10.253137+00:00",
-  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world": "2026-12-08T18:46:22.753630+00:00"
+  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world": "2026-12-08T18:46:22.753630+00:00",
+  "https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say": "2026-12-08T19:01:19.047712+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 2
+  "takes": 3
  },
  "triage": {
   "a7f779bf445a4aec": {
@@ -27495,6 +27543,26 @@
    "imp": 1.27,
    "ai": 0.56,
    "ts": "2026-12-08T18:45:55.237695+00:00"
+  },
+  "34908e4f426c9803": {
+   "imp": 1.67,
+   "ai": 0.92,
+   "ts": "2026-12-08T19:01:19.047712+00:00"
+  },
+  "754c6dfe620cbc6c": {
+   "imp": 2.09,
+   "ai": 0.95,
+   "ts": "2026-12-08T19:01:19.047712+00:00"
+  },
+  "fe36ac68ee422852": {
+   "imp": 2.22,
+   "ai": 0.91,
+   "ts": "2026-12-08T19:01:19.047712+00:00"
+  },
+  "3218823c9bcd185a": {
+   "imp": 0.45,
+   "ai": null,
+   "ts": "2026-12-08T19:01:19.047712+00:00"
   }
  }
 }
