@@ -1826,7 +1826,9 @@
   "f38aa96c87176384": "2026-12-08T22:01:15.218755+00:00",
   "a58327a6f7ede51f": "2026-12-08T22:01:15.218755+00:00",
   "b20c228ccc008f96": "2026-12-08T22:01:15.218755+00:00",
-  "e8c0c9f21f6d312b": "2026-12-08T22:15:59.300333+00:00"
+  "e8c0c9f21f6d312b": "2026-12-08T22:15:59.300333+00:00",
+  "cc1fe0592ffbe473": "2026-12-08T22:31:11.347001+00:00",
+  "530cd51e5664ef26": "2026-12-08T22:31:11.347001+00:00"
  },
  "covered": [
   {
@@ -2719,19 +2721,24 @@
    "source": "AWS AI",
    "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
    "category": "primary"
+  },
+  {
+   "headline": "Meta releases Muse Ember 1.1 with improved benchmark score and lower cost",
+   "ts": "2026-12-08T22:31:11.347001+00:00",
+   "importance": 7,
+   "decision": 1.94,
+   "support": 0.77,
+   "post": "Meta has released Muse Ember 1.1. The model scores 41 on the Artificial Analysis Intelligence Index and costs about 1.75 times less per task than the previous version.",
+   "source": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/muse-ember-1-1",
+   "category": "research"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 10
+  "count": 11
  },
  "pages": {
-  "https://x.ai/news/introducing-outlook-addin": {
-   "title": "Introducing Grok for Outlook",
-   "desc": "Use the Grok add-in for Microsoft Outlook to summarize long email threads, draft replies in your voice, and keep your inbox organized.",
-   "image": "https://media.x.ai/v1/website/introducing-outlook-addin-og-44242ed8.jpg",
-   "published": "2026-07-21T00:00:00+00:00"
-  },
   "https://x.ai/news/introducing-excel-addin": {
    "title": "Introducing Grok for Excel",
    "desc": "Use the Grok add-in for Microsoft Excel to ask questions in plain English, write formulas, and run scenarios without leaving the workbook.",
@@ -5706,6 +5713,12 @@
    "desc": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-05T09:00:00+00:00"
+  },
+  "https://artificialanalysis.ai/articles/muse-ember-1-1": {
+   "title": "Meta's Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per Task",
+   "desc": "Four weeks after the first Muse Ember, Meta's Muse Ember 1.1 scores 41 on the Artificial Analysis Intelligence Index, up 5 points and about 1.75x cheaper per task",
+   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8bf9ef104a46ee468df147b317b47e4c59e879c1-1440x1440.png?w=1200&auto=format",
+   "published": "2026-12-08T00:00:00+00:00"
   }
  },
  "pending": [],
@@ -6079,12 +6092,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips": "2026-12-08T20:01:26.951817+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai": "2026-12-08T20:15:45.821378+00:00",
   "https://allenai.org/blog/specter3": "2026-12-08T20:46:17.843143+00:00",
-  "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": "2026-12-08T21:45:44.614292+00:00"
+  "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": "2026-12-08T21:45:44.614292+00:00",
+  "https://artificialanalysis.ai/articles/muse-ember-1-1": "2026-12-08T22:31:11.347001+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 10
+  "takes": 11
  },
  "triage": {
   "a7f779bf445a4aec": {
@@ -27791,6 +27805,21 @@
    "imp": 0.03,
    "ai": 0.02,
    "ts": "2026-12-08T22:15:59.300333+00:00"
+  },
+  "cc1fe0592ffbe473": {
+   "imp": 0.48,
+   "ai": 0.61,
+   "ts": "2026-12-08T22:31:11.347001+00:00"
+  },
+  "9665bf236744dadb": {
+   "imp": 0.2,
+   "ai": 0.06,
+   "ts": "2026-12-08T22:31:11.347001+00:00"
+  },
+  "530cd51e5664ef26": {
+   "imp": 1.94,
+   "ai": null,
+   "ts": "2026-12-08T22:31:11.347001+00:00"
   }
  }
 }
