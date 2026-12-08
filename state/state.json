@@ -1,11 +1,5 @@
 {
  "seen": {
-  "edc6c7cb3bb89809": "2026-12-01T13:37:24.946044+00:00",
-  "62ad41a383d184e7": "2026-12-01T13:37:24.946044+00:00",
-  "87b2088ff437e6c3": "2026-12-01T13:37:24.946044+00:00",
-  "76b86b948bbaf85a": "2026-12-01T13:37:24.946044+00:00",
-  "cc4884f8360d2ab4": "2026-12-01T13:37:24.946044+00:00",
-  "1301d4274014d865": "2026-12-01T13:37:24.946044+00:00",
   "52169013ee4e2632": "2026-12-01T14:07:38.959165+00:00",
   "45b6657047ef52b7": "2026-12-01T14:07:38.959165+00:00",
   "96f09f1d502bc815": "2026-12-01T14:07:38.959165+00:00",
@@ -1763,7 +1757,16 @@
   "4ea9b58bde8f7406": "2026-12-08T13:15:59.240159+00:00",
   "21c324720312820b": "2026-12-08T13:15:59.240159+00:00",
   "c06e0feab8be9a53": "2026-12-08T13:15:59.240159+00:00",
-  "0ea63a1ebb817250": "2026-12-08T13:15:59.240159+00:00"
+  "0ea63a1ebb817250": "2026-12-08T13:15:59.240159+00:00",
+  "9d8294588bf0e28a": "2026-12-08T13:45:47.243081+00:00",
+  "5b1ed5dcb58e5e76": "2026-12-08T13:45:47.243081+00:00",
+  "05b47e1ac4043929": "2026-12-08T13:45:47.243081+00:00",
+  "bc78c6b4153f00ea": "2026-12-08T13:45:47.243081+00:00",
+  "a6709bf8be88bc2c": "2026-12-08T13:45:47.243081+00:00",
+  "de422f8beca9d910": "2026-12-08T13:45:47.243081+00:00",
+  "0dbc1a0270e7c997": "2026-12-08T13:45:47.243081+00:00",
+  "1d57f0c6bde26bb9": "2026-12-08T13:45:47.243081+00:00",
+  "d17efb7db1f902b7": "2026-12-08T13:45:47.243081+00:00"
  },
  "covered": [
   {
@@ -2480,11 +2483,22 @@
    "source": "LeiPhone",
    "url": "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html",
    "category": "news"
+  },
+  {
+   "headline": "UniGaussianGPT unifies autoregressive understanding and 3D generation",
+   "ts": "2026-12-08T13:45:47.243081+00:00",
+   "importance": 7,
+   "decision": 1.52,
+   "support": 0.97,
+   "post": "Researchers at Nanyang Technological University introduced UniGaussianGPT, an autoregressive framework that combines semantic understanding with 3D Gaussian scene generation.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.07585",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 34
+  "count": 35
  },
  "pages": {
   "https://www.sarvam.ai/blogs/sarvam-vision": {
@@ -5470,17 +5484,17 @@
  },
  "pending": [
   {
-   "id": "d17efb7db1f902b7",
+   "id": "664af87e9b32d275",
    "item": {
-    "id": "d17efb7db1f902b7",
-    "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
-    "url": "https://arxiv.org/abs/2612.07585",
+    "id": "664af87e9b32d275",
+    "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+    "url": "https://arxiv.org/abs/2612.11533",
     "source": "Hugging Face Papers",
     "kind": "paper",
-    "snippet": "Lab: Nanyang Technological University. Authors: Yuchen Xie, Weijie Wang, Zihui Gao. Upvotes: 25. Abstract: Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neither recognizable nor complete, as they carry no semantics and rendering-driven fitting leaves occluded surfaces hollow. We introduce UniGaussianGPT, a unified autoregressive framework that recognizes content as it builds composable 3D Gaussian scenes. Because each cell holds an object fragment, naming it requires the same object-level context that decides what comes next. A per-cell readout therefore predicts categories after each feature token in the shared causal state, adding no tokens. To prevent hollow objects, complete targets and 3D attribute supervision preserve surfaces rendering rarely sees. On 3D-FRONT, UniGaussianGPT achieves state-of-the-art semantic segmentation, visual fidelity, and layout coherence, surpassing dedicated 3D and multi-view segmenters. Ablations further confirm that semantic supervision improves generated layouts.",
+    "snippet": "Lab: National University of Singapore. Authors: Haiquan Lu, Zigeng Chen, Xinchao Wang. Upvotes: 35. Abstract: Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but mismatches between draft predictions and the full-depth target can shorten the accepted prefix and limit speedups. In this paper, we introduce LoopMax, a new speculative decoding framework designed specifically for looped Transformers. Our core idea is to reuse the target model's pretrained weights and final-loop prefix KV cache to draft multiple tokens in parallel at shallow depth. We also introduce speculative verification across recurrent depths in looped transformers, which allows the drafter to propose several blocks for a single full-depth verification pass and substantially increases the mean acceptance length. Across three looped transformers and seven benchmarks, LoopMax accelerates auto-regressive decoding by 9.9x on average, achieving 1.9x the speedup of DFlash and 2.8x that of LoopSpec. Its mean acceptance length exceeds 16 tokens, 2.8x and 3.5x those of DFlash and LoopSpec, respectively.",
     "published": "2026-12-08T00:00:00+00:00",
-    "upvotes": 25,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07585.png",
+    "upvotes": 35,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11533.png",
     "images": true,
     "category": "paper",
     "source_cap": 4
@@ -5488,27 +5502,25 @@
    "related": [],
    "importance": 7,
    "urgency": "routine",
-   "headline": "UniGaussianGPT unifies autoregressive understanding and 3D generation",
-   "post": "Researchers at Nanyang Technological University introduced UniGaussianGPT, an autoregressive framework that combines semantic understanding with 3D Gaussian scene generation.",
-   "editor_note": "Check 3D-FRONT benchmark details and hardware requirements in the paper.",
+   "headline": "LoopMax speculative decoding framework for looped Transformers",
+   "post": "Researchers at the National University of Singapore introduced LoopMax, a speculative decoding framework for looped Transformers that reuses pretrained weights and prefix KV cache to accelerate decoding.",
+   "editor_note": "Verify the claimed 9.9x average decoding speedup and testing benchmarks from the abstract.",
    "tag": [
-    "Yuchen Xie",
-    "Weijie Wang",
-    "Zihui Gao"
+    "National University of Singapore",
+    "Haiquan Lu"
    ],
    "region": "global",
-   "support": 0.97,
+   "support": 0.96,
    "published_at": "2026-12-08T00:00:00+00:00",
-   "first_seen_at": "2026-12-08T07:45:49.144714+00:00",
+   "first_seen_at": "2026-12-08T13:45:47.243081+00:00",
    "expires_at": "2026-12-12T00:00:00+00:00",
-   "decision": 1.52,
-   "priority": 7.225506,
-   "selection_reason": "Editorial importance; waiting 5.8h"
+   "decision": 1.37,
+   "priority": 6.813301,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input": "2026-11-24T13:37:54.431674+00:00",
   "https://inc42.com/buzz/aidenai-nets-32-mn-to-scale-enterprise-ai-workflows": "2026-11-24T15:38:19.247143+00:00",
   "https://analyticsindiamag.com/ai-news/openai-and-cisco-launch-shirudo-to-protect-linux-systems-from-exploits": "2026-11-24T16:07:52.144351+00:00",
   "https://36kr.com/newsflashes/4083157108724871?f=rss": "2026-11-24T16:07:52.144351+00:00",
@@ -5865,94 +5877,15 @@
   "https://36kr.com/newsflashes/4103352387012101?f=rss": "2026-12-08T12:16:35.556651+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities": "2026-12-08T12:31:05.642392+00:00",
   "https://analyticsindiamag.com/ai-news/infosys-partners-with-titan-group-on-ai-led-digital-transformation": "2026-12-08T12:45:46.209630+00:00",
-  "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html": "2026-12-08T13:33:02.035368+00:00"
+  "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html": "2026-12-08T13:33:02.035368+00:00",
+  "https://arxiv.org/abs/2612.07585": "2026-12-08T13:46:33.860193+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 32
+  "takes": 33
  },
  "triage": {
-  "b497ed89e6c3d6e9": {
-   "imp": 2.08,
-   "ai": null,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "007047ad1987379a": {
-   "imp": 1.7,
-   "ai": null,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "ab78a19458744562": {
-   "imp": 2.2,
-   "ai": 0.97,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "c2d81f1393f5e133": {
-   "imp": 0.24,
-   "ai": 0.06,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "e833af375b813bad": {
-   "imp": 1.83,
-   "ai": 0.92,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "6fc61ac84973d2e4": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "47c2846ec4c42ad5": {
-   "imp": 1.47,
-   "ai": 0.78,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "bd96956b67623f62": {
-   "imp": 2.14,
-   "ai": 0.79,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "747bd7082e80d8be": {
-   "imp": 2.63,
-   "ai": 0.98,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "bc4bcb6ff5559ca8": {
-   "imp": 1.87,
-   "ai": 0.7,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "6057405962f45eb6": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "24547cb89207f5af": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "f1c3e316025ea8e6": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "32427e5a611e1085": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "5bdcc9e56291d6eb": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
-  "1d35184a8077efcb": {
-   "imp": 1.67,
-   "ai": 0.44,
-   "ts": "2026-11-30T13:37:26.063526+00:00"
-  },
   "55ddde73d91cda0e": {
    "imp": 2.18,
    "ai": null,
@@ -27327,6 +27260,51 @@
    "imp": 0.15,
    "ai": 0.03,
    "ts": "2026-12-08T13:31:05.167970+00:00"
+  },
+  "0dbc1a0270e7c997": {
+   "imp": 0.41,
+   "ai": 0.34,
+   "ts": "2026-12-08T13:45:47.243081+00:00"
+  },
+  "1d57f0c6bde26bb9": {
+   "imp": 0.22,
+   "ai": null,
+   "ts": "2026-12-08T13:45:47.243081+00:00"
+  },
+  "05b47e1ac4043929": {
+   "imp": 1.9,
+   "ai": 0.97,
+   "ts": "2026-12-08T13:45:47.243081+00:00"
+  },
+  "5b1ed5dcb58e5e76": {
+   "imp": 1.91,
+   "ai": 0.95,
+   "ts": "2026-12-08T13:45:47.243081+00:00"
+  },
+  "664af87e9b32d275": {
+   "imp": 1.37,
+   "ai": null,
+   "ts": "2026-12-08T13:45:47.243081+00:00"
+  },
+  "a6709bf8be88bc2c": {
+   "imp": 1.12,
+   "ai": null,
+   "ts": "2026-12-08T13:45:47.243081+00:00"
+  },
+  "5f6e3713b0465a98": {
+   "imp": 0.45,
+   "ai": 0.1,
+   "ts": "2026-12-08T13:45:47.243081+00:00"
+  },
+  "93b0af49026b78b1": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-08T13:45:47.243081+00:00"
+  },
+  "0f166548247e9046": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-08T13:45:47.243081+00:00"
   }
  }
 }
