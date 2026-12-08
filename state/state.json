@@ -1800,7 +1800,12 @@
   "e0ec87c2eefa20ca": "2026-12-08T08:31:01.718692+00:00",
   "b741794853dbb845": "2026-12-08T08:45:48.005439+00:00",
   "c0b0a3e7f5a952ab": "2026-12-08T08:45:48.005439+00:00",
-  "869b0572f610dc75": "2026-12-08T08:45:48.005439+00:00"
+  "869b0572f610dc75": "2026-12-08T08:45:48.005439+00:00",
+  "2346f0b931c3116a": "2026-12-08T09:01:21.557340+00:00",
+  "1c6afeea15e1b280": "2026-12-08T09:01:21.557340+00:00",
+  "630b37f4aadaf78e": "2026-12-08T09:01:21.557340+00:00",
+  "5fc49da2a0f8a93f": "2026-12-08T09:01:21.557340+00:00",
+  "57962e6ad44ccbe4": "2026-12-08T09:01:21.557340+00:00"
  },
  "covered": [
   {
@@ -2418,19 +2423,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4103283688130056?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "TCS builds automotive solutions using Mistral Crash Dynamics model",
+   "ts": "2026-12-08T09:01:21.557340+00:00",
+   "importance": 7,
+   "decision": 2.32,
+   "support": 0.86,
+   "post": "Tata Consultancy Services has partnered with Mistral AI to build automotive design and crash simulation tools using Mistral's Crash Dynamics model. TCS is the first systems integrator working with the model.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 19
+  "count": 20
  },
  "pages": {
-  "https://artificialanalysis.ai/articles/aa-personalitybench": {
-   "title": "Announcing AA-PersonalityBench: measuring how AI models communicate",
-   "desc": "A new evaluation measuring the personality and communication style of AI models across 30 judged traits, 8 personality indexes and 21 measured communication characteristics.",
-   "image": "https://artificialanalysiscdn.com/article-assets/2026/aa-personalitybench.jpg",
-   "published": "2026-10-19T00:00:00+00:00"
-  },
   "https://artificialanalysis.ai/articles/reflection-beam": {
    "title": "Reflection has released Beam, their first model launch",
    "desc": "Reflection’s first model, Beam, scores 30 on the Artificial Analysis Intelligence Index, placing it #2 among US open weights models",
@@ -5407,6 +5417,12 @@
    "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
    "published": "2026-12-08T00:00:00.784000+00:00",
    "excerpt": "On Wednesday, December 9, 2026 at 09:00 UTC, we will rotate the SSH host keys of hf.co (Git over SSH), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs). Each new set includes a post-quantum host key. You can optionally use post-quantum SSH keys on your account. You are affected if you connect to the Hub over SSH, on your machine or in CI: RSA keys of any size keep working: every OpenSSH client since 7.2 (2016) signs them with SHA-2 (rsa-sha2-256 or rsa-sha2-512). Only older clients, or libraries that always sign with SHA-1, are affected. After the rotation, your next git pull or git push over SSH, or your next SSH connection to a Space or a Job, will stop with: If you use another known_hosts file, add -f to ssh-keygen -R. If you connect through an alias in ~/.ssh/config, or on a custom port, u…"
+  },
+  "https://artificialanalysis.ai/articles/ai-agents-office-work-browser": {
+   "title": "Browser-based office work for AI agents is solved",
+   "desc": "The highest-scoring agents score 98% on 52 office tasks in Excel, Word, and PowerPoint for the web, which they see only as screenshots. GPT-6.1 Terra (max), Claude Opus 5.5 (max), GPT-6.1 Sol (max), Claude Haiku 5.5 (max), and Gemini 4 Argon (high) lose no points to browser actions. The points that agents lose come mostly from values misread on the screen, and their own reports usually do not show these losses.",
+   "image": "https://artificialanalysiscdn.com/article-assets/2026/ai-agents-office-work-browser-v2.jpg",
+   "published": "2026-12-08T00:00:00+00:00"
   }
  },
  "pending": [
@@ -5441,8 +5457,8 @@
    "first_seen_at": "2026-12-08T08:01:16.407011+00:00",
    "expires_at": "2026-12-09T19:57:50+00:00",
    "decision": 1.09,
-   "priority": 7.887508,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it; waiting 0.7h"
+   "priority": 7.896513,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it; waiting 1.0h"
   },
   {
    "id": "3c6d110b49adab05",
@@ -5476,8 +5492,8 @@
    "first_seen_at": "2026-12-08T06:01:13.200191+00:00",
    "expires_at": "2026-12-09T17:48:42+00:00",
    "decision": 1.45,
-   "priority": 7.57278,
-   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 2.7h"
+   "priority": 7.581784,
+   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 3.0h"
   },
   {
    "id": "d17efb7db1f902b7",
@@ -5512,8 +5528,8 @@
    "first_seen_at": "2026-12-08T07:45:49.144714+00:00",
    "expires_at": "2026-12-12T00:00:00+00:00",
    "decision": 1.52,
-   "priority": 6.977862,
-   "selection_reason": "Editorial importance; waiting 1.0h"
+   "priority": 6.991368,
+   "selection_reason": "Editorial importance; waiting 1.3h"
   }
  ],
  "details_queue": [],
@@ -5872,12 +5888,13 @@
   "https://analyticsindiamag.com/ai-news/emergent-launches-ai-agents-to-help-smbs-create-videos-and-manage-social-media": "2026-12-08T08:01:16.407011+00:00",
   "https://36kr.com/newsflashes/4103298711258889?f=rss": "2026-12-08T08:21:42.424646+00:00",
   "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html": "2026-12-08T08:31:01.718692+00:00",
-  "https://36kr.com/newsflashes/4103283688130056?f=rss": "2026-12-08T08:45:48.005439+00:00"
+  "https://36kr.com/newsflashes/4103283688130056?f=rss": "2026-12-08T08:45:48.005439+00:00",
+  "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai": "2026-12-08T09:01:21.557340+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 19
+  "takes": 20
  },
  "triage": {
   "d5981bef213ed213": {
@@ -27219,6 +27236,66 @@
    "imp": 0.14,
    "ai": 0.03,
    "ts": "2026-12-08T08:45:48.005439+00:00"
+  },
+  "630b37f4aadaf78e": {
+   "imp": 1.28,
+   "ai": null,
+   "ts": "2026-12-08T09:01:21.557340+00:00"
+  },
+  "5fc49da2a0f8a93f": {
+   "imp": 1.14,
+   "ai": null,
+   "ts": "2026-12-08T09:01:21.557340+00:00"
+  },
+  "1c6afeea15e1b280": {
+   "imp": 2.21,
+   "ai": 0.93,
+   "ts": "2026-12-08T09:01:21.557340+00:00"
+  },
+  "57962e6ad44ccbe4": {
+   "imp": 2.32,
+   "ai": 0.98,
+   "ts": "2026-12-08T09:01:21.557340+00:00"
+  },
+  "2346f0b931c3116a": {
+   "imp": 1.94,
+   "ai": null,
+   "ts": "2026-12-08T09:01:21.557340+00:00"
+  },
+  "0bcd10f9b742d8c9": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-08T09:01:21.557340+00:00"
+  },
+  "11ce903a277ba2ce": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-08T09:01:21.557340+00:00"
+  },
+  "5f18b7643f6537d3": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-08T09:01:21.557340+00:00"
+  },
+  "15ec7b5aeb8ecfdc": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-08T09:01:21.557340+00:00"
+  },
+  "4c57748d51b0b0d9": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-08T09:01:21.557340+00:00"
+  },
+  "3f8183102d207248": {
+   "imp": 0.21,
+   "ai": 0.03,
+   "ts": "2026-12-08T09:01:21.557340+00:00"
+  },
+  "73f1430b899c6daf": {
+   "imp": 0.3,
+   "ai": 0.04,
+   "ts": "2026-12-08T09:01:21.557340+00:00"
   }
  }
 }
