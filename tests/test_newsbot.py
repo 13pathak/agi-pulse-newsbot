@@ -395,6 +395,34 @@ def test_more_stories_cards_on_the_page_are_not_replacement_candidates():
     assert not newsbot.about_another_story({"alt": "Benchmark results by task", "caption": "Chart"}, story)
 
 
+@pytest.mark.parametrize("text,reasons", [
+    ("Tencent linked WorkBuddy to Keynote, enabling users to edit slides in chat.", ['a trailing ", …ing" clause']),
+    ("Adani will spend 1 trillion rupees on data centers, while expanding to 1.5 GW.", ['a trailing ", …ing" clause']),
+    ("Nato chief Mark Rutte stated the threat is real.", ['"stated" (say "said")']),
+    ("Cohere released two models designed for speech recognition.", ['"designed to"']),
+    ("The lab serves as a hub for 40 startups.", ['"serves as" / "stands as" / "boasts"']),
+    ("HCLTech plans a fund for artificial intelligence startups.", ['"artificial intelligence" (say "AI")']),
+    ("Nvidia, Microsoft and OpenAI formed a group on agent data standards.", []),        # a list of names is fine
+    ("Beijing's pilot covers 372 models from eight automakers, including Xiaomi and Nio.", []),
+    ("Ministry of Artificial Intelligence officials said the rules start in March.", []),  # a proper name
+    ("Mark Rutte said the threat is real. Nato is treating it seriously.", []),
+])
+def test_news_tells(text, reasons):
+    assert newsbot.news_tells(text) == reasons
+
+
+def test_telegram_flags_ai_sounding_wording_in_the_news_post():
+    pick = {"item": {"source": "The Verge", "title": "t"}, "related": [], "importance": 7, "headline": "h"}
+    text = newsbot.telegram_message(pick, "Rutte stated the threat is real, marking a shift.")
+    assert ("✍️ Reads as AI-written (the news post): a trailing &quot;, …ing&quot; clause, "
+            "&quot;stated&quot; (say &quot;said&quot;).") in text
+    assert "✍️" not in newsbot.telegram_message(pick, "Rutte said the threat is real.")
+
+
+def test_news_prompt_asks_for_plain_wording():
+    assert '"said", not "stated"' in newsbot.PROMPT and "Researchers at <lab> introduced" in newsbot.PROMPT
+
+
 def test_telegram_note_names_where_a_replacement_picture_came_from():
     pick = {"item": {"source": "The Verge", "title": "t"}, "related": [], "importance": 7,
             "headline": "h", "photo_from": "the article"}

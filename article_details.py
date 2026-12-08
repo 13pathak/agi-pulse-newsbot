@@ -93,6 +93,9 @@ TELL_WORDS = (
     r"synerg\w+", r"holistic\w*", "myriad", "plethora", "multifaceted", r"intricate\w*", "nuanced", "vibrant",
     r"embark\w*", "journey", "beacon", "cornerstone", "linchpin", "double-edged", r"profound\w*",
     "unprecedented", r"supercharg\w+", r"turbocharg\w+", r"democrati[sz]\w+", r"disrupti\w+", "stark",
+    r"enhanc\w+", r"bolster\w*", r"garner\w*", r"meticulous\w*", "interplay", r"(?:key|vital) role",
+    # "is" and "has" dressed up (Wikipedia's Signs of AI writing, "avoidance of copulas")
+    r"serv(?:es|ing) as", r"stand(?:s|ing) as", r"boast(?:s|ed|ing)?",  # not "served as CTO"
     # connectives and intensifiers
     "moreover", "furthermore", "additionally", "notably", "importantly", "ultimately", "essentially",
     "fundamentally", "arguably", "undoubtedly", "indeed", "rapidly", "increasingly", "truly", "incredibly",
@@ -104,6 +107,7 @@ TELL_WORDS = (
     "remains to be seen", r"raises (?:\w+ )?questions", "a new era", "the future of", "the end of",
     "the dawn of", "the age of", r"paves? the way", r"sets? the stage", "poised to", "a reminder that",
     "speaks volumes", "moving forward", "going forward", r"it['’]s clear that", "one thing is clear",
+    "in summary", "in conclusion", r"(?:it['’]s |it is )?important to note",
     "kind of wild", "wild that", r"let['’]s be (?:honest|real|clear)", "hot take", "plot twist", "spoiler",
 )
 # Asking for replies, shares, likes or clicks. X labels posts that fish for engagement and,
@@ -122,6 +126,9 @@ TELL_PATTERNS = (
     ("contrast frame", re.compile(r"\bnot (?:just|only|merely|simply)\b"
                                   r"|\b(?:isn['’]t|aren['’]t|wasn['’]t|is not|are not) (?:just|only|merely|simply|about)\b"
                                   r"|\bless about\b.*\bmore about\b|\bit['’]s about\b", re.I)),
+    # A closing clause that tells the reader what the fact means ("…, marking a shift").
+    ("significance tail", re.compile(r",\s+(?:marking|reflecting|symboli[sz]ing|ensuring|contributing|cementing"
+                                     r"|solidifying|paving|positioning|signall?ing|emphasi[sz]ing|cultivating)\b", re.I)),
     ("list of three", re.compile(r"(?:\S+ ){0,2}\S+, (?:\S+ ){0,2}[^\s,]+,? (?:and|or) \S+")),
     ("label opener", re.compile(r"^(?:[A-Z][\w'’ ]{2,28}:|(?:The|My|One|Big) [\w'’ ]{2,24}\?) ")),
     ("-ing opener", re.compile(r"^(?!(?:Nothing|Something|Everything|Anything|During|Pricing|Training|Bring"
@@ -445,7 +452,11 @@ AVOID (a post with any of these reads as machine-written and is discarded)
 - Stock words: signals, highlights, underscores, showcases, redefine, reshape,
   landscape, paradigm, game-changer, pivotal, crucial, seamless, robust, leverage,
   unlock, harness, ecosystem, journey, rapidly, increasingly, truly, honestly,
-  ultimately, notably, unprecedented, transformative, revolutionary.
+  ultimately, notably, unprecedented, transformative, revolutionary, enhance,
+  bolster, garner, "key role", "in summary", "it's important to note".
+- Dressed-up verbs: write "is", not "serves as" or "stands as"; "has", not "boasts".
+- A closing clause that says what the fact means (", marking a shift",
+  ", reflecting…", ", paving the way…"). State the fact and stop.
 - Big-picture endings: "the future of", "the end of", "a new era", "remains to be
   seen", "only time will tell", "raises questions", "the real story".
 - Engagement bait: asking readers to reply, share, repost, like, follow, bookmark
@@ -666,7 +677,9 @@ Give each draft:
   a person, 1 = clearly AI or a template).
   Mark down: press-release or marketing wording, grand claims about the future, tidy
   symmetrical sentences, contrast frames, a moral or summary at the end, jokes,
-  sarcasm, hype, vagueness, and sounding like the other drafts.
+  sarcasm, hype, vagueness, a closing clause that inflates the point (", marking a
+  shift", ", reflecting…"), "serves as" or "boasts" where "is" or "has" would do,
+  and sounding like the other drafts.
   Mark up: plain words, a named specific detail, a real doubt or an obvious question,
   uneven natural rhythm.
 - "clear": true if someone who has not seen the news would understand what happened.
@@ -682,8 +695,8 @@ DRAFTS:
 HUMAN_LEVELS = [
     "Clearly AI or a template: press-release or marketing wording, hype, a grand claim about the "
     "future, a moral or summary at the end, a joke or sarcasm.",
-    "Probably AI: tidy symmetrical sentences, a contrast frame, vague wording, or it sounds like "
-    "the other drafts.",
+    "Probably AI: tidy symmetrical sentences, a contrast frame, vague wording, a closing clause that "
+    "inflates the point (\", marking a shift\"), or it sounds like the other drafts.",
     "Could be either.",
     "Probably a person: plain words and one specific detail.",
     "Clearly a person typing a thought: plain words, a named specific detail, a real doubt or an "

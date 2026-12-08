@@ -219,6 +219,28 @@ def copied_note(words: int) -> str:
     return f"✏️ reword: {words} words in a row copied from the source"
 
 
+# Wording in a straight news post that readers take for machine writing (Wikipedia's
+# "Signs of AI writing" lists these). Lists of names are normal in news, so unlike the
+# takes' filter in article_details.py this one leaves lists of three alone.
+NEWS_TELLS = (
+    ("a trailing \", …ing\" clause", re.compile(
+        r",\s+(?:while\s+[a-z]+ing|enabling|allowing|making|marking|featuring|supporting|highlighting"
+        r"|underscoring|signaling|signalling|reflecting|ensuring|positioning|paving|culminating|letting"
+        r"|helping|giving|offering|providing|aiming|bringing|setting|showcasing|fostering|bolstering"
+        r"|enhancing|emphasizing|emphasising|contributing|solidifying|cementing)\b", re.I)),
+    ("\"stated\" (say \"said\")", re.compile(r"\bstated\b", re.I)),
+    ("\"designed to\"", re.compile(r"\bdesigned (?:to|for)\b", re.I)),
+    ("\"serves as\" / \"stands as\" / \"boasts\"", re.compile(r"\b(?:serv(?:es|ing)|stand(?:s|ing)) as\b|\bboast(?:s|ed|ing)?\b", re.I)),
+    ("\"artificial intelligence\" (say \"AI\")", re.compile(r"\bartificial intelligence\b")),
+    ("a long dash", re.compile(r"[—–]|\s-\s")),
+)
+
+
+def news_tells(text: str) -> list[str]:
+    """What in a news post reads as machine-written; empty when nothing does."""
+    return [name for name, pattern in NEWS_TELLS if pattern.search(text)]
+
+
 # ───────────────────────── 1. fetch feeds ─────────────────────────
 
 def fetch_hf_papers(feed: dict) -> list[dict]:
@@ -916,6 +938,21 @@ POST RULES (straight news only)
   and interpretation. Never turn a proposed rule into an enacted one.
 - Make the post understandable without opening a link. Use plain English,
   concrete language and fresh wording, not copied sentences or synonym swaps.
+- Write it the way a reporter types a quick news post, not a press release:
+  - End the sentence when the fact is stated. Never add a trailing clause that
+    explains or inflates it (", enabling…", ", allowing…", ", making it…",
+    ", marking…", ", featuring…", ", while expanding…"). Put a second fact in its
+    own short sentence.
+  - Use plain verbs: "said", not "stated"; "is", not "serves as" or "stands as";
+    "has", not "boasts"; "for", not "designed to" or "aimed at".
+  - Leave out vague purpose endings such as "to support its expansion" or "to
+    strengthen its position" unless the purpose is the news.
+  - Write "AI", not "artificial intelligence".
+  - Two short sentences read better than one long one. Avoid long stacks of
+    descriptors before a name ("Bengaluru-based industrial AI startup X").
+  - Vary how posts open. Do not start every post with "<Company> released/
+    introduced/launched"; lead with the number, the product or the place when it
+    is the news.
 - No hype, clickbait, ALL CAPS, unsupported "BREAKING", outrage bait or generic
   lines like "this changes everything". No hashtags, emojis or @mentions.
 - Do not solicit likes, replies, follows, bookmarks or reposts; no "Agree?",
@@ -946,8 +983,11 @@ PAPER POSTS (items with "kind": "paper")
 - Base the post ONLY on the abstract in the blurb. Explain it in plain English
   for a non-researcher: what the researchers built or found, and the headline
   result with its number if the abstract gives one.
-- Start with "New paper:" or, if a lab is named, "Researchers at <lab>". Name
-  the model or method if it has a name.
+- Make clear in the first sentence that it is a research paper, and name the lab
+  if one is given. Vary the opening: "New paper:", "A <lab> paper", or the result
+  first ("<Method> <does what>, a <lab> paper finds"). Do not open
+  every paper post with "Researchers at <lab> introduced". Name the model or
+  method if it has a name.
 - Do not call it a breakthrough, and do not say it is released, available or
   in products unless the abstract says so. No jargon without a plain meaning.
 - Keep benchmark scope and stated limitations; a result in one test is not
@@ -1792,6 +1832,8 @@ def draft_text(pick: dict, post: str, has_photo: bool, takes: dict | None = None
     lines.append("Read the source and add your own perspective before posting.")
     if copied := copied_run(post, " ".join([it.get("title") or "", it.get("snippet") or ""])):
         lines.append(f"{copied_note(copied)} (the news post). Many accounts post that same line.")
+    if tells := news_tells(post):
+        lines.append("✍️ Reads as AI-written (the news post): " + html.escape(", ".join(tells)) + ".")
     if pick.get("editor_note"):
         lines.append("Editor note (not posted): " + html.escape(pick["editor_note"]))
     if tag_line(pick.get("tag") or [], handles):

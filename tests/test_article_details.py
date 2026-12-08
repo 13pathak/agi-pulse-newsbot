@@ -377,6 +377,12 @@ def test_calculated_figures_in_details_are_flagged():
     ("Pricing at $8 per million tokens undercuts the last model.", None),
     ("Nothing in the post says who verified the 49.1% score.", None),
     ("Big launch from Anthropic #AI", "hashtag, mention or emoji"),
+    ("The new lab serves as Sarvam's answer to OpenAI.", "stock wording"),
+    ("Fable 5.2 boasts a 2M token context.", "stock wording"),
+    ("The update should enhance coding.", "stock wording"),
+    ("OpenAI cut prices in half, marking a shift in strategy.", "significance tail"),
+    ("OpenAI cut prices in half, making the old model pointless.", None),
+    ("Who stands to gain from $8 tokens is the cloud resellers.", None),
 ])
 def test_machine_tells(text, reason):
     assert ad.machine_tells(text) == ([reason] if reason else [])
