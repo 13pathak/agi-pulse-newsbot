@@ -1,13 +1,5 @@
 {
  "seen": {
-  "ab78a19458744562": "2026-12-01T09:37:23.092266+00:00",
-  "406a5ac36a5176e3": "2026-12-01T09:37:23.092266+00:00",
-  "79213069a1f21d3a": "2026-12-01T09:37:23.092266+00:00",
-  "0dd962515f5fd910": "2026-12-01T09:37:23.092266+00:00",
-  "adc68e302da38cbf": "2026-12-01T09:37:23.092266+00:00",
-  "161ecd25d8c4a8fd": "2026-12-01T09:37:23.092266+00:00",
-  "de90fe159705af1c": "2026-12-01T09:37:23.092266+00:00",
-  "759baa9a90050505": "2026-12-01T09:37:23.092266+00:00",
   "cce51b08c361fdd1": "2026-12-01T10:07:26.254712+00:00",
   "f3a7aa9007af7694": "2026-12-01T10:07:26.254712+00:00",
   "7b1dc8f5bd373d7e": "2026-12-01T10:07:26.254712+00:00",
@@ -1801,7 +1793,10 @@
   "d75258fd871d09b4": "2026-12-08T09:15:50.497228+00:00",
   "a9173aa33a508e1b": "2026-12-08T09:15:50.497228+00:00",
   "480d9af6baa186e1": "2026-12-08T09:31:01.367309+00:00",
-  "30b304cfc05edbab": "2026-12-08T09:31:01.367309+00:00"
+  "30b304cfc05edbab": "2026-12-08T09:31:01.367309+00:00",
+  "692fa1e2d913e5cc": "2026-12-08T09:45:48.070298+00:00",
+  "20f5f03598b4cae5": "2026-12-08T09:45:48.070298+00:00",
+  "4fb5b2539444f827": "2026-12-08T09:45:48.070298+00:00"
  },
  "covered": [
   {
@@ -2441,11 +2436,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4103285485159941?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "AIM Research publishes Indic Token Tax benchmark",
+   "ts": "2026-12-08T09:45:48.070298+00:00",
+   "importance": 8,
+   "decision": 2.22,
+   "support": 0.96,
+   "post": "AIM Research published the Indic Token Tax benchmark, measuring token consumption across 12 Indian languages and 19 tokenizer families from major AI providers.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-08",
-  "count": 22
+  "count": 23
  },
  "pages": {
   "https://artificialanalysis.ai/articles/reflection-beam": {
@@ -5465,8 +5471,74 @@
    "first_seen_at": "2026-12-08T06:01:13.200191+00:00",
    "expires_at": "2026-12-09T17:48:42+00:00",
    "decision": 1.45,
-   "priority": 7.598951,
-   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 3.5h"
+   "priority": 7.607503,
+   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 3.7h"
+  },
+  {
+   "id": "124f4c43fbd4e4bf",
+   "item": {
+    "id": "124f4c43fbd4e4bf",
+    "title": "WorkBuddy官宣接入苹果办公三件套",
+    "url": "https://36kr.com/newsflashes/4103388528346625?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，腾讯WorkBuddy宣布成为国内首个接入苹果办公三件套（Keynote讲演、Pages文稿、Numbers表格）的办公智能体。借助Apple提供的 MCP（模型上下文协议），用户在Mac上完成授权后，即可让WorkBuddy直接读取和编辑已在对应App中打开的文稿；在对话中提出的修改，会实时显示在原App窗口内，无需将内容来回粘贴。",
+    "published": "2026-12-08T09:42:39+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Tencent WorkBuddy integrates Apple office suite via MCP",
+   "post": "Tencent integrated WorkBuddy with Apple Keynote, Pages, and Numbers using Model Context Protocol, enabling users to edit documents directly in dialogue windows.",
+   "editor_note": "Confirm that WorkBuddy is currently restricted to macOS and Apple MCP authorization requirements.",
+   "tag": [
+    "Tencent"
+   ],
+   "region": "global",
+   "support": 0.93,
+   "published_at": "2026-12-08T09:42:39+00:00",
+   "first_seen_at": "2026-12-08T09:45:48.070298+00:00",
+   "expires_at": "2026-12-09T21:42:39+00:00",
+   "decision": 1.55,
+   "priority": 7.515208,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "3d4472f8051de403",
+   "item": {
+    "id": "3d4472f8051de403",
+    "title": "微软AI CEO：不追求“绝对前沿”模型，未来算力将提升1000倍",
+    "url": "https://36kr.com/newsflashes/4103352387012101?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "微软人工智能首席执行官最新表态，微软在人工智能模型方面稍微落后于OpenAI和Anthropic之类的顶尖模型，是经过深思熟虑后的决定。客户已能够通过微软获取最前沿的模型，没有必要非得去追求“绝对的前沿”。微软将持续训练规模越来越大的AI模型，未来将训练出算力规模比当前模型大1000倍的模型。（财联社）",
+    "published": "2026-12-08T09:36:46+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Microsoft AI CEO discusses model strategy and compute",
+   "post": "Microsoft AI CEO stated that not pursuing absolute frontier models is deliberate while planning future training runs with one thousand times greater compute scale.",
+   "editor_note": "Check the exact wording used regarding Microsoft's positioning relative to OpenAI and Anthropic.",
+   "tag": [
+    "Microsoft"
+   ],
+   "region": "global",
+   "support": 0.9,
+   "published_at": "2026-12-08T09:36:46+00:00",
+   "first_seen_at": "2026-12-08T09:45:48.070298+00:00",
+   "expires_at": "2026-12-09T21:36:46+00:00",
+   "decision": 1.79,
+   "priority": 7.092484,
+   "selection_reason": "Editorial importance"
   },
   {
    "id": "d17efb7db1f902b7",
@@ -5501,8 +5573,8 @@
    "first_seen_at": "2026-12-08T07:45:49.144714+00:00",
    "expires_at": "2026-12-12T00:00:00+00:00",
    "decision": 1.52,
-   "priority": 7.017118,
-   "selection_reason": "Editorial importance; waiting 1.8h"
+   "priority": 7.029946,
+   "selection_reason": "Editorial importance; waiting 2.0h"
   }
  ],
  "details_queue": [],
@@ -5860,134 +5932,15 @@
   "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html": "2026-12-08T08:31:01.718692+00:00",
   "https://36kr.com/newsflashes/4103283688130056?f=rss": "2026-12-08T08:45:48.005439+00:00",
   "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai": "2026-12-08T09:01:21.557340+00:00",
-  "https://www.medianama.com/2026/12/223-ai-startup-comify-funding-lenskart-us": "2026-12-08T09:15:50.497228+00:00"
+  "https://www.medianama.com/2026/12/223-ai-startup-comify-funding-lenskart-us": "2026-12-08T09:15:50.497228+00:00",
+  "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark": "2026-12-08T09:45:48.070298+00:00"
  },
  "details_daily": {
   "date": "2026-12-08",
   "count": 0,
-  "takes": 21
+  "takes": 22
  },
  "triage": {
-  "eb1be64536474325": {
-   "imp": 1.11,
-   "ai": 0.42,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "ce579320263f5a6b": {
-   "imp": 1.65,
-   "ai": 0.95,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "66d16b24190f896d": {
-   "imp": 0.44,
-   "ai": 0.32,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "96a05988170cd652": {
-   "imp": 0.2,
-   "ai": 0.14,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "0f22e29ad104ef6f": {
-   "imp": 0.27,
-   "ai": 0.07,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "48e49d8fd9a35aa0": {
-   "imp": 1.57,
-   "ai": 0.96,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "0885ca0e2532cd73": {
-   "imp": 2.28,
-   "ai": 0.97,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "4c57a0c582821985": {
-   "imp": 0.17,
-   "ai": 0.06,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "cbb0721c46a40943": {
-   "imp": 0.44,
-   "ai": 0.41,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "246b792acd154805": {
-   "imp": 0.41,
-   "ai": 0.06,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "9dd2d50a9cabb8f6": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "720fd3a40a82cb73": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "b3bc8f72df7382d8": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "3a4a5fc69f7a4f0c": {
-   "imp": 0.38,
-   "ai": 0.07,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "4cd1aab3d967bff8": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "4aba67a5bf140a59": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "25792e9ce39120d2": {
-   "imp": 1.15,
-   "ai": 0.78,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "199e4e03712ffeaa": {
-   "imp": 0.9,
-   "ai": 0.52,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "4c6d7f55b32b85ad": {
-   "imp": 1.74,
-   "ai": 0.89,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "0ba7877a2f1d8472": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "a1cee0313dfd4927": {
-   "imp": 0.14,
-   "ai": 0.06,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "78d8da40bb508e6f": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "ee05373d9fbdd681": {
-   "imp": 0.19,
-   "ai": 0.19,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
-  "bd57ee4f79b641e3": {
-   "imp": 0.11,
-   "ai": 0.04,
-   "ts": "2026-11-30T09:37:24.850699+00:00"
-  },
   "6a6234a440863864": {
    "imp": 1.29,
    "ai": 0.93,
@@ -27237,6 +27190,66 @@
    "imp": 0.23,
    "ai": 0.1,
    "ts": "2026-12-08T09:31:01.367309+00:00"
+  },
+  "692fa1e2d913e5cc": {
+   "imp": 0.94,
+   "ai": 0.59,
+   "ts": "2026-12-08T09:45:48.070298+00:00"
+  },
+  "124f4c43fbd4e4bf": {
+   "imp": 1.55,
+   "ai": 0.95,
+   "ts": "2026-12-08T09:45:48.070298+00:00"
+  },
+  "3d4472f8051de403": {
+   "imp": 1.79,
+   "ai": 0.98,
+   "ts": "2026-12-08T09:45:48.070298+00:00"
+  },
+  "20f5f03598b4cae5": {
+   "imp": 0.54,
+   "ai": 0.24,
+   "ts": "2026-12-08T09:45:48.070298+00:00"
+  },
+  "3f27da281e83503c": {
+   "imp": 0.76,
+   "ai": 0.15,
+   "ts": "2026-12-08T09:45:48.070298+00:00"
+  },
+  "4fb5b2539444f827": {
+   "imp": 2.22,
+   "ai": 0.97,
+   "ts": "2026-12-08T09:45:48.070298+00:00"
+  },
+  "0df2405e3b7f1487": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-08T09:45:48.070298+00:00"
+  },
+  "0fdd864a9b91094d": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-08T09:45:48.070298+00:00"
+  },
+  "10883317356ead7c": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-08T09:45:48.070298+00:00"
+  },
+  "3ac376fa34a96ec6": {
+   "imp": 0.48,
+   "ai": 0.41,
+   "ts": "2026-12-08T09:45:48.070298+00:00"
+  },
+  "de19dfe03ac550cc": {
+   "imp": 0.21,
+   "ai": 0.04,
+   "ts": "2026-12-08T09:45:48.070298+00:00"
+  },
+  "5ece150024f81296": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-08T09:45:48.070298+00:00"
   }
  }
 }
