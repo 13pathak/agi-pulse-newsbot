@@ -1,9 +1,5 @@
 {
  "seen": {
-  "26a34d95028bec64": "2026-12-02T09:07:37.898119+00:00",
-  "47d5eb42d73371f3": "2026-12-02T09:07:37.898119+00:00",
-  "82d9139f68a5f8a9": "2026-12-02T09:07:37.898119+00:00",
-  "7a0a7a9959178811": "2026-12-02T09:07:37.898119+00:00",
   "a86b87bcf01be559": "2026-12-02T09:37:26.104916+00:00",
   "d2e4cabe29c774e9": "2026-12-02T09:37:26.104916+00:00",
   "64e358deec71abdf": "2026-12-02T09:37:26.104916+00:00",
@@ -1745,20 +1741,11 @@
   "8920fd31daeee0ab": "2026-12-09T09:01:23.962615+00:00",
   "00c0d3320498d516": "2026-12-09T09:01:23.962615+00:00",
   "99843cd15fd003af": "2026-12-09T09:01:23.962615+00:00",
-  "a160c503d177f1d6": "2026-12-09T09:01:23.962615+00:00"
+  "a160c503d177f1d6": "2026-12-09T09:01:23.962615+00:00",
+  "f8558cd6672076d2": "2026-12-09T09:15:47.765222+00:00",
+  "32f87eb073f98eda": "2026-12-09T09:15:47.765222+00:00"
  },
  "covered": [
-  {
-   "headline": "DeepSeek introduces formal risk-management framework for AI models",
-   "ts": "2026-12-07T09:15:47.753330+00:00",
-   "importance": 7,
-   "decision": 1.67,
-   "support": 0.94,
-   "post": "DeepSeek published a formal risk-management framework and stated that public model downloads will depend on internal safety assessments meeting defined criteria.",
-   "source": "South China Morning Post",
-   "url": "https://www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
-   "category": "news"
-  },
   {
    "headline": "Indian IT Minister outlines path to domestic AI GPU",
    "ts": "2026-12-07T11:01:23.002395+00:00",
@@ -2759,11 +2746,22 @@
    "source": "LeiPhone",
    "url": "https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html",
    "category": "news"
+  },
+  {
+   "headline": "Adventists.ai researchers detail full-duplex voice model architecture",
+   "ts": "2026-12-09T09:15:47.765222+00:00",
+   "importance": 7,
+   "decision": 1.33,
+   "support": 0.95,
+   "post": "A research paper from Adventists.ai details Sophon-Realtime v2, a 27-billion parameter full-duplex audio model. A commitment policy separates reasoning from speech generation to reduce retractions.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.12517",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 34
+  "count": 35
  },
  "pages": {
   "https://x.ai/news/new-flagship-voices": {
@@ -5745,43 +5743,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "32f87eb073f98eda",
-   "item": {
-    "id": "32f87eb073f98eda",
-    "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
-    "url": "https://arxiv.org/abs/2612.12517",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: Adventists.ai. Authors: Jie Jin, Ziyin Ma, Min Yin. Upvotes: 44. Abstract: A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's audio as the EP, and speaks as the anchor, clause by clause, reading whatever reasoning has arrived. The central question is when a spoken utterance may commit to an answer, since once heard it can only be retracted. Our commitment policy lets the anchor talk freely but not state a verdict or a number until the EP supports it. On the same weights and 1,000 Big Bench Audio questions, with thinking while speaking already in place, this policy alone raises the accuracy of the spoken answer from 83.1% to 97.6% and cuts retractions from 11.6% to 2.2% (159 questions corrected, 14 lost), for 0.34 s of extra delay to the first sound. Pacing, which lets the anchor write its next clause only when the queued speech is about to run out, holds its output to the speed of speech and leaves the compute to the EP. Against answering directly, the full structure raises Big Bench Audio from 52.7% to 97.6% (+40 to +51 points in each question type), VoiceBench BBH from 68.0 to 88.5 and MMSU from 59.2 to 82.3…",
-    "published": "2026-12-09T00:00:00+00:00",
-    "upvotes": 44,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12517.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Adventists.ai researchers detail full-duplex voice model architecture",
-   "post": "A research paper from Adventists.ai details Sophon-Realtime v2, a 27-billion parameter full-duplex audio model. A commitment policy separates reasoning from speech generation to reduce retractions.",
-   "editor_note": "Check whether the model weights or training code have been publicly released alongside the paper.",
-   "tag": [
-    "Jie Jin",
-    "Ziyin Ma"
-   ],
-   "region": "global",
-   "support": 0.95,
-   "published_at": "2026-12-09T00:00:00+00:00",
-   "first_seen_at": "2026-12-09T07:31:01.828577+00:00",
-   "expires_at": "2026-12-13T00:00:00+00:00",
-   "decision": 1.33,
-   "priority": 6.943475,
-   "selection_reason": "Editorial importance; waiting 1.5h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-25T01:08:40.490209+00:00",
@@ -6176,99 +6138,15 @@
   "https://36kr.com/newsflashes/4104700310308615?f=rss": "2026-12-09T08:15:49.320758+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-09/malaysia-said-to-grant-us-request-on-ai-project-to-counter-china": "2026-12-09T08:31:05.262167+00:00",
   "https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html": "2026-12-09T08:45:51.920766+00:00",
-  "https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html": "2026-12-09T09:01:23.962615+00:00"
+  "https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html": "2026-12-09T09:01:23.962615+00:00",
+  "https://arxiv.org/abs/2612.12517": "2026-12-09T09:15:47.765222+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 34
+  "takes": 35
  },
  "triage": {
-  "e9327b8cb1533e6a": {
-   "imp": 2.69,
-   "ai": null,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "c449733e68a596e5": {
-   "imp": 0.72,
-   "ai": 0.27,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "f55ed90e88b9ed23": {
-   "imp": 1.84,
-   "ai": 0.85,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "161ecd25d8c4a8fd": {
-   "imp": 0.75,
-   "ai": 0.7,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "a058cd09c261d0b1": {
-   "imp": 0.84,
-   "ai": 0.24,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "be30040793550c2f": {
-   "imp": 1.0,
-   "ai": 0.75,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "f88030d2d52f8e37": {
-   "imp": 1.45,
-   "ai": 0.75,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "32ec22bcd4d5bed3": {
-   "imp": 2.54,
-   "ai": 0.98,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "98ff541a9c371702": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "a343d8463b031975": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "996a62bef8284cf7": {
-   "imp": 0.4,
-   "ai": 0.07,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "6511978f91e52391": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "9b2582cb8e4aa934": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "ff70bb6970dafc56": {
-   "imp": 0.14,
-   "ai": 0.03,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "7ed5f213e030b508": {
-   "imp": 0.23,
-   "ai": 0.04,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "85871682c576f3de": {
-   "imp": 0.18,
-   "ai": 0.06,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
-  "92cdcf0f566d0b20": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-01T09:07:24.571678+00:00"
-  },
   "406a5ac36a5176e3": {
    "imp": 0.91,
    "ai": 0.75,
@@ -27658,6 +27536,31 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-09T09:01:23.962615+00:00"
+  },
+  "f8558cd6672076d2": {
+   "imp": 1.85,
+   "ai": 0.95,
+   "ts": "2026-12-09T09:15:47.765222+00:00"
+  },
+  "af9dfd8ec8de193f": {
+   "imp": 0.14,
+   "ai": 0.04,
+   "ts": "2026-12-09T09:15:47.765222+00:00"
+  },
+  "26c41447836c85cc": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-09T09:15:47.765222+00:00"
+  },
+  "7dd4e0a8d63997d0": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-09T09:15:47.765222+00:00"
+  },
+  "45b9bcbacece2819": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-09T09:15:47.765222+00:00"
   }
  }
 }
