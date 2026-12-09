@@ -1,9 +1,5 @@
 {
  "seen": {
-  "d4aa299721e9fd1f": "2026-12-02T15:37:28.329753+00:00",
-  "1b92348a410ff519": "2026-12-02T15:37:28.329753+00:00",
-  "fe1653dd5abf88bc": "2026-12-02T15:37:28.329753+00:00",
-  "d548a40046b63b4f": "2026-12-02T15:37:28.329753+00:00",
   "62e85358436d6222": "2026-12-02T16:07:39.770515+00:00",
   "1dddb530f1cc986b": "2026-12-02T16:07:39.770515+00:00",
   "2cfebd304bab20db": "2026-12-02T16:07:39.770515+00:00",
@@ -1732,7 +1728,13 @@
   "ab4748cc2a30db4b": "2026-12-09T15:01:20.222363+00:00",
   "8f15e3915103dea7": "2026-12-09T15:01:20.222363+00:00",
   "db67c53a8d6069eb": "2026-12-09T15:01:20.222363+00:00",
-  "5b075026662e04dc": "2026-12-09T15:01:20.222363+00:00"
+  "5b075026662e04dc": "2026-12-09T15:01:20.222363+00:00",
+  "f176fe470c1fa6b0": "2026-12-09T15:45:48.269162+00:00",
+  "ed6a70b9bc5a0637": "2026-12-09T15:45:48.269162+00:00",
+  "57d69d276c8a8d8a": "2026-12-09T15:45:48.269162+00:00",
+  "26170fca34d3e12c": "2026-12-09T15:45:48.269162+00:00",
+  "a0fa1e73c07096e9": "2026-12-09T15:45:48.269162+00:00",
+  "e1fccd2cfa188c08": "2026-12-09T15:45:48.269162+00:00"
  },
  "covered": [
   {
@@ -2779,11 +2781,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets",
    "category": "news"
+  },
+  {
+   "headline": "Curium raises 9 million dollars in seed funding",
+   "ts": "2026-12-09T15:45:48.269162+00:00",
+   "importance": 8,
+   "decision": 2.04,
+   "support": 0.96,
+   "post": "Curium has raised 9 million dollars in a seed round led by General Catalyst and Nexus Venture Partners. The AI startup builds technology to help brands optimize content for AI platforms and stations a majority of its team in Bengaluru.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 49
+  "count": 50
  },
  "pages": {
   "https://x.ai/news/grok-plugin-marketplace": {
@@ -5766,7 +5779,72 @@
    "excerpt": "Coding agents are goldfish, and memory tools keep them consistent between sessions. To improve our own, funes, we needed a benchmark. LongMemEval was not a good fit: it is built from chat histories, while a coding agent's sessions are mostly tool calls and tool results. So we built huggingface/recall-eval, a dataset for measuring how well memory tools find answers in real coding-agent transcripts. The dataset includes standard session traces in Parquet, message-level ground truth, a zero-dependency scorer and a baseline memory tool, so anyone can evaluate their own solution. The recall-eval dataset holds 676 questions across six sets in English, Chinese and Portuguese: Four of the sets come from real coding-agent transcripts published on the Hub: The two sharegpt sets come from shareAI/Sha…"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "01b19eb7b9b8e746",
+   "item": {
+    "id": "01b19eb7b9b8e746",
+    "title": "Meta Investigated Over Curbs on AI Rivals’ WhatsApp Access",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "Meta Platforms Inc. is being investigated for allegedly abusing of its dominant position by blocking rival artificial intelligence assistants and agents from using WhatsApp.",
+    "published": "2026-12-09T15:36:33+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Meta investigated over WhatsApp access for AI rivals",
+   "post": "Meta is facing an investigation over allegations of abusing its dominant market position. Regulators are examining whether the company blocked rival AI assistants and agents from using WhatsApp.",
+   "editor_note": "Check which specific regulatory body launched the investigation and if formal charges have been filed.",
+   "tag": [
+    "Meta"
+   ],
+   "region": "global",
+   "support": 0.89,
+   "published_at": "2026-12-09T15:36:33+00:00",
+   "first_seen_at": "2026-12-09T15:45:48.269162+00:00",
+   "expires_at": "2026-12-11T03:36:33+00:00",
+   "decision": 2.04,
+   "priority": 7.675716,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "12ad480e3b515878",
+   "item": {
+    "id": "12ad480e3b515878",
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "source": "TechCrunch",
+    "image": "",
+    "snippet": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+    "published": "2026-12-09T15:25:26+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "AgentPhone raises 4.5 million dollars in funding",
+   "post": "AgentPhone has raised 4.5 million dollars in a funding round backed by Y Combinator. The startup provides phone numbers for AI agents to communicate across messaging platforms.",
+   "editor_note": "Confirm the list of other participating investors alongside Y Combinator if mentioned in full reports.",
+   "tag": [
+    "AgentPhone"
+   ],
+   "region": "global",
+   "support": 0.92,
+   "published_at": "2026-12-09T15:25:26+00:00",
+   "first_seen_at": "2026-12-09T15:45:48.269162+00:00",
+   "expires_at": "2026-12-11T03:25:26+00:00",
+   "decision": 1.55,
+   "priority": 7.507236,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.scmp.com/tech/tech-trends/article/3375791/minimax-chatbot-talkie-removed-apple-app-store-over-alleged-sexual-content": "2026-11-25T14:38:00.716499+00:00",
@@ -6152,34 +6230,15 @@
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute": "2026-12-09T13:45:45.780401+00:00",
   "https://www.theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents": "2026-12-09T14:18:26.746861+00:00",
   "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": "2026-12-09T14:31:18.369037+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets": "2026-12-09T14:45:46.015956+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets": "2026-12-09T14:45:46.015956+00:00",
+  "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms": "2026-12-09T15:45:48.269162+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 49
+  "takes": 50
  },
  "triage": {
-  "88f88b2961c612d8": {
-   "imp": 1.95,
-   "ai": null,
-   "ts": "2026-12-01T15:37:25.546167+00:00"
-  },
-  "184c805856bb4dcc": {
-   "imp": 0.15,
-   "ai": 0.04,
-   "ts": "2026-12-01T15:37:25.546167+00:00"
-  },
-  "4343df54e76b0ffb": {
-   "imp": 0.05,
-   "ai": 0.03,
-   "ts": "2026-12-01T15:37:25.546167+00:00"
-  },
-  "0a78bcda0863403f": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-12-01T15:37:25.546167+00:00"
-  },
   "b1b34b34be2fd2fa": {
    "imp": 0.99,
    "ai": 0.88,
@@ -27334,6 +27393,26 @@
    "imp": 0.39,
    "ai": 0.37,
    "ts": "2026-12-09T15:31:07.523594+00:00"
+  },
+  "01b19eb7b9b8e746": {
+   "imp": 2.04,
+   "ai": 0.95,
+   "ts": "2026-12-09T15:45:48.269162+00:00"
+  },
+  "cb502af576117eee": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-09T15:45:48.269162+00:00"
+  },
+  "b7eb1f2c672fe041": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-09T15:45:48.269162+00:00"
+  },
+  "2905c9d1cb13ac8d": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-09T15:45:48.269162+00:00"
   }
  }
 }
