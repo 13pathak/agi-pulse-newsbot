@@ -1849,7 +1849,11 @@
   "aa2bcb19df054066": "2026-12-09T00:15:56.514400+00:00",
   "571058a77807dece": "2026-12-09T00:31:01.401693+00:00",
   "079a37b05a2d23ae": "2026-12-09T00:31:01.401693+00:00",
-  "4f16cd316ade0b50": "2026-12-09T00:31:01.401693+00:00"
+  "4f16cd316ade0b50": "2026-12-09T00:31:01.401693+00:00",
+  "065383748996327c": "2026-12-09T00:45:42.913639+00:00",
+  "402639158197abdd": "2026-12-09T00:45:42.913639+00:00",
+  "e22fa6c7e93ba581": "2026-12-09T00:45:42.913639+00:00",
+  "79ac1566422e6065": "2026-12-09T00:45:42.913639+00:00"
  },
  "covered": [
   {
@@ -2775,11 +2779,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic posted job listing for robot security role",
+   "ts": "2026-12-09T00:45:42.913639+00:00",
+   "importance": 7,
+   "decision": 1.78,
+   "support": 0.9,
+   "post": "Anthropic sought a security researcher for in-house robot builds with a salary over 400,000 dollars. The company removed the listing after inquiries regarding the hardware.",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 14
+  "count": 15
  },
  "pages": {
   "https://x.ai/news/introducing-excel-addin": {
@@ -5764,40 +5779,7 @@
    "published": "2026-12-08T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "79ac1566422e6065",
-   "item": {
-    "id": "79ac1566422e6065",
-    "title": "Anthropic job post revealed it's building robots. It was yanked after we asked about it.",
-    "url": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
-    "source": "Business Insider",
-    "image": "https://i.insider.com/6b1876bae826e23b6a9b70c8?format=jpeg",
-    "snippet": "Anthropic sought a security researcher to help protect what it calls \"our in-house robot builds\" and third-party robots. The company is willing to pay more than $400,000 for the role. The listing didn't say what the in-house robots are for or how much of the hardware Anthropic designs itself. Anthropic is building robots in-house, according to a job listing that the company pulled down after Busin…",
-    "published": "2026-12-08T23:40:37+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Anthropic posted job listing for robot security role",
-   "post": "Anthropic sought a security researcher for in-house robot builds with a salary over 400,000 dollars. The company removed the listing after inquiries regarding the hardware.",
-   "editor_note": "Verify if Anthropic has provided any official comment on its in-house robotics work since removing the job post.",
-   "tag": [
-    "Anthropic"
-   ],
-   "region": "global",
-   "support": 0.9,
-   "published_at": "2026-12-08T23:40:37+00:00",
-   "first_seen_at": "2026-12-08T23:45:47.174126+00:00",
-   "expires_at": "2026-12-10T11:40:37+00:00",
-   "decision": 1.78,
-   "priority": 7.117119,
-   "selection_reason": "Editorial importance; waiting 0.8h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-25T01:08:40.490209+00:00",
@@ -6172,12 +6154,13 @@
   "https://artificialanalysis.ai/articles/muse-ember-1-1": "2026-12-08T22:31:11.347001+00:00",
   "https://36kr.com/newsflashes/4104165583783425?f=rss": "2026-12-08T23:45:47.174126+00:00",
   "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html": "2026-12-09T00:15:56.514400+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup": "2026-12-09T00:31:01.401693+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup": "2026-12-09T00:31:01.401693+00:00",
+  "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12": "2026-12-09T00:45:42.913639+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 14
+  "takes": 15
  },
  "triage": {
   "a7f779bf445a4aec": {
@@ -28204,6 +28187,51 @@
    "imp": 0.08,
    "ai": 0.03,
    "ts": "2026-12-09T00:31:01.401693+00:00"
+  },
+  "065383748996327c": {
+   "imp": 2.16,
+   "ai": null,
+   "ts": "2026-12-09T00:45:42.913639+00:00"
+  },
+  "402639158197abdd": {
+   "imp": 1.95,
+   "ai": 0.97,
+   "ts": "2026-12-09T00:45:42.913639+00:00"
+  },
+  "67ff40cf94faec62": {
+   "imp": 0.54,
+   "ai": 0.09,
+   "ts": "2026-12-09T00:45:42.913639+00:00"
+  },
+  "e22fa6c7e93ba581": {
+   "imp": 1.42,
+   "ai": 0.76,
+   "ts": "2026-12-09T00:45:42.913639+00:00"
+  },
+  "37b3a954e02367de": {
+   "imp": 0.2,
+   "ai": 0.04,
+   "ts": "2026-12-09T00:45:42.913639+00:00"
+  },
+  "2f797fbf626cc547": {
+   "imp": 0.11,
+   "ai": 0.01,
+   "ts": "2026-12-09T00:45:42.913639+00:00"
+  },
+  "235d4f63dcdd271b": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-09T00:45:42.913639+00:00"
+  },
+  "87b8efcff3916e5c": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-09T00:45:42.913639+00:00"
+  },
+  "19218917bfa50628": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-09T00:45:42.913639+00:00"
   }
  }
 }
