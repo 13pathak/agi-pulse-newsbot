@@ -1,13 +1,5 @@
 {
  "seen": {
-  "cf6d3abc7d373950": "2026-12-02T16:37:27.878729+00:00",
-  "36a210309c4fd0a3": "2026-12-02T16:37:27.878729+00:00",
-  "781cb54f9106fe21": "2026-12-02T16:37:27.878729+00:00",
-  "ff546056da30a369": "2026-12-02T16:37:27.878729+00:00",
-  "a8a7ad3800065436": "2026-12-02T16:37:27.878729+00:00",
-  "a11d54b7bc4a58d5": "2026-12-02T16:37:27.878729+00:00",
-  "2ad3ebcebe877cff": "2026-12-02T16:37:27.878729+00:00",
-  "4856d1de19d6094a": "2026-12-02T16:37:27.878729+00:00",
   "5f3a962fbf36ac58": "2026-12-02T17:07:27.218760+00:00",
   "7a06834cd28ce19f": "2026-12-02T17:07:27.218760+00:00",
   "101b13b306ada56e": "2026-12-02T17:07:27.218760+00:00",
@@ -1740,7 +1732,9 @@
   "b6bb73dc3c6c7660": "2026-12-09T16:31:20.545664+00:00",
   "c7421481e60f109a": "2026-12-09T16:31:20.545664+00:00",
   "01b19eb7b9b8e746": "2026-12-09T16:31:20.545664+00:00",
-  "edd08454c90d567e": "2026-12-09T16:31:20.545664+00:00"
+  "edd08454c90d567e": "2026-12-09T16:31:20.545664+00:00",
+  "839ab3447bb19a15": "2026-12-09T16:45:48.624627+00:00",
+  "12ad480e3b515878": "2026-12-09T16:45:48.624627+00:00"
  },
  "covered": [
   {
@@ -2776,11 +2770,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
    "category": "news"
+  },
+  {
+   "headline": "AgentPhone raises 4.5 million dollars in funding",
+   "ts": "2026-12-09T16:45:48.624627+00:00",
+   "importance": 7,
+   "decision": 1.55,
+   "support": 0.92,
+   "post": "AgentPhone has raised 4.5 million dollars in a funding round backed by Y Combinator. The startup provides phone numbers for AI agents to communicate across messaging platforms.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 51
+  "count": 52
  },
  "pages": {
   "https://x.ai/news/composer-2-5": {
@@ -5762,38 +5767,6 @@
  },
  "pending": [
   {
-   "id": "12ad480e3b515878",
-   "item": {
-    "id": "12ad480e3b515878",
-    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-    "source": "TechCrunch",
-    "image": "",
-    "snippet": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-    "published": "2026-12-09T15:25:26+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "AgentPhone raises 4.5 million dollars in funding",
-   "post": "AgentPhone has raised 4.5 million dollars in a funding round backed by Y Combinator. The startup provides phone numbers for AI agents to communicate across messaging platforms.",
-   "editor_note": "Confirm the list of other participating investors alongside Y Combinator if mentioned in full reports.",
-   "tag": [
-    "AgentPhone"
-   ],
-   "region": "global",
-   "support": 0.92,
-   "published_at": "2026-12-09T15:25:26+00:00",
-   "first_seen_at": "2026-12-09T15:45:48.269162+00:00",
-   "expires_at": "2026-12-11T03:25:26+00:00",
-   "decision": 1.55,
-   "priority": 7.533589,
-   "selection_reason": "Time-sensitive story; waiting 0.8h"
-  },
-  {
    "id": "7ac7363a03b952a3",
    "item": {
     "id": "7ac7363a03b952a3",
@@ -5822,7 +5795,7 @@
    "first_seen_at": "2026-12-09T16:31:20.545664+00:00",
    "expires_at": "2026-12-12T12:00:00+00:00",
    "decision": 1.69,
-   "priority": 7.500523,
+   "priority": 7.512244,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -5840,6 +5813,15 @@
      "source": "The Wall Street Journal"
     }
    ],
+   "long": true
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "source": "TechCrunch",
+   "kind": "takes",
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+   "queued_at": "2026-12-09T16:45:48.624627+00:00",
    "long": true
   }
  ],
@@ -6234,81 +6216,6 @@
   "takes": 50
  },
  "triage": {
-  "39c1487b34cc5fc0": {
-   "imp": 1.7,
-   "ai": 0.94,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "d8a2f90db640cc8e": {
-   "imp": 0.1,
-   "ai": 0.51,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "e0f63adccfbe87b1": {
-   "imp": 0.79,
-   "ai": null,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "e75e8e28ed55da74": {
-   "imp": 1.08,
-   "ai": 0.85,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "5227694e899f32eb": {
-   "imp": 0.84,
-   "ai": 0.8,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "2fddd2f179297be4": {
-   "imp": 1.51,
-   "ai": null,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "0227abcaf5965cf3": {
-   "imp": 1.67,
-   "ai": 0.9,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "977cd925ec9d206b": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "dfb9979a893f877e": {
-   "imp": 0.03,
-   "ai": 0.02,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "3a97be3c8a648d0a": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "ad7ccb6c0d1e6244": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "f30366caf439a17f": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "429d35a45f47ca02": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "a12163d0f0297604": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
-  "af7b142790eb7309": {
-   "imp": 0.25,
-   "ai": 0.02,
-   "ts": "2026-12-01T16:37:23.183471+00:00"
-  },
   "2793ed5ed6fba823": {
    "imp": 1.38,
    "ai": 0.71,
@@ -27433,6 +27340,16 @@
    "imp": 0.19,
    "ai": 0.05,
    "ts": "2026-12-09T16:31:20.545664+00:00"
+  },
+  "839ab3447bb19a15": {
+   "imp": 1.35,
+   "ai": null,
+   "ts": "2026-12-09T16:45:48.624627+00:00"
+  },
+  "9fba6934538bfb51": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-09T16:45:48.624627+00:00"
   }
  }
 }
