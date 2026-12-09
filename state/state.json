@@ -1,19 +1,5 @@
 {
  "seen": {
-  "a52dc3b96669f01e": "2026-12-02T03:07:22.520570+00:00",
-  "115e3c3123c4ecd7": "2026-12-02T03:07:22.520570+00:00",
-  "d51513731d1f8e33": "2026-12-02T03:07:22.520570+00:00",
-  "93586c39b87bd1d3": "2026-12-02T03:07:22.520570+00:00",
-  "4cabce56ebd3b88c": "2026-12-02T03:07:22.520570+00:00",
-  "8d7bdb4f14335499": "2026-12-02T03:07:22.520570+00:00",
-  "15a8da6f625ef279": "2026-12-02T03:07:22.520570+00:00",
-  "aaf6c0c9f12e1858": "2026-12-02T03:07:22.520570+00:00",
-  "cd02c29d55fd86d3": "2026-12-02T03:07:22.520570+00:00",
-  "217c941eaf0596ce": "2026-12-02T03:07:22.520570+00:00",
-  "9d2037a2134ba90c": "2026-12-02T03:07:22.520570+00:00",
-  "d7abc60e75b2d0fd": "2026-12-02T03:07:22.520570+00:00",
-  "774c06bcdc5d6d06": "2026-12-02T03:07:22.520570+00:00",
-  "840909c598c0a083": "2026-12-02T03:07:22.520570+00:00",
   "f6d8f85a6d1deac4": "2026-12-02T03:37:22.412982+00:00",
   "8728c9537892b6cd": "2026-12-02T03:37:22.412982+00:00",
   "fb88d2782bd911b3": "2026-12-02T03:37:22.412982+00:00",
@@ -1774,7 +1760,9 @@
   "546e5366e7c7ce20": "2026-12-09T03:01:18.076248+00:00",
   "23339602b2dfbabd": "2026-12-09T03:01:18.076248+00:00",
   "0c9d737b2248f779": "2026-12-09T03:01:18.076248+00:00",
-  "60b775040745d25c": "2026-12-09T03:01:18.076248+00:00"
+  "60b775040745d25c": "2026-12-09T03:01:18.076248+00:00",
+  "6341f9796ef2b2b3": "2026-12-09T03:15:58.996746+00:00",
+  "e3773e5db6a60d4c": "2026-12-09T03:15:58.996746+00:00"
  },
  "covered": [
   {
@@ -2711,11 +2699,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4104397572572675?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Google releases Magenta RealTime 3 audio model",
+   "ts": "2026-12-09T03:15:58.996746+00:00",
+   "importance": 7,
+   "decision": 1.5,
+   "support": 0.92,
+   "post": "Google DeepMind releases Magenta RealTime 3 for audio tasks. The codebase uses the Apache 2.0 license, and the model weights use Creative Commons Attribution 4.0.",
+   "source": "Hugging Face Models",
+   "url": "https://huggingface.co/google/magenta-realtime-3",
+   "category": "model"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 19
+  "count": 20
  },
  "pages": {
   "https://x.ai/news/grok-4-5": {
@@ -5697,42 +5696,7 @@
    "card": "Model Card for Magenta RealTime 3 Authors : Google DeepMind Resources : - Get Started - Blog Post - Repository - HuggingFace - Audio-to-audio guide Terms of Use Magenta RealTime 3 is offered under a combination of licenses: the codebase is licensed under Apache 2.0, and the model weights under Creative Commons Attribution 4.0 International. In addition, we specify the following usage terms: Copyright 2026 Google LLC Use these materials responsibly and do not generate content, including outputs, that infringe or violate the rights of others, including rights in copyrighted content. Google claims no rights in outputs you generate using Magenta RealTime 3. You and your users are solely responsible for outputs and their subsequent uses. Unless required by applicable law or agreed to in writing, all software and materials distributed here under the Apache 2.0 or CC-BY licenses are distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the licenses for the specific language governing permissions and limitations under those licenses. You are solely responsible for determining the appropriateness of using, reproducing, modifying, perfo…"
   }
  },
- "pending": [
-  {
-   "id": "e3773e5db6a60d4c",
-   "item": {
-    "id": "e3773e5db6a60d4c",
-    "title": "google releases magenta-realtime-3 on Hugging Face",
-    "url": "https://huggingface.co/google/magenta-realtime-3",
-    "source": "Hugging Face Models",
-    "kind": "model",
-    "snippet": "Open model google/magenta-realtime-3 by google. Task: audio-to-audio. Likes: 38. Model card: Model Card for Magenta RealTime 3 Authors : Google DeepMind Resources : - Get Started - Blog Post - Repository - HuggingFace - Audio-to-audio guide Terms of Use Magenta RealTime 3 is offered under a combination of licenses: the codebase is licensed under Apache 2.0, and the model weights under Creative Commons Attribution 4.0 International. In addition, we specify the following usage terms: Copyright 2026 Google LLC Use these materials responsibly and do not generate content, including outputs, that infringe or violate the rights of others, including rights in copyrighted content. Google claims no rights in outputs you generate using Magenta RealTime 3. You and your users are solely responsible for outputs and their subsequent uses. Unless required by applicable law or agreed to in writing, all software and materials distributed here under the Apache 2.0 or CC-BY licenses are distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the licenses for the specific language governing permissions and limitations under those licenses. You are solely responsible for determining the appropriateness of using, reproducing, modifying, perfo…",
-    "published": "2026-12-07T16:20:48+00:00",
-    "trend": 37,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/google/magenta-realtime-3.png",
-    "images": true,
-    "category": "model",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Google releases Magenta RealTime 3 audio model",
-   "post": "Google DeepMind releases Magenta RealTime 3 for audio tasks. The codebase uses the Apache 2.0 license, and the model weights use Creative Commons Attribution 4.0.",
-   "editor_note": "Verify Google DeepMind's intended scope for audio-to-audio tasks under the specified dual license terms.",
-   "tag": [
-    "Google DeepMind"
-   ],
-   "region": "global",
-   "support": 0.92,
-   "published_at": "2026-12-07T16:20:48+00:00",
-   "first_seen_at": "2026-12-09T02:45:42.326441+00:00",
-   "expires_at": "2026-12-14T16:20:48+00:00",
-   "decision": 1.5,
-   "priority": 6.809847,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-25T01:08:40.490209+00:00",
@@ -6112,129 +6076,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-09/gorilla-seeks-1-7-billion-loan-for-nvidia-backed-india-ai-hub": "2026-12-09T01:01:09.672029+00:00",
   "https://www.businessinsider.com/trump-ai-task-force-summons-ceos-cybersecurity-roundtable-2026-12": "2026-12-09T02:31:02.651421+00:00",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/nobel-laureates-urge-ai-lab-employees-to-define-limits-of-ai-development/articleshow/136577833.cms": "2026-12-09T02:45:42.326441+00:00",
-  "https://36kr.com/newsflashes/4104397572572675?f=rss": "2026-12-09T03:01:18.076248+00:00"
+  "https://36kr.com/newsflashes/4104397572572675?f=rss": "2026-12-09T03:01:18.076248+00:00",
+  "https://huggingface.co/google/magenta-realtime-3": "2026-12-09T03:15:58.996746+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 19
+  "takes": 20
  },
  "triage": {
-  "47e49e930627279e": {
-   "imp": 0.26,
-   "ai": null,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "da2fed584bf671a2": {
-   "imp": 1.29,
-   "ai": 0.94,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "40ea227eb1245103": {
-   "imp": 0.9,
-   "ai": 0.35,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "98ec647d51adf397": {
-   "imp": 1.17,
-   "ai": 0.92,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "78f81793f9620f59": {
-   "imp": 0.57,
-   "ai": 0.91,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "82af0e85453f546c": {
-   "imp": 0.7,
-   "ai": 0.86,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "fb3bc9113f8dcee1": {
-   "imp": 0.93,
-   "ai": 0.93,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "46c2325ec950566a": {
-   "imp": 0.89,
-   "ai": 0.5,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "6a5482aa860dc8c6": {
-   "imp": 1.43,
-   "ai": 0.96,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "7ac24badb3643153": {
-   "imp": 0.75,
-   "ai": 0.2,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "d93734b7441f67d4": {
-   "imp": 0.85,
-   "ai": 0.91,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "2d1dd2fa616e7426": {
-   "imp": 1.39,
-   "ai": 0.52,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "481270e4fed2350f": {
-   "imp": 2.52,
-   "ai": 0.98,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "a2afd8c31ca42a74": {
-   "imp": 1.82,
-   "ai": 0.59,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "54001897bb3ac364": {
-   "imp": 2.47,
-   "ai": 0.97,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "ac1eaa580101db31": {
-   "imp": 2.09,
-   "ai": 0.9,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "2f6c5d38d7db5fcd": {
-   "imp": 1.07,
-   "ai": null,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "debf92a7f156dce0": {
-   "imp": 0.93,
-   "ai": 0.39,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "b4fdb6d7222e3d07": {
-   "imp": 1.06,
-   "ai": 0.37,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "ca5c2d32e7acdc32": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "f702211a304a8ec1": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "aadf95e302e3dea7": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
-  "d54ca10673267340": {
-   "imp": 0.14,
-   "ai": 0.05,
-   "ts": "2026-12-01T03:07:32.532087+00:00"
-  },
   "1cc2c03e628335f8": {
    "imp": 2.02,
    "ai": null,
@@ -27704,6 +27554,31 @@
    "imp": 0.05,
    "ai": 0.03,
    "ts": "2026-12-09T03:01:18.076248+00:00"
+  },
+  "6341f9796ef2b2b3": {
+   "imp": 1.82,
+   "ai": 0.96,
+   "ts": "2026-12-09T03:15:58.996746+00:00"
+  },
+  "b266251cea4f579d": {
+   "imp": 0.68,
+   "ai": 0.07,
+   "ts": "2026-12-09T03:15:58.996746+00:00"
+  },
+  "f8bfbefa54423819": {
+   "imp": 1.48,
+   "ai": 0.34,
+   "ts": "2026-12-09T03:15:58.996746+00:00"
+  },
+  "cdd0dafd9ffd4ad4": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-09T03:15:58.996746+00:00"
+  },
+  "2a3d5ce65bead1e0": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-09T03:15:58.996746+00:00"
   }
  }
 }
