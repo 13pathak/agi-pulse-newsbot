@@ -1,14 +1,5 @@
 {
  "seen": {
-  "2e54e22cac874bfc": "2026-12-02T14:37:28.742786+00:00",
-  "feefa8d8203e0898": "2026-12-02T14:37:28.742786+00:00",
-  "05fdb6b0a0a5a839": "2026-12-02T14:37:28.742786+00:00",
-  "8c5d30bc595d65a8": "2026-12-02T14:37:28.742786+00:00",
-  "32c6a19611542650": "2026-12-02T14:37:28.742786+00:00",
-  "9405a866942d828b": "2026-12-02T14:37:28.742786+00:00",
-  "e8e2b34924825a86": "2026-12-02T14:37:28.742786+00:00",
-  "bf55831474d78237": "2026-12-02T14:37:28.742786+00:00",
-  "0497202c14d617c2": "2026-12-02T14:37:28.742786+00:00",
   "d55ba2729a3ea3c9": "2026-12-02T15:07:24.604390+00:00",
   "472e764eb88a464d": "2026-12-02T15:07:24.604390+00:00",
   "89e461bb482b4d1c": "2026-12-02T15:07:24.604390+00:00",
@@ -1743,7 +1734,11 @@
   "c019b2654075fa03": "2026-12-09T14:31:18.369037+00:00",
   "1b9bedc3d687c810": "2026-12-09T14:31:18.369037+00:00",
   "e027dfec12400a10": "2026-12-09T14:31:18.369037+00:00",
-  "05cea067717200d7": "2026-12-09T14:31:18.369037+00:00"
+  "05cea067717200d7": "2026-12-09T14:31:18.369037+00:00",
+  "84183a937ddc205d": "2026-12-09T14:45:46.015956+00:00",
+  "c3184c86bff881ea": "2026-12-09T14:45:46.015956+00:00",
+  "b9c9d1a89af85a3c": "2026-12-09T14:45:46.015956+00:00",
+  "d59285c172890136": "2026-12-09T14:45:46.015956+00:00"
  },
  "covered": [
   {
@@ -2812,11 +2807,22 @@
    "source": "The Verge",
    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
    "category": "news"
+  },
+  {
+   "headline": "JPMorgan builds AI lab for market foundation models",
+   "ts": "2026-12-09T14:45:46.015956+00:00",
+   "importance": 7,
+   "decision": 1.72,
+   "support": 0.96,
+   "post": "JPMorgan Chase is building an AI lab to train foundation models on market data. The project aims to predict price movements.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 48
+  "count": 49
  },
  "pages": {
   "https://x.ai/news/grok-plugin-marketplace": {
@@ -5799,40 +5805,7 @@
    "excerpt": "Coding agents are goldfish, and memory tools keep them consistent between sessions. To improve our own, funes, we needed a benchmark. LongMemEval was not a good fit: it is built from chat histories, while a coding agent's sessions are mostly tool calls and tool results. So we built huggingface/recall-eval, a dataset for measuring how well memory tools find answers in real coding-agent transcripts. The dataset includes standard session traces in Parquet, message-level ground truth, a zero-dependency scorer and a baseline memory tool, so anyone can evaluate their own solution. The recall-eval dataset holds 676 questions across six sets in English, Chinese and Portuguese: Four of the sets come from real coding-agent transcripts published on the Hub: The two sharegpt sets come from shareAI/Sha…"
   }
  },
- "pending": [
-  {
-   "id": "d59285c172890136",
-   "item": {
-    "id": "d59285c172890136",
-    "title": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "JPMorgan Chase & Co. is taking on a new generation of Wall Street trading firms with an ambitious artificial intelligence project: building so-called foundation models that can learn from vast amounts of market data in a bid to predict price moves.",
-    "published": "2026-12-09T14:09:39+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "JPMorgan builds AI lab for market foundation models",
-   "post": "JPMorgan Chase is building an AI lab to train foundation models on market data. The project aims to predict price movements.",
-   "editor_note": "Check whether the lab has announced specific hardware partners or deployment timelines for trading desks.",
-   "tag": [
-    "JPMorgan Chase"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-09T14:09:39+00:00",
-   "first_seen_at": "2026-12-09T14:15:48.711715+00:00",
-   "expires_at": "2026-12-11T02:09:39+00:00",
-   "decision": 1.72,
-   "priority": 7.579447,
-   "selection_reason": "Time-sensitive story"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.scmp.com/tech/tech-trends/article/3375791/minimax-chatbot-talkie-removed-apple-app-store-over-alleged-sexual-content": "2026-11-25T14:38:00.716499+00:00",
@@ -6217,109 +6190,15 @@
   "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find": "2026-12-09T13:31:17.769127+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute": "2026-12-09T13:45:45.780401+00:00",
   "https://www.theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents": "2026-12-09T14:18:26.746861+00:00",
-  "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": "2026-12-09T14:31:18.369037+00:00"
+  "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": "2026-12-09T14:31:18.369037+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets": "2026-12-09T14:45:46.015956+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 48
+  "takes": 49
  },
  "triage": {
-  "23bc6ddf9a78066c": {
-   "imp": 1.69,
-   "ai": 0.95,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "eb132ead71e0e9ca": {
-   "imp": 2.15,
-   "ai": 0.8,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "d7ce1d906b189d34": {
-   "imp": 2.24,
-   "ai": 0.76,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "52fe4bca5cc74e45": {
-   "imp": 1.94,
-   "ai": 0.86,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "7ff263fcc719aaca": {
-   "imp": 2.14,
-   "ai": 0.66,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "452c85a4c947560b": {
-   "imp": 1.21,
-   "ai": 0.54,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "14e411099de1260b": {
-   "imp": 2.27,
-   "ai": 0.78,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "4e81222a6f43965c": {
-   "imp": 0.14,
-   "ai": 0.19,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "df7978377c0c98a4": {
-   "imp": 1.84,
-   "ai": null,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "48d1f073f3c90015": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "5559aa17f2f842c0": {
-   "imp": 1.95,
-   "ai": 0.66,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "630a1fd26cb89191": {
-   "imp": 0.1,
-   "ai": 0.04,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "77ac93c538381ffd": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "3e209323da6cdcfc": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "4c02196efc57963c": {
-   "imp": 0.16,
-   "ai": 0.04,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "8ca0caf167e14a9f": {
-   "imp": 0.16,
-   "ai": 0.05,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "a59387ca44daf993": {
-   "imp": 0.13,
-   "ai": 0.04,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "67ba11377f1f2668": {
-   "imp": 0.27,
-   "ai": 0.11,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
-  "ee9f422faa1a5468": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-01T14:37:22.521589+00:00"
-  },
   "3a9ecf50fb9fa0ff": {
    "imp": 1.56,
    "ai": 0.4,
@@ -27464,6 +27343,26 @@
    "imp": 0.15,
    "ai": 0.04,
    "ts": "2026-12-09T14:31:18.369037+00:00"
+  },
+  "c3184c86bff881ea": {
+   "imp": 1.13,
+   "ai": null,
+   "ts": "2026-12-09T14:45:46.015956+00:00"
+  },
+  "b9c9d1a89af85a3c": {
+   "imp": 0.73,
+   "ai": 0.87,
+   "ts": "2026-12-09T14:45:46.015956+00:00"
+  },
+  "84183a937ddc205d": {
+   "imp": 2.1,
+   "ai": 0.97,
+   "ts": "2026-12-09T14:45:46.015956+00:00"
+  },
+  "29412dac5732af3f": {
+   "imp": 0.04,
+   "ai": 0.02,
+   "ts": "2026-12-09T14:45:46.015956+00:00"
   }
  }
 }
