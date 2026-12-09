@@ -1738,17 +1738,6 @@
  },
  "covered": [
   {
-   "headline": "India AI compute voucher model sees limited success",
-   "ts": "2026-12-07T15:45:55.246655+00:00",
-   "importance": 8,
-   "decision": 2.11,
-   "support": 0.88,
-   "post": "Ministry of Electronics and Information Technology Secretary S. Krishnan stated that the AI compute voucher model has experienced limited success, citing data confidentiality and cybersecurity concerns as barriers to enterprise adoption.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece",
-   "category": "news"
-  },
-  {
    "headline": "Nato chief warns AI could break military encryption",
    "ts": "2026-12-07T16:15:44.835490+00:00",
    "importance": 8,
@@ -2799,12 +2788,6 @@
   "count": 50
  },
  "pages": {
-  "https://x.ai/news/grok-plugin-marketplace": {
-   "title": "Grok Build Plugin Marketplace",
-   "desc": "Launching the built-in plugin marketplace for Grok Build.",
-   "image": "https://media.x.ai/v1/website/grok-plugin-marketplace-937ebfa4.webp",
-   "published": "2026-06-11T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-imagine-1-5": {
    "title": "Grok Imagine 1.5 Preview",
    "desc": "grok-imagine-video-1.5-preview, our latest image-to-video model, is now available via the xAI API in preview.",
@@ -5777,6 +5760,9 @@
    "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
    "published": "2026-12-09T00:00:00.785000+00:00",
    "excerpt": "Coding agents are goldfish, and memory tools keep them consistent between sessions. To improve our own, funes, we needed a benchmark. LongMemEval was not a good fit: it is built from chat histories, while a coding agent's sessions are mostly tool calls and tool results. So we built huggingface/recall-eval, a dataset for measuring how well memory tools find answers in real coding-agent transcripts. The dataset includes standard session traces in Parquet, message-level ground truth, a zero-dependency scorer and a baseline memory tool, so anyone can evaluate their own solution. The recall-eval dataset holds 676 questions across six sets in English, Chinese and Portuguese: Four of the sets come from real coding-agent transcripts published on the Hub: The two sharegpt sets come from shareAI/Sha…"
+  },
+  "https://huggingface.co/facebook/universal-brain-base": {
+   "card": "Universal Brain Model (Base) One foundation model for EEG, MEG, iEEG, fMRI and fNIRS 📄 Paper | ▶️ Demo | 📊 NeuralBench Note: this checkpoint was trained on a subset of the pretraining studies. Updated checkpoints and the large model are coming soon. Universal Brain Model is a foundation model jointly trained on five recording devices of human brain activity: EEG, MEG, intracranial EEG (iEEG), fMRI and fNIRS. It was pretrained on 113k hours of public recordings as a masked autoencoder: 75% of the brain tokens are masked, and the model predicts them together with the features of the presented stimuli (if available), extracted by Llama-3.2-3B (text), w2v-BERT 2.0 (speech and sounds) and DINOv2 (images and videos). In the paper, its large version obtains the highest overall score on each of the five device benchmarks of NeuralBench. This repository holds the encoder of the Base size, to embed brain recordings for decoding (classification, regression, retrieval), frozen or fine-tuned. The family Installation bash pip install git+https://github.com/facebookresearch/universal-brain universal-brain needs Python 3.12 or later and the neuroai packages (NeuralSet, NeuralTrain, NeuralFetch and…"
   }
  },
  "pending": [
@@ -5809,7 +5795,7 @@
    "first_seen_at": "2026-12-09T15:45:48.269162+00:00",
    "expires_at": "2026-12-11T03:36:33+00:00",
    "decision": 2.04,
-   "priority": 7.675716,
+   "priority": 7.684694,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -5841,7 +5827,7 @@
    "first_seen_at": "2026-12-09T15:45:48.269162+00:00",
    "expires_at": "2026-12-11T03:25:26+00:00",
    "decision": 1.55,
-   "priority": 7.507236,
+   "priority": 7.516214,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -27413,6 +27399,41 @@
    "imp": 0.05,
    "ai": 0.02,
    "ts": "2026-12-09T15:45:48.269162+00:00"
+  },
+  "2170af11ec908140": {
+   "imp": 1.44,
+   "ai": 0.56,
+   "ts": "2026-12-09T16:01:19.178321+00:00"
+  },
+  "c7421481e60f109a": {
+   "imp": 0.38,
+   "ai": 0.92,
+   "ts": "2026-12-09T16:01:19.178321+00:00"
+  },
+  "bd43d30f13c5620b": {
+   "imp": 1.34,
+   "ai": 0.94,
+   "ts": "2026-12-09T16:01:19.178321+00:00"
+  },
+  "80c924815daafc7f": {
+   "imp": 1.44,
+   "ai": null,
+   "ts": "2026-12-09T16:01:19.178321+00:00"
+  },
+  "da7d744c1861babb": {
+   "imp": 1.52,
+   "ai": null,
+   "ts": "2026-12-09T16:01:19.178321+00:00"
+  },
+  "b9d434b6a56a455d": {
+   "imp": 0.75,
+   "ai": 0.25,
+   "ts": "2026-12-09T16:01:19.178321+00:00"
+  },
+  "faeea148a6c391dc": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-09T16:01:19.178321+00:00"
   }
  }
 }
