@@ -1823,7 +1823,11 @@
   "0f3d7e7232c4b4e4": "2026-12-09T23:01:34.577434+00:00",
   "e83b6d2a574659a1": "2026-12-09T23:01:34.577434+00:00",
   "cbd13d27f9ae0eac": "2026-12-09T23:01:34.577434+00:00",
-  "50b78f1089e6a403": "2026-12-09T23:01:34.577434+00:00"
+  "50b78f1089e6a403": "2026-12-09T23:01:34.577434+00:00",
+  "a68a2bf20e59f200": "2026-12-09T23:15:42.657072+00:00",
+  "fa545a9bf325f23e": "2026-12-09T23:15:42.657072+00:00",
+  "a615c22457315bba": "2026-12-09T23:15:42.657072+00:00",
+  "a9200668155663cd": "2026-12-09T23:15:42.657072+00:00"
  },
  "covered": [
   {
@@ -2969,11 +2973,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls",
    "category": "news"
+  },
+  {
+   "headline": "IBM and AWS form joint transformation group for AI agents",
+   "ts": "2026-12-09T23:15:42.657072+00:00",
+   "importance": 7,
+   "decision": 1.54,
+   "support": 0.94,
+   "post": "IBM and AWS formed a joint transformation group to help businesses deploy certified AI agents and post-quantum cryptography services. The collaboration combines consulting expertise with cloud platform infrastructure.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4105123594929671?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 11
+  "count": 12
  },
  "pages": {
   "https://x.ai/news/grok-imagine-quality-mode": {
@@ -5955,7 +5970,41 @@
    "published": "2026-05-06T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "9a6979c3618be802",
+   "item": {
+    "id": "9a6979c3618be802",
+    "title": "谷歌论文：量子计算攻击或威胁无人机及车联网安全",
+    "url": "https://36kr.com/newsflashes/4105126722340361?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "谷歌量子人工智能团队最新论文指出，量子计算攻击可能影响物联网安全，尤其是车联网（V2X）、航空器联网（A2X）等安全关键通信场景。研究以无人机远程身份识别协议为例，指出量子计算可能破解相关加密身份认证机制，干扰实时安全通信。（财联社）",
+    "published": "2026-12-09T23:15:43+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Google Quantum AI paper warns of quantum attacks on V2X",
+   "post": "A Google Quantum AI paper states that quantum computing attacks could compromise security in connected vehicle and drone communication protocols. The research demonstrates potential risks to cryptographic identity authentication mechanisms.",
+   "editor_note": "Check if the Google Quantum AI paper specifies timeline estimates for quantum threats to V2X systems.",
+   "tag": [
+    "Google"
+   ],
+   "region": "global",
+   "support": 0.95,
+   "published_at": "2026-12-09T23:15:43+00:00",
+   "first_seen_at": "2026-12-09T23:15:42.657072+00:00",
+   "expires_at": "2026-12-11T11:15:42.657072+00:00",
+   "decision": 1.48,
+   "priority": 6.993333,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys": "2026-11-26T01:07:50.336575+00:00",
@@ -6356,12 +6405,13 @@
   "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots": "2026-12-09T21:45:48.195076+00:00",
   "https://www.businessinsider.com/nvidia-files-delayed-10q-quarterly-report-2026-12": "2026-12-09T22:01:14.284995+00:00",
   "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z": "2026-12-09T22:31:10.526158+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls": "2026-12-09T23:01:34.577434+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls": "2026-12-09T23:01:34.577434+00:00",
+  "https://36kr.com/newsflashes/4105123594929671?f=rss": "2026-12-09T23:15:42.657072+00:00"
  },
  "details_daily": {
   "date": "2026-12-10",
   "count": 0,
-  "takes": 16
+  "takes": 17
  },
  "triage": {
   "f503cd643d3e8945": {
@@ -28063,6 +28113,51 @@
    "imp": 0.19,
    "ai": null,
    "ts": "2026-12-09T23:01:34.577434+00:00"
+  },
+  "a68a2bf20e59f200": {
+   "imp": 1.07,
+   "ai": 0.96,
+   "ts": "2026-12-09T23:15:42.657072+00:00"
+  },
+  "9a6979c3618be802": {
+   "imp": 1.48,
+   "ai": 0.73,
+   "ts": "2026-12-09T23:15:42.657072+00:00"
+  },
+  "fa545a9bf325f23e": {
+   "imp": 1.25,
+   "ai": 0.74,
+   "ts": "2026-12-09T23:15:42.657072+00:00"
+  },
+  "a615c22457315bba": {
+   "imp": 0.61,
+   "ai": 0.55,
+   "ts": "2026-12-09T23:15:42.657072+00:00"
+  },
+  "a9200668155663cd": {
+   "imp": 1.54,
+   "ai": 0.96,
+   "ts": "2026-12-09T23:15:42.657072+00:00"
+  },
+  "420a0430679088b5": {
+   "imp": 0.13,
+   "ai": 0.04,
+   "ts": "2026-12-09T23:15:42.657072+00:00"
+  },
+  "355427921f623d64": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-09T23:15:42.657072+00:00"
+  },
+  "6d8524688e944a73": {
+   "imp": 0.1,
+   "ai": 0.01,
+   "ts": "2026-12-09T23:15:42.657072+00:00"
+  },
+  "9a06e212e0ae75f0": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-09T23:15:42.657072+00:00"
   }
  }
 }
