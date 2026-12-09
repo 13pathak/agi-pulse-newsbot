@@ -1798,31 +1798,11 @@
   "4b53673b615901cc": "2026-12-09T21:31:02.124828+00:00",
   "084f4aacc4dcdf60": "2026-12-09T21:31:02.124828+00:00",
   "42538f26c44c8734": "2026-12-09T21:31:02.124828+00:00",
-  "0b9ce3e1305c0dfb": "2026-12-09T21:31:02.124828+00:00"
+  "0b9ce3e1305c0dfb": "2026-12-09T21:31:02.124828+00:00",
+  "8368c57bf5aa175f": "2026-12-09T21:45:48.195076+00:00",
+  "d579fb52cad74c49": "2026-12-09T21:45:48.195076+00:00"
  },
  "covered": [
-  {
-   "headline": "Frontier AI models show learning gains on board games",
-   "ts": "2026-12-07T21:31:02.399939+00:00",
-   "importance": 7,
-   "decision": 1.94,
-   "support": 0.95,
-   "post": "Epoch AI reports that Gemini 4 Neon, Gemini 4 Carbon, and Fable 5.2 are the first models to show substantial improvement over ten board game playthroughs on EBR-bench.",
-   "source": "Epoch AI",
-   "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
-   "category": "research"
-  },
-  {
-   "headline": "AWS updates SageMaker HyperPod with new integration features",
-   "ts": "2026-12-07T21:45:47.439224+00:00",
-   "importance": 7,
-   "decision": 0.79,
-   "support": 0.92,
-   "post": "Amazon Web Services added training job submission, model deployment, and observability features to Amazon SageMaker Studio for SageMaker HyperPod EKS.",
-   "source": "AWS AI",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
-   "category": "primary"
-  },
   {
    "headline": "Cortex Datacenters pledges ₹60,000 crore for Maharashtra AI facilities",
    "ts": "2026-12-07T23:15:42.750582+00:00",
@@ -2922,19 +2902,24 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/broadcom-posts-better-projected-q4-growth",
    "category": "news"
+  },
+  {
+   "headline": "World Mechanics launches with $30 million for robot AI research",
+   "ts": "2026-12-09T21:45:48.195076+00:00",
+   "importance": 7,
+   "decision": 1.58,
+   "support": 0.92,
+   "post": "World Mechanics launched with $30 million in funding. The startup aims to study internal neural network representations of the physical world in generative AI for robots.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 7
+  "count": 8
  },
  "pages": {
-  "https://x.ai/news/grok-connectors": {
-   "title": "Connectors in web, iOS, and Android",
-   "desc": "Deep integrations that bring the apps you use every day directly into Grok.",
-   "image": "https://media.x.ai/v1/website/grok-connectors-67ee122a.webp",
-   "published": "2026-05-06T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-imagine-quality-mode": {
    "title": "Grok Imagine Quality Mode API",
    "desc": "Higher realism. Stronger text rendering. Better creative control.",
@@ -5906,42 +5891,15 @@
    "desc": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-08T05:00:00+00:00"
+  },
+  "https://x.ai/news/anthropic-compute-partnership": {
+   "title": "New Compute Partnership with Anthropic",
+   "desc": "SpaceXSI has signed an agreement with Anthropic to provide access to Colossus 1.",
+   "image": "https://spacexsi.com/images/news-covers/og/anthropic-compute-partnership.png",
+   "published": "2026-05-06T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "d579fb52cad74c49",
-   "item": {
-    "id": "d579fb52cad74c49",
-    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
-    "source": "TechCrunch",
-    "image": "",
-    "snippet": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-    "published": "2026-12-09T21:17:22+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "World Mechanics launches with $30 million for robot AI research",
-   "post": "World Mechanics launched with $30 million in funding. The startup aims to study internal neural network representations of the physical world in generative AI for robots.",
-   "editor_note": "Check investors or specific technical approach if available beyond the excerpt.",
-   "tag": [
-    "World Mechanics"
-   ],
-   "region": "global",
-   "support": 0.92,
-   "published_at": "2026-12-09T21:17:22+00:00",
-   "first_seen_at": "2026-12-09T21:31:02.124828+00:00",
-   "expires_at": "2026-12-11T09:17:22+00:00",
-   "decision": 1.58,
-   "priority": 7.020339,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys": "2026-11-26T01:07:50.336575+00:00",
@@ -6338,12 +6296,13 @@
   "https://elevenlabs.io/blog/cars24": "2026-12-09T20:15:49.067963+00:00",
   "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use": "2026-12-09T20:31:04.068781+00:00",
   "https://elevenlabs.io/blog/urbancompany": "2026-12-09T21:01:19.626328+00:00",
-  "https://www.theinformation.com/briefings/broadcom-posts-better-projected-q4-growth": "2026-12-09T21:31:02.124828+00:00"
+  "https://www.theinformation.com/briefings/broadcom-posts-better-projected-q4-growth": "2026-12-09T21:31:02.124828+00:00",
+  "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots": "2026-12-09T21:45:48.195076+00:00"
  },
  "details_daily": {
   "date": "2026-12-10",
   "count": 0,
-  "takes": 12
+  "takes": 13
  },
  "triage": {
   "f503cd643d3e8945": {
@@ -27865,6 +27824,21 @@
    "imp": 0.12,
    "ai": 0.04,
    "ts": "2026-12-09T21:31:02.124828+00:00"
+  },
+  "8368c57bf5aa175f": {
+   "imp": 0.61,
+   "ai": 0.33,
+   "ts": "2026-12-09T21:45:48.195076+00:00"
+  },
+  "9725e23a9188f9d5": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-09T21:45:48.195076+00:00"
+  },
+  "7fc2bd6e464a182b": {
+   "imp": 0.25,
+   "ai": 0.08,
+   "ts": "2026-12-09T21:45:48.195076+00:00"
   }
  }
 }
