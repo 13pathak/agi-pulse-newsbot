@@ -1763,7 +1763,11 @@
   "91deaadbb133e414": "2026-12-09T19:01:19.507822+00:00",
   "04e613035d9a2032": "2026-12-09T19:01:19.507822+00:00",
   "bf4482c783baea0d": "2026-12-09T19:01:19.507822+00:00",
-  "d4c3ec0d365e41cf": "2026-12-09T19:01:19.507822+00:00"
+  "d4c3ec0d365e41cf": "2026-12-09T19:01:19.507822+00:00",
+  "4fd2cc89ad01d2aa": "2026-12-09T19:15:47.090153+00:00",
+  "acc74e113dfb532a": "2026-12-09T19:15:47.090153+00:00",
+  "e048b9296de0adb9": "2026-12-09T19:15:47.090153+00:00",
+  "f4133de2433e5de7": "2026-12-09T19:15:47.090153+00:00"
  },
  "covered": [
   {
@@ -2821,19 +2825,24 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
    "category": "news"
+  },
+  {
+   "headline": "CIA shares top-secret intelligence with private US AI labs",
+   "ts": "2026-12-09T19:15:47.090153+00:00",
+   "importance": 8,
+   "decision": 2.19,
+   "support": 0.92,
+   "post": "The CIA has formed a new unit to share top-secret intelligence on Chinese AI research with private companies including OpenAI, Anthropic, and Google.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 1
+  "count": 2
  },
  "pages": {
-  "https://x.ai/news/grok-openclaw": {
-   "title": "Use Grok in OpenClaw",
-   "desc": "Use your SuperGrok or X Premium subscription inside OpenClaw, an open-source, local-first agent and personal assistant.",
-   "image": "https://media.x.ai/v1/website/grok-openclaw-7dc35468.png",
-   "published": "2026-05-19T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-skills": {
    "title": "Skills in web, iOS, and Android",
    "desc": "Persistent expertise for Grok. Generate documents, decks, and spreadsheets. Automate workflows. Build and share your own skills.",
@@ -5804,6 +5813,13 @@
    "desc": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
    "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
    "published": "2026-12-09T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "desc": "A Blog post by Dharma-AI on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
+   "published": "2026-12-09T19:14:53.534000+00:00",
+   "excerpt": "Dharma was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once and let two of them keep learning overnight, all on one ThinkStation PGX. This is the architecture, the training runs, the continuous learning loop, the numbers we measured, and where it still falls short. On November 28 and 29, five of us from Dharma spent the weekend at Lenovo's factory for a hackathon run by Lenovo and NVIDIA. The brief was to build something on the ThinkStation PGX, Lenovo's desktop machine built on the NVIDIA GB10 Grace Blackwell chip with 128 GB of unified memory, and push the hardware as far as it would go. We spent the two days on a problem that companies in regulated sectors keep bringing to us: letting people use the AI a…"
   }
  },
  "pending": [],
@@ -6197,12 +6213,13 @@
   "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks": "2026-12-09T18:46:18.283111+00:00",
   "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers": "2026-12-09T18:46:18.283111+00:00",
   "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities": "2026-12-09T19:01:19.507822+00:00",
-  "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments": "2026-12-09T19:02:04.169766+00:00"
+  "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments": "2026-12-09T19:02:04.169766+00:00",
+  "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time": "2026-12-09T19:15:47.090153+00:00"
  },
  "details_daily": {
   "date": "2026-12-10",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
   "f503cd643d3e8945": {
@@ -27499,6 +27516,36 @@
    "imp": 0.33,
    "ai": null,
    "ts": "2026-12-09T19:01:19.507822+00:00"
+  },
+  "f4133de2433e5de7": {
+   "imp": 2.19,
+   "ai": null,
+   "ts": "2026-12-09T19:15:47.090153+00:00"
+  },
+  "acc74e113dfb532a": {
+   "imp": 1.78,
+   "ai": 0.94,
+   "ts": "2026-12-09T19:15:47.090153+00:00"
+  },
+  "e048b9296de0adb9": {
+   "imp": 0.83,
+   "ai": 0.46,
+   "ts": "2026-12-09T19:15:47.090153+00:00"
+  },
+  "4fd2cc89ad01d2aa": {
+   "imp": 0.64,
+   "ai": null,
+   "ts": "2026-12-09T19:15:47.090153+00:00"
+  },
+  "b1f8fc933fa87761": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-09T19:15:47.090153+00:00"
+  },
+  "6ffa68d993bbf5ca": {
+   "imp": 0.15,
+   "ai": 0.04,
+   "ts": "2026-12-09T19:15:47.090153+00:00"
   }
  }
 }
