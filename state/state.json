@@ -1738,7 +1738,12 @@
   "48bb7eb2bcbdf3e2": "2026-12-09T14:15:48.711715+00:00",
   "9c7ad635505820f1": "2026-12-09T14:15:48.711715+00:00",
   "ccd73af9f064a76a": "2026-12-09T14:15:48.711715+00:00",
-  "b25b0beecd683e9b": "2026-12-09T14:15:48.711715+00:00"
+  "b25b0beecd683e9b": "2026-12-09T14:15:48.711715+00:00",
+  "26005cd2c688a9cc": "2026-12-09T14:31:18.369037+00:00",
+  "c019b2654075fa03": "2026-12-09T14:31:18.369037+00:00",
+  "1b9bedc3d687c810": "2026-12-09T14:31:18.369037+00:00",
+  "e027dfec12400a10": "2026-12-09T14:31:18.369037+00:00",
+  "05cea067717200d7": "2026-12-09T14:31:18.369037+00:00"
  },
  "covered": [
   {
@@ -2796,19 +2801,24 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents",
    "category": "news"
+  },
+  {
+   "headline": "Google globally rolls out Gemini AI agent for work",
+   "ts": "2026-12-09T14:31:18.369037+00:00",
+   "importance": 8,
+   "decision": 2.26,
+   "support": 0.96,
+   "post": "Google is globally rolling out the Gemini agent for work. The cloud-based AI agent operates inside Google Workspace and connected services like Slack.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 47
+  "count": 48
  },
  "pages": {
-  "https://x.ai/news/grok-warp": {
-   "title": "Use Grok in Warp",
-   "desc": "Use your Grok and X Premium subscription inside Warp.",
-   "image": "https://media.x.ai/v1/website/grok-warp-912f684e.webp",
-   "published": "2026-06-15T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-plugin-marketplace": {
    "title": "Grok Build Plugin Marketplace",
    "desc": "Launching the built-in plugin marketplace for Grok Build.",
@@ -5780,6 +5790,13 @@
    "desc": "Nanbeige4.3-3B scores 15 on the Artificial Analysis Intelligence Index, the highest of any open weights model under 20B total parameters",
    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/45b316ff1393b298fdb13c301ac67a9959086d24-1000x1000.png?w=1200&auto=format",
    "published": "2026-12-09T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/recall-eval": {
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+   "published": "2026-12-09T00:00:00.785000+00:00",
+   "excerpt": "Coding agents are goldfish, and memory tools keep them consistent between sessions. To improve our own, funes, we needed a benchmark. LongMemEval was not a good fit: it is built from chat histories, while a coding agent's sessions are mostly tool calls and tool results. So we built huggingface/recall-eval, a dataset for measuring how well memory tools find answers in real coding-agent transcripts. The dataset includes standard session traces in Parquet, message-level ground truth, a zero-dependency scorer and a baseline memory tool, so anyone can evaluate their own solution. The recall-eval dataset holds 676 questions across six sets in English, Chinese and Portuguese: Four of the sets come from real coding-agent transcripts published on the Hub: The two sharegpt sets come from shareAI/Sha…"
   }
  },
  "pending": [
@@ -5812,7 +5829,7 @@
    "first_seen_at": "2026-12-09T14:15:48.711715+00:00",
    "expires_at": "2026-12-11T02:09:39+00:00",
    "decision": 1.72,
-   "priority": 7.570481,
+   "priority": 7.579447,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -6199,12 +6216,13 @@
   "https://36kr.com/newsflashes/4104977242916608?f=rss": "2026-12-09T12:45:47.847537+00:00",
   "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find": "2026-12-09T13:31:17.769127+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute": "2026-12-09T13:45:45.780401+00:00",
-  "https://www.theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents": "2026-12-09T14:18:26.746861+00:00"
+  "https://www.theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents": "2026-12-09T14:18:26.746861+00:00",
+  "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": "2026-12-09T14:31:18.369037+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 47
+  "takes": 48
  },
  "triage": {
   "23bc6ddf9a78066c": {
@@ -27406,6 +27424,46 @@
    "imp": 0.12,
    "ai": 0.04,
    "ts": "2026-12-09T14:15:48.711715+00:00"
+  },
+  "1b9bedc3d687c810": {
+   "imp": 0.52,
+   "ai": 0.63,
+   "ts": "2026-12-09T14:31:18.369037+00:00"
+  },
+  "05cea067717200d7": {
+   "imp": 2.26,
+   "ai": null,
+   "ts": "2026-12-09T14:31:18.369037+00:00"
+  },
+  "e027dfec12400a10": {
+   "imp": 0.25,
+   "ai": null,
+   "ts": "2026-12-09T14:31:18.369037+00:00"
+  },
+  "c019b2654075fa03": {
+   "imp": 1.54,
+   "ai": null,
+   "ts": "2026-12-09T14:31:18.369037+00:00"
+  },
+  "26005cd2c688a9cc": {
+   "imp": 1.08,
+   "ai": null,
+   "ts": "2026-12-09T14:31:18.369037+00:00"
+  },
+  "161d3c1d0c92688e": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-09T14:31:18.369037+00:00"
+  },
+  "575ff89e46fcdbaf": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-09T14:31:18.369037+00:00"
+  },
+  "67d95e8789d899d8": {
+   "imp": 0.15,
+   "ai": 0.04,
+   "ts": "2026-12-09T14:31:18.369037+00:00"
   }
  }
 }
