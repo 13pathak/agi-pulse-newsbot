@@ -1790,7 +1790,15 @@
   "379f2260c4741c5b": "2026-12-09T21:01:19.626328+00:00",
   "dda5784839365c80": "2026-12-09T21:15:56.173011+00:00",
   "3156e57c18bd819f": "2026-12-09T21:15:56.173011+00:00",
-  "0d3b05a8972e50f3": "2026-12-09T21:15:56.173011+00:00"
+  "0d3b05a8972e50f3": "2026-12-09T21:15:56.173011+00:00",
+  "e76431827bf285ba": "2026-12-09T21:31:02.124828+00:00",
+  "0cbb3cff36880822": "2026-12-09T21:31:02.124828+00:00",
+  "632d89193a917863": "2026-12-09T21:31:02.124828+00:00",
+  "e6b206c696a2fed4": "2026-12-09T21:31:02.124828+00:00",
+  "4b53673b615901cc": "2026-12-09T21:31:02.124828+00:00",
+  "084f4aacc4dcdf60": "2026-12-09T21:31:02.124828+00:00",
+  "42538f26c44c8734": "2026-12-09T21:31:02.124828+00:00",
+  "0b9ce3e1305c0dfb": "2026-12-09T21:31:02.124828+00:00"
  },
  "covered": [
   {
@@ -2903,19 +2911,24 @@
    "source": "ElevenLabs",
    "url": "https://elevenlabs.io/blog/urbancompany",
    "category": "primary"
+  },
+  {
+   "headline": "Broadcom reports Q4 AI chip revenue surging to $22.3 billion",
+   "ts": "2026-12-09T21:31:02.124828+00:00",
+   "importance": 9,
+   "decision": 1.78,
+   "support": 0.92,
+   "post": "Broadcom reported fiscal fourth-quarter revenue nearly doubling to $35.4 billion. Revenue from its AI chip business grew 245 percent to $22.3 billion.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/broadcom-posts-better-projected-q4-growth",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 6
+  "count": 7
  },
  "pages": {
-  "https://x.ai/news/anthropic-compute-partnership": {
-   "title": "New Compute Partnership with Anthropic",
-   "desc": "SpaceXSI has signed an agreement with Anthropic to provide access to Colossus 1.",
-   "image": "https://media.x.ai/v1/website/anthropic-compute-partnership-og-beffe2c5.png",
-   "published": "2026-05-06T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-connectors": {
    "title": "Connectors in web, iOS, and Android",
    "desc": "Deep integrations that bring the apps you use every day directly into Grok.",
@@ -5887,9 +5900,48 @@
    "desc": "Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.",
    "image": "https://claude.com/resources/articles/async-tools/opengraph-image/og",
    "published": "2026-12-09T00:00:00+00:00"
+  },
+  "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+   "title": "How much water and electricity does AI use?",
+   "desc": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-08T05:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "d579fb52cad74c49",
+   "item": {
+    "id": "d579fb52cad74c49",
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+    "source": "TechCrunch",
+    "image": "",
+    "snippet": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "published": "2026-12-09T21:17:22+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "World Mechanics launches with $30 million for robot AI research",
+   "post": "World Mechanics launched with $30 million in funding. The startup aims to study internal neural network representations of the physical world in generative AI for robots.",
+   "editor_note": "Check investors or specific technical approach if available beyond the excerpt.",
+   "tag": [
+    "World Mechanics"
+   ],
+   "region": "global",
+   "support": 0.92,
+   "published_at": "2026-12-09T21:17:22+00:00",
+   "first_seen_at": "2026-12-09T21:31:02.124828+00:00",
+   "expires_at": "2026-12-11T09:17:22+00:00",
+   "decision": 1.58,
+   "priority": 7.020339,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys": "2026-11-26T01:07:50.336575+00:00",
@@ -6285,12 +6337,13 @@
   "https://elevenlabs.io/blog/pocket-fm": "2026-12-09T19:45:58.546222+00:00",
   "https://elevenlabs.io/blog/cars24": "2026-12-09T20:15:49.067963+00:00",
   "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use": "2026-12-09T20:31:04.068781+00:00",
-  "https://elevenlabs.io/blog/urbancompany": "2026-12-09T21:01:19.626328+00:00"
+  "https://elevenlabs.io/blog/urbancompany": "2026-12-09T21:01:19.626328+00:00",
+  "https://www.theinformation.com/briefings/broadcom-posts-better-projected-q4-growth": "2026-12-09T21:31:02.124828+00:00"
  },
  "details_daily": {
   "date": "2026-12-10",
   "count": 0,
-  "takes": 11
+  "takes": 12
  },
  "triage": {
   "f503cd643d3e8945": {
@@ -27757,6 +27810,61 @@
    "imp": 1.2,
    "ai": 0.11,
    "ts": "2026-12-09T21:15:56.173011+00:00"
+  },
+  "d579fb52cad74c49": {
+   "imp": 1.58,
+   "ai": null,
+   "ts": "2026-12-09T21:31:02.124828+00:00"
+  },
+  "632d89193a917863": {
+   "imp": 1.62,
+   "ai": null,
+   "ts": "2026-12-09T21:31:02.124828+00:00"
+  },
+  "0cbb3cff36880822": {
+   "imp": 1.61,
+   "ai": null,
+   "ts": "2026-12-09T21:31:02.124828+00:00"
+  },
+  "4b53673b615901cc": {
+   "imp": 1.47,
+   "ai": 0.93,
+   "ts": "2026-12-09T21:31:02.124828+00:00"
+  },
+  "0b9ce3e1305c0dfb": {
+   "imp": 1.61,
+   "ai": 0.92,
+   "ts": "2026-12-09T21:31:02.124828+00:00"
+  },
+  "084f4aacc4dcdf60": {
+   "imp": 1.41,
+   "ai": 0.87,
+   "ts": "2026-12-09T21:31:02.124828+00:00"
+  },
+  "24a1ae5de3e4f137": {
+   "imp": 0.2,
+   "ai": 0.04,
+   "ts": "2026-12-09T21:31:02.124828+00:00"
+  },
+  "42538f26c44c8734": {
+   "imp": 1.78,
+   "ai": 0.88,
+   "ts": "2026-12-09T21:31:02.124828+00:00"
+  },
+  "e6b206c696a2fed4": {
+   "imp": 1.37,
+   "ai": 0.79,
+   "ts": "2026-12-09T21:31:02.124828+00:00"
+  },
+  "e76431827bf285ba": {
+   "imp": 1.3,
+   "ai": null,
+   "ts": "2026-12-09T21:31:02.124828+00:00"
+  },
+  "c94f4c96544b63be": {
+   "imp": 0.12,
+   "ai": 0.04,
+   "ts": "2026-12-09T21:31:02.124828+00:00"
   }
  }
 }
