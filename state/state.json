@@ -1779,7 +1779,10 @@
   "1964121a71913ccc": "2026-12-09T20:01:15.908174+00:00",
   "7a05e8f862dad8d5": "2026-12-09T20:01:15.908174+00:00",
   "bbd0e49b6ee3330c": "2026-12-09T20:15:49.067963+00:00",
-  "b25a9fa2884237f7": "2026-12-09T20:15:49.067963+00:00"
+  "b25a9fa2884237f7": "2026-12-09T20:15:49.067963+00:00",
+  "bb111da3eabb0218": "2026-12-09T20:31:04.068781+00:00",
+  "56ff591c5d387a4f": "2026-12-09T20:31:04.068781+00:00",
+  "a1ac1d500978ff83": "2026-12-09T20:31:04.068781+00:00"
  },
  "covered": [
   {
@@ -2870,11 +2873,22 @@
    "source": "ElevenLabs",
    "url": "https://elevenlabs.io/blog/cars24",
    "category": "primary"
+  },
+  {
+   "headline": "OpenAI text watermarking reliability testing results",
+   "ts": "2026-12-09T20:31:04.068781+00:00",
+   "importance": 7,
+   "decision": 1.44,
+   "support": 0.9,
+   "post": "OpenAI reports its textGrain watermark detects unedited GPT-5.4 samples at about 90 percent accuracy. Removing 20 percent of words reduces detection to 47 percent.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://x.ai/news/grok-skills": {
@@ -6250,12 +6264,13 @@
   "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments": "2026-12-09T19:02:04.169766+00:00",
   "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time": "2026-12-09T19:15:47.090153+00:00",
   "https://elevenlabs.io/blog/pocket-fm": "2026-12-09T19:45:58.546222+00:00",
-  "https://elevenlabs.io/blog/cars24": "2026-12-09T20:15:49.067963+00:00"
+  "https://elevenlabs.io/blog/cars24": "2026-12-09T20:15:49.067963+00:00",
+  "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use": "2026-12-09T20:31:04.068781+00:00"
  },
  "details_daily": {
   "date": "2026-12-10",
   "count": 0,
-  "takes": 9
+  "takes": 10
  },
  "triage": {
   "f503cd643d3e8945": {
@@ -27652,6 +27667,21 @@
    "imp": 0.1,
    "ai": 0.03,
    "ts": "2026-12-09T20:15:49.067963+00:00"
+  },
+  "a1ac1d500978ff83": {
+   "imp": 1.44,
+   "ai": null,
+   "ts": "2026-12-09T20:31:04.068781+00:00"
+  },
+  "56ff591c5d387a4f": {
+   "imp": 0.69,
+   "ai": 0.22,
+   "ts": "2026-12-09T20:31:04.068781+00:00"
+  },
+  "bb111da3eabb0218": {
+   "imp": 1.58,
+   "ai": 0.96,
+   "ts": "2026-12-09T20:31:04.068781+00:00"
   }
  }
 }
