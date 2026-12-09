@@ -1,16 +1,5 @@
 {
  "seen": {
-  "5f3a962fbf36ac58": "2026-12-02T17:07:27.218760+00:00",
-  "7a06834cd28ce19f": "2026-12-02T17:07:27.218760+00:00",
-  "101b13b306ada56e": "2026-12-02T17:07:27.218760+00:00",
-  "7c89af78b5969ddf": "2026-12-02T17:07:27.218760+00:00",
-  "853ff0f59d86b471": "2026-12-02T17:07:27.218760+00:00",
-  "44326044d4a6069e": "2026-12-02T17:07:27.218760+00:00",
-  "790aa871be28b31b": "2026-12-02T17:07:27.218760+00:00",
-  "7728f0cec186179d": "2026-12-02T17:07:27.218760+00:00",
-  "e8d207061e4ca03e": "2026-12-02T17:07:27.218760+00:00",
-  "57f11d803c5cb685": "2026-12-02T17:07:27.218760+00:00",
-  "ae2d2030c78b06f9": "2026-12-02T17:07:27.218760+00:00",
   "4d9af9f90c561b86": "2026-12-03T01:07:25.163100+00:00",
   "a03d2a6e10f72f7e": "2026-12-03T01:07:25.163100+00:00",
   "c1b2c7fea55e509a": "2026-12-03T01:07:25.163100+00:00",
@@ -1739,20 +1728,15 @@
   "01a988fef634332a": "2026-12-09T17:01:24.998885+00:00",
   "40e5b3b576d11483": "2026-12-09T17:01:24.998885+00:00",
   "225819438e512611": "2026-12-09T17:01:24.998885+00:00",
-  "7ac7363a03b952a3": "2026-12-09T17:01:24.998885+00:00"
+  "7ac7363a03b952a3": "2026-12-09T17:01:24.998885+00:00",
+  "ea9365aaf40a5383": "2026-12-09T17:15:46.570270+00:00",
+  "3539a2a00d2b9938": "2026-12-09T17:15:46.570270+00:00",
+  "720d64ab776e5373": "2026-12-09T17:15:46.570270+00:00",
+  "c6f5a6f06c67ddee": "2026-12-09T17:15:46.570270+00:00",
+  "c2d6246f3eafa4ff": "2026-12-09T17:15:46.570270+00:00",
+  "8e05b799ef76b856": "2026-12-09T17:15:46.570270+00:00"
  },
  "covered": [
-  {
-   "headline": "Nvidia, OpenAI, and Microsoft form AI agent consortium",
-   "ts": "2026-12-07T17:15:54.204461+00:00",
-   "importance": 9,
-   "decision": 2.46,
-   "support": 0.85,
-   "post": "Nvidia, Microsoft, and OpenAI are forming a new consortium focused on data exchange standards between different artificial intelligence agents.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
-   "category": "news"
-  },
   {
    "headline": "CohereLabs releases open-weight 2B speech recognition model",
    "ts": "2026-12-07T17:31:02.247177+00:00",
@@ -2804,12 +2788,6 @@
   "count": 53
  },
  "pages": {
-  "https://x.ai/news/grok-build-cli": {
-   "title": "Introducing Grok Build",
-   "desc": "Now in early beta for all SuperGrok and X Premium Plus subscribers — Grok Build is a new coding agent that runs right from your terminal.",
-   "image": "https://media.x.ai/v1/website/grok-build-cli-og-5fe6e581.png",
-   "published": "2026-05-25T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-opencode": {
    "title": "Use Grok in OpenCode",
    "desc": "Use your SuperGrok or X Premium subscription inside OpenCode.",
@@ -5779,6 +5757,13 @@
    "desc": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "desc": "A Blog post by IBM Research on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+   "published": "2026-12-09T17:04:49.669000+00:00",
+   "excerpt": "It is easy to get a CUGA agent off the ground, now you want it to wake up periodically work without a prompt and send the result to the chat app that your team uses, let us show you how! Friday, 09:00. Three pull requests in cuga-agent still wait for a review. Since yesterday, contributors opened six PRs and eight issues. The CUGA maintainers know this before they open GitHub. The daily report is in their Discord, and each new issue was in the feed in less than 30 minutes. Nobody asked. An agent woke up, read the repositories, told the team and went back to sleep. Most AI agents wait in a chat window. They answer only when a person types. They are good listeners, but they never speak first. But most work that we give to an agent is not a question. That is what this post is about: agents th…"
   }
  },
  "pending": [],
@@ -6208,71 +6193,6 @@
   "takes": 50
  },
  "triage": {
-  "2793ed5ed6fba823": {
-   "imp": 1.38,
-   "ai": 0.71,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
-  "00f587ce7542641c": {
-   "imp": 0.41,
-   "ai": 0.53,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
-  "f5b4375853fea0e5": {
-   "imp": 0.35,
-   "ai": null,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
-  "97a5f89d8b476aac": {
-   "imp": 0.95,
-   "ai": 0.65,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
-  "3dfd0700651498df": {
-   "imp": 1.23,
-   "ai": 0.9,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
-  "8035566cfd047676": {
-   "imp": 1.68,
-   "ai": 0.9,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
-  "574d73863e278ecf": {
-   "imp": 1.7,
-   "ai": null,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
-  "32f300015a9033fe": {
-   "imp": 1.73,
-   "ai": null,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
-  "6c1f442dff00b5bf": {
-   "imp": 1.5,
-   "ai": null,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
-  "2866d11c84eaf4e6": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
-  "bf9b3aa4ae07c7d7": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
-  "9184e4b493cff32f": {
-   "imp": 0.11,
-   "ai": 0.05,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
-  "305232bbc532487e": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-12-01T17:07:25.683899+00:00"
-  },
   "f503cd643d3e8945": {
    "imp": 2.33,
    "ai": 0.95,
@@ -27372,6 +27292,36 @@
    "imp": 1.03,
    "ai": 0.32,
    "ts": "2026-12-09T17:01:24.998885+00:00"
+  },
+  "3539a2a00d2b9938": {
+   "imp": 1.8,
+   "ai": null,
+   "ts": "2026-12-09T17:15:46.570270+00:00"
+  },
+  "c6f5a6f06c67ddee": {
+   "imp": 0.79,
+   "ai": 0.89,
+   "ts": "2026-12-09T17:15:46.570270+00:00"
+  },
+  "c2d6246f3eafa4ff": {
+   "imp": 0.39,
+   "ai": 0.47,
+   "ts": "2026-12-09T17:15:46.570270+00:00"
+  },
+  "8e05b799ef76b856": {
+   "imp": 0.4,
+   "ai": 0.84,
+   "ts": "2026-12-09T17:15:46.570270+00:00"
+  },
+  "720d64ab776e5373": {
+   "imp": 1.56,
+   "ai": 0.72,
+   "ts": "2026-12-09T17:15:46.570270+00:00"
+  },
+  "ea9365aaf40a5383": {
+   "imp": 1.2,
+   "ai": null,
+   "ts": "2026-12-09T17:15:46.570270+00:00"
   }
  }
 }
