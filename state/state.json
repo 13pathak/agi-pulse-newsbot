@@ -1757,20 +1757,15 @@
   "f53e15ede8252cfd": "2026-12-09T18:31:06.362593+00:00",
   "7d3a8b5df23ed8c7": "2026-12-09T18:31:06.362593+00:00",
   "f4bcdbf37d8a3bda": "2026-12-09T18:31:06.362593+00:00",
-  "f7dad23ebb3da7f5": "2026-12-09T18:31:06.362593+00:00"
+  "f7dad23ebb3da7f5": "2026-12-09T18:31:06.362593+00:00",
+  "7f620094f3e091db": "2026-12-09T19:01:19.507822+00:00",
+  "866e7537c4e69888": "2026-12-09T19:01:19.507822+00:00",
+  "91deaadbb133e414": "2026-12-09T19:01:19.507822+00:00",
+  "04e613035d9a2032": "2026-12-09T19:01:19.507822+00:00",
+  "bf4482c783baea0d": "2026-12-09T19:01:19.507822+00:00",
+  "d4c3ec0d365e41cf": "2026-12-09T19:01:19.507822+00:00"
  },
  "covered": [
-  {
-   "headline": "Cohere releases Transcribe 2 and Transcribe 2 Nano open-weight models",
-   "ts": "2026-12-07T19:01:12.572823+00:00",
-   "importance": 7,
-   "decision": 1.93,
-   "support": 0.93,
-   "post": "Cohere released Transcribe 2 and Transcribe 2 Nano, two open-weight models designed for automatic speech recognition.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
-   "category": "news"
-  },
   {
    "headline": "Frontier AI models show learning gains on board games",
    "ts": "2026-12-07T21:31:02.399939+00:00",
@@ -2815,19 +2810,24 @@
    "source": "AWS AI",
    "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
    "category": "primary"
+  },
+  {
+   "headline": "OpenAI tests internal engineering design model",
+   "ts": "2026-12-09T19:01:19.507822+00:00",
+   "importance": 8,
+   "decision": 2.09,
+   "support": 0.97,
+   "post": "OpenAI trained an internal model to optimize engineering designs in fluid mechanics, structural mechanics and robotics simulations. Giving the model more time to reason doubled its average score on unseen tasks from 0.26 to 0.52.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 0
+  "count": 1
  },
  "pages": {
-  "https://x.ai/news/grok-opencode": {
-   "title": "Use Grok in OpenCode",
-   "desc": "Use your SuperGrok or X Premium subscription inside OpenCode.",
-   "image": "https://media.x.ai/v1/website/grok-opencode-a31e9eed.png",
-   "published": "2026-05-21T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-openclaw": {
    "title": "Use Grok in OpenClaw",
    "desc": "Use your SuperGrok or X Premium subscription inside OpenClaw, an open-source, local-first agent and personal assistant.",
@@ -5798,26 +5798,16 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
    "published": "2026-12-09T17:04:49.669000+00:00",
    "excerpt": "It is easy to get a CUGA agent off the ground, now you want it to wake up periodically work without a prompt and send the result to the chat app that your team uses, let us show you how! Friday, 09:00. Three pull requests in cuga-agent still wait for a review. Since yesterday, contributors opened six PRs and eight issues. The CUGA maintainers know this before they open GitHub. The daily report is in their Discord, and each new issue was in the feed in less than 30 minutes. Nobody asked. An agent woke up, read the repositories, told the team and went back to sleep. Most AI agents wait in a chat window. They answer only when a person types. They are good listeners, but they never speak first. But most work that we give to an agent is not a question. That is what this post is about: agents th…"
+  },
+  "https://claude.com/resources/articles/explore-artifacts": {
+   "title": "Find and build on artifacts your coworkers share",
+   "desc": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
+   "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+   "published": "2026-12-09T00:00:00+00:00"
   }
  },
  "pending": [],
- "details_queue": [
-  {
-   "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
-   "source": "AWS AI",
-   "kind": "takes",
-   "title": "Enable safe agentic payments through your agent with AgentCore payments",
-   "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
-   "queued_at": "2026-12-09T18:01:17.405551+00:00",
-   "alternates": [
-    {
-     "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
-     "source": "AWS AI"
-    }
-   ],
-   "long": true
-  }
- ],
+ "details_queue": [],
  "details_done": {
   "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys": "2026-11-26T01:07:50.336575+00:00",
   "https://the-decoder.com/amazon-and-meta-are-in-talks-to-end-the-block-on-metas-ai-shopping-agent-muse-in-amazons-online-store": "2026-11-26T01:07:50.336575+00:00",
@@ -6205,12 +6195,14 @@
   "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access": "2026-12-09T18:31:31.152482+00:00",
   "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers": "2026-12-09T18:31:31.152482+00:00",
   "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks": "2026-12-09T18:46:18.283111+00:00",
-  "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers": "2026-12-09T18:46:18.283111+00:00"
+  "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers": "2026-12-09T18:46:18.283111+00:00",
+  "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities": "2026-12-09T19:01:19.507822+00:00",
+  "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments": "2026-12-09T19:02:04.169766+00:00"
  },
  "details_daily": {
   "date": "2026-12-10",
   "count": 0,
-  "takes": 4
+  "takes": 6
  },
  "triage": {
   "f503cd643d3e8945": {
@@ -27482,6 +27474,31 @@
    "imp": 1.98,
    "ai": 0.95,
    "ts": "2026-12-09T18:45:52.084735+00:00"
+  },
+  "d4c3ec0d365e41cf": {
+   "imp": 2.09,
+   "ai": null,
+   "ts": "2026-12-09T19:01:19.507822+00:00"
+  },
+  "04e613035d9a2032": {
+   "imp": 0.71,
+   "ai": null,
+   "ts": "2026-12-09T19:01:19.507822+00:00"
+  },
+  "bf4482c783baea0d": {
+   "imp": 0.66,
+   "ai": 0.47,
+   "ts": "2026-12-09T19:01:19.507822+00:00"
+  },
+  "91deaadbb133e414": {
+   "imp": 0.95,
+   "ai": 0.38,
+   "ts": "2026-12-09T19:01:19.507822+00:00"
+  },
+  "7f620094f3e091db": {
+   "imp": 0.33,
+   "ai": null,
+   "ts": "2026-12-09T19:01:19.507822+00:00"
   }
  }
 }
