@@ -1,16 +1,5 @@
 {
  "seen": {
-  "b9f86688f0e4ef39": "2026-12-02T05:07:25.019630+00:00",
-  "2f9382041c1b1769": "2026-12-02T05:07:25.019630+00:00",
-  "ec929b59765655d2": "2026-12-02T05:07:25.019630+00:00",
-  "d80162a2ccaf3895": "2026-12-02T05:07:25.019630+00:00",
-  "d8ce46498058e5b5": "2026-12-02T05:07:25.019630+00:00",
-  "9c6f829c89f591ab": "2026-12-02T05:07:25.019630+00:00",
-  "b61915376cd02b40": "2026-12-02T05:07:25.019630+00:00",
-  "220adadd33f188db": "2026-12-02T05:07:25.019630+00:00",
-  "e8dd1c0819235b18": "2026-12-02T05:07:25.019630+00:00",
-  "8ce253a3f85cd04a": "2026-12-02T05:07:25.019630+00:00",
-  "3e0c3ba08b7f7d72": "2026-12-02T05:07:25.019630+00:00",
   "b8608611fffaacbc": "2026-12-02T05:37:22.832207+00:00",
   "fe57a46800291f5c": "2026-12-02T05:37:22.832207+00:00",
   "58bba433b88307ac": "2026-12-02T05:37:22.832207+00:00",
@@ -1754,7 +1743,10 @@
   "85245b92a72c3743": "2026-12-09T05:01:15.227067+00:00",
   "61b9e229ecf6cd0a": "2026-12-09T05:01:15.227067+00:00",
   "a0a818101ebb7e0c": "2026-12-09T05:01:15.227067+00:00",
-  "867a41f06b1b4556": "2026-12-09T05:01:15.227067+00:00"
+  "867a41f06b1b4556": "2026-12-09T05:01:15.227067+00:00",
+  "802ca2a86f4feafd": "2026-12-09T05:15:47.200068+00:00",
+  "aba10a116ebb6965": "2026-12-09T05:15:47.200068+00:00",
+  "037939f226919376": "2026-12-09T05:15:47.200068+00:00"
  },
  "covered": [
   {
@@ -2713,11 +2705,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4104453686363650?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "US defense bill targets China AI chip export loopholes",
+   "ts": "2026-12-09T05:15:47.200068+00:00",
+   "importance": 8,
+   "decision": 2.08,
+   "support": 0.77,
+   "post": "The US Congress released the negotiated text for the Fiscal Year 2027 National Defence Authorisation Act. The legislation seeks to block Nvidia AI processors from entering China and presses allies to halt chip tool maintenance for Chinese foundries.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 23
+  "count": 24
  },
  "pages": {
   "https://x.ai/news/grok-build-open-source": {
@@ -5699,7 +5702,40 @@
    "published": "2026-07-16T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "db870b2f8f676e61",
+   "item": {
+    "id": "db870b2f8f676e61",
+    "title": "After Identifying Cryptographic Weakness, Anthropic Tightens Guardrails Around Claude",
+    "url": "https://analyticsindiamag.com/ai-news/anthropic-restricts-claude-from-developing-methods-to-break-cryptography",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1787916785299-2ai6du.webp",
+    "snippet": "Anthropic has updated its usage policy to prohibit users from employing Claude to develop new or improved methods to break widely used cryptographic systems, as the company strengthens safeguards against advanced AI models solving mathematical problems that underpin modern encryption. The policy change, effective December 9, applies to research targeting vulnerabilities in widely used encryption a…",
+    "published": "2026-12-09T05:15:29+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Anthropic updates policy to restrict cryptographic vulnerability research",
+   "post": "Anthropic updated its usage policy to prohibit users from employing Claude to develop methods to break widely used cryptographic systems. The policy change took effect on December 9.",
+   "editor_note": "Check the exact wording of the policy update regarding cryptographic research exceptions.",
+   "tag": [
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-09T05:15:29+00:00",
+   "first_seen_at": "2026-12-09T05:15:47.200068+00:00",
+   "expires_at": "2026-12-10T17:15:29+00:00",
+   "decision": 1.77,
+   "priority": 7.58986,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-25T01:08:40.490209+00:00",
@@ -6083,124 +6119,15 @@
   "https://huggingface.co/google/magenta-realtime-3": "2026-12-09T03:15:58.996746+00:00",
   "https://36kr.com/newsflashes/4104451794618119?f=rss": "2026-12-09T03:45:50.947780+00:00",
   "https://www.livemint.com/technology/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november-11796790105016.html": "2026-12-09T04:31:03.836270+00:00",
-  "https://36kr.com/newsflashes/4104453686363650?f=rss": "2026-12-09T04:45:51.530321+00:00"
+  "https://36kr.com/newsflashes/4104453686363650?f=rss": "2026-12-09T04:45:51.530321+00:00",
+  "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes": "2026-12-09T05:15:47.200068+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 23
+  "takes": 24
  },
  "triage": {
-  "5cef341d92a7e395": {
-   "imp": 2.15,
-   "ai": 0.92,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "5970272f0c8b847a": {
-   "imp": 1.49,
-   "ai": 0.97,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "f4e255940a0501c0": {
-   "imp": 1.31,
-   "ai": 0.95,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "b1c82ba0ccd4efce": {
-   "imp": 1.67,
-   "ai": 0.98,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "d2afbe4c1f95af99": {
-   "imp": 1.05,
-   "ai": 0.98,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "d55ba2729a3ea3c9": {
-   "imp": 1.78,
-   "ai": 0.99,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "138b014332a40bd6": {
-   "imp": 1.71,
-   "ai": 0.99,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "012e2f066ab233a0": {
-   "imp": 1.55,
-   "ai": 0.98,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "b0af95d265175dde": {
-   "imp": 0.96,
-   "ai": 0.94,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "5a750f6b85c40be4": {
-   "imp": 0.98,
-   "ai": 0.86,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "c139c60e2862490d": {
-   "imp": 1.16,
-   "ai": 0.91,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "c7cfe263cf488737": {
-   "imp": 1.39,
-   "ai": 0.19,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "de7e9d88bccd457d": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "6101f63c7491d5b0": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "5f3a962fbf36ac58": {
-   "imp": 1.77,
-   "ai": 0.99,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "e1e3194e2a59bc61": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "e31e70fe76b4c800": {
-   "imp": 0.1,
-   "ai": 0.01,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "a49c749db5afb010": {
-   "imp": 0.16,
-   "ai": 0.05,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "6e50e720b712d8af": {
-   "imp": 1.94,
-   "ai": 0.99,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "48e4215d80e25737": {
-   "imp": 0.1,
-   "ai": 0.04,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "4ec9702f8aa8eadd": {
-   "imp": 0.22,
-   "ai": 0.09,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
-  "d5af54ec2c8ea5b5": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-01T05:07:27.824989+00:00"
-  },
   "15f537f2dcb74846": {
    "imp": 2.29,
    "ai": 0.97,
@@ -27605,6 +27532,66 @@
    "imp": 0.1,
    "ai": 0.03,
    "ts": "2026-12-09T05:01:15.227067+00:00"
+  },
+  "037939f226919376": {
+   "imp": 2.08,
+   "ai": 0.96,
+   "ts": "2026-12-09T05:15:47.200068+00:00"
+  },
+  "18fadc0f5b2f3cc4": {
+   "imp": 0.21,
+   "ai": 0.09,
+   "ts": "2026-12-09T05:15:47.200068+00:00"
+  },
+  "db870b2f8f676e61": {
+   "imp": 1.77,
+   "ai": 0.98,
+   "ts": "2026-12-09T05:15:47.200068+00:00"
+  },
+  "802ca2a86f4feafd": {
+   "imp": 2.05,
+   "ai": 0.92,
+   "ts": "2026-12-09T05:15:47.200068+00:00"
+  },
+  "aba10a116ebb6965": {
+   "imp": 0.23,
+   "ai": 0.77,
+   "ts": "2026-12-09T05:15:47.200068+00:00"
+  },
+  "1a990444298c3ab4": {
+   "imp": 0.41,
+   "ai": 0.07,
+   "ts": "2026-12-09T05:15:47.200068+00:00"
+  },
+  "376ac123c9381791": {
+   "imp": 0.22,
+   "ai": 0.07,
+   "ts": "2026-12-09T05:15:47.200068+00:00"
+  },
+  "0c3f92285cf8640d": {
+   "imp": 0.77,
+   "ai": 0.14,
+   "ts": "2026-12-09T05:15:47.200068+00:00"
+  },
+  "28526e3211d4253c": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-09T05:15:47.200068+00:00"
+  },
+  "03c0016c0dc8b436": {
+   "imp": 0.24,
+   "ai": 0.03,
+   "ts": "2026-12-09T05:15:47.200068+00:00"
+  },
+  "9aa497f326fee5a7": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-09T05:15:47.200068+00:00"
+  },
+  "0370e465696c6ae5": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-09T05:15:47.200068+00:00"
   }
  }
 }
