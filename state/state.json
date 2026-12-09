@@ -1742,7 +1742,13 @@
   "f061ded2c8a28163": "2026-12-09T17:45:44.725922+00:00",
   "e320f84203fc7e8b": "2026-12-09T17:45:44.725922+00:00",
   "3db4b79d8fba5f60": "2026-12-09T17:45:44.725922+00:00",
-  "71fb430c171125c1": "2026-12-09T17:45:44.725922+00:00"
+  "71fb430c171125c1": "2026-12-09T17:45:44.725922+00:00",
+  "7cc4dbe59d7505c6": "2026-12-09T18:01:17.405551+00:00",
+  "5c362c3d49b56d6d": "2026-12-09T18:01:17.405551+00:00",
+  "e761496d2471c8e6": "2026-12-09T18:01:17.405551+00:00",
+  "4b1864f487e59a44": "2026-12-09T18:01:17.405551+00:00",
+  "5f4904d937a4793f": "2026-12-09T18:01:17.405551+00:00",
+  "d51a8aa4f9d56e6f": "2026-12-09T18:01:17.405551+00:00"
  },
  "covered": [
   {
@@ -2789,11 +2795,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
    "category": "news"
+  },
+  {
+   "headline": "AWS launches AgentCore payments for AI shopping agents",
+   "ts": "2026-12-09T18:01:17.405551+00:00",
+   "importance": 7,
+   "decision": 1.37,
+   "support": 0.95,
+   "post": "AWS launched AgentCore payments in Amazon Bedrock to allow AI agents to handle purchases within chat windows. The tool integrates Stripe, PayPal, and Amazon Pay using one API, with each charge requiring buyer approval.",
+   "source": "AWS AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 54
+  "count": 55
  },
  "pages": {
   "https://x.ai/news/grok-opencode": {
@@ -5816,6 +5833,21 @@
    "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
    "summary": "According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eight practice rounds of the board game Earthborne Rangers, matching 80 percent of the human learning gain. However, the test measures accumulated factual knowledge rather than true skill at the game. The article Gemini 4 Carbon nears human pra…",
    "queued_at": "2026-12-09T17:31:05.353690+00:00",
+   "long": true
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+   "source": "AWS AI",
+   "kind": "takes",
+   "title": "Enable safe agentic payments through your agent with AgentCore payments",
+   "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+   "queued_at": "2026-12-09T18:01:17.405551+00:00",
+   "alternates": [
+    {
+     "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+     "source": "AWS AI"
+    }
+   ],
    "long": true
   }
  ],
@@ -27389,6 +27421,36 @@
    "imp": 0.07,
    "ai": 0.03,
    "ts": "2026-12-09T17:45:44.725922+00:00"
+  },
+  "5c362c3d49b56d6d": {
+   "imp": 1.63,
+   "ai": null,
+   "ts": "2026-12-09T18:01:17.405551+00:00"
+  },
+  "4b1864f487e59a44": {
+   "imp": 0.67,
+   "ai": null,
+   "ts": "2026-12-09T18:01:17.405551+00:00"
+  },
+  "7cc4dbe59d7505c6": {
+   "imp": 2.1,
+   "ai": null,
+   "ts": "2026-12-09T18:01:17.405551+00:00"
+  },
+  "e761496d2471c8e6": {
+   "imp": 0.91,
+   "ai": 0.8,
+   "ts": "2026-12-09T18:01:17.405551+00:00"
+  },
+  "5f4904d937a4793f": {
+   "imp": 1.37,
+   "ai": null,
+   "ts": "2026-12-09T18:01:17.405551+00:00"
+  },
+  "d51a8aa4f9d56e6f": {
+   "imp": 1.34,
+   "ai": null,
+   "ts": "2026-12-09T18:01:17.405551+00:00"
   }
  }
 }
