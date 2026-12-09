@@ -1846,7 +1846,10 @@
   "7c07c9bd03b7924f": "2026-12-09T00:15:56.514400+00:00",
   "f2cf14044f4bdb01": "2026-12-09T00:15:56.514400+00:00",
   "3f850ce7c1cd8721": "2026-12-09T00:15:56.514400+00:00",
-  "aa2bcb19df054066": "2026-12-09T00:15:56.514400+00:00"
+  "aa2bcb19df054066": "2026-12-09T00:15:56.514400+00:00",
+  "571058a77807dece": "2026-12-09T00:31:01.401693+00:00",
+  "079a37b05a2d23ae": "2026-12-09T00:31:01.401693+00:00",
+  "4f16cd316ade0b50": "2026-12-09T00:31:01.401693+00:00"
  },
  "covered": [
   {
@@ -2761,11 +2764,22 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
    "category": "news"
+  },
+  {
+   "headline": "Former OpenAI COO in talks for 1.3 billion dollar startup valuation",
+   "ts": "2026-12-09T00:31:01.401693+00:00",
+   "importance": 8,
+   "decision": 1.97,
+   "support": 0.94,
+   "post": "Former OpenAI Chief Operating Officer Brad Lightcap is in talks to raise about 300 million dollars for a new startup named Exponential Technologies. The deal values the company at approximately 1.3 billion dollars.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 13
+  "count": 14
  },
  "pages": {
   "https://x.ai/news/introducing-excel-addin": {
@@ -5752,40 +5766,6 @@
  },
  "pending": [
   {
-   "id": "4f16cd316ade0b50",
-   "item": {
-    "id": "4f16cd316ade0b50",
-    "title": "Former OpenAI COO Lightcap in Talks for $1.3 Billion Value for New Startup",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "Former OpenAI Chief Operating Officer Brad Lightcap is in talks to raise about $300 million for a new startup called Exponential Technologies Inc. that will be valued at approximately $1.3 billion — a deal set to be led by major OpenAI backer Thrive Capital, according to people familiar with the matter.",
-    "published": "2026-12-08T23:46:49+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Former OpenAI COO in talks for 1.3 billion dollar startup valuation",
-   "post": "Former OpenAI Chief Operating Officer Brad Lightcap is in talks to raise about 300 million dollars for a new startup named Exponential Technologies. The deal values the company at approximately 1.3 billion dollars.",
-   "editor_note": "Check if Thrive Capital has finalized its role as the lead investor for the startup.",
-   "tag": [
-    "Brad Lightcap",
-    "Thrive Capital",
-    "Exponential Technologies"
-   ],
-   "region": "global",
-   "support": 0.94,
-   "published_at": "2026-12-08T23:46:49+00:00",
-   "first_seen_at": "2026-12-09T00:15:56.514400+00:00",
-   "expires_at": "2026-12-10T11:46:49+00:00",
-   "decision": 1.97,
-   "priority": 8.643183,
-   "selection_reason": "Time-sensitive story"
-  },
-  {
    "id": "79ac1566422e6065",
    "item": {
     "id": "79ac1566422e6065",
@@ -5814,8 +5794,8 @@
    "first_seen_at": "2026-12-08T23:45:47.174126+00:00",
    "expires_at": "2026-12-10T11:40:37+00:00",
    "decision": 1.78,
-   "priority": 7.108391,
-   "selection_reason": "Editorial importance; waiting 0.5h"
+   "priority": 7.117119,
+   "selection_reason": "Editorial importance; waiting 0.8h"
   }
  ],
  "details_queue": [],
@@ -6191,12 +6171,13 @@
   "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": "2026-12-08T21:45:44.614292+00:00",
   "https://artificialanalysis.ai/articles/muse-ember-1-1": "2026-12-08T22:31:11.347001+00:00",
   "https://36kr.com/newsflashes/4104165583783425?f=rss": "2026-12-08T23:45:47.174126+00:00",
-  "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html": "2026-12-09T00:15:56.514400+00:00"
+  "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html": "2026-12-09T00:15:56.514400+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup": "2026-12-09T00:31:01.401693+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 13
+  "takes": 14
  },
  "triage": {
   "a7f779bf445a4aec": {
@@ -28183,6 +28164,46 @@
    "imp": 0.17,
    "ai": 0.02,
    "ts": "2026-12-09T00:15:56.514400+00:00"
+  },
+  "571058a77807dece": {
+   "imp": 1.23,
+   "ai": 0.9,
+   "ts": "2026-12-09T00:31:01.401693+00:00"
+  },
+  "990f8cd534ac8481": {
+   "imp": 0.64,
+   "ai": 0.17,
+   "ts": "2026-12-09T00:31:01.401693+00:00"
+  },
+  "079a37b05a2d23ae": {
+   "imp": 0.99,
+   "ai": 0.23,
+   "ts": "2026-12-09T00:31:01.401693+00:00"
+  },
+  "0bdc88616efe600a": {
+   "imp": 0.79,
+   "ai": 0.14,
+   "ts": "2026-12-09T00:31:01.401693+00:00"
+  },
+  "93dae55f6c1712a7": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-09T00:31:01.401693+00:00"
+  },
+  "3f6c85e6cdd1a2e4": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-09T00:31:01.401693+00:00"
+  },
+  "b2d28b26ffdb03cd": {
+   "imp": 0.39,
+   "ai": 0.09,
+   "ts": "2026-12-09T00:31:01.401693+00:00"
+  },
+  "fce19f7d2c7e561e": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-09T00:31:01.401693+00:00"
   }
  }
 }
