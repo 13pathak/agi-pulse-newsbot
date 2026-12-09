@@ -1740,7 +1740,11 @@
   "e3d935c431c32432": "2026-12-09T05:31:02.161771+00:00",
   "20f2b683d9f56c9d": "2026-12-09T05:45:45.429255+00:00",
   "34c01295eaaa835f": "2026-12-09T05:45:45.429255+00:00",
-  "f07ee0130ed1688a": "2026-12-09T05:45:45.429255+00:00"
+  "f07ee0130ed1688a": "2026-12-09T05:45:45.429255+00:00",
+  "2d8a1574851f2d83": "2026-12-09T06:01:24.340179+00:00",
+  "53922b003b306edc": "2026-12-09T06:01:24.340179+00:00",
+  "912cefea7dcfac70": "2026-12-09T06:01:24.340179+00:00",
+  "db870b2f8f676e61": "2026-12-09T06:01:24.340179+00:00"
  },
  "covered": [
   {
@@ -2732,11 +2736,22 @@
    "source": "The Economic Times",
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/claude-helped-find-dwarf-planet-candidate-anthropic-says/articleshow/136581082.cms",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic updates policy to restrict cryptographic vulnerability research",
+   "ts": "2026-12-09T06:01:24.340179+00:00",
+   "importance": 7,
+   "decision": 1.77,
+   "support": 0.96,
+   "post": "Anthropic updated its usage policy to prohibit users from employing Claude to develop methods to break widely used cryptographic systems. The policy change took effect on December 9.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/anthropic-restricts-claude-from-developing-methods-to-break-cryptography",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-09",
-  "count": 26
+  "count": 27
  },
  "pages": {
   "https://x.ai/news/grok-build-open-source": {
@@ -5718,40 +5733,7 @@
    "published": "2026-07-16T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "db870b2f8f676e61",
-   "item": {
-    "id": "db870b2f8f676e61",
-    "title": "After Identifying Cryptographic Weakness, Anthropic Tightens Guardrails Around Claude",
-    "url": "https://analyticsindiamag.com/ai-news/anthropic-restricts-claude-from-developing-methods-to-break-cryptography",
-    "source": "Analytics India Magazine",
-    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1787916785299-2ai6du.webp",
-    "snippet": "Anthropic has updated its usage policy to prohibit users from employing Claude to develop new or improved methods to break widely used cryptographic systems, as the company strengthens safeguards against advanced AI models solving mathematical problems that underpin modern encryption. The policy change, effective December 9, applies to research targeting vulnerabilities in widely used encryption a…",
-    "published": "2026-12-09T05:15:29+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Anthropic updates policy to restrict cryptographic vulnerability research",
-   "post": "Anthropic updated its usage policy to prohibit users from employing Claude to develop methods to break widely used cryptographic systems. The policy change took effect on December 9.",
-   "editor_note": "Check the exact wording of the policy update regarding cryptographic research exceptions.",
-   "tag": [
-    "Anthropic"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-09T05:15:29+00:00",
-   "first_seen_at": "2026-12-09T05:15:47.200068+00:00",
-   "expires_at": "2026-12-10T17:15:29+00:00",
-   "decision": 1.77,
-   "priority": 7.607204,
-   "selection_reason": "Time-sensitive story"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-25T01:08:40.490209+00:00",
@@ -6138,12 +6120,13 @@
   "https://36kr.com/newsflashes/4104453686363650?f=rss": "2026-12-09T04:45:51.530321+00:00",
   "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes": "2026-12-09T05:15:47.200068+00:00",
   "https://entrackr.com/snippets/emergent-launches-ai-agents-for-video-creation-and-social-media-management-12879319": "2026-12-09T05:31:02.161771+00:00",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/claude-helped-find-dwarf-planet-candidate-anthropic-says/articleshow/136581082.cms": "2026-12-09T05:45:45.429255+00:00"
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/claude-helped-find-dwarf-planet-candidate-anthropic-says/articleshow/136581082.cms": "2026-12-09T05:45:45.429255+00:00",
+  "https://analyticsindiamag.com/ai-news/anthropic-restricts-claude-from-developing-methods-to-break-cryptography": "2026-12-09T06:01:24.340179+00:00"
  },
  "details_daily": {
   "date": "2026-12-09",
   "count": 0,
-  "takes": 26
+  "takes": 27
  },
  "triage": {
   "db8c86268ab0482b": {
@@ -27540,6 +27523,51 @@
    "imp": 0.06,
    "ai": 0.03,
    "ts": "2026-12-09T05:45:45.429255+00:00"
+  },
+  "53922b003b306edc": {
+   "imp": 1.17,
+   "ai": null,
+   "ts": "2026-12-09T06:01:24.340179+00:00"
+  },
+  "3e09c51541c88483": {
+   "imp": 0.45,
+   "ai": 0.2,
+   "ts": "2026-12-09T06:01:24.340179+00:00"
+  },
+  "912cefea7dcfac70": {
+   "imp": 1.97,
+   "ai": 0.98,
+   "ts": "2026-12-09T06:01:24.340179+00:00"
+  },
+  "2d8a1574851f2d83": {
+   "imp": 2.11,
+   "ai": 0.98,
+   "ts": "2026-12-09T06:01:24.340179+00:00"
+  },
+  "e64e26a1168c3502": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-09T06:01:24.340179+00:00"
+  },
+  "ab23d278d62c458e": {
+   "imp": 0.09,
+   "ai": 0.06,
+   "ts": "2026-12-09T06:01:24.340179+00:00"
+  },
+  "74cc219233785e55": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-09T06:01:24.340179+00:00"
+  },
+  "1dc291e2fcadd0fb": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-09T06:01:24.340179+00:00"
+  },
+  "4539745cce60a1a4": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-09T06:01:24.340179+00:00"
   }
  }
 }
