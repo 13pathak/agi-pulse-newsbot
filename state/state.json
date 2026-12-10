@@ -1,12 +1,5 @@
 {
  "seen": {
-  "76f49b88975eb221": "2026-12-03T12:07:30.921775+00:00",
-  "c517a3af00e243dd": "2026-12-03T12:07:30.921775+00:00",
-  "09c651a86b1ef417": "2026-12-03T12:07:30.921775+00:00",
-  "a0312e44c3f40d0c": "2026-12-03T12:07:30.921775+00:00",
-  "81c3b7616c169452": "2026-12-03T12:07:30.921775+00:00",
-  "c8163a0765b8e9ac": "2026-12-03T12:07:30.921775+00:00",
-  "9da7ca7c62cbfc92": "2026-12-03T12:07:30.921775+00:00",
   "a75a422c59dd9bfa": "2026-12-03T12:37:23.383266+00:00",
   "c87200bec9fda201": "2026-12-03T12:37:23.383266+00:00",
   "39c0f6a853c2866a": "2026-12-03T12:37:23.383266+00:00",
@@ -1769,20 +1762,13 @@
   "349e48dea65c8a50": "2026-12-10T11:31:13.289127+00:00",
   "99eeb9edee6def08": "2026-12-10T11:31:13.289127+00:00",
   "c5d52433bd18af36": "2026-12-10T11:45:56.667309+00:00",
-  "82e43c9ad703c06c": "2026-12-10T12:01:17.845439+00:00"
+  "82e43c9ad703c06c": "2026-12-10T12:01:17.845439+00:00",
+  "5f3b928eae01311b": "2026-12-10T12:15:58.349618+00:00",
+  "5502eb05d44ac0af": "2026-12-10T12:15:58.349618+00:00",
+  "512bfeb4781b1f4e": "2026-12-10T12:15:58.349618+00:00",
+  "7a89a71d7a02c0bb": "2026-12-10T12:15:58.349618+00:00"
  },
  "covered": [
-  {
-   "headline": "Microsoft AI CEO discusses model strategy and compute",
-   "ts": "2026-12-08T12:15:49.857013+00:00",
-   "importance": 7,
-   "decision": 1.79,
-   "support": 0.9,
-   "post": "Microsoft AI CEO stated that not pursuing absolute frontier models is deliberate while planning future training runs with one thousand times greater compute scale.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4103352387012101?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Microsoft calls for legal limits on high-risk AI capabilities",
    "ts": "2026-12-08T12:31:05.642392+00:00",
@@ -3047,11 +3033,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns",
    "category": "news"
+  },
+  {
+   "headline": "Black Forest Labs acquires mimic robotics to build industrial robot systems",
+   "ts": "2026-12-10T12:15:58.349618+00:00",
+   "importance": 7,
+   "decision": 2.15,
+   "support": 0.94,
+   "post": "Generative AI firm Black Forest Labs acquired mimic robotics, a Zurich-based startup, to build industrial robot systems. The new robotics unit brings together over 60 specialists from ETH Zurich, Google DeepMind, and Tesla Optimus.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 50
+  "count": 51
  },
  "pages": {
   "https://x.ai/news/grok-voice-think-fast-1": {
@@ -6071,10 +6068,18 @@
    "summary": "What’s at stake as the Nvidia CEO testifies behind closed doors",
    "queued_at": "2026-12-10T11:45:56.667309+00:00",
    "long": true
+  },
+  {
+   "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+   "source": "The Decoder",
+   "kind": "takes",
+   "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+   "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware included, to industrial customers. The article AI image and video startup Black Forest Labs moves into manufacturing robo…",
+   "queued_at": "2026-12-10T12:15:58.349618+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks": "2026-11-26T12:08:17.995374+00:00",
   "https://36kr.com/newsflashes/4086514623723652?f=rss": "2026-11-26T12:37:51.561567+00:00",
   "https://36kr.com/newsflashes/4086568088156549?f=rss": "2026-11-26T13:09:34.004013+00:00",
   "https://36kr.com/newsflashes/4086248989485446?f=rss": "2026-11-26T13:37:55.900498+00:00",
@@ -6496,91 +6501,6 @@
   "takes": 50
  },
  "triage": {
-  "19791234d24e5b17": {
-   "imp": 0.95,
-   "ai": 0.74,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "3941fbaefbc5769c": {
-   "imp": 2.48,
-   "ai": 0.75,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "84dbed988594ff18": {
-   "imp": 1.12,
-   "ai": 0.33,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "b85dc5bf8a56d2c6": {
-   "imp": 2.1,
-   "ai": 0.97,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "5cffd5911741a4dd": {
-   "imp": 1.55,
-   "ai": 0.93,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "c09c42aedab8c167": {
-   "imp": 1.45,
-   "ai": 0.95,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "3e52b205a04afe76": {
-   "imp": 1.37,
-   "ai": 0.96,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "4d11d34b12cc980e": {
-   "imp": 0.05,
-   "ai": 0.03,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "96cac1e3a6911040": {
-   "imp": 0.14,
-   "ai": 0.03,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "5cd11b14e53427a6": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "3b3d1dbfd4d3de26": {
-   "imp": 0.28,
-   "ai": 0.06,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "f384b02fe035648c": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "1d19c454521e5778": {
-   "imp": 0.24,
-   "ai": 0.03,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "a9fba28485ef3b08": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "da256da1f1964cc5": {
-   "imp": 0.51,
-   "ai": 0.06,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "f654df434b349d9a": {
-   "imp": 1.56,
-   "ai": 0.41,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
-  "9bc69f172266c666": {
-   "imp": 0.4,
-   "ai": 0.06,
-   "ts": "2026-12-02T12:07:23.855637+00:00"
-  },
   "17d6c3dce0053195": {
    "imp": 1.39,
    "ai": 0.82,
@@ -28100,6 +28020,56 @@
    "imp": 0.08,
    "ai": 0.02,
    "ts": "2026-12-10T12:01:17.845439+00:00"
+  },
+  "7a89a71d7a02c0bb": {
+   "imp": 2.15,
+   "ai": null,
+   "ts": "2026-12-10T12:15:58.349618+00:00"
+  },
+  "5502eb05d44ac0af": {
+   "imp": 1.49,
+   "ai": 0.94,
+   "ts": "2026-12-10T12:15:58.349618+00:00"
+  },
+  "512bfeb4781b1f4e": {
+   "imp": 0.3,
+   "ai": 0.65,
+   "ts": "2026-12-10T12:15:58.349618+00:00"
+  },
+  "92d3227650886144": {
+   "imp": 0.22,
+   "ai": 0.04,
+   "ts": "2026-12-10T12:15:58.349618+00:00"
+  },
+  "5f3b928eae01311b": {
+   "imp": 1.56,
+   "ai": 0.88,
+   "ts": "2026-12-10T12:15:58.349618+00:00"
+  },
+  "94d7d1fe816136ad": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-10T12:15:58.349618+00:00"
+  },
+  "111fad6ff4a0b104": {
+   "imp": 0.13,
+   "ai": 0.04,
+   "ts": "2026-12-10T12:15:58.349618+00:00"
+  },
+  "b03b09747423442e": {
+   "imp": 0.17,
+   "ai": 0.06,
+   "ts": "2026-12-10T12:15:58.349618+00:00"
+  },
+  "a58042961694e5df": {
+   "imp": 0.21,
+   "ai": 0.05,
+   "ts": "2026-12-10T12:15:58.349618+00:00"
+  },
+  "74a6e86854051fab": {
+   "imp": 0.41,
+   "ai": 0.05,
+   "ts": "2026-12-10T12:15:58.349618+00:00"
   }
  }
 }
