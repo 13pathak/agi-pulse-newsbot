@@ -1836,7 +1836,11 @@
   "2edd66d98dbcd0b8": "2026-12-09T23:45:44.772930+00:00",
   "40023c5620f35e5e": "2026-12-09T23:45:44.772930+00:00",
   "12f06103d82e10e1": "2026-12-09T23:45:44.772930+00:00",
-  "f0f7aa12584e4696": "2026-12-09T23:45:44.772930+00:00"
+  "f0f7aa12584e4696": "2026-12-09T23:45:44.772930+00:00",
+  "0d593f04cf2cedb0": "2026-12-10T00:01:26.430456+00:00",
+  "11e054c32be78f99": "2026-12-10T00:01:26.430456+00:00",
+  "d27359954c2ee9c3": "2026-12-10T00:01:26.430456+00:00",
+  "9a6979c3618be802": "2026-12-10T00:01:26.430456+00:00"
  },
  "covered": [
   {
@@ -2993,11 +2997,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4105608548615942?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Google Quantum AI paper warns of quantum attacks on V2X",
+   "ts": "2026-12-10T00:01:26.430456+00:00",
+   "importance": 7,
+   "decision": 1.48,
+   "support": 0.95,
+   "post": "A Google Quantum AI paper states that quantum computing attacks could compromise security in connected vehicle and drone communication protocols. The research demonstrates potential risks to cryptographic identity authentication mechanisms.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4105126722340361?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 14
+  "count": 15
  },
  "pages": {
   "https://x.ai/news/grok-imagine-quality-mode": {
@@ -5979,41 +5994,7 @@
    "published": "2026-05-06T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "9a6979c3618be802",
-   "item": {
-    "id": "9a6979c3618be802",
-    "title": "谷歌论文：量子计算攻击或威胁无人机及车联网安全",
-    "url": "https://36kr.com/newsflashes/4105126722340361?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "谷歌量子人工智能团队最新论文指出，量子计算攻击可能影响物联网安全，尤其是车联网（V2X）、航空器联网（A2X）等安全关键通信场景。研究以无人机远程身份识别协议为例，指出量子计算可能破解相关加密身份认证机制，干扰实时安全通信。（财联社）",
-    "published": "2026-12-09T23:15:43+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Google Quantum AI paper warns of quantum attacks on V2X",
-   "post": "A Google Quantum AI paper states that quantum computing attacks could compromise security in connected vehicle and drone communication protocols. The research demonstrates potential risks to cryptographic identity authentication mechanisms.",
-   "editor_note": "Check if the Google Quantum AI paper specifies timeline estimates for quantum threats to V2X systems.",
-   "tag": [
-    "Google"
-   ],
-   "region": "global",
-   "support": 0.95,
-   "published_at": "2026-12-09T23:15:43+00:00",
-   "first_seen_at": "2026-12-09T23:15:42.657072+00:00",
-   "expires_at": "2026-12-11T11:15:42.657072+00:00",
-   "decision": 1.48,
-   "priority": 7.510715,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys": "2026-11-26T01:07:50.336575+00:00",
@@ -6417,12 +6398,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls": "2026-12-09T23:01:34.577434+00:00",
   "https://36kr.com/newsflashes/4105123594929671?f=rss": "2026-12-09T23:15:42.657072+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": "2026-12-09T23:31:02.775408+00:00",
-  "https://36kr.com/newsflashes/4105608548615942?f=rss": "2026-12-09T23:45:44.772930+00:00"
+  "https://36kr.com/newsflashes/4105608548615942?f=rss": "2026-12-09T23:45:44.772930+00:00",
+  "https://36kr.com/newsflashes/4105126722340361?f=rss": "2026-12-10T00:01:26.430456+00:00"
  },
  "details_daily": {
   "date": "2026-12-10",
   "count": 0,
-  "takes": 19
+  "takes": 20
  },
  "triage": {
   "f503cd643d3e8945": {
@@ -28254,6 +28236,46 @@
    "imp": 0.06,
    "ai": 0.02,
    "ts": "2026-12-09T23:45:44.772930+00:00"
+  },
+  "771a89ea67315764": {
+   "imp": 1.5,
+   "ai": 0.74,
+   "ts": "2026-12-10T00:01:26.430456+00:00"
+  },
+  "a0b71c4667ed69e6": {
+   "imp": 1.27,
+   "ai": 0.62,
+   "ts": "2026-12-10T00:01:26.430456+00:00"
+  },
+  "11e054c32be78f99": {
+   "imp": 1.71,
+   "ai": 0.88,
+   "ts": "2026-12-10T00:01:26.430456+00:00"
+  },
+  "0d593f04cf2cedb0": {
+   "imp": 2.06,
+   "ai": 0.97,
+   "ts": "2026-12-10T00:01:26.430456+00:00"
+  },
+  "4e79dc7e4fe2a57d": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-10T00:01:26.430456+00:00"
+  },
+  "4e0bcb2ffc5ef017": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-10T00:01:26.430456+00:00"
+  },
+  "a81e9d9ff833d35d": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-10T00:01:26.430456+00:00"
+  },
+  "ad27c2fc55365a04": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-10T00:01:26.430456+00:00"
   }
  }
 }
