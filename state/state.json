@@ -1814,7 +1814,12 @@
   "e1678d29690f876a": "2026-12-10T20:31:17.021087+00:00",
   "d144f5d457deb607": "2026-12-10T20:31:17.021087+00:00",
   "75ff0d3aeeb2ac1d": "2026-12-10T20:45:57.455749+00:00",
-  "4ba3182e8c947edc": "2026-12-10T20:45:57.455749+00:00"
+  "4ba3182e8c947edc": "2026-12-10T20:45:57.455749+00:00",
+  "869e6acd58c424da": "2026-12-10T21:01:27.563842+00:00",
+  "91a47f99934d7218": "2026-12-10T21:01:27.563842+00:00",
+  "82e0aa2105547096": "2026-12-10T21:01:27.563842+00:00",
+  "dc4a04e40381a096": "2026-12-10T21:01:27.563842+00:00",
+  "f21ee4ef23ad2b69": "2026-12-10T21:01:27.563842+00:00"
  },
  "covered": [
   {
@@ -3202,25 +3207,24 @@
    "source": "Artificial Analysis",
    "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
    "category": "research"
+  },
+  {
+   "headline": "OpenAI and Ligo Biosciences build CryoAnalysisBench",
+   "ts": "2026-12-10T21:01:27.563842+00:00",
+   "importance": 7,
+   "decision": 1.88,
+   "support": 0.87,
+   "post": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI across one hundred cryo-EM tasks. The GPT-6.2 Astra model matched expert results on simpler molecular structures.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 8
+  "count": 9
  },
  "pages": {
-  "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
-   "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-   "desc": "Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges. Fable 5.2 sets a new bar in coding, finance, and the sciences.",
-   "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/b2dab182c77b4ccfd36423470106915b20f676ae-1200x630.jpg",
-   "published": "2026-11-09T00:00:00+00:00"
-  },
-  "https://claude.com/resources/articles/jpmorganchase-expands-claude-code": {
-   "title": "JPMorganChase expands Claude Code to more employees",
-   "desc": "JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers.",
-   "image": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code/opengraph-image/og",
-   "published": "2026-11-09T00:00:00+00:00"
-  },
   "https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index": {
    "title": "Meta's Muse Ember is the cheapest model scoring 36 on the Intelligence Index",
    "desc": "Meta's newest model Muse Ember scores 36 on the Artificial Analysis Intelligence Index, matching Claude Haiku 5.5 (max) at a third of the Cost per Task",
@@ -6194,28 +6198,22 @@
    "desc": "AA-CalendarBench gives a model one working day as an executive's assistant: clashing meetings, facts it has to find, a calendar to change and emails to write. We run each scenario five times and count it only when all five runs pass.",
    "image": "https://artificialanalysiscdn.com/article-assets/2026/calendarbench.png",
    "published": "2026-12-10T00:00:00+00:00"
+  },
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+   "title": "Reconstructing molecular structures with AI",
+   "desc": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-11-06T00:00:00+00:00"
+  },
+  "https://openai.com/policies/au-privacy-information": {
+   "title": "Additional privacy information for Australian users",
+   "desc": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1t85Yg4rJ9rVTzbqKfwkbw/9f15e6f25f6d43706fd5f488d952889b/au-privacy-information-social.png?w=1600&h=900&fit=fill",
+   "published": ""
   }
  },
  "pending": [],
  "details_queue": [
-  {
-   "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
-   "source": "The Decoder",
-   "kind": "takes",
-   "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
-   "summary": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More overlooked objects are likely hiding in existing data archives, waiting to be found by AI. The article Claude helped a rese…",
-   "queued_at": "2026-12-10T17:01:26.464685+00:00",
-   "long": true
-  },
-  {
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "source": "Google DeepMind",
-   "kind": "takes",
-   "title": "Accurate, robust transcription for real-world audio",
-   "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
-   "queued_at": "2026-12-10T17:15:54.862049+00:00",
-   "long": true
-  },
   {
    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
    "source": "Ars Technica",
@@ -6677,12 +6675,15 @@
   "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html": "2026-12-10T20:32:42.851877+00:00",
   "https://artificialanalysis.ai/articles/aa-calendarbench": "2026-12-10T20:45:57.455749+00:00",
   "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model": "2026-12-10T20:46:29.756400+00:00",
-  "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china": "2026-12-10T20:46:29.756400+00:00"
+  "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china": "2026-12-10T20:46:29.756400+00:00",
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai": "2026-12-10T21:01:27.563842+00:00",
+  "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data": "2026-12-10T21:02:21.274530+00:00",
+  "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": "2026-12-10T21:02:21.274530+00:00"
  },
  "details_daily": {
   "date": "2026-12-11",
   "count": 0,
-  "takes": 28
+  "takes": 31
  },
  "triage": {
   "28785e7863994c92": {
@@ -28654,6 +28655,36 @@
    "imp": 0.16,
    "ai": 0.06,
    "ts": "2026-12-10T20:45:57.455749+00:00"
+  },
+  "91a47f99934d7218": {
+   "imp": 1.96,
+   "ai": null,
+   "ts": "2026-12-10T21:01:27.563842+00:00"
+  },
+  "82e0aa2105547096": {
+   "imp": 1.93,
+   "ai": 0.95,
+   "ts": "2026-12-10T21:01:27.563842+00:00"
+  },
+  "dc4a04e40381a096": {
+   "imp": 1.49,
+   "ai": 0.93,
+   "ts": "2026-12-10T21:01:27.563842+00:00"
+  },
+  "869e6acd58c424da": {
+   "imp": 0.31,
+   "ai": null,
+   "ts": "2026-12-10T21:01:27.563842+00:00"
+  },
+  "f21ee4ef23ad2b69": {
+   "imp": 1.88,
+   "ai": null,
+   "ts": "2026-12-10T21:01:27.563842+00:00"
+  },
+  "37c5a47eb4c46137": {
+   "imp": 0.02,
+   "ai": 0.02,
+   "ts": "2026-12-10T21:01:27.563842+00:00"
   }
  }
 }
