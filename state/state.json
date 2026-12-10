@@ -1,14 +1,5 @@
 {
  "seen": {
-  "2564cbefaf36054f": "2026-12-03T06:07:23.820296+00:00",
-  "ce14b95a64d2b7c2": "2026-12-03T06:07:23.820296+00:00",
-  "dc30fcd8cb2203c2": "2026-12-03T06:07:23.820296+00:00",
-  "a5f6c4cbdfb9152c": "2026-12-03T06:07:23.820296+00:00",
-  "f2958e875c07f653": "2026-12-03T06:07:23.820296+00:00",
-  "3a6e406713a95426": "2026-12-03T06:07:23.820296+00:00",
-  "a22436e58b1a4ad7": "2026-12-03T06:07:23.820296+00:00",
-  "6e7f8aaa24a6f460": "2026-12-03T06:07:23.820296+00:00",
-  "ded001db04afc353": "2026-12-03T06:07:23.820296+00:00",
   "902c5aa6fa897bb6": "2026-12-03T06:37:34.741444+00:00",
   "c1a11489012d9599": "2026-12-03T06:37:34.741444+00:00",
   "99636e7ed2dcd80a": "2026-12-03T06:37:34.741444+00:00",
@@ -1771,7 +1762,11 @@
   "56906a4a688199f9": "2026-12-10T05:45:46.544850+00:00",
   "7e44d7236d8c9363": "2026-12-10T06:01:18.320223+00:00",
   "35450e50e106cc5c": "2026-12-10T06:01:18.320223+00:00",
-  "b1144af0087c7ae1": "2026-12-10T06:01:18.320223+00:00"
+  "b1144af0087c7ae1": "2026-12-10T06:01:18.320223+00:00",
+  "3db8a430ca0c9540": "2026-12-10T06:15:48.275941+00:00",
+  "7ab4fd0c9fd791e8": "2026-12-10T06:15:48.275941+00:00",
+  "c9465b918a39c584": "2026-12-10T06:15:48.275941+00:00",
+  "081622565f6f340e": "2026-12-10T06:15:48.275941+00:00"
  },
  "covered": [
   {
@@ -3027,11 +3022,22 @@
    "source": "The Economic Times",
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-exposes-weakness-in-existing-encryption-algorithms-india-must-move-to-quantum-safe-systems-c-dot-ceo/articleshow/136612069.cms",
    "category": "news"
+  },
+  {
+   "headline": "Google adds support for OpenAI and Anthropic models to Gemini agent",
+   "ts": "2026-12-10T06:15:48.275941+00:00",
+   "importance": 8,
+   "decision": 2.13,
+   "support": 0.84,
+   "post": "Google brings OpenAI and Anthropic models to the Gemini agent for business users worldwide. The agent runs on the Gemini 4 Neon model within Google Workspace.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 28
+  "count": 29
  },
  "pages": {
   "https://x.ai/news/grok-custom-voices": {
@@ -6043,8 +6049,42 @@
    "first_seen_at": "2026-12-10T06:01:18.320223+00:00",
    "expires_at": "2026-12-11T17:40:40+00:00",
    "decision": 1.65,
-   "priority": 8.540445,
+   "priority": 8.548836,
    "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "6769b845ee7b335e",
+   "item": {
+    "id": "6769b845ee7b335e",
+    "title": "蚂蚁数科推出“星澜计划2.0”，投入亿级资源加速AI产业落地",
+    "url": "https://36kr.com/newsflashes/4106007296247299?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，12月10日，蚂蚁数科推出“星澜计划2.0”，向合作伙伴开放智能体工厂平台能力及FDE（前沿部署工程师）方法论，并投入亿级资源包，推动AI走进产业一线。自蚂蚁数科2025年发布“星澜计划”，已有超过100家合作伙伴加入蚂蚁数科AI生态，联合落地近1000个AI项目，覆盖银行、保险、电力、汽车、零售、新能源等38个行业。“大模型是原材料，深耕行业的理解力才决定了AI能在真实业务走多远。”蚂蚁数科CEO赵闻飙称。",
+    "published": "2026-12-10T06:06:36+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Ant Digital launches Xinglan Plan 2.0 with hundred million resource fund",
+   "post": "Ant Digital launches the Xinglan Plan 2.0 with a resource fund of 100 million yuan. The program opens agent factory platforms to partners across 38 industries.",
+   "editor_note": "Verify the exact scale of resources and specific partner criteria mentioned in the 36Kr report.",
+   "tag": [
+    "Ant Digital",
+    "Zhao Wenbiao"
+   ],
+   "region": "china",
+   "support": 0.65,
+   "published_at": "2026-12-10T06:06:36+00:00",
+   "first_seen_at": "2026-12-10T06:15:48.275941+00:00",
+   "expires_at": "2026-12-11T18:06:36+00:00",
+   "decision": 1.33,
+   "priority": 7.939072,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
   }
  ],
  "details_queue": [],
@@ -6464,64 +6504,15 @@
   "https://analyticsindiamag.com/ai-news/google-to-deploy-its-first-commercial-quantum-computer-at-mit": "2026-12-10T04:15:46.187479+00:00",
   "https://www.leiphone.com/category/ai/ON498vAx4Zcjc0sb.html": "2026-12-10T04:31:15.172411+00:00",
   "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services": "2026-12-10T05:15:46.823679+00:00",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-exposes-weakness-in-existing-encryption-algorithms-india-must-move-to-quantum-safe-systems-c-dot-ceo/articleshow/136612069.cms": "2026-12-10T06:01:18.320223+00:00"
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-exposes-weakness-in-existing-encryption-algorithms-india-must-move-to-quantum-safe-systems-c-dot-ceo/articleshow/136612069.cms": "2026-12-10T06:01:18.320223+00:00",
+  "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent": "2026-12-10T06:15:48.275941+00:00"
  },
  "details_daily": {
   "date": "2026-12-10",
   "count": 0,
-  "takes": 33
+  "takes": 34
  },
  "triage": {
-  "1733263e953801aa": {
-   "imp": 1.83,
-   "ai": null,
-   "ts": "2026-12-02T06:07:25.865738+00:00"
-  },
-  "eac430651d9a4310": {
-   "imp": 1.31,
-   "ai": 0.97,
-   "ts": "2026-12-02T06:07:25.865738+00:00"
-  },
-  "fc907e169501093e": {
-   "imp": 0.91,
-   "ai": 0.93,
-   "ts": "2026-12-02T06:07:25.865738+00:00"
-  },
-  "79acb601ab8daf14": {
-   "imp": 1.16,
-   "ai": 0.97,
-   "ts": "2026-12-02T06:07:25.865738+00:00"
-  },
-  "9c0d3354bdf49e28": {
-   "imp": 1.38,
-   "ai": 0.98,
-   "ts": "2026-12-02T06:07:25.865738+00:00"
-  },
-  "83ad70689ff83a18": {
-   "imp": 0.71,
-   "ai": 0.8,
-   "ts": "2026-12-02T06:07:25.865738+00:00"
-  },
-  "c1656ef7e2cebb97": {
-   "imp": 0.08,
-   "ai": 0.03,
-   "ts": "2026-12-02T06:07:25.865738+00:00"
-  },
-  "108cf9b5f4f62457": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-02T06:07:25.865738+00:00"
-  },
-  "98fb130467b52336": {
-   "imp": 0.24,
-   "ai": 0.05,
-   "ts": "2026-12-02T06:07:25.865738+00:00"
-  },
-  "d04ceaae2f460bcd": {
-   "imp": 0.11,
-   "ai": 0.04,
-   "ts": "2026-12-02T06:07:25.865738+00:00"
-  },
   "3e5fbca6a4fe3b18": {
    "imp": 0.67,
    "ai": 0.75,
@@ -27901,6 +27892,56 @@
    "imp": 0.09,
    "ai": 0.04,
    "ts": "2026-12-10T06:01:18.320223+00:00"
+  },
+  "3db8a430ca0c9540": {
+   "imp": 1.43,
+   "ai": 0.61,
+   "ts": "2026-12-10T06:15:48.275941+00:00"
+  },
+  "6769b845ee7b335e": {
+   "imp": 1.33,
+   "ai": 0.98,
+   "ts": "2026-12-10T06:15:48.275941+00:00"
+  },
+  "081622565f6f340e": {
+   "imp": 2.13,
+   "ai": 0.99,
+   "ts": "2026-12-10T06:15:48.275941+00:00"
+  },
+  "7ab4fd0c9fd791e8": {
+   "imp": 1.31,
+   "ai": 0.9,
+   "ts": "2026-12-10T06:15:48.275941+00:00"
+  },
+  "c9465b918a39c584": {
+   "imp": 0.53,
+   "ai": 0.3,
+   "ts": "2026-12-10T06:15:48.275941+00:00"
+  },
+  "a407e4bd22325c63": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-10T06:15:48.275941+00:00"
+  },
+  "9b1ca44ebeb5e453": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-10T06:15:48.275941+00:00"
+  },
+  "4162c25b8de4efb9": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-10T06:15:48.275941+00:00"
+  },
+  "5639e504b5c9633b": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-10T06:15:48.275941+00:00"
+  },
+  "97398d25086567f8": {
+   "imp": 0.45,
+   "ai": 0.14,
+   "ts": "2026-12-10T06:15:48.275941+00:00"
   }
  }
 }
