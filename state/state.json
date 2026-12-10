@@ -1776,20 +1776,12 @@
   "1d272029eafe8e79": "2026-12-10T18:01:21.883876+00:00",
   "0e439c15cab8ad30": "2026-12-10T18:01:21.883876+00:00",
   "380d729c38792f25": "2026-12-10T18:31:14.847915+00:00",
-  "84b41e3b58a690ab": "2026-12-10T18:31:14.847915+00:00"
+  "84b41e3b58a690ab": "2026-12-10T18:31:14.847915+00:00",
+  "ce12b257dd3ab10e": "2026-12-10T18:45:48.033132+00:00",
+  "1a9b990b6c81fbdc": "2026-12-10T18:45:48.033132+00:00",
+  "093e5356094053ea": "2026-12-10T18:45:48.033132+00:00"
  },
  "covered": [
-  {
-   "headline": "Niantic Spatial unveils Vega 3D map model",
-   "ts": "2026-12-08T18:45:55.237695+00:00",
-   "importance": 7,
-   "decision": 1.98,
-   "support": 0.93,
-   "post": "Niantic Spatial announced Vega, an artificial intelligence model that converts photos and sensor data into 3D real-world maps to assist machine navigation.",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-   "category": "news"
-  },
   {
    "headline": "OpenAI and Anthropic discover encryption weaknesses",
    "ts": "2026-12-08T19:01:19.047712+00:00",
@@ -3182,13 +3174,6 @@
   "count": 1
  },
  "pages": {
-  "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan": {
-   "title": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context",
-   "desc": "A Blog post by NVIDIA on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/604ad59e2fad27aca4515dab/-hyd03JaQoRhMbmlw9-uJ.jpeg",
-   "published": "2026-11-09T15:05:57.247000+00:00",
-   "excerpt": "In the financial sector, the utilization of real-world data faces significant constraints due to strict privacy regulations, compliance requirements, and the need for advanced domain expertise. In this context, the development of agentic AI in the financial domain requires synthetic data capable of avoiding the risks of using real data while reflecting demographics, household structures, and asset statuses to reproduce diverse, realistic financial scenarios. To address these challenges, Elith and NVIDIA have released Nemotron-Personas-Finance-Japan, a financial domain extension of the open-source persona dataset \"Nemotron-Personas-Japan.\" To our knowledge, it is the first open persona dataset at million-record scale that pairs Japan’s official statistics with household finance and financia…"
-  },
   "https://www.qbitai.com/2026/11/508745.html": {
    "title": "倒计时一周｜量子位2026人工智能年度榜单征集即将截止！",
    "desc": "量子位在寻找“能干”的答案",
@@ -6166,37 +6151,17 @@
    "desc": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.",
    "image": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
    "published": "2026-12-10T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models": {
+   "title": "Why Open Models Matter, and When Should Teams Customize Them",
+   "desc": "A Blog post by NVIDIA on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68e99b690b6572f3d4bd6f92/ihum3Ppz-W7Xaw9zXqfTy.png",
+   "published": "2026-12-10T18:37:56.166000+00:00",
+   "excerpt": "As model development research advances, both closed and open generative AI models keep getting better, and each new release can handle work that challenged the last. Yet enterprise agents spend much of their time on repeated tasks shaped by a company’s own documents, rules, and systems. An agent often relies on a system of models for optimal task execution. For example, one sub-agent plans a task, another reviews a document, and a third carries out a familiar action many times a day. These jobs place different demands on the models powering each agent or sub-agent. Closed frontier models are strong at reasoning through complex, unfamiliar problems and offer flexibility with managed inference via model API calls. A repeated domain-specific task is judged on other qualities like whether the …"
   }
  },
  "pending": [],
  "details_queue": [
-  {
-   "url": "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html",
-   "source": "LeiPhone",
-   "kind": "takes",
-   "title": "银河通用 2026 生态大会：发布全尺寸双足人形机器人",
-   "summary": "王鹤：2028 年将实现具身智能的“ChatGPT 时刻”。 作者丨 邓哲敏 编辑丨 齐铖湧 12 月 9 日，北京，银河通用 2026 全球生态大会。 过去三年，银河通用一直是“大脑优先”，本体方面，G1、S1 都用轮式底盘，硬件直接采购宇树等成熟方案。据公开报道，2025 年银河通用为宇树贡献了超 1800 万元销售额。 然而，这次大会上，这家“轻本体”的公司第一次拿出全尺寸双足人形机器人。 01 大脑：算法是底牌 创始人兼首席技术官王鹤系统介绍了技术体系：银河星脑将“大脑—小脑—神经控制”集成于同一端到端架构。最核心的是世界动作模型 WAM，王鹤的表述是，谷歌定义了 VLA 范式，OpenAI 定义了世界模型，银河通用取两家之长，训练中同时用人类视频数据和机器人动作数据。 这套路径的本质是 数据策略 。具身智能最大的瓶颈是数据太少，真机遥操作采集成本高、规模上不去，人类视频量大、便宜，但有迁移难题，WAM 试图同时吃下这两类。 王鹤认为，困住机器人进家的不是能力，是学习这些任务需要的成本，并预测 2028 年实现具身智能的“ChatGPT 时刻”。 小脑层面，银河通用发布了 AstraBrain URA，把真机一次尝试的数据自动回流，训练出包含本体动力学信息的真实世界模型， 将调试周期从数周压到 10 分钟以内。 灵巧操作方面，RoboPSer 实现五指灵巧手对笔等物体的连续手内操作，可连续 25 至 30 分钟无失败，雷峰网曾发技术解读。 面向开发者，银河通用发布 AstraBrain Agent 及开发平台银河七巧 Kitt，配套银河工坊 AstraDevKit、银河…",
-   "queued_at": "2026-12-10T11:31:13.289127+00:00",
-   "long": true
-  },
-  {
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns",
-   "source": "Bloomberg",
-   "kind": "takes",
-   "title": "Nvidia’s Jensen Huang to Face Closed-Door Hearing on China Espionage Concerns",
-   "summary": "What’s at stake as the Nvidia CEO testifies behind closed doors",
-   "queued_at": "2026-12-10T11:45:56.667309+00:00",
-   "long": true
-  },
-  {
-   "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
-   "source": "The Decoder",
-   "kind": "takes",
-   "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
-   "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware included, to industrial customers. The article AI image and video startup Black Forest Labs moves into manufacturing robo…",
-   "queued_at": "2026-12-10T12:15:58.349618+00:00",
-   "long": true
-  },
   {
    "url": "https://36kr.com/newsflashes/4106379679172104?f=rss",
    "source": "36Kr",
@@ -6807,12 +6772,14 @@
   "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started": "2026-12-10T10:31:04.208937+00:00",
   "https://claude.com/resources/articles/claude-duet-waitlist-lifted": "2026-12-10T18:31:14.847915+00:00",
   "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_Technology": "2026-12-10T18:33:30.039784+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027": "2026-12-10T18:33:30.039784+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027": "2026-12-10T18:33:30.039784+00:00",
+  "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html": "2026-12-10T18:46:17.443008+00:00",
+  "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics": "2026-12-10T18:46:17.443008+00:00"
  },
  "details_daily": {
   "date": "2026-12-11",
   "count": 0,
-  "takes": 3
+  "takes": 5
  },
  "triage": {
   "28785e7863994c92": {
@@ -28534,6 +28501,26 @@
    "imp": 0.04,
    "ai": 0.02,
    "ts": "2026-12-10T18:31:14.847915+00:00"
+  },
+  "1a9b990b6c81fbdc": {
+   "imp": 2.03,
+   "ai": 0.9,
+   "ts": "2026-12-10T18:45:48.033132+00:00"
+  },
+  "093e5356094053ea": {
+   "imp": 1.39,
+   "ai": null,
+   "ts": "2026-12-10T18:45:48.033132+00:00"
+  },
+  "ce12b257dd3ab10e": {
+   "imp": 0.54,
+   "ai": null,
+   "ts": "2026-12-10T18:45:48.033132+00:00"
+  },
+  "2df70a730cca90e5": {
+   "imp": 0.16,
+   "ai": 0.06,
+   "ts": "2026-12-10T18:45:48.033132+00:00"
   }
  }
 }
