@@ -1755,7 +1755,12 @@
   "7b28f439dea54246": "2026-12-10T15:01:19.700854+00:00",
   "cf110853a2fa5f53": "2026-12-10T15:15:50.186984+00:00",
   "6038bf24f14a4bd6": "2026-12-10T15:15:50.186984+00:00",
-  "45bc32881a88434a": "2026-12-10T15:15:50.186984+00:00"
+  "45bc32881a88434a": "2026-12-10T15:15:50.186984+00:00",
+  "0a858c58a6fe9e3a": "2026-12-10T15:31:21.648942+00:00",
+  "af0d78f4ca50c825": "2026-12-10T15:31:21.648942+00:00",
+  "8474899cf0fe0912": "2026-12-10T15:31:21.648942+00:00",
+  "f85277cb2d32998b": "2026-12-10T15:31:21.648942+00:00",
+  "bf9a3e51bbb98c02": "2026-12-10T15:31:21.648942+00:00"
  },
  "covered": [
   {
@@ -3099,19 +3104,24 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
    "category": "news"
+  },
+  {
+   "headline": "UK AI Security Institute publishes drafts on safety best practice",
+   "ts": "2026-12-10T15:31:21.648942+00:00",
+   "importance": 7,
+   "decision": 1.65,
+   "support": 0.85,
+   "post": "The UK AI Security Institute released its first draft frameworks outlining safety best practices to keep human control over AI systems.",
+   "source": "UK AI Security Institute",
+   "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+   "category": "policy"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 62
+  "count": 63
  },
  "pages": {
-  "https://x.ai/news/grok-voice-agent-api": {
-   "title": "Grok Voice Agent API",
-   "desc": "Bringing the power of Grok Voice to all developers.",
-   "image": "https://media.x.ai/v1/website/voice-api-6c6e2509.webp",
-   "published": "2025-12-17T00:00:00+00:00"
-  },
   "https://x.ai/news/el-salvador-partnership": {
    "title": "xAI and El Salvador Pioneer the World's First Nationwide AI Education Program",
    "desc": "Announcing Our Transformative Partnership with the Government of El Salvador.",
@@ -6086,41 +6096,15 @@
    "desc": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-04T08:00:00-08:00"
+  },
+  "https://x.ai/news/us-gov-dept-of-war": {
+   "title": "Supporting the DOW's mission with AI",
+   "desc": "xAI is proud to be selected by the US Department of War to deliver Frontier AI",
+   "image": "https://spacexsi.com/images/news-covers/og/us-gov-dept-of-war.png",
+   "published": "2025-12-22T00:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "bf9a3e51bbb98c02",
-   "item": {
-    "id": "bf9a3e51bbb98c02",
-    "title": "UK drives global conversation on AI safety as AISI sets out best practice",
-    "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
-    "source": "UK AI Security Institute",
-    "image": "",
-    "snippet": "AI Security Institute (AISI) publishes first drafts on AI safety best practice, kicking off a renewed global conversation on how humans can stay firmly in control of AI.",
-    "published": "2026-12-10T13:57:32+00:00",
-    "images": false,
-    "category": "policy",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "UK AI Security Institute publishes drafts on safety best practice",
-   "post": "The UK AI Security Institute released its first draft frameworks outlining safety best practices to keep human control over AI systems.",
-   "editor_note": "Check if the draft guidelines include specific compliance metrics for developers.",
-   "tag": [
-    "UK AI Security Institute"
-   ],
-   "region": "global",
-   "support": 0.85,
-   "published_at": "2026-12-10T13:57:32+00:00",
-   "first_seen_at": "2026-12-10T14:01:18.998432+00:00",
-   "expires_at": "2026-12-13T13:57:32+00:00",
-   "decision": 1.65,
-   "priority": 7.109499,
-   "selection_reason": "Editorial importance; waiting 1.2h"
-  },
   {
    "id": "9f60058f177a30e6",
    "item": {
@@ -6150,8 +6134,8 @@
    "first_seen_at": "2026-12-10T13:15:47.891011+00:00",
    "expires_at": "2026-12-12T00:46:43+00:00",
    "decision": 1.64,
-   "priority": 7.10267,
-   "selection_reason": "Editorial importance; waiting 2.0h"
+   "priority": 7.111654,
+   "selection_reason": "Editorial importance; waiting 2.3h"
   }
  ],
  "details_queue": [
@@ -6303,6 +6287,15 @@
    "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
    "summary": "Nvidia-backed company’s ‘temporary pause’ at West Virginia site in US adds to fears about AI buildout funds A London-based AI datacentre company has stopped construction work at a key US site, raising fears that an important plank of the global AI buildout is on shaky ground. Nscale, which is backed by the chip firm Nvidia, said it would “temporarily pause” work on a huge datacentre cluster in the…",
    "queued_at": "2026-12-10T15:15:50.186984+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+   "source": "UK AI Security Institute",
+   "kind": "takes",
+   "title": "UK drives global conversation on AI safety as AISI sets out best practice",
+   "summary": "AI Security Institute (AISI) publishes first drafts on AI safety best practice, kicking off a renewed global conversation on how humans can stay firmly in control of AI.",
+   "queued_at": "2026-12-10T15:31:21.648942+00:00",
    "long": true
   }
  ],
@@ -28227,6 +28220,41 @@
    "imp": 0.1,
    "ai": 0.02,
    "ts": "2026-12-10T15:15:50.186984+00:00"
+  },
+  "f85277cb2d32998b": {
+   "imp": 1.09,
+   "ai": null,
+   "ts": "2026-12-10T15:31:21.648942+00:00"
+  },
+  "8474899cf0fe0912": {
+   "imp": 1.16,
+   "ai": null,
+   "ts": "2026-12-10T15:31:21.648942+00:00"
+  },
+  "0a858c58a6fe9e3a": {
+   "imp": 2.23,
+   "ai": 0.94,
+   "ts": "2026-12-10T15:31:21.648942+00:00"
+  },
+  "af0d78f4ca50c825": {
+   "imp": 1.72,
+   "ai": 0.94,
+   "ts": "2026-12-10T15:31:21.648942+00:00"
+  },
+  "745eb5d235fbbda2": {
+   "imp": 0.18,
+   "ai": 0.03,
+   "ts": "2026-12-10T15:31:21.648942+00:00"
+  },
+  "fedd6a9250549728": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-10T15:31:21.648942+00:00"
+  },
+  "b507e804f1d52d0f": {
+   "imp": 0.2,
+   "ai": 0.03,
+   "ts": "2026-12-10T15:31:21.648942+00:00"
   }
  }
 }
