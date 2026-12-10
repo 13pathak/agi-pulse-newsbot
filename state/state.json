@@ -1,10 +1,5 @@
 {
  "seen": {
-  "902c5aa6fa897bb6": "2026-12-03T06:37:34.741444+00:00",
-  "c1a11489012d9599": "2026-12-03T06:37:34.741444+00:00",
-  "99636e7ed2dcd80a": "2026-12-03T06:37:34.741444+00:00",
-  "d2e423737d8f3ea1": "2026-12-03T06:37:34.741444+00:00",
-  "150f6f9db0e75f40": "2026-12-03T06:37:34.741444+00:00",
   "06343b743e6c0107": "2026-12-03T07:07:23.135425+00:00",
   "9294e25693620582": "2026-12-03T07:07:23.135425+00:00",
   "146d1cd63abdd219": "2026-12-03T07:07:23.135425+00:00",
@@ -1770,20 +1765,14 @@
   "13a91f68b74772b9": "2026-12-10T06:31:01.104829+00:00",
   "4a9eab566bb6306e": "2026-12-10T06:31:01.104829+00:00",
   "26a3ceca0972536f": "2026-12-10T06:31:01.104829+00:00",
-  "662e3f8a8fdea293": "2026-12-10T06:31:01.104829+00:00"
+  "662e3f8a8fdea293": "2026-12-10T06:31:01.104829+00:00",
+  "50bfcf8452fdad01": "2026-12-10T06:45:47.045123+00:00",
+  "ff015694129bc795": "2026-12-10T06:45:47.045123+00:00",
+  "cf9ca9ce9d75f4dd": "2026-12-10T06:45:47.045123+00:00",
+  "a566fab48abb471e": "2026-12-10T06:45:47.045123+00:00",
+  "a283a7a41cb5028f": "2026-12-10T06:45:47.045123+00:00"
  },
  "covered": [
-  {
-   "headline": "The New York Times sues Elon Musk companies over Grok training",
-   "ts": "2026-12-08T06:31:04.888546+00:00",
-   "importance": 8,
-   "decision": 1.93,
-   "support": 0.92,
-   "post": "The New York Times has filed a lawsuit against Elon Musk's company, alleging unauthorized use of millions of articles to train the Grok AI chatbot.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4103159631644420?f=rss",
-   "category": "news"
-  },
   {
    "headline": "CLARC AI raises Rs 3.25 crore in funding",
    "ts": "2026-12-08T06:45:58.311657+00:00",
@@ -3048,11 +3037,22 @@
    "source": "YourStory",
    "url": "https://yourstory.com/2026/12/amazon-bets-on-ai-exports-and-rail-as-it-outlines-india-push-at-smbhav-2026",
    "category": "news"
+  },
+  {
+   "headline": "TSMC November sales jump 64 percent on AI demand",
+   "ts": "2026-12-10T06:45:47.045123+00:00",
+   "importance": 8,
+   "decision": 1.65,
+   "support": 0.93,
+   "post": "Taiwan Semiconductor Manufacturing Company reported a 64 percent increase in November sales. The company attributed the growth to strong demand for AI computing power.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 30
+  "count": 31
  },
  "pages": {
   "https://x.ai/news/grok-custom-voices": {
@@ -6036,38 +6036,6 @@
  },
  "pending": [
   {
-   "id": "a283a7a41cb5028f",
-   "item": {
-    "id": "a283a7a41cb5028f",
-    "title": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "Taiwan Semiconductor Manufacturing Co. reported a 64% increase in November sales on the back of robust demand for AI computing power.",
-    "published": "2026-12-10T05:40:40+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "TSMC November sales jump 64 percent on AI demand",
-   "post": "Taiwan Semiconductor Manufacturing Company reported a 64 percent increase in November sales. The company attributed the growth to strong demand for AI computing power.",
-   "editor_note": "Verify whether the figure represents year-on-year growth according to TSMC's official sales report.",
-   "tag": [
-    "TSMC"
-   ],
-   "region": "global",
-   "support": 0.93,
-   "published_at": "2026-12-10T05:40:40+00:00",
-   "first_seen_at": "2026-12-10T06:01:18.320223+00:00",
-   "expires_at": "2026-12-11T17:40:40+00:00",
-   "decision": 1.65,
-   "priority": 8.55764,
-   "selection_reason": "Time-sensitive story"
-  },
-  {
    "id": "6769b845ee7b335e",
    "item": {
     "id": "6769b845ee7b335e",
@@ -6098,7 +6066,7 @@
    "first_seen_at": "2026-12-10T06:15:48.275941+00:00",
    "expires_at": "2026-12-11T18:06:36+00:00",
    "decision": 1.33,
-   "priority": 7.947876,
+   "priority": 7.956421,
    "selection_reason": "Time-sensitive story; China story, few accounts cover it"
   },
   {
@@ -6131,7 +6099,7 @@
    "first_seen_at": "2026-12-10T06:31:01.104829+00:00",
    "expires_at": "2026-12-11T18:24:34+00:00",
    "decision": 1.07,
-   "priority": 7.85368,
+   "priority": 7.862225,
    "selection_reason": "Time-sensitive story; China story, few accounts cover it"
   }
  ],
@@ -6554,84 +6522,15 @@
   "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services": "2026-12-10T05:15:46.823679+00:00",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-exposes-weakness-in-existing-encryption-algorithms-india-must-move-to-quantum-safe-systems-c-dot-ceo/articleshow/136612069.cms": "2026-12-10T06:01:18.320223+00:00",
   "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent": "2026-12-10T06:15:48.275941+00:00",
-  "https://yourstory.com/2026/12/amazon-bets-on-ai-exports-and-rail-as-it-outlines-india-push-at-smbhav-2026": "2026-12-10T06:31:01.104829+00:00"
+  "https://yourstory.com/2026/12/amazon-bets-on-ai-exports-and-rail-as-it-outlines-india-push-at-smbhav-2026": "2026-12-10T06:31:01.104829+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum": "2026-12-10T06:45:47.045123+00:00"
  },
  "details_daily": {
   "date": "2026-12-10",
   "count": 0,
-  "takes": 35
+  "takes": 36
  },
  "triage": {
-  "3e5fbca6a4fe3b18": {
-   "imp": 0.67,
-   "ai": 0.75,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "7dd327b76a47726e": {
-   "imp": 1.05,
-   "ai": 0.86,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "c9ae9c4d5e15d3e4": {
-   "imp": 2.12,
-   "ai": 0.97,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "da161384444fa447": {
-   "imp": 1.53,
-   "ai": 0.87,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "1afe1df88128e664": {
-   "imp": 2.26,
-   "ai": 0.96,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "e801704da282a6b2": {
-   "imp": 1.09,
-   "ai": 0.89,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "f42c8b66ff0b95ec": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "bea6ac31d953b60d": {
-   "imp": 0.25,
-   "ai": 0.13,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "acc18bc80d2b5163": {
-   "imp": 0.61,
-   "ai": 0.22,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "a1f9d56640eaca78": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "f57d241c0795b858": {
-   "imp": 0.16,
-   "ai": 0.03,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "5d276aac3e173562": {
-   "imp": 0.08,
-   "ai": 0.03,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "3b0ddc025bd7adcb": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
-  "3d06e760ed280f4f": {
-   "imp": 0.2,
-   "ai": 0.04,
-   "ts": "2026-12-02T06:37:22.007656+00:00"
-  },
   "b567bc210d0c7256": {
    "imp": 1.68,
    "ai": null,
@@ -28041,6 +27940,41 @@
    "imp": 0.12,
    "ai": 0.03,
    "ts": "2026-12-10T06:31:01.104829+00:00"
+  },
+  "8cb83346c372dd87": {
+   "imp": 0.31,
+   "ai": 0.04,
+   "ts": "2026-12-10T06:45:47.045123+00:00"
+  },
+  "cf9ca9ce9d75f4dd": {
+   "imp": 1.19,
+   "ai": 0.89,
+   "ts": "2026-12-10T06:45:47.045123+00:00"
+  },
+  "80abaeeb345d9b0b": {
+   "imp": 0.64,
+   "ai": 0.15,
+   "ts": "2026-12-10T06:45:47.045123+00:00"
+  },
+  "a566fab48abb471e": {
+   "imp": 1.46,
+   "ai": 0.86,
+   "ts": "2026-12-10T06:45:47.045123+00:00"
+  },
+  "50bfcf8452fdad01": {
+   "imp": 1.88,
+   "ai": 0.95,
+   "ts": "2026-12-10T06:45:47.045123+00:00"
+  },
+  "ff015694129bc795": {
+   "imp": 1.62,
+   "ai": 0.93,
+   "ts": "2026-12-10T06:45:47.045123+00:00"
+  },
+  "4e7bfe653941e5e2": {
+   "imp": 0.17,
+   "ai": 0.05,
+   "ts": "2026-12-10T06:45:47.045123+00:00"
   }
  }
 }
