@@ -1,12 +1,5 @@
 {
  "seen": {
-  "14a1df37a365029b": "2026-12-03T03:07:23.221267+00:00",
-  "a0278cd328a8e6c6": "2026-12-03T03:07:23.221267+00:00",
-  "48d1b5ab2db858d7": "2026-12-03T03:07:23.221267+00:00",
-  "9f1309530aea7bbd": "2026-12-03T03:07:23.221267+00:00",
-  "342bb2df5aa283bf": "2026-12-03T03:07:23.221267+00:00",
-  "1ca9ac49b07818d1": "2026-12-03T03:07:23.221267+00:00",
-  "553bc8de9ffe9f48": "2026-12-03T03:07:23.221267+00:00",
   "276e5717eafe2f10": "2026-12-03T03:37:22.061124+00:00",
   "b59441fd455d4091": "2026-12-03T03:37:22.061124+00:00",
   "e145f11ef85e2959": "2026-12-03T03:37:22.061124+00:00",
@@ -1779,20 +1772,15 @@
   "295d216778a76595": "2026-12-10T02:31:12.351487+00:00",
   "2e87b9e477a3a735": "2026-12-10T02:31:12.351487+00:00",
   "c7132f7f2a9416b0": "2026-12-10T02:45:44.355058+00:00",
-  "90a6dc379062317c": "2026-12-10T02:45:44.355058+00:00"
+  "90a6dc379062317c": "2026-12-10T02:45:44.355058+00:00",
+  "490a2c09dd96d8b1": "2026-12-10T03:15:56.345339+00:00",
+  "8bcbb803717f2829": "2026-12-10T03:15:56.345339+00:00",
+  "1359b9a1931d2451": "2026-12-10T03:15:56.345339+00:00",
+  "e1e3ce415543ea00": "2026-12-10T03:15:56.345339+00:00",
+  "d317b191a117a700": "2026-12-10T03:15:56.345339+00:00",
+  "b0be056990863dd8": "2026-12-10T03:15:56.345339+00:00"
  },
  "covered": [
-  {
-   "headline": "Tsinghua University researchers present Vidu S3 models",
-   "ts": "2026-12-08T02:45:52.096910+00:00",
-   "importance": 7,
-   "decision": 1.67,
-   "support": 0.82,
-   "post": "Researchers at Tsinghua University released Vidu S3, a model family for real-time character interaction, video editing, and code-driven gaming on consumer hardware. Model weights become available on Hugging Face and GitHub starting December 7, 2026.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.05429",
-   "category": "paper"
-  },
   {
    "headline": "SiMa.ai expands engineering operations in India",
    "ts": "2026-12-08T03:30:58.544196+00:00",
@@ -3002,11 +2990,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI publishes resource consumption data for ChatGPT queries",
+   "ts": "2026-12-10T03:15:56.345339+00:00",
+   "importance": 7,
+   "decision": 1.85,
+   "support": 0.96,
+   "post": "OpenAI reports that an average ChatGPT query uses electricity equal to slightly more than two minutes of television viewing.",
+   "source": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reveals-extent-of-chatgpts-water-electricity-consumption/articleshow/136609397.cms",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 21
+  "count": 22
  },
  "pages": {
   "https://x.ai/news/grok-imagine-quality-mode": {
@@ -5988,7 +5987,40 @@
    "published": "2026-05-06T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "b1211eb65228363c",
+   "item": {
+    "id": "b1211eb65228363c",
+    "title": "AI Debt Boom Raises Risk of Financial Contagion, Fitch Warns",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "The rapid expansion of debt-financing for artificial intelligence infrastructure is raising the risk of losses spreading across financial markets, according to Fitch Ratings, as increasingly complex funding arrangements expose more creditors to a potential downturn.",
+    "published": "2026-12-10T02:42:18+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Fitch Ratings warns of AI infrastructure debt risks",
+   "post": "Fitch Ratings reports that debt-financing for AI infrastructure increases the risk of financial losses spreading across markets.",
+   "editor_note": "Check which specific funding structures or credit exposures Fitch highlights in its warning.",
+   "tag": [
+    "Fitch Ratings"
+   ],
+   "region": "global",
+   "support": 0.95,
+   "published_at": "2026-12-10T02:42:18+00:00",
+   "first_seen_at": "2026-12-10T03:15:56.345339+00:00",
+   "expires_at": "2026-12-11T14:42:18+00:00",
+   "decision": 1.8,
+   "priority": 7.584426,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys": "2026-11-26T01:07:50.336575+00:00",
@@ -6399,84 +6431,15 @@
   "https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12": "2026-12-10T01:15:45.202288+00:00",
   "https://36kr.com/p/4105737623996165?f=rss": "2026-12-10T01:45:46.745156+00:00",
   "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-cuts-jensen-huang-s-salary-to-1-video": "2026-12-10T02:31:12.351487+00:00",
-  "https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic": "2026-12-10T02:45:44.355058+00:00"
+  "https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic": "2026-12-10T02:45:44.355058+00:00",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reveals-extent-of-chatgpts-water-electricity-consumption/articleshow/136609397.cms": "2026-12-10T03:15:56.345339+00:00"
  },
  "details_daily": {
   "date": "2026-12-10",
   "count": 0,
-  "takes": 26
+  "takes": 27
  },
  "triage": {
-  "d51513731d1f8e33": {
-   "imp": 1.85,
-   "ai": null,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "4cabce56ebd3b88c": {
-   "imp": 1.63,
-   "ai": 0.82,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "93586c39b87bd1d3": {
-   "imp": 1.72,
-   "ai": 0.74,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "8d7bdb4f14335499": {
-   "imp": 1.58,
-   "ai": 0.88,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "cd02c29d55fd86d3": {
-   "imp": 1.47,
-   "ai": 0.91,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "9d2037a2134ba90c": {
-   "imp": 1.5,
-   "ai": 0.87,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "aaf6c0c9f12e1858": {
-   "imp": 1.21,
-   "ai": 0.82,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "115e3c3123c4ecd7": {
-   "imp": 2.04,
-   "ai": 0.95,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "23b91936aadf4a03": {
-   "imp": 0.95,
-   "ai": 0.84,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "ee27f18f182541c4": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "00f4b99238908b63": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "8272e3342168295c": {
-   "imp": 0.2,
-   "ai": 0.05,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "c870c440bf338ff3": {
-   "imp": 0.11,
-   "ai": 0.01,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
-  "51869539d1e74b6f": {
-   "imp": 0.13,
-   "ai": 0.05,
-   "ts": "2026-12-02T03:07:22.520570+00:00"
-  },
   "3bfcd96dfaee37f9": {
    "imp": 0.5,
    "ai": 0.2,
@@ -27831,6 +27794,76 @@
    "imp": 1.2,
    "ai": 0.52,
    "ts": "2026-12-10T02:45:44.355058+00:00"
+  },
+  "1359b9a1931d2451": {
+   "imp": 1.75,
+   "ai": 0.95,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "490a2c09dd96d8b1": {
+   "imp": 2.04,
+   "ai": 0.94,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "b1211eb65228363c": {
+   "imp": 1.8,
+   "ai": 0.94,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "e1e3ce415543ea00": {
+   "imp": 1.96,
+   "ai": 0.95,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "b0be056990863dd8": {
+   "imp": 1.85,
+   "ai": 0.98,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "8bcbb803717f2829": {
+   "imp": 1.98,
+   "ai": 0.94,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "d317b191a117a700": {
+   "imp": 1.92,
+   "ai": 0.95,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "f4a468c0b6f7bea6": {
+   "imp": 0.13,
+   "ai": 0.04,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "9b7e214c3e8e4e48": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "c3be58a37351f208": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "1849fdd961f73425": {
+   "imp": 0.1,
+   "ai": 0.04,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "94d084151bcc3586": {
+   "imp": 0.32,
+   "ai": 0.15,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "5581c06f8110caf2": {
+   "imp": 0.25,
+   "ai": 0.04,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
+  },
+  "2c9580eb23af0495": {
+   "imp": 0.31,
+   "ai": 0.1,
+   "ts": "2026-12-10T03:15:56.345339+00:00"
   }
  }
 }
