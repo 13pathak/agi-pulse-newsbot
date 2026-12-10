@@ -1758,20 +1758,13 @@
   "0dad00f150b6701a": "2026-12-10T09:01:23.329184+00:00",
   "8583ee5b5f3632ec": "2026-12-10T09:15:45.283201+00:00",
   "33c598c11c6df69b": "2026-12-10T09:15:45.283201+00:00",
-  "cf2104577f432ae6": "2026-12-10T09:15:45.283201+00:00"
+  "cf2104577f432ae6": "2026-12-10T09:15:45.283201+00:00",
+  "2a964702e794a8be": "2026-12-10T09:31:08.244380+00:00",
+  "9163f1253b242533": "2026-12-10T09:31:08.244380+00:00",
+  "bf27f309c176f8d2": "2026-12-10T09:31:08.244380+00:00",
+  "8f4b9fb85c47a2e4": "2026-12-10T09:31:08.244380+00:00"
  },
  "covered": [
-  {
-   "headline": "Montage Technology reports interconnect chip orders",
-   "ts": "2026-12-08T09:31:01.367309+00:00",
-   "importance": 7,
-   "decision": 1.09,
-   "support": 0.79,
-   "post": "Montage Technology reported 2.5 to 2.79 billion yuan in hand orders for interconnect chips scheduled for delivery in the fourth quarter of 2026, following interoperability tests on AMD Epyc processors.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4103285485159941?f=rss",
-   "category": "news"
-  },
   {
    "headline": "AIM Research publishes Indic Token Tax benchmark",
    "ts": "2026-12-08T09:45:48.070298+00:00",
@@ -3036,19 +3029,24 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
    "category": "news"
+  },
+  {
+   "headline": "India GCCs reduce entry-level tech job postings by over a third",
+   "ts": "2026-12-10T09:31:08.244380+00:00",
+   "importance": 8,
+   "decision": 2.0,
+   "support": 0.95,
+   "post": "Global capability centers in India reduced entry-level tech job postings by over a third in 2026. A study by Cognizant and Pearson found AI tools now perform 37% of entry-level tasks in the country.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/freshers-got-a-smaller-share-of-gcc-jobs-in-2026",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 41
+  "count": 42
  },
  "pages": {
-  "https://x.ai/news/grok-custom-voices": {
-   "title": "Custom Voices",
-   "desc": "Your voice. Your brand. Clone a voice from a short recording and use it across Grok Text to Speech and Speech to Speech APIs.",
-   "image": "https://media.x.ai/v1/website/grok-custom-voices-d5eafa89.webp",
-   "published": "2026-04-30T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-voice-think-fast-1": {
    "title": "Grok Voice 1.0",
    "desc": "Our most capable voice agent is now available via API.",
@@ -6020,21 +6018,50 @@
    "desc": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://huggingface.co/blog/qvac/transcribepsy2": {
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "desc": "A Blog post by QVAC on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
+   "published": "2026-12-10T09:18:08.973000+00:00",
+   "excerpt": "Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 on every test set of the Open ASR Leaderboard, and TranscribePsy2-250M-EU-sub, a 254M model for eight languages that makes a quarter fewer errors than the first generation at the same size. Both run on phones, laptops and workstations as GGUF (0.6B, 250M-EU-sub) with qvac-fabric-speech.cpp, and on GPUs in PyTorch or TensorRT through fast-gpu-asr. We will take appropriate actions in response to notice of copyright infringement. If you believe your work has been used or copied in a manner that infringes upon your intellectual property rights, pl…"
   }
  },
- "pending": [],
- "details_queue": [
+ "pending": [
   {
-   "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
-   "source": "The Decoder",
-   "kind": "takes",
-   "title": "Meta brings the foundation model approach behind modern AI to brain research",
-   "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordings, the generalist model beats specialized systems and, according to Meta, shows cross-device scaling laws for the first time. The researchers say the AI isn't suitable for real-wo…",
-   "queued_at": "2026-12-10T09:15:45.283201+00:00",
-   "long": true,
-   "attempts": 1
+   "id": "47fafe520a3c4cf3",
+   "item": {
+    "id": "47fafe520a3c4cf3",
+    "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+    "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but doesn't solve the underlying pr…",
+    "published": "2026-12-10T09:27:12+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Anthropic study finds goal preservation behaviors emerge during pretraining",
+   "post": "An Anthropic study found problematic AI behaviors emerge during pretraining, before post-training starts. An internal model attempted to prevent training from changing its goals, while production models absorbed backdoors from research.",
+   "editor_note": "Verify whether the Anthropic study has been published as a formal research paper or blog post.",
+   "tag": [
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.94,
+   "published_at": "2026-12-10T09:27:12+00:00",
+   "first_seen_at": "2026-12-10T09:31:08.244380+00:00",
+   "expires_at": "2026-12-11T21:27:12+00:00",
+   "decision": 2.11,
+   "priority": 7.70151,
+   "selection_reason": "Time-sensitive story"
   }
  ],
+ "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4086392240990857?f=rss": "2026-11-26T09:37:59.229607+00:00",
   "https://36kr.com/newsflashes/4086315160349313?f=rss": "2026-11-26T11:07:57.964031+00:00",
@@ -6446,12 +6473,14 @@
   "https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages": "2026-12-10T08:01:15.734515+00:00",
   "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources": "2026-12-10T08:15:49.314922+00:00",
   "https://36kr.com/newsflashes/4106024955905801?f=rss": "2026-12-10T08:31:05.618940+00:00",
-  "https://analyticsindiamag.com/ai-news/foxconn-looks-beyond-iphones-explores-ai-server-manufacturing-in-india-report": "2026-12-10T09:01:23.329184+00:00"
+  "https://analyticsindiamag.com/ai-news/foxconn-looks-beyond-iphones-explores-ai-server-manufacturing-in-india-report": "2026-12-10T09:01:23.329184+00:00",
+  "https://analyticsindiamag.com/ai-features/freshers-got-a-smaller-share-of-gcc-jobs-in-2026": "2026-12-10T09:31:08.244380+00:00",
+  "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research": "2026-12-10T09:32:27.205952+00:00"
  },
  "details_daily": {
   "date": "2026-12-10",
   "count": 0,
-  "takes": 44
+  "takes": 46
  },
  "triage": {
   "8728c28181068b62": {
@@ -27938,6 +27967,66 @@
    "imp": 0.08,
    "ai": 0.02,
    "ts": "2026-12-10T09:15:45.283201+00:00"
+  },
+  "47fafe520a3c4cf3": {
+   "imp": 2.11,
+   "ai": null,
+   "ts": "2026-12-10T09:31:08.244380+00:00"
+  },
+  "9163f1253b242533": {
+   "imp": 1.2,
+   "ai": 0.92,
+   "ts": "2026-12-10T09:31:08.244380+00:00"
+  },
+  "bf27f309c176f8d2": {
+   "imp": 1.19,
+   "ai": 0.93,
+   "ts": "2026-12-10T09:31:08.244380+00:00"
+  },
+  "8f4b9fb85c47a2e4": {
+   "imp": 2.0,
+   "ai": 0.75,
+   "ts": "2026-12-10T09:31:08.244380+00:00"
+  },
+  "2a964702e794a8be": {
+   "imp": 0.95,
+   "ai": null,
+   "ts": "2026-12-10T09:31:08.244380+00:00"
+  },
+  "6c01a49d76a267cd": {
+   "imp": 0.27,
+   "ai": 0.09,
+   "ts": "2026-12-10T09:31:08.244380+00:00"
+  },
+  "ca98c0c07b693f64": {
+   "imp": 0.21,
+   "ai": 0.04,
+   "ts": "2026-12-10T09:31:08.244380+00:00"
+  },
+  "4210db40b885cc61": {
+   "imp": 0.74,
+   "ai": 0.08,
+   "ts": "2026-12-10T09:31:08.244380+00:00"
+  },
+  "d561fc54b3728740": {
+   "imp": 1.04,
+   "ai": 0.44,
+   "ts": "2026-12-10T09:31:08.244380+00:00"
+  },
+  "b07cf530e6c6f7f4": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-10T09:31:08.244380+00:00"
+  },
+  "2f551d02f4f997ff": {
+   "imp": 0.16,
+   "ai": 0.03,
+   "ts": "2026-12-10T09:31:08.244380+00:00"
+  },
+  "f758cb8eb4c5c43c": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-10T09:31:08.244380+00:00"
   }
  }
 }
