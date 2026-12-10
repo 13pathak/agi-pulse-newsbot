@@ -1842,20 +1842,16 @@
   "20492ec5fae98282": "2026-12-10T23:31:03.583085+00:00",
   "a22817fa34544f12": "2026-12-10T23:31:03.583085+00:00",
   "98435d5f73a1f7cf": "2026-12-10T23:31:03.583085+00:00",
-  "2989b52783fd6815": "2026-12-10T23:31:03.583085+00:00"
+  "2989b52783fd6815": "2026-12-10T23:31:03.583085+00:00",
+  "b640cf4694f97da8": "2026-12-10T23:45:55.943739+00:00",
+  "102aacfefda47b33": "2026-12-10T23:45:55.943739+00:00",
+  "4b07cf2a67b78c18": "2026-12-10T23:45:55.943739+00:00",
+  "200562bf683694d9": "2026-12-10T23:45:55.943739+00:00",
+  "b67f1b70402093e9": "2026-12-10T23:45:55.943739+00:00",
+  "53659453b8578794": "2026-12-10T23:45:55.943739+00:00",
+  "86192e74445aeaa3": "2026-12-10T23:45:55.943739+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI and Microsoft address .NET Framework vulnerability",
-   "ts": "2026-12-08T23:45:47.174126+00:00",
-   "importance": 7,
-   "decision": 1.82,
-   "support": 0.95,
-   "post": "OpenAI stated that Microsoft fixed a critical .NET Framework vulnerability found using Codex and the Daybreak model. OpenAI coordinated the response while the Searchlight team submitted leads.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4104165583783425?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Samsung acquires Modexus Solutions for 14.5 billion dollars",
    "ts": "2026-12-09T00:15:56.514400+00:00",
@@ -3230,11 +3226,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/openai-hires-new-cmo-uber",
    "category": "news"
+  },
+  {
+   "headline": "Palantir and Thinking Machines establish AI partnership",
+   "ts": "2026-12-10T23:45:55.943739+00:00",
+   "importance": 7,
+   "decision": 2.02,
+   "support": 0.95,
+   "post": "Palantir has formed an AI partnership with Thinking Machines Lab. The startup was co-founded by former OpenAI chief technology officer Mira Murati.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 10
+  "count": 11
  },
  "pages": {
   "https://openai.com/index/control-room": {
@@ -6666,12 +6673,13 @@
   "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations": "2026-12-10T21:16:14.421082+00:00",
   "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": "2026-12-10T21:16:14.421082+00:00",
   "https://www.bloomberg.com/news/videos/2026-12-10/rivian-to-launch-driverless-rideshare-vehicle-with-uber-video": "2026-12-10T21:31:34.576517+00:00",
-  "https://www.theinformation.com/briefings/openai-hires-new-cmo-uber": "2026-12-10T22:45:48.345351+00:00"
+  "https://www.theinformation.com/briefings/openai-hires-new-cmo-uber": "2026-12-10T22:45:48.345351+00:00",
+  "https://www.theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir": "2026-12-10T23:45:55.943739+00:00"
  },
  "details_daily": {
   "date": "2026-12-11",
   "count": 0,
-  "takes": 35
+  "takes": 36
  },
  "triage": {
   "28785e7863994c92": {
@@ -28968,6 +28976,76 @@
    "imp": 0.08,
    "ai": 0.03,
    "ts": "2026-12-10T23:31:03.583085+00:00"
+  },
+  "86192e74445aeaa3": {
+   "imp": 2.02,
+   "ai": 0.98,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "200562bf683694d9": {
+   "imp": 1.96,
+   "ai": 0.94,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "b67f1b70402093e9": {
+   "imp": 1.88,
+   "ai": 0.95,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "102aacfefda47b33": {
+   "imp": 0.73,
+   "ai": null,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "b640cf4694f97da8": {
+   "imp": 0.75,
+   "ai": null,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "4b07cf2a67b78c18": {
+   "imp": 0.7,
+   "ai": null,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "53659453b8578794": {
+   "imp": 1.21,
+   "ai": 0.73,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "84328594d233e74b": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "e78166a0e8e18aff": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "701ceb34cc1d1100": {
+   "imp": 0.52,
+   "ai": 0.06,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "c262fa97a64b92b7": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "771356ce9cc707e1": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "8d7e6c01585350c6": {
+   "imp": 0.2,
+   "ai": 0.02,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
+  },
+  "8cfcb627dfb8ccb6": {
+   "imp": 0.22,
+   "ai": 0.03,
+   "ts": "2026-12-10T23:45:55.943739+00:00"
   }
  }
 }
