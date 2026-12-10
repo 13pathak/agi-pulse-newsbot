@@ -1797,20 +1797,13 @@
   "57f6a8ddbab6799e": "2026-12-10T19:31:10.722897+00:00",
   "c6c262ae6894d196": "2026-12-10T19:31:10.722897+00:00",
   "debc155b187fc489": "2026-12-10T19:31:10.722897+00:00",
-  "d296e8b34dda4d80": "2026-12-10T19:31:10.722897+00:00"
+  "d296e8b34dda4d80": "2026-12-10T19:31:10.722897+00:00",
+  "6e2c1c62753515e6": "2026-12-10T19:45:48.592472+00:00",
+  "fedf994e30489883": "2026-12-10T19:45:48.592472+00:00",
+  "12c8527129dad59f": "2026-12-10T19:45:48.592472+00:00",
+  "2768f64028313d75": "2026-12-10T19:45:48.592472+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic bans Claude AI from cryptography-breaking tasks",
-   "ts": "2026-12-08T19:45:51.380890+00:00",
-   "importance": 7,
-   "decision": 1.86,
-   "support": 0.95,
-   "post": "Anthropic has implemented new cybersecurity safeguards that prohibit its models from attempting to break cryptography. The company cited concerns regarding digital security.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography",
-   "category": "news"
-  },
   {
    "headline": "US charges executive over diverted Nvidia chips",
    "ts": "2026-12-08T20:01:26.951817+00:00",
@@ -3174,19 +3167,24 @@
    "source": "Business Insider",
    "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia proposes business model changes to limit chip smuggling",
+   "ts": "2026-12-10T19:45:48.592472+00:00",
+   "importance": 8,
+   "decision": 2.15,
+   "support": 0.93,
+   "post": "Nvidia plans to tighten controls on chip customers to limit smuggling to China. CEO Jensen Huang stated during congressional testimony that the company will control computers supplied to regional cloud providers and conduct physical inspections.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-lid-chip-smuggling",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 3
+  "count": 4
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/508716.html": {
-   "title": "具身智能出海，物流先行",
-   "desc": "全球练兵、全球交付",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
    "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
    "desc": "Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges. Fable 5.2 sets a new bar in coding, finance, and the sciences.",
@@ -6166,9 +6164,47 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
    "published": "2026-12-10T19:15:09.430000+00:00",
    "excerpt": "Explore the released training data behind Nemotron 3 and 3.5 models, how it was built, and where to find it on Hugging Face. Figure 1. A high-level view of Nemotron Open Data across the lifecycle. Nemotron builds on years of contributions from the open-source community, from web corpora like Common Crawl and open-source code to models that help generate synthetic training data. We curate, enrich and verify this data and release many of the resulting datasets alongside our models and training recipes, so others can build on our work. Independent assessments reflect our commitment to openness. Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each score 83 out of 100 on the Artificial Analysis Openness Index, which evaluates model availability, training data access and transparency into how…"
+  },
+  "https://artificialanalysis.ai/articles/aa-calendarbench": {
+   "title": "Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1",
+   "desc": "AA-CalendarBench gives a model one working day as an executive's assistant: clashing meetings, facts it has to find, a calendar to change and emails to write. We run each scenario five times and count it only when all five runs pass.",
+   "image": "https://artificialanalysiscdn.com/article-assets/2026/calendarbench.png",
+   "published": "2026-12-10T00:00:00+00:00"
   }
  },
  "pending": [
+  {
+   "id": "244848c45d07c313",
+   "item": {
+    "id": "244848c45d07c313",
+    "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+    "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens per pass with less quality loss than comparable diffusion models. The long-term goal: a single model that handles both text and images. The article Black Forest Labs releases Flung…",
+    "published": "2026-12-10T19:35:48+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Black Forest Labs releases Flung 8B language model",
+   "post": "Black Forest Labs released Flung 8B, its first language model. The model shapes text from noise using the company image-generation technique and produces up to 6.5 tokens per pass.",
+   "editor_note": "Check license details and availability for Flung 8B.",
+   "tag": [
+    "Black Forest Labs"
+   ],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-10T19:35:48+00:00",
+   "first_seen_at": "2026-12-10T19:45:48.592472+00:00",
+   "expires_at": "2026-12-12T07:35:48+00:00",
+   "decision": 2.03,
+   "priority": 8.672032,
+   "selection_reason": "Time-sensitive story"
+  },
   {
    "id": "d144f5d457deb607",
    "item": {
@@ -6199,29 +6235,43 @@
    "first_seen_at": "2026-12-10T19:15:48.862548+00:00",
    "expires_at": "2026-12-12T19:15:09+00:00",
    "decision": 1.26,
-   "priority": 6.930439,
+   "priority": 6.9406,
+   "selection_reason": "Editorial importance"
+  },
+  {
+   "id": "4ba3182e8c947edc",
+   "item": {
+    "id": "4ba3182e8c947edc",
+    "title": "Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1",
+    "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
+    "source": "Artificial Analysis",
+    "image": "https://artificialanalysiscdn.com/article-assets/2026/calendarbench.png",
+    "snippet": "AA-CalendarBench gives a model one working day as an executive's assistant: clashing meetings, facts it has to find, a calendar to change and emails to write. We run each scenario five times and count it only when all five runs pass.",
+    "published": "2026-12-10T00:00:00+00:00",
+    "images": true,
+    "category": "research",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Artificial Analysis introduces AA-CalendarBench benchmark",
+   "post": "Artificial Analysis released CalendarBench version 0.1 to test models on executive assistant tasks. The benchmark tests scheduling, email writing and fact-finding across five runs per scenario.",
+   "editor_note": "Confirm baseline model performance scores on the initial release.",
+   "tag": [
+    "Artificial Analysis"
+   ],
+   "region": "global",
+   "support": 0.9,
+   "published_at": "2026-12-10T00:00:00+00:00",
+   "first_seen_at": "2026-12-10T19:45:48.592472+00:00",
+   "expires_at": "2026-12-14T00:00:00+00:00",
+   "decision": 1.22,
+   "priority": 6.700797,
    "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [
-  {
-   "url": "https://inc42.com/buzz/fireflies-ai-eyes-cheaper-india-subscriptions-recorder-preorders-to-open-in-jan/",
-   "source": "Inc42",
-   "kind": "takes",
-   "title": "Fireflies.ai Eyes Cheaper India Subscriptions, Recorder Preorders To Open In Jan",
-   "summary": "AI-powered meeting assistant startup Fireflies.ai will open preorders for its hardware recorder, Fly, next month, cofounder and CEO Krish Ramineni told Inc42. Unveiled in November, the credit card-sized device can attach magnetically to a phone or sit on a table to record phone calls, in-person meetings, and voice memos. The entry model is expected to cost around $150, with lower prices for existi…",
-   "queued_at": "2026-12-10T14:15:50.218108+00:00",
-   "long": true
-  },
-  {
-   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "source": "Google DeepMind",
-   "kind": "takes",
-   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "summary": "AlphaFold Kinome is our new molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off to map cellular signaling.",
-   "queued_at": "2026-12-10T14:31:15.525005+00:00",
-   "long": true
-  },
   {
    "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-warns-of-material-fines-from-taiwan-chip-flows-video",
    "source": "Bloomberg",
@@ -6764,12 +6814,15 @@
   "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims": "2026-12-10T19:16:29.390717+00:00",
   "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12": "2026-12-10T19:31:10.722897+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development": "2026-12-10T19:31:42.570996+00:00",
-  "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute": "2026-12-10T19:31:42.570996+00:00"
+  "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute": "2026-12-10T19:31:42.570996+00:00",
+  "https://www.theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-lid-chip-smuggling": "2026-12-10T19:45:48.592472+00:00",
+  "https://inc42.com/buzz/fireflies-ai-eyes-cheaper-india-subscriptions-recorder-preorders-to-open-in-jan": "2026-12-10T19:47:23.423744+00:00",
+  "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": "2026-12-10T19:47:23.423744+00:00"
  },
  "details_daily": {
   "date": "2026-12-11",
   "count": 0,
-  "takes": 13
+  "takes": 16
  },
  "triage": {
   "28785e7863994c92": {
@@ -28631,6 +28684,36 @@
    "imp": 0.11,
    "ai": 0.04,
    "ts": "2026-12-10T19:31:10.722897+00:00"
+  },
+  "244848c45d07c313": {
+   "imp": 2.03,
+   "ai": null,
+   "ts": "2026-12-10T19:45:48.592472+00:00"
+  },
+  "12c8527129dad59f": {
+   "imp": 2.04,
+   "ai": 0.95,
+   "ts": "2026-12-10T19:45:48.592472+00:00"
+  },
+  "2768f64028313d75": {
+   "imp": 1.77,
+   "ai": 0.87,
+   "ts": "2026-12-10T19:45:48.592472+00:00"
+  },
+  "6e2c1c62753515e6": {
+   "imp": 1.68,
+   "ai": 0.97,
+   "ts": "2026-12-10T19:45:48.592472+00:00"
+  },
+  "fedf994e30489883": {
+   "imp": 2.15,
+   "ai": 0.95,
+   "ts": "2026-12-10T19:45:48.592472+00:00"
+  },
+  "4ba3182e8c947edc": {
+   "imp": 1.22,
+   "ai": null,
+   "ts": "2026-12-10T19:45:48.592472+00:00"
   }
  }
 }
