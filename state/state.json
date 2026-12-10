@@ -1812,7 +1812,9 @@
   "51e4ecf2cb132656": "2026-12-10T20:15:46.888930+00:00",
   "be188a8d7f752e80": "2026-12-10T20:31:17.021087+00:00",
   "e1678d29690f876a": "2026-12-10T20:31:17.021087+00:00",
-  "d144f5d457deb607": "2026-12-10T20:31:17.021087+00:00"
+  "d144f5d457deb607": "2026-12-10T20:31:17.021087+00:00",
+  "75ff0d3aeeb2ac1d": "2026-12-10T20:45:57.455749+00:00",
+  "4ba3182e8c947edc": "2026-12-10T20:45:57.455749+00:00"
  },
  "covered": [
   {
@@ -3189,11 +3191,22 @@
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
    "category": "primary"
+  },
+  {
+   "headline": "Artificial Analysis introduces AA-CalendarBench benchmark",
+   "ts": "2026-12-10T20:45:57.455749+00:00",
+   "importance": 7,
+   "decision": 1.22,
+   "support": 0.9,
+   "post": "Artificial Analysis released CalendarBench version 0.1 to test models on executive assistant tasks. The benchmark tests scheduling, email writing and fact-finding across five runs per scenario.",
+   "source": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
+   "category": "research"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
@@ -6183,65 +6196,8 @@
    "published": "2026-12-10T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "4ba3182e8c947edc",
-   "item": {
-    "id": "4ba3182e8c947edc",
-    "title": "Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1",
-    "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
-    "source": "Artificial Analysis",
-    "image": "https://artificialanalysiscdn.com/article-assets/2026/calendarbench.png",
-    "snippet": "AA-CalendarBench gives a model one working day as an executive's assistant: clashing meetings, facts it has to find, a calendar to change and emails to write. We run each scenario five times and count it only when all five runs pass.",
-    "published": "2026-12-10T00:00:00+00:00",
-    "images": true,
-    "category": "research",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Artificial Analysis introduces AA-CalendarBench benchmark",
-   "post": "Artificial Analysis released CalendarBench version 0.1 to test models on executive assistant tasks. The benchmark tests scheduling, email writing and fact-finding across five runs per scenario.",
-   "editor_note": "Confirm baseline model performance scores on the initial release.",
-   "tag": [
-    "Artificial Analysis"
-   ],
-   "region": "global",
-   "support": 0.9,
-   "published_at": "2026-12-10T00:00:00+00:00",
-   "first_seen_at": "2026-12-10T19:45:48.592472+00:00",
-   "expires_at": "2026-12-14T00:00:00+00:00",
-   "decision": 1.22,
-   "priority": 6.740271,
-   "selection_reason": "Editorial importance; waiting 0.8h"
-  }
- ],
+ "pending": [],
  "details_queue": [
-  {
-   "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
-   "source": "The Decoder",
-   "kind": "takes",
-   "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-   "summary": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the long-term goal of making conventional training largely unnecessary. The article How a Swiss startup turned 50,000 neural networks into training data for a single AI model appeared…",
-   "queued_at": "2026-12-10T16:15:49.918635+00:00",
-   "long": true
-  },
-  {
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
-   "source": "South China Morning Post",
-   "kind": "takes",
-   "title": "Nvidia’s Jensen Huang faces classified Capitol Hill interview over AI chip sales to China",
-   "summary": "Nvidia’s embattled CEO Jensen Huang is expected back on Capitol Hill on Thursday for a classified interview as lawmakers investigation the national security risks of his company’s chips making their way to China, the latest development in a widening investigation that is touching US President Donald Trump’s administration. The meeting before the House Intelligence Committee will be the third appea…",
-   "queued_at": "2026-12-10T16:46:01.297722+00:00",
-   "alternates": [
-    {
-     "url": "https://www.qbitai.com/2026/12/516403.html",
-     "source": "QbitAI"
-    }
-   ],
-   "long": true
-  },
   {
    "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
    "source": "The Decoder",
@@ -6718,12 +6674,15 @@
   "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice": "2026-12-10T20:16:23.806750+00:00",
   "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": "2026-12-10T20:31:17.021087+00:00",
   "https://huggingface.co/blog/phonon-15-languages": "2026-12-10T20:32:42.851877+00:00",
-  "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html": "2026-12-10T20:32:42.851877+00:00"
+  "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html": "2026-12-10T20:32:42.851877+00:00",
+  "https://artificialanalysis.ai/articles/aa-calendarbench": "2026-12-10T20:45:57.455749+00:00",
+  "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model": "2026-12-10T20:46:29.756400+00:00",
+  "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china": "2026-12-10T20:46:29.756400+00:00"
  },
  "details_daily": {
   "date": "2026-12-11",
   "count": 0,
-  "takes": 25
+  "takes": 28
  },
  "triage": {
   "28785e7863994c92": {
@@ -28685,6 +28644,16 @@
    "imp": 1.12,
    "ai": 0.57,
    "ts": "2026-12-10T20:31:17.021087+00:00"
+  },
+  "75ff0d3aeeb2ac1d": {
+   "imp": 2.23,
+   "ai": null,
+   "ts": "2026-12-10T20:45:57.455749+00:00"
+  },
+  "c99a187bb5dd5f27": {
+   "imp": 0.16,
+   "ai": 0.06,
+   "ts": "2026-12-10T20:45:57.455749+00:00"
   }
  }
 }
