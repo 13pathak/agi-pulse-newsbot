@@ -1769,20 +1769,12 @@
   "3b23d713aa8336c4": "2026-12-10T17:31:07.038477+00:00",
   "5ea61a7951f519f1": "2026-12-10T17:31:07.038477+00:00",
   "067f31b1170303f1": "2026-12-10T17:31:07.038477+00:00",
-  "a53e8e7f73d08fa6": "2026-12-10T17:31:07.038477+00:00"
+  "a53e8e7f73d08fa6": "2026-12-10T17:31:07.038477+00:00",
+  "7cd8982bbcc4092d": "2026-12-10T17:45:48.430493+00:00",
+  "59b6da046898756c": "2026-12-10T17:45:48.430493+00:00",
+  "a89af57cf2dda5b6": "2026-12-10T17:45:48.430493+00:00"
  },
  "covered": [
-  {
-   "headline": "ByteDance CEO takes direct control of AI division",
-   "ts": "2026-12-08T17:45:48.636332+00:00",
-   "importance": 8,
-   "decision": 2.1,
-   "support": 0.95,
-   "post": "ByteDance CEO Rubo Liang took direct charge of the company's Seed AI unit to oversee model development and catch up with competitors.",
-   "source": "The Information",
-   "url": "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals",
-   "category": "news"
-  },
   {
    "headline": "US charges three men with smuggling Nvidia GPUs",
    "ts": "2026-12-08T18:31:10.253137+00:00",
@@ -3157,11 +3149,22 @@
    "source": "Ars Technica",
    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
    "category": "news"
+  },
+  {
+   "headline": "Google updates SynthID Detector and launches Verify AI API",
+   "ts": "2026-12-10T17:45:48.430493+00:00",
+   "importance": 7,
+   "decision": 1.15,
+   "support": 0.96,
+   "post": "Google updated SynthID Detector to check C2PA Content Credentials. The company also launched the Verify AI API.",
+   "source": "Google AI Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 70
+  "count": 71
  },
  "pages": {
   "https://www.qbitai.com/2026/11/508478.html": {
@@ -6151,40 +6154,7 @@
    "published": "2023-11-03T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "a89af57cf2dda5b6",
-   "item": {
-    "id": "a89af57cf2dda5b6",
-    "title": "New updates to SynthID Detector",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "source": "Google AI Blog",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
-    "snippet": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-    "published": "2026-12-10T17:00:00+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Google updates SynthID Detector and launches Verify AI API",
-   "post": "Google updated SynthID Detector to check C2PA Content Credentials. The company also launched the Verify AI API.",
-   "editor_note": "Check API access terms, pricing, and supported file formats for Verify AI.",
-   "tag": [
-    "Google"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-10T17:00:00+00:00",
-   "first_seen_at": "2026-12-10T17:15:54.862049+00:00",
-   "expires_at": "2026-12-12T17:00:00+00:00",
-   "decision": 1.15,
-   "priority": 7.388365,
-   "selection_reason": "Time-sensitive story"
-  }
- ],
+ "pending": [],
  "details_queue": [
   {
    "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_Technology",
@@ -6412,6 +6382,15 @@
    "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
    "summary": "Gemini Notebook (previously known as NotebookLM ) was one of Google's earliest generative AI products. Today, Gemini is baked into virtually every Google product and service, but the AI research tool is still getting plenty of attention. Google has now migrated Gemini Notebook to the latest Gemini 4 models, a move that the company claims will make chats much more useful and accurate. Google began …",
    "queued_at": "2026-12-10T17:31:07.038477+00:00",
+   "long": true
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "source": "Google AI Blog",
+   "kind": "takes",
+   "title": "New updates to SynthID Detector",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "queued_at": "2026-12-10T17:45:48.430493+00:00",
    "long": true
   }
  ],
@@ -28472,6 +28451,31 @@
    "imp": 1.59,
    "ai": 0.86,
    "ts": "2026-12-10T17:31:07.038477+00:00"
+  },
+  "59b6da046898756c": {
+   "imp": 1.11,
+   "ai": null,
+   "ts": "2026-12-10T17:45:48.430493+00:00"
+  },
+  "7cd8982bbcc4092d": {
+   "imp": 1.96,
+   "ai": null,
+   "ts": "2026-12-10T17:45:48.430493+00:00"
+  },
+  "60f3937b142ea1de": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-10T17:45:48.430493+00:00"
+  },
+  "8a89c3ee01e4f9a1": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-10T17:45:48.430493+00:00"
+  },
+  "6f3ab1770f2b17c2": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-10T17:45:48.430493+00:00"
   }
  }
 }
