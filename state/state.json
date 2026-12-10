@@ -1801,20 +1801,12 @@
   "6e2c1c62753515e6": "2026-12-10T19:45:48.592472+00:00",
   "fedf994e30489883": "2026-12-10T19:45:48.592472+00:00",
   "12c8527129dad59f": "2026-12-10T19:45:48.592472+00:00",
-  "2768f64028313d75": "2026-12-10T19:45:48.592472+00:00"
+  "2768f64028313d75": "2026-12-10T19:45:48.592472+00:00",
+  "b408acb8bb70e8c3": "2026-12-10T20:01:18.936546+00:00",
+  "beb3b01f1ff6a8db": "2026-12-10T20:01:18.936546+00:00",
+  "244848c45d07c313": "2026-12-10T20:01:18.936546+00:00"
  },
  "covered": [
-  {
-   "headline": "US charges executive over diverted Nvidia chips",
-   "ts": "2026-12-08T20:01:26.951817+00:00",
-   "importance": 7,
-   "decision": 1.67,
-   "support": 0.96,
-   "post": "The US Justice Department accused a Chinese executive of conspiring to divert computer servers containing Nvidia high-powered chips to China on behalf of Megaspeed International.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
-   "category": "news"
-  },
   {
    "headline": "Canva launches Cora design AI agent",
    "ts": "2026-12-08T20:15:45.821378+00:00",
@@ -3178,11 +3170,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-lid-chip-smuggling",
    "category": "news"
+  },
+  {
+   "headline": "Black Forest Labs releases Flung 8B language model",
+   "ts": "2026-12-10T20:01:18.936546+00:00",
+   "importance": 8,
+   "decision": 2.03,
+   "support": 0.96,
+   "post": "Black Forest Labs released Flung 8B, its first language model. The model shapes text from noise using the company image-generation technique and produces up to 6.5 tokens per pass.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
@@ -6174,38 +6177,6 @@
  },
  "pending": [
   {
-   "id": "244848c45d07c313",
-   "item": {
-    "id": "244848c45d07c313",
-    "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
-    "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
-    "source": "The Decoder",
-    "image": "",
-    "snippet": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens per pass with less quality loss than comparable diffusion models. The long-term goal: a single model that handles both text and images. The article Black Forest Labs releases Flung…",
-    "published": "2026-12-10T19:35:48+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Black Forest Labs releases Flung 8B language model",
-   "post": "Black Forest Labs released Flung 8B, its first language model. The model shapes text from noise using the company image-generation technique and produces up to 6.5 tokens per pass.",
-   "editor_note": "Check license details and availability for Flung 8B.",
-   "tag": [
-    "Black Forest Labs"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-10T19:35:48+00:00",
-   "first_seen_at": "2026-12-10T19:45:48.592472+00:00",
-   "expires_at": "2026-12-12T07:35:48+00:00",
-   "decision": 2.03,
-   "priority": 8.672032,
-   "selection_reason": "Time-sensitive story"
-  },
-  {
    "id": "d144f5d457deb607",
    "item": {
     "id": "d144f5d457deb607",
@@ -6235,8 +6206,8 @@
    "first_seen_at": "2026-12-10T19:15:48.862548+00:00",
    "expires_at": "2026-12-12T19:15:09+00:00",
    "decision": 1.26,
-   "priority": 6.9406,
-   "selection_reason": "Editorial importance"
+   "priority": 6.951367,
+   "selection_reason": "Editorial importance; waiting 0.8h"
   },
   {
    "id": "4ba3182e8c947edc",
@@ -6267,29 +6238,11 @@
    "first_seen_at": "2026-12-10T19:45:48.592472+00:00",
    "expires_at": "2026-12-14T00:00:00+00:00",
    "decision": 1.22,
-   "priority": 6.700797,
+   "priority": 6.714257,
    "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-warns-of-material-fines-from-taiwan-chip-flows-video",
-   "source": "Bloomberg",
-   "kind": "takes",
-   "title": "Nvidia Warns of ‘Material’ Fines From Taiwan Chip Flows",
-   "summary": "Nvidia’s delayed 10-Q filing included a warning that it’s facing the prospect of “material” fines tied to a single unidentified customer, Taiwan deliveries and possible violations of US government export controls. Mandeep Singh of Bloomberg Intelligence has more. (Source: Bloomberg)",
-   "queued_at": "2026-12-10T14:45:50.581180+00:00",
-   "long": true
-  },
-  {
-   "url": "https://www.indiatoday.in/technology/news/story/anthropic-ceo-dario-amodei-named-times-person-of-the-year-2026-3058591-2026-12-10?utm_source=rss",
-   "source": "India Today",
-   "kind": "takes",
-   "title": "Anthropic CEO Dario Amodei named TIME's Person of the Year 2026",
-   "summary": "Anthropic CEO Dario Amodei named TIME's Person of the Year 2026",
-   "queued_at": "2026-12-10T15:01:19.700854+00:00",
-   "long": true
-  },
   {
    "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
    "source": "The Guardian",
@@ -6817,12 +6770,15 @@
   "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute": "2026-12-10T19:31:42.570996+00:00",
   "https://www.theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-lid-chip-smuggling": "2026-12-10T19:45:48.592472+00:00",
   "https://inc42.com/buzz/fireflies-ai-eyes-cheaper-india-subscriptions-recorder-preorders-to-open-in-jan": "2026-12-10T19:47:23.423744+00:00",
-  "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": "2026-12-10T19:47:23.423744+00:00"
+  "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": "2026-12-10T19:47:23.423744+00:00",
+  "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique": "2026-12-10T20:01:18.936546+00:00",
+  "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-warns-of-material-fines-from-taiwan-chip-flows-video": "2026-12-10T20:02:05.418414+00:00",
+  "https://www.indiatoday.in/technology/news/story/anthropic-ceo-dario-amodei-named-times-person-of-the-year-2026-3058591-2026-12-10": "2026-12-10T20:02:05.418414+00:00"
  },
  "details_daily": {
   "date": "2026-12-11",
   "count": 0,
-  "takes": 16
+  "takes": 19
  },
  "triage": {
   "28785e7863994c92": {
@@ -28714,6 +28670,21 @@
    "imp": 1.22,
    "ai": null,
    "ts": "2026-12-10T19:45:48.592472+00:00"
+  },
+  "b408acb8bb70e8c3": {
+   "imp": 1.2,
+   "ai": null,
+   "ts": "2026-12-10T20:01:18.936546+00:00"
+  },
+  "beb3b01f1ff6a8db": {
+   "imp": 0.64,
+   "ai": 0.58,
+   "ts": "2026-12-10T20:01:18.936546+00:00"
+  },
+  "8b238f638a459b0c": {
+   "imp": 0.83,
+   "ai": 0.36,
+   "ts": "2026-12-10T20:01:18.936546+00:00"
   }
  }
 }
