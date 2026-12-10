@@ -1809,20 +1809,12 @@
   "240e02f54c1781d2": "2026-12-10T20:15:46.888930+00:00",
   "59b10a31fb67bce2": "2026-12-10T20:15:46.888930+00:00",
   "867d2b12684bd46c": "2026-12-10T20:15:46.888930+00:00",
-  "51e4ecf2cb132656": "2026-12-10T20:15:46.888930+00:00"
+  "51e4ecf2cb132656": "2026-12-10T20:15:46.888930+00:00",
+  "be188a8d7f752e80": "2026-12-10T20:31:17.021087+00:00",
+  "e1678d29690f876a": "2026-12-10T20:31:17.021087+00:00",
+  "d144f5d457deb607": "2026-12-10T20:31:17.021087+00:00"
  },
  "covered": [
-  {
-   "headline": "Ai2 releases SPECTER3 embedding models for scientific search",
-   "ts": "2026-12-08T20:31:07.310895+00:00",
-   "importance": 7,
-   "decision": 1.28,
-   "support": 0.94,
-   "post": "Ai2 released SPECTER3, a family of open embedding models built for scientific paper and patent search. The release includes SPECTER-Bench for evaluating retrieval tasks.",
-   "source": "Ai2",
-   "url": "https://allenai.org/blog/specter3",
-   "category": "primary"
-  },
   {
    "headline": "Odyssey migrates world model inference to Amazon EC2 P6-B200",
    "ts": "2026-12-08T21:45:44.614292+00:00",
@@ -3186,11 +3178,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
    "category": "news"
+  },
+  {
+   "headline": "Hugging Face details open training data for Nemotron models",
+   "ts": "2026-12-10T20:31:17.021087+00:00",
+   "importance": 7,
+   "decision": 1.26,
+   "support": 0.63,
+   "post": "Hugging Face published documentation on the training data behind Nvidia Nemotron 3 and 3.5 models. Nemotron 3 Nano, Super, Ultra and 3.5 Super VL score 83 out of 100 on the Artificial Analysis Openness Index.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
@@ -6182,39 +6185,6 @@
  },
  "pending": [
   {
-   "id": "d144f5d457deb607",
-   "item": {
-    "id": "d144f5d457deb607",
-    "title": "The Open Data Behind Nemotron Models",
-    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "source": "Hugging Face",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
-    "snippet": "Explore the released training data behind Nemotron 3 and 3.5 models, how it was built, and where to find it on Hugging Face. Figure 1. A high-level view of Nemotron Open Data across the lifecycle. Nemotron builds on years of contributions from the open-source community, from web corpora like Common Crawl and open-source code to models that help generate synthetic training data. We curate, enrich and verify this data and release many of the resulting datasets alongside our models and training recipes, so others can build on our work. Independent assessments reflect our commitment to openness. Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each score 83 out of 100 on the Artificial Analysis Openness Index, which evaluates model availability, training data access and transparency into how…",
-    "published": "2026-12-10T19:15:09+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Hugging Face details open training data for Nemotron models",
-   "post": "Hugging Face published documentation on the training data behind Nvidia Nemotron 3 and 3.5 models. Nemotron 3 Nano, Super, Ultra and 3.5 Super VL score 83 out of 100 on the Artificial Analysis Openness Index.",
-   "editor_note": "Check specific dataset URLs and license details on Hugging Face.",
-   "tag": [
-    "Nvidia",
-    "Hugging Face"
-   ],
-   "region": "global",
-   "support": 0.63,
-   "published_at": "2026-12-10T19:15:09+00:00",
-   "first_seen_at": "2026-12-10T19:15:48.862548+00:00",
-   "expires_at": "2026-12-12T19:15:09+00:00",
-   "decision": 1.26,
-   "priority": 6.961413,
-   "selection_reason": "Editorial importance; waiting 1.0h"
-  },
-  {
    "id": "4ba3182e8c947edc",
    "item": {
     "id": "4ba3182e8c947edc",
@@ -6243,29 +6213,11 @@
    "first_seen_at": "2026-12-10T19:45:48.592472+00:00",
    "expires_at": "2026-12-14T00:00:00+00:00",
    "decision": 1.22,
-   "priority": 6.726814,
-   "selection_reason": "Editorial importance"
+   "priority": 6.740271,
+   "selection_reason": "Editorial importance; waiting 0.8h"
   }
  ],
  "details_queue": [
-  {
-   "url": "https://huggingface.co/blog/phonon-15-languages",
-   "source": "Hugging Face",
-   "kind": "takes",
-   "title": "Phonon TTS now speaks 15 languages",
-   "summary": "In October earlier this year, we released Phonon, a small text-to-speech (TTS) model that runs on your own device. Since then the Phonon models have passed one million downloads on Hugging Face. The feedback from the community has been really positive, and today we're happy to extend Phonon's capabilities with ten more languages: 🇸🇦 Arabic, 🇳🇱 Dutch, 🇫🇮 Finnish, 🇮🇳 Hindi, 🇮🇹 Italian, 🇯🇵 Japanese, 🇰🇷 Korean, 🇳🇴 Norwegian, 🇵🇱 Polish and 🇸🇪 Swedish. Together with English, French, German, Spanish and Portuguese, that makes 15 in total. In blind tests, native listeners preferred Phonon over the open on-device models we compared it with, in every language we could test. For naturalness and expressiveness, we compared Phonon with the leading on-device model in each language: Kokoro for Hindi and …",
-   "queued_at": "2026-12-10T15:45:50.462986+00:00",
-   "long": true
-  },
-  {
-   "url": "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
-   "source": "LeiPhone",
-   "kind": "takes",
-   "title": "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人",
-   "summary": "理想汽车内部孵化的AI眼镜Livis业务，正在筹备独立运营。 雷峰网独家获悉，理想正考虑将AI眼镜业务拆分独立，由范皓宇担任负责人，或将于2027年初启动融资。 这一调整的基础，是第一代Livis已经取得的市场进展。目前，理想第一代AI眼镜Livis累计出货量超过10万套，已完成产品从0到1的验证。接下来，该业务将面向理想车主之外更广泛的用户群体，提供产品和服务。 雷峰网也了解到，第二代AI眼镜Livis正在筹备中，预计将在2027年底推出。新产品拥有显示功能，将搭载全新芯片。 从汽车公司的智能附件，到面向大众用户的独立业务，AI眼镜Livis的产品定位与组织形态正在一起变化。而主导它完成内部孵化的范皓宇，也将承担起带领这项业务继续发展的重任。 01 完成产品验证后 AI眼镜Livis走向更大的用户市场 2025年12月3日，理想正式发布第一代AI眼镜Livis，售价1999元起。发布之初，它被赋予了“理想汽车最强附件”的定位。 这一定位给了AI眼镜Livis一个明确的起点：依托已有车主群体，让汽车中的智能交互体验延伸到随身设备上。与此同时，拍摄、音频和智能问答等AI交互功能，又让它具备了离开汽车使用的价值。 对于一副需要长时间佩戴的眼镜，功能之外的体验同样关键。理想将第一代AI眼镜Livis的镜架重量控制在36克，配备蔡司镜片，搭载自研Livis OS及“理想同学”智能体。理想曾表示，用户对佩戴舒适性、外观、续航和充电便利性给予了积极反馈，超过75%的用户每天佩戴Livis。 持续佩戴，是智能眼镜进入日常生活的第一道门槛。只有用户愿意一直戴着，拍摄、语音和AI服务才有机会被频…",
-   "queued_at": "2026-12-10T16:01:17.760883+00:00",
-   "long": true
-  },
   {
    "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
    "source": "The Decoder",
@@ -6763,12 +6715,15 @@
   "https://www.indiatoday.in/technology/news/story/anthropic-ceo-dario-amodei-named-times-person-of-the-year-2026-3058591-2026-12-10": "2026-12-10T20:02:05.418414+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app": "2026-12-10T20:15:46.888930+00:00",
   "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing": "2026-12-10T20:16:23.806750+00:00",
-  "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice": "2026-12-10T20:16:23.806750+00:00"
+  "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice": "2026-12-10T20:16:23.806750+00:00",
+  "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": "2026-12-10T20:31:17.021087+00:00",
+  "https://huggingface.co/blog/phonon-15-languages": "2026-12-10T20:32:42.851877+00:00",
+  "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html": "2026-12-10T20:32:42.851877+00:00"
  },
  "details_daily": {
   "date": "2026-12-11",
   "count": 0,
-  "takes": 22
+  "takes": 25
  },
  "triage": {
   "28785e7863994c92": {
@@ -28705,6 +28660,31 @@
    "imp": 0.11,
    "ai": 0.02,
    "ts": "2026-12-10T20:15:46.888930+00:00"
+  },
+  "be188a8d7f752e80": {
+   "imp": 2.52,
+   "ai": null,
+   "ts": "2026-12-10T20:31:17.021087+00:00"
+  },
+  "e1678d29690f876a": {
+   "imp": 2.06,
+   "ai": 0.95,
+   "ts": "2026-12-10T20:31:17.021087+00:00"
+  },
+  "64bf8ad2c30073f1": {
+   "imp": 0.35,
+   "ai": 0.15,
+   "ts": "2026-12-10T20:31:17.021087+00:00"
+  },
+  "e72253a76713db15": {
+   "imp": 0.17,
+   "ai": 0.07,
+   "ts": "2026-12-10T20:31:17.021087+00:00"
+  },
+  "c93c85f84b670fc3": {
+   "imp": 1.12,
+   "ai": 0.57,
+   "ts": "2026-12-10T20:31:17.021087+00:00"
   }
  }
 }
