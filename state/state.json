@@ -1,12 +1,5 @@
 {
  "seen": {
-  "64b50da14f6bbbbc": "2026-12-03T09:07:27.982536+00:00",
-  "6c97860b8c078b29": "2026-12-03T09:07:27.982536+00:00",
-  "72cfa70d81a24f1e": "2026-12-03T09:07:27.982536+00:00",
-  "14acc02ea8795008": "2026-12-03T09:07:27.982536+00:00",
-  "5b15c77a53b3f46b": "2026-12-03T09:07:27.982536+00:00",
-  "63c82dfdbf08839e": "2026-12-03T09:07:27.982536+00:00",
-  "23021d0e58221eff": "2026-12-03T09:07:27.982536+00:00",
   "99852b7eb241239d": "2026-12-03T09:37:34.805475+00:00",
   "863039a6b3a91de7": "2026-12-03T09:37:34.805475+00:00",
   "a957bc8d83b55d3c": "2026-12-03T10:07:29.868875+00:00",
@@ -1762,20 +1755,12 @@
   "edfc37743da1cc8b": "2026-12-10T08:45:53.607522+00:00",
   "69839eb6c9d5426f": "2026-12-10T08:45:53.607522+00:00",
   "d87d54b1894fabea": "2026-12-10T08:45:53.607522+00:00",
-  "0dad00f150b6701a": "2026-12-10T09:01:23.329184+00:00"
+  "0dad00f150b6701a": "2026-12-10T09:01:23.329184+00:00",
+  "8583ee5b5f3632ec": "2026-12-10T09:15:45.283201+00:00",
+  "33c598c11c6df69b": "2026-12-10T09:15:45.283201+00:00",
+  "cf2104577f432ae6": "2026-12-10T09:15:45.283201+00:00"
  },
  "covered": [
-  {
-   "headline": "AI startup Comify raises funding from Lenskart for US expansion",
-   "ts": "2026-12-08T09:15:50.497228+00:00",
-   "importance": 7,
-   "decision": 2.21,
-   "support": 0.85,
-   "post": "Indian AI startup Comify has raised funding from Lenskart to support its expansion into the US. Lenskart co-founder Ramneek Khurana will join the company's board of directors as part of the deal.",
-   "source": "MediaNama",
-   "url": "https://www.medianama.com/2026/12/223-ai-startup-comify-funding-lenskart-us/",
-   "category": "news"
-  },
   {
    "headline": "Montage Technology reports interconnect chip orders",
    "ts": "2026-12-08T09:31:01.367309+00:00",
@@ -3040,11 +3025,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/foxconn-looks-beyond-iphones-explores-ai-server-manufacturing-in-india-report",
    "category": "news"
+  },
+  {
+   "headline": "Meta FAIR presents Universal Brain Model trained on 113,000 recording hours",
+   "ts": "2026-12-10T09:15:45.283201+00:00",
+   "importance": 7,
+   "decision": 1.87,
+   "support": 0.75,
+   "post": "Meta FAIR built a Universal Brain Model trained on 113,100 hours of recordings across five measurement methods. The generalist model outperformed specialized systems, though Meta noted it is not ready for clinical use.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 40
+  "count": 41
  },
  "pages": {
   "https://x.ai/news/grok-custom-voices": {
@@ -6026,43 +6022,20 @@
    "published": ""
   }
  },
- "pending": [
+ "pending": [],
+ "details_queue": [
   {
-   "id": "cf2104577f432ae6",
-   "item": {
-    "id": "cf2104577f432ae6",
-    "title": "Meta brings the foundation model approach behind modern AI to brain research",
-    "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
-    "source": "The Decoder",
-    "image": "",
-    "snippet": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordings, the generalist model beats specialized systems and, according to Meta, shows cross-device scaling laws for the first time. The researchers say the AI isn't suitable for real-wo…",
-    "published": "2026-12-10T08:32:45+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Meta FAIR presents Universal Brain Model trained on 113,000 recording hours",
-   "post": "Meta FAIR built a Universal Brain Model trained on 113,100 hours of recordings across five measurement methods. The generalist model outperformed specialized systems, though Meta noted it is not ready for clinical use.",
-   "editor_note": "Verify specific benchmark evaluations and peer-review status of Meta FAIR paper.",
-   "tag": [
-    "Meta FAIR"
-   ],
-   "region": "global",
-   "support": 0.75,
-   "published_at": "2026-12-10T08:32:45+00:00",
-   "first_seen_at": "2026-12-10T08:45:53.607522+00:00",
-   "expires_at": "2026-12-11T20:32:45+00:00",
-   "decision": 1.87,
-   "priority": 7.126216,
-   "selection_reason": "Editorial importance"
+   "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+   "source": "The Decoder",
+   "kind": "takes",
+   "title": "Meta brings the foundation model approach behind modern AI to brain research",
+   "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordings, the generalist model beats specialized systems and, according to Meta, shows cross-device scaling laws for the first time. The researchers say the AI isn't suitable for real-wo…",
+   "queued_at": "2026-12-10T09:15:45.283201+00:00",
+   "long": true,
+   "attempts": 1
   }
  ],
- "details_queue": [],
  "details_done": {
-  "https://www.scmp.com/tech/big-tech/article/3375902/huawei-advances-home-grown-chip-design-ecosystem-while-eyeing-global-push-rival-nvidia": "2026-11-26T09:08:35.898816+00:00",
   "https://36kr.com/newsflashes/4086392240990857?f=rss": "2026-11-26T09:37:59.229607+00:00",
   "https://36kr.com/newsflashes/4086315160349313?f=rss": "2026-11-26T11:07:57.964031+00:00",
   "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks": "2026-11-26T12:08:17.995374+00:00",
@@ -6481,86 +6454,6 @@
   "takes": 44
  },
  "triage": {
-  "47d5eb42d73371f3": {
-   "imp": 1.07,
-   "ai": 0.85,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "7a0a7a9959178811": {
-   "imp": 1.99,
-   "ai": 0.95,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "82d9139f68a5f8a9": {
-   "imp": 0.94,
-   "ai": 0.52,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "9f85e77f6d97bd28": {
-   "imp": 0.39,
-   "ai": 0.06,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "26a34d95028bec64": {
-   "imp": 1.55,
-   "ai": 0.95,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "a4e36b23cff6e135": {
-   "imp": 1.33,
-   "ai": null,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "84402e8071161993": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "eb770c1aa0042fbe": {
-   "imp": 0.68,
-   "ai": 0.27,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "3686051828d904ce": {
-   "imp": 0.33,
-   "ai": 0.06,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "8257ba3034776b1d": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "dfab220d27c4e483": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "574e95a4afcdfea1": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "0e0088bd9f7b67f6": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "9add53a7a57b97cf": {
-   "imp": 0.4,
-   "ai": 0.13,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "419456e593a6c0c5": {
-   "imp": 1.64,
-   "ai": 0.43,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
-  "5eda258c4886bb56": {
-   "imp": 0.3,
-   "ai": 0.05,
-   "ts": "2026-12-02T09:07:37.898119+00:00"
-  },
   "8728c28181068b62": {
    "imp": 1.46,
    "ai": 0.77,
@@ -28000,6 +27893,51 @@
    "imp": 0.09,
    "ai": 0.02,
    "ts": "2026-12-10T09:01:23.329184+00:00"
+  },
+  "33c598c11c6df69b": {
+   "imp": 1.12,
+   "ai": 0.95,
+   "ts": "2026-12-10T09:15:45.283201+00:00"
+  },
+  "8583ee5b5f3632ec": {
+   "imp": 1.89,
+   "ai": 0.75,
+   "ts": "2026-12-10T09:15:45.283201+00:00"
+  },
+  "6881e84d230a71eb": {
+   "imp": 0.11,
+   "ai": 0.01,
+   "ts": "2026-12-10T09:15:45.283201+00:00"
+  },
+  "a59329c1b752d488": {
+   "imp": 0.57,
+   "ai": 0.07,
+   "ts": "2026-12-10T09:15:45.283201+00:00"
+  },
+  "c8bded7d92e0b5b0": {
+   "imp": 0.18,
+   "ai": 0.04,
+   "ts": "2026-12-10T09:15:45.283201+00:00"
+  },
+  "7f73e3f502ba23c1": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-10T09:15:45.283201+00:00"
+  },
+  "729b530fdb5c2ea8": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-10T09:15:45.283201+00:00"
+  },
+  "a0f3d111f432c574": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-10T09:15:45.283201+00:00"
+  },
+  "e2e1741bb15f3ea5": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-10T09:15:45.283201+00:00"
   }
  }
 }
