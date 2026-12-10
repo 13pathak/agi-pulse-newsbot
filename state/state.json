@@ -1786,20 +1786,13 @@
   "e034cf590106074f": "2026-12-10T19:01:20.026023+00:00",
   "462c3e4ce92da2ab": "2026-12-10T19:01:20.026023+00:00",
   "46737a15d622ea84": "2026-12-10T19:01:20.026023+00:00",
-  "74b1339125959563": "2026-12-10T19:01:20.026023+00:00"
+  "74b1339125959563": "2026-12-10T19:01:20.026023+00:00",
+  "af1207ad2425b45f": "2026-12-10T19:15:48.862548+00:00",
+  "b6ec80aca8c1e1e7": "2026-12-10T19:15:48.862548+00:00",
+  "a63f931370d25d9f": "2026-12-10T19:15:48.862548+00:00",
+  "b276a875d4d0c0e5": "2026-12-10T19:15:48.862548+00:00"
  },
  "covered": [
-  {
-   "headline": "NSA warns foreign actors target US AI labs",
-   "ts": "2026-12-08T19:15:46.805242+00:00",
-   "importance": 7,
-   "decision": 1.92,
-   "support": 0.97,
-   "post": "The US National Security Agency stated that foreign actors are actively targeting leading American artificial intelligence companies.",
-   "source": "Financial Times",
-   "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
-   "category": "news"
-  },
   {
    "headline": "Court filing details ChatGPT interaction in Canada case",
    "ts": "2026-12-08T19:31:02.723982+00:00",
@@ -3163,19 +3156,24 @@
    "source": "Claude Product Updates",
    "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
    "category": "primary"
+  },
+  {
+   "headline": "UK appeals court rules AI model weights do not infringe copyright",
+   "ts": "2026-12-10T19:15:48.862548+00:00",
+   "importance": 8,
+   "decision": 2.2,
+   "support": 0.8,
+   "post": "The UK Court of Appeal dismissed Getty Images' copyright claim against Stability AI. The court ruled unanimously that AI model weights contain no copies of training materials.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 1
+  "count": 2
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/508745.html": {
-   "title": "倒计时一周｜量子位2026人工智能年度榜单征集即将截止！",
-   "desc": "量子位在寻找“能干”的答案",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/508716.html": {
    "title": "具身智能出海，物流先行",
    "desc": "全球练兵、全球交付",
@@ -6154,28 +6152,51 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/68e99b690b6572f3d4bd6f92/ihum3Ppz-W7Xaw9zXqfTy.png",
    "published": "2026-12-10T18:37:56.166000+00:00",
    "excerpt": "As model development research advances, both closed and open generative AI models keep getting better, and each new release can handle work that challenged the last. Yet enterprise agents spend much of their time on repeated tasks shaped by a company’s own documents, rules, and systems. An agent often relies on a system of models for optimal task execution. For example, one sub-agent plans a task, another reviews a document, and a third carries out a familiar action many times a day. These jobs place different demands on the models powering each agent or sub-agent. Closed frontier models are strong at reasoning through complex, unfamiliar problems and offer flexibility with managed inference via model API calls. A repeated domain-specific task is judged on other qualities like whether the …"
+  },
+  "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
+   "title": "The Open Data Behind Nemotron Models",
+   "desc": "A Blog post by NVIDIA on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+   "published": "2026-12-10T19:15:09.430000+00:00",
+   "excerpt": "Explore the released training data behind Nemotron 3 and 3.5 models, how it was built, and where to find it on Hugging Face. Figure 1. A high-level view of Nemotron Open Data across the lifecycle. Nemotron builds on years of contributions from the open-source community, from web corpora like Common Crawl and open-source code to models that help generate synthetic training data. We curate, enrich and verify this data and release many of the resulting datasets alongside our models and training recipes, so others can build on our work. Independent assessments reflect our commitment to openness. Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each score 83 out of 100 on the Artificial Analysis Openness Index, which evaluates model availability, training data access and transparency into how…"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "d144f5d457deb607",
+   "item": {
+    "id": "d144f5d457deb607",
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "source": "Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+    "snippet": "Explore the released training data behind Nemotron 3 and 3.5 models, how it was built, and where to find it on Hugging Face. Figure 1. A high-level view of Nemotron Open Data across the lifecycle. Nemotron builds on years of contributions from the open-source community, from web corpora like Common Crawl and open-source code to models that help generate synthetic training data. We curate, enrich and verify this data and release many of the resulting datasets alongside our models and training recipes, so others can build on our work. Independent assessments reflect our commitment to openness. Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each score 83 out of 100 on the Artificial Analysis Openness Index, which evaluates model availability, training data access and transparency into how…",
+    "published": "2026-12-10T19:15:09+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Hugging Face details open training data for Nemotron models",
+   "post": "Hugging Face published documentation on the training data behind Nvidia Nemotron 3 and 3.5 models. Nemotron 3 Nano, Super, Ultra and 3.5 Super VL score 83 out of 100 on the Artificial Analysis Openness Index.",
+   "editor_note": "Check specific dataset URLs and license details on Hugging Face.",
+   "tag": [
+    "Nvidia",
+    "Hugging Face"
+   ],
+   "region": "global",
+   "support": 0.63,
+   "published_at": "2026-12-10T19:15:09+00:00",
+   "first_seen_at": "2026-12-10T19:15:48.862548+00:00",
+   "expires_at": "2026-12-12T19:15:09+00:00",
+   "decision": 1.26,
+   "priority": 6.919769,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [
-  {
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/china-vows-retaliation-over-potential-us-chip-ai-curbs-video",
-   "source": "Bloomberg",
-   "kind": "takes",
-   "title": "China Vows Retaliation Over Potential US Chip, AI Curbs",
-   "summary": "China warned in a statement from the Ministry of Commerce it would take countermeasures if the US Congress goes ahead with legislation tightening restrictions on Chinese access to advanced chips and artificial intelligence technology. The “Bloomberg Surveillance” team and Mandeep Singh of Bloomberg Intelligence have more. (Source: Bloomberg)",
-   "queued_at": "2026-12-10T13:15:47.891011+00:00",
-   "long": true
-  },
-  {
-   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
-   "source": "Tom's Hardware",
-   "kind": "takes",
-   "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns",
-   "summary": "Joshua Brown claims to have emailed company executives of potential export control violations after it celebrated a deal with the University of Science and Technology of China.",
-   "queued_at": "2026-12-10T13:31:04.603651+00:00",
-   "long": true
-  },
   {
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
    "source": "Bloomberg",
@@ -6754,12 +6775,15 @@
   "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html": "2026-12-10T18:46:17.443008+00:00",
   "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics": "2026-12-10T18:46:17.443008+00:00",
   "https://36kr.com/newsflashes/4106379679172104?f=rss": "2026-12-10T19:01:53.230471+00:00",
-  "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife": "2026-12-10T19:01:53.230471+00:00"
+  "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife": "2026-12-10T19:01:53.230471+00:00",
+  "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy": "2026-12-10T19:15:48.862548+00:00",
+  "https://www.bloomberg.com/news/videos/2026-12-10/china-vows-retaliation-over-potential-us-chip-ai-curbs-video": "2026-12-10T19:16:29.390717+00:00",
+  "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims": "2026-12-10T19:16:29.390717+00:00"
  },
  "details_daily": {
   "date": "2026-12-11",
   "count": 0,
-  "takes": 7
+  "takes": 10
  },
  "triage": {
   "28785e7863994c92": {
@@ -28546,6 +28570,36 @@
    "imp": 0.04,
    "ai": 0.03,
    "ts": "2026-12-10T19:01:20.026023+00:00"
+  },
+  "a63f931370d25d9f": {
+   "imp": 0.29,
+   "ai": 0.67,
+   "ts": "2026-12-10T19:15:48.862548+00:00"
+  },
+  "b276a875d4d0c0e5": {
+   "imp": 2.2,
+   "ai": null,
+   "ts": "2026-12-10T19:15:48.862548+00:00"
+  },
+  "b6ec80aca8c1e1e7": {
+   "imp": 2.0,
+   "ai": 0.94,
+   "ts": "2026-12-10T19:15:48.862548+00:00"
+  },
+  "d144f5d457deb607": {
+   "imp": 1.26,
+   "ai": null,
+   "ts": "2026-12-10T19:15:48.862548+00:00"
+  },
+  "af1207ad2425b45f": {
+   "imp": 0.52,
+   "ai": null,
+   "ts": "2026-12-10T19:15:48.862548+00:00"
+  },
+  "b3fbe6575fc6c3b3": {
+   "imp": 0.05,
+   "ai": 0.04,
+   "ts": "2026-12-10T19:15:48.862548+00:00"
   }
  }
 }
