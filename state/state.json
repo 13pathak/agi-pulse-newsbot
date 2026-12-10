@@ -1759,20 +1759,15 @@
   "98966dee4be8b84e": "2026-12-10T17:01:26.464685+00:00",
   "3c0c45935a42a268": "2026-12-10T17:01:26.464685+00:00",
   "f39868e457af4792": "2026-12-10T17:01:26.464685+00:00",
-  "d1ff52a4f4d8acc2": "2026-12-10T17:01:26.464685+00:00"
+  "d1ff52a4f4d8acc2": "2026-12-10T17:01:26.464685+00:00",
+  "1112027d5901b6f1": "2026-12-10T17:15:54.862049+00:00",
+  "617c5fe853431a59": "2026-12-10T17:15:54.862049+00:00",
+  "bc75fa07105947cc": "2026-12-10T17:15:54.862049+00:00",
+  "9e7c3f17fae9b712": "2026-12-10T17:15:54.862049+00:00",
+  "42d3eac7fee01b96": "2026-12-10T17:15:54.862049+00:00",
+  "2ec9060bd9533f2e": "2026-12-10T17:15:54.862049+00:00"
  },
  "covered": [
-  {
-   "headline": "Google releases Nano Banana 3 image generation model",
-   "ts": "2026-12-08T17:15:48.204640+00:00",
-   "importance": 9,
-   "decision": 2.64,
-   "support": 0.92,
-   "post": "Google released Nano Banana 3, an image generation and editing model featuring transparent backgrounds, multi-turn editing, custom styles, and support for object layers.",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "category": "primary"
-  },
   {
    "headline": "ByteDance CEO takes direct control of AI division",
    "ts": "2026-12-08T17:45:48.636332+00:00",
@@ -3136,46 +3131,24 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
    "category": "news"
+  },
+  {
+   "headline": "Google DeepMind releases Gemini Transcribe 1 and Live 1",
+   "ts": "2026-12-10T17:15:54.862049+00:00",
+   "importance": 7,
+   "decision": 1.26,
+   "support": 0.93,
+   "post": "Google DeepMind released Gemini Transcribe 1 and Live 1. The models provide eight-hour batch transcription, voice-agent streaming and one thousand term biasing.",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 68
+  "count": 69
  },
  "pages": {
-  "https://x.ai/news/grok": {
-   "title": "Announcing Grok",
-   "desc": "Grok is an AI modeled after the Hitchhiker’s Guide to the Galaxy. It is intended to answer almost anything and, far harder, even suggest what questions to ask!",
-   "image": "https://media.x.ai/v1/website/grok-1-75591dd5.webp",
-   "published": "2023-11-03T00:00:00+00:00"
-  },
-  "https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16": {
-   "card": "DSpine for Qwen3.8-27B DSpine generates draft tokens in parallel. Each layer passes predicted predecessor features to adjacent positions, carrying causal dependencies through network depth. This checkpoint is a five-layer draft model for Qwen3.8-27B, with block size 16 and an 8,192-token sliding window. Evaluation - Runtime: SGLang 0.5.22, BF16, FlashAttention 3, concurrency 8. - Draft blocks: DSpine 16; official DFlash2 8. - DSpine inference: dynamic verification referencing DSpark, with ReplaySSM enabled. - General benchmarks: xhigh reasoning, greedy and temperature sampling, at most 4,096 new tokens. - Agent benchmarks: temperature sampling with low and xhigh reasoning; 20 conversations per subset, all recorded tool-decision prefixes replayed in order, prefix caching enabled, at most 32,768 new tokens per request. - Temperature sampling: temperature=1.0 , top p=0.95 , top k=20 . Results General Benchmark Acceptance Length Agent Acceptance Length Benchmark low xhigh DFlash2 DSpine DFlash2 DSpine WorkBuddy Code 4.19 5.08 4.06 4.92 WorkBuddy Web 3.95 4.91 3.95 5.01 WorkBuddy Office 4.24 5.63 4.20 5.49 SWE-bench Pro 4.19 4.99 4.00 4.77 τ²-bench 4.70 5.53 4.29 4.95 Agent End-to-End T…"
-  },
-  "https://artificialanalysis.ai/articles/decision-index-v2": {
-   "title": "Introducing the Artificial Analysis Decision Index v2",
-   "desc": "Introducing the Artificial Analysis Decision Index v2: a new proprietary evaluation, updated benchmarks, and a headline metric that rewards model calibration",
-   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/00f2d39e63f8f23078030b7c8faf566f995067b0-1200x1200.jpg?w=1200&auto=format",
-   "published": "2026-11-08T00:00:00+00:00"
-  },
-  "https://www.sarvam.ai/blogs/sashikumar-sreedharan-joins-sarvam": {
-   "title": "Sashikumar Sreedharan joins Sarvam as President and CBO | Sarvam AI",
-   "desc": "Sashikumar Sreedharan, former Managing Director of Google Cloud India, joins Sarvam as President, Chief Business Officer and board member.",
-   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/21195d397de12fd97dda6ccc327288ddcc12c534-3000x1590.jpg?rect=100,150,1540,1160",
-   "published": "2026-11-09T00:00:00+00:00"
-  },
-  "https://www.qbitai.com/2026/11/508607.html": {
-   "title": "AI接管一家8万Star开源公司，写代码、派任务、查Bug全包了",
-   "desc": "Worker不够了主管Agent还能自己招！",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/508586.html": {
-   "title": "当AI在加速狂奔，什么反而应该“慢”下来？",
-   "desc": "“让人放心，把人放大。”",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/508566.html": {
    "title": "寻找最会讲故事的AI创作者，虎鲸文娱鲸锐AI创作大赛走进清华大学",
    "desc": "11月6日，清华大学举行“新技术激发文化新活力，用AI讲好中国故事”鲸锐AI创作大赛大咖对谈活动",
@@ -6125,9 +6098,78 @@
    "desc": "We are partnering with A16Z, Blackrock, Fidelity Management & Research Company, Kingdom Holdings, Lightspeed, MGX, Morgan Stanley, OIA, QIA, Sequoia Capital, Valor Equity Partners and Vy Capital, amongst others.",
    "image": "https://spacexsi.com/images/news-covers/og/series-c.png",
    "published": "2024-12-23T00:00:00+00:00"
+  },
+  "https://x.ai/news/grok-os": {
+   "title": "Open Release of Grok-1",
+   "desc": "We are releasing the weights and architecture of our 314 billion parameter Mixture-of-Experts model Grok-1.",
+   "image": "https://spacexsi.com/images/news-covers/og/grok-os.png",
+   "published": "2024-03-17T00:00:00+00:00"
+  },
+  "https://x.ai/news/grok-2": {
+   "title": "Grok-2 Beta Release",
+   "desc": "We announce our new Grok-2 and Grok-2 mini models.",
+   "image": "https://spacexsi.com/images/news-covers/og/grok-2.png",
+   "published": "2024-08-13T00:00:00+00:00"
+  },
+  "https://x.ai/news/api": {
+   "title": "API Public Beta",
+   "desc": "Starting today, developers can build on our Grok foundation models using our newly released API. We will run a public beta program until the end of 2024 during which everyone will get $25 of free API credits per month.",
+   "image": "https://spacexsi.com/images/news-covers/og/api.png",
+   "published": "2024-11-04T00:00:00+00:00"
+  },
+  "https://x.ai/news/series-b": {
+   "title": "Series B funding round",
+   "desc": "xAI is pleased to announce our series B funding round of $6 billion.",
+   "image": "https://spacexsi.com/images/news-covers/og/series-b.png",
+   "published": "2024-05-26T00:00:00+00:00"
+  },
+  "https://x.ai/news/prompt-ide": {
+   "title": "Announcing PromptIDE",
+   "desc": "Integrated development environment for prompt engineering and interpretability research.",
+   "image": "https://spacexsi.com/images/news-covers/og/prompt-ide.png",
+   "published": "2023-11-06T00:00:00+00:00"
+  },
+  "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": {
+   "title": "Accurate, robust transcription for real-world audio",
+   "desc": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+   "published": "2026-12-10T17:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "a89af57cf2dda5b6",
+   "item": {
+    "id": "a89af57cf2dda5b6",
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "source": "Google AI Blog",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
+    "snippet": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "published": "2026-12-10T17:00:00+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Google updates SynthID Detector and launches Verify AI API",
+   "post": "Google updated SynthID Detector to check C2PA Content Credentials. The company also launched the Verify AI API.",
+   "editor_note": "Check API access terms, pricing, and supported file formats for Verify AI.",
+   "tag": [
+    "Google"
+   ],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-10T17:00:00+00:00",
+   "first_seen_at": "2026-12-10T17:15:54.862049+00:00",
+   "expires_at": "2026-12-12T17:00:00+00:00",
+   "decision": 1.15,
+   "priority": 7.377808,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [
   {
    "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_Technology",
@@ -6338,10 +6380,18 @@
    "summary": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More overlooked objects are likely hiding in existing data archives, waiting to be found by AI. The article Claude helped a rese…",
    "queued_at": "2026-12-10T17:01:26.464685+00:00",
    "long": true
+  },
+  {
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "source": "Google DeepMind",
+   "kind": "takes",
+   "title": "Accurate, robust transcription for real-world audio",
+   "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+   "queued_at": "2026-12-10T17:15:54.862049+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats": "2026-11-26T17:07:52.908810+00:00",
   "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia": "2026-11-27T01:08:00.696089+00:00",
   "https://arxiv.org/abs/2611.34575": "2026-11-27T01:37:53.223246+00:00",
   "https://36kr.com/p/4087361074575753?f=rss": "2026-11-27T02:11:27.035648+00:00",
@@ -6754,66 +6804,6 @@
   "takes": 50
  },
  "triage": {
-  "7c89af78b5969ddf": {
-   "imp": 2.17,
-   "ai": null,
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
-  "44326044d4a6069e": {
-   "imp": 1.41,
-   "ai": null,
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
-  "790aa871be28b31b": {
-   "imp": 2.0,
-   "ai": 0.88,
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
-  "e8d207061e4ca03e": {
-   "imp": 1.93,
-   "ai": 0.91,
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
-  "101b13b306ada56e": {
-   "imp": 2.31,
-   "ai": 0.94,
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
-  "7728f0cec186179d": {
-   "imp": 1.9,
-   "ai": 0.89,
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
-  "853ff0f59d86b471": {
-   "imp": 2.13,
-   "ai": 0.91,
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
-  "57f11d803c5cb685": {
-   "imp": 0.58,
-   "ai": 0.72,
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
-  "7a06834cd28ce19f": {
-   "imp": 1.91,
-   "ai": null,
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
-  "6c6cb300875632e0": {
-   "imp": 0.12,
-   "ai": 0.01,
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
-  "2a64b65af2beeedb": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
-  "e54d02618620378d": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-12-02T17:07:27.218760+00:00"
-  },
   "28785e7863994c92": {
    "imp": 1.37,
    "ai": 0.81,
@@ -28393,6 +28383,46 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-10T17:01:26.464685+00:00"
+  },
+  "2ec9060bd9533f2e": {
+   "imp": 1.26,
+   "ai": null,
+   "ts": "2026-12-10T17:15:54.862049+00:00"
+  },
+  "a89af57cf2dda5b6": {
+   "imp": 1.15,
+   "ai": null,
+   "ts": "2026-12-10T17:15:54.862049+00:00"
+  },
+  "42d3eac7fee01b96": {
+   "imp": 0.59,
+   "ai": null,
+   "ts": "2026-12-10T17:15:54.862049+00:00"
+  },
+  "bc75fa07105947cc": {
+   "imp": 0.79,
+   "ai": null,
+   "ts": "2026-12-10T17:15:54.862049+00:00"
+  },
+  "1112027d5901b6f1": {
+   "imp": 1.12,
+   "ai": null,
+   "ts": "2026-12-10T17:15:54.862049+00:00"
+  },
+  "617c5fe853431a59": {
+   "imp": 0.93,
+   "ai": null,
+   "ts": "2026-12-10T17:15:54.862049+00:00"
+  },
+  "9e7c3f17fae9b712": {
+   "imp": 0.93,
+   "ai": null,
+   "ts": "2026-12-10T17:15:54.862049+00:00"
+  },
+  "f7720c069c67743a": {
+   "imp": 0.14,
+   "ai": 0.04,
+   "ts": "2026-12-10T17:15:54.862049+00:00"
   }
  }
 }
