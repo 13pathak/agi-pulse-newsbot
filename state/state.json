@@ -1,15 +1,5 @@
 {
  "seen": {
-  "8470e659f52b5796": "2026-12-03T10:37:26.654287+00:00",
-  "73df32e1d0044056": "2026-12-03T10:37:26.654287+00:00",
-  "579a8070761aebf1": "2026-12-03T10:37:26.654287+00:00",
-  "bbc08921d6b43b18": "2026-12-03T10:37:26.654287+00:00",
-  "7afe4e6d80910e51": "2026-12-03T10:37:26.654287+00:00",
-  "62d19472651ce354": "2026-12-03T10:37:26.654287+00:00",
-  "30c5f0023987d121": "2026-12-03T10:37:26.654287+00:00",
-  "a675513bade8ca62": "2026-12-03T10:37:26.654287+00:00",
-  "a2567b7dea09c9d9": "2026-12-03T10:37:26.654287+00:00",
-  "4edb720a3243b530": "2026-12-03T10:37:26.654287+00:00",
   "cc8aa5d909848214": "2026-12-03T11:07:34.347642+00:00",
   "690b30ac6c387e00": "2026-12-03T11:07:34.347642+00:00",
   "8372b7d4be987838": "2026-12-03T11:07:34.347642+00:00",
@@ -1773,31 +1763,14 @@
   "e23553743346fd55": "2026-12-10T10:15:46.020757+00:00",
   "d02239a9548f3f9a": "2026-12-10T10:15:46.020757+00:00",
   "dd1bb3318ae93952": "2026-12-10T10:31:04.208937+00:00",
-  "47fafe520a3c4cf3": "2026-12-10T10:31:04.208937+00:00"
+  "47fafe520a3c4cf3": "2026-12-10T10:31:04.208937+00:00",
+  "4f176104469fea75": "2026-12-10T10:45:46.218578+00:00",
+  "f9d62706aec730bd": "2026-12-10T10:45:46.218578+00:00",
+  "0f104d9c783f7d22": "2026-12-10T10:45:46.218578+00:00",
+  "2138b7e7ec5c3c7e": "2026-12-10T10:45:46.218578+00:00",
+  "b18780d4839f6dd2": "2026-12-10T10:45:46.218578+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI builds automated Control Room to halt unsafe model training",
-   "ts": "2026-12-08T10:31:05.880024+00:00",
-   "importance": 7,
-   "decision": 2.33,
-   "support": 0.93,
-   "post": "OpenAI created an internal system called Control Room that automatically halts model training and testing whenever unexpected agent actions are flagged, according to The New York Times.",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-   "category": "news"
-  },
-  {
-   "headline": "Tencent WorkBuddy integrates Apple office suite via MCP",
-   "ts": "2026-12-08T10:45:46.098274+00:00",
-   "importance": 7,
-   "decision": 1.55,
-   "support": 0.93,
-   "post": "Tencent integrated WorkBuddy with Apple Keynote, Pages, and Numbers using Model Context Protocol, enabling users to edit documents directly in dialogue windows.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4103388528346625?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Slice raises $100M to build AI-native bank",
    "ts": "2026-12-08T11:31:03.464812+00:00",
@@ -3062,11 +3035,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI and Anthropic commit $200 million to San Francisco housing",
+   "ts": "2026-12-10T10:45:46.218578+00:00",
+   "importance": 7,
+   "decision": 1.63,
+   "support": 0.77,
+   "post": "OpenAI and Anthropic are committing $200 million to San Francisco housing in a joint effort with the city to unstick stalled construction.",
+   "source": "The Wall Street Journal",
+   "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_Technology",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 46
+  "count": 47
  },
  "pages": {
   "https://x.ai/news/grok-voice-think-fast-1": {
@@ -6049,44 +6033,19 @@
    "excerpt": "Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 on every test set of the Open ASR Leaderboard, and TranscribePsy2-250M-EU-sub, a 254M model for eight languages that makes a quarter fewer errors than the first generation at the same size. Both run on phones, laptops and workstations as GGUF (0.6B, 250M-EU-sub) with qvac-fabric-speech.cpp, and on GPUs in PyTorch or TensorRT through fast-gpu-asr. We will take appropriate actions in response to notice of copyright infringement. If you believe your work has been used or copied in a manner that infringes upon your intellectual property rights, pl…"
   }
  },
- "pending": [
+ "pending": [],
+ "details_queue": [
   {
-   "id": "b18780d4839f6dd2",
-   "item": {
-    "id": "b18780d4839f6dd2",
-    "title": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
-    "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_Technology",
-    "source": "The Wall Street Journal",
-    "image": "https://images.wsj.net/im-46716525",
-    "snippet": "OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.",
-    "published": "2026-12-10T10:30:00+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "OpenAI and Anthropic commit $200 million to San Francisco housing",
-   "post": "OpenAI and Anthropic are committing $200 million to San Francisco housing in a joint effort with the city to unstick stalled construction.",
-   "editor_note": "Verify the breakdown of funding contributions between OpenAI and Anthropic.",
-   "tag": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "region": "global",
-   "support": 0.77,
-   "published_at": "2026-12-10T10:30:00+00:00",
-   "first_seen_at": "2026-12-10T10:31:04.208937+00:00",
-   "expires_at": "2026-12-11T22:30:00+00:00",
-   "decision": 1.63,
-   "priority": 7.542838,
-   "selection_reason": "Time-sensitive story"
+   "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_Technology",
+   "source": "The Wall Street Journal",
+   "kind": "takes",
+   "title": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
+   "summary": "OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.",
+   "queued_at": "2026-12-10T10:45:46.218578+00:00",
+   "long": true
   }
  ],
- "details_queue": [],
  "details_done": {
-  "https://36kr.com/newsflashes/4086392240990857?f=rss": "2026-11-26T09:37:59.229607+00:00",
   "https://36kr.com/newsflashes/4086315160349313?f=rss": "2026-11-26T11:07:57.964031+00:00",
   "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks": "2026-11-26T12:08:17.995374+00:00",
   "https://36kr.com/newsflashes/4086514623723652?f=rss": "2026-11-26T12:37:51.561567+00:00",
@@ -6510,106 +6469,6 @@
   "takes": 50
  },
  "triage": {
-  "997186ba5fd2affd": {
-   "imp": 0.72,
-   "ai": 0.71,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "9f8c7b874c96822a": {
-   "imp": 0.81,
-   "ai": 0.65,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "69602a17f9178f1e": {
-   "imp": 0.56,
-   "ai": 0.57,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "30a8d8947964329a": {
-   "imp": 0.43,
-   "ai": 0.64,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "ffdafc870eed2a57": {
-   "imp": 0.51,
-   "ai": 0.66,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "24ef160a7b17e63b": {
-   "imp": 0.43,
-   "ai": 0.53,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "409ea3a8fa159e28": {
-   "imp": 1.79,
-   "ai": 0.92,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "f0a99aad80ef8b63": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "674f9d6c7f195f2c": {
-   "imp": 0.12,
-   "ai": 0.01,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "ee0ad4978fd9b72f": {
-   "imp": 0.18,
-   "ai": 0.03,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "ebd5ab0ddd9e853c": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "0f86c8cef647e4ea": {
-   "imp": 0.26,
-   "ai": 0.05,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "0840a3c1d110c11e": {
-   "imp": 0.11,
-   "ai": 0.01,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "8db7439c89bf291e": {
-   "imp": 0.24,
-   "ai": 0.02,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "75cd38d6fda442cd": {
-   "imp": 0.45,
-   "ai": 0.08,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "5493f7239808bba7": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "686f039cdc3db5af": {
-   "imp": 0.38,
-   "ai": 0.06,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "2ce8de8ab994f44b": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "9706232ad4eccf40": {
-   "imp": 0.24,
-   "ai": 0.06,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
-  "a81442d3122fb383": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-02T10:37:22.288211+00:00"
-  },
   "2cb553077ed6b243": {
    "imp": 0.69,
    "ai": null,
@@ -28134,6 +27993,51 @@
    "imp": 0.33,
    "ai": 0.05,
    "ts": "2026-12-10T10:31:04.208937+00:00"
+  },
+  "2138b7e7ec5c3c7e": {
+   "imp": 0.66,
+   "ai": 0.75,
+   "ts": "2026-12-10T10:45:46.218578+00:00"
+  },
+  "4f176104469fea75": {
+   "imp": 2.68,
+   "ai": 0.97,
+   "ts": "2026-12-10T10:45:46.218578+00:00"
+  },
+  "0f104d9c783f7d22": {
+   "imp": 0.96,
+   "ai": 0.25,
+   "ts": "2026-12-10T10:45:46.218578+00:00"
+  },
+  "f9d62706aec730bd": {
+   "imp": 1.77,
+   "ai": 0.85,
+   "ts": "2026-12-10T10:45:46.218578+00:00"
+  },
+  "2c43c0bf00ecb53c": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-10T10:45:46.218578+00:00"
+  },
+  "b360bb087d794702": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-10T10:45:46.218578+00:00"
+  },
+  "ca33a26b188f4730": {
+   "imp": 0.13,
+   "ai": 0.04,
+   "ts": "2026-12-10T10:45:46.218578+00:00"
+  },
+  "ba10efe91c7fbb88": {
+   "imp": 0.15,
+   "ai": 0.06,
+   "ts": "2026-12-10T10:45:46.218578+00:00"
+  },
+  "c262a2540235f63f": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-10T10:45:46.218578+00:00"
   }
  }
 }
