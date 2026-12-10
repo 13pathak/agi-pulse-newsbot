@@ -1781,7 +1781,11 @@
   "fe06a59ad70165f3": "2026-12-10T02:01:22.747599+00:00",
   "0ecba7bc17e68bd0": "2026-12-10T02:01:22.747599+00:00",
   "cbc6a7c4c60fd33a": "2026-12-10T02:15:44.455296+00:00",
-  "2a3d3c47751ff042": "2026-12-10T02:15:44.455296+00:00"
+  "2a3d3c47751ff042": "2026-12-10T02:15:44.455296+00:00",
+  "df95dec2b2197337": "2026-12-10T02:31:12.351487+00:00",
+  "8e0abbfeedb8931c": "2026-12-10T02:31:12.351487+00:00",
+  "295d216778a76595": "2026-12-10T02:31:12.351487+00:00",
+  "2e87b9e477a3a735": "2026-12-10T02:31:12.351487+00:00"
  },
  "covered": [
   {
@@ -2982,11 +2986,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/p/4105737623996165?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia cuts CEO Jensen Huang base salary to one dollar",
+   "ts": "2026-12-10T02:31:12.351487+00:00",
+   "importance": 8,
+   "decision": 0.94,
+   "support": 0.94,
+   "post": "Nvidia cut CEO Jensen Huang to a one dollar annual base salary through fiscal year 2028. He will receive no additional cash incentives or equity awards during this period.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-cuts-jensen-huang-s-salary-to-1-video",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 19
+  "count": 20
  },
  "pages": {
   "https://x.ai/news/grok-imagine-quality-mode": {
@@ -5968,7 +5983,41 @@
    "published": "2026-05-06T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "90a6dc379062317c",
+   "item": {
+    "id": "90a6dc379062317c",
+    "title": "Nscale Begins to Pause Work on Large Data Center Project for Anthropic",
+    "url": "https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic",
+    "source": "The Information",
+    "image": "",
+    "snippet": "AI cloud Nscale is pausing work at its data center in West Virginia that Anthropic plans to use, citing financing issues, the company said on Wednesday. It’s a sign of tightening credit markets for AI data center projects, as interest rates get higher and investors get pickier. “As of today, we ...",
+    "published": "2026-12-10T02:19:33+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Nscale pauses West Virginia data center work for Anthropic",
+   "post": "Nscale paused construction on a West Virginia data center designated for Anthropic. The company cited financing issues amid tighter credit markets for AI infrastructure projects.",
+   "editor_note": "Confirm whether Anthropic has alternative hosting lined up for the affected West Virginia capacity.",
+   "tag": [
+    "Nscale",
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.88,
+   "published_at": "2026-12-10T02:19:33+00:00",
+   "first_seen_at": "2026-12-10T02:31:12.351487+00:00",
+   "expires_at": "2026-12-11T14:19:33+00:00",
+   "decision": 1.74,
+   "priority": 7.574604,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys": "2026-11-26T01:07:50.336575+00:00",
@@ -6377,12 +6426,13 @@
   "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners": "2026-12-10T00:45:45.252547+00:00",
   "https://36kr.com/newsflashes/4105704932263426?f=rss": "2026-12-10T01:01:11.160462+00:00",
   "https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12": "2026-12-10T01:15:45.202288+00:00",
-  "https://36kr.com/p/4105737623996165?f=rss": "2026-12-10T01:45:46.745156+00:00"
+  "https://36kr.com/p/4105737623996165?f=rss": "2026-12-10T01:45:46.745156+00:00",
+  "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-cuts-jensen-huang-s-salary-to-1-video": "2026-12-10T02:31:12.351487+00:00"
  },
  "details_daily": {
   "date": "2026-12-10",
   "count": 0,
-  "takes": 24
+  "takes": 25
  },
  "triage": {
   "774c06bcdc5d6d06": {
@@ -27809,6 +27859,41 @@
    "imp": 0.22,
    "ai": 0.03,
    "ts": "2026-12-10T02:15:44.455296+00:00"
+  },
+  "2e87b9e477a3a735": {
+   "imp": 0.94,
+   "ai": 0.37,
+   "ts": "2026-12-10T02:31:12.351487+00:00"
+  },
+  "90a6dc379062317c": {
+   "imp": 1.74,
+   "ai": 0.91,
+   "ts": "2026-12-10T02:31:12.351487+00:00"
+  },
+  "df95dec2b2197337": {
+   "imp": 1.72,
+   "ai": 0.97,
+   "ts": "2026-12-10T02:31:12.351487+00:00"
+  },
+  "8e0abbfeedb8931c": {
+   "imp": 1.18,
+   "ai": 0.84,
+   "ts": "2026-12-10T02:31:12.351487+00:00"
+  },
+  "295d216778a76595": {
+   "imp": 1.03,
+   "ai": 0.89,
+   "ts": "2026-12-10T02:31:12.351487+00:00"
+  },
+  "0ed0879521af6644": {
+   "imp": 0.58,
+   "ai": 0.12,
+   "ts": "2026-12-10T02:31:12.351487+00:00"
+  },
+  "31848e5d8d295fb2": {
+   "imp": 1.03,
+   "ai": 0.19,
+   "ts": "2026-12-10T02:31:12.351487+00:00"
   }
  }
 }
