@@ -1759,7 +1759,12 @@
   "13c290d9176fac6b": "2026-12-10T13:15:47.891011+00:00",
   "f0d8e9715fec446f": "2026-12-10T13:15:47.891011+00:00",
   "02ff199e0d5a540e": "2026-12-10T13:15:47.891011+00:00",
-  "1b7a2228715d105c": "2026-12-10T13:15:47.891011+00:00"
+  "1b7a2228715d105c": "2026-12-10T13:15:47.891011+00:00",
+  "3b535143f8aa33bc": "2026-12-10T13:31:04.603651+00:00",
+  "90cea7795ec45947": "2026-12-10T13:31:04.603651+00:00",
+  "797d4e6ec1c8e21b": "2026-12-10T13:31:04.603651+00:00",
+  "b95c0ee73f60f151": "2026-12-10T13:31:04.603651+00:00",
+  "692eb54b93fa74f5": "2026-12-10T13:31:04.603651+00:00"
  },
  "covered": [
   {
@@ -3037,19 +3042,24 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/videos/2026-12-10/china-vows-retaliation-over-potential-us-chip-ai-curbs-video",
    "category": "news"
+  },
+  {
+   "headline": "Whistleblower alleges Supermicro fired him after Nvidia export control warning",
+   "ts": "2026-12-10T13:31:04.603651+00:00",
+   "importance": 7,
+   "decision": 1.24,
+   "support": 0.65,
+   "post": "Former Supermicro employee Joshua Brown filed a whistleblower claim alleging he was fired a month after emailing executives about potential Nvidia export control violations involving a Chinese university.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 54
+  "count": 55
  },
  "pages": {
-  "https://x.ai/news/grok-voice-think-fast-1": {
-   "title": "Grok Voice 1.0",
-   "desc": "Our most capable voice agent is now available via API.",
-   "image": "https://media.x.ai/v1/website/grok-voice-think-fast-1-1d8f155a.webp",
-   "published": "2026-04-23T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-stt-and-tts-apis": {
    "title": "Grok Speech to Text and Text to Speech APIs",
    "desc": "Fast and accurate. Natural, expressive voices. Simple pricing. Multilingual support.",
@@ -6022,6 +6032,13 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
    "published": "2026-12-10T09:18:08.973000+00:00",
    "excerpt": "Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 on every test set of the Open ASR Leaderboard, and TranscribePsy2-250M-EU-sub, a 254M model for eight languages that makes a quarter fewer errors than the first generation at the same size. Both run on phones, laptops and workstations as GGUF (0.6B, 250M-EU-sub) with qvac-fabric-speech.cpp, and on GPUs in PyTorch or TensorRT through fast-gpu-asr. We will take appropriate actions in response to notice of copyright infringement. If you believe your work has been used or copied in a manner that infringes upon your intellectual property rights, pl…"
+  },
+  "https://huggingface.co/blog/evaleval-eu-ai-office": {
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png",
+   "published": "2026-12-10T00:00:00.786000+00:00",
+   "excerpt": "On December 9th, 2026, the European Commission published Evaluating AI Models for Harmful Manipulation, with evaluators at CeSIA, Apart Research, Transluce, Equistamp, Prolific, FAR.AI, and Princeton University, commissioned by the European AI Office. The results and run details for an initial sixteen of the report's evaluations are now shared in the Every Eval Ever (EEE) schema and accessible on Evaluation Cards, where researchers, practitioners, and policy analysts can inspect how each evaluation was set up and explore the findings alongside other reported runs. Throughout an evaluation, the decisions made leading up to public result sharing affect the ultimate score and its reproducibility. Across AI benchmarks, reported scores are difficult to verify or compare without the experimental…"
   }
  },
  "pending": [
@@ -6052,7 +6069,7 @@
    "first_seen_at": "2026-12-10T13:15:47.891011+00:00",
    "expires_at": "2026-12-12T00:59:07+00:00",
    "decision": 1.96,
-   "priority": 7.14561,
+   "priority": 7.154452,
    "selection_reason": "Editorial importance"
   },
   {
@@ -6084,7 +6101,7 @@
    "first_seen_at": "2026-12-10T13:15:47.891011+00:00",
    "expires_at": "2026-12-12T00:46:43+00:00",
    "decision": 1.64,
-   "priority": 7.033203,
+   "priority": 7.042045,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -6159,6 +6176,15 @@
    "title": "China Vows Retaliation Over Potential US Chip, AI Curbs",
    "summary": "China warned in a statement from the Ministry of Commerce it would take countermeasures if the US Congress goes ahead with legislation tightening restrictions on Chinese access to advanced chips and artificial intelligence technology. The “Bloomberg Surveillance” team and Mandeep Singh of Bloomberg Intelligence have more. (Source: Bloomberg)",
    "queued_at": "2026-12-10T13:15:47.891011+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
+   "source": "Tom's Hardware",
+   "kind": "takes",
+   "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns",
+   "summary": "Joshua Brown claims to have emailed company executives of potential export control violations after it celebrated a deal with the University of Science and Technology of China.",
+   "queued_at": "2026-12-10T13:31:04.603651+00:00",
    "long": true
   }
  ],
@@ -28121,6 +28147,46 @@
    "imp": 0.19,
    "ai": 0.04,
    "ts": "2026-12-10T13:15:47.891011+00:00"
+  },
+  "1c040220d535f58a": {
+   "imp": 0.2,
+   "ai": 0.04,
+   "ts": "2026-12-10T13:31:04.603651+00:00"
+  },
+  "692eb54b93fa74f5": {
+   "imp": 1.24,
+   "ai": 0.73,
+   "ts": "2026-12-10T13:31:04.603651+00:00"
+  },
+  "797d4e6ec1c8e21b": {
+   "imp": 0.63,
+   "ai": 0.75,
+   "ts": "2026-12-10T13:31:04.603651+00:00"
+  },
+  "b95c0ee73f60f151": {
+   "imp": 0.64,
+   "ai": 0.55,
+   "ts": "2026-12-10T13:31:04.603651+00:00"
+  },
+  "3b535143f8aa33bc": {
+   "imp": 1.21,
+   "ai": null,
+   "ts": "2026-12-10T13:31:04.603651+00:00"
+  },
+  "90cea7795ec45947": {
+   "imp": 1.31,
+   "ai": null,
+   "ts": "2026-12-10T13:31:04.603651+00:00"
+  },
+  "4b1586cc27b427f6": {
+   "imp": 0.03,
+   "ai": 0.02,
+   "ts": "2026-12-10T13:31:04.603651+00:00"
+  },
+  "aa249d2c4b74e38b": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-10T13:31:04.603651+00:00"
   }
  }
 }
