@@ -1769,20 +1769,16 @@
   "3882f076e345dfd4": "2026-12-10T11:01:20.317452+00:00",
   "37c4ac5c1d776c3a": "2026-12-10T11:01:20.317452+00:00",
   "9090090876c278db": "2026-12-10T11:01:20.317452+00:00",
-  "f54c404d65b1ef0b": "2026-12-10T11:15:50.382276+00:00"
+  "f54c404d65b1ef0b": "2026-12-10T11:15:50.382276+00:00",
+  "2cb91616aa460e8e": "2026-12-10T11:31:13.289127+00:00",
+  "edc1c3f2f21a389c": "2026-12-10T11:31:13.289127+00:00",
+  "ad75a658c4f35aec": "2026-12-10T11:31:13.289127+00:00",
+  "fdca8353272683ac": "2026-12-10T11:31:13.289127+00:00",
+  "38e1f758a14dcd5e": "2026-12-10T11:31:13.289127+00:00",
+  "349e48dea65c8a50": "2026-12-10T11:31:13.289127+00:00",
+  "99eeb9edee6def08": "2026-12-10T11:31:13.289127+00:00"
  },
  "covered": [
-  {
-   "headline": "Slice raises $100M to build AI-native bank",
-   "ts": "2026-12-08T11:31:03.464812+00:00",
-   "importance": 8,
-   "decision": 1.87,
-   "support": 0.73,
-   "post": "Indian small finance bank slice has raised $100 million across two tranches, culminating in a $570 million valuation, to strengthen its capital base and develop an AI-native banking platform.",
-   "source": "Inc42",
-   "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
-   "category": "news"
-  },
   {
    "headline": "Inco AI raises $45 million for inference",
    "ts": "2026-12-08T11:45:44.706915+00:00",
@@ -3058,11 +3054,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
    "category": "news"
+  },
+  {
+   "headline": "Galbot unveils first full-size bipedal robot and AstraBrain",
+   "ts": "2026-12-10T11:31:13.289127+00:00",
+   "importance": 7,
+   "decision": 1.84,
+   "support": 0.95,
+   "post": "Galbot unveiled its first full-size bipedal humanoid robot at an event in Beijing. The Chinese startup also introduced AstraBrain, an end-to-end system that uses a World Action Model trained on human video and robot motion data.",
+   "source": "LeiPhone",
+   "url": "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 48
+  "count": 49
  },
  "pages": {
   "https://x.ai/news/grok-voice-think-fast-1": {
@@ -6063,6 +6070,15 @@
    "title": "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027",
    "summary": "Amazon.com Inc. is developing a variety of mobile devices for release starting in 2027, seeking to take a more agent-like version of the Alexa assistant beyond the home and establish a new hardware ecosystem.",
    "queued_at": "2026-12-10T11:01:20.317452+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html",
+   "source": "LeiPhone",
+   "kind": "takes",
+   "title": "银河通用 2026 生态大会：发布全尺寸双足人形机器人",
+   "summary": "王鹤：2028 年将实现具身智能的“ChatGPT 时刻”。 作者丨 邓哲敏 编辑丨 齐铖湧 12 月 9 日，北京，银河通用 2026 全球生态大会。 过去三年，银河通用一直是“大脑优先”，本体方面，G1、S1 都用轮式底盘，硬件直接采购宇树等成熟方案。据公开报道，2025 年银河通用为宇树贡献了超 1800 万元销售额。 然而，这次大会上，这家“轻本体”的公司第一次拿出全尺寸双足人形机器人。 01 大脑：算法是底牌 创始人兼首席技术官王鹤系统介绍了技术体系：银河星脑将“大脑—小脑—神经控制”集成于同一端到端架构。最核心的是世界动作模型 WAM，王鹤的表述是，谷歌定义了 VLA 范式，OpenAI 定义了世界模型，银河通用取两家之长，训练中同时用人类视频数据和机器人动作数据。 这套路径的本质是 数据策略 。具身智能最大的瓶颈是数据太少，真机遥操作采集成本高、规模上不去，人类视频量大、便宜，但有迁移难题，WAM 试图同时吃下这两类。 王鹤认为，困住机器人进家的不是能力，是学习这些任务需要的成本，并预测 2028 年实现具身智能的“ChatGPT 时刻”。 小脑层面，银河通用发布了 AstraBrain URA，把真机一次尝试的数据自动回流，训练出包含本体动力学信息的真实世界模型， 将调试周期从数周压到 10 分钟以内。 灵巧操作方面，RoboPSer 实现五指灵巧手对笔等物体的连续手内操作，可连续 25 至 30 分钟无失败，雷峰网曾发技术解读。 面向开发者，银河通用发布 AstraBrain Agent 及开发平台银河七巧 Kitt，配套银河工坊 AstraDevKit、银河…",
+   "queued_at": "2026-12-10T11:31:13.289127+00:00",
    "long": true
   }
  ],
@@ -28078,6 +28094,71 @@
    "imp": 0.16,
    "ai": 0.03,
    "ts": "2026-12-10T11:15:50.382276+00:00"
+  },
+  "ad75a658c4f35aec": {
+   "imp": 1.2,
+   "ai": 0.84,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
+  },
+  "349e48dea65c8a50": {
+   "imp": 1.68,
+   "ai": 0.98,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
+  },
+  "99eeb9edee6def08": {
+   "imp": 1.84,
+   "ai": 0.97,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
+  },
+  "38e1f758a14dcd5e": {
+   "imp": 1.59,
+   "ai": 0.71,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
+  },
+  "2cb91616aa460e8e": {
+   "imp": 2.63,
+   "ai": 0.95,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
+  },
+  "fdca8353272683ac": {
+   "imp": 1.24,
+   "ai": 0.57,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
+  },
+  "edc1c3f2f21a389c": {
+   "imp": 2.06,
+   "ai": 0.95,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
+  },
+  "ca4ac6555bd66139": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
+  },
+  "6669ad2260329b50": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
+  },
+  "7d4d146db9df7da1": {
+   "imp": 0.36,
+   "ai": 0.13,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
+  },
+  "b426085988551d1f": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
+  },
+  "c30c098b9fd5a4cf": {
+   "imp": 0.34,
+   "ai": 0.21,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
+  },
+  "56ebe3444035c6e9": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-10T11:31:13.289127+00:00"
   }
  }
 }
