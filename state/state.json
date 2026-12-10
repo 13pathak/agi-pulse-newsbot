@@ -1,8 +1,5 @@
 {
  "seen": {
-  "deb47cabee90fbad": "2026-12-03T13:37:24.219758+00:00",
-  "26e9ce1e082cd41d": "2026-12-03T13:37:24.219758+00:00",
-  "9416da380f93decd": "2026-12-03T13:37:24.219758+00:00",
   "f1b50b634a8513ac": "2026-12-03T14:07:31.908427+00:00",
   "64ee7f2f73867c9f": "2026-12-03T14:07:31.908427+00:00",
   "573530292a184eb5": "2026-12-03T14:07:31.908427+00:00",
@@ -1764,20 +1761,10 @@
   "90cea7795ec45947": "2026-12-10T13:31:04.603651+00:00",
   "797d4e6ec1c8e21b": "2026-12-10T13:31:04.603651+00:00",
   "b95c0ee73f60f151": "2026-12-10T13:31:04.603651+00:00",
-  "692eb54b93fa74f5": "2026-12-10T13:31:04.603651+00:00"
+  "692eb54b93fa74f5": "2026-12-10T13:31:04.603651+00:00",
+  "47521cbe5dd6ab46": "2026-12-10T13:45:50.910721+00:00"
  },
  "covered": [
-  {
-   "headline": "UniGaussianGPT unifies autoregressive understanding and 3D generation",
-   "ts": "2026-12-08T13:45:47.243081+00:00",
-   "importance": 7,
-   "decision": 1.52,
-   "support": 0.97,
-   "post": "Researchers at Nanyang Technological University introduced UniGaussianGPT, an autoregressive framework that combines semantic understanding with 3D Gaussian scene generation.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.07585",
-   "category": "paper"
-  },
   {
    "headline": "LoopMax speculative decoding framework for looped Transformers",
    "ts": "2026-12-08T14:01:21.844133+00:00",
@@ -3053,19 +3040,24 @@
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
    "category": "news"
+  },
+  {
+   "headline": "UK proposes framework for global guardrails on AI development",
+   "ts": "2026-12-10T13:45:50.910721+00:00",
+   "importance": 7,
+   "decision": 1.96,
+   "support": 0.93,
+   "post": "A UK government advisory body urged AI labs to standardize how they report development speed. It also recommended naming individuals responsible for managing risks.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 55
+  "count": 56
  },
  "pages": {
-  "https://x.ai/news/grok-stt-and-tts-apis": {
-   "title": "Grok Speech to Text and Text to Speech APIs",
-   "desc": "Fast and accurate. Natural, expressive voices. Simple pricing. Multilingual support.",
-   "image": "https://media.x.ai/v1/website/grok-voice-sst-57158b03.webp",
-   "published": "2026-04-17T00:00:00+00:00"
-  },
   "https://x.ai/news/xai-joins-spacex": {
    "title": "xAI joins SpaceX",
    "desc": "SpaceX announced today that it has acquired xAI.",
@@ -6039,39 +6031,15 @@
    "image": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png",
    "published": "2026-12-10T00:00:00.786000+00:00",
    "excerpt": "On December 9th, 2026, the European Commission published Evaluating AI Models for Harmful Manipulation, with evaluators at CeSIA, Apart Research, Transluce, Equistamp, Prolific, FAR.AI, and Princeton University, commissioned by the European AI Office. The results and run details for an initial sixteen of the report's evaluations are now shared in the Every Eval Ever (EEE) schema and accessible on Evaluation Cards, where researchers, practitioners, and policy analysts can inspect how each evaluation was set up and explore the findings alongside other reported runs. Throughout an evaluation, the decisions made leading up to public result sharing affect the ultimate score and its reproducibility. Across AI benchmarks, reported scores are difficult to verify or compare without the experimental…"
+  },
+  "https://x.ai/news/grok-voice-think-fast-1": {
+   "title": "Grok Voice 1.0",
+   "desc": "Our most capable voice agent is now available via API.",
+   "image": "https://spacexsi.com/images/news-covers/og/grok-voice-think-fast-1.png",
+   "published": "2026-04-23T00:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "47521cbe5dd6ab46",
-   "item": {
-    "id": "47521cbe5dd6ab46",
-    "title": "UK Proposes Framework for Global Guardrails on AI Development",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "The UK government body that advises on threats from artificial intelligence urged AI labs to standardize how they report the speed of progress and to name the individuals who are responsible for managing risks.",
-    "published": "2026-12-10T12:59:07+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "UK proposes framework for global guardrails on AI development",
-   "post": "A UK government advisory body urged AI labs to standardize how they report development speed. It also recommended naming individuals responsible for managing risks.",
-   "editor_note": "Check if the UK advisory body released a formal consultation document or specific guidance timeline.",
-   "tag": [],
-   "region": "global",
-   "support": 0.93,
-   "published_at": "2026-12-10T12:59:07+00:00",
-   "first_seen_at": "2026-12-10T13:15:47.891011+00:00",
-   "expires_at": "2026-12-12T00:59:07+00:00",
-   "decision": 1.96,
-   "priority": 7.154452,
-   "selection_reason": "Editorial importance"
-  },
   {
    "id": "9f60058f177a30e6",
    "item": {
@@ -6101,8 +6069,8 @@
    "first_seen_at": "2026-12-10T13:15:47.891011+00:00",
    "expires_at": "2026-12-12T00:46:43+00:00",
    "decision": 1.64,
-   "priority": 7.042045,
-   "selection_reason": "Editorial importance"
+   "priority": 7.050593,
+   "selection_reason": "Editorial importance; waiting 0.5h"
   }
  ],
  "details_queue": [
@@ -6186,10 +6154,18 @@
    "summary": "Joshua Brown claims to have emailed company executives of potential export control violations after it celebrated a deal with the University of Science and Technology of China.",
    "queued_at": "2026-12-10T13:31:04.603651+00:00",
    "long": true
+  },
+  {
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
+   "source": "Bloomberg",
+   "kind": "takes",
+   "title": "UK Proposes Framework for Global Guardrails on AI Development",
+   "summary": "The UK government body that advises on threats from artificial intelligence urged AI labs to standardize how they report the speed of progress and to name the individuals who are responsible for managing risks.",
+   "queued_at": "2026-12-10T13:45:50.910721+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://36kr.com/newsflashes/4086248989485446?f=rss": "2026-11-26T13:37:55.900498+00:00",
   "https://inc42.com/buzz/indiaai-mission-backed-chariot-ai-unveils-11-bn-parameter-llm-speech-models": "2026-11-26T14:40:14.342766+00:00",
   "https://www.leiphone.com/category/ai/0DEts3fxmZTZ7ojp.html": "2026-11-26T15:08:31.294886+00:00",
   "https://www.medianama.com/2026/11/223-indiamart-settle-dispute-openai-outside-court-exclusion-chatgpt": "2026-11-26T15:38:04.253170+00:00",
@@ -6608,41 +6584,6 @@
   "takes": 50
  },
  "triage": {
-  "35ad446c853f7a59": {
-   "imp": 1.06,
-   "ai": 0.71,
-   "ts": "2026-12-02T13:37:25.811146+00:00"
-  },
-  "5186a05c1f069750": {
-   "imp": 1.58,
-   "ai": 0.89,
-   "ts": "2026-12-02T13:37:25.811146+00:00"
-  },
-  "a3e6a2333c774c81": {
-   "imp": 2.52,
-   "ai": 0.95,
-   "ts": "2026-12-02T13:37:25.811146+00:00"
-  },
-  "ab984bda04e6af05": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-02T13:37:25.811146+00:00"
-  },
-  "fe3b8afaec47ae38": {
-   "imp": 0.94,
-   "ai": 0.16,
-   "ts": "2026-12-02T13:37:25.811146+00:00"
-  },
-  "2e13fda983ea1312": {
-   "imp": 0.15,
-   "ai": 0.04,
-   "ts": "2026-12-02T13:37:25.811146+00:00"
-  },
-  "9f02b973b830c548": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-12-02T13:37:25.811146+00:00"
-  },
   "d69f87babe2c3015": {
    "imp": 1.58,
    "ai": 0.93,
@@ -28187,6 +28128,11 @@
    "imp": 0.05,
    "ai": 0.02,
    "ts": "2026-12-10T13:31:04.603651+00:00"
+  },
+  "9b85cb43543b4ec2": {
+   "imp": 0.01,
+   "ai": 0.01,
+   "ts": "2026-12-10T13:45:50.910721+00:00"
   }
  }
 }
