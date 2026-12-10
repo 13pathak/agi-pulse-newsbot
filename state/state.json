@@ -1762,20 +1762,11 @@
   "797d4e6ec1c8e21b": "2026-12-10T13:31:04.603651+00:00",
   "b95c0ee73f60f151": "2026-12-10T13:31:04.603651+00:00",
   "692eb54b93fa74f5": "2026-12-10T13:31:04.603651+00:00",
-  "47521cbe5dd6ab46": "2026-12-10T13:45:50.910721+00:00"
+  "47521cbe5dd6ab46": "2026-12-10T13:45:50.910721+00:00",
+  "a59a7e0cdefb4761": "2026-12-10T14:01:18.998432+00:00",
+  "9b739c3f41c91b26": "2026-12-10T14:01:18.998432+00:00"
  },
  "covered": [
-  {
-   "headline": "LoopMax speculative decoding framework for looped Transformers",
-   "ts": "2026-12-08T14:01:21.844133+00:00",
-   "importance": 7,
-   "decision": 1.37,
-   "support": 0.96,
-   "post": "Researchers at the National University of Singapore introduced LoopMax, a speculative decoding framework for looped Transformers that reuses pretrained weights and prefix KV cache to accelerate decoding.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.11533",
-   "category": "paper"
-  },
   {
    "headline": "Roblox brings AI game creation tool Build to the US",
    "ts": "2026-12-08T16:01:15.987244+00:00",
@@ -3051,19 +3042,24 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
    "category": "news"
+  },
+  {
+   "headline": "US Congress proposes legislation restricting Chinese access to domestic AI compute",
+   "ts": "2026-12-10T14:01:18.998432+00:00",
+   "importance": 9,
+   "decision": 2.44,
+   "support": 0.96,
+   "post": "The US House and Senate released defense bill versions proposing measures to block Chinese AI companies from using US-based computing capacity.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 56
+  "count": 57
  },
  "pages": {
-  "https://x.ai/news/xai-joins-spacex": {
-   "title": "xAI joins SpaceX",
-   "desc": "SpaceX announced today that it has acquired xAI.",
-   "image": "https://media.x.ai/v1/website/spacex-acquisition-3ce5e215.webp",
-   "published": "2026-02-02T00:00:00+00:00"
-  },
   "https://x.ai/news/grok-imagine-api": {
    "title": "Grok Imagine API",
    "desc": "State-of-the-art video generation across quality, cost, and latency.",
@@ -6037,9 +6033,80 @@
    "desc": "Our most capable voice agent is now available via API.",
    "image": "https://spacexsi.com/images/news-covers/og/grok-voice-think-fast-1.png",
    "published": "2026-04-23T00:00:00+00:00"
+  },
+  "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": {
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "desc": "AlphaFold Kinome is our new molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off to map cellular signaling.",
+   "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
+   "published": "2026-12-10T14:00:00+00:00"
   }
  },
  "pending": [
+  {
+   "id": "309d0c9ecfc1484b",
+   "item": {
+    "id": "309d0c9ecfc1484b",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "source": "Google DeepMind",
+    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
+    "snippet": "AlphaFold Kinome is our new molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off to map cellular signaling.",
+    "published": "2026-12-10T13:59:25+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "routine",
+   "headline": "Google DeepMind introduces AlphaFold Kinome for cellular signaling",
+   "post": "Google DeepMind released AlphaFold Kinome, a molecular biology model built on AlphaFold 3 to predict how kinases switch proteins on and off.",
+   "editor_note": "Confirm whether AlphaFold Kinome is publicly accessible or subject to restricted academic licensing.",
+   "tag": [
+    "Google DeepMind"
+   ],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-10T13:59:25+00:00",
+   "first_seen_at": "2026-12-10T14:01:18.998432+00:00",
+   "expires_at": "2026-12-12T13:59:25+00:00",
+   "decision": 1.94,
+   "priority": 8.146007,
+   "selection_reason": "Editorial importance"
+  },
+  {
+   "id": "7b28f439dea54246",
+   "item": {
+    "id": "7b28f439dea54246",
+    "title": "Anthropic CEO Dario Amodei named TIME's Person of the Year 2026",
+    "url": "https://www.indiatoday.in/technology/news/story/anthropic-ceo-dario-amodei-named-times-person-of-the-year-2026-3058591-2026-12-10?utm_source=rss",
+    "source": "India Today",
+    "image": "",
+    "snippet": "Anthropic CEO Dario Amodei named TIME's Person of the Year 2026",
+    "published": "2026-12-10T13:45:19+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Anthropic chief executive Dario Amodei named Time Person of the Year",
+   "post": "Anthropic Chief Executive Dario Amodei received the Time Person of the Year designation for 2026.",
+   "editor_note": "Verify the publication date of the official announcement by Time magazine.",
+   "tag": [
+    "Dario Amodei",
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.92,
+   "published_at": "2026-12-10T13:45:19+00:00",
+   "first_seen_at": "2026-12-10T14:01:18.998432+00:00",
+   "expires_at": "2026-12-12T01:45:19+00:00",
+   "decision": 2.08,
+   "priority": 7.185926,
+   "selection_reason": "Editorial importance"
+  },
   {
    "id": "9f60058f177a30e6",
    "item": {
@@ -6069,8 +6136,40 @@
    "first_seen_at": "2026-12-10T13:15:47.891011+00:00",
    "expires_at": "2026-12-12T00:46:43+00:00",
    "decision": 1.64,
-   "priority": 7.050593,
-   "selection_reason": "Editorial importance; waiting 0.5h"
+   "priority": 7.059545,
+   "selection_reason": "Editorial importance; waiting 0.8h"
+  },
+  {
+   "id": "bf9a3e51bbb98c02",
+   "item": {
+    "id": "bf9a3e51bbb98c02",
+    "title": "UK drives global conversation on AI safety as AISI sets out best practice",
+    "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+    "source": "UK AI Security Institute",
+    "image": "",
+    "snippet": "AI Security Institute (AISI) publishes first drafts on AI safety best practice, kicking off a renewed global conversation on how humans can stay firmly in control of AI.",
+    "published": "2026-12-10T13:57:32+00:00",
+    "images": false,
+    "category": "policy",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "UK AI Security Institute publishes drafts on safety best practice",
+   "post": "The UK AI Security Institute released its first draft frameworks outlining safety best practices to keep human control over AI systems.",
+   "editor_note": "Check if the draft guidelines include specific compliance metrics for developers.",
+   "tag": [
+    "UK AI Security Institute"
+   ],
+   "region": "global",
+   "support": 0.85,
+   "published_at": "2026-12-10T13:57:32+00:00",
+   "first_seen_at": "2026-12-10T14:01:18.998432+00:00",
+   "expires_at": "2026-12-13T13:57:32+00:00",
+   "decision": 1.65,
+   "priority": 7.049124,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [
@@ -6162,6 +6261,21 @@
    "title": "UK Proposes Framework for Global Guardrails on AI Development",
    "summary": "The UK government body that advises on threats from artificial intelligence urged AI labs to standardize how they report the speed of progress and to name the individuals who are responsible for managing risks.",
    "queued_at": "2026-12-10T13:45:50.910721+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute",
+   "source": "The Information",
+   "kind": "takes",
+   "title": "Congress Moves to Cut Off Chinese Access to U.S.-Based AI Compute",
+   "summary": "By some estimates, more than three-quarters of the world’s AI computing capacity is in the U.S. Now Congress is proposing a new federal law that could prevent Chinese AI companies from buying that U.S.-based capacity to help advance their AI capabilities. On Tuesday, the House and Senate released their versions of the National Defense Authorization Act, Congress’s annual law that sets U.S. defense…",
+   "queued_at": "2026-12-10T14:01:18.998432+00:00",
+   "alternates": [
+    {
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill",
+     "source": "Bloomberg"
+    }
+   ],
    "long": true
   }
  ],
@@ -28133,6 +28247,46 @@
    "imp": 0.01,
    "ai": 0.01,
    "ts": "2026-12-10T13:45:50.910721+00:00"
+  },
+  "9b739c3f41c91b26": {
+   "imp": 2.35,
+   "ai": 0.96,
+   "ts": "2026-12-10T14:01:18.998432+00:00"
+  },
+  "a59a7e0cdefb4761": {
+   "imp": 2.44,
+   "ai": 0.98,
+   "ts": "2026-12-10T14:01:18.998432+00:00"
+  },
+  "7b28f439dea54246": {
+   "imp": 2.08,
+   "ai": 0.88,
+   "ts": "2026-12-10T14:01:18.998432+00:00"
+  },
+  "309d0c9ecfc1484b": {
+   "imp": 1.94,
+   "ai": null,
+   "ts": "2026-12-10T14:01:18.998432+00:00"
+  },
+  "bf9a3e51bbb98c02": {
+   "imp": 1.65,
+   "ai": null,
+   "ts": "2026-12-10T14:01:18.998432+00:00"
+  },
+  "e2e5be52a0f7e51e": {
+   "imp": 1.11,
+   "ai": 0.45,
+   "ts": "2026-12-10T14:01:18.998432+00:00"
+  },
+  "9ad2c41d7253de5a": {
+   "imp": 0.44,
+   "ai": 0.12,
+   "ts": "2026-12-10T14:01:18.998432+00:00"
+  },
+  "355e9c572a3aa362": {
+   "imp": 0.22,
+   "ai": 0.04,
+   "ts": "2026-12-10T14:01:18.998432+00:00"
   }
  }
 }
