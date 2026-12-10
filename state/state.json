@@ -1765,7 +1765,11 @@
   "bc75fa07105947cc": "2026-12-10T17:15:54.862049+00:00",
   "9e7c3f17fae9b712": "2026-12-10T17:15:54.862049+00:00",
   "42d3eac7fee01b96": "2026-12-10T17:15:54.862049+00:00",
-  "2ec9060bd9533f2e": "2026-12-10T17:15:54.862049+00:00"
+  "2ec9060bd9533f2e": "2026-12-10T17:15:54.862049+00:00",
+  "3b23d713aa8336c4": "2026-12-10T17:31:07.038477+00:00",
+  "5ea61a7951f519f1": "2026-12-10T17:31:07.038477+00:00",
+  "067f31b1170303f1": "2026-12-10T17:31:07.038477+00:00",
+  "a53e8e7f73d08fa6": "2026-12-10T17:31:07.038477+00:00"
  },
  "covered": [
   {
@@ -3142,25 +3146,24 @@
    "source": "Google DeepMind",
    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
    "category": "primary"
+  },
+  {
+   "headline": "Google updates Gemini Notebook with Gemini 4 models",
+   "ts": "2026-12-10T17:31:07.038477+00:00",
+   "importance": 7,
+   "decision": 1.83,
+   "support": 0.88,
+   "post": "Google has updated Gemini Notebook to run on Gemini 4 models. The company states the upgrade reduces hallucinations by 93 percent.",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 69
+  "count": 70
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/508566.html": {
-   "title": "寻找最会讲故事的AI创作者，虎鲸文娱鲸锐AI创作大赛走进清华大学",
-   "desc": "11月6日，清华大学举行“新技术激发文化新活力，用AI讲好中国故事”鲸锐AI创作大赛大咖对谈活动",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/508498.html": {
-   "title": "黄仁勋承认出轨发全员信道歉！英伟达启动紧急调查",
-   "desc": "英伟达暗盘跌2%",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/508478.html": {
    "title": "终端侧AI：从单点应用走向智能体体验",
    "desc": "高通在第九届进博会展出端侧MoE智能体",
@@ -6134,6 +6137,18 @@
    "desc": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
    "published": "2026-12-10T17:00:00+00:00"
+  },
+  "https://www.sarvam.ai/blogs/sashikumar-sreedharan-joins-sarvam": {
+   "title": "Sashikumar Sreedharan joins Sarvam as President and CBO | Sarvam AI",
+   "desc": "Sashikumar Sreedharan, former Managing Director of Google Cloud India, joins Sarvam as President, Chief Business Officer and board member.",
+   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/21195d397de12fd97dda6ccc327288ddcc12c534-3000x1590.jpg?rect=100,150,1540,1160",
+   "published": "2026-11-09T00:00:00+00:00"
+  },
+  "https://x.ai/news/grok": {
+   "title": "Announcing Grok",
+   "desc": "Grok is an AI modeled after the Hitchhiker’s Guide to the Galaxy. It is intended to answer almost anything and, far harder, even suggest what questions to ask!",
+   "image": "https://spacexsi.com/images/news-covers/og/grok.png",
+   "published": "2023-11-03T00:00:00+00:00"
   }
  },
  "pending": [
@@ -6166,7 +6181,7 @@
    "first_seen_at": "2026-12-10T17:15:54.862049+00:00",
    "expires_at": "2026-12-12T17:00:00+00:00",
    "decision": 1.15,
-   "priority": 7.377808,
+   "priority": 7.388365,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -6388,6 +6403,15 @@
    "title": "Accurate, robust transcription for real-world audio",
    "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
    "queued_at": "2026-12-10T17:15:54.862049+00:00",
+   "long": true
+  },
+  {
+   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "source": "Ars Technica",
+   "kind": "takes",
+   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "summary": "Gemini Notebook (previously known as NotebookLM ) was one of Google's earliest generative AI products. Today, Gemini is baked into virtually every Google product and service, but the AI research tool is still getting plenty of attention. Google has now migrated Gemini Notebook to the latest Gemini 4 models, a move that the company claims will make chats much more useful and accurate. Google began …",
+   "queued_at": "2026-12-10T17:31:07.038477+00:00",
    "long": true
   }
  ],
@@ -28423,6 +28447,31 @@
    "imp": 0.14,
    "ai": 0.04,
    "ts": "2026-12-10T17:15:54.862049+00:00"
+  },
+  "a53e8e7f73d08fa6": {
+   "imp": 1.83,
+   "ai": null,
+   "ts": "2026-12-10T17:31:07.038477+00:00"
+  },
+  "067f31b1170303f1": {
+   "imp": 0.48,
+   "ai": 0.93,
+   "ts": "2026-12-10T17:31:07.038477+00:00"
+  },
+  "5ea61a7951f519f1": {
+   "imp": 1.3,
+   "ai": 0.9,
+   "ts": "2026-12-10T17:31:07.038477+00:00"
+  },
+  "f6094056ac2faa97": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-10T17:31:07.038477+00:00"
+  },
+  "3b23d713aa8336c4": {
+   "imp": 1.59,
+   "ai": 0.86,
+   "ts": "2026-12-10T17:31:07.038477+00:00"
   }
  }
 }
