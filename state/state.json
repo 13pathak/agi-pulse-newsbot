@@ -1754,7 +1754,12 @@
   "50b013b72fbd7caa": "2026-12-10T16:46:01.297722+00:00",
   "d044094bf5722d0b": "2026-12-10T16:46:01.297722+00:00",
   "9535a7031b89abc7": "2026-12-10T16:46:01.297722+00:00",
-  "f3e7586f88e1a808": "2026-12-10T16:46:01.297722+00:00"
+  "f3e7586f88e1a808": "2026-12-10T16:46:01.297722+00:00",
+  "b080b2e5393598bf": "2026-12-10T17:01:26.464685+00:00",
+  "98966dee4be8b84e": "2026-12-10T17:01:26.464685+00:00",
+  "3c0c45935a42a268": "2026-12-10T17:01:26.464685+00:00",
+  "f39868e457af4792": "2026-12-10T17:01:26.464685+00:00",
+  "d1ff52a4f4d8acc2": "2026-12-10T17:01:26.464685+00:00"
  },
  "covered": [
   {
@@ -3120,49 +3125,24 @@
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
    "category": "news"
+  },
+  {
+   "headline": "Researcher uses AI to find dwarf planet",
+   "ts": "2026-12-10T17:01:26.464685+00:00",
+   "importance": 7,
+   "decision": 1.57,
+   "support": 0.96,
+   "post": "A researcher used Anthropic's Claude Fable 5.2 to discover a dwarf planet candidate in public astronomy archives. The object measures between 700 and 900 kilometers across.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-10",
-  "count": 67
+  "count": 68
  },
  "pages": {
-  "https://x.ai/news/grok-image-generation-release": {
-   "title": "Grok Image Generation Release",
-   "desc": "We are updating Grok's capabilities with a new autoregressive image generation model, code-named Aurora, available on the 𝕏 platform.",
-   "image": "https://media.x.ai/v1/website/default-06ae9dd9.webp",
-   "published": "2024-12-09T00:00:00+00:00"
-  },
-  "https://x.ai/news/api": {
-   "title": "API Public Beta",
-   "desc": "Starting today, developers can build on our Grok foundation models using our newly released API. We will run a public beta program until the end of 2024 during which everyone will get $25 of free API credits per month.",
-   "image": "https://media.x.ai/v1/website/enterprise-8d754a35.webp",
-   "published": "2024-11-04T00:00:00+00:00"
-  },
-  "https://x.ai/news/grok-2": {
-   "title": "Grok-2 Beta Release",
-   "desc": "We announce our new Grok-2 and Grok-2 mini models.",
-   "image": "https://media.x.ai/v1/website/grok-2-3ef8e989.webp",
-   "published": "2024-08-13T00:00:00+00:00"
-  },
-  "https://x.ai/news/series-b": {
-   "title": "Series B funding round",
-   "desc": "xAI is pleased to announce our series B funding round of $6 billion.",
-   "image": "https://media.x.ai/v1/website/funding-4172b5d5.webp",
-   "published": "2024-05-26T00:00:00+00:00"
-  },
-  "https://x.ai/news/grok-os": {
-   "title": "Open Release of Grok-1",
-   "desc": "We are releasing the weights and architecture of our 314 billion parameter Mixture-of-Experts model Grok-1.",
-   "image": "https://media.x.ai/v1/website/default-06ae9dd9.webp",
-   "published": "2024-03-17T00:00:00+00:00"
-  },
-  "https://x.ai/news/prompt-ide": {
-   "title": "Announcing PromptIDE",
-   "desc": "Integrated development environment for prompt engineering and interpretability research.",
-   "image": "https://media.x.ai/v1/website/enterprise-8d754a35.webp",
-   "published": "2023-11-06T00:00:00+00:00"
-  },
   "https://x.ai/news/grok": {
    "title": "Announcing Grok",
    "desc": "Grok is an AI modeled after the Hitchhiker’s Guide to the Galaxy. It is intended to answer almost anything and, far harder, even suggest what questions to ask!",
@@ -6109,43 +6089,45 @@
    "desc": "激辩Agent时代",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://x.ai/news/grok-3": {
+   "title": "Grok 3 Beta — The Age of Reasoning Agents",
+   "desc": "We are thrilled to unveil an early preview of Grok 3, our most advanced model yet, blending superior reasoning with extensive pretraining knowledge.",
+   "image": "https://spacexsi.com/images/news-covers/og/grok-3.png",
+   "published": "2025-02-19T00:00:00+00:00"
+  },
+  "https://x.ai/news/grok-4": {
+   "title": "Grok 4",
+   "desc": "Grok 4 is the most intelligent model in the world. It includes native tool use and real-time search integration, and is available now to SuperGrok and Premium+ subscribers, as well as through the xAI API. We are also introducing a new SuperGrok Heavy tier with access to Grok 4 Heavy - the most powerful version of Grok 4.",
+   "image": "https://spacexsi.com/images/news-covers/og/grok-4.png",
+   "published": "2025-07-09T00:00:00+00:00"
+  },
+  "https://x.ai/news/grok-4-fast": {
+   "title": "Grok 4 Fast",
+   "desc": "Pushing the Frontier of Cost-Efficient Intelligence",
+   "image": "https://spacexsi.com/images/news-covers/og/grok-4-fast.png",
+   "published": "2025-09-19T00:00:00+00:00"
+  },
+  "https://x.ai/news/grok-code-fast-1": {
+   "title": "Grok Code Fast 1",
+   "desc": "We're thrilled to introduce grok-code-fast-1, a speedy and economical reasoning model that excels at agentic coding.",
+   "image": "https://spacexsi.com/images/news-covers/og/grok-code-fast-1.png",
+   "published": "2025-08-28T00:00:00+00:00"
+  },
+  "https://x.ai/news/government": {
+   "title": "Announcing xAI for Government",
+   "desc": "We are excited to announce xAI For Government – a suite of frontier AI products available first to United States Government customers.",
+   "image": "https://spacexsi.com/images/news-covers/og/government.png",
+   "published": "2025-07-14T00:00:00+00:00"
+  },
+  "https://x.ai/news/series-c": {
+   "title": "xAI raises $6B Series C",
+   "desc": "We are partnering with A16Z, Blackrock, Fidelity Management & Research Company, Kingdom Holdings, Lightspeed, MGX, Morgan Stanley, OIA, QIA, Sequoia Capital, Valor Equity Partners and Vy Capital, amongst others.",
+   "image": "https://spacexsi.com/images/news-covers/og/series-c.png",
+   "published": "2024-12-23T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "d1ff52a4f4d8acc2",
-   "item": {
-    "id": "d1ff52a4f4d8acc2",
-    "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
-    "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
-    "source": "The Decoder",
-    "image": "",
-    "snippet": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More overlooked objects are likely hiding in existing data archives, waiting to be found by AI. The article Claude helped a rese…",
-    "published": "2026-12-10T16:40:59+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Researcher uses AI to find dwarf planet",
-   "post": "A researcher used Anthropic's Claude Fable 5.2 to discover a dwarf planet candidate in public astronomy archives. The object measures between 700 and 900 kilometers across.",
-   "editor_note": "Check if MIT's confirmation of the candidate object has been published in a peer-reviewed astronomy journal.",
-   "tag": [
-    "Anthropic",
-    "Claude"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-10T16:40:59+00:00",
-   "first_seen_at": "2026-12-10T16:46:01.297722+00:00",
-   "expires_at": "2026-12-12T04:40:59+00:00",
-   "decision": 1.57,
-   "priority": 7.021001,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [
   {
    "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_Technology",
@@ -6346,6 +6328,15 @@
      "source": "QbitAI"
     }
    ],
+   "long": true
+  },
+  {
+   "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+   "source": "The Decoder",
+   "kind": "takes",
+   "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+   "summary": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More overlooked objects are likely hiding in existing data archives, waiting to be found by AI. The article Claude helped a rese…",
+   "queued_at": "2026-12-10T17:01:26.464685+00:00",
    "long": true
   }
  ],
@@ -28362,6 +28353,46 @@
    "imp": 0.13,
    "ai": 0.03,
    "ts": "2026-12-10T16:46:01.297722+00:00"
+  },
+  "f39868e457af4792": {
+   "imp": 0.17,
+   "ai": null,
+   "ts": "2026-12-10T17:01:26.464685+00:00"
+  },
+  "3c0c45935a42a268": {
+   "imp": 1.02,
+   "ai": 0.69,
+   "ts": "2026-12-10T17:01:26.464685+00:00"
+  },
+  "98966dee4be8b84e": {
+   "imp": 1.22,
+   "ai": 0.87,
+   "ts": "2026-12-10T17:01:26.464685+00:00"
+  },
+  "b080b2e5393598bf": {
+   "imp": 0.48,
+   "ai": null,
+   "ts": "2026-12-10T17:01:26.464685+00:00"
+  },
+  "cee8ef18eff2c78d": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-10T17:01:26.464685+00:00"
+  },
+  "4e176bca67d6f877": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-10T17:01:26.464685+00:00"
+  },
+  "e20ba746968bc2a6": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-10T17:01:26.464685+00:00"
+  },
+  "ddb953157ed8d454": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-10T17:01:26.464685+00:00"
   }
  }
 }
