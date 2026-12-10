@@ -1774,20 +1774,11 @@
   "59b6da046898756c": "2026-12-10T17:45:48.430493+00:00",
   "a89af57cf2dda5b6": "2026-12-10T17:45:48.430493+00:00",
   "1d272029eafe8e79": "2026-12-10T18:01:21.883876+00:00",
-  "0e439c15cab8ad30": "2026-12-10T18:01:21.883876+00:00"
+  "0e439c15cab8ad30": "2026-12-10T18:01:21.883876+00:00",
+  "380d729c38792f25": "2026-12-10T18:31:14.847915+00:00",
+  "84b41e3b58a690ab": "2026-12-10T18:31:14.847915+00:00"
  },
  "covered": [
-  {
-   "headline": "US charges three men with smuggling Nvidia GPUs",
-   "ts": "2026-12-08T18:31:10.253137+00:00",
-   "importance": 7,
-   "decision": 2.12,
-   "support": 0.95,
-   "post": "United States authorities charged three men with violating the Export Control Reform Act and conspiring to smuggle Nvidia graphics processing units to Megaspeed.",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-   "category": "news"
-  },
   {
    "headline": "Niantic Spatial unveils Vega 3D map model",
    "ts": "2026-12-08T18:45:55.237695+00:00",
@@ -3173,20 +3164,24 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/videos/2026-12-10/rivian-to-launch-driverless-rideshare-vehicle-with-uber-video",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic releases Claude Duet for work",
+   "ts": "2026-12-10T18:31:14.847915+00:00",
+   "importance": 8,
+   "decision": 1.84,
+   "support": 0.93,
+   "post": "Anthropic removes the research preview for Claude Duet, an agent for work. The software is available in over 150 countries on Pro, Max, Ultra, and Team subscription plans without a waitlist.",
+   "source": "Claude Product Updates",
+   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+   "category": "primary"
   }
  ],
  "daily": {
-  "date": "2026-12-10",
-  "count": 72
+  "date": "2026-12-11",
+  "count": 1
  },
  "pages": {
-  "https://huggingface.co/blog/amazon/higher-order-pruning-experts": {
-   "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-   "desc": "A Blog post by Amazon on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6ab2f79bd8000a811c648a32/xZT8tg4be3bgZIx2EQS_m.png",
-   "published": "2026-11-09T12:34:29.545000+00:00",
-   "excerpt": "Mixture-of-Experts (MoE) models have enabled state-of-the-art LLMs to be scaled to hundreds of billions of parameters, but they come with a fundamental and costly caveat: every expert MLP must occupy memory at inference time, even though the vast majority are idle for any given token. For example, Qwen3.5-122B has 256 experts in each of its 48 MoE layers, and 95% of its ~250 GB parameter memory footprint is taken up entirely by these expert MLPs alone. However, for any given token, only 8 experts in each layer are actually used. Expert pruning is one of the most direct fixes to this memory bottleneck. That is, permanently delete the least useful experts. Pruning avoids the latency issues which make dynamic loading/off-loading of experts impractical; it does not require any training; and it…"
-  },
   "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan": {
    "title": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context",
    "desc": "A Blog post by NVIDIA on Hugging Face",
@@ -6165,28 +6160,16 @@
    "desc": "AA-CalendarBench gives a model one working day as an executive's assistant: clashing meetings, facts it has to find, a calendar to change and emails to write. We run each scenario five times and count it only when all five runs pass.",
    "image": "https://artificialanalysiscdn.com/article-assets/2026/calendarbench.png",
    "published": "2026-12-08T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
+   "title": "Work has a new rhythm with Claude Duet",
+   "desc": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.",
+   "image": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
+   "published": "2026-12-10T00:00:00+00:00"
   }
  },
  "pending": [],
  "details_queue": [
-  {
-   "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_Technology",
-   "source": "The Wall Street Journal",
-   "kind": "takes",
-   "title": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
-   "summary": "OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.",
-   "queued_at": "2026-12-10T10:45:46.218578+00:00",
-   "long": true
-  },
-  {
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
-   "source": "Bloomberg",
-   "kind": "takes",
-   "title": "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027",
-   "summary": "Amazon.com Inc. is developing a variety of mobile devices for release starting in 2027, seeking to take a more agent-like version of the Alexa assistant beyond the home and establish a new hardware ecosystem.",
-   "queued_at": "2026-12-10T11:01:20.317452+00:00",
-   "long": true
-  },
   {
    "url": "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html",
    "source": "LeiPhone",
@@ -6821,12 +6804,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports": "2026-12-10T09:45:47.384893+00:00",
   "https://36kr.com/newsflashes/4106237883794947?f=rss": "2026-12-10T10:01:14.961857+00:00",
   "https://36kr.com/newsflashes/4106247717864965?f=rss": "2026-12-10T10:15:46.020757+00:00",
-  "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started": "2026-12-10T10:31:04.208937+00:00"
+  "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started": "2026-12-10T10:31:04.208937+00:00",
+  "https://claude.com/resources/articles/claude-duet-waitlist-lifted": "2026-12-10T18:31:14.847915+00:00",
+  "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_Technology": "2026-12-10T18:33:30.039784+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027": "2026-12-10T18:33:30.039784+00:00"
  },
  "details_daily": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "count": 0,
-  "takes": 50
+  "takes": 3
  },
  "triage": {
   "28785e7863994c92": {
@@ -28528,6 +28514,26 @@
    "imp": 0.05,
    "ai": 0.03,
    "ts": "2026-12-10T18:15:45.871527+00:00"
+  },
+  "380d729c38792f25": {
+   "imp": 1.47,
+   "ai": 0.95,
+   "ts": "2026-12-10T18:31:14.847915+00:00"
+  },
+  "84b41e3b58a690ab": {
+   "imp": 1.84,
+   "ai": null,
+   "ts": "2026-12-10T18:31:14.847915+00:00"
+  },
+  "8b35b531e44a8e77": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-10T18:31:14.847915+00:00"
+  },
+  "4d17f9232c68a890": {
+   "imp": 0.04,
+   "ai": 0.02,
+   "ts": "2026-12-10T18:31:14.847915+00:00"
   }
  }
 }
