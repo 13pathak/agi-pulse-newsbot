@@ -319,3 +319,39 @@ def test_check_login_reports_a_refusal_or_no_answer(monkeypatch):
         raise TwitterAPIError(0, "Failed to fetch current user info")
     code, said = check(monkeypatch, {}, unclear)
     assert code == 1 and "could not say" in said
+
+
+def test_today_count_shows_posted_queued_and_slots_left(poster):
+    s = xp.settings({"x_posting": {"max_per_day": 3}})
+    poster["book"].write_text(json.dumps({"posts": {}, "daily": {"date": "2026-11-06", "count": 1}}))
+    poster["tap"]("approve", when=NOW - timedelta(minutes=10))
+    counts = xp.today_counts(NOW, s, poster["book"], poster["events"])
+    assert counts == {"posted": 1, "queued": 1, "cap": 3, "left": 1}
+    assert "1 of 3 posted · 1 queued · ⚠️ <b>1 slot left</b>" in xp.today_line(counts)
+    poster["tap"]("approve", OTHER, "A", when=NOW - timedelta(minutes=9))
+    assert "no slots left" in xp.today_line(xp.today_counts(NOW, s, poster["book"], poster["events"]))
+    # Yesterday's posts don't count, and neither do expired taps.
+    later = NOW + timedelta(days=1)
+    assert xp.today_counts(later, s, poster["book"], poster["events"])["posted"] == 0
+    assert xp.today_counts(later, s, poster["book"], poster["events"])["queued"] == 0
+
+
+def test_posted_message_and_taps_carry_the_count(poster):
+    poster["tap"]("approve", when=NOW - timedelta(minutes=10))
+    xp.tell_today("approve", KEY, poster["telegram"], NOW, poster["cfg"], poster["state"],
+                  poster["book"], poster["events"])
+    assert "Queued for X: <i>OpenAI releases GPT-6</i>" in poster["telegram"].sent[-1]
+    assert "0 of 12 posted · 1 queued · 11 slots left" in poster["telegram"].sent[-1]
+    poster["run"]()
+    assert "1 of 12 posted · 0 queued · 11 slots left" in poster["telegram"].sent[-1]
+
+
+def test_drafts_show_the_count_when_the_poster_is_on(env, monkeypatch):
+    takes_on(env)
+    config = yaml.safe_load(env["cfg"].read_text())
+    config["x_posting"] = {"enabled": True}
+    env["cfg"].write_text(yaml.safe_dump(config))
+    builder(monkeypatch)
+    monkeypatch.setattr(xp, "today_counts", lambda now, s: {"posted": 11, "queued": 0, "cap": 12, "left": 1})
+    news_run(env)
+    assert env["sent"][0]["text"].endswith("11 of 12 posted · 0 queued · ⚠️ <b>1 slot left</b>")

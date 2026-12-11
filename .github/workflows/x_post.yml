@@ -61,6 +61,15 @@ jobs:
           done
           exit 1
 
+      - name: Tell Telegram today's count
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ACTION: ${{ inputs.action }}
+          KEY: ${{ inputs.key }}
+        run: python x_poster.py --tell-today "$ACTION" --key "$KEY"
+
       - name: Post soon if a slot is free
         # After the 5 minutes in which Undo can still take the thread back (x_poster.UNDO_GRACE).
         if: ${{ inputs.action == 'approve' }}

@@ -1792,16 +1792,28 @@ def tag_line(names: list[str], handles: dict | None) -> str:
 
 
 def telegram_message(pick: dict, post: str, has_photo: bool = False, takes: dict | None = None,
-                     handles: dict | None = None, lead: str = "take") -> str:
+                     handles: dict | None = None, lead: str = "take", x_line: str = "") -> str:
     """The Telegram draft. With `takes`, a thread (see thread_lines for the order).
-    Facts are left out if the message would be too long."""
+    Facts are left out if the message would be too long. `x_line`: the X poster's count
+    for today, added at the end."""
+    tail = "\n\n" + x_line if x_line else ""
     if takes:   # past Telegram's limit, leave out the facts, then the long version
         for with_details, with_long in ((True, True), (False, True), (False, False)):
-            text = draft_text(pick, post, has_photo, takes, with_details, handles, lead, with_long)
+            text = draft_text(pick, post, has_photo, takes, with_details, handles, lead, with_long) + tail
             if len(text) <= TELEGRAM_TEXT_LIMIT:
                 break
         return text
-    return draft_text(pick, post, has_photo, handles=handles)
+    return draft_text(pick, post, has_photo, handles=handles) + tail
+
+
+def x_today_line(config: dict, now: datetime) -> str:
+    """Today's X poster count, shown under each draft (x_poster.py); empty if unreadable."""
+    try:
+        import x_poster   # imported late: it imports this module
+        return x_poster.today_line(x_poster.today_counts(now, x_poster.settings(config)))
+    except Exception as e:   # a count is a nicety: never let it stop a draft
+        log.warning("X poster count unavailable: %s", e)
+        return ""
 
 
 def thread_buttons(post: str, takes: dict | None, lead: str, url: str,
@@ -2182,11 +2194,12 @@ def run(dry_run: bool = False, now: datetime | None = None,
         takes = takes_for_thread(state, pick, s, now, takes_deadline)
         handles = config.get("x_handles") or {}
         lead = s.get("thread_lead", "take") if s.get("thread_lead", "take") in THREAD_LEADS else "take"
-        text = telegram_message(pick, post, bool(photo), takes, handles, lead)
+        queue_key = pick["id"] if (config.get("x_posting") or {}).get("enabled") else ""
+        x_line = x_today_line(config, now) if queue_key else ""
+        text = telegram_message(pick, post, bool(photo), takes, handles, lead, x_line)
         if takes and len(text) > TELEGRAM_TEXT_LIMIT:
             log.warning("thread message too long; sending the news draft alone: %s", pick["headline"])
-            takes, text = None, telegram_message(pick, post, bool(photo), handles=handles)
-        queue_key = pick["id"] if (config.get("x_posting") or {}).get("enabled") else ""
+            takes, text = None, telegram_message(pick, post, bool(photo), handles=handles, x_line=x_line)
         buttons = thread_buttons(post, takes, lead, it["url"], queue_key)
         try:
             try:
@@ -2200,7 +2213,8 @@ def run(dry_run: bool = False, now: datetime | None = None,
                 takes = None
                 pick.pop("takes_pack", None)
                 buttons = thread_buttons(post, None, lead, it["url"], queue_key)
-                send_telegram(token, chat_id, telegram_message(pick, post, bool(photo), handles=handles),
+                send_telegram(token, chat_id,
+                              telegram_message(pick, post, bool(photo), handles=handles, x_line=x_line),
                               buttons, photo)
         except (TelegramError, requests.RequestException) as e:
             pick["delivery_attempts"] = pick.get("delivery_attempts", 0) + 1

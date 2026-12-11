@@ -27,6 +27,22 @@ Telegram draft  ──tap 🤖 Queue B──►  relay (Cloudflare)  ──►  
   to it.
 - The **Post on X** buttons are still there, so you can always post by hand instead.
 
+## How many are left today
+
+Telegram shows the day's count (IST) in three places:
+
+- under every new draft,
+- in the quiet message after each Queue or Undo tap,
+- in each "✅ Posted on X" message.
+
+It reads like `🐦 X today: 9 of 12 posted · 2 queued · 1 slot left`. "Queued" counts toward
+the day, so "slots left" is what you can still tap. With one slot left it says
+**⚠️ 1 slot left**. With none it says **⛔ no slots left**: further taps wait until after
+midnight IST, and may expire before then. The count under an older draft was right
+when that draft arrived; the newest message is always current.
+
+The limit counts threads: a thread with its reply counts once.
+
 ## How it posts without the paid API
 
 It uses [twitter-cli](https://github.com/public-clis/twitter-cli) (open source, free).
@@ -82,7 +98,7 @@ login cookies from your browser. There's no developer account and no per-post fe
 | `enabled` | `false` | Queue buttons on news drafts, and the poster runs |
 | `min_gap_minutes` | 15 | Shortest wait between two posts |
 | `max_gap_minutes` | 40 | Longest wait. Each wait is a random value in between |
-| `max_per_day` | 12 | Posts per IST day. The rest wait, or expire |
+| `max_per_day` | 12 | Threads per IST day. The rest wait, or expire. 12 is a cautious starting point, not an X rule |
 | `max_age_hours` | 12 | A thread still queued after this is dropped as stale, and you're told |
 | `reply` | `true` | Post the second part of the thread as a reply. `false` posts only post 1 |
 | `attach_picture` | `true` | Attach the draft's picture to post 1 |

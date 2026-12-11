@@ -291,6 +291,41 @@ def random_gap(s: dict) -> float:
     return random.uniform(low, high)
 
 
+def today_counts(now: datetime, s: dict, book_path: Path = POSTED_PATH,
+                 events_dir: Path = EVENTS_DIR) -> dict:
+    """Today's posts (IST day) against max_per_day: posted, still queued, and free slots."""
+    book = load_book(book_path)
+    today = now.astimezone(newsbot.IST).date().isoformat()
+    posted = book["daily"]["count"] if book["daily"]["date"] == today else 0
+    max_age = timedelta(hours=float(s["max_age_hours"]))
+    queued = sum(1 for key, tap in latest_taps(events_dir).items()
+                 if tap["action"] == "approve" and key not in book["posts"] and now - tap["at"] <= max_age)
+    cap = int(s["max_per_day"])
+    return {"posted": posted, "queued": queued, "cap": cap, "left": max(0, cap - posted - queued)}
+
+
+def today_line(counts: dict) -> str:
+    """One Telegram line with today's count, so you can keep the last slots for big news."""
+    line = f"🐦 <b>X today:</b> {counts['posted']} of {counts['cap']} posted · {counts['queued']} queued · "
+    if counts["left"] == 0:
+        return line + "⛔ <b>no slots left</b>: more taps wait until after midnight IST (and may expire)"
+    if counts["left"] == 1:
+        return line + "⚠️ <b>1 slot left</b>"
+    return line + f"{counts['left']} slots left"
+
+
+def tell_today(action: str, key: str, telegram, now: datetime | None = None,
+               config_path: Path = newsbot.CONFIG_PATH, state_path: Path = newsbot.STATE_PATH,
+               book_path: Path = POSTED_PATH, events_dir: Path = EVENTS_DIR) -> None:
+    """After a Queue or Undo tap: a quiet message with today's count."""
+    now = now or datetime.now(timezone.utc)
+    s = settings(newsbot.load_config(config_path))
+    draft = newsbot.load_state(state_path).get("x_drafts", {}).get(key)
+    what = "⏳ Queued for X" if action == "approve" else "↩️ Taken off the X queue"
+    headline = f": <i>{html.escape(draft['headline'])}</i>" if draft else ""
+    telegram.say(f"{what}{headline}\n{today_line(today_counts(now, s, book_path, events_dir))}", quiet=True)
+
+
 def next_wait(now: datetime | None = None, config_path: Path = newsbot.CONFIG_PATH,
               book_path: Path = POSTED_PATH, events_dir: Path = EVENTS_DIR,
               state_path: Path = newsbot.STATE_PATH) -> int:
@@ -448,7 +483,8 @@ def run(now: datetime | None = None, config_path: Path = newsbot.CONFIG_PATH,
     pushed = push(f"x poster: posted {key}")
     telegram.buttons(tap.get("message_id"), [[{"text": "✅ On X ↗", "url": post_link(tweet_id)}],
                                              [{"text": "📖 Read article", "url": draft["url"]}]])
-    telegram.say(f"✅ <b>Posted on X</b>: <i>{esc(draft['headline'])}</i>{reply_note}",
+    telegram.say(f"✅ <b>Posted on X</b>: <i>{esc(draft['headline'])}</i>{reply_note}\n"
+                 + today_line(today_counts(now, s, book_path, events_dir)),
                  [[{"text": "Open on X ↗", "url": post_link(tweet_id)}]], quiet=not reply_note)
     log.info("posted %s as %s", key, tweet_id)
     if not pushed:
@@ -551,6 +587,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--message-id", default="")
     ap.add_argument("--check-login", action="store_true", help="check the X login and tell Telegram")
     ap.add_argument("--dry-run", action="store_true", help="say what would be posted; post and save nothing")
+    ap.add_argument("--tell-today", choices=["approve", "cancel"],
+                    help="after a tap: tell Telegram today's count (with --key)")
     ap.add_argument("--next-wait", action="store_true",
                     help="print the seconds until the next queued thread is due, or -1")
     args = ap.parse_args(argv)
@@ -568,6 +606,9 @@ def main(argv: list[str] | None = None) -> int:
     telegram = Telegram(token, chat_id) if token and chat_id and not args.dry_run else Silent()
     if args.check_login:
         return check_login(telegram)
+    if args.tell_today:
+        tell_today(args.tell_today, args.key, telegram)
+        return 0
     return run(telegram=telegram, dry_run=args.dry_run)
 
 
