@@ -1726,7 +1726,12 @@
   "dcdad7fd888659bd": "2026-12-11T12:01:20.349154+00:00",
   "c9d045da766ff6f1": "2026-12-11T12:01:20.349154+00:00",
   "084028270f0e0b16": "2026-12-11T12:15:51.165564+00:00",
-  "89aeeb56ee5ef173": "2026-12-11T12:15:51.165564+00:00"
+  "89aeeb56ee5ef173": "2026-12-11T12:15:51.165564+00:00",
+  "716e5c513e038ca6": "2026-12-11T12:31:06.458617+00:00",
+  "f0f5e0058663cc0b": "2026-12-11T12:31:06.458617+00:00",
+  "9d148cb0de1b9715": "2026-12-11T12:31:06.458617+00:00",
+  "909b94adccc64b88": "2026-12-11T12:31:06.458617+00:00",
+  "05e33a8118965b75": "2026-12-11T12:31:06.458617+00:00"
  },
  "covered": [
   {
@@ -3048,11 +3053,22 @@
    "source": "LeiPhone",
    "url": "https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia-backed Nscale pauses West Virginia campus construction",
+   "ts": "2026-12-11T12:31:06.458617+00:00",
+   "importance": 9,
+   "decision": 2.1,
+   "support": 0.93,
+   "post": "Nscale has paused construction at its flagship West Virginia AI campus while seeking financing. The company previously signed 100 billion dollars in AI deals.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 36
+  "count": 37
  },
  "pages": {
   "https://www.qbitai.com/2026/11/508798.html": {
@@ -6043,7 +6059,41 @@
    "excerpt": "Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket. You can start it from a terminal or from a web page. The copy itself runs on HF Jobs, billed by the minute. Many jobs share the work, so the data moves fast from cloud to cloud, and none of it goes through your laptop or your network. hf-s3ream is built for large datasets: many terabytes, and hundreds of thousands of files. It is open source, and it is the tool we suggest to partners who bring large datasets from S3. To use it from a terminal, install it as an extension of the hf CLI, and start a copy: You can also start it from your browser: the hf-s3ream Space is the web interface of the tool, on Hugging Face. There is nothing to install. A live graph shows the copy's progress …"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "4510210686a8cea1",
+   "item": {
+    "id": "4510210686a8cea1",
+    "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
+    "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+    "source": "South China Morning Post",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/2a0db19a-4746-4f22-8483-eeddf8c12628_5f5d6ae8.jpg?itok=VLcNthP6&v=1796979409",
+    "snippet": "Leading figures in China’s artificial intelligence industry have spoken out against proposed US restrictions that would require real-name “know your customer” (KYC) verification for users downloading and accessing Chinese open-weight AI models in the United States. Ryan Lee, open-source lead at Shanghai-based company MiniMax, wrote in a social media post on Thursday that the proposal would hit stu…",
+    "published": "2026-12-11T12:30:11+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "China AI sector reacts to proposed US KYC rules",
+   "post": "Chinese AI figures have criticized proposed US rules requiring real-name verification for accessing Chinese open-weight models. MiniMax open-source lead Ryan Lee stated the proposal impacts students and developers.",
+   "editor_note": "Check the specific scope of the proposed US know-your-customer restrictions on open-weight models.",
+   "tag": [
+    "MiniMax",
+    "Ryan Lee"
+   ],
+   "region": "china",
+   "support": 0.82,
+   "published_at": "2026-12-11T12:30:11+00:00",
+   "first_seen_at": "2026-12-11T12:31:06.458617+00:00",
+   "expires_at": "2026-12-13T00:30:11+00:00",
+   "decision": 2.0,
+   "priority": 9.166239,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+  }
+ ],
  "details_queue": [
   {
    "url": "https://36kr.com/newsflashes/4107363049735941?f=rss",
@@ -6142,6 +6192,15 @@
    "title": "Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？",
    "summary": "中国开源模型强到让对手警惕了么？ 作者丨高允毅 编辑丨岑 峰 开源 AI 圈 “自由下载”的时代，可能要在美国画上句号了。 12月9日，美国国会提出一份议案《TRACE 法案》，以后在 Hugging Face、GitHub 这类平台下载“某些”开源 AI 模型，都要搞“实名制”了，如果违规，个人最高罚一万美元；平台把关不严，单次最高罚五万美元。 在这份题案里，“受中国政府支持的黑客” 被列为主要防范威胁，中国研发的多款顶尖开源模型，也被划入了管制名单。 提议一出，开源社区开发者反响激烈。有人表示，提案的人到底懂不懂什么叫开源？这意味着从模型公开发布的那一刻起，就该对所有人自由开放，不该设置身份审查的门槛。下载实名制，会直接浇灭全球开发者参与开源协作的热情。 Hugging Face 创始人克莱门特·德朗格第一时间下场呼吁大家“为保护开源 AI 发声”，甚至直接喊话提案议员要求面谈。毕竟这要是落地，无异于让 Hugging Face 把生意拱手让人。 同样不高兴的还有英伟达，它已和 Hugging Face 达成收购协议，正在推进收购的计划。要是美国政府限制平台提供或支持中国等地区的开源模型，不光 Hugging Face 的流量会受冲击，英伟达自身的业务也会遭受重创。 那谁最高兴呢？答案隐隐指向闭源 AI 阵营。 一个细节是提议这个法案的国会众议员乔什·戈特海默和约翰·穆勒纳尔，都收到过来自 Anthropic 的政治捐款。 而就在法案提出前一周，刚完成 IPO 的 Anthropic CEO 达里奥·阿莫迪发表长文，公开呼吁美国出台联邦级大模型监管法案，把模型的算力规模和能…",
    "queued_at": "2026-12-11T11:45:47.516705+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "source": "CNBC",
+   "kind": "takes",
+   "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+   "queued_at": "2026-12-11T12:31:06.458617+00:00",
    "long": true
   }
  ],
@@ -28467,6 +28526,66 @@
    "imp": 0.03,
    "ai": 0.02,
    "ts": "2026-12-11T12:15:51.165564+00:00"
+  },
+  "909b94adccc64b88": {
+   "imp": 1.25,
+   "ai": 0.42,
+   "ts": "2026-12-11T12:31:06.458617+00:00"
+  },
+  "716e5c513e038ca6": {
+   "imp": 2.1,
+   "ai": null,
+   "ts": "2026-12-11T12:31:06.458617+00:00"
+  },
+  "05e33a8118965b75": {
+   "imp": 2.1,
+   "ai": 0.96,
+   "ts": "2026-12-11T12:31:06.458617+00:00"
+  },
+  "9645e6e6dc4fcaeb": {
+   "imp": 0.52,
+   "ai": 0.2,
+   "ts": "2026-12-11T12:31:06.458617+00:00"
+  },
+  "4510210686a8cea1": {
+   "imp": 2.0,
+   "ai": 0.97,
+   "ts": "2026-12-11T12:31:06.458617+00:00"
+  },
+  "9d148cb0de1b9715": {
+   "imp": 1.44,
+   "ai": 0.86,
+   "ts": "2026-12-11T12:31:06.458617+00:00"
+  },
+  "f0f5e0058663cc0b": {
+   "imp": 2.04,
+   "ai": 0.97,
+   "ts": "2026-12-11T12:31:06.458617+00:00"
+  },
+  "58cf69eec5709c00": {
+   "imp": 0.29,
+   "ai": 0.12,
+   "ts": "2026-12-11T12:31:06.458617+00:00"
+  },
+  "64d8f780d62360ae": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-11T12:31:06.458617+00:00"
+  },
+  "3667652a454b6aa4": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-11T12:31:06.458617+00:00"
+  },
+  "2e60c3fbf8b09013": {
+   "imp": 0.15,
+   "ai": 0.03,
+   "ts": "2026-12-11T12:31:06.458617+00:00"
+  },
+  "9c0342f2ac537970": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-11T12:31:06.458617+00:00"
   }
  }
 }
