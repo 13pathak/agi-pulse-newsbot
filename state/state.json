@@ -1813,7 +1813,9 @@
   "6c4a90be9769a85b": "2026-12-11T01:01:12.369189+00:00",
   "ea3ccefefe498b2c": "2026-12-11T01:01:12.369189+00:00",
   "e8957aa0db619eca": "2026-12-11T01:15:45.233096+00:00",
-  "c2b86f248f1702f8": "2026-12-11T01:15:45.233096+00:00"
+  "c2b86f248f1702f8": "2026-12-11T01:15:45.233096+00:00",
+  "63a1ded77b76b31d": "2026-12-11T01:31:01.914063+00:00",
+  "daf7ac6b6eb9c91b": "2026-12-11T01:31:01.914063+00:00"
  },
  "covered": [
   {
@@ -3212,11 +3214,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic raises risk ratings for AI misalignment and automated research",
+   "ts": "2026-12-11T01:31:01.914063+00:00",
+   "importance": 8,
+   "decision": 1.91,
+   "support": 0.93,
+   "post": "Anthropic updated its risk report to raise the assessment for potential AI misalignment catastrophes from very low to low. The company also shifted the risk rating for automated AI research from low to uncertain, citing capabilities in its latest internal model.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4107130780813060?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 16
+  "count": 17
  },
  "pages": {
   "https://openai.com/index/coderabbit-codex-daybreak": {
@@ -6206,41 +6219,7 @@
    "published": "2026-12-10T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "daf7ac6b6eb9c91b",
-   "item": {
-    "id": "daf7ac6b6eb9c91b",
-    "title": "Anthropic更新风险报告，上调AI失控与自动化研发风险评级",
-    "url": "https://36kr.com/newsflashes/4107130780813060?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "当地时间12月10日，Anthropic发布针对其8月《风险报告》的两项更新。该公司将人工智能失控（AI misalignment）可能引发灾难性风险的评估等级从“极低”上调至“低”。Anthropic表示，其最新内部模型Model 7在能力上远超8月份《风险报告》中所涉及的模型，使得其更难像过去那样对评估结果保持高度确信。同时，Anthropic将“自动化AI研发”的风险评估等级从“低”上调至“不确定”。（界面）",
-    "published": "2026-12-11T01:09:28+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Anthropic raises risk ratings for AI misalignment and automated research",
-   "post": "Anthropic updated its risk report to raise the assessment for potential AI misalignment catastrophes from very low to low. The company also shifted the risk rating for automated AI research from low to uncertain, citing capabilities in its latest internal model.",
-   "editor_note": "Check exact category names in the updated report. Anthropic cited internal Model 7 capabilities.",
-   "tag": [
-    "Anthropic"
-   ],
-   "region": "global",
-   "support": 0.93,
-   "published_at": "2026-12-11T01:09:28+00:00",
-   "first_seen_at": "2026-12-11T01:15:45.233096+00:00",
-   "expires_at": "2026-12-12T13:09:28+00:00",
-   "decision": 1.91,
-   "priority": 8.633756,
-   "selection_reason": "Time-sensitive story"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia": "2026-11-27T01:08:00.696089+00:00",
@@ -6688,12 +6667,13 @@
   "https://36kr.com/p/4107078437308163?f=rss": "2026-12-11T00:31:01.124478+00:00",
   "https://36kr.com/newsflashes/4107094916335360?f=rss": "2026-12-11T00:45:44.199271+00:00",
   "https://www.bloomberg.com/news/videos/2026-12-11/china-elevates-jobs-and-ai-risks-in-2027-policy-agenda-video": "2026-12-11T01:01:12.369189+00:00",
-  "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant": "2026-12-11T01:15:45.233096+00:00"
+  "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant": "2026-12-11T01:15:45.233096+00:00",
+  "https://36kr.com/newsflashes/4107130780813060?f=rss": "2026-12-11T01:31:01.914063+00:00"
  },
  "details_daily": {
   "date": "2026-12-11",
   "count": 0,
-  "takes": 41
+  "takes": 42
  },
  "triage": {
   "daac303d17762699": {
@@ -28780,6 +28760,36 @@
    "imp": 0.12,
    "ai": 0.03,
    "ts": "2026-12-11T01:15:45.233096+00:00"
+  },
+  "63a1ded77b76b31d": {
+   "imp": 0.89,
+   "ai": 0.85,
+   "ts": "2026-12-11T01:31:01.914063+00:00"
+  },
+  "9e638ef0aff1dbed": {
+   "imp": 0.36,
+   "ai": 0.04,
+   "ts": "2026-12-11T01:31:01.914063+00:00"
+  },
+  "6c28d219eebe1bb4": {
+   "imp": 0.14,
+   "ai": 0.04,
+   "ts": "2026-12-11T01:31:01.914063+00:00"
+  },
+  "9098db92cc60e24a": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-11T01:31:01.914063+00:00"
+  },
+  "88c8b24064927b1d": {
+   "imp": 0.19,
+   "ai": 0.05,
+   "ts": "2026-12-11T01:31:01.914063+00:00"
+  },
+  "799a697e357ab6d5": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-11T01:31:01.914063+00:00"
   }
  }
 }
