@@ -1707,20 +1707,10 @@
   "06709e64f54628ce": "2026-12-11T16:01:25.028303+00:00",
   "a0b4d3ff5e94cee5": "2026-12-11T16:15:47.676323+00:00",
   "fd1350157aecac81": "2026-12-11T16:15:47.676323+00:00",
-  "4763bfe7d1fae129": "2026-12-11T16:15:47.676323+00:00"
+  "4763bfe7d1fae129": "2026-12-11T16:15:47.676323+00:00",
+  "11e80a6fa8c5d758": "2026-12-11T16:31:05.681534+00:00"
  },
  "covered": [
-  {
-   "headline": "Meta investigated over WhatsApp access for AI rivals",
-   "ts": "2026-12-09T16:31:20.545664+00:00",
-   "importance": 7,
-   "decision": 2.04,
-   "support": 0.89,
-   "post": "Meta is facing an investigation over allegations of abusing its dominant market position. Regulators are examining whether the company blocked rival AI assistants and agents from using WhatsApp.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
-   "category": "news"
-  },
   {
    "headline": "AgentPhone raises 4.5 million dollars in funding",
    "ts": "2026-12-09T16:45:48.624627+00:00",
@@ -3018,11 +3008,22 @@
    "source": "AWS AI",
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
    "category": "primary"
+  },
+  {
+   "headline": "Indian Army showcases in-house Chinese-to-English AI",
+   "ts": "2026-12-11T16:31:05.681534+00:00",
+   "importance": 7,
+   "decision": 1.92,
+   "support": 0.95,
+   "post": "The Indian Army showcased an in-house Chinese-to-English AI translation system at a defence exhibition.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/technology/indian-army-made-chinese-to-english-ai-tech-showcased-at-defence-exhibition-11797005228111.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 42
+  "count": 43
  },
  "pages": {
   "https://openai.com/index/closing-ai-guidance-gap-education": {
@@ -6016,36 +6017,36 @@
  },
  "pending": [
   {
-   "id": "11e80a6fa8c5d758",
+   "id": "b7e864da934bfd7d",
    "item": {
-    "id": "11e80a6fa8c5d758",
-    "title": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition",
-    "url": "https://www.livemint.com/technology/indian-army-made-chinese-to-english-ai-tech-showcased-at-defence-exhibition-11797005228111.html",
-    "source": "Mint",
-    "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
-    "snippet": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition",
-    "published": "2026-12-11T16:07:07+00:00",
+    "id": "b7e864da934bfd7d",
+    "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+    "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't published company-wide totals. The article OpenAI's first usage figures show that a tiny slice of heavy users is driving AI'…",
+    "published": "2026-12-11T16:19:10+00:00",
     "images": true,
     "category": "news",
     "source_cap": 3
    },
    "related": [],
    "importance": 7,
-   "urgency": "routine",
-   "headline": "Indian Army showcases in-house Chinese-to-English AI",
-   "post": "The Indian Army showcased an in-house Chinese-to-English AI translation system at a defence exhibition.",
-   "editor_note": "Check if the army disclosed model architecture or deployment status.",
+   "urgency": "timely",
+   "headline": "OpenAI publishes resource consumption figures for ChatGPT and Codex requests",
+   "post": "OpenAI reports a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity. The most demanding ten percent of requests average 2.9 watt-hours.",
+   "editor_note": "Verify that figures exclude API traffic and pretraining as stated.",
    "tag": [
-    "Indian Army"
+    "OpenAI"
    ],
-   "region": "india",
-   "support": 0.95,
-   "published_at": "2026-12-11T16:07:07+00:00",
-   "first_seen_at": "2026-12-11T16:15:47.676323+00:00",
-   "expires_at": "2026-12-13T04:07:07+00:00",
-   "decision": 1.92,
-   "priority": 7.635982,
-   "selection_reason": "Editorial importance; India story, few accounts cover it"
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-11T16:19:10+00:00",
+   "first_seen_at": "2026-12-11T16:31:05.681534+00:00",
+   "expires_at": "2026-12-13T04:19:10+00:00",
+   "decision": 1.74,
+   "priority": 7.574478,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "0678083552b17b8c",
@@ -6078,7 +6079,7 @@
    "first_seen_at": "2026-12-11T16:15:47.676323+00:00",
    "expires_at": "2026-12-13T04:07:57+00:00",
    "decision": 1.59,
-   "priority": 7.526368,
+   "priority": 7.535222,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -6110,7 +6111,7 @@
    "first_seen_at": "2026-12-11T16:15:47.676323+00:00",
    "expires_at": "2026-12-13T04:10:27+00:00",
    "decision": 1.34,
-   "priority": 6.944192,
+   "priority": 6.953047,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -6266,6 +6267,15 @@
    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
    "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
    "queued_at": "2026-12-11T16:15:47.676323+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.livemint.com/technology/indian-army-made-chinese-to-english-ai-tech-showcased-at-defence-exhibition-11797005228111.html",
+   "source": "Mint",
+   "kind": "takes",
+   "title": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition",
+   "summary": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition",
+   "queued_at": "2026-12-11T16:31:05.681534+00:00",
    "long": true
   }
  ],
@@ -28458,6 +28468,16 @@
    "imp": 0.05,
    "ai": 0.02,
    "ts": "2026-12-11T16:15:47.676323+00:00"
+  },
+  "b7e864da934bfd7d": {
+   "imp": 1.74,
+   "ai": null,
+   "ts": "2026-12-11T16:31:05.681534+00:00"
+  },
+  "5f4db42ca2e69965": {
+   "imp": 0.03,
+   "ai": 0.02,
+   "ts": "2026-12-11T16:31:05.681534+00:00"
   }
  }
 }
