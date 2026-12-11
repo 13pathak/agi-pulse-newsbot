@@ -65,8 +65,10 @@ async function onMessage(message, env) {
 
 // 🤖 Queue buttons (newsbot.queue_row): "xa:<draft>:<letter>" queues that take for X,
 // "xc:<draft>:<letters>" (the Undo button that replaces the row) takes it back.
-const QUEUE = /^xa:([0-9a-f]{16}):([A-HN])$/;
-const UNDO = /^xc:([0-9a-f]{16}):([A-HN]{1,8})$/;
+// Letters are takes in a news draft (N: the news post alone); digits are the numbered
+// drafts of a Takes or detail-pack message.
+const QUEUE = /^xa:([0-9a-f]{16}):([A-HN1-8])$/;
+const UNDO = /^xc:([0-9a-f]{16}):([A-HN1-8]{1,8})$/;
 
 // Keep the labels in step with newsbot.queue_row, which sends the first row.
 export function queueRow(key, letters) {
@@ -107,7 +109,7 @@ async function onButton(callback, env) {
   // A message over 48 hours old comes without its buttons: keep them as they are.
   if (!row) return toast(queue ? "⏳ Queued for X" : "Taken off the X queue");
   const letters = queue
-    ? row.map((button) => button.callback_data?.split(":")[2] ?? "").filter((letter) => /^[A-HN]$/.test(letter)).join("")
+    ? row.map((button) => button.callback_data?.split(":")[2] ?? "").filter((letter) => /^[A-HN1-8]$/.test(letter)).join("")
     : undo[2];
   const swapped = queue ? undoRow(key, queue[2], letters || queue[2]) : queueRow(key, letters);
   return answer({

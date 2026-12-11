@@ -355,3 +355,37 @@ def test_drafts_show_the_count_when_the_poster_is_on(env, monkeypatch):
     monkeypatch.setattr(xp, "today_counts", lambda now, s: {"posted": 11, "queued": 0, "cap": 12, "left": 1})
     news_run(env)
     assert env["sent"][0]["text"].endswith("11 of 12 posted · 0 queued · ⚠️ <b>1 slot left</b>")
+
+
+PACK = {"title": "Britain seeks AI accord", "url": "https://news.test/accord", "source": "Bloomberg",
+        "light": True, "summary_only": True, "posts": [{"text": "Draft one.", "picture": None, "verify_chart": False},
+                                                       {"text": "Draft two.", "picture": None, "verify_chart": False}],
+        "details": [], "check": "", "album": [], "dropped": 0}
+
+
+def test_takes_messages_get_queue_buttons_and_are_saved(tmp_path):
+    import article_details as ad
+    state = {"details_queue": [{"url": PACK["url"], "kind": "takes", "queued_at": NOW.isoformat()}]}
+    sent = []
+    ad.process_queue(state, {}, NOW, "t", "c", "k", builder=lambda *a: dict(PACK),
+                     sender=lambda token, chat, pack: sent.append(ad.render(pack)[1]), x_posting=True)
+    key = ad.x_key(PACK["url"])
+    assert [b["text"] for b in sent[0][0]] == ["🤖 Queue 1", "🤖 Queue 2"]
+    assert sent[0][0][1]["callback_data"] == f"xa:{key}:2"
+    assert state["x_drafts"][key]["takes"] == ["Draft one.", "Draft two."]
+    assert key != newsbot.item_id(PACK["url"], "")             # never the news draft's key
+
+
+def test_takes_messages_have_no_queue_buttons_when_off():
+    import article_details as ad
+    assert not any("callback_data" in b for row in ad.render(dict(PACK))[1] for b in row)
+
+
+def test_a_numbered_draft_is_posted_alone(poster):
+    pack = {"headline": "Accord", "url": "https://news.test/accord", "post": "", "kind": "pack",
+            "takes": ["Draft one.", "Draft two."], "lead": "take", "photo": "", "ts": NOW.isoformat()}
+    poster["state"].write_text(json.dumps({"x_drafts": {KEY: pack}}))
+    poster["tap"]("approve", choice="2", when=NOW - timedelta(minutes=10))
+    poster["run"]()
+    assert poster["client"].posts == [("Draft two.", None, None)]
+    assert xp.manual_rows(pack, [])[1][0]["text"] == "✅ Post 1 on X"

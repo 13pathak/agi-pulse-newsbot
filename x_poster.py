@@ -44,7 +44,7 @@ EVENTS_DIR = ROOT / "state" / "x_approvals"
 POSTED_PATH = ROOT / "state" / "x_posted.json"
 
 KEY_RE = re.compile(r"^[0-9a-f]{16}$")      # newsbot.item_id
-CHOICE_RE = re.compile(r"^[A-HN]$")          # a take's letter, or N for the news post alone
+CHOICE_RE = re.compile(r"^[A-HN1-8]$")       # a take's letter, N for the news post alone, or a pack draft's number
 EVENT_RE = re.compile(r"^([0-9a-f]{16})\.(\d{13})\.json$")
 
 DEFAULTS = {"enabled": False, "min_gap_minutes": 15, "max_gap_minutes": 40, "max_per_day": 12,
@@ -181,6 +181,11 @@ class Silent:
 def manual_rows(draft: dict, status: list[dict]) -> list[list[dict]]:
     """A draft's buttons after the poster is done with it: a status row on top of the
     usual Post on X and Read article buttons, so you can still post it by hand."""
+    if draft.get("kind") == "pack":
+        posts = [{"text": f"✅ Post {n} on X", "url": newsbot.intent_url(text)}
+                 for n, text in enumerate(draft["takes"], 1)]
+        return [status, *[posts[i:i + 2] for i in range(0, len(posts), 2)],
+                [{"text": "📖 Read article", "url": draft["url"]}]]
     takes = {"posts": [{"text": t} for t in draft["takes"]]} if draft.get("takes") else None
     return [status, *newsbot.thread_buttons(draft["post"], takes, draft.get("lead", "take"), draft["url"])]
 
@@ -191,6 +196,9 @@ def thread_for(draft: dict, choice: str, reply: bool) -> tuple[str, str]:
     """Post 1 and its reply for the letter you picked. With thread_lead "take" the take
     is post 1 and the news post the reply; with "news" the other way round."""
     takes = draft.get("takes") or []
+    if choice.isdigit():   # a draft from a Takes or detail-pack message: one post on its own
+        index = int(choice) - 1
+        return (takes[index] if 0 <= index < len(takes) else ""), ""
     index = "ABCDEFGH".find(choice)
     take = takes[index] if 0 <= index < len(takes) else ""
     if not take:

@@ -14,6 +14,7 @@ To remove the feature, see ARTICLE_DETAILS.md.
 """
 import argparse
 import base64
+import hashlib
 import html
 import json
 import logging
@@ -946,7 +947,21 @@ def render(pack: dict) -> tuple[str, list[list[dict]]]:
     keyboard = [shown[i:i + 3] for i in range(0, len(shown), 3)]
     keyboard += [buttons[i:i + 2] for i in range(0, len(buttons), 2)]
     keyboard.append([{"text": "📖 Read article", "url": pack["url"]}])
+    if pack.get("x_key"):   # X poster on: Queue 1, 2, 3 post that draft for you (X_POSTER.md)
+        keyboard.insert(0, nb.queue_row(pack["x_key"], "12345678"[:len(pack["posts"])]))
     return "\n".join(head + facts + drafts + tail)[:TELEGRAM_LIMIT], keyboard
+
+
+def x_key(url: str) -> str:
+    """The X poster's key for a pack's drafts; never the same as the story's news draft key."""
+    return hashlib.sha1(("pack:" + nb.normalize_url(url)).encode()).hexdigest()[:16]
+
+
+def x_draft(pack: dict, now: datetime) -> dict:
+    """What the X poster needs to post one of a pack's drafts (x_poster.py)."""
+    return {"headline": pack.get("title") or pack["url"], "url": pack["url"], "post": "", "kind": "pack",
+            "takes": [post["text"] for post in pack["posts"]], "lead": "take",
+            "photo": pack.get("preview") or "", "ts": now.isoformat()}
 
 
 def send_album(token: str, chat_id: str, pack: dict) -> None:
@@ -1054,7 +1069,8 @@ def record_takes(state: dict, url: str, now: datetime) -> None:
 
 
 def process_queue(state: dict, settings: dict, now: datetime, token: str, chat_id: str, api_key: str,
-                  builder=build_for_entry, sender=send_pack, persist=lambda: None, sleep=time.sleep) -> int:
+                  builder=build_for_entry, sender=send_pack, persist=lambda: None, sleep=time.sleep,
+                  x_posting: bool = False) -> int:
     """Send follow-ups for delivered stories: detail packs for official ones, takes
     for the rest. Returns how many were sent."""
     started = time.monotonic()
@@ -1080,6 +1096,8 @@ def process_queue(state: dict, settings: dict, now: datetime, token: str, chat_i
             break
         try:
             pack = build_patiently(builder, entry, api_key, settings, light, started, sleep)
+            if x_posting and pack.get("posts"):
+                pack["x_key"] = x_key(pack.get("url") or entry["url"])
             sender(token, chat_id, pack)
         except DetailsError as e:
             log.warning("no detail pack for %s: %s", entry["url"], e)
@@ -1092,6 +1110,8 @@ def process_queue(state: dict, settings: dict, now: datetime, token: str, chat_i
                 queue.remove(entry)
             break                 # the service is struggling; try again next run
         queue.remove(entry)
+        if pack.get("x_key"):   # the X poster looks the drafts up here when Queue is pressed
+            state.setdefault("x_drafts", {})[pack["x_key"]] = x_draft(pack, now)
         done[key] = now.isoformat()
         daily["takes" if light else "count"] += 1
         sent += 1
@@ -1110,7 +1130,8 @@ def main(argv=None) -> int:
     ap.add_argument("--extract-only", action="store_true", help="show the text and pictures read; no Gemini")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
-    settings = nb.load_config()["settings"]
+    config = nb.load_config()
+    settings = config["settings"]
     token, chat_id = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     api_key = os.environ.get("GEMINI_API_KEY")
 
@@ -1124,7 +1145,8 @@ def main(argv=None) -> int:
             return 0
         try:
             process_queue(state, settings, now, token, chat_id, api_key,
-                          persist=lambda: nb.save_state(state, now))
+                          persist=lambda: nb.save_state(state, now),
+                          x_posting=bool((config.get("x_posting") or {}).get("enabled")))
         finally:
             nb.save_state(state, now)
         return 0

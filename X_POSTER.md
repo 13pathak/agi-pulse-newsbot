@@ -16,6 +16,9 @@ Telegram draft  ──tap 🤖 Queue B──►  relay (Cloudflare)  ──►  
 - **Queue A / B / C** picks the take that becomes post 1. The news post goes underneath as
   its reply. With `thread_lead: news` in `config.yaml` it's the other way round. Without
   takes there's one **Queue for X** button for the news post alone.
+- **Takes** and **detail pack** messages that arrive on their own get **🤖 Queue 1 / 2 / 3**:
+  the numbered draft is posted on its own, with no reply. (Packs you ask for by sending
+  the bot a link don't get Queue buttons.)
 - The row turns into **⏳ Queued B for X · tap to undo**. Tap it to take the thread back.
   A thread waits at least 5 minutes after its tap, so an Undo in that time always wins.
   After that, Undo still works unless the thread is already being posted.

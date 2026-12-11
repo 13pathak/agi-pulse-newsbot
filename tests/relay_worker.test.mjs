@@ -126,3 +126,12 @@ test("an old message without buttons is queued and only answered", async () => {
   assert.equal(calls.length, 1);
   assert.equal(reply.method, "answerCallbackQuery");
 });
+
+test("numbered Queue buttons of a Takes message work like lettered ones", async () => {
+  const keyboard = [[{ text: "🤖 Queue 1", callback_data: `xa:${KEY}:1` }, { text: "🤖 Queue 2", callback_data: `xa:${KEY}:2` }]];
+  const { reply, calls } = await send(tap(`xa:${KEY}:2`, keyboard));
+  assert.equal(calls[0].body.inputs.choice, "2");
+  assert.deepEqual(reply.reply_markup.inline_keyboard[0], [{ text: "⏳ Queued 2 for X · tap to undo", callback_data: `xc:${KEY}:12` }]);
+  const undone = await send(tap(`xc:${KEY}:12`, reply.reply_markup.inline_keyboard));
+  assert.deepEqual(undone.reply.reply_markup.inline_keyboard, keyboard);
+});
