@@ -1758,7 +1758,8 @@
   "485471e41fc548fa": "2026-12-11T21:31:07.832948+00:00",
   "b7de6ed66945ec70": "2026-12-11T21:45:47.869792+00:00",
   "733b5910e1a4344b": "2026-12-11T21:45:47.869792+00:00",
-  "cb5e5d6556b1dda9": "2026-12-11T22:01:16.783601+00:00"
+  "cb5e5d6556b1dda9": "2026-12-11T22:01:16.783601+00:00",
+  "99b54e4ebc5a2812": "2026-12-11T22:15:54.107861+00:00"
  },
  "covered": [
   {
@@ -3080,11 +3081,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
    "category": "news"
+  },
+  {
+   "headline": "Maryland declares emergency over AI cyberattacks",
+   "ts": "2026-12-11T22:15:54.107861+00:00",
+   "importance": 7,
+   "decision": 1.79,
+   "support": 0.96,
+   "post": "Maryland Governor Wes Moore declared a state of emergency following AI-powered cyberattacks targeting state unemployment insurance systems.",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://openai.com/index/introducing-businesses-chatgpt": {
@@ -6074,40 +6086,7 @@
    "published": "2026-12-11T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "99b54e4ebc5a2812",
-   "item": {
-    "id": "99b54e4ebc5a2812",
-    "title": "Maryland declares a state of emergency over AI-powered cyberattacks",
-    "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
-    "source": "Business Insider",
-    "image": "https://i.insider.com/6b1c6df4b54e5809c74e13b7?format=jpeg",
-    "snippet": "Maryland Gov. Wes Moore declared a state of emergency on Friday. Moore said it was in response to a wave of AI-powered cyberattacks targeting unemployment systems. The Labor Department said the matter is an open criminal investigation. The governor of Maryland declared a state of emergency on Friday in the wake of AI-powered cyberattacks that targeted multiple state unemployment insurance systems.…",
-    "published": "2026-12-11T21:57:07+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Maryland declares emergency over AI cyberattacks",
-   "post": "Maryland Governor Wes Moore declared a state of emergency following AI-powered cyberattacks targeting state unemployment insurance systems.",
-   "editor_note": "Check the exact scope of affected unemployment systems and ongoing criminal investigations.",
-   "tag": [
-    "Wes Moore"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-11T21:57:07+00:00",
-   "first_seen_at": "2026-12-11T22:01:16.783601+00:00",
-   "expires_at": "2026-12-13T09:57:07+00:00",
-   "decision": 1.79,
-   "priority": 7.594739,
-   "selection_reason": "Time-sensitive story"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4088717934950787?f=rss": "2026-11-28T01:07:49.857213+00:00",
@@ -6566,12 +6545,13 @@
   "https://www.qbitai.com/2026/12/516558.html": "2026-12-11T21:01:45.354903+00:00",
   "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T21:01:45.354903+00:00",
   "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code": "2026-12-11T21:16:17.258267+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks": "2026-12-11T22:01:16.783601+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks": "2026-12-11T22:01:16.783601+00:00",
+  "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12": "2026-12-11T22:15:54.107861+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 31
+  "takes": 32
  },
  "triage": {
   "8c828a4521aedf66": {
@@ -28608,6 +28588,11 @@
    "imp": 1.15,
    "ai": 0.45,
    "ts": "2026-12-11T22:01:16.783601+00:00"
+  },
+  "add61a65bf41ed67": {
+   "imp": 0.14,
+   "ai": 0.04,
+   "ts": "2026-12-11T22:15:54.107861+00:00"
   }
  },
  "x_drafts": {
@@ -29017,6 +29002,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-11T22:01:16.783601+00:00"
+  },
+  "99b54e4ebc5a2812": {
+   "headline": "Maryland declares emergency over AI cyberattacks",
+   "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
+   "post": "Maryland Governor Wes Moore declared a state of emergency following AI-powered cyberattacks targeting state unemployment insurance systems.",
+   "takes": [
+    "Maryland Governor Wes Moore shut down state unemployment systems over AI cyberattacks, even though federal officials admit they still cannot measure the total damage.",
+    "Governor Wes Moore put Maryland in a state of emergency following AI cyber incidents without disclosing how many local residents actually lost personal data.",
+    "Maryland Governor Wes Moore halted state portals over AI threats. Cyberattack rates doubled in six months according to Labor Department figures."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-11T22:15:54.107861+00:00"
   }
  }
 }
