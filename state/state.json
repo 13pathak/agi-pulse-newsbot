@@ -1,9 +1,5 @@
 {
  "seen": {
-  "9d20888656615720": "2026-12-04T16:37:21.413540+00:00",
-  "2f4c9c47f44a3342": "2026-12-04T16:37:21.413540+00:00",
-  "74fad682b232ec6d": "2026-12-04T16:37:21.413540+00:00",
-  "76da8c42fae6f0c9": "2026-12-04T16:37:21.413540+00:00",
   "2c2422776931a96a": "2026-12-04T17:07:33.776306+00:00",
   "d512a2d05229561f": "2026-12-04T17:07:33.776306+00:00",
   "a5cc165bb2242f22": "2026-12-04T17:07:33.776306+00:00",
@@ -1708,20 +1704,11 @@
   "a0b4d3ff5e94cee5": "2026-12-11T16:15:47.676323+00:00",
   "fd1350157aecac81": "2026-12-11T16:15:47.676323+00:00",
   "4763bfe7d1fae129": "2026-12-11T16:15:47.676323+00:00",
-  "11e80a6fa8c5d758": "2026-12-11T16:31:05.681534+00:00"
+  "11e80a6fa8c5d758": "2026-12-11T16:31:05.681534+00:00",
+  "09d2a4a625f9a0f7": "2026-12-11T16:45:49.648038+00:00",
+  "b7e864da934bfd7d": "2026-12-11T16:45:49.648038+00:00"
  },
  "covered": [
-  {
-   "headline": "AgentPhone raises 4.5 million dollars in funding",
-   "ts": "2026-12-09T16:45:48.624627+00:00",
-   "importance": 7,
-   "decision": 1.55,
-   "support": 0.92,
-   "post": "AgentPhone has raised 4.5 million dollars in a funding round backed by Y Combinator. The startup provides phone numbers for AI agents to communicate across messaging platforms.",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "category": "news"
-  },
   {
    "headline": "NIST drafts updated Super Intelligence Risk Management Framework",
    "ts": "2026-12-09T17:01:24.998885+00:00",
@@ -3019,11 +3006,22 @@
    "source": "Mint",
    "url": "https://www.livemint.com/technology/indian-army-made-chinese-to-english-ai-tech-showcased-at-defence-exhibition-11797005228111.html",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI publishes resource consumption figures for ChatGPT and Codex requests",
+   "ts": "2026-12-11T16:45:49.648038+00:00",
+   "importance": 7,
+   "decision": 1.74,
+   "support": 0.97,
+   "post": "OpenAI reports a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity. The most demanding ten percent of requests average 2.9 watt-hours.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 43
+  "count": 44
  },
  "pages": {
   "https://openai.com/index/closing-ai-guidance-gap-education": {
@@ -6017,38 +6015,6 @@
  },
  "pending": [
   {
-   "id": "b7e864da934bfd7d",
-   "item": {
-    "id": "b7e864da934bfd7d",
-    "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
-    "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
-    "source": "The Decoder",
-    "image": "",
-    "snippet": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't published company-wide totals. The article OpenAI's first usage figures show that a tiny slice of heavy users is driving AI'…",
-    "published": "2026-12-11T16:19:10+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "OpenAI publishes resource consumption figures for ChatGPT and Codex requests",
-   "post": "OpenAI reports a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity. The most demanding ten percent of requests average 2.9 watt-hours.",
-   "editor_note": "Verify that figures exclude API traffic and pretraining as stated.",
-   "tag": [
-    "OpenAI"
-   ],
-   "region": "global",
-   "support": 0.97,
-   "published_at": "2026-12-11T16:19:10+00:00",
-   "first_seen_at": "2026-12-11T16:31:05.681534+00:00",
-   "expires_at": "2026-12-13T04:19:10+00:00",
-   "decision": 1.74,
-   "priority": 7.574478,
-   "selection_reason": "Time-sensitive story"
-  },
-  {
    "id": "0678083552b17b8c",
    "item": {
     "id": "0678083552b17b8c",
@@ -6079,8 +6045,8 @@
    "first_seen_at": "2026-12-11T16:15:47.676323+00:00",
    "expires_at": "2026-12-13T04:07:57+00:00",
    "decision": 1.59,
-   "priority": 7.535222,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.543748,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "5263ad0c38bb6263",
@@ -6111,8 +6077,8 @@
    "first_seen_at": "2026-12-11T16:15:47.676323+00:00",
    "expires_at": "2026-12-13T04:10:27+00:00",
    "decision": 1.34,
-   "priority": 6.953047,
-   "selection_reason": "Editorial importance"
+   "priority": 6.961572,
+   "selection_reason": "Editorial importance; waiting 0.5h"
   }
  ],
  "details_queue": [
@@ -6277,10 +6243,18 @@
    "summary": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition",
    "queued_at": "2026-12-11T16:31:05.681534+00:00",
    "long": true
+  },
+  {
+   "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+   "source": "The Decoder",
+   "kind": "takes",
+   "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+   "summary": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't published company-wide totals. The article OpenAI's first usage figures show that a tiny slice of heavy users is driving AI'…",
+   "queued_at": "2026-12-11T16:45:49.648038+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://www.qbitai.com/2026/11/513352.html": "2026-11-27T16:37:31.999321+00:00",
   "https://36kr.com/newsflashes/4088717934950787?f=rss": "2026-11-28T01:07:49.857213+00:00",
   "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai": "2026-11-28T02:07:53.450307+00:00",
   "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos": "2026-11-28T05:07:55.515711+00:00",
@@ -6714,91 +6688,6 @@
   "takes": 50
  },
  "triage": {
-  "b452e40772de32a6": {
-   "imp": 2.31,
-   "ai": 0.92,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "0ece39476f31b871": {
-   "imp": 0.36,
-   "ai": 0.61,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "20e06bbc9ff73c86": {
-   "imp": 1.64,
-   "ai": null,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "b05b887b7baf2eda": {
-   "imp": 1.32,
-   "ai": null,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "15ecf859dfab60b3": {
-   "imp": 1.49,
-   "ai": 0.79,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "23ecbf686e7261ff": {
-   "imp": 0.32,
-   "ai": 0.56,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "209158e1374316e8": {
-   "imp": 2.12,
-   "ai": 0.89,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "7d7be1632475df0c": {
-   "imp": 1.96,
-   "ai": 0.96,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "06bbda4d4c787ba6": {
-   "imp": 1.64,
-   "ai": 0.92,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "2628c935a6607f59": {
-   "imp": 1.93,
-   "ai": 0.93,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "dcc6b0f89b289416": {
-   "imp": 1.56,
-   "ai": 0.92,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "089844061e017c99": {
-   "imp": 0.96,
-   "ai": null,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "08ae5f4ac9367b81": {
-   "imp": 0.25,
-   "ai": 0.09,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "4d79e70777aeda3f": {
-   "imp": 1.71,
-   "ai": 0.96,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "50827b6c8d0c86a0": {
-   "imp": 1.71,
-   "ai": 0.97,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "0e115e1d3fddcfb6": {
-   "imp": 0.52,
-   "ai": 0.27,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
-  "c35c3e9257692310": {
-   "imp": 0.22,
-   "ai": 0.05,
-   "ts": "2026-12-03T16:37:23.972459+00:00"
-  },
   "ce24d7b64cc4af28": {
    "imp": 1.93,
    "ai": 0.93,
@@ -28478,6 +28367,31 @@
    "imp": 0.03,
    "ai": 0.02,
    "ts": "2026-12-11T16:31:05.681534+00:00"
+  },
+  "09d2a4a625f9a0f7": {
+   "imp": 0.37,
+   "ai": 0.21,
+   "ts": "2026-12-11T16:45:49.648038+00:00"
+  },
+  "e5e6d49deb99425b": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-11T16:45:49.648038+00:00"
+  },
+  "ef52887429dd5d74": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-11T16:45:49.648038+00:00"
+  },
+  "2df07b2b9a14af18": {
+   "imp": 0.36,
+   "ai": 0.09,
+   "ts": "2026-12-11T16:45:49.648038+00:00"
+  },
+  "a810e389c3fdb796": {
+   "imp": 1.05,
+   "ai": 0.55,
+   "ts": "2026-12-11T16:45:49.648038+00:00"
   }
  }
 }
