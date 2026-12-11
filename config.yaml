@@ -112,7 +112,7 @@ trending:
 # thread to X for you, spaced out over the day, through your own X login (no paid API).
 # Against X's rules: the account can be restricted. Turn on only after the setup steps.
 x_posting:
-  enabled: false           # true = Queue buttons on news drafts and the poster runs every 30 min
+  enabled: true            # true = Queue buttons on news drafts and the poster runs every 30 min
   min_gap_minutes: 15      # the wait before the next post is a random number of minutes between
   max_gap_minutes: 40      # these two, drawn fresh each time (e.g. 22, then 37, then 16)
   max_per_day: 12          # posts per IST day at most; the rest wait for tomorrow (or expire)
