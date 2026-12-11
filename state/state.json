@@ -1749,7 +1749,8 @@
   "b378247632d704ac": "2026-12-11T09:15:47.912476+00:00",
   "c5732a93a8de8dd0": "2026-12-11T09:31:03.497295+00:00",
   "5d41e17fd5c1f76b": "2026-12-11T09:31:03.497295+00:00",
-  "abc28a89986a1bdf": "2026-12-11T09:45:47.619292+00:00"
+  "abc28a89986a1bdf": "2026-12-11T09:45:47.619292+00:00",
+  "544531798fd9b7e9": "2026-12-11T10:01:17.142212+00:00"
  },
  "covered": [
   {
@@ -3082,11 +3083,22 @@
    "source": "LeiPhone",
    "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
    "category": "news"
+  },
+  {
+   "headline": "West Bengal prepares draft AI and data center policies",
+   "ts": "2026-12-11T10:01:17.142212+00:00",
+   "importance": 7,
+   "decision": 1.92,
+   "support": 0.93,
+   "post": "West Bengal has prepared draft policies for AI, data centers, and global capability centers, state IT Minister Kalyan Chakraborti said. The policies will be rolled out soon.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/west-bengal-to-roll-out-gcc-data-centre-policies-soon-says-it-minister",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 31
+  "count": 32
  },
  "pages": {
   "https://epoch.ai/publications/inference-performance-index": {
@@ -6076,40 +6088,7 @@
    "published": "2026-12-10T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "544531798fd9b7e9",
-   "item": {
-    "id": "544531798fd9b7e9",
-    "title": "West Bengal Prepares to Roll Out GCC, Data Centre Policies Soon",
-    "url": "https://analyticsindiamag.com/ai-news/west-bengal-to-roll-out-gcc-data-centre-policies-soon-says-it-minister",
-    "source": "Analytics India Magazine",
-    "image": "https://analyticsindiamag.com/cdn-cgi/image/width=1600,quality=60,format=auto,fit=scale-down/https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1787889055312-jkkxpf.webp",
-    "snippet": "West Bengal is preparing dedicated policies for global capability centres (GCCs) and artificial intelligence (AI) and data centres as it seeks to attract technology investments and position itself as a destination for high-value technology operations. The draft policies are ready and will be rolled out soon, state IT minister Kalyan Chakraborti said on December 9, according to a report by The Time…",
-    "published": "2026-12-11T09:38:27+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "West Bengal prepares draft AI and data center policies",
-   "post": "West Bengal has prepared draft policies for AI, data centers, and global capability centers, state IT Minister Kalyan Chakraborti said. The policies will be rolled out soon.",
-   "editor_note": "Verify when the draft policy text will be published for public feedback.",
-   "tag": [
-    "Kalyan Chakraborti"
-   ],
-   "region": "india",
-   "support": 0.93,
-   "published_at": "2026-12-11T09:38:27+00:00",
-   "first_seen_at": "2026-12-11T09:45:47.619292+00:00",
-   "expires_at": "2026-12-12T21:38:27+00:00",
-   "decision": 1.92,
-   "priority": 7.6366,
-   "selection_reason": "Editorial importance; India story, few accounts cover it"
-  }
- ],
+ "pending": [],
  "details_queue": [
   {
    "url": "https://36kr.com/newsflashes/4107363049735941?f=rss",
@@ -6163,6 +6142,15 @@
    "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
    "summary": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。在未做任何量化的原生 BF16 单卡实测中，StreamDLM-4B 首字延迟压进 97.5 ms、吞吐达 194.4 tokens/s、峰值显存 19.0 GB；8B 首字延迟 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。通过FlagOS技术栈的优化，进一步在华为昇腾910B、910C、沐曦C550、平头哥及英伟达A100的单卡上实现视频输入到首字节输出时延压缩到百毫秒以内，并完成了该模型在9款芯片上的适配。 机械臂刚把一件物体放进袋里，旁边的人随口问一句“桌上还剩什么”；戴上 AI 眼镜在陌生商场穿行，边走边随时打断追问路线与刚才路过的地标；让助手安静盯着画面变化，只在关键节点出现时开口提醒。这些在人眼看来再自然不过的实时视觉交互，却是物理AI的关键核心能力之一，也是当前多模态模型走向物理世界最难跨过的一道门槛。 现实世界的画面持续流动，不会等待模型逐字吐完上一帧的描述。过去一年，主流流式视频模型大多沿用自回归（AR）串行解码路线，通过外挂事件检测器、大幅抽帧或量化剪枝来缓解延迟；但逐字生成的计算特性决定了回复越长、等待越久，响应速度、交互准确率与单卡显存开销很难同时兼得。 近日，北京智源人工智能研究院（以下简称「智源研究院」）联合北京大学，正式发布 StreamDLM，这是业内首个基于…",
    "queued_at": "2026-12-11T09:45:47.619292+00:00",
+   "long": true
+  },
+  {
+   "url": "https://analyticsindiamag.com/ai-news/west-bengal-to-roll-out-gcc-data-centre-policies-soon-says-it-minister",
+   "source": "Analytics India Magazine",
+   "kind": "takes",
+   "title": "West Bengal Prepares to Roll Out GCC, Data Centre Policies Soon",
+   "summary": "West Bengal is preparing dedicated policies for global capability centres (GCCs) and artificial intelligence (AI) and data centres as it seeks to attract technology investments and position itself as a destination for high-value technology operations. The draft policies are ready and will be rolled out soon, state IT minister Kalyan Chakraborti said on December 9, according to a report by The Time…",
+   "queued_at": "2026-12-11T10:01:17.142212+00:00",
    "long": true
   }
  ],
@@ -28597,6 +28585,36 @@
    "imp": 0.05,
    "ai": 0.02,
    "ts": "2026-12-11T09:45:47.619292+00:00"
+  },
+  "88eac7d5c710e335": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-11T10:01:17.142212+00:00"
+  },
+  "fbdf247e759463b4": {
+   "imp": 0.1,
+   "ai": 0.04,
+   "ts": "2026-12-11T10:01:17.142212+00:00"
+  },
+  "e4410d0a6eb8c71a": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-11T10:01:17.142212+00:00"
+  },
+  "f6cdacb2eb61b996": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-11T10:01:17.142212+00:00"
+  },
+  "b045be2be4a8b022": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-11T10:01:17.142212+00:00"
+  },
+  "0d2a4cf3398b324c": {
+   "imp": 0.19,
+   "ai": 0.03,
+   "ts": "2026-12-11T10:01:17.142212+00:00"
   }
  }
 }
