@@ -1,0 +1,143 @@
+name: X poster
+
+# Posts the threads you queue in Telegram to X (X_POSTER.md). Started by:
+#   - relay/worker.js when you tap 🤖 Queue (approve) or Undo (cancel),
+#   - the news run every 30 minutes, and right after each Queue tap (post),
+#   - you, from the Actions tab: check-login after updating the X secrets, or dry-run.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "post / check-login / dry-run (approve and cancel come from Telegram)"
+        default: post
+        type: choice
+        options: [post, check-login, dry-run, approve, cancel]
+      key:
+        description: "approve/cancel only: the draft"
+        default: ""
+      choice:
+        description: "approve only: the take's letter, or N"
+        default: ""
+      message_id:
+        description: "approve/cancel only: the Telegram message"
+        default: ""
+
+permissions:
+  contents: write   # saves taps and the posting record to state/
+  actions: write    # a Queue tap starts a post run straight away
+
+jobs:
+  # One new file per tap: never conflicts with another writer, so no queueing here (GitHub
+  # would cancel a waiting run when a newer one queues, and a tap would be lost).
+  record:
+    if: ${{ inputs.action == 'approve' || inputs.action == 'cancel' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Save the tap
+        env:   # inputs go through env and are checked by x_poster.py, never pasted into the script
+          ACTION: ${{ inputs.action }}
+          KEY: ${{ inputs.key }}
+          CHOICE: ${{ inputs.choice }}
+          MESSAGE_ID: ${{ inputs.message_id }}
+        run: |
+          python x_poster.py --record "$ACTION" --key "$KEY" --choice "$CHOICE" --message-id "$MESSAGE_ID"
+          git config user.name  "agi-pulse-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/x_approvals
+          git commit --quiet -m "x poster: $ACTION tap [skip ci]"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase --quiet && git push --quiet && exit 0
+            sleep $((attempt * 3))
+          done
+          exit 1
+
+      - name: Post soon if a slot is free
+        # After the 5 minutes in which Undo can still take the thread back (x_poster.UNDO_GRACE).
+        if: ${{ inputs.action == 'approve' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 320
+          gh workflow run x_post.yml -f action=post
+
+      - name: Tell Telegram the tap was lost
+        if: ${{ failure() }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -sS -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=⚠️ X poster: a Queue/Undo tap could not be saved. Tap Undo and Queue again, or post that draft by hand."
+
+  post:
+    if: ${{ inputs.action == 'post' || inputs.action == 'check-login' || inputs.action == 'dry-run' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 115   # stays up to 100 minutes for the next queued thread
+    # One poster at a time, so a thread is never posted twice. A waiting run that a newer
+    # one replaces loses nothing: the taps are files, and the newer run reads them all.
+    concurrency:
+      group: x-poster
+      cancel-in-progress: false
+    steps:
+      # The branch as it is now, not as it was when this run was started: a run that waited
+      # behind another must see what that one posted.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Is X posting on?
+        id: on
+        run: |
+          if python x_poster.py --enabled; then echo "on=true" >> "$GITHUB_OUTPUT"
+          else echo "X posting is off: x_posting.enabled in config.yaml"; fi
+
+      - name: Install twitter-cli
+        if: ${{ steps.on.outputs.on == 'true' || inputs.action == 'check-login' }}
+        run: pip install -r requirements-xpost.txt
+
+      - name: Post
+        if: ${{ steps.on.outputs.on == 'true' || inputs.action == 'check-login' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # Your X login, copied from Brave (X_POSTER.md). Two separate secrets, so each is
+          # masked in this public log on its own.
+          TWITTER_AUTH_TOKEN: ${{ secrets.TWITTER_AUTH_TOKEN }}
+          TWITTER_CT0: ${{ secrets.TWITTER_CT0 }}
+          ACTION: ${{ inputs.action }}
+        run: |
+          git config user.name  "agi-pulse-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          case "$ACTION" in
+            check-login) python x_poster.py --check-login; exit $? ;;
+            dry-run)     python x_poster.py --dry-run; exit $? ;;
+          esac
+          # Post, then stay for the next queued thread: the random gap (15-40 min by default)
+          # is kept exactly, instead of waiting for the next half-hourly run. Up to 100 minutes.
+          started=$(date +%s)
+          while true; do
+            python x_poster.py || exit 1
+            wait=$(python x_poster.py --next-wait | tail -n 1)
+            echo "next queued thread due in ${wait}s"
+            if [ "$wait" -lt 0 ] || [ $(( $(date +%s) - started + wait )) -gt 6000 ]; then exit 0; fi
+            sleep $(( wait < 30 ? 30 : wait ))
+            git pull --rebase --quiet   # Queue and Undo taps saved in the meantime
+          done

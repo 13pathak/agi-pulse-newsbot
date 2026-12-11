@@ -215,11 +215,12 @@ holds no bot token: it only starts the workflow and answers Telegram.
    own values filled in:
 
    ```
-   https://api.telegram.org/bot<BOT_TOKEN>/setWebhook?url=<WORKER_ADDRESS>&secret_token=<WEBHOOK_SECRET>&allowed_updates=["message"]
+   https://api.telegram.org/bot<BOT_TOKEN>/setWebhook?url=<WORKER_ADDRESS>&secret_token=<WEBHOOK_SECRET>&allowed_updates=["message","callback_query"]
    ```
 
    The reply should be `"Webhook was set"`. Keep the `allowed_updates` part: without
    it Telegram keeps delivering button presses only, and links are never seen.
+   `callback_query` is for the X poster's Queue buttons ([X_POSTER.md](X_POSTER.md)).
 5. Send the bot a link. It should answer within a second or two.
 
 Only messages from your chat are acted on; anyone else gets no reply. Requests

@@ -2,7 +2,8 @@
 //
 // Telegram calls this Worker the moment a message reaches the bot. The Worker
 // starts the "Telegram requests" workflow (.github/workflows/telegram.yml): a
-// message with a link gets a detail pack for that article.
+// message with a link gets a detail pack for that article. A 🤖 Queue button under a
+// news draft starts the "X poster" workflow (.github/workflows/x_post.yml, X_POSTER.md).
 // It answers Telegram in the same response, so it never needs the bot token.
 //
 // Worker secrets: GITHUB_TOKEN (fine-grained, Actions: read and write on the repo),
@@ -27,9 +28,9 @@ export function firstLink(message) {
   return text.match(/https?:\/\/[^\s<>"]+/i)?.[0] ?? "";
 }
 
-async function startWorkflow(env, inputs) {
+async function startWorkflow(env, inputs, workflow = "telegram.yml") {
   const response = await fetch(
-    `https://api.github.com/repos/${env.GITHUB_REPO}/actions/workflows/telegram.yml/dispatches`, {
+    `https://api.github.com/repos/${env.GITHUB_REPO}/actions/workflows/${workflow}/dispatches`, {
       method: "POST",
       headers: {
         Authorization: `Bearer ${env.GITHUB_TOKEN}`,
@@ -62,11 +63,57 @@ async function onMessage(message, env) {
     : `⚠️ Could not start the run (GitHub answered ${status || "nothing"}). Check the relay's GitHub token.`);
 }
 
-// The bot's own buttons are plain links. A press here comes from a message sent by
-// a removed feature; answer it so Telegram stops showing the button as loading.
-function onButton(callback) {
-  return answer({ method: "answerCallbackQuery", callback_query_id: callback.id,
-    text: "This button is no longer in use" });
+// 🤖 Queue buttons (newsbot.queue_row): "xa:<draft>:<letter>" queues that take for X,
+// "xc:<draft>:<letters>" (the Undo button that replaces the row) takes it back.
+const QUEUE = /^xa:([0-9a-f]{16}):([A-HN])$/;
+const UNDO = /^xc:([0-9a-f]{16}):([A-HN]{1,8})$/;
+
+// Keep the labels in step with newsbot.queue_row, which sends the first row.
+export function queueRow(key, letters) {
+  return [...letters].map((letter) => ({
+    text: letter === "N" ? "🤖 Queue for X" : `🤖 Queue ${letter}`, callback_data: `xa:${key}:${letter}`,
+  }));
+}
+
+export function undoRow(key, choice, letters) {
+  const what = choice === "N" ? "Queued for X" : `Queued ${choice} for X`;
+  return [{ text: `⏳ ${what} · tap to undo`, callback_data: `xc:${key}:${letters}` }];
+}
+
+const queueButton = (button, key) => /^x[ac]:/.test(button.callback_data ?? "") && button.callback_data.slice(3, 19) === key;
+
+async function onButton(callback, env) {
+  const message = callback.message;
+  if (String(message?.chat?.id) !== String(env.TELEGRAM_CHAT_ID)) return nothing();  // strangers get no reply
+  const toast = (text, show_alert = false) => answer({
+    method: "answerCallbackQuery", callback_query_id: callback.id, text, show_alert,
+  });
+  const data = callback.data ?? "";
+  const queue = QUEUE.exec(data);
+  const undo = UNDO.exec(data);
+  if (!queue && !undo) {
+    return toast(data === "x-done" ? "The X poster is done with this one." : "This button is no longer in use");
+  }
+  const key = (queue ?? undo)[1];
+  const keyboard = message.reply_markup?.inline_keyboard ?? [];
+  const row = keyboard.find((buttons) => buttons.some((button) => queueButton(button, key)));
+  const status = await startWorkflow(env, {
+    action: queue ? "approve" : "cancel", key, choice: queue ? queue[2] : "", message_id: String(message.message_id ?? ""),
+  }, "x_post.yml").catch(() => 0);
+  if (status !== 204) {
+    return toast(`⚠️ Not ${queue ? "queued" : "undone"}: GitHub answered ${status || "nothing"}. `
+      + "Check the relay's GitHub token, then tap again.", true);
+  }
+  // A message over 48 hours old comes without its buttons: keep them as they are.
+  if (!row) return toast(queue ? "⏳ Queued for X" : "Taken off the X queue");
+  const letters = queue
+    ? row.map((button) => button.callback_data?.split(":")[2] ?? "").filter((letter) => /^[A-HN]$/.test(letter)).join("")
+    : undo[2];
+  const swapped = queue ? undoRow(key, queue[2], letters || queue[2]) : queueRow(key, letters);
+  return answer({
+    method: "editMessageReplyMarkup", chat_id: message.chat.id, message_id: message.message_id,
+    reply_markup: { inline_keyboard: keyboard.map((buttons) => (buttons === row ? swapped : buttons)) },
+  });
 }
 
 export default {
@@ -83,7 +130,7 @@ export default {
     }
     // Always answer 200 from here on: any other status makes Telegram resend the update.
     try {
-      if (update.callback_query) return onButton(update.callback_query);
+      if (update.callback_query) return await onButton(update.callback_query, env);
       if (update.message) return await onMessage(update.message, env);
     } catch (error) {
       console.error("relay failed:", error?.message);

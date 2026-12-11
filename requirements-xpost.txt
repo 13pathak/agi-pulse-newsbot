@@ -1,0 +1,5 @@
+# The X poster (x_poster.py, X_POSTER.md), on GitHub Actions only.
+# Pinned exactly: twitter-cli copies how X's own web page talks to X, and a new release
+# could change what reaches your account. Update on purpose, after reading its changelog.
+-r requirements.txt
+twitter-cli==0.9.0

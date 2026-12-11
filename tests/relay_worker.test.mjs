@@ -75,3 +75,54 @@ test("a leftover button press is answered and starts nothing", async () => {
   assert.equal(calls.length, 0);
   assert.deepEqual([reply.method, reply.callback_query_id], ["answerCallbackQuery", "cb1"]);
 });
+
+const KEY = "0123456789abcdef";
+const draftButtons = () => [
+  [{ text: "🤖 Queue A", callback_data: `xa:${KEY}:A` }, { text: "🤖 Queue B", callback_data: `xa:${KEY}:B` }],
+  [{ text: "✅ Post A on X", url: "https://x.com/intent/tweet?text=a" }],
+  [{ text: "📖 Read article", url: "https://lab.test/post" }],
+];
+const tap = (data, keyboard = draftButtons(), chat = 123) => ({
+  update_id: 78, callback_query: { id: "cb2", data, from: { id: 123 },
+    message: { message_id: 55, chat: { id: chat }, reply_markup: { inline_keyboard: keyboard } } },
+});
+
+test("Queue starts the X poster and swaps its row for Undo", async () => {
+  const { reply, calls } = await send(tap(`xa:${KEY}:B`));
+  assert.equal(calls[0].url, "https://api.github.com/repos/owner/repo/actions/workflows/x_post.yml/dispatches");
+  assert.deepEqual(calls[0].body.inputs, { action: "approve", key: KEY, choice: "B", message_id: "55" });
+  assert.deepEqual([reply.method, reply.chat_id, reply.message_id], ["editMessageReplyMarkup", 123, 55]);
+  const rows = reply.reply_markup.inline_keyboard;
+  assert.deepEqual(rows[0], [{ text: "⏳ Queued B for X · tap to undo", callback_data: `xc:${KEY}:AB` }]);
+  assert.deepEqual(rows.slice(1), draftButtons().slice(1));   // Post on X and Read article stay
+});
+
+test("Undo takes it back and brings the Queue buttons back", async () => {
+  const queued = [[{ text: "⏳", callback_data: `xc:${KEY}:AB` }], ...draftButtons().slice(1)];
+  const { reply, calls } = await send(tap(`xc:${KEY}:AB`, queued));
+  assert.deepEqual(calls[0].body.inputs, { action: "cancel", key: KEY, choice: "", message_id: "55" });
+  assert.deepEqual(reply.reply_markup.inline_keyboard, draftButtons());
+});
+
+test("a failed Queue keeps the buttons and says so", async () => {
+  const { reply } = await send(tap(`xa:${KEY}:A`), { github: 403 });
+  assert.equal(reply.method, "answerCallbackQuery");
+  assert.equal(reply.show_alert, true);
+  assert.match(reply.text, /403/);
+});
+
+test("Queue taps from other chats or with bad data start nothing", async () => {
+  const stranger = await send(tap(`xa:${KEY}:A`, draftButtons(), 999));
+  assert.deepEqual([stranger.reply, stranger.calls.length], [null, 0]);
+  for (const data of [`xa:${KEY}:Z`, "xa:nothex:A", `xa:${KEY}:A;x`]) {
+    const { reply, calls } = await send(tap(data));
+    assert.equal(calls.length, 0);
+    assert.equal(reply.method, "answerCallbackQuery");
+  }
+});
+
+test("an old message without buttons is queued and only answered", async () => {
+  const { reply, calls } = await send(tap(`xa:${KEY}:A`, []));
+  assert.equal(calls.length, 1);
+  assert.equal(reply.method, "answerCallbackQuery");
+});

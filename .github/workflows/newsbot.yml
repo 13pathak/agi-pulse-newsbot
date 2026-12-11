@@ -34,6 +34,16 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Start the X poster
+        # Posts the next thread you queued in Telegram, if one is due (X_POSTER.md). Its own
+        # workflow, so a slow news run never delays a post. Off until x_posting.enabled.
+        if: ${{ github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if python x_poster.py --enabled; then gh workflow run x_post.yml -f action=post; fi
+
       - name: Run bot
         id: run_bot
         env:

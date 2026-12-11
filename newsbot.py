@@ -90,6 +90,9 @@ def save_state(state: dict, now: datetime, path: Path = STATE_PATH) -> None:
         eight_days = now - timedelta(days=8)
         state["triage"] = {k: v for k, v in state["triage"].items()
                            if datetime.fromisoformat(v["ts"]) > eight_days}
+    if "x_drafts" in state:   # threads the X poster may still be asked to post (x_poster.py)
+        state["x_drafts"] = {k: v for k, v in state["x_drafts"].items()
+                             if datetime.fromisoformat(v["ts"]) > two_days}
     path.parent.mkdir(parents=True, exist_ok=True)
     # Queued article dates are datetimes in memory and ISO strings on disk.
     serialized = json.dumps(state, indent=1, ensure_ascii=False,
@@ -1801,15 +1804,40 @@ def telegram_message(pick: dict, post: str, has_photo: bool = False, takes: dict
     return draft_text(pick, post, has_photo, handles=handles)
 
 
-def thread_buttons(post: str, takes: dict | None, lead: str, url: str) -> list[list[dict]]:
+def thread_buttons(post: str, takes: dict | None, lead: str, url: str,
+                   queue_key: str = "") -> list[list[dict]]:
     """Post buttons for whatever is post 1, then Read article. An X posting link opens a
-    new post, so only post 1 gets buttons; replies are copied from the message."""
+    new post, so only post 1 gets buttons; replies are copied from the message.
+    With `queue_key` (X posting is on, X_POSTER.md), a first row of Queue buttons hands
+    the thread to the X poster instead."""
     if takes and lead != "news":
         first = [{"text": f"✅ Post {letter} on X", "url": intent_url(t["text"])}
                  for letter, t in zip("ABCDEFGH", takes["posts"])]
     else:
         first = [{"text": "✅ Post 1/ on X" if takes else "✅ Post on X", "url": intent_url(post)}]
-    return [first, [{"text": "📖 Read article", "url": url}]]
+    rows = [first, [{"text": "📖 Read article", "url": url}]]
+    if queue_key:
+        rows.insert(0, queue_row(queue_key, queue_letters(takes)))
+    return rows
+
+
+def queue_letters(takes: dict | None) -> str:
+    """One letter per take to choose from, or N (the news post alone) without takes."""
+    return "ABCDEFGH"[:len(takes["posts"])] if takes and takes.get("posts") else "N"
+
+
+def queue_row(key: str, letters: str) -> list[dict]:
+    """The Queue buttons. relay/worker.js swaps this row for an Undo button when one is
+    pressed and builds the same row again on Undo, so keep the labels in step with it."""
+    return [{"text": "🤖 Queue for X" if letter == "N" else f"🤖 Queue {letter}",
+             "callback_data": f"xa:{key}:{letter}"} for letter in letters]
+
+
+def x_draft(pick: dict, post: str, takes: dict | None, lead: str, photo: str, now: datetime) -> dict:
+    """What the X poster needs to post a delivered story's thread (x_poster.py)."""
+    return {"headline": pick.get("headline") or pick["item"]["title"], "url": pick["item"]["url"],
+            "post": post, "takes": [t["text"] for t in takes["posts"]] if takes else [],
+            "lead": lead, "photo": photo, "ts": now.isoformat()}
 
 
 def draft_text(pick: dict, post: str, has_photo: bool, takes: dict | None = None,
@@ -2158,7 +2186,8 @@ def run(dry_run: bool = False, now: datetime | None = None,
         if takes and len(text) > TELEGRAM_TEXT_LIMIT:
             log.warning("thread message too long; sending the news draft alone: %s", pick["headline"])
             takes, text = None, telegram_message(pick, post, bool(photo), handles=handles)
-        buttons = thread_buttons(post, takes, lead, it["url"])
+        queue_key = pick["id"] if (config.get("x_posting") or {}).get("enabled") else ""
+        buttons = thread_buttons(post, takes, lead, it["url"], queue_key)
         try:
             try:
                 send_telegram(token, chat_id, text, buttons, photo)
@@ -2170,7 +2199,7 @@ def run(dry_run: bool = False, now: datetime | None = None,
                 log.warning("thread message rejected (%s); sending the news draft alone", e)
                 takes = None
                 pick.pop("takes_pack", None)
-                buttons = thread_buttons(post, None, lead, it["url"])
+                buttons = thread_buttons(post, None, lead, it["url"], queue_key)
                 send_telegram(token, chat_id, telegram_message(pick, post, bool(photo), handles=handles),
                               buttons, photo)
         except (TelegramError, requests.RequestException) as e:
@@ -2202,6 +2231,8 @@ def run(dry_run: bool = False, now: datetime | None = None,
         delivered += 1
         instant_sent += over_cap
         remember_story(state, pick, now)
+        if queue_key:   # the X poster looks the thread up here when Queue is pressed
+            state.setdefault("x_drafts", {})[queue_key] = x_draft(pick, post, takes, lead, photo, now)
         if takes:
             import article_details   # imported late: it imports this module
             article_details.record_takes(state, takes.get("entry_url") or takes["url"], now)
