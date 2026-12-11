@@ -1,7 +1,5 @@
 {
  "seen": {
-  "4ffe6035cc77ea30": "2026-12-04T09:37:21.543575+00:00",
-  "ca008744f3215082": "2026-12-04T09:37:21.543575+00:00",
   "f2c7f3260d3ae6c0": "2026-12-04T10:07:30.334422+00:00",
   "e6928d919a04a2d5": "2026-12-04T10:07:30.334422+00:00",
   "b76856441d214975": "2026-12-04T10:07:30.334422+00:00",
@@ -1750,20 +1748,10 @@
   "7cb0ae73571edf70": "2026-12-11T09:15:47.912476+00:00",
   "b378247632d704ac": "2026-12-11T09:15:47.912476+00:00",
   "c5732a93a8de8dd0": "2026-12-11T09:31:03.497295+00:00",
-  "5d41e17fd5c1f76b": "2026-12-11T09:31:03.497295+00:00"
+  "5d41e17fd5c1f76b": "2026-12-11T09:31:03.497295+00:00",
+  "abc28a89986a1bdf": "2026-12-11T09:45:47.619292+00:00"
  },
  "covered": [
-  {
-   "headline": "Slice raises $100 million to build AI-native bank",
-   "ts": "2026-12-09T09:45:45.845967+00:00",
-   "importance": 7,
-   "decision": 2.22,
-   "support": 0.78,
-   "post": "Indian digital banking startup Slice raised $100 million in funding from Goodwater Capital and Neo Group. The company plans to use the capital to scale its banking business into an AI-native bank.",
-   "source": "MediaNama",
-   "url": "https://www.medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank/",
-   "category": "news"
-  },
   {
    "headline": "TCS selected to build AI-enabled portal for BIS",
    "ts": "2026-12-09T10:15:47.368984+00:00",
@@ -3083,11 +3071,22 @@
    "source": "Entrackr",
    "url": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843",
    "category": "news"
+  },
+  {
+   "headline": "BAAI and Peking University introduce StreamDLM video models",
+   "ts": "2026-12-11T09:45:47.619292+00:00",
+   "importance": 7,
+   "decision": 1.69,
+   "support": 0.94,
+   "post": "BAAI and Peking University released StreamDLM, a streaming video model based on diffusion language modeling. The 4B and 8B models recorded first-token latencies under 101 milliseconds in single-card tests across nine chip platforms.",
+   "source": "LeiPhone",
+   "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 30
+  "count": 31
  },
  "pages": {
   "https://epoch.ai/publications/inference-performance-index": {
@@ -6079,38 +6078,36 @@
  },
  "pending": [
   {
-   "id": "abc28a89986a1bdf",
+   "id": "544531798fd9b7e9",
    "item": {
-    "id": "abc28a89986a1bdf",
-    "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
-    "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
-    "source": "LeiPhone",
-    "image": "",
-    "snippet": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。在未做任何量化的原生 BF16 单卡实测中，StreamDLM-4B 首字延迟压进 97.5 ms、吞吐达 194.4 tokens/s、峰值显存 19.0 GB；8B 首字延迟 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。通过FlagOS技术栈的优化，进一步在华为昇腾910B、910C、沐曦C550、平头哥及英伟达A100的单卡上实现视频输入到首字节输出时延压缩到百毫秒以内，并完成了该模型在9款芯片上的适配。 机械臂刚把一件物体放进袋里，旁边的人随口问一句“桌上还剩什么”；戴上 AI 眼镜在陌生商场穿行，边走边随时打断追问路线与刚才路过的地标；让助手安静盯着画面变化，只在关键节点出现时开口提醒。这些在人眼看来再自然不过的实时视觉交互，却是物理AI的关键核心能力之一，也是当前多模态模型走向物理世界最难跨过的一道门槛。 现实世界的画面持续流动，不会等待模型逐字吐完上一帧的描述。过去一年，主流流式视频模型大多沿用自回归（AR）串行解码路线，通过外挂事件检测器、大幅抽帧或量化剪枝来缓解延迟；但逐字生成的计算特性决定了回复越长、等待越久，响应速度、交互准确率与单卡显存开销很难同时兼得。 近日，北京智源人工智能研究院（以下简称「智源研究院」）联合北京大学，正式发布 StreamDLM，这是业内首个基于…",
-    "published": "2026-12-11T07:24:00+00:00",
-    "images": false,
+    "id": "544531798fd9b7e9",
+    "title": "West Bengal Prepares to Roll Out GCC, Data Centre Policies Soon",
+    "url": "https://analyticsindiamag.com/ai-news/west-bengal-to-roll-out-gcc-data-centre-policies-soon-says-it-minister",
+    "source": "Analytics India Magazine",
+    "image": "https://analyticsindiamag.com/cdn-cgi/image/width=1600,quality=60,format=auto,fit=scale-down/https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1787889055312-jkkxpf.webp",
+    "snippet": "West Bengal is preparing dedicated policies for global capability centres (GCCs) and artificial intelligence (AI) and data centres as it seeks to attract technology investments and position itself as a destination for high-value technology operations. The draft policies are ready and will be rolled out soon, state IT minister Kalyan Chakraborti said on December 9, according to a report by The Time…",
+    "published": "2026-12-11T09:38:27+00:00",
+    "images": true,
     "category": "news",
-    "language": "zh",
     "source_cap": 3
    },
    "related": [],
    "importance": 7,
-   "urgency": "timely",
-   "headline": "BAAI and Peking University introduce StreamDLM video models",
-   "post": "BAAI and Peking University released StreamDLM, a streaming video model based on diffusion language modeling. The 4B and 8B models recorded first-token latencies under 101 milliseconds in single-card tests across nine chip platforms.",
-   "editor_note": "Verify public availability and licensing of weights or code for the 4B and 8B models.",
+   "urgency": "routine",
+   "headline": "West Bengal prepares draft AI and data center policies",
+   "post": "West Bengal has prepared draft policies for AI, data centers, and global capability centers, state IT Minister Kalyan Chakraborti said. The policies will be rolled out soon.",
+   "editor_note": "Verify when the draft policy text will be published for public feedback.",
    "tag": [
-    "BAAI",
-    "Peking University"
+    "Kalyan Chakraborti"
    ],
-   "region": "china",
-   "support": 0.94,
-   "published_at": "2026-12-11T07:24:00+00:00",
-   "first_seen_at": "2026-12-11T09:31:03.497295+00:00",
-   "expires_at": "2026-12-12T19:24:00+00:00",
-   "decision": 1.69,
-   "priority": 8.00451,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+   "region": "india",
+   "support": 0.93,
+   "published_at": "2026-12-11T09:38:27+00:00",
+   "first_seen_at": "2026-12-11T09:45:47.619292+00:00",
+   "expires_at": "2026-12-12T21:38:27+00:00",
+   "decision": 1.92,
+   "priority": 7.6366,
+   "selection_reason": "Editorial importance; India story, few accounts cover it"
   }
  ],
  "details_queue": [
@@ -6158,10 +6155,18 @@
    "summary": "Quantum computing and artificial intelligence startup QpiAI has raised Rs 50 crore in a round led by Pennives Venture, with participation from Kailash Ramanlal Jhaveri & Swapnil Dhondu Goriwale, Riverstone Holding, and others. The board at QpiAI has allotted 10,793 compulsory convertible debentures (CCDs) at a face value of Rs 46,320 each, to raise the aforesaid amount, according to its regulatory…",
    "queued_at": "2026-12-11T09:31:03.497295+00:00",
    "long": true
+  },
+  {
+   "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+   "source": "LeiPhone",
+   "kind": "takes",
+   "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+   "summary": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。在未做任何量化的原生 BF16 单卡实测中，StreamDLM-4B 首字延迟压进 97.5 ms、吞吐达 194.4 tokens/s、峰值显存 19.0 GB；8B 首字延迟 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。通过FlagOS技术栈的优化，进一步在华为昇腾910B、910C、沐曦C550、平头哥及英伟达A100的单卡上实现视频输入到首字节输出时延压缩到百毫秒以内，并完成了该模型在9款芯片上的适配。 机械臂刚把一件物体放进袋里，旁边的人随口问一句“桌上还剩什么”；戴上 AI 眼镜在陌生商场穿行，边走边随时打断追问路线与刚才路过的地标；让助手安静盯着画面变化，只在关键节点出现时开口提醒。这些在人眼看来再自然不过的实时视觉交互，却是物理AI的关键核心能力之一，也是当前多模态模型走向物理世界最难跨过的一道门槛。 现实世界的画面持续流动，不会等待模型逐字吐完上一帧的描述。过去一年，主流流式视频模型大多沿用自回归（AR）串行解码路线，通过外挂事件检测器、大幅抽帧或量化剪枝来缓解延迟；但逐字生成的计算特性决定了回复越长、等待越久，响应速度、交互准确率与单卡显存开销很难同时兼得。 近日，北京智源人工智能研究院（以下简称「智源研究院」）联合北京大学，正式发布 StreamDLM，这是业内首个基于…",
+   "queued_at": "2026-12-11T09:45:47.619292+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://www.leiphone.com/category/yanxishe/e60A2os7y71EKeLI.html": "2026-11-27T09:38:50.448745+00:00",
   "https://36kr.com/p/4086249473534598?f=rss": "2026-11-27T10:08:38.044592+00:00",
   "https://www.medianama.com/2026/11/223-ai-author-indian-copyright-law-delhi-hc": "2026-11-27T11:11:50.056798+00:00",
   "https://inc42.com/buzz/kabeer-biswas-m-raises-9-mn-led-by-rtp-global": "2026-11-27T11:39:30.672677+00:00",
@@ -6608,91 +6613,6 @@
   "takes": 50
  },
  "triage": {
-  "99852b7eb241239d": {
-   "imp": 1.87,
-   "ai": 0.79,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "97d58df72f2c98a5": {
-   "imp": 0.28,
-   "ai": 0.09,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "f9965941e0ac47d2": {
-   "imp": 0.45,
-   "ai": 0.19,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "863039a6b3a91de7": {
-   "imp": 2.14,
-   "ai": 0.96,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "5d4ffc5ec4926949": {
-   "imp": 0.19,
-   "ai": 0.05,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "bf1cc3779d0ebff5": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "cb87bd795c722290": {
-   "imp": 0.22,
-   "ai": 0.04,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "dd2a85548f893a6b": {
-   "imp": 0.14,
-   "ai": 0.02,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "8db90f83cf91f341": {
-   "imp": 0.14,
-   "ai": 0.03,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "040fc51e85196fb9": {
-   "imp": 0.1,
-   "ai": 0.01,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "265a672d74582416": {
-   "imp": 0.14,
-   "ai": 0.03,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "0793751dde008b96": {
-   "imp": 0.19,
-   "ai": 0.03,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "991735512a80492f": {
-   "imp": 0.31,
-   "ai": 0.06,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "351d7706eec72168": {
-   "imp": 0.49,
-   "ai": 0.05,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "f6d57aa8341e9d7e": {
-   "imp": 0.16,
-   "ai": 0.04,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "fbea5c05a4fa55bf": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
-  "a622967b778de4cc": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-03T09:37:34.805475+00:00"
-  },
   "812f09f5e313c049": {
    "imp": 1.13,
    "ai": 0.82,
@@ -28642,6 +28562,41 @@
    "imp": 0.16,
    "ai": 0.04,
    "ts": "2026-12-11T09:31:03.497295+00:00"
+  },
+  "544531798fd9b7e9": {
+   "imp": 1.92,
+   "ai": 0.87,
+   "ts": "2026-12-11T09:45:47.619292+00:00"
+  },
+  "66ff4f1c2796253d": {
+   "imp": 0.28,
+   "ai": 0.03,
+   "ts": "2026-12-11T09:45:47.619292+00:00"
+  },
+  "62599e7845bda57a": {
+   "imp": 0.6,
+   "ai": 0.12,
+   "ts": "2026-12-11T09:45:47.619292+00:00"
+  },
+  "e90a9b74840503a5": {
+   "imp": 1.29,
+   "ai": 0.39,
+   "ts": "2026-12-11T09:45:47.619292+00:00"
+  },
+  "4a2638d8ee6bd410": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-11T09:45:47.619292+00:00"
+  },
+  "18b17acc60488dd4": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-11T09:45:47.619292+00:00"
+  },
+  "c93bb3438e4b28ed": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-11T09:45:47.619292+00:00"
   }
  }
 }
