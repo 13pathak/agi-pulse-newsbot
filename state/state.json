@@ -1714,7 +1714,9 @@
   "a6b30094c941e435": "2026-12-11T17:31:03.909053+00:00",
   "b0b52ff6c2c68097": "2026-12-11T17:31:03.909053+00:00",
   "488e04c8a41835e4": "2026-12-11T17:31:03.909053+00:00",
-  "141e939dbc3903aa": "2026-12-11T17:31:03.909053+00:00"
+  "141e939dbc3903aa": "2026-12-11T17:31:03.909053+00:00",
+  "ffb7b29c78a7b309": "2026-12-11T17:45:46.984888+00:00",
+  "e9e709dd7903baff": "2026-12-11T17:45:46.984888+00:00"
  },
  "covered": [
   {
@@ -3036,19 +3038,24 @@
    "source": "QbitAI",
    "url": "https://www.qbitai.com/2026/12/516558.html",
    "category": "news"
+  },
+  {
+   "headline": "Mozilla finds 146 Firefox bugs using GPT-6 Cyber",
+   "ts": "2026-12-11T17:45:46.984888+00:00",
+   "importance": 8,
+   "decision": 1.8,
+   "support": 0.93,
+   "post": "Mozilla reported finding 146 Firefox bugs during three weeks of testing with GPT-6 Cyber. Engineers review the findings and fixes before deployment.",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 47
+  "count": 48
  },
  "pages": {
-  "https://claude.com/resources/articles/interactive-connectors-full-tool": {
-   "title": "Open your apps in Claude and work in them together",
-   "desc": "Interactive connectors can now open beside your chat or full screen, so you and Claude can work in the same tool, where the connector supports it.",
-   "image": "https://claude.com/resources/articles/interactive-connectors-full-tool/opengraph-image/og",
-   "published": "2026-11-10T00:00:00+00:00"
-  },
   "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude": {
    "title": "How Curative is building a national provider network with agents on Claude",
    "desc": "How Curative built a hierarchy of agents on Claude to sign provider contracts about 50 times faster than its team did in 2025.",
@@ -6028,42 +6035,15 @@
    "desc": "攻坚整机推理、端云协同与内生安全三道关",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/12/516452.html": {
+   "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+   "desc": "通用智能正在从屏幕走向物理世界",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [
-  {
-   "id": "e9e709dd7903baff",
-   "item": {
-    "id": "e9e709dd7903baff",
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "source": "OpenAI",
-    "image": "",
-    "snippet": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-    "published": "2026-12-11T00:00:00+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Mozilla finds 146 Firefox bugs using GPT-6 Cyber",
-   "post": "Mozilla reported finding 146 Firefox bugs during three weeks of testing with GPT-6 Cyber. Engineers review the findings and fixes before deployment.",
-   "editor_note": "Verify whether Mozilla published a detailed technical report or just the top-line bug count from OpenAI's announcement.",
-   "tag": [
-    "OpenAI",
-    "Mozilla"
-   ],
-   "region": "global",
-   "support": 0.93,
-   "published_at": "2026-12-11T00:00:00+00:00",
-   "first_seen_at": "2026-12-11T17:31:03.909053+00:00",
-   "expires_at": "2026-12-13T00:00:00+00:00",
-   "decision": 1.8,
-   "priority": 7.735047,
-   "selection_reason": "Editorial importance"
-  },
   {
    "id": "d857315e05b9f9cb",
    "item": {
@@ -6094,7 +6074,7 @@
    "first_seen_at": "2026-12-11T17:15:58.787042+00:00",
    "expires_at": "2026-12-13T02:12:47+00:00",
    "decision": 1.84,
-   "priority": 7.53725,
+   "priority": 7.545767,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -6126,8 +6106,8 @@
    "first_seen_at": "2026-12-11T16:15:47.676323+00:00",
    "expires_at": "2026-12-13T04:10:27+00:00",
    "decision": 1.34,
-   "priority": 6.987752,
-   "selection_reason": "Editorial importance; waiting 1.3h"
+   "priority": 6.996269,
+   "selection_reason": "Editorial importance; waiting 1.5h"
   },
   {
    "id": "da265506425ab8b8",
@@ -6159,7 +6139,7 @@
    "first_seen_at": "2026-12-11T17:15:58.787042+00:00",
    "expires_at": "2026-12-12T17:29:48+00:00",
    "decision": 1.87,
-   "priority": 6.805128,
+   "priority": 6.813646,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -6360,6 +6340,15 @@
    "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
    "summary": "“部分前沿研究能力超出预期”",
    "queued_at": "2026-12-11T17:31:03.909053+00:00",
+   "long": true
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "source": "OpenAI",
+   "kind": "takes",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "queued_at": "2026-12-11T17:45:46.984888+00:00",
    "long": true
   }
  ],
