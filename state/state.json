@@ -1741,20 +1741,12 @@
   "da265506425ab8b8": "2026-12-11T19:15:52.042246+00:00",
   "73296596269d8c9c": "2026-12-11T19:31:04.620928+00:00",
   "8ffcff837b51c307": "2026-12-11T19:31:04.620928+00:00",
-  "a42789ab3b1585ba": "2026-12-11T19:31:04.620928+00:00"
+  "a42789ab3b1585ba": "2026-12-11T19:31:04.620928+00:00",
+  "e2261800adb9cea9": "2026-12-11T19:45:48.783672+00:00",
+  "23aa0b34d0f9e62c": "2026-12-11T19:45:48.783672+00:00",
+  "5500ca9b28f65598": "2026-12-11T19:45:48.783672+00:00"
  },
  "covered": [
-  {
-   "headline": "Pocket FM adopts ElevenLabs tools for audio series",
-   "ts": "2026-12-09T19:45:58.546222+00:00",
-   "importance": 8,
-   "decision": 1.51,
-   "support": 0.93,
-   "post": "Pocket FM uses ElevenLabs tools across four Indian languages to produce audio series. The platform generates over fifty billion characters using the system.",
-   "source": "ElevenLabs",
-   "url": "https://elevenlabs.io/blog/pocket-fm",
-   "category": "primary"
-  },
   {
    "headline": "Cars24 deploys ElevenLabs voice agents for retail",
    "ts": "2026-12-09T20:15:49.067963+00:00",
@@ -3096,11 +3088,22 @@
    "source": "QbitAI",
    "url": "https://www.qbitai.com/2026/12/516523.html",
    "category": "news"
+  },
+  {
+   "headline": "Midjourney releases V9 update with expanded prompt handling",
+   "ts": "2026-12-11T19:45:48.783672+00:00",
+   "importance": 8,
+   "decision": 2.05,
+   "support": 0.93,
+   "post": "Midjourney has released its V9 image model across all user accounts. The update adds support for longer prompts, typography generation, diagrams, a Thinking mode, and a 4K upscaler.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude": {
@@ -6090,26 +6093,41 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "891a234f842e927b",
+   "item": {
+    "id": "891a234f842e927b",
+    "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+    "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development once it starts feeding on itself. The article Nearly every scenario in Anthropic's …",
+    "published": "2026-12-11T19:28:21+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Anthropic researchers publish economic model on AI acceleration",
+   "post": "Anthropic researchers and a Stanford professor have published an economic study examining AI progress acceleration. The model projects that AI capabilities could exceed human experts by late 2028 under multiple scenarios.",
+   "editor_note": "Check the study for specific assumptions regarding compute constraints and economic variables used in the forecasting model.",
+   "tag": [
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.91,
+   "published_at": "2026-12-11T19:28:21+00:00",
+   "first_seen_at": "2026-12-11T19:45:48.783672+00:00",
+   "expires_at": "2026-12-13T07:28:21+00:00",
+   "decision": 2.0,
+   "priority": 7.658582,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [
-  {
-   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-   "source": "CNBC",
-   "kind": "takes",
-   "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-   "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
-   "queued_at": "2026-12-11T12:31:06.458617+00:00",
-   "long": true
-  },
-  {
-   "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
-   "source": "South China Morning Post",
-   "kind": "takes",
-   "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-   "summary": "Leading figures in China’s artificial intelligence industry have spoken out against proposed US restrictions that would require real-name “know your customer” (KYC) verification for users downloading and accessing Chinese open-weight AI models in the United States. Ryan Lee, open-source lead at Shanghai-based company MiniMax, wrote in a social media post on Thursday that the proposal would hit stu…",
-   "queued_at": "2026-12-11T12:45:58.296133+00:00",
-   "long": true
-  },
   {
    "url": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
    "source": "LeiPhone",
@@ -6650,12 +6668,15 @@
   "https://analyticsindiamag.com/ai-news/51-of-indian-business-leaders-expect-ai-returns-within-12-months-accenture": "2026-12-11T19:17:45.380211+00:00",
   "https://www.medianama.com/2026/12/223-rbi-voluntary-ai-guidance-agentic-ai": "2026-12-11T19:17:45.380211+00:00",
   "https://www.bloomberg.com/news/newsletters/2026-12-11/china-drafts-ai-rules-barring-humanoid-robots-from-forming-emotional-bonds": "2026-12-11T19:31:42.286839+00:00",
-  "https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html": "2026-12-11T19:31:42.286839+00:00"
+  "https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html": "2026-12-11T19:31:42.286839+00:00",
+  "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator": "2026-12-11T19:45:48.783672+00:00",
+  "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html": "2026-12-11T19:48:48.218840+00:00",
+  "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector": "2026-12-11T19:48:48.218840+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 14
+  "takes": 17
  },
  "triage": {
   "8c828a4521aedf66": {
@@ -28557,6 +28578,41 @@
    "imp": 2.77,
    "ai": 0.99,
    "ts": "2026-12-11T19:31:04.620928+00:00"
+  },
+  "5500ca9b28f65598": {
+   "imp": 2.05,
+   "ai": null,
+   "ts": "2026-12-11T19:45:48.783672+00:00"
+  },
+  "891a234f842e927b": {
+   "imp": 2.0,
+   "ai": null,
+   "ts": "2026-12-11T19:45:48.783672+00:00"
+  },
+  "23aa0b34d0f9e62c": {
+   "imp": 1.37,
+   "ai": 0.86,
+   "ts": "2026-12-11T19:45:48.783672+00:00"
+  },
+  "e2261800adb9cea9": {
+   "imp": 1.85,
+   "ai": 0.95,
+   "ts": "2026-12-11T19:45:48.783672+00:00"
+  },
+  "5af545e55dddad8a": {
+   "imp": 1.41,
+   "ai": 0.21,
+   "ts": "2026-12-11T19:45:48.783672+00:00"
+  },
+  "4ad7b57d6d924a09": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-11T19:45:48.783672+00:00"
+  },
+  "50553d930b138bdf": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-11T19:45:48.783672+00:00"
   }
  },
  "x_drafts": {
@@ -28732,6 +28788,47 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-11T19:31:42.286839+00:00"
+  },
+  "5500ca9b28f65598": {
+   "headline": "Midjourney releases V9 update with expanded prompt handling",
+   "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+   "post": "Midjourney has released its V9 image model across all user accounts. The update adds support for longer prompts, typography generation, diagrams, a Thinking mode, and a 4K upscaler.",
+   "takes": [
+    "Midjourney released its V9 model with a new editing system to keep characters consistent across scenes, which is a real step forward. But whether face consistency holds up across vastly different lighting conditions and angles is still unproven in practice.",
+    "Can live previews actually keep up while typing complex prompts? Midjourney updated its site alongside V9 to show image generation in real time as text enters the prompt bar.",
+    "Midjourney released V9 with a 4K upscaler to replace its older 2K model. Doubling output resolution without shifting composition is tough."
+   ],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/modjourney_v9_art-scaled-1.jpg",
+   "ts": "2026-12-11T19:45:48.783672+00:00"
+  },
+  "b56815d7f689b753": {
+   "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Nscale signed over $100 billion in deals but paused construction in West Virginia. That contract total looks huge next to its $6.4 billion in active bookings.",
+    "Nscale paused construction at its Monarch data center campus because it lacks full financing. Doubtful that lenders will back an 8 gigawatt build right now.",
+    "Nscale did sign over $100 billion in long-term contracts and landed an Anthropic lease worth up to $44.6 billion for its West Virginia site. Yet the company is pausing construction and pushing its IPO to 2027."
+   ],
+   "lead": "take",
+   "photo": "https://image.cnbcfm.com/api/v1/image/108365083-1789755531776-gettyimages-2266843677-NVIDIA_GTC.jpeg?v=1789755572&w=1920&h=1080",
+   "ts": "2026-12-11T19:48:48.218840+00:00"
+  },
+  "1d9763c9584c6a3d": {
+   "headline": "China’s AI sector pushes back on US ‘know your customer’ bill for open models",
+   "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "MiniMax open-source lead Ryan Lee claims a proposed US user verification rule for Chinese models mostly burdens students while doing nothing to block bad actors.",
+    "An identity check on open models hurts researchers more than bad actors. That is the view from MiniMax open-source lead Ryan Lee regarding the US know your customer bill targeting Chinese models.",
+    "MiniMax open-source lead Ryan Lee says a US bill requiring user checks for Chinese models hits small businesses instead of stopping bad actors."
+   ],
+   "lead": "take",
+   "photo": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/11/2a0db19a-4746-4f22-8483-eeddf8c12628_5f5d6ae8.jpg?itok=K1DkmhMg&v=1796979409",
+   "ts": "2026-12-11T19:48:48.218840+00:00"
   }
  }
 }
