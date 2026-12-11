@@ -122,7 +122,8 @@ def git_push(message: str) -> bool:
     """Commit the poster's files and push them; False if the push did not succeed."""
     def git(*args: str) -> bool:
         return subprocess.run(["git", *args], cwd=ROOT).returncode == 0
-    if not git("add", "-A", "state/x_posted.json", "state/x_approvals"):
+    # The folder, not the two names: git refuses a path that doesn't exist yet (no tap so far).
+    if not git("add", "-A", "--", "state/"):
         return False
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode == 0:
         return True
