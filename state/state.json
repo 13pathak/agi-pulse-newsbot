@@ -1749,20 +1749,10 @@
   "4f7ad91ce8fe87db": "2026-12-11T20:01:26.352540+00:00",
   "891a234f842e927b": "2026-12-11T20:01:26.352540+00:00",
   "8176e92ea46f9b60": "2026-12-11T20:15:52.308598+00:00",
-  "fd3fb98aad2ddffb": "2026-12-11T20:15:52.308598+00:00"
+  "fd3fb98aad2ddffb": "2026-12-11T20:15:52.308598+00:00",
+  "b0025669de6c82d2": "2026-12-11T20:31:06.434070+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI text watermarking reliability testing results",
-   "ts": "2026-12-09T20:31:04.068781+00:00",
-   "importance": 7,
-   "decision": 1.44,
-   "support": 0.9,
-   "post": "OpenAI reports its textGrain watermark detects unedited GPT-5.4 samples at about 90 percent accuracy. Removing 20 percent of words reduces detection to 47 percent.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
-   "category": "news"
-  },
   {
    "headline": "Urban Company scales partner support with ElevenLabs voice agents",
    "ts": "2026-12-09T21:01:19.626328+00:00",
@@ -3104,11 +3094,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI releases GPT-6.3 Astra model with native motion and sound perception",
+   "ts": "2026-12-11T20:31:06.434070+00:00",
+   "importance": 9,
+   "decision": 2.94,
+   "support": 0.96,
+   "post": "OpenAI has released the GPT-6.3 Astra AI model. The company stated that the new system can directly perceive motion and sound.",
+   "source": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://openai.com/index/gilbert-tobin-sam-nickless": {
@@ -6101,24 +6102,6 @@
  "pending": [],
  "details_queue": [
   {
-   "url": "https://www.livemint.com/technology/indian-army-made-chinese-to-english-ai-tech-showcased-at-defence-exhibition-11797005228111.html",
-   "source": "Mint",
-   "kind": "takes",
-   "title": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition",
-   "summary": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition",
-   "queued_at": "2026-12-11T16:31:05.681534+00:00",
-   "long": true
-  },
-  {
-   "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
-   "source": "The Decoder",
-   "kind": "takes",
-   "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
-   "summary": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't published company-wide totals. The article OpenAI's first usage figures show that a tiny slice of heavy users is driving AI'…",
-   "queued_at": "2026-12-11T16:45:49.648038+00:00",
-   "long": true
-  },
-  {
    "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
    "source": "The Guardian",
    "kind": "takes",
@@ -6612,12 +6595,15 @@
   "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html": "2026-12-11T20:02:07.896503+00:00",
   "https://www.businessinsider.com/gavin-newsom-new-ai-safety-measures-final-days-office-2026-12": "2026-12-11T20:02:07.896503+00:00",
   "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": "2026-12-11T20:16:14.495075+00:00",
-  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": "2026-12-11T20:16:14.495075+00:00"
+  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": "2026-12-11T20:16:14.495075+00:00",
+  "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology": "2026-12-11T20:31:06.434070+00:00",
+  "https://www.livemint.com/technology/indian-army-made-chinese-to-english-ai-tech-showcased-at-defence-exhibition-11797005228111.html": "2026-12-11T20:31:46.545533+00:00",
+  "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load": "2026-12-11T20:31:46.545533+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 22
+  "takes": 25
  },
  "triage": {
   "8c828a4521aedf66": {
@@ -28579,6 +28565,16 @@
    "imp": 1.67,
    "ai": null,
    "ts": "2026-12-11T20:15:52.308598+00:00"
+  },
+  "b0025669de6c82d2": {
+   "imp": 2.94,
+   "ai": 0.98,
+   "ts": "2026-12-11T20:31:06.434070+00:00"
+  },
+  "1e4d5e6e8a334c97": {
+   "imp": 0.13,
+   "ai": 0.05,
+   "ts": "2026-12-11T20:31:06.434070+00:00"
   }
  },
  "x_drafts": {
@@ -28864,6 +28860,47 @@
    "lead": "take",
    "photo": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png",
    "ts": "2026-12-11T20:16:14.495075+00:00"
+  },
+  "b0025669de6c82d2": {
+   "headline": "OpenAI releases GPT-6.3 Astra model with native motion and sound perception",
+   "url": "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology",
+   "post": "OpenAI has released the GPT-6.3 Astra AI model. The company stated that the new system can directly perceive motion and sound.",
+   "takes": [
+    "OpenAI released the GPT-6.3 Astra model during a year-end revenue push with direct motion perception. Latency numbers under load are still missing from the announcement.",
+    "How reliable is direct motion perception on a live stream? OpenAI released GPT-6.3 Astra with that exact feature during a revenue push. Edge cases will break it fast.",
+    "OpenAI released GPT-6.3 Astra to boost revenue. Pricing details were left out of the announcement entirely."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-11T20:31:06.434070+00:00"
+  },
+  "16505ca805a7734b": {
+   "headline": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition | Mint",
+   "url": "https://www.livemint.com/technology/indian-army-made-chinese-to-english-ai-tech-showcased-at-defence-exhibition-11797005228111.html",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "The Indian Army deployed DAO Bhasha Setu for border patrols. Local models often struggle with complex dialects without cloud compute.",
+    "How reliable is offline translation during field operations? The Indian Army deployed DAO Bhasha Setu for patrols in the eastern sector.",
+    "Offline AI translation needs proven hardware reliability in the field. The Indian Army deployed DAO Bhasha Setu for border patrols."
+   ],
+   "lead": "take",
+   "photo": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
+   "ts": "2026-12-11T20:31:46.545533+00:00"
+  },
+  "ed019b9e34ccca07": {
+   "headline": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+   "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "OpenAI released its first usage figures showing a median ChatGPT request uses 0.33 watt-hours. The data omits training costs and data center construction.",
+    "OpenAI released data showing a median ChatGPT request uses 0.33 watt-hours, changing how developers view background task costs.",
+    "OpenAI reported that a median ChatGPT request uses 0.33 watt-hours of electricity, showing how everyday prompts mask heavy background compute."
+   ],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png",
+   "ts": "2026-12-11T20:31:46.545533+00:00"
   }
  }
 }
