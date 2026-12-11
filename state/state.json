@@ -1750,20 +1750,11 @@
   "891a234f842e927b": "2026-12-11T20:01:26.352540+00:00",
   "8176e92ea46f9b60": "2026-12-11T20:15:52.308598+00:00",
   "fd3fb98aad2ddffb": "2026-12-11T20:15:52.308598+00:00",
-  "b0025669de6c82d2": "2026-12-11T20:31:06.434070+00:00"
+  "b0025669de6c82d2": "2026-12-11T20:31:06.434070+00:00",
+  "034d249c0836a239": "2026-12-11T21:01:19.725413+00:00",
+  "3e6302f57c083270": "2026-12-11T21:01:19.725413+00:00"
  },
  "covered": [
-  {
-   "headline": "Urban Company scales partner support with ElevenLabs voice agents",
-   "ts": "2026-12-09T21:01:19.626328+00:00",
-   "importance": 8,
-   "decision": 1.85,
-   "support": 0.86,
-   "post": "Urban Company resolves 86 percent of customer queries and 55 percent of partner experience queries using AI agents built by ElevenLabs.",
-   "source": "ElevenLabs",
-   "url": "https://elevenlabs.io/blog/urbancompany",
-   "category": "primary"
-  },
   {
    "headline": "Broadcom reports Q4 AI chip revenue surging to $22.3 billion",
    "ts": "2026-12-09T21:31:02.124828+00:00",
@@ -6102,24 +6093,6 @@
  "pending": [],
  "details_queue": [
   {
-   "url": "https://www.qbitai.com/2026/12/516558.html",
-   "source": "QbitAI",
-   "kind": "takes",
-   "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-   "summary": "“部分前沿研究能力超出预期”",
-   "queued_at": "2026-12-11T17:31:03.909053+00:00",
-   "long": true
-  },
-  {
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "source": "OpenAI",
-   "kind": "takes",
-   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-   "queued_at": "2026-12-11T17:45:46.984888+00:00",
-   "long": true
-  },
-  {
    "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
    "source": "The Decoder",
    "kind": "takes",
@@ -6582,12 +6555,14 @@
   "https://www.livemint.com/technology/indian-army-made-chinese-to-english-ai-tech-showcased-at-defence-exhibition-11797005228111.html": "2026-12-11T20:31:46.545533+00:00",
   "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load": "2026-12-11T20:31:46.545533+00:00",
   "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution": "2026-12-11T20:45:57.103500+00:00",
-  "https://www.qbitai.com/2026/12/516515.html": "2026-12-11T20:45:57.103500+00:00"
+  "https://www.qbitai.com/2026/12/516515.html": "2026-12-11T20:45:57.103500+00:00",
+  "https://www.qbitai.com/2026/12/516558.html": "2026-12-11T21:01:45.354903+00:00",
+  "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T21:01:45.354903+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 27
+  "takes": 29
  },
  "triage": {
   "8c828a4521aedf66": {
@@ -28564,6 +28539,16 @@
    "imp": 0.43,
    "ai": 0.45,
    "ts": "2026-12-11T20:45:48.027417+00:00"
+  },
+  "3e6302f57c083270": {
+   "imp": 0.4,
+   "ai": null,
+   "ts": "2026-12-11T21:01:19.725413+00:00"
+  },
+  "034d249c0836a239": {
+   "imp": 2.9,
+   "ai": null,
+   "ts": "2026-12-11T21:01:19.725413+00:00"
   }
  },
  "x_drafts": {
@@ -28918,6 +28903,34 @@
    "lead": "take",
    "photo": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "ts": "2026-12-11T20:45:57.103500+00:00"
+  },
+  "8dda543c0d81c8aa": {
+   "headline": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+   "url": "https://www.qbitai.com/2026/12/516558.html",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "MiniMax opened internal testing for its MIM model to trusted research institutions after finding capabilities that exceeded team expectations. Independent audits of the actual code generation remain missing.",
+    "How reliable are models at finding unknown code defects? MiniMax started internal testing of its MIM model to give researchers access to pre-release cryptography capabilities.",
+    "MiniMax launched internal testing for its MIM model, giving cryptography researchers direct access to models that solved 55 previously unsolved challenge instances."
+   ],
+   "lead": "take",
+   "photo": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "ts": "2026-12-11T21:01:45.354903+00:00"
+  },
+  "30e8fa6d825da1e2": {
+   "headline": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Mozilla found 146 Firefox bugs using GPT-6 Cyber. True that agentic workflows caught real issues, but how much human review each patch needed is unclear.",
+    "Mozilla deployed GPT-6 Cyber inside an agentic workflow to uncover 146 Firefox bugs across three weeks of testing, and human engineers still have to manually verify every single patch before it merges into the codebase.",
+    "Mozilla found 146 Firefox bugs with GPT-6 Cyber, an eightfold increase in discoveries compared to 2025."
+   ],
+   "lead": "take",
+   "photo": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+   "ts": "2026-12-11T21:01:45.354903+00:00"
   }
  }
 }
