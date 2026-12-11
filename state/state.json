@@ -1,17 +1,5 @@
 {
  "seen": {
-  "53d1c65e46ae225b": "2026-12-04T13:07:22.447366+00:00",
-  "46c796f098363dee": "2026-12-04T13:07:22.447366+00:00",
-  "fb86534a965d9930": "2026-12-04T13:07:22.447366+00:00",
-  "ae85d29205c72760": "2026-12-04T13:07:22.447366+00:00",
-  "c26e41a9b9ebb543": "2026-12-04T13:07:22.447366+00:00",
-  "676797450788162f": "2026-12-04T13:07:22.447366+00:00",
-  "66e831584c76711e": "2026-12-04T13:07:22.447366+00:00",
-  "9359b9ce38cd7697": "2026-12-04T13:07:22.447366+00:00",
-  "902560b67640bb18": "2026-12-04T13:07:22.447366+00:00",
-  "2877e727c6696b68": "2026-12-04T13:07:22.447366+00:00",
-  "0c2fa4a6125cffae": "2026-12-04T13:07:22.447366+00:00",
-  "e3eb6b2fdd64de0b": "2026-12-04T13:07:22.447366+00:00",
   "98d96d9d65d478b6": "2026-12-04T13:37:26.617328+00:00",
   "16be707787b9f9a2": "2026-12-04T13:37:26.617328+00:00",
   "c4cf72ed177b2523": "2026-12-04T13:37:26.617328+00:00",
@@ -1734,7 +1722,9 @@
   "54204154201bc888": "2026-12-11T13:01:22.539153+00:00",
   "58e7d0e2ec50a7bc": "2026-12-11T13:01:22.539153+00:00",
   "827247404994f81d": "2026-12-11T13:01:22.539153+00:00",
-  "2e75e39e5d59c7fc": "2026-12-11T13:01:22.539153+00:00"
+  "2e75e39e5d59c7fc": "2026-12-11T13:01:22.539153+00:00",
+  "51f2b3cffcab07e4": "2026-12-11T13:15:47.743811+00:00",
+  "704abe9d6f54f3ee": "2026-12-11T13:15:47.743811+00:00"
  },
  "covered": [
   {
@@ -3074,12 +3064,6 @@
   "count": 38
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/508798.html": {
-   "title": "千问办公2.0卷向Team Agent，我们用它跑了一遍编辑部日常",
-   "desc": "办公AI结束单机模式",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/508787.html": {
    "title": "中大本科生反AI逆向项目火了！让黑客Token账单原地暴涨300倍",
    "desc": "投毒 → 耗尽预算 → 诱导误判",
@@ -6060,6 +6044,13 @@
    "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
    "published": "2026-12-11T00:00:00.789000+00:00",
    "excerpt": "Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket. You can start it from a terminal or from a web page. The copy itself runs on HF Jobs, billed by the minute. Many jobs share the work, so the data moves fast from cloud to cloud, and none of it goes through your laptop or your network. hf-s3ream is built for large datasets: many terabytes, and hundreds of thousands of files. It is open source, and it is the tool we suggest to partners who bring large datasets from S3. To use it from a terminal, install it as an extension of the hf CLI, and start a copy: You can also start it from your browser: the hf-s3ream Space is the web interface of the tool, on Hugging Face. There is nothing to install. A live graph shows the copy's progress …"
+  },
+  "https://huggingface.co/blog/training-swarms-part-2": {
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+   "published": "2026-12-11T00:00:00.790000+00:00",
+   "excerpt": "Part 2 of a blog series on how to build Agent Swarms from scratch. Read part 1. In this series, we want to train agents to collaborate in multi-agent systems. We want to do it locally, and we want to do it cheaply, so that it can be fun! In Part 1, each of four small agents received one number, and training helped them share their numbers and return a sorted list. That shows a small model can learn to communicate, but the task is somewhat contrived. No single agent could see all four numbers, so there was no single-agent baseline to measure the team against. That leaves the question this series keeps asking: when agents communicate, does it help, or did we only spend more compute? In Part 1, each agent held information the others needed. Here we ask when it’s worth spending tokens on commu…"
   }
  },
  "pending": [],
@@ -6183,7 +6174,6 @@
   }
  ],
  "details_done": {
-  "https://www.medianama.com/2026/11/223-jio-takes-down-ai-astrology-platform": "2026-11-27T13:08:15.803898+00:00",
   "https://www.medianama.com/2026/11/223-government-ai-platform-automate-services": "2026-11-27T13:38:02.371149+00:00",
   "https://arxiv.org/abs/2611.34232": "2026-11-27T14:08:13.535182+00:00",
   "https://arxiv.org/abs/2611.34923": "2026-11-27T14:37:34.111222+00:00",
@@ -6624,81 +6614,6 @@
   "takes": 50
  },
  "triage": {
-  "127e0fb0d27606e8": {
-   "imp": 1.41,
-   "ai": null,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "ee174ff652e752c2": {
-   "imp": 1.5,
-   "ai": 0.94,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "56f270dfdab45bfb": {
-   "imp": 1.73,
-   "ai": 0.73,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "4da26cc78dbcfb20": {
-   "imp": 2.42,
-   "ai": 0.89,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "342c98ef120aa93d": {
-   "imp": 0.44,
-   "ai": 0.66,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "e570b6aab641b7d4": {
-   "imp": 1.9,
-   "ai": 0.52,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "76f3bfb42f72754d": {
-   "imp": 1.55,
-   "ai": 0.71,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "31be7fc4711b5fd3": {
-   "imp": 1.13,
-   "ai": 0.47,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "8d7b442de4c9e9f5": {
-   "imp": 0.83,
-   "ai": 0.13,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "f2d2d7bfb2e0d4d7": {
-   "imp": 2.75,
-   "ai": 0.98,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "0868633a70f0d242": {
-   "imp": 1.28,
-   "ai": 0.31,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "3b9c3f55a658b86a": {
-   "imp": 2.03,
-   "ai": 0.95,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "ebfd5e5e59396583": {
-   "imp": 0.67,
-   "ai": 0.14,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "902d5caaeea35367": {
-   "imp": 0.16,
-   "ai": 0.05,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
-  "bb6b76ea786a67f4": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-12-03T13:07:25.573521+00:00"
-  },
   "deb47cabee90fbad": {
    "imp": 1.72,
    "ai": 0.91,
@@ -28518,6 +28433,21 @@
    "imp": 0.16,
    "ai": 0.03,
    "ts": "2026-12-11T13:01:22.539153+00:00"
+  },
+  "51f2b3cffcab07e4": {
+   "imp": 1.05,
+   "ai": null,
+   "ts": "2026-12-11T13:15:47.743811+00:00"
+  },
+  "704abe9d6f54f3ee": {
+   "imp": 1.53,
+   "ai": null,
+   "ts": "2026-12-11T13:15:47.743811+00:00"
+  },
+  "27cd268a7ddeb188": {
+   "imp": 0.99,
+   "ai": 0.47,
+   "ts": "2026-12-11T13:15:47.743811+00:00"
   }
  }
 }
