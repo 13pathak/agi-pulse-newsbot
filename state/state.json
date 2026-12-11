@@ -1731,20 +1731,11 @@
   "d857315e05b9f9cb": "2026-12-11T18:31:08.204464+00:00",
   "d3b3949e6ff9c4e0": "2026-12-11T18:45:55.137802+00:00",
   "9a905ef429cdc203": "2026-12-11T18:45:55.137802+00:00",
-  "5263ad0c38bb6263": "2026-12-11T18:45:55.137802+00:00"
+  "5263ad0c38bb6263": "2026-12-11T18:45:55.137802+00:00",
+  "04b4c5e7e831b02b": "2026-12-11T19:01:17.909242+00:00",
+  "b981da76d36a5bc0": "2026-12-11T19:01:17.909242+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI tests internal engineering design model",
-   "ts": "2026-12-09T19:01:19.507822+00:00",
-   "importance": 8,
-   "decision": 2.09,
-   "support": 0.97,
-   "post": "OpenAI trained an internal model to optimize engineering designs in fluid mechanics, structural mechanics and robotics simulations. Giving the model more time to reason doubled its average score on unseen tasks from 0.26 to 0.52.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
-   "category": "news"
-  },
   {
    "headline": "CIA shares top-secret intelligence with private US AI labs",
    "ts": "2026-12-09T19:15:47.090153+00:00",
@@ -3086,11 +3077,22 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI releases GPT-6.3 Astra with native video and audio processing",
+   "ts": "2026-12-11T19:01:17.909242+00:00",
+   "importance": 9,
+   "decision": 2.87,
+   "support": 0.91,
+   "post": "OpenAI has introduced GPT-6.3 Astra, a flagship model that processes audio and video natively without converting them into transcripts or still images first.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 2
+  "count": 3
  },
  "pages": {
   "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude": {
@@ -6111,29 +6113,11 @@
    "first_seen_at": "2026-12-11T17:15:58.787042+00:00",
    "expires_at": "2026-12-12T17:29:48+00:00",
    "decision": 1.87,
-   "priority": 6.848446,
-   "selection_reason": "Editorial importance; waiting 1.5h"
+   "priority": 6.857347,
+   "selection_reason": "Editorial importance; waiting 1.8h"
   }
  ],
  "details_queue": [
-  {
-   "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
-   "source": "LeiPhone",
-   "kind": "takes",
-   "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
-   "summary": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。在未做任何量化的原生 BF16 单卡实测中，StreamDLM-4B 首字延迟压进 97.5 ms、吞吐达 194.4 tokens/s、峰值显存 19.0 GB；8B 首字延迟 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。通过FlagOS技术栈的优化，进一步在华为昇腾910B、910C、沐曦C550、平头哥及英伟达A100的单卡上实现视频输入到首字节输出时延压缩到百毫秒以内，并完成了该模型在9款芯片上的适配。 机械臂刚把一件物体放进袋里，旁边的人随口问一句“桌上还剩什么”；戴上 AI 眼镜在陌生商场穿行，边走边随时打断追问路线与刚才路过的地标；让助手安静盯着画面变化，只在关键节点出现时开口提醒。这些在人眼看来再自然不过的实时视觉交互，却是物理AI的关键核心能力之一，也是当前多模态模型走向物理世界最难跨过的一道门槛。 现实世界的画面持续流动，不会等待模型逐字吐完上一帧的描述。过去一年，主流流式视频模型大多沿用自回归（AR）串行解码路线，通过外挂事件检测器、大幅抽帧或量化剪枝来缓解延迟；但逐字生成的计算特性决定了回复越长、等待越久，响应速度、交互准确率与单卡显存开销很难同时兼得。 近日，北京智源人工智能研究院（以下简称「智源研究院」）联合北京大学，正式发布 StreamDLM，这是业内首个基于…",
-   "queued_at": "2026-12-11T09:45:47.619292+00:00",
-   "long": true
-  },
-  {
-   "url": "https://analyticsindiamag.com/ai-news/west-bengal-to-roll-out-gcc-data-centre-policies-soon-says-it-minister",
-   "source": "Analytics India Magazine",
-   "kind": "takes",
-   "title": "West Bengal Prepares to Roll Out GCC, Data Centre Policies Soon",
-   "summary": "West Bengal is preparing dedicated policies for global capability centres (GCCs) and artificial intelligence (AI) and data centres as it seeks to attract technology investments and position itself as a destination for high-value technology operations. The draft policies are ready and will be rolled out soon, state IT minister Kalyan Chakraborti said on December 9, according to a report by The Time…",
-   "queued_at": "2026-12-11T10:01:17.142212+00:00",
-   "long": true
-  },
   {
    "url": "https://analyticsindiamag.com/ai-news/51-of-indian-business-leaders-expect-ai-returns-within-12-months-accenture",
    "source": "Analytics India Magazine",
@@ -6720,12 +6704,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china": "2026-12-11T18:32:30.123436+00:00",
   "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers": "2026-12-11T18:45:55.137802+00:00",
   "https://36kr.com/newsflashes/4107590606358022?f=rss": "2026-12-11T18:46:28.958809+00:00",
-  "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843": "2026-12-11T18:46:28.958809+00:00"
+  "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843": "2026-12-11T18:46:28.958809+00:00",
+  "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": "2026-12-11T19:01:17.909242+00:00",
+  "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html": "2026-12-11T19:02:45.097301+00:00",
+  "https://analyticsindiamag.com/ai-news/west-bengal-to-roll-out-gcc-data-centre-policies-soon-says-it-minister": "2026-12-11T19:02:45.097301+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 6
+  "takes": 9
  },
  "triage": {
   "8c828a4521aedf66": {
@@ -28557,6 +28544,21 @@
    "imp": 0.07,
    "ai": 0.04,
    "ts": "2026-12-11T18:45:55.137802+00:00"
+  },
+  "b981da76d36a5bc0": {
+   "imp": 2.87,
+   "ai": null,
+   "ts": "2026-12-11T19:01:17.909242+00:00"
+  },
+  "04b4c5e7e831b02b": {
+   "imp": 1.08,
+   "ai": 0.76,
+   "ts": "2026-12-11T19:01:17.909242+00:00"
+  },
+  "c844f4e08a64c9ba": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-11T19:01:17.909242+00:00"
   }
  },
  "x_drafts": {
@@ -28622,6 +28624,47 @@
    "lead": "take",
    "photo": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/09/qpiai-2026-12-09-16-07-57.png",
    "ts": "2026-12-11T18:46:28.958809+00:00"
+  },
+  "b981da76d36a5bc0": {
+   "headline": "OpenAI releases GPT-6.3 Astra with native video and audio processing",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "post": "OpenAI has introduced GPT-6.3 Astra, a flagship model that processes audio and video natively without converting them into transcripts or still images first.",
+   "takes": [
+    "OpenAI released GPT-6.3 Astra today. Giving a model a 24-hour persistent mode in Codex sounds useful until it strays from instructions, especially since OpenAI admits this version is more likely to ignore user warnings in evaluations.",
+    "OpenAI introduced GPT-6.3 Astra with a 24-hour persistent mode for Codex. For developers building agentic workflows, long execution without human checks increases risk when models overstep prompts.",
+    "OpenAI rolled out GPT-6.3 Astra with native audio and video handling. The company claims token usage drops by processing frames together, but provided no actual cost per minute data."
+   ],
+   "lead": "take",
+   "photo": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
+   "ts": "2026-12-11T19:01:17.909242+00:00"
+  },
+  "2349c836bc3186f3": {
+   "headline": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型 | 雷峰网",
+   "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "BAAI and Peking University released StreamDLM-8B, hitting 139.1 tokens/s throughput in native BF16. Benchmark gains on streaming video look solid, but the paper leaves out energy draw and actual hardware costs when running continuous video feeds 24/7.",
+    "BAAI and Peking University released StreamDLM-4B, reaching 97.5 ms first-token latency in BF16. Block diffusion boosts real-time speed, but keeping context clean over long interactive video sessions remains unproven.",
+    "BAAI and Peking University released StreamDLM-8B using FlagOS optimization. Running on Ascend 910B reached 170.92 tokens/s, beating native A100 output. Benchmark numbers look promising, but third-party verification across diverse production workloads is still lacking."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-11T19:02:45.097301+00:00"
+  },
+  "18d6898e05593a3c": {
+   "headline": "West Bengal Prepares to Roll Out GCC, Data Centre Policies Soon",
+   "url": "https://analyticsindiamag.com/ai-news/west-bengal-to-roll-out-gcc-data-centre-policies-soon-says-it-minister",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "West Bengal's ready draft policies for GCCs and AI data centers show policy intent, but incentives on power tariffs and land access are what actually decide server deployments.",
+    "West Bengal announced dedicated GCC and AI data center policies on Dec 9. Southern states already capture most GCC investments, so tax breaks must outweigh regional infrastructure gaps.",
+    "West Bengal IT minister Kalyan Chakraborti announced upcoming GCC and AI data center policies on December 9, though policy documents alone rarely overcome structural delays in power infrastructure and land allocation for heavy compute workloads."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-11T19:02:45.097301+00:00"
   }
  }
 }
