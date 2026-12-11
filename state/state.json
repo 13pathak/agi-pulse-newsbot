@@ -1729,20 +1729,13 @@
   "0f08dd6bc8a90cf1": "2026-12-11T11:01:16.957010+00:00",
   "12dd4783f7f8749c": "2026-12-11T11:15:48.663288+00:00",
   "1b0f3b8dfe4688fc": "2026-12-11T11:15:48.663288+00:00",
-  "7629074271ac30db": "2026-12-11T11:15:48.663288+00:00"
+  "7629074271ac30db": "2026-12-11T11:15:48.663288+00:00",
+  "347d71f1c41d10e8": "2026-12-11T11:31:05.561743+00:00",
+  "c9ace9449824fa1b": "2026-12-11T11:31:05.561743+00:00",
+  "b1c86dffe2d2f35f": "2026-12-11T11:31:05.561743+00:00",
+  "bce554433f75c734": "2026-12-11T11:31:05.561743+00:00"
  },
  "covered": [
-  {
-   "headline": "Sumitomo weighs India chip plant investment",
-   "ts": "2026-12-09T11:31:03.831858+00:00",
-   "importance": 8,
-   "decision": 2.1,
-   "support": 0.94,
-   "post": "Union Electronics and IT Minister Ashwini Vaishnaw met executives from Sumitomo Chemical, Mitsubishi and Fujifilm in Tokyo to discuss local manufacturing and material supplies for India semiconductor fabs.",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/japans-sumitomo-weighs-india-chip-plant-as-japanese-firms-line-up-behind-dholera-fab",
-   "category": "news"
-  },
   {
    "headline": "Spirit AI releases Spirit v1.8 embodied foundational model on GitHub",
    "ts": "2026-12-09T11:45:47.015142+00:00",
@@ -3051,19 +3044,24 @@
    "source": "MediaNama",
    "url": "https://www.medianama.com/2026/12/223-rbi-voluntary-ai-guidance-agentic-ai/",
    "category": "news"
+  },
+  {
+   "headline": "China drafts rules barring humanoid robots from forming emotional bonds",
+   "ts": "2026-12-11T11:31:05.561743+00:00",
+   "importance": 7,
+   "decision": 1.66,
+   "support": 0.95,
+   "post": "China drafted standards for humanoid robots that would bar them from forming emotional bonds with humans, Bloomberg reported. The proposed rules seek to prevent users from becoming dependent on the machines.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/china-drafts-ai-rules-barring-humanoid-robots-from-forming-emotional-bonds",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 34
+  "count": 35
  },
  "pages": {
-  "https://epoch.ai/publications/inference-performance-index": {
-   "title": "Changing how we measure AI chip inference performance",
-   "desc": "Epoch AI's Inference Performance Index, which goes beyond the underestimates of FLOP/s measures and scores chips on memory and communication",
-   "image": "https://epoch.ai/assets/images/posts/2026/inference-performance-index/t-inference-performance-index.png",
-   "published": "2026-11-09T00:00:00+00:00"
-  },
   "https://www.qbitai.com/2026/11/508798.html": {
    "title": "千问办公2.0卷向Team Agent，我们用它跑了一遍编辑部日常",
    "desc": "办公AI结束单机模式",
@@ -6043,9 +6041,52 @@
    "desc": "The Artificial Analysis Diarization Index ranks Speech to Text APIs on Word Diarization Error Rate (WDER), the share of words given to the wrong speaker or to no speaker.",
    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/56a22bae235e12585977e4a4471aa838fd1a62e5-2048x2048.jpg?w=1200&auto=format",
    "published": "2026-12-10T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/hf-s3ream": {
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
+   "published": "2026-12-11T00:00:00.789000+00:00",
+   "excerpt": "Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket. You can start it from a terminal or from a web page. The copy itself runs on HF Jobs, billed by the minute. Many jobs share the work, so the data moves fast from cloud to cloud, and none of it goes through your laptop or your network. hf-s3ream is built for large datasets: many terabytes, and hundreds of thousands of files. It is open source, and it is the tool we suggest to partners who bring large datasets from S3. To use it from a terminal, install it as an extension of the hf CLI, and start a copy: You can also start it from your browser: the hf-s3ream Space is the web interface of the tool, on Hugging Face. There is nothing to install. A live graph shows the copy's progress …"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "1f97ca621d1fcdcd",
+   "item": {
+    "id": "1f97ca621d1fcdcd",
+    "title": "Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？",
+    "url": "https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "中国开源模型强到让对手警惕了么？ 作者丨高允毅 编辑丨岑 峰 开源 AI 圈 “自由下载”的时代，可能要在美国画上句号了。 12月9日，美国国会提出一份议案《TRACE 法案》，以后在 Hugging Face、GitHub 这类平台下载“某些”开源 AI 模型，都要搞“实名制”了，如果违规，个人最高罚一万美元；平台把关不严，单次最高罚五万美元。 在这份题案里，“受中国政府支持的黑客” 被列为主要防范威胁，中国研发的多款顶尖开源模型，也被划入了管制名单。 提议一出，开源社区开发者反响激烈。有人表示，提案的人到底懂不懂什么叫开源？这意味着从模型公开发布的那一刻起，就该对所有人自由开放，不该设置身份审查的门槛。下载实名制，会直接浇灭全球开发者参与开源协作的热情。 Hugging Face 创始人克莱门特·德朗格第一时间下场呼吁大家“为保护开源 AI 发声”，甚至直接喊话提案议员要求面谈。毕竟这要是落地，无异于让 Hugging Face 把生意拱手让人。 同样不高兴的还有英伟达，它已和 Hugging Face 达成收购协议，正在推进收购的计划。要是美国政府限制平台提供或支持中国等地区的开源模型，不光 Hugging Face 的流量会受冲击，英伟达自身的业务也会遭受重创。 那谁最高兴呢？答案隐隐指向闭源 AI 阵营。 一个细节是提议这个法案的国会众议员乔什·戈特海默和约翰·穆勒纳尔，都收到过来自 Anthropic 的政治捐款。 而就在法案提出前一周，刚完成 IPO 的 Anthropic CEO 达里奥·阿莫迪发表长文，公开呼吁美国出台联邦级大模型监管法案，把模型的算力规模和能…",
+    "published": "2026-12-11T10:38:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "US lawmakers propose TRACE Act requiring ID for AI downloads",
+   "post": "The proposed US TRACE Act would require identity checks to download certain open-source AI models on platforms like Hugging Face and GitHub. Violations would carry fines up to $10,000 for individuals and $50,000 for platforms.",
+   "editor_note": "Verify which specific models or technical criteria fall under the bill's control list and whether it has bipartisan committee support.",
+   "tag": [
+    "Hugging Face",
+    "Josh Gottheimer",
+    "John Moolenaar"
+   ],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-11T10:38:00+00:00",
+   "first_seen_at": "2026-12-11T11:31:05.561743+00:00",
+   "expires_at": "2026-12-12T22:38:00+00:00",
+   "decision": 1.96,
+   "priority": 7.628753,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [
   {
    "url": "https://36kr.com/newsflashes/4107363049735941?f=rss",
@@ -6126,6 +6167,15 @@
    "title": "Explained: What RBI’s voluntary AI guidance says about agentic AI, human oversight and customer protection",
    "summary": "RBI's voluntary guidance on Responsible Adoption of AI (RAAI Guidance) recommends risk-based classification of AI use cases by entities and defined response boundaries of AI agents along with automated checks or human reviews. The post Explained: What RBI’s voluntary AI guidance says about agentic AI, human oversight and customer protection appeared first on MEDIANAMA .",
    "queued_at": "2026-12-11T10:45:52.138713+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/china-drafts-ai-rules-barring-humanoid-robots-from-forming-emotional-bonds",
+   "source": "Bloomberg",
+   "kind": "takes",
+   "title": "China Drafts AI Rules Barring Humanoid Robots From Forming Emotional Bonds",
+   "summary": "Beijing is proposing robot standards that would avoid needy humans becoming too dependent on them",
+   "queued_at": "2026-12-11T11:31:05.561743+00:00",
    "long": true
   }
  ],
@@ -28513,6 +28563,56 @@
    "imp": 0.09,
    "ai": 0.03,
    "ts": "2026-12-11T11:15:48.663288+00:00"
+  },
+  "bce554433f75c734": {
+   "imp": 1.66,
+   "ai": 0.93,
+   "ts": "2026-12-11T11:31:05.561743+00:00"
+  },
+  "c9ace9449824fa1b": {
+   "imp": 2.04,
+   "ai": 0.95,
+   "ts": "2026-12-11T11:31:05.561743+00:00"
+  },
+  "b1c86dffe2d2f35f": {
+   "imp": 1.44,
+   "ai": 0.98,
+   "ts": "2026-12-11T11:31:05.561743+00:00"
+  },
+  "1f97ca621d1fcdcd": {
+   "imp": 1.96,
+   "ai": 0.98,
+   "ts": "2026-12-11T11:31:05.561743+00:00"
+  },
+  "347d71f1c41d10e8": {
+   "imp": 0.76,
+   "ai": null,
+   "ts": "2026-12-11T11:31:05.561743+00:00"
+  },
+  "4e1d9ef95bc13b2a": {
+   "imp": 1.17,
+   "ai": 0.11,
+   "ts": "2026-12-11T11:31:05.561743+00:00"
+  },
+  "8e36041d0102c663": {
+   "imp": 0.13,
+   "ai": 0.04,
+   "ts": "2026-12-11T11:31:05.561743+00:00"
+  },
+  "c468e2e681474530": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-11T11:31:05.561743+00:00"
+  },
+  "7df9c148db4a04d5": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-11T11:31:05.561743+00:00"
+  },
+  "b0be959c6d944f82": {
+   "imp": 0.16,
+   "ai": 0.03,
+   "ts": "2026-12-11T11:31:05.561743+00:00"
   }
  }
 }
