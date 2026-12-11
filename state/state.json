@@ -1,13 +1,5 @@
 {
  "seen": {
-  "6f26e138129ff10b": "2026-12-04T05:07:21.646755+00:00",
-  "1a3c1783a8709545": "2026-12-04T05:07:21.646755+00:00",
-  "0b346d8ab67ecaee": "2026-12-04T05:07:21.646755+00:00",
-  "f80a28ec74531db5": "2026-12-04T05:07:21.646755+00:00",
-  "d06364e8c950393c": "2026-12-04T05:07:21.646755+00:00",
-  "0d7388c730df94b7": "2026-12-04T05:07:21.646755+00:00",
-  "d325a6458d4cc7df": "2026-12-04T05:07:21.646755+00:00",
-  "14b2080577c54f60": "2026-12-04T05:07:21.646755+00:00",
   "dcd2e5c73f0a3d5d": "2026-12-04T05:37:37.634401+00:00",
   "015f7e01742be934": "2026-12-04T05:37:37.634401+00:00",
   "eaf04edd2fd8d22d": "2026-12-04T05:37:37.634401+00:00",
@@ -1758,7 +1750,9 @@
   "fc00dc8869b69b69": "2026-12-11T04:45:53.972969+00:00",
   "b7239581d06c9512": "2026-12-11T04:45:53.972969+00:00",
   "2d951b3de843e605": "2026-12-11T04:45:53.972969+00:00",
-  "5e3cf1136010a339": "2026-12-11T05:01:18.714280+00:00"
+  "5e3cf1136010a339": "2026-12-11T05:01:18.714280+00:00",
+  "9525b6c8468006ac": "2026-12-11T05:15:45.019514+00:00",
+  "e4f9e2ef39cc05bc": "2026-12-11T05:15:45.019514+00:00"
  },
  "covered": [
   {
@@ -3146,11 +3140,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4107296092456708?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia plans leasing Vera Rubin systems to regional cloud providers",
+   "ts": "2026-12-11T05:15:45.019514+00:00",
+   "importance": 8,
+   "decision": 2.15,
+   "support": 0.92,
+   "post": "Nvidia plans to lease, rather than sell, upcoming Vera Rubin AI systems to regional cloud providers. CEO Jensen Huang stated the approach prevents buyers from reselling the hardware.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 22
+  "count": 23
  },
  "pages": {
   "https://epoch.ai/publications/inference-performance-index": {
@@ -6140,7 +6145,40 @@
    "published": "2026-12-10T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "406fe2d7c1e867d7",
+   "item": {
+    "id": "406fe2d7c1e867d7",
+    "title": "MiniMax Says New AI Model Surprisingly Adept at Cryptography",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "MiniMax Group Inc. says its latest foundation model shows unexpected capabilities in frontier research, including cryptography, which it’s now opening only to select organizations and developers.",
+    "published": "2026-12-11T04:53:25+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "MiniMax releases new model with cryptography capabilities",
+   "post": "MiniMax reported that its latest foundation model displays unexpected capabilities in cryptography. The company made the model available to select organizations and developers.",
+   "editor_note": "Check which specific organizations received access and how cryptography performance was measured.",
+   "tag": [
+    "MiniMax"
+   ],
+   "region": "global",
+   "support": 0.94,
+   "published_at": "2026-12-11T04:53:25+00:00",
+   "first_seen_at": "2026-12-11T05:15:45.019514+00:00",
+   "expires_at": "2026-12-12T16:53:25+00:00",
+   "decision": 1.98,
+   "priority": 7.64966,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia": "2026-11-27T01:08:00.696089+00:00",
@@ -6594,104 +6632,15 @@
   "https://yourstory.com/2026/12/amazon-bets-on-ai-exports-india-pratilipi-unique-platform-for-indian-storytelling": "2026-12-11T02:01:13.013627+00:00",
   "https://arxiv.org/abs/2612.15097": "2026-12-11T02:31:00.569717+00:00",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain/articleshow/136640788.cms": "2026-12-11T02:45:55.757312+00:00",
-  "https://36kr.com/newsflashes/4107296092456708?f=rss": "2026-12-11T04:01:22.434508+00:00"
+  "https://36kr.com/newsflashes/4107296092456708?f=rss": "2026-12-11T04:01:22.434508+00:00",
+  "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china": "2026-12-11T05:15:45.019514+00:00"
  },
  "details_daily": {
   "date": "2026-12-11",
   "count": 0,
-  "takes": 47
+  "takes": 48
  },
  "triage": {
-  "bec0b31d3104793f": {
-   "imp": 1.76,
-   "ai": null,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "860f4cafc9ce50ac": {
-   "imp": 0.75,
-   "ai": 0.8,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "3adc58de0a4708ed": {
-   "imp": 1.12,
-   "ai": 0.94,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "cf99fe1b4e8e04b8": {
-   "imp": 1.73,
-   "ai": 0.97,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "fa951415ce820388": {
-   "imp": 1.78,
-   "ai": 0.95,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "396f5cfc9d2161be": {
-   "imp": 1.38,
-   "ai": 0.95,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "7fcc0a611673973f": {
-   "imp": 1.15,
-   "ai": 0.67,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "13722b9832d4c0d5": {
-   "imp": 2.3,
-   "ai": 0.95,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "7f643a082bf723de": {
-   "imp": 1.9,
-   "ai": 0.96,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "16c4ccacee3fa0e0": {
-   "imp": 2.06,
-   "ai": 0.95,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "44546d21b80eb950": {
-   "imp": 1.67,
-   "ai": 0.9,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "89c5d2b005a4a44c": {
-   "imp": 1.21,
-   "ai": null,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "46188344b9807096": {
-   "imp": 0.24,
-   "ai": 0.07,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "6db4d613f9cb5c3b": {
-   "imp": 0.17,
-   "ai": 0.06,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "c08cdf58986517fc": {
-   "imp": 0.12,
-   "ai": 0.04,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "212e6c6df704a1e6": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "c6f20eaad6a9eada": {
-   "imp": 0.11,
-   "ai": 0.04,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
-  "b8bae41be7e8bcd1": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-03T05:07:43.782109+00:00"
-  },
   "c365ec65dbcfe303": {
    "imp": 1.34,
    "ai": 0.61,
@@ -28721,6 +28670,46 @@
    "imp": 1.11,
    "ai": 0.87,
    "ts": "2026-12-11T05:01:18.714280+00:00"
+  },
+  "406fe2d7c1e867d7": {
+   "imp": 1.98,
+   "ai": 0.98,
+   "ts": "2026-12-11T05:15:45.019514+00:00"
+  },
+  "e4f9e2ef39cc05bc": {
+   "imp": 2.15,
+   "ai": 0.97,
+   "ts": "2026-12-11T05:15:45.019514+00:00"
+  },
+  "dd43143558cfc241": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-11T05:15:45.019514+00:00"
+  },
+  "9525b6c8468006ac": {
+   "imp": 0.97,
+   "ai": 0.9,
+   "ts": "2026-12-11T05:15:45.019514+00:00"
+  },
+  "e15587e7ddc949d6": {
+   "imp": 0.19,
+   "ai": 0.06,
+   "ts": "2026-12-11T05:15:45.019514+00:00"
+  },
+  "aa5a58ad8a030692": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-11T05:15:45.019514+00:00"
+  },
+  "e020f481690b50ae": {
+   "imp": 0.14,
+   "ai": 0.04,
+   "ts": "2026-12-11T05:15:45.019514+00:00"
+  },
+  "07b2d70d6e4b9636": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-11T05:15:45.019514+00:00"
   }
  }
 }
