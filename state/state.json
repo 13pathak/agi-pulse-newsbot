@@ -1,11 +1,5 @@
 {
  "seen": {
-  "d4bd73fb28656c46": "2026-12-04T12:37:22.973474+00:00",
-  "ec532a0f0fca0cb5": "2026-12-04T12:37:22.973474+00:00",
-  "e5392c7956038ef7": "2026-12-04T12:37:22.973474+00:00",
-  "a63692fa6f58d512": "2026-12-04T12:37:22.973474+00:00",
-  "d75a151fb41d0502": "2026-12-04T12:37:22.973474+00:00",
-  "028231b49ec57594": "2026-12-04T12:37:22.973474+00:00",
   "53d1c65e46ae225b": "2026-12-04T13:07:22.447366+00:00",
   "46c796f098363dee": "2026-12-04T13:07:22.447366+00:00",
   "fb86534a965d9930": "2026-12-04T13:07:22.447366+00:00",
@@ -1731,20 +1725,14 @@
   "f0f5e0058663cc0b": "2026-12-11T12:31:06.458617+00:00",
   "9d148cb0de1b9715": "2026-12-11T12:31:06.458617+00:00",
   "909b94adccc64b88": "2026-12-11T12:31:06.458617+00:00",
-  "05e33a8118965b75": "2026-12-11T12:31:06.458617+00:00"
+  "05e33a8118965b75": "2026-12-11T12:31:06.458617+00:00",
+  "ca798edf05f11747": "2026-12-11T12:45:58.296133+00:00",
+  "d038cc176f8497fe": "2026-12-11T12:45:58.296133+00:00",
+  "35415999aeb14cd1": "2026-12-11T12:45:58.296133+00:00",
+  "37f0a60aa2806819": "2026-12-11T12:45:58.296133+00:00",
+  "4510210686a8cea1": "2026-12-11T12:45:58.296133+00:00"
  },
  "covered": [
-  {
-   "headline": "XPeng Turing AI chips receive US export classification approval",
-   "ts": "2026-12-09T12:45:47.847537+00:00",
-   "importance": 7,
-   "decision": 1.36,
-   "support": 0.64,
-   "post": "XPeng's Turing T100 and next-generation T200 chips secured CCATS classification from the US Bureau of Industry and Security, vice president Yu Tao said. Chip production and supply chains remain normal following applications filed a year ago.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4104977242916608?f=rss",
-   "category": "news"
-  },
   {
    "headline": "UK testing finds Chinese AI model matched Claude in cyberattack simulations",
    "ts": "2026-12-09T13:31:17.769127+00:00",
@@ -3064,11 +3052,22 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
    "category": "news"
+  },
+  {
+   "headline": "China AI sector reacts to proposed US KYC rules",
+   "ts": "2026-12-11T12:45:58.296133+00:00",
+   "importance": 8,
+   "decision": 2.0,
+   "support": 0.82,
+   "post": "Chinese AI figures have criticized proposed US rules requiring real-name verification for accessing Chinese open-weight models. MiniMax open-source lead Ryan Lee stated the proposal impacts students and developers.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 37
+  "count": 38
  },
  "pages": {
   "https://www.qbitai.com/2026/11/508798.html": {
@@ -6059,41 +6058,7 @@
    "excerpt": "Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket. You can start it from a terminal or from a web page. The copy itself runs on HF Jobs, billed by the minute. Many jobs share the work, so the data moves fast from cloud to cloud, and none of it goes through your laptop or your network. hf-s3ream is built for large datasets: many terabytes, and hundreds of thousands of files. It is open source, and it is the tool we suggest to partners who bring large datasets from S3. To use it from a terminal, install it as an extension of the hf CLI, and start a copy: You can also start it from your browser: the hf-s3ream Space is the web interface of the tool, on Hugging Face. There is nothing to install. A live graph shows the copy's progress …"
   }
  },
- "pending": [
-  {
-   "id": "4510210686a8cea1",
-   "item": {
-    "id": "4510210686a8cea1",
-    "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-    "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/2a0db19a-4746-4f22-8483-eeddf8c12628_5f5d6ae8.jpg?itok=VLcNthP6&v=1796979409",
-    "snippet": "Leading figures in China’s artificial intelligence industry have spoken out against proposed US restrictions that would require real-name “know your customer” (KYC) verification for users downloading and accessing Chinese open-weight AI models in the United States. Ryan Lee, open-source lead at Shanghai-based company MiniMax, wrote in a social media post on Thursday that the proposal would hit stu…",
-    "published": "2026-12-11T12:30:11+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "China AI sector reacts to proposed US KYC rules",
-   "post": "Chinese AI figures have criticized proposed US rules requiring real-name verification for accessing Chinese open-weight models. MiniMax open-source lead Ryan Lee stated the proposal impacts students and developers.",
-   "editor_note": "Check the specific scope of the proposed US know-your-customer restrictions on open-weight models.",
-   "tag": [
-    "MiniMax",
-    "Ryan Lee"
-   ],
-   "region": "china",
-   "support": 0.82,
-   "published_at": "2026-12-11T12:30:11+00:00",
-   "first_seen_at": "2026-12-11T12:31:06.458617+00:00",
-   "expires_at": "2026-12-13T00:30:11+00:00",
-   "decision": 2.0,
-   "priority": 9.166239,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
-  }
- ],
+ "pending": [],
  "details_queue": [
   {
    "url": "https://36kr.com/newsflashes/4107363049735941?f=rss",
@@ -6202,10 +6167,18 @@
    "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
    "queued_at": "2026-12-11T12:31:06.458617+00:00",
    "long": true
+  },
+  {
+   "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+   "source": "South China Morning Post",
+   "kind": "takes",
+   "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
+   "summary": "Leading figures in China’s artificial intelligence industry have spoken out against proposed US restrictions that would require real-name “know your customer” (KYC) verification for users downloading and accessing Chinese open-weight AI models in the United States. Ryan Lee, open-source lead at Shanghai-based company MiniMax, wrote in a social media post on Thursday that the proposal would hit stu…",
+   "queued_at": "2026-12-11T12:45:58.296133+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://www.theinformation.com/briefings/apple-pulls-minimax-chatbot-app-store-report-sexualized-content": "2026-11-27T12:38:38.620301+00:00",
   "https://www.medianama.com/2026/11/223-jio-takes-down-ai-astrology-platform": "2026-11-27T13:08:15.803898+00:00",
   "https://www.medianama.com/2026/11/223-government-ai-platform-automate-services": "2026-11-27T13:38:02.371149+00:00",
   "https://arxiv.org/abs/2611.34232": "2026-11-27T14:08:13.535182+00:00",
@@ -6647,151 +6620,6 @@
   "takes": 50
  },
  "triage": {
-  "dc2d0b400caa1648": {
-   "imp": 1.8,
-   "ai": 0.64,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "c87200bec9fda201": {
-   "imp": 2.77,
-   "ai": 0.97,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "72c96967bd12792d": {
-   "imp": 0.96,
-   "ai": 0.87,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "e9db43a03414a4ad": {
-   "imp": 1.07,
-   "ai": 0.85,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "4d97cc87bb52e018": {
-   "imp": 1.7,
-   "ai": 0.89,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "15a6ddd3504ccd39": {
-   "imp": 2.36,
-   "ai": 0.97,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "73b373f893f14831": {
-   "imp": 1.37,
-   "ai": 0.84,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "6b596a56fd72cea8": {
-   "imp": 2.19,
-   "ai": 0.96,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "7c0dd58e90a7018b": {
-   "imp": 1.92,
-   "ai": 0.74,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "39c0f6a853c2866a": {
-   "imp": 2.72,
-   "ai": 0.97,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "4ad11db56ebd7ca4": {
-   "imp": 2.01,
-   "ai": 0.95,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "a75a422c59dd9bfa": {
-   "imp": 1.33,
-   "ai": null,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "3d41fc660158dde6": {
-   "imp": 0.15,
-   "ai": 0.09,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "8299b8e303e1d651": {
-   "imp": 0.39,
-   "ai": 0.2,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "a2f6f6233c87cac7": {
-   "imp": 0.37,
-   "ai": 0.4,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "0f9b367d54e5c1b1": {
-   "imp": 1.11,
-   "ai": 0.55,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "1d5f584d4be64b96": {
-   "imp": 1.13,
-   "ai": 0.14,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "fee0a704d37c596b": {
-   "imp": 0.12,
-   "ai": 0.06,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "391df54e4cb632f7": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "4bc257b2d495682c": {
-   "imp": 0.03,
-   "ai": 0.02,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "79a322d8b1bde07c": {
-   "imp": 0.13,
-   "ai": 0.04,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "e8412ac6a9772318": {
-   "imp": 0.62,
-   "ai": 0.29,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "6e6ac536c4d44535": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "4ba69fcb3a51abd4": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "b07b6d3641c9aff1": {
-   "imp": 0.2,
-   "ai": 0.07,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "0e3d52244045755d": {
-   "imp": 0.2,
-   "ai": 0.06,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "42020854f0e39822": {
-   "imp": 0.08,
-   "ai": 0.04,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "6a1a3a391edb535d": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
-  "a73dbcfe35492040": {
-   "imp": 0.03,
-   "ai": 0.02,
-   "ts": "2026-12-03T12:37:23.383266+00:00"
-  },
   "127e0fb0d27606e8": {
    "imp": 1.41,
    "ai": null,
@@ -28586,6 +28414,51 @@
    "imp": 0.11,
    "ai": 0.02,
    "ts": "2026-12-11T12:31:06.458617+00:00"
+  },
+  "ca798edf05f11747": {
+   "imp": 1.36,
+   "ai": 0.98,
+   "ts": "2026-12-11T12:45:58.296133+00:00"
+  },
+  "37f0a60aa2806819": {
+   "imp": 1.32,
+   "ai": 0.92,
+   "ts": "2026-12-11T12:45:58.296133+00:00"
+  },
+  "2a0675b448d6f8d5": {
+   "imp": 0.62,
+   "ai": 0.1,
+   "ts": "2026-12-11T12:45:58.296133+00:00"
+  },
+  "d038cc176f8497fe": {
+   "imp": 1.43,
+   "ai": 0.96,
+   "ts": "2026-12-11T12:45:58.296133+00:00"
+  },
+  "a8219ac3f679e6be": {
+   "imp": 0.33,
+   "ai": 0.11,
+   "ts": "2026-12-11T12:45:58.296133+00:00"
+  },
+  "35415999aeb14cd1": {
+   "imp": 1.17,
+   "ai": 0.85,
+   "ts": "2026-12-11T12:45:58.296133+00:00"
+  },
+  "e7ff26335bbd9ee6": {
+   "imp": 0.18,
+   "ai": 0.04,
+   "ts": "2026-12-11T12:45:58.296133+00:00"
+  },
+  "e4b1ba9005a95725": {
+   "imp": 0.54,
+   "ai": 0.11,
+   "ts": "2026-12-11T12:45:58.296133+00:00"
+  },
+  "d6e1dd6590ffc15a": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-11T12:45:58.296133+00:00"
   }
  }
 }
