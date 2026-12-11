@@ -1,10 +1,5 @@
 {
  "seen": {
-  "fbb2fc1e71c485b3": "2026-12-04T16:07:23.071165+00:00",
-  "1034c10819e05eb6": "2026-12-04T16:07:23.071165+00:00",
-  "8fe2b7c1ffd0a371": "2026-12-04T16:07:23.071165+00:00",
-  "bde957c759a50f4d": "2026-12-04T16:07:23.071165+00:00",
-  "edb6bb6acd572ad4": "2026-12-04T16:07:23.071165+00:00",
   "9d20888656615720": "2026-12-04T16:37:21.413540+00:00",
   "2f4c9c47f44a3342": "2026-12-04T16:37:21.413540+00:00",
   "74fad682b232ec6d": "2026-12-04T16:37:21.413540+00:00",
@@ -1709,7 +1704,10 @@
   "8c44b96c3ac92f40": "2026-12-11T15:15:49.769158+00:00",
   "ec0c7526ae4259b3": "2026-12-11T15:31:06.877164+00:00",
   "ebd2ac44abc75df4": "2026-12-11T15:45:48.814204+00:00",
-  "06709e64f54628ce": "2026-12-11T16:01:25.028303+00:00"
+  "06709e64f54628ce": "2026-12-11T16:01:25.028303+00:00",
+  "a0b4d3ff5e94cee5": "2026-12-11T16:15:47.676323+00:00",
+  "fd1350157aecac81": "2026-12-11T16:15:47.676323+00:00",
+  "4763bfe7d1fae129": "2026-12-11T16:15:47.676323+00:00"
  },
  "covered": [
   {
@@ -3009,11 +3007,22 @@
    "source": "Google DeepMind",
    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "category": "primary"
+  },
+  {
+   "headline": "AWS previews Claude Managed Agents for Bedrock",
+   "ts": "2026-12-11T16:15:47.676323+00:00",
+   "importance": 8,
+   "decision": 1.67,
+   "support": 0.96,
+   "post": "Amazon Web Services launched Claude Managed Agents in preview for Amazon Bedrock. The feature runs Anthropic agent loops inside AWS accounts under customer IAM roles and isolated tool environments.",
+   "source": "AWS AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 41
+  "count": 42
  },
  "pages": {
   "https://openai.com/index/closing-ai-guidance-gap-education": {
@@ -6005,7 +6014,106 @@
    "published": "2026-12-11T15:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "11e80a6fa8c5d758",
+   "item": {
+    "id": "11e80a6fa8c5d758",
+    "title": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition",
+    "url": "https://www.livemint.com/technology/indian-army-made-chinese-to-english-ai-tech-showcased-at-defence-exhibition-11797005228111.html",
+    "source": "Mint",
+    "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
+    "snippet": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition",
+    "published": "2026-12-11T16:07:07+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Indian Army showcases in-house Chinese-to-English AI",
+   "post": "The Indian Army showcased an in-house Chinese-to-English AI translation system at a defence exhibition.",
+   "editor_note": "Check if the army disclosed model architecture or deployment status.",
+   "tag": [
+    "Indian Army"
+   ],
+   "region": "india",
+   "support": 0.95,
+   "published_at": "2026-12-11T16:07:07+00:00",
+   "first_seen_at": "2026-12-11T16:15:47.676323+00:00",
+   "expires_at": "2026-12-13T04:07:07+00:00",
+   "decision": 1.92,
+   "priority": 7.635982,
+   "selection_reason": "Editorial importance; India story, few accounts cover it"
+  },
+  {
+   "id": "0678083552b17b8c",
+   "item": {
+    "id": "0678083552b17b8c",
+    "title": "Power plants for Elon Musk’s giant datacenter in Tennessee produce plume of air pollution visible from space",
+    "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+    "source": "The Guardian",
+    "image": "https://i.guim.co.uk/img/media/bf7f505dc4e3ee9edf079b8e7b293be400dc9b1f/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=90a1d17489631f3688130eeeeef66c99",
+    "snippet": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s massive artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technolo…",
+    "published": "2026-12-11T16:07:57+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "MIT study finds space-visible pollution from Musk AI data center",
+   "post": "A study by MIT researchers found that natural gas turbines powering Elon Musk's AI data center in Tennessee produced an air pollution plume detectable from space.",
+   "editor_note": "Verify the published study location and specific satellite instrument used.",
+   "tag": [
+    "Massachusetts Institute of Technology",
+    "Elon Musk",
+    "xAI"
+   ],
+   "region": "global",
+   "support": 0.93,
+   "published_at": "2026-12-11T16:07:57+00:00",
+   "first_seen_at": "2026-12-11T16:15:47.676323+00:00",
+   "expires_at": "2026-12-13T04:07:57+00:00",
+   "decision": 1.59,
+   "priority": 7.526368,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "5263ad0c38bb6263",
+   "item": {
+    "id": "5263ad0c38bb6263",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "source": "TechCrunch",
+    "image": "",
+    "snippet": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.",
+    "published": "2026-12-11T16:10:27+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Data center cooling startup Karman Industries raises $320M",
+   "post": "Data center cooling startup Karman Industries raised $320 million in a Series B funding round. The company adapts SpaceX-inspired heat pump technology for data center facilities.",
+   "editor_note": "Verify lead investors and valuation details for the Series B.",
+   "tag": [
+    "Karman Industries"
+   ],
+   "region": "global",
+   "support": 0.91,
+   "published_at": "2026-12-11T16:10:27+00:00",
+   "first_seen_at": "2026-12-11T16:15:47.676323+00:00",
+   "expires_at": "2026-12-13T04:10:27+00:00",
+   "decision": 1.34,
+   "priority": 6.944192,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [
   {
    "url": "https://36kr.com/newsflashes/4107363049735941?f=rss",
@@ -6150,10 +6258,18 @@
    "summary": "CANOS-PST and CANOS-Switch are physics-constrained machine learning models that help grid operators relieve power grid congestion in milliseconds.",
    "queued_at": "2026-12-11T15:01:31.063705+00:00",
    "long": true
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "source": "AWS AI",
+   "kind": "takes",
+   "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+   "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+   "queued_at": "2026-12-11T16:15:47.676323+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://analyticsindiamag.com/ai-news/anthropic-ditches-python-for-rust-in-messages-api-cuts-cpu-usage-by-70-and-memory-by-over-80": "2026-11-27T16:09:24.082888+00:00",
   "https://www.qbitai.com/2026/11/513352.html": "2026-11-27T16:37:31.999321+00:00",
   "https://36kr.com/newsflashes/4088717934950787?f=rss": "2026-11-28T01:07:49.857213+00:00",
   "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai": "2026-11-28T02:07:53.450307+00:00",
@@ -6588,56 +6704,6 @@
   "takes": 50
  },
  "triage": {
-  "3b89e611a996b5f1": {
-   "imp": 1.6,
-   "ai": null,
-   "ts": "2026-12-03T16:07:29.395099+00:00"
-  },
-  "f2b6507cdbe8e15d": {
-   "imp": 1.41,
-   "ai": null,
-   "ts": "2026-12-03T16:07:29.395099+00:00"
-  },
-  "e95f45a35f235595": {
-   "imp": 0.26,
-   "ai": null,
-   "ts": "2026-12-03T16:07:29.395099+00:00"
-  },
-  "9e59e9b82a5c008b": {
-   "imp": 2.24,
-   "ai": 0.97,
-   "ts": "2026-12-03T16:07:29.395099+00:00"
-  },
-  "c0a44718e821499c": {
-   "imp": 0.52,
-   "ai": 0.31,
-   "ts": "2026-12-03T16:07:29.395099+00:00"
-  },
-  "cae9c2c8957cfbf2": {
-   "imp": 1.9,
-   "ai": 0.78,
-   "ts": "2026-12-03T16:07:29.395099+00:00"
-  },
-  "ec9bf32a08d1bd4d": {
-   "imp": 1.16,
-   "ai": 0.64,
-   "ts": "2026-12-03T16:07:29.395099+00:00"
-  },
-  "c794660dc50f3523": {
-   "imp": 1.67,
-   "ai": null,
-   "ts": "2026-12-03T16:07:29.395099+00:00"
-  },
-  "77ae26fbcf8e8614": {
-   "imp": 1.91,
-   "ai": null,
-   "ts": "2026-12-03T16:07:29.395099+00:00"
-  },
-  "47c06f0ffb2bce21": {
-   "imp": 0.8,
-   "ai": null,
-   "ts": "2026-12-03T16:07:29.395099+00:00"
-  },
   "b452e40772de32a6": {
    "imp": 2.31,
    "ai": 0.92,
@@ -28337,6 +28403,61 @@
    "imp": 0.07,
    "ai": 0.03,
    "ts": "2026-12-11T16:01:25.028303+00:00"
+  },
+  "5263ad0c38bb6263": {
+   "imp": 1.34,
+   "ai": null,
+   "ts": "2026-12-11T16:15:47.676323+00:00"
+  },
+  "fd1350157aecac81": {
+   "imp": 1.48,
+   "ai": null,
+   "ts": "2026-12-11T16:15:47.676323+00:00"
+  },
+  "0678083552b17b8c": {
+   "imp": 1.59,
+   "ai": null,
+   "ts": "2026-12-11T16:15:47.676323+00:00"
+  },
+  "a0b4d3ff5e94cee5": {
+   "imp": 1.72,
+   "ai": 0.96,
+   "ts": "2026-12-11T16:15:47.676323+00:00"
+  },
+  "3bdd18969c9a93a1": {
+   "imp": 0.19,
+   "ai": 0.11,
+   "ts": "2026-12-11T16:15:47.676323+00:00"
+  },
+  "11e80a6fa8c5d758": {
+   "imp": 1.92,
+   "ai": 0.9,
+   "ts": "2026-12-11T16:15:47.676323+00:00"
+  },
+  "4763bfe7d1fae129": {
+   "imp": 1.67,
+   "ai": null,
+   "ts": "2026-12-11T16:15:47.676323+00:00"
+  },
+  "c3e4c9ade9b113ec": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-11T16:15:47.676323+00:00"
+  },
+  "e8b03c55e1092aec": {
+   "imp": 0.04,
+   "ai": 0.03,
+   "ts": "2026-12-11T16:15:47.676323+00:00"
+  },
+  "09c408d9057a60b6": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-11T16:15:47.676323+00:00"
+  },
+  "3a6f2858d2017862": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-11T16:15:47.676323+00:00"
   }
  }
 }
