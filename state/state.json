@@ -1748,20 +1748,11 @@
   "866a4f224341a557": "2026-12-11T09:01:23.199254+00:00",
   "8af967f48c0529c0": "2026-12-11T09:15:47.912476+00:00",
   "7cb0ae73571edf70": "2026-12-11T09:15:47.912476+00:00",
-  "b378247632d704ac": "2026-12-11T09:15:47.912476+00:00"
+  "b378247632d704ac": "2026-12-11T09:15:47.912476+00:00",
+  "c5732a93a8de8dd0": "2026-12-11T09:31:03.497295+00:00",
+  "5d41e17fd5c1f76b": "2026-12-11T09:31:03.497295+00:00"
  },
  "covered": [
-  {
-   "headline": "Nscale cancels $1.65 billion acquisition of Anyscale",
-   "ts": "2026-12-09T09:31:06.194011+00:00",
-   "importance": 8,
-   "decision": 1.94,
-   "support": 0.91,
-   "post": "British data center startup Nscale cancelled its $1.65 billion acquisition of software startup Anyscale. The decision follows delays in a credit backstop from Nvidia and a postponed initial public offering.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
-   "category": "news"
-  },
   {
    "headline": "Slice raises $100 million to build AI-native bank",
    "ts": "2026-12-09T09:45:45.845967+00:00",
@@ -3081,11 +3072,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4107590606358022?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "QpiAI raises 50 crore rupees from Pennives Venture",
+   "ts": "2026-12-11T09:31:03.497295+00:00",
+   "importance": 7,
+   "decision": 2.42,
+   "support": 0.95,
+   "post": "Quantum and AI startup QpiAI raised 50 crore rupees in funding led by Pennives Venture, Entrackr reported. Regulatory filings show the Indian company allotted 10,793 compulsory convertible debentures.",
+   "source": "Entrackr",
+   "url": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 29
+  "count": 30
  },
  "pages": {
   "https://epoch.ai/publications/inference-performance-index": {
@@ -6075,7 +6077,42 @@
    "published": "2026-12-10T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "abc28a89986a1bdf",
+   "item": {
+    "id": "abc28a89986a1bdf",
+    "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+    "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。在未做任何量化的原生 BF16 单卡实测中，StreamDLM-4B 首字延迟压进 97.5 ms、吞吐达 194.4 tokens/s、峰值显存 19.0 GB；8B 首字延迟 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。通过FlagOS技术栈的优化，进一步在华为昇腾910B、910C、沐曦C550、平头哥及英伟达A100的单卡上实现视频输入到首字节输出时延压缩到百毫秒以内，并完成了该模型在9款芯片上的适配。 机械臂刚把一件物体放进袋里，旁边的人随口问一句“桌上还剩什么”；戴上 AI 眼镜在陌生商场穿行，边走边随时打断追问路线与刚才路过的地标；让助手安静盯着画面变化，只在关键节点出现时开口提醒。这些在人眼看来再自然不过的实时视觉交互，却是物理AI的关键核心能力之一，也是当前多模态模型走向物理世界最难跨过的一道门槛。 现实世界的画面持续流动，不会等待模型逐字吐完上一帧的描述。过去一年，主流流式视频模型大多沿用自回归（AR）串行解码路线，通过外挂事件检测器、大幅抽帧或量化剪枝来缓解延迟；但逐字生成的计算特性决定了回复越长、等待越久，响应速度、交互准确率与单卡显存开销很难同时兼得。 近日，北京智源人工智能研究院（以下简称「智源研究院」）联合北京大学，正式发布 StreamDLM，这是业内首个基于…",
+    "published": "2026-12-11T07:24:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "BAAI and Peking University introduce StreamDLM video models",
+   "post": "BAAI and Peking University released StreamDLM, a streaming video model based on diffusion language modeling. The 4B and 8B models recorded first-token latencies under 101 milliseconds in single-card tests across nine chip platforms.",
+   "editor_note": "Verify public availability and licensing of weights or code for the 4B and 8B models.",
+   "tag": [
+    "BAAI",
+    "Peking University"
+   ],
+   "region": "china",
+   "support": 0.94,
+   "published_at": "2026-12-11T07:24:00+00:00",
+   "first_seen_at": "2026-12-11T09:31:03.497295+00:00",
+   "expires_at": "2026-12-12T19:24:00+00:00",
+   "decision": 1.69,
+   "priority": 8.00451,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+  }
+ ],
  "details_queue": [
   {
    "url": "https://36kr.com/newsflashes/4107363049735941?f=rss",
@@ -6111,6 +6148,15 @@
    "title": "OpenAI在华子公司落户上海自贸区",
    "summary": "36氪获悉，天眼查App显示，近日，奥链（上海）供应链管理有限公司成立，法定代表人为Stephen Anthony Bonovich，注册资本50万元，经营范围包括供应链管理服务、软件开发、货物进出口等，注册地在中国（上海）自由贸易试验区内。天眼查股权穿透信息显示，该公司由OAI International, Inc.全资持股。",
    "queued_at": "2026-12-11T09:01:23.199254+00:00",
+   "long": true
+  },
+  {
+   "url": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843",
+   "source": "Entrackr",
+   "kind": "takes",
+   "title": "Exclusive: QpiAI raises Rs 50 Cr from Pennives and other investors",
+   "summary": "Quantum computing and artificial intelligence startup QpiAI has raised Rs 50 crore in a round led by Pennives Venture, with participation from Kailash Ramanlal Jhaveri & Swapnil Dhondu Goriwale, Riverstone Holding, and others. The board at QpiAI has allotted 10,793 compulsory convertible debentures (CCDs) at a face value of Rs 46,320 each, to raise the aforesaid amount, according to its regulatory…",
+   "queued_at": "2026-12-11T09:31:03.497295+00:00",
    "long": true
   }
  ],
@@ -28546,6 +28592,56 @@
    "imp": 0.07,
    "ai": 0.01,
    "ts": "2026-12-11T09:15:47.912476+00:00"
+  },
+  "c5732a93a8de8dd0": {
+   "imp": 1.04,
+   "ai": null,
+   "ts": "2026-12-11T09:31:03.497295+00:00"
+  },
+  "abc28a89986a1bdf": {
+   "imp": 1.69,
+   "ai": 0.98,
+   "ts": "2026-12-11T09:31:03.497295+00:00"
+  },
+  "5d41e17fd5c1f76b": {
+   "imp": 2.42,
+   "ai": 0.93,
+   "ts": "2026-12-11T09:31:03.497295+00:00"
+  },
+  "4e7c550f3e0b626a": {
+   "imp": 0.11,
+   "ai": 0.01,
+   "ts": "2026-12-11T09:31:03.497295+00:00"
+  },
+  "ef139c3d5f83e3cb": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-11T09:31:03.497295+00:00"
+  },
+  "5cee6a9c5e642add": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-11T09:31:03.497295+00:00"
+  },
+  "5e29b8503970798c": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-11T09:31:03.497295+00:00"
+  },
+  "27b79fde00ffd5fb": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-11T09:31:03.497295+00:00"
+  },
+  "ef0de37f526b8432": {
+   "imp": 0.15,
+   "ai": 0.03,
+   "ts": "2026-12-11T09:31:03.497295+00:00"
+  },
+  "ccfebd6382e38bfe": {
+   "imp": 0.16,
+   "ai": 0.04,
+   "ts": "2026-12-11T09:31:03.497295+00:00"
   }
  }
 }
