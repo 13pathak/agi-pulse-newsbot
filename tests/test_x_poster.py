@@ -291,3 +291,31 @@ def test_next_wait_follows_the_gap_the_undo_window_and_the_pause(poster):
     poster["book"].write_text(json.dumps({"posts": {}}))
     poster["state"].write_text(json.dumps({"x_drafts": {}}))
     assert wait() == -1                                         # its draft isn't saved yet
+
+
+def check(monkeypatch, verified, me):
+    auth = types.ModuleType("twitter_cli.auth")
+    auth.load_from_env = lambda: {"auth_token": "a", "ct0": "c"}
+    auth.verify_cookies = lambda *args: verified
+    monkeypatch.setitem(sys.modules, "twitter_cli.auth", auth)
+    client = types.SimpleNamespace(fetch_me=me)
+    telegram = xp.Silent()
+    monkeypatch.setattr(xp, "load_book", lambda: {"posts": {}})
+    return xp.check_login(telegram, lambda: client), telegram.sent[-1]
+
+
+def test_check_login_asks_x_whose_account_it_is(monkeypatch):
+    code, said = check(monkeypatch, {}, lambda: types.SimpleNamespace(screen_name="ainews"))
+    assert code == 0 and "@ainews" in said
+
+
+def test_check_login_reports_a_refusal_or_no_answer(monkeypatch):
+    def refused():
+        raise TwitterAPIError(401, "Twitter API error 401")
+    code, said = check(monkeypatch, {}, refused)
+    assert code == 1 and "refused" in said and "fresh cookies" in said
+
+    def unclear():
+        raise TwitterAPIError(0, "Failed to fetch current user info")
+    code, said = check(monkeypatch, {}, unclear)
+    assert code == 1 and "could not say" in said

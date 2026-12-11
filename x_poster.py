@@ -509,7 +509,7 @@ def check_login(telegram, client_factory=make_client) -> int:
                      "Copy fresh cookies from Brave (X_POSTER.md).")
         return 1
     try:
-        client_factory()   # reads x.com to learn how to sign posts, as a post run does
+        client = client_factory()   # reads x.com to learn how to sign posts, as a post run does
     except NotPosted as e:
         telegram.say(f"❌ <b>X login check</b>: the login works, but {html.escape(str(e))}. "
                      "Posts would be refused; try again later (X_POSTER.md).")
@@ -518,9 +518,22 @@ def check_login(telegram, client_factory=make_client) -> int:
         telegram.say(f"❌ <b>X login check</b>: twitter-cli failed to start ({html.escape(str(e)[:200])}).")
         return 1
     name = who.get("screen_name")
-    telegram.say("✅ <b>X login check</b>: " + (f"logged in as @{html.escape(name)} from GitHub."
-                 if name else "X didn't say who, but didn't refuse the login either.")
-                 + " Queued threads will be posted.")
+    if not name:   # the quick check was inconclusive: ask X whose account this is
+        try:
+            name = client.fetch_me().screen_name
+        except Exception as e:
+            status = getattr(e, "status_code", None)
+            refused = status in (401, 403) or type(e).__name__ == "AuthenticationError"
+            telegram.say(f"❌ <b>X login check</b>: {'X refused the login' if refused else 'X could not say whose login this is'}"
+                         f" ({html.escape(str(e)[:200])}). "
+                         + ("Copy fresh cookies from Brave (X_POSTER.md)." if refused
+                            else "Run the check again later; if it keeps failing, copy fresh cookies from Brave."))
+            return 1
+    if not name:
+        telegram.say("❌ <b>X login check</b>: X answered, but without an account name. Run the check again later.")
+        return 1
+    telegram.say(f"✅ <b>X login check</b>: logged in as @{html.escape(name)} from GitHub. "
+                 "Queued threads will be posted.")
     book = load_book()
     if book.pop("paused_until", None):
         book.pop("paused_reason", None)
