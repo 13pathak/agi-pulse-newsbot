@@ -1718,7 +1718,9 @@
   "8b88a11704c5805f": "2026-12-11T14:15:49.693428+00:00",
   "4bf3469a495c9a0d": "2026-12-11T14:31:06.242407+00:00",
   "aa25b10bdd880e15": "2026-12-11T14:31:06.242407+00:00",
-  "571a30e1c859e5e5": "2026-12-11T14:31:06.242407+00:00"
+  "571a30e1c859e5e5": "2026-12-11T14:31:06.242407+00:00",
+  "34b91454b0bcf045": "2026-12-11T15:01:31.063705+00:00",
+  "dd771960aa9cfc89": "2026-12-11T15:01:31.063705+00:00"
  },
  "covered": [
   {
@@ -3018,19 +3020,24 @@
    "source": "Business Insider",
    "url": "https://www.businessinsider.com/gavin-newsom-new-ai-safety-measures-final-days-office-2026-12",
    "category": "news"
+  },
+  {
+   "headline": "Google DeepMind introduces models to ease power grid congestion",
+   "ts": "2026-12-11T15:01:31.063705+00:00",
+   "importance": 7,
+   "decision": 1.63,
+   "support": 0.94,
+   "post": "Google DeepMind introduced two physics-constrained AI models, CANOS-PST and CANOS-Switch. The tools help electrical grid operators clear transmission bottlenecks in milliseconds.",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 40
+  "count": 41
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/508787.html": {
-   "title": "中大本科生反AI逆向项目火了！让黑客Token账单原地暴涨300倍",
-   "desc": "投毒 → 耗尽预算 → 诱导误判",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://openai.com/index/closing-ai-guidance-gap-education": {
    "title": "Closing the AI guidance gap in education",
    "desc": "Lessons from OpenAI’s EMEA education partnerships and new ThinkYoung research. Supporting teachers, AI literacy and independent learning.",
@@ -6012,6 +6019,12 @@
    "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
    "published": "2026-12-11T00:00:00.790000+00:00",
    "excerpt": "Part 2 of a blog series on how to build Agent Swarms from scratch. Read part 1. In this series, we want to train agents to collaborate in multi-agent systems. We want to do it locally, and we want to do it cheaply, so that it can be fun! In Part 1, each of four small agents received one number, and training helped them share their numbers and return a sorted list. That shows a small model can learn to communicate, but the task is somewhat contrived. No single agent could see all four numbers, so there was no single-agent baseline to measure the team against. That leaves the question this series keeps asking: when agents communicate, does it help, or did we only spend more compute? In Part 1, each agent held information the others needed. Here we ask when it’s worth spending tokens on commu…"
+  },
+  "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": {
+   "title": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch",
+   "desc": "CANOS-PST and CANOS-Switch are physics-constrained machine learning models that help grid operators relieve power grid congestion in milliseconds.",
+   "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw",
+   "published": "2026-12-11T15:00:00+00:00"
   }
  },
  "pending": [],
@@ -6149,6 +6162,15 @@
    "title": "Gavin Newsom is expected to set out new AI safety measures today — here's what to know",
    "summary": "Gavin Newsom is set to sign an executive order on Friday to strengthen California's cyber defenses. It will direct state agencies to prepare to implement \"kill switch\" shutdown protocols, POLITICO reported . This is set to be Newsom's second executive order on AI in just over a month. SAN FRANCISCO — California Gov. Gavin Newsom is using his final weeks in office to fast-track the state's efforts …",
    "queued_at": "2026-12-11T14:01:14.732345+00:00",
+   "long": true
+  },
+  {
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "source": "Google DeepMind",
+   "kind": "takes",
+   "title": "Easing power grid congestion",
+   "summary": "CANOS-PST and CANOS-Switch are physics-constrained machine learning models that help grid operators relieve power grid congestion in milliseconds.",
+   "queued_at": "2026-12-11T15:01:31.063705+00:00",
    "long": true
   }
  ],
@@ -28394,6 +28416,16 @@
    "imp": 0.2,
    "ai": 0.03,
    "ts": "2026-12-11T14:45:45.972083+00:00"
+  },
+  "34b91454b0bcf045": {
+   "imp": 0.15,
+   "ai": null,
+   "ts": "2026-12-11T15:01:31.063705+00:00"
+  },
+  "dd771960aa9cfc89": {
+   "imp": 1.63,
+   "ai": null,
+   "ts": "2026-12-11T15:01:31.063705+00:00"
   }
  }
 }
