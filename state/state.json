@@ -1706,20 +1706,11 @@
   "4763bfe7d1fae129": "2026-12-11T16:15:47.676323+00:00",
   "11e80a6fa8c5d758": "2026-12-11T16:31:05.681534+00:00",
   "09d2a4a625f9a0f7": "2026-12-11T16:45:49.648038+00:00",
-  "b7e864da934bfd7d": "2026-12-11T16:45:49.648038+00:00"
+  "b7e864da934bfd7d": "2026-12-11T16:45:49.648038+00:00",
+  "6bfe8dfb4e397151": "2026-12-11T17:01:27.356016+00:00",
+  "0678083552b17b8c": "2026-12-11T17:01:27.356016+00:00"
  },
  "covered": [
-  {
-   "headline": "NIST drafts updated Super Intelligence Risk Management Framework",
-   "ts": "2026-12-09T17:01:24.998885+00:00",
-   "importance": 7,
-   "decision": 1.69,
-   "support": 0.9,
-   "post": "The US National Institute of Standards and Technology published a draft of its Super Intelligence Risk Management Framework 2.0. The framework updates NIST's earlier AI Risk Management Framework 1.0 and is open for public comment.",
-   "source": "NIST",
-   "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
-   "category": "policy"
-  },
   {
    "headline": "Gemini 4 Carbon matches human practice gains",
    "ts": "2026-12-09T17:31:05.353690+00:00",
@@ -3017,11 +3008,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
    "category": "news"
+  },
+  {
+   "headline": "MIT study finds space-visible pollution from Musk AI data center",
+   "ts": "2026-12-11T17:01:27.356016+00:00",
+   "importance": 7,
+   "decision": 1.59,
+   "support": 0.93,
+   "post": "A study by MIT researchers found that natural gas turbines powering Elon Musk's AI data center in Tennessee produced an air pollution plume detectable from space.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-11",
-  "count": 44
+  "count": 45
  },
  "pages": {
   "https://openai.com/index/closing-ai-guidance-gap-education": {
@@ -6015,40 +6017,6 @@
  },
  "pending": [
   {
-   "id": "0678083552b17b8c",
-   "item": {
-    "id": "0678083552b17b8c",
-    "title": "Power plants for Elon Musk’s giant datacenter in Tennessee produce plume of air pollution visible from space",
-    "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-    "source": "The Guardian",
-    "image": "https://i.guim.co.uk/img/media/bf7f505dc4e3ee9edf079b8e7b293be400dc9b1f/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=90a1d17489631f3688130eeeeef66c99",
-    "snippet": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s massive artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technolo…",
-    "published": "2026-12-11T16:07:57+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "MIT study finds space-visible pollution from Musk AI data center",
-   "post": "A study by MIT researchers found that natural gas turbines powering Elon Musk's AI data center in Tennessee produced an air pollution plume detectable from space.",
-   "editor_note": "Verify the published study location and specific satellite instrument used.",
-   "tag": [
-    "Massachusetts Institute of Technology",
-    "Elon Musk",
-    "xAI"
-   ],
-   "region": "global",
-   "support": 0.93,
-   "published_at": "2026-12-11T16:07:57+00:00",
-   "first_seen_at": "2026-12-11T16:15:47.676323+00:00",
-   "expires_at": "2026-12-13T04:07:57+00:00",
-   "decision": 1.59,
-   "priority": 7.543748,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
-  },
-  {
    "id": "5263ad0c38bb6263",
    "item": {
     "id": "5263ad0c38bb6263",
@@ -6077,8 +6045,8 @@
    "first_seen_at": "2026-12-11T16:15:47.676323+00:00",
    "expires_at": "2026-12-13T04:10:27+00:00",
    "decision": 1.34,
-   "priority": 6.961572,
-   "selection_reason": "Editorial importance; waiting 0.5h"
+   "priority": 6.970617,
+   "selection_reason": "Editorial importance; waiting 0.8h"
   }
  ],
  "details_queue": [
@@ -6251,6 +6219,15 @@
    "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
    "summary": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't published company-wide totals. The article OpenAI's first usage figures show that a tiny slice of heavy users is driving AI'…",
    "queued_at": "2026-12-11T16:45:49.648038+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+   "source": "The Guardian",
+   "kind": "takes",
+   "title": "Power plants for Elon Musk’s giant datacenter in Tennessee produce plume of air pollution visible from space",
+   "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s massive artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technolo…",
+   "queued_at": "2026-12-11T17:01:27.356016+00:00",
    "long": true
   }
  ],
@@ -28392,6 +28369,16 @@
    "imp": 1.05,
    "ai": 0.55,
    "ts": "2026-12-11T16:45:49.648038+00:00"
+  },
+  "6bfe8dfb4e397151": {
+   "imp": 1.58,
+   "ai": 0.94,
+   "ts": "2026-12-11T17:01:27.356016+00:00"
+  },
+  "9eaaed12fdc01927": {
+   "imp": 0.04,
+   "ai": 0.04,
+   "ts": "2026-12-11T17:01:27.356016+00:00"
   }
  }
 }
