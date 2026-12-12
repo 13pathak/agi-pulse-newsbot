@@ -1,7 +1,5 @@
 {
  "seen": {
-  "c0295eaa266dd8de": "2026-12-05T02:37:20.049728+00:00",
-  "b7862a8b5af907dd": "2026-12-05T02:37:20.049728+00:00",
   "2743cc2bb59064b8": "2026-12-05T03:07:21.806930+00:00",
   "a6eb7954fa1b4b0e": "2026-12-05T03:07:21.806930+00:00",
   "1c7ba3f6968afe79": "2026-12-05T03:07:21.806930+00:00",
@@ -1700,31 +1698,10 @@
   "dd50044f05d469b0": "2026-12-12T02:01:13.603209+00:00",
   "17225ae0843e4852": "2026-12-12T02:01:13.603209+00:00",
   "42e5a4c966182fa2": "2026-12-12T02:15:45.831607+00:00",
-  "bb875b00fe1e18a9": "2026-12-12T02:31:00.289483+00:00"
+  "bb875b00fe1e18a9": "2026-12-12T02:31:00.289483+00:00",
+  "2c61b796a68c9736": "2026-12-12T02:45:44.724902+00:00"
  },
  "covered": [
-  {
-   "headline": "Nvidia cuts CEO Jensen Huang base salary to one dollar",
-   "ts": "2026-12-10T02:31:12.351487+00:00",
-   "importance": 8,
-   "decision": 0.94,
-   "support": 0.94,
-   "post": "Nvidia cut CEO Jensen Huang to a one dollar annual base salary through fiscal year 2028. He will receive no additional cash incentives or equity awards during this period.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-cuts-jensen-huang-s-salary-to-1-video",
-   "category": "news"
-  },
-  {
-   "headline": "Nscale pauses West Virginia data center work for Anthropic",
-   "ts": "2026-12-10T02:45:44.355058+00:00",
-   "importance": 7,
-   "decision": 1.74,
-   "support": 0.88,
-   "post": "Nscale paused construction on a West Virginia data center designated for Anthropic. The company cited financing issues amid tighter credit markets for AI infrastructure projects.",
-   "source": "The Information",
-   "url": "https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic",
-   "category": "news"
-  },
   {
    "headline": "OpenAI publishes resource consumption data for ChatGPT queries",
    "ts": "2026-12-10T03:15:56.345339+00:00",
@@ -2967,11 +2944,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
    "category": "news"
+  },
+  {
+   "headline": "Qwen team proposes unified multimodal code generation",
+   "ts": "2026-12-12T02:45:44.724902+00:00",
+   "importance": 7,
+   "decision": 1.7,
+   "support": 0.97,
+   "post": "A Qwen research paper introduces Qwen-SVG, which unifies vision, language and audio generation using executable code as a shared representation across nine tasks.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.15631",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 13
+  "count": 14
  },
  "pages": {
   "https://openai.com/index/introducing-businesses-chatgpt": {
@@ -5963,40 +5951,6 @@
  },
  "pending": [
   {
-   "id": "2c61b796a68c9736",
-   "item": {
-    "id": "2c61b796a68c9736",
-    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-    "url": "https://arxiv.org/abs/2612.15631",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: Qwen. Authors: Zekai Zhang, Yanran Zhang, Shengming Yin. Upvotes: 48. Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
-    "published": "2026-12-11T00:00:00+00:00",
-    "upvotes": 48,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15631.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Qwen team proposes unified multimodal code generation",
-   "post": "A Qwen research paper introduces Qwen-SVG, which unifies vision, language and audio generation using executable code as a shared representation across nine tasks.",
-   "editor_note": "Check if code generation includes the promised multilingual text and audio formats.",
-   "tag": [
-    "Qwen"
-   ],
-   "region": "global",
-   "support": 0.97,
-   "published_at": "2026-12-11T00:00:00+00:00",
-   "first_seen_at": "2026-12-12T02:31:00.289483+00:00",
-   "expires_at": "2026-12-15T00:00:00+00:00",
-   "decision": 1.7,
-   "priority": 6.790451,
-   "selection_reason": "Editorial importance"
-  },
-  {
    "id": "1825652f24ef814d",
    "item": {
     "id": "1825652f24ef814d",
@@ -6027,7 +5981,7 @@
    "first_seen_at": "2026-12-12T02:31:00.289483+00:00",
    "expires_at": "2026-12-15T00:00:00+00:00",
    "decision": 1.42,
-   "priority": 6.697117,
+   "priority": 6.709913,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -6494,119 +6448,15 @@
   "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?mod=rss_Technology": "2026-12-12T00:01:25.324243+00:00",
   "https://36kr.com/newsflashes/4108586340206344?f=rss": "2026-12-12T02:01:13.603209+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle": "2026-12-12T02:15:45.831607+00:00",
-  "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers": "2026-12-12T02:31:00.289483+00:00"
+  "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers": "2026-12-12T02:31:00.289483+00:00",
+  "https://arxiv.org/abs/2612.15631": "2026-12-12T02:45:44.724902+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 36
+  "takes": 37
  },
  "triage": {
-  "a0db19ea9685b824": {
-   "imp": 1.48,
-   "ai": 0.93,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "b2546c2e8f39a62a": {
-   "imp": 2.03,
-   "ai": 0.83,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "5328e85937e36964": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "f194be7a7197eb68": {
-   "imp": 2.71,
-   "ai": 0.98,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "e19b5bfe30e07388": {
-   "imp": 2.38,
-   "ai": 0.98,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "bd7d884a1fc45be7": {
-   "imp": 0.74,
-   "ai": 0.71,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "6f2b748fa5d5c0f9": {
-   "imp": 1.48,
-   "ai": 0.8,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "f1e1f54f28ec9ac8": {
-   "imp": 1.67,
-   "ai": 0.71,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "2462808300bdc5fc": {
-   "imp": 2.01,
-   "ai": 0.97,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "dbb2285f26a4166a": {
-   "imp": 2.15,
-   "ai": null,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "806805b829adc2c8": {
-   "imp": 1.61,
-   "ai": null,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "b43f3f9587056a39": {
-   "imp": 1.32,
-   "ai": null,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "1df54bc682f269a4": {
-   "imp": 1.37,
-   "ai": null,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "80fa88875e147ca1": {
-   "imp": 1.71,
-   "ai": 0.67,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "2f4f2a4396f7f080": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "fc3603857c116778": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "aa92ed7b85145cb7": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "5082169d486e23a4": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "ffca898b1adb024f": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "8b0d7935f3fc0a42": {
-   "imp": 1.59,
-   "ai": 0.56,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
-  "4f8bc7226d30b90d": {
-   "imp": 0.17,
-   "ai": 0.04,
-   "ts": "2026-12-04T02:37:23.861020+00:00"
-  },
   "6dd0d1a669457545": {
    "imp": 1.91,
    "ai": 0.84,
@@ -27966,6 +27816,26 @@
    "imp": 0.1,
    "ai": 0.03,
    "ts": "2026-12-12T02:31:00.289483+00:00"
+  },
+  "7c6893f497c7ae0c": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-12T02:45:44.724902+00:00"
+  },
+  "5fd0a5027f1ac4fe": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-12T02:45:44.724902+00:00"
+  },
+  "852bab9cf73c7c3c": {
+   "imp": 0.05,
+   "ai": 0.03,
+   "ts": "2026-12-12T02:45:44.724902+00:00"
+  },
+  "60386f18a172aaa9": {
+   "imp": 0.47,
+   "ai": 0.24,
+   "ts": "2026-12-12T02:45:44.724902+00:00"
   }
  },
  "x_drafts": {
@@ -28440,6 +28310,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-12T02:31:00.289483+00:00"
+  },
+  "2c61b796a68c9736": {
+   "headline": "Qwen team proposes unified multimodal code generation",
+   "url": "https://arxiv.org/abs/2612.15631",
+   "post": "A Qwen research paper introduces Qwen-SVG, which unifies vision, language and audio generation using executable code as a shared representation across nine tasks.",
+   "takes": [
+    "Qwen-SVG unifies vision, language, and audio into code generation, though relying on JavaScript renderers for audio synthesis feels like an awkward fit for real-time model pipelines.",
+    "Qwen-SVG casts vision, language, and audio generation into code generation across nine tasks. CodeAudio even renders waveforms with JavaScript. The abstract doesn't disclose compute costs or generation speeds.",
+    "Code generation is a neat unified target, as shown by Qwen-SVG combining vision, text, and audio into single scripts across nine tasks. What remains unproven is how well code handles complex, high-fidelity audio."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15631.png",
+   "ts": "2026-12-12T02:45:44.724902+00:00"
   }
  }
 }
