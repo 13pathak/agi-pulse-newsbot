@@ -1696,7 +1696,10 @@
   "1825652f24ef814d": "2026-12-12T03:30:59.615696+00:00",
   "9abb2a9c92f25d34": "2026-12-12T04:15:43.914618+00:00",
   "99fa110ac58b4774": "2026-12-12T04:31:03.568072+00:00",
-  "aa051ffe1e65bbc3": "2026-12-12T04:45:47.541262+00:00"
+  "aa051ffe1e65bbc3": "2026-12-12T04:45:47.541262+00:00",
+  "d6d7f0d9c8ba8d44": "2026-12-12T05:01:18.843974+00:00",
+  "5f35cc5cbf870b40": "2026-12-12T05:01:18.843974+00:00",
+  "d30de2f748e3e514": "2026-12-12T05:01:18.843974+00:00"
  },
  "covered": [
   {
@@ -2941,11 +2944,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4108672777209608?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia retains hardware ownership for regional cloud providers",
+   "ts": "2026-12-12T05:01:18.843974+00:00",
+   "importance": 8,
+   "decision": 2.19,
+   "support": 0.92,
+   "post": "Nvidia will retain ownership of computer systems supplied to regional cloud providers instead of selling the chips. Chief Executive Jensen Huang said the shift addresses chip smuggling to China and export-control compliance.",
+   "source": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware/articleshow/136672084.cms",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 18
+  "count": 19
  },
  "pages": {
   "https://openai.com/index/introducing-businesses-chatgpt": {
@@ -6404,12 +6418,13 @@
   "https://economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms": "2026-12-12T03:01:20.547252+00:00",
   "https://36kr.com/newsflashes/4108605897131521?f=rss": "2026-12-12T03:15:45.356098+00:00",
   "https://arxiv.org/abs/2612.17172": "2026-12-12T03:30:59.615696+00:00",
-  "https://36kr.com/newsflashes/4108672777209608?f=rss": "2026-12-12T04:31:03.568072+00:00"
+  "https://36kr.com/newsflashes/4108672777209608?f=rss": "2026-12-12T04:31:03.568072+00:00",
+  "https://economictimes.indiatimes.com/tech/technology/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware/articleshow/136672084.cms": "2026-12-12T05:01:18.843974+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 41
+  "takes": 42
  },
  "triage": {
   "0d7388c730df94b7": {
@@ -27621,6 +27636,21 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-12T04:45:47.541262+00:00"
+  },
+  "d6d7f0d9c8ba8d44": {
+   "imp": 0.93,
+   "ai": 0.59,
+   "ts": "2026-12-12T05:01:18.843974+00:00"
+  },
+  "5f35cc5cbf870b40": {
+   "imp": 1.41,
+   "ai": 0.59,
+   "ts": "2026-12-12T05:01:18.843974+00:00"
+  },
+  "d30de2f748e3e514": {
+   "imp": 2.19,
+   "ai": 0.95,
+   "ts": "2026-12-12T05:01:18.843974+00:00"
   }
  },
  "x_drafts": {
@@ -28160,6 +28190,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-12T04:31:03.568072+00:00"
+  },
+  "d30de2f748e3e514": {
+   "headline": "Nvidia retains hardware ownership for regional cloud providers",
+   "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware/articleshow/136672084.cms",
+   "post": "Nvidia will retain ownership of computer systems supplied to regional cloud providers instead of selling the chips. Chief Executive Jensen Huang said the shift addresses chip smuggling to China and export-control compliance.",
+   "takes": [
+    "Nvidia shifting to hardware rentals changes cost structures. Buying chips meant depreciation sat with labs. Renting passes aging hardware risk back to Nvidia while lock-in keeps buyers dependent on recurring fees.",
+    "Hardware obsolescence used to be a buyer's problem entirely. Nvidia shifting from chip sales to rentals puts that aging risk back on its own balance sheet.",
+    "Nvidia moved to chip rentals, shifting hardware depreciation risk. Smaller devs renting older clusters face higher obsolescence costs."
+   ],
+   "lead": "take",
+   "photo": "http://www.bing.com/th?id=ONUT.IA_UbMMO5b59sA0f62qYjg&pid=News&w=1200&h=628&c=7",
+   "ts": "2026-12-12T05:01:18.843974+00:00"
   }
  }
 }
