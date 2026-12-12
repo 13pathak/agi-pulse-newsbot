@@ -1,6 +1,5 @@
 {
  "seen": {
-  "4e3a8ed43e49733c": "2026-12-05T20:31:00.050248+00:00",
   "ddaa8a3ff4f3a3b0": "2026-12-05T21:30:57.649345+00:00",
   "29200d88ff03ee4f": "2026-12-05T21:30:57.649345+00:00",
   "bbc3c43e0d99d366": "2026-12-05T21:45:41.412007+00:00",
@@ -1666,7 +1665,8 @@
   "ca8f811b58544f48": "2026-12-12T19:01:27.718231+00:00",
   "6694afa5dcc822fa": "2026-12-12T19:01:27.718231+00:00",
   "1221b6ac423178de": "2026-12-12T19:15:47.097870+00:00",
-  "e9e9a8a9f8351e11": "2026-12-12T20:15:51.699812+00:00"
+  "e9e9a8a9f8351e11": "2026-12-12T20:15:51.699812+00:00",
+  "2e4e90f6b667a75f": "2026-12-12T20:31:07.034432+00:00"
  },
  "covered": [
   {
@@ -2482,11 +2482,22 @@
    "source": "Business Insider",
    "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI releases solutions for a dozen long-standing math problems",
+   "ts": "2026-12-12T20:31:07.034432+00:00",
+   "importance": 8,
+   "decision": 1.89,
+   "support": 0.94,
+   "post": "OpenAI said it released solutions to about a dozen long-standing math problems, including the extended Riemann Hypothesis and number-theory questions.",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-13",
-  "count": 2
+  "count": 3
  },
  "pages": {
   "https://openai.com/index/chatgpt-plus-for-veterans": {
@@ -5475,7 +5486,40 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "d0702e336eae1fbe",
+   "item": {
+    "id": "d0702e336eae1fbe",
+    "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
+    "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
+    "source": "Inc42",
+    "image": "",
+    "snippet": "The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an “AI-enabled cyberattack on a fintech company”. As part of a broader probe into the matter, the agency also said that it undertook coordinated search operations on December 11, which spanned nine states including Delhi, Rajasthan, West Bengal, Bihar, Maharashtra, Tamil Nadu, Andhra Pradesh, Te…",
+    "published": "2026-12-12T19:30:01+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "India CBI arrests three following AI-enabled fintech cyberattack",
+   "post": "India's Central Bureau of Investigation arrested three people in connection with an AI-enabled cyberattack on a fintech platform that resulted in a 26 crore rupee loss. Search operations spanned nine states.",
+   "editor_note": "Check if CBI disclosed the name of the targeted fintech platform or technical details on the AI attack vector.",
+   "tag": [
+    "Central Bureau of Investigation"
+   ],
+   "region": "india",
+   "support": 0.91,
+   "published_at": "2026-12-12T19:30:01+00:00",
+   "first_seen_at": "2026-12-12T20:31:07.034432+00:00",
+   "expires_at": "2026-12-14T07:30:01+00:00",
+   "decision": 1.41,
+   "priority": 7.441713,
+   "selection_reason": "Editorial importance; India story, few accounts cover it"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check": "2026-11-29T01:10:04.039421+00:00",
@@ -5946,12 +5990,13 @@
   "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models": "2026-12-12T18:31:26.846593+00:00",
   "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers": "2026-12-12T18:31:26.846593+00:00",
   "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts": "2026-12-12T18:45:44.949703+00:00",
-  "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12": "2026-12-12T19:01:27.718231+00:00"
+  "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12": "2026-12-12T19:01:27.718231+00:00",
+  "https://www.businessinsider.com/openai-math-solutions-list-2026-12": "2026-12-12T20:31:07.034432+00:00"
  },
  "details_daily": {
   "date": "2026-12-13",
   "count": 0,
-  "takes": 4
+  "takes": 5
  },
  "triage": {
   "2fc6b6ef407868d9": {
@@ -25968,6 +26013,16 @@
    "imp": 0.09,
    "ai": 0.03,
    "ts": "2026-12-12T20:15:51.699812+00:00"
+  },
+  "2e4e90f6b667a75f": {
+   "imp": 1.89,
+   "ai": 0.95,
+   "ts": "2026-12-12T20:31:07.034432+00:00"
+  },
+  "d0702e336eae1fbe": {
+   "imp": 1.41,
+   "ai": 0.36,
+   "ts": "2026-12-12T20:31:07.034432+00:00"
   }
  },
  "x_drafts": {
@@ -26706,6 +26761,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-12T19:01:27.718231+00:00"
+  },
+  "2e4e90f6b667a75f": {
+   "headline": "OpenAI releases solutions for a dozen long-standing math problems",
+   "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+   "post": "OpenAI said it released solutions to about a dozen long-standing math problems, including the extended Riemann Hypothesis and number-theory questions.",
+   "takes": [
+    "OpenAI published machine proofs for twelve math problems like Schanuel's Conjecture. Independent human review is entirely missing, which matters since OpenAI retracted past math claims.",
+    "Lean verification is not a substitute for peer review. That is top of mind after OpenAI announced that an internal, unreleased AI model generated computer-checked solutions for a dozen open math problems, including Schanuel's Conjecture.",
+    "OpenAI published solutions to twelve math problems using an internal model. For academic mathematicians, that means spending weeks deciphering dense AI output to check if the proofs actually hold."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-12T20:31:07.034432+00:00"
   }
  }
 }
