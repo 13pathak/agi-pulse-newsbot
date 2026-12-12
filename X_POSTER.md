@@ -38,7 +38,7 @@ Telegram shows the day's count (IST) in three places:
 - in the quiet message after each Queue or Undo tap,
 - in each "✅ Posted on X" message.
 
-It reads like `🐦 X today: 9 of 12 posted · 2 queued · 1 slot left`. "Queued" counts toward
+It reads like `🐦 X today: 27 of 30 posted · 2 queued · 1 slot left`. "Queued" counts toward
 the day, so "slots left" is what you can still tap. With one slot left it says
 **⚠️ 1 slot left**. With none it says **⛔ no slots left**: further taps wait until after
 midnight IST, and may expire before then. The count under an older draft was right
@@ -54,10 +54,9 @@ login cookies from your browser. There's no developer account and no per-post fe
 
 **The risks:**
 
-- **It's against X's rules.** X allows automated posting only through its paid API. X
-  can lock or suspend the account. twitter-cli makes its requests look like X's own
-  page, and the poster posts no more than `max_per_day` (12), spaced out. That lowers
-  the risk but doesn't remove it.
+- **It's against [X's automation rules](https://help.x.com/en/rules-and-policies/x-automation).**
+  X prohibits non-API automation and may permanently suspend the account regardless
+  of the daily cap or spacing between posts.
 - **It runs on GitHub's servers.** X watches data-centre addresses more closely than home
   connections. You chose this so your laptop doesn't need to stay on.
 - **It breaks when X changes its site.** When that happens, nothing is posted: the poster
@@ -101,7 +100,7 @@ login cookies from your browser. There's no developer account and no per-post fe
 | `enabled` | `false` | Queue buttons on news drafts, and the poster runs |
 | `min_gap_minutes` | 15 | Shortest wait between two posts |
 | `max_gap_minutes` | 40 | Longest wait. Each wait is a random value in between |
-| `max_per_day` | 12 | Threads per IST day. The rest wait, or expire. 12 is a cautious starting point, not an X rule |
+| `max_per_day` | 12 | The current configuration allows 30 threads per IST day. Extra threads wait or expire. |
 | `max_age_hours` | 12 | A thread still queued after this is dropped as stale, and you're told |
 | `reply` | `true` | Post the second part of the thread as a reply. `false` posts only post 1 |
 | `attach_picture` | `true` | Attach the draft's picture to post 1 |

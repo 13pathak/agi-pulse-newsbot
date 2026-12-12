@@ -115,8 +115,7 @@ x_posting:
   enabled: true            # true = Queue buttons on news drafts and the poster runs every 30 min
   min_gap_minutes: 15      # the wait before the next post is a random number of minutes between
   max_gap_minutes: 40      # these two, drawn fresh each time (e.g. 22, then 37, then 16)
-  max_per_day: 12          # threads per IST day at most (Telegram shows how many are left); a cautious
-                           # start, not an X rule: raise it once a few weeks pass without trouble
+  max_per_day: 30          # threads per IST day, including any reply in the same slot
   max_age_hours: 12        # a queued thread not posted by then is dropped as stale news (you're told)
   reply: true              # true = post the second part of the thread as a reply; false = post 1 only
   attach_picture: true     # attach the draft's picture to post 1. Pictures are other people's work:
