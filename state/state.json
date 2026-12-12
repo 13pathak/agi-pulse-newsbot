@@ -1,6 +1,5 @@
 {
  "seen": {
-  "7a276583ac01b2a7": "2026-12-05T19:01:20.183728+00:00",
   "ed84570214287f93": "2026-12-05T19:15:54.519243+00:00",
   "929e0001186b7035": "2026-12-05T19:31:06.848373+00:00",
   "aa094c6772274c77": "2026-12-05T20:01:12.729735+00:00",
@@ -1670,7 +1669,9 @@
   "ee664cb86545b692": "2026-12-12T17:31:09.439016+00:00",
   "8080ec5b87650cd0": "2026-12-12T17:45:58.156067+00:00",
   "77fc56c4ac3c2f61": "2026-12-12T18:01:20.123458+00:00",
-  "098fb6f7736bce2d": "2026-12-12T18:45:44.949703+00:00"
+  "098fb6f7736bce2d": "2026-12-12T18:45:44.949703+00:00",
+  "ca8f811b58544f48": "2026-12-12T19:01:27.718231+00:00",
+  "6694afa5dcc822fa": "2026-12-12T19:01:27.718231+00:00"
  },
  "covered": [
   {
@@ -2530,11 +2531,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
    "category": "news"
+  },
+  {
+   "headline": "Academics oppose Anthropic's restrictions on Claude cryptography research",
+   "ts": "2026-12-12T19:01:27.718231+00:00",
+   "importance": 7,
+   "decision": 1.73,
+   "support": 0.84,
+   "post": "More than 200 academics and industry leaders signed a statement opposing Anthropic's limits on cryptography research on Claude. The group said the rules leave cybersecurity defense solely to AI labs.",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-13",
-  "count": 1
+  "count": 2
  },
  "pages": {
   "https://openai.com/index/chatgpt-plus-for-veterans": {
@@ -5993,12 +6005,13 @@
   "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown": "2026-12-12T17:31:09.439016+00:00",
   "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models": "2026-12-12T18:31:26.846593+00:00",
   "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers": "2026-12-12T18:31:26.846593+00:00",
-  "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts": "2026-12-12T18:45:44.949703+00:00"
+  "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts": "2026-12-12T18:45:44.949703+00:00",
+  "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12": "2026-12-12T19:01:27.718231+00:00"
  },
  "details_daily": {
   "date": "2026-12-13",
   "count": 0,
-  "takes": 3
+  "takes": 4
  },
  "triage": {
   "2fc6b6ef407868d9": {
@@ -25970,6 +25983,16 @@
    "imp": 0.04,
    "ai": 0.02,
    "ts": "2026-12-12T18:45:44.949703+00:00"
+  },
+  "ca8f811b58544f48": {
+   "imp": 0.32,
+   "ai": null,
+   "ts": "2026-12-12T19:01:27.718231+00:00"
+  },
+  "6694afa5dcc822fa": {
+   "imp": 1.73,
+   "ai": 0.97,
+   "ts": "2026-12-12T19:01:27.718231+00:00"
   }
  },
  "x_drafts": {
@@ -26695,6 +26718,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-12T18:45:44.949703+00:00"
+  },
+  "6694afa5dcc822fa": {
+   "headline": "Academics oppose Anthropic's restrictions on Claude cryptography research",
+   "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+   "post": "More than 200 academics and industry leaders signed a statement opposing Anthropic's limits on cryptography research on Claude. The group said the rules leave cybersecurity defense solely to AI labs.",
+   "takes": [
+    "Anthropic changed Claude's user terms on Wednesday, banning responses on cryptography math. Blocking researchers in Anthropic's own cyberverification program seems counterproductive if the goal is helping defenders find security bugs.",
+    "Anthropic restricted Claude from answering queries on cryptography math. For independent security auditors, this removes key automated tools needed to verify web encryption protocols.",
+    "Why restrict security pros? Over 200 experts protested Anthropic blocking cryptography math in Claude because defenders lose vital tools."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-12T19:01:27.718231+00:00"
   }
  }
 }
