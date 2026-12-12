@@ -1699,7 +1699,8 @@
   "17225ae0843e4852": "2026-12-12T02:01:13.603209+00:00",
   "42e5a4c966182fa2": "2026-12-12T02:15:45.831607+00:00",
   "bb875b00fe1e18a9": "2026-12-12T02:31:00.289483+00:00",
-  "2c61b796a68c9736": "2026-12-12T02:45:44.724902+00:00"
+  "2c61b796a68c9736": "2026-12-12T02:45:44.724902+00:00",
+  "c108f86fd294bb9b": "2026-12-12T03:01:20.547252+00:00"
  },
  "covered": [
   {
@@ -2955,11 +2956,22 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.15631",
    "category": "paper"
+  },
+  {
+   "headline": "OpenAI delays consumer hardware reveal to 2027",
+   "ts": "2026-12-12T03:01:20.547252+00:00",
+   "importance": 7,
+   "decision": 1.69,
+   "support": 0.95,
+   "post": "OpenAI will not reveal its consumer hardware device until 2027, postponing a first look planned for 2026, Fortune reported. The company did not immediately comment on the report.",
+   "source": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 14
+  "count": 15
  },
  "pages": {
   "https://openai.com/index/introducing-businesses-chatgpt": {
@@ -5981,8 +5993,8 @@
    "first_seen_at": "2026-12-12T02:31:00.289483+00:00",
    "expires_at": "2026-12-15T00:00:00+00:00",
    "decision": 1.42,
-   "priority": 6.709913,
-   "selection_reason": "Editorial importance"
+   "priority": 6.723452,
+   "selection_reason": "Editorial importance; waiting 0.5h"
   }
  ],
  "details_queue": [],
@@ -6449,12 +6461,13 @@
   "https://36kr.com/newsflashes/4108586340206344?f=rss": "2026-12-12T02:01:13.603209+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle": "2026-12-12T02:15:45.831607+00:00",
   "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers": "2026-12-12T02:31:00.289483+00:00",
-  "https://arxiv.org/abs/2612.15631": "2026-12-12T02:45:44.724902+00:00"
+  "https://arxiv.org/abs/2612.15631": "2026-12-12T02:45:44.724902+00:00",
+  "https://economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms": "2026-12-12T03:01:20.547252+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 37
+  "takes": 38
  },
  "triage": {
   "6dd0d1a669457545": {
@@ -27836,6 +27849,16 @@
    "imp": 0.47,
    "ai": 0.24,
    "ts": "2026-12-12T02:45:44.724902+00:00"
+  },
+  "c108f86fd294bb9b": {
+   "imp": 1.69,
+   "ai": 0.96,
+   "ts": "2026-12-12T03:01:20.547252+00:00"
+  },
+  "e521554995069f32": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-12T03:01:20.547252+00:00"
   }
  },
  "x_drafts": {
@@ -28323,6 +28346,19 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15631.png",
    "ts": "2026-12-12T02:45:44.724902+00:00"
+  },
+  "c108f86fd294bb9b": {
+   "headline": "OpenAI delays consumer hardware reveal to 2027",
+   "url": "https://economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms",
+   "post": "OpenAI will not reveal its consumer hardware device until 2027, postponing a first look planned for 2026, Fortune reported. The company did not immediately comment on the report.",
+   "takes": [
+    "OpenAI won't reveal its hardware device in 2026 as previously planned. I doubt pushing back consumer hardware launches fixes the core issue of building custom silicon at scale.",
+    "Fortune reports OpenAI will not reveal its hardware device in 2026 as planned. Missing that target pushes their hardware entry well past rival consumer tech cycles, leaving 2026 open while competitors ship dedicated AI devices.",
+    "Fortune reports OpenAI will not reveal its consumer hardware device in 2026 as originally planned. The report leaves out any revised target launch date or confirmation of specs and manufacturing partners."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-12T03:01:20.547252+00:00"
   }
  }
 }
