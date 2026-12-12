@@ -109,7 +109,7 @@ trending:
   reddit_subreddits: [LocalLLaMA, MachineLearning, OpenAI, ClaudeAI, singularity]
 
 # X poster (X_POSTER.md): tap 🤖 Queue under a news draft in Telegram and GitHub posts the
-# thread to X for you, spaced out over the day, through your own X login (no paid API).
+# selected post to X through your own X login (no paid API).
 # Against X's rules: the account can be restricted. Turn on only after the setup steps.
 x_posting:
   enabled: true            # true = Queue buttons on news drafts and the poster runs every 30 min
@@ -117,7 +117,7 @@ x_posting:
   max_gap_minutes: 40      # these two, drawn fresh each time (e.g. 22, then 37, then 16)
   max_per_day: 30          # threads per IST day, including any reply in the same slot
   max_age_hours: 12        # a queued thread not posted by then is dropped as stale news (you're told)
-  reply: true              # true = post the second part of the thread as a reply; false = post 1 only
+  reply: false             # publish only the first post, without an automatic reply
   attach_picture: true     # attach the draft's picture to post 1. Pictures are other people's work:
                            # set false if you'd rather not reuse them
   quiet_hours_ist: []      # e.g. ["00:30", "07:00"]: nothing is posted in this window (IST)

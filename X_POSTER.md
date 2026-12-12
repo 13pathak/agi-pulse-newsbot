@@ -1,21 +1,19 @@
 # X poster
 
-Tap **🤖 Queue** under a news draft in Telegram, and GitHub posts the thread to X for you.
-You still choose every post. You just don't have to open X to publish it.
+Tap **🤖 Queue** under a news draft in Telegram to publish one post on X.
+With `reply: false`, the optional reply stays in Telegram.
 
 ```
 Telegram draft  ──tap 🤖 Queue B──►  relay (Cloudflare)  ──►  GitHub "X poster"
                                                                │ saves the tap
                                                                ▼
-                                     every 30 min: next queued thread, if a slot is free
+                                        next queued post, if a slot is free
                                                                │
-                         post 1 (take B, with the picture) ◄───┘
-                         └─ reply: the news post
+                                 take B (with the picture) ◄───┘
 ```
 
-- **Queue A / B / C** picks the take that becomes post 1. The news post goes underneath as
-  its reply. With `thread_lead: news` in `config.yaml` it's the other way round. Without
-  takes there's one **Queue for X** button for the news post alone.
+- **Queue A / B / C** publishes the selected take with the current `thread_lead: take`
+  setting. Without takes, **Queue for X** publishes the news summary alone.
 - **Takes** and **detail pack** messages that arrive on their own get **🤖 Queue 1 / 2 / 3**:
   the numbered draft is posted on its own, with no reply. (Packs you ask for by sending
   the bot a link don't get Queue buttons.)
@@ -44,7 +42,7 @@ the day, so "slots left" is what you can still tap. With one slot left it says
 midnight IST, and may expire before then. The count under an older draft was right
 when that draft arrived; the newest message is always current.
 
-The limit counts threads: a thread with its reply counts once.
+Each queued item uses one slot, even if you enable automatic replies later.
 
 ## How it posts without the paid API
 
@@ -102,7 +100,7 @@ login cookies from your browser. There's no developer account and no per-post fe
 | `max_gap_minutes` | 40 | Longest wait. Each wait is a random value in between |
 | `max_per_day` | 12 | The current configuration allows 30 threads per IST day. Extra threads wait or expire. |
 | `max_age_hours` | 12 | A thread still queued after this is dropped as stale, and you're told |
-| `reply` | `true` | Post the second part of the thread as a reply. `false` posts only post 1 |
+| `reply` | `true` | Currently set to `false` to publish only the first post. Set to `true` to add the second part as a reply. |
 | `attach_picture` | `true` | Attach the draft's picture to post 1 |
 | `quiet_hours_ist` | `[]` | e.g. `["00:30", "07:00"]`: nothing is posted in that window (IST) |
 

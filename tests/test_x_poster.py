@@ -99,6 +99,16 @@ def test_a_queued_take_is_posted_with_the_news_as_its_reply(poster):
     assert "Posted on X" in poster["telegram"].sent[-1]
 
 
+def test_reply_disabled_publishes_only_the_selected_take(poster):
+    cfg = yaml.safe_load(poster["cfg"].read_text())
+    cfg["x_posting"]["reply"] = False
+    poster["cfg"].write_text(yaml.safe_dump(cfg))
+    poster["tap"]("approve", choice="B", when=NOW - timedelta(minutes=10))
+    assert poster["run"]() == 0
+    assert poster["client"].posts == [("Take B.", None, None)]
+    assert "reply_id" not in poster["book_now"]()["posts"][KEY]
+
+
 def test_lead_news_and_reply_off(poster):
     assert xp.thread_for({**DRAFT, "lead": "news"}, "C", True) == ("OpenAI announced GPT-6.", "Take C.")
     assert xp.thread_for(DRAFT, "A", False) == ("Take A.", "")
