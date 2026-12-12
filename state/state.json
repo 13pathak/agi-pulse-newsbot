@@ -1673,17 +1673,6 @@
  },
  "covered": [
   {
-   "headline": "Anthropic releases Claude Duet for work",
-   "ts": "2026-12-10T18:31:14.847915+00:00",
-   "importance": 8,
-   "decision": 1.84,
-   "support": 0.93,
-   "post": "Anthropic removes the research preview for Claude Duet, an agent for work. The software is available in over 150 countries on Pro, Max, Ultra, and Team subscription plans without a waitlist.",
-   "source": "Claude Product Updates",
-   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-   "category": "primary"
-  },
-  {
    "headline": "UK appeals court rules AI model weights do not infringe copyright",
    "ts": "2026-12-10T19:15:48.862548+00:00",
    "importance": 8,
@@ -2532,8 +2521,8 @@
   }
  ],
  "daily": {
-  "date": "2026-12-12",
-  "count": 29
+  "date": "2026-12-13",
+  "count": 0
  },
  "pages": {
   "https://openai.com/index/chatgpt-plus-for-veterans": {
@@ -5523,26 +5512,7 @@
   }
  },
  "pending": [],
- "details_queue": [
-  {
-   "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-   "source": "The Decoder",
-   "kind": "takes",
-   "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-   "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watc…",
-   "queued_at": "2026-12-12T17:45:58.156067+00:00",
-   "long": true
-  },
-  {
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "source": "TechCrunch",
-   "kind": "takes",
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-   "queued_at": "2026-12-12T18:01:20.123458+00:00",
-   "long": true
-  }
- ],
+ "details_queue": [],
  "details_done": {
   "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check": "2026-11-29T01:10:04.039421+00:00",
   "https://36kr.com/newsflashes/4090142517950850?f=rss": "2026-11-29T01:37:45.796476+00:00",
@@ -6008,12 +5978,14 @@
   "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money": "2026-12-12T12:15:48.672791+00:00",
   "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds": "2026-12-12T12:31:03.864257+00:00",
   "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models": "2026-12-12T12:45:49.814649+00:00",
-  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown": "2026-12-12T17:31:09.439016+00:00"
+  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown": "2026-12-12T17:31:09.439016+00:00",
+  "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models": "2026-12-12T18:31:26.846593+00:00",
+  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers": "2026-12-12T18:31:26.846593+00:00"
  },
  "details_daily": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "count": 0,
-  "takes": 50
+  "takes": 2
  },
  "triage": {
   "2fc6b6ef407868d9": {
@@ -26659,6 +26631,34 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-12T18:01:20.123458+00:00"
+  },
+  "deae524e34a951b9": {
+   "headline": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+   "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Who takes the fall when a model evades oversight? The UK AI Security Institute expects AI labs to name an executive before big training runs, but voluntary signoffs lack legal bite.",
+    "Signoffs won't fix systemic model risks. The UK AI Security Institute published three safety drafts requiring labs like OpenAI to appoint a lead executive before starting a major training run and submit testable safety claims for independent review.",
+    "The UK AI Security Institute published drafts requiring pre-training risk reports. For frontier developers, this adds formal administrative steps before launching large compute runs."
+   ],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png",
+   "ts": "2026-12-12T18:31:26.846593+00:00"
+  },
+  "95b1a94039d56563": {
+   "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers | TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Can a two-week wait really prevent runaway AI self-improvement? Anthropic instituted a 14-day pause before using powerful models to build future ones, but two weeks is hardly enough time to conduct rigorous safety testing on automated research.",
+    "Former OpenAI and Anthropic safety researchers joined advocacy group Encode to lobby for state compute limits, exposing how little voluntary corporate safety pledges actually mean in practice.",
+    "Claude drove 26% of Anthropic's research by August up from 1% in February, proving how fast internal development shifted to automated AI."
+   ],
+   "lead": "take",
+   "photo": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+   "ts": "2026-12-12T18:31:26.846593+00:00"
   }
  }
 }
