@@ -1683,20 +1683,11 @@
   "aa0746f844ca158b": "2026-12-12T12:15:48.672791+00:00",
   "b4c4c7d861e4a146": "2026-12-12T12:15:48.672791+00:00",
   "c4d283eb67132a0e": "2026-12-12T12:15:48.672791+00:00",
-  "fca20814fc56037d": "2026-12-12T12:15:48.672791+00:00"
+  "fca20814fc56037d": "2026-12-12T12:15:48.672791+00:00",
+  "e0836e0c3fee5056": "2026-12-12T12:31:03.864257+00:00",
+  "f8f29f089046b119": "2026-12-12T12:31:03.864257+00:00"
  },
  "covered": [
-  {
-   "headline": "Black Forest Labs acquires mimic robotics to build industrial robot systems",
-   "ts": "2026-12-10T12:15:58.349618+00:00",
-   "importance": 7,
-   "decision": 2.15,
-   "support": 0.94,
-   "post": "Generative AI firm Black Forest Labs acquired mimic robotics, a Zurich-based startup, to build industrial robot systems. The new robotics unit brings together over 60 specialists from ETH Zurich, Google DeepMind, and Tesla Optimus.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
-   "category": "news"
-  },
   {
    "headline": "Xiaomi launches AI Glasses Pro in China",
    "ts": "2026-12-10T12:31:07.246776+00:00",
@@ -2730,11 +2721,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
    "category": "news"
+  },
+  {
+   "headline": "Study finds major AI labs share small supplier network",
+   "ts": "2026-12-12T12:31:03.864257+00:00",
+   "importance": 7,
+   "decision": 1.65,
+   "support": 0.95,
+   "post": "A study on arXiv found OpenAI, Google, and Anthropic rely on a concentrated group of shared training data vendors. Analyzing 1,950 supplier links, researchers noted an outage or tampering could impact multiple developers at once.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 24
+  "count": 25
  },
  "pages": {
   "https://openai.com/index/chatgpt-plus-for-veterans": {
@@ -6195,12 +6197,13 @@
   "https://36kr.com/newsflashes/4108755651151366?f=rss": "2026-12-12T06:01:22.003799+00:00",
   "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls": "2026-12-12T07:31:09.363757+00:00",
   "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on": "2026-12-12T10:45:50.216419+00:00",
-  "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money": "2026-12-12T12:15:48.672791+00:00"
+  "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money": "2026-12-12T12:15:48.672791+00:00",
+  "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds": "2026-12-12T12:31:03.864257+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 47
+  "takes": 48
  },
  "triage": {
   "d75a151fb41d0502": {
@@ -26432,6 +26435,36 @@
    "imp": 0.05,
    "ai": 0.03,
    "ts": "2026-12-12T12:15:48.672791+00:00"
+  },
+  "f8f29f089046b119": {
+   "imp": 1.65,
+   "ai": null,
+   "ts": "2026-12-12T12:31:03.864257+00:00"
+  },
+  "e0836e0c3fee5056": {
+   "imp": 1.17,
+   "ai": 0.91,
+   "ts": "2026-12-12T12:31:03.864257+00:00"
+  },
+  "ec544206a02175e8": {
+   "imp": 0.18,
+   "ai": 0.08,
+   "ts": "2026-12-12T12:31:03.864257+00:00"
+  },
+  "c793c74d6bcc374d": {
+   "imp": 0.04,
+   "ai": 0.03,
+   "ts": "2026-12-12T12:31:03.864257+00:00"
+  },
+  "981da4f8e31665e0": {
+   "imp": 1.02,
+   "ai": 0.18,
+   "ts": "2026-12-12T12:31:03.864257+00:00"
+  },
+  "82e6921f6966f4b3": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-12T12:31:03.864257+00:00"
   }
  },
  "x_drafts": {
@@ -27059,6 +27092,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-12T12:15:48.672791+00:00"
+  },
+  "f8f29f089046b119": {
+   "headline": "Study finds major AI labs share small supplier network",
+   "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+   "post": "A study on arXiv found OpenAI, Google, and Anthropic rely on a concentrated group of shared training data vendors. Analyzing 1,950 supplier links, researchers noted an outage or tampering could impact multiple developers at once.",
+   "takes": [
+    "While US AI developers like OpenAI rely heavily on independent firms and overseas labor for training data, Chinese developers keep data preparation in-house with domestic workers across 1,386 companies analyzed in a recent arXiv study.",
+    "OpenAI and Anthropic share data suppliers among 1,386 studied firms. I doubt developers will disclose these vendors without regulation.",
+    "OpenAI and Google sharing data vendors explains model similarity, but shared data causing systemic security flaws remains unproven."
+   ],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/us_china_data_supply-1.png",
+   "ts": "2026-12-12T12:31:03.864257+00:00"
   }
  }
 }
