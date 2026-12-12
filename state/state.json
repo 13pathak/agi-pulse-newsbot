@@ -1666,20 +1666,10 @@
   "6694afa5dcc822fa": "2026-12-12T19:01:27.718231+00:00",
   "1221b6ac423178de": "2026-12-12T19:15:47.097870+00:00",
   "e9e9a8a9f8351e11": "2026-12-12T20:15:51.699812+00:00",
-  "2e4e90f6b667a75f": "2026-12-12T20:31:07.034432+00:00"
+  "2e4e90f6b667a75f": "2026-12-12T20:31:07.034432+00:00",
+  "d0702e336eae1fbe": "2026-12-12T20:45:49.348786+00:00"
  },
  "covered": [
-  {
-   "headline": "Hugging Face details open training data for Nemotron models",
-   "ts": "2026-12-10T20:31:17.021087+00:00",
-   "importance": 7,
-   "decision": 1.26,
-   "support": 0.63,
-   "post": "Hugging Face published documentation on the training data behind Nvidia Nemotron 3 and 3.5 models. Nemotron 3 Nano, Super, Ultra and 3.5 Super VL score 83 out of 100 on the Artificial Analysis Openness Index.",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "category": "primary"
-  },
   {
    "headline": "Artificial Analysis introduces AA-CalendarBench benchmark",
    "ts": "2026-12-10T20:45:57.455749+00:00",
@@ -2493,11 +2483,22 @@
    "source": "Business Insider",
    "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
    "category": "news"
+  },
+  {
+   "headline": "India CBI arrests three following AI-enabled fintech cyberattack",
+   "ts": "2026-12-12T20:45:49.348786+00:00",
+   "importance": 7,
+   "decision": 1.41,
+   "support": 0.91,
+   "post": "India's Central Bureau of Investigation arrested three people in connection with an AI-enabled cyberattack on a fintech platform that resulted in a 26 crore rupee loss. Search operations spanned nine states.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-13",
-  "count": 3
+  "count": 4
  },
  "pages": {
   "https://openai.com/index/chatgpt-plus-for-veterans": {
@@ -5486,40 +5487,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "d0702e336eae1fbe",
-   "item": {
-    "id": "d0702e336eae1fbe",
-    "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
-    "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
-    "source": "Inc42",
-    "image": "",
-    "snippet": "The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an “AI-enabled cyberattack on a fintech company”. As part of a broader probe into the matter, the agency also said that it undertook coordinated search operations on December 11, which spanned nine states including Delhi, Rajasthan, West Bengal, Bihar, Maharashtra, Tamil Nadu, Andhra Pradesh, Te…",
-    "published": "2026-12-12T19:30:01+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "India CBI arrests three following AI-enabled fintech cyberattack",
-   "post": "India's Central Bureau of Investigation arrested three people in connection with an AI-enabled cyberattack on a fintech platform that resulted in a 26 crore rupee loss. Search operations spanned nine states.",
-   "editor_note": "Check if CBI disclosed the name of the targeted fintech platform or technical details on the AI attack vector.",
-   "tag": [
-    "Central Bureau of Investigation"
-   ],
-   "region": "india",
-   "support": 0.91,
-   "published_at": "2026-12-12T19:30:01+00:00",
-   "first_seen_at": "2026-12-12T20:31:07.034432+00:00",
-   "expires_at": "2026-12-14T07:30:01+00:00",
-   "decision": 1.41,
-   "priority": 7.441713,
-   "selection_reason": "Editorial importance; India story, few accounts cover it"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check": "2026-11-29T01:10:04.039421+00:00",
@@ -5991,12 +5959,13 @@
   "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers": "2026-12-12T18:31:26.846593+00:00",
   "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts": "2026-12-12T18:45:44.949703+00:00",
   "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12": "2026-12-12T19:01:27.718231+00:00",
-  "https://www.businessinsider.com/openai-math-solutions-list-2026-12": "2026-12-12T20:31:07.034432+00:00"
+  "https://www.businessinsider.com/openai-math-solutions-list-2026-12": "2026-12-12T20:31:07.034432+00:00",
+  "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform": "2026-12-12T20:45:49.348786+00:00"
  },
  "details_daily": {
   "date": "2026-12-13",
   "count": 0,
-  "takes": 5
+  "takes": 6
  },
  "triage": {
   "2fc6b6ef407868d9": {
@@ -26774,6 +26743,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-12T20:31:07.034432+00:00"
+  },
+  "d0702e336eae1fbe": {
+   "headline": "India CBI arrests three following AI-enabled fintech cyberattack",
+   "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
+   "post": "India's Central Bureau of Investigation arrested three people in connection with an AI-enabled cyberattack on a fintech platform that resulted in a 26 crore rupee loss. Search operations spanned nine states.",
+   "takes": [
+    "The CBI arrested 3 people over a ₹26 Cr fintech hack, while police caught a student selling 3.75 Lakh stolen SBI records. For security teams in India, this means basic API endpoint security and access controls still matter far more than defensive AI tools.",
+    "Vague public notices don't help defense teams. CBI arrested 3 people over a ₹26 Cr fintech hack, but refused to name the company or detail how AI was involved in syphoning the funds.",
+    "CBI arrested 3 people over a ₹26 Cr fintech hack, but the agency didn't explain how AI was actually used or name the targeted company."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-12T20:45:49.348786+00:00"
   }
  }
 }
