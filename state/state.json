@@ -1699,20 +1699,11 @@
   "2c61b796a68c9736": "2026-12-12T02:45:44.724902+00:00",
   "c108f86fd294bb9b": "2026-12-12T03:01:20.547252+00:00",
   "aaa325db10fe0083": "2026-12-12T03:15:45.356098+00:00",
-  "9780715111fbb3f8": "2026-12-12T03:15:45.356098+00:00"
+  "9780715111fbb3f8": "2026-12-12T03:15:45.356098+00:00",
+  "615c8268fa9b5edd": "2026-12-12T03:30:59.615696+00:00",
+  "1825652f24ef814d": "2026-12-12T03:30:59.615696+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI publishes resource consumption data for ChatGPT queries",
-   "ts": "2026-12-10T03:15:56.345339+00:00",
-   "importance": 7,
-   "decision": 1.85,
-   "support": 0.96,
-   "post": "OpenAI reports that an average ChatGPT query uses electricity equal to slightly more than two minutes of television viewing.",
-   "source": "The Economic Times",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reveals-extent-of-chatgpts-water-electricity-consumption/articleshow/136609397.cms",
-   "category": "news"
-  },
   {
    "headline": "Fitch Ratings warns of AI infrastructure debt risks",
    "ts": "2026-12-10T03:31:03.891595+00:00",
@@ -2977,11 +2968,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4108605897131521?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "DAGroup-PKU introduces PyRUA-Coder 1.0 robot agent",
+   "ts": "2026-12-12T03:30:59.615696+00:00",
+   "importance": 7,
+   "decision": 1.42,
+   "support": 0.97,
+   "post": "A DAGroup-PKU paper introduces PyRUA-Coder 1.0, an open 27B robot-use agent trained in simulation using residual context distillation and reinforcement learning.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.17172",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 16
+  "count": 17
  },
  "pages": {
   "https://openai.com/index/introducing-businesses-chatgpt": {
@@ -5971,42 +5973,7 @@
    "published": "2026-12-11T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "1825652f24ef814d",
-   "item": {
-    "id": "1825652f24ef814d",
-    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-    "url": "https://arxiv.org/abs/2612.17172",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: DAGroup-PKU. Authors: Ruiyang Si, Guodong Lv, Jiayu Huang. Upvotes: 49. Abstract: Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.…",
-    "published": "2026-12-11T00:00:00+00:00",
-    "upvotes": 49,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "DAGroup-PKU introduces PyRUA-Coder 1.0 robot agent",
-   "post": "A DAGroup-PKU paper introduces PyRUA-Coder 1.0, an open 27B robot-use agent trained in simulation using residual context distillation and reinforcement learning.",
-   "editor_note": "Verify the 27B parameter size and simulation benchmark details.",
-   "tag": [
-    "DAGroup-PKU"
-   ],
-   "region": "global",
-   "support": 0.97,
-   "published_at": "2026-12-11T00:00:00+00:00",
-   "first_seen_at": "2026-12-12T02:31:00.289483+00:00",
-   "expires_at": "2026-12-15T00:00:00+00:00",
-   "decision": 1.42,
-   "priority": 6.735964,
-   "selection_reason": "Editorial importance; waiting 0.7h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4088717934950787?f=rss": "2026-11-28T01:07:49.857213+00:00",
@@ -6473,12 +6440,13 @@
   "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers": "2026-12-12T02:31:00.289483+00:00",
   "https://arxiv.org/abs/2612.15631": "2026-12-12T02:45:44.724902+00:00",
   "https://economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms": "2026-12-12T03:01:20.547252+00:00",
-  "https://36kr.com/newsflashes/4108605897131521?f=rss": "2026-12-12T03:15:45.356098+00:00"
+  "https://36kr.com/newsflashes/4108605897131521?f=rss": "2026-12-12T03:15:45.356098+00:00",
+  "https://arxiv.org/abs/2612.17172": "2026-12-12T03:30:59.615696+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 39
+  "takes": 40
  },
  "triage": {
   "29d6e80ba1286df5": {
@@ -27835,6 +27803,11 @@
    "imp": 0.11,
    "ai": 0.04,
    "ts": "2026-12-12T03:15:45.356098+00:00"
+  },
+  "615c8268fa9b5edd": {
+   "imp": 1.93,
+   "ai": 0.96,
+   "ts": "2026-12-12T03:30:59.615696+00:00"
   }
  },
  "x_drafts": {
@@ -28348,6 +28321,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-12T03:15:45.356098+00:00"
+  },
+  "1825652f24ef814d": {
+   "headline": "DAGroup-PKU introduces PyRUA-Coder 1.0 robot agent",
+   "url": "https://arxiv.org/abs/2612.17172",
+   "post": "A DAGroup-PKU paper introduces PyRUA-Coder 1.0, an open 27B robot-use agent trained in simulation using residual context distillation and reinforcement learning.",
+   "takes": [
+    "PyRUA-Coder 1.0 uses code and residual context instead of explicit reasoning, dropping token consumption up to 45 times over rival agents.",
+    "PyRUA-Coder 1.0 drops token consumption by 18 to 45 times. That changes compute bills for robot builders deploying on hardware.",
+    "PyRUA-Coder 1.0 runs at roughly 1 s per inference turn with 27B parameters. No real-world latency bounds for edge compute are given."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
+   "ts": "2026-12-12T03:30:59.615696+00:00"
   }
  }
 }
