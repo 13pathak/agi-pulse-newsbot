@@ -1697,20 +1697,10 @@
   "9780715111fbb3f8": "2026-12-12T03:15:45.356098+00:00",
   "615c8268fa9b5edd": "2026-12-12T03:30:59.615696+00:00",
   "1825652f24ef814d": "2026-12-12T03:30:59.615696+00:00",
-  "9abb2a9c92f25d34": "2026-12-12T04:15:43.914618+00:00"
+  "9abb2a9c92f25d34": "2026-12-12T04:15:43.914618+00:00",
+  "99fa110ac58b4774": "2026-12-12T04:31:03.568072+00:00"
  },
  "covered": [
-  {
-   "headline": "Google installs first commercial quantum computer at MIT",
-   "ts": "2026-12-10T04:15:46.187479+00:00",
-   "importance": 7,
-   "decision": 1.44,
-   "support": 0.95,
-   "post": "Google has agreed to install its first commercial on-premises quantum computer at the Massachusetts Institute of Technology. The system will be housed at the new Quantum Systems Laboratory in Cambridge.",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/google-to-deploy-its-first-commercial-quantum-computer-at-mit",
-   "category": "news"
-  },
   {
    "headline": "Kunlun Tech launches SkyProduction voice workstation for video dubbing",
    "ts": "2026-12-10T04:31:15.172411+00:00",
@@ -2953,11 +2943,22 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.17172",
    "category": "paper"
+  },
+  {
+   "headline": "Kimi and Huawei Ascend complete model adaptation",
+   "ts": "2026-12-12T04:31:03.568072+00:00",
+   "importance": 8,
+   "decision": 1.64,
+   "support": 0.84,
+   "post": "Kimi and Huawei Ascend completed training and inference adaptation for the K3.1Pro model. The integration includes Day zero inference adaptation and training verification on a 128-card Ascend cluster.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4108672777209608?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 17
+  "count": 18
  },
  "pages": {
   "https://openai.com/index/introducing-businesses-chatgpt": {
@@ -6415,12 +6416,13 @@
   "https://arxiv.org/abs/2612.15631": "2026-12-12T02:45:44.724902+00:00",
   "https://economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms": "2026-12-12T03:01:20.547252+00:00",
   "https://36kr.com/newsflashes/4108605897131521?f=rss": "2026-12-12T03:15:45.356098+00:00",
-  "https://arxiv.org/abs/2612.17172": "2026-12-12T03:30:59.615696+00:00"
+  "https://arxiv.org/abs/2612.17172": "2026-12-12T03:30:59.615696+00:00",
+  "https://36kr.com/newsflashes/4108672777209608?f=rss": "2026-12-12T04:31:03.568072+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 40
+  "takes": 41
  },
  "triage": {
   "c52ff0143a44f924": {
@@ -27682,6 +27684,16 @@
    "imp": 1.09,
    "ai": 0.81,
    "ts": "2026-12-12T04:15:43.914618+00:00"
+  },
+  "99fa110ac58b4774": {
+   "imp": 1.64,
+   "ai": 0.97,
+   "ts": "2026-12-12T04:31:03.568072+00:00"
+  },
+  "9f2aefe209e6f2cf": {
+   "imp": 0.59,
+   "ai": 0.13,
+   "ts": "2026-12-12T04:31:03.568072+00:00"
   }
  },
  "x_drafts": {
@@ -28208,6 +28220,19 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
    "ts": "2026-12-12T03:30:59.615696+00:00"
+  },
+  "99fa110ac58b4774": {
+   "headline": "Kimi and Huawei Ascend complete model adaptation",
+   "url": "https://36kr.com/newsflashes/4108672777209608?f=rss",
+   "post": "Kimi and Huawei Ascend completed training and inference adaptation for the K3.1Pro model. The integration includes Day zero inference adaptation and training verification on a 128-card Ascend cluster.",
+   "takes": [
+    "Kimi and Huawei Ascend did finish K3.1Pro adaptation with 0 Day inference support and 128-card cluster validation, though daily throughput under heavy load remains unproven.",
+    "Kimi and Huawei Ascend wrapped K3.1Pro super-node training adaptation on a 128-card setup, showing domestic stacks are moving past basic single-card inference.",
+    "Kimi and Huawei Ascend completed K3.1Pro adaptation on a 128-card Ascend Atlas 950 SuperPOD LORA, which matches cluster sizes seen in mid-tier lab tests."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-12T04:31:03.568072+00:00"
   }
  }
 }
