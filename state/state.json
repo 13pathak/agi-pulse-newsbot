@@ -1699,7 +1699,8 @@
   "aeccfa94b8d184b8": "2026-12-12T01:45:44.792526+00:00",
   "dd50044f05d469b0": "2026-12-12T02:01:13.603209+00:00",
   "17225ae0843e4852": "2026-12-12T02:01:13.603209+00:00",
-  "42e5a4c966182fa2": "2026-12-12T02:15:45.831607+00:00"
+  "42e5a4c966182fa2": "2026-12-12T02:15:45.831607+00:00",
+  "bb875b00fe1e18a9": "2026-12-12T02:31:00.289483+00:00"
  },
  "covered": [
   {
@@ -2955,11 +2956,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
    "category": "news"
+  },
+  {
+   "headline": "TCS introduces agentic AI tool for insurers",
+   "ts": "2026-12-12T02:31:00.289483+00:00",
+   "importance": 8,
+   "decision": 2.09,
+   "support": 0.86,
+   "post": "Tata Consultancy Services has introduced an agentic AI tool for US health insurers to analyse competing plans and bids. The system combines twenty years of government health plan data with market signals.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 12
+  "count": 13
  },
  "pages": {
   "https://openai.com/index/introducing-businesses-chatgpt": {
@@ -5949,7 +5961,76 @@
    "published": "2026-12-11T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "2c61b796a68c9736",
+   "item": {
+    "id": "2c61b796a68c9736",
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "url": "https://arxiv.org/abs/2612.15631",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: Qwen. Authors: Zekai Zhang, Yanran Zhang, Shengming Yin. Upvotes: 48. Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+    "published": "2026-12-11T00:00:00+00:00",
+    "upvotes": 48,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15631.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Qwen team proposes unified multimodal code generation",
+   "post": "A Qwen research paper introduces Qwen-SVG, which unifies vision, language and audio generation using executable code as a shared representation across nine tasks.",
+   "editor_note": "Check if code generation includes the promised multilingual text and audio formats.",
+   "tag": [
+    "Qwen"
+   ],
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-11T00:00:00+00:00",
+   "first_seen_at": "2026-12-12T02:31:00.289483+00:00",
+   "expires_at": "2026-12-15T00:00:00+00:00",
+   "decision": 1.7,
+   "priority": 6.790451,
+   "selection_reason": "Editorial importance"
+  },
+  {
+   "id": "1825652f24ef814d",
+   "item": {
+    "id": "1825652f24ef814d",
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "url": "https://arxiv.org/abs/2612.17172",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: DAGroup-PKU. Authors: Ruiyang Si, Guodong Lv, Jiayu Huang. Upvotes: 49. Abstract: Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.…",
+    "published": "2026-12-11T00:00:00+00:00",
+    "upvotes": 49,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "DAGroup-PKU introduces PyRUA-Coder 1.0 robot agent",
+   "post": "A DAGroup-PKU paper introduces PyRUA-Coder 1.0, an open 27B robot-use agent trained in simulation using residual context distillation and reinforcement learning.",
+   "editor_note": "Verify the 27B parameter size and simulation benchmark details.",
+   "tag": [
+    "DAGroup-PKU"
+   ],
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-11T00:00:00+00:00",
+   "first_seen_at": "2026-12-12T02:31:00.289483+00:00",
+   "expires_at": "2026-12-15T00:00:00+00:00",
+   "decision": 1.42,
+   "priority": 6.697117,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4088717934950787?f=rss": "2026-11-28T01:07:49.857213+00:00",
@@ -6412,12 +6493,13 @@
   "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12": "2026-12-11T22:15:54.107861+00:00",
   "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?mod=rss_Technology": "2026-12-12T00:01:25.324243+00:00",
   "https://36kr.com/newsflashes/4108586340206344?f=rss": "2026-12-12T02:01:13.603209+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle": "2026-12-12T02:15:45.831607+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle": "2026-12-12T02:15:45.831607+00:00",
+  "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers": "2026-12-12T02:31:00.289483+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 35
+  "takes": 36
  },
  "triage": {
   "a0db19ea9685b824": {
@@ -27859,6 +27941,31 @@
    "imp": 0.3,
    "ai": 0.08,
    "ts": "2026-12-12T02:15:45.831607+00:00"
+  },
+  "bb875b00fe1e18a9": {
+   "imp": 2.09,
+   "ai": 0.97,
+   "ts": "2026-12-12T02:31:00.289483+00:00"
+  },
+  "1825652f24ef814d": {
+   "imp": 1.42,
+   "ai": null,
+   "ts": "2026-12-12T02:31:00.289483+00:00"
+  },
+  "2c61b796a68c9736": {
+   "imp": 1.7,
+   "ai": null,
+   "ts": "2026-12-12T02:31:00.289483+00:00"
+  },
+  "7248acccf67e8e10": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-12T02:31:00.289483+00:00"
+  },
+  "bca6eda6299eb3a0": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-12T02:31:00.289483+00:00"
   }
  },
  "x_drafts": {
@@ -28320,6 +28427,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-12T02:15:45.831607+00:00"
+  },
+  "bb875b00fe1e18a9": {
+   "headline": "TCS introduces agentic AI tool for insurers",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
+   "post": "Tata Consultancy Services has introduced an agentic AI tool for US health insurers to analyse competing plans and bids. The system combines twenty years of government health plan data with market signals.",
+   "takes": [
+    "Tata Consultancy Services launched TCS Payer Competitive Intelligence to help US health insurers evaluate competing bids using old government data.",
+    "Tata Consultancy Services built TCS Payer Competitive Intelligence for US health insurers. Buyers get automated analysis of competing plans.",
+    "Tata Consultancy Services uses 20 years of data in TCS Payer Competitive Intelligence, but market signal accuracy is unproven."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-12T02:31:00.289483+00:00"
   }
  }
 }
