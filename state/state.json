@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e60e38ec0b08d98a": "2026-12-05T17:31:00.225861+00:00",
   "e3090b11ad553bce": "2026-12-05T17:45:44.985225+00:00",
   "819f28e69b8a52d5": "2026-12-05T18:02:34.334859+00:00",
   "7755d50a484a7cd3": "2026-12-05T18:02:34.334859+00:00",
@@ -1672,31 +1671,11 @@
   "1aeadd5d6b20032f": "2026-12-12T15:31:03.239358+00:00",
   "6cf17c6e476e7a9a": "2026-12-12T15:45:49.106058+00:00",
   "7acb14806b0dc6e5": "2026-12-12T16:01:18.219888+00:00",
-  "72424a68bfbc7905": "2026-12-12T17:01:17.959581+00:00"
+  "72424a68bfbc7905": "2026-12-12T17:01:17.959581+00:00",
+  "be3cd8a1227feda5": "2026-12-12T17:31:09.439016+00:00",
+  "ee664cb86545b692": "2026-12-12T17:31:09.439016+00:00"
  },
  "covered": [
-  {
-   "headline": "Google DeepMind releases Gemini Transcribe 1 and Live 1",
-   "ts": "2026-12-10T17:15:54.862049+00:00",
-   "importance": 7,
-   "decision": 1.26,
-   "support": 0.93,
-   "post": "Google DeepMind released Gemini Transcribe 1 and Live 1. The models provide eight-hour batch transcription, voice-agent streaming and one thousand term biasing.",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "category": "primary"
-  },
-  {
-   "headline": "Google updates Gemini Notebook with Gemini 4 models",
-   "ts": "2026-12-10T17:31:07.038477+00:00",
-   "importance": 7,
-   "decision": 1.83,
-   "support": 0.88,
-   "post": "Google has updated Gemini Notebook to run on Gemini 4 models. The company states the upgrade reduces hallucinations by 93 percent.",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-   "category": "news"
-  },
   {
    "headline": "Google updates SynthID Detector and launches Verify AI API",
    "ts": "2026-12-10T17:45:48.430493+00:00",
@@ -2543,11 +2522,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
    "category": "news"
+  },
+  {
+   "headline": "TechCrunch reports OpenAI missed majority of November revenue targets",
+   "ts": "2026-12-12T17:31:09.439016+00:00",
+   "importance": 7,
+   "decision": 1.73,
+   "support": 0.75,
+   "post": "TechCrunch reported that OpenAI missed the majority of its monthly revenue targets in November.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 26
+  "count": 27
  },
  "pages": {
   "https://openai.com/index/chatgpt-plus-for-veterans": {
@@ -5536,7 +5526,42 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "8080ec5b87650cd0",
+   "item": {
+    "id": "8080ec5b87650cd0",
+    "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+    "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watc…",
+    "published": "2026-12-12T17:18:55+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "UK AI Security Institute issues technical guidelines for frontier developers",
+   "post": "The UK AI Security Institute published three technical guidelines for frontier AI developers on system monitoring, research reporting, and risk documentation. Anthropic, Google DeepMind, and OpenAI provided feedback on early drafts.",
+   "editor_note": "Verify whether compliance with the guidelines is voluntary or legally mandatory.",
+   "tag": [
+    "UK AI Security Institute",
+    "Anthropic",
+    "Google DeepMind"
+   ],
+   "region": "global",
+   "support": 0.93,
+   "published_at": "2026-12-12T17:18:55+00:00",
+   "first_seen_at": "2026-12-12T17:31:09.439016+00:00",
+   "expires_at": "2026-12-14T05:18:55+00:00",
+   "decision": 1.7,
+   "priority": 7.561,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.indiatoday.in/technology/news/story/nvidia-asks-dell-super-micro-to-stop-server-shipments-to-4-southeast-asian-countries-3048865-2026-11-28": "2026-11-28T05:37:56.180005+00:00",
@@ -6010,12 +6035,13 @@
   "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on": "2026-12-12T10:45:50.216419+00:00",
   "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money": "2026-12-12T12:15:48.672791+00:00",
   "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds": "2026-12-12T12:31:03.864257+00:00",
-  "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models": "2026-12-12T12:45:49.814649+00:00"
+  "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models": "2026-12-12T12:45:49.814649+00:00",
+  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown": "2026-12-12T17:31:09.439016+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 49
+  "takes": 50
  },
  "triage": {
   "2fc6b6ef407868d9": {
@@ -25952,6 +25978,26 @@
    "imp": 0.03,
    "ai": 0.02,
    "ts": "2026-12-12T17:01:17.959581+00:00"
+  },
+  "be3cd8a1227feda5": {
+   "imp": 1.48,
+   "ai": null,
+   "ts": "2026-12-12T17:31:09.439016+00:00"
+  },
+  "ee664cb86545b692": {
+   "imp": 1.73,
+   "ai": null,
+   "ts": "2026-12-12T17:31:09.439016+00:00"
+  },
+  "8080ec5b87650cd0": {
+   "imp": 1.7,
+   "ai": null,
+   "ts": "2026-12-12T17:31:09.439016+00:00"
+  },
+  "13054cfaa63ef08e": {
+   "imp": 0.26,
+   "ai": 0.04,
+   "ts": "2026-12-12T17:31:09.439016+00:00"
   }
  },
  "x_drafts": {
@@ -26605,6 +26651,19 @@
    "lead": "take",
    "photo": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-04-depth-benchmark.jpg",
    "ts": "2026-12-12T12:45:49.814649+00:00"
+  },
+  "ee664cb86545b692": {
+   "headline": "TechCrunch reports OpenAI missed majority of November revenue targets",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "post": "TechCrunch reported that OpenAI missed the majority of its monthly revenue targets in November.",
+   "takes": [
+    "OpenAI missed enterprise sales goals by 42% in November. I doubt API price cuts alone explain that kind of drop when heavy users like GitHub and Jane Street cut back their spending at the same time.",
+    "OpenAI saw enterprise revenue targets fall short by 42% in November as key clients reduced usage. For enterprise buyers, the drop gives corporate teams real room to demand flexible volume tiers instead of locking into rigid yearly contracts.",
+    "OpenAI corporate sales grew just 1% month-over-month in November while its consumer subscription business managed 6% growth. Enterprise customers are pulling back much faster than individual users, leaving corporate growth far behind consumer adoption."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-12T17:31:09.439016+00:00"
   }
  }
 }
