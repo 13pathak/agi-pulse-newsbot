@@ -1695,20 +1695,12 @@
   "dafc951d6abac2a4": "2026-12-12T05:15:50.300525+00:00",
   "0735624c207fb778": "2026-12-12T05:31:11.904840+00:00",
   "344468ca7c1bb958": "2026-12-12T05:45:45.398069+00:00",
-  "8b672ccb581ab66d": "2026-12-12T05:45:45.398069+00:00"
+  "8b672ccb581ab66d": "2026-12-12T05:45:45.398069+00:00",
+  "57967c17816cf903": "2026-12-12T06:01:22.003799+00:00",
+  "ce6a5c436c7fc455": "2026-12-12T06:01:22.003799+00:00",
+  "3b955004fbd3dfdf": "2026-12-12T06:01:22.003799+00:00"
  },
  "covered": [
-  {
-   "headline": "C-DOT CEO urges transition to quantum-safe encryption",
-   "ts": "2026-12-10T06:01:18.320223+00:00",
-   "importance": 8,
-   "decision": 1.92,
-   "support": 0.77,
-   "post": "AI capabilities in exposing weaknesses in existing encryption algorithms make quantum-safe cybersecurity systems urgent. Centre for Development of Telematics CEO stated this in an interview.",
-   "source": "The Economic Times",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-exposes-weakness-in-existing-encryption-algorithms-india-must-move-to-quantum-safe-systems-c-dot-ceo/articleshow/136612069.cms",
-   "category": "news"
-  },
   {
    "headline": "Google adds support for OpenAI and Anthropic models to Gemini agent",
    "ts": "2026-12-10T06:15:48.275941+00:00",
@@ -2951,11 +2943,22 @@
    "source": "The Economic Times",
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-sets-up-first-mainland-china-subsidiary/articleshow/136672709.cms",
    "category": "news"
+  },
+  {
+   "headline": "Huawei Warns of Prolonged Chinese Semiconductor Manufacturing Lag",
+   "ts": "2026-12-12T06:01:22.003799+00:00",
+   "importance": 7,
+   "decision": 1.54,
+   "support": 0.95,
+   "post": "China's chip manufacturing will trail Western rivals for a long time due to export controls, Huawei Rotating Chairman Eric Xu said. He urged suppliers to prepare capacity and domestic substitution for AI compute components.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4108755651151366?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 20
+  "count": 21
  },
  "pages": {
   "https://openai.com/index/introducing-businesses-chatgpt": {
@@ -6413,12 +6416,13 @@
   "https://arxiv.org/abs/2612.17172": "2026-12-12T03:30:59.615696+00:00",
   "https://36kr.com/newsflashes/4108672777209608?f=rss": "2026-12-12T04:31:03.568072+00:00",
   "https://economictimes.indiatimes.com/tech/technology/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware/articleshow/136672084.cms": "2026-12-12T05:01:18.843974+00:00",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-sets-up-first-mainland-china-subsidiary/articleshow/136672709.cms": "2026-12-12T05:31:44.862463+00:00"
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-sets-up-first-mainland-china-subsidiary/articleshow/136672709.cms": "2026-12-12T05:31:44.862463+00:00",
+  "https://36kr.com/newsflashes/4108755651151366?f=rss": "2026-12-12T06:01:22.003799+00:00"
  },
  "details_daily": {
   "date": "2026-12-12",
   "count": 0,
-  "takes": 43
+  "takes": 44
  },
  "triage": {
   "3da90253d3367ceb": {
@@ -27490,6 +27494,26 @@
    "imp": 0.11,
    "ai": 0.04,
    "ts": "2026-12-12T05:45:45.398069+00:00"
+  },
+  "ce6a5c436c7fc455": {
+   "imp": 1.68,
+   "ai": 0.97,
+   "ts": "2026-12-12T06:01:22.003799+00:00"
+  },
+  "3b955004fbd3dfdf": {
+   "imp": 1.54,
+   "ai": 0.84,
+   "ts": "2026-12-12T06:01:22.003799+00:00"
+  },
+  "57967c17816cf903": {
+   "imp": 2.66,
+   "ai": 0.99,
+   "ts": "2026-12-12T06:01:22.003799+00:00"
+  },
+  "81e43b0f47861d0f": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-12T06:01:22.003799+00:00"
   }
  },
  "x_drafts": {
@@ -28065,6 +28089,19 @@
    "lead": "take",
    "photo": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1657435,resizemode-75,msid-136672709/tech/artificial-intelligence/openai-sets-up-first-mainland-china-subsidiary.jpg",
    "ts": "2026-12-12T05:31:44.862463+00:00"
+  },
+  "3b955004fbd3dfdf": {
+   "headline": "Huawei Warns of Prolonged Chinese Semiconductor Manufacturing Lag",
+   "url": "https://36kr.com/newsflashes/4108755651151366?f=rss",
+   "post": "China's chip manufacturing will trail Western rivals for a long time due to export controls, Huawei Rotating Chairman Eric Xu said. He urged suppliers to prepare capacity and domestic substitution for AI compute components.",
+   "takes": [
+    "华为徐直军在大会上指出半导体制造工艺将长期处于落后状态，这跟西方大公司的规模差距比起来，架构创新能否弥补工艺差距仍无定论。",
+    "华为徐直军公开坦言半导体制造工艺将长期处于落后状态。",
+    "华为面临工艺落后是事实，但联合创新能否突破限制未验证。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-12T06:01:22.003799+00:00"
   }
  }
 }
