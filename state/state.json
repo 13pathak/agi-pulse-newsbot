@@ -1673,20 +1673,10 @@
   "72424a68bfbc7905": "2026-12-12T17:01:17.959581+00:00",
   "be3cd8a1227feda5": "2026-12-12T17:31:09.439016+00:00",
   "ee664cb86545b692": "2026-12-12T17:31:09.439016+00:00",
-  "8080ec5b87650cd0": "2026-12-12T17:45:58.156067+00:00"
+  "8080ec5b87650cd0": "2026-12-12T17:45:58.156067+00:00",
+  "77fc56c4ac3c2f61": "2026-12-12T18:01:20.123458+00:00"
  },
  "covered": [
-  {
-   "headline": "Rivian partners with Uber for driverless rideshare vehicles",
-   "ts": "2026-12-10T18:01:21.883876+00:00",
-   "importance": 7,
-   "decision": 1.48,
-   "support": 0.91,
-   "post": "Rivian plans to launch a driverless rideshare vehicle in partnership with Uber, chief executive RJ Scaringe told Bloomberg. The company is developing point-to-point self-driving technology for the service.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/rivian-to-launch-driverless-rideshare-vehicle-with-uber-video",
-   "category": "news"
-  },
   {
    "headline": "Anthropic releases Claude Duet for work",
    "ts": "2026-12-10T18:31:14.847915+00:00",
@@ -2533,11 +2523,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
    "category": "news"
+  },
+  {
+   "headline": "Former OpenAI and Anthropic safety staff lobby lawmakers",
+   "ts": "2026-12-12T18:01:20.123458+00:00",
+   "importance": 7,
+   "decision": 2.13,
+   "support": 0.95,
+   "post": "Former safety researchers from OpenAI and Anthropic are asking lawmakers for legislation to slow frontier model development. They said commercial rivalry between the labs has weakened internal safety efforts.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-12",
-  "count": 28
+  "count": 29
  },
  "pages": {
   "https://openai.com/index/chatgpt-plus-for-veterans": {
@@ -5535,6 +5536,15 @@
    "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
    "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watc…",
    "queued_at": "2026-12-12T17:45:58.156067+00:00",
+   "long": true
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "source": "TechCrunch",
+   "kind": "takes",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "queued_at": "2026-12-12T18:01:20.123458+00:00",
    "long": true
   }
  ],
@@ -25965,6 +25975,11 @@
    "imp": 0.26,
    "ai": 0.04,
    "ts": "2026-12-12T17:31:09.439016+00:00"
+  },
+  "77fc56c4ac3c2f61": {
+   "imp": 2.13,
+   "ai": null,
+   "ts": "2026-12-12T18:01:20.123458+00:00"
   }
  },
  "x_drafts": {
@@ -26640,6 +26655,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-12T17:45:58.156067+00:00"
+  },
+  "77fc56c4ac3c2f61": {
+   "headline": "Former OpenAI and Anthropic safety staff lobby lawmakers",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "post": "Former safety researchers from OpenAI and Anthropic are asking lawmakers for legislation to slow frontier model development. They said commercial rivalry between the labs has weakened internal safety efforts.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-12T18:01:20.123458+00:00"
   }
  }
 }
