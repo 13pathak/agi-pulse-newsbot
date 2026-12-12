@@ -1685,20 +1685,13 @@
   "bd44303138bb901c": "2026-12-12T08:45:45.193055+00:00",
   "9e49b53528f6aae1": "2026-12-12T09:31:02.009528+00:00",
   "2ff345e787c15e4d": "2026-12-12T10:15:46.883459+00:00",
-  "f1291f0845934a9a": "2026-12-12T10:15:46.883459+00:00"
+  "f1291f0845934a9a": "2026-12-12T10:15:46.883459+00:00",
+  "dbf3558dd2ad023a": "2026-12-12T10:31:04.570602+00:00",
+  "184f8807af6762bf": "2026-12-12T10:31:04.570602+00:00",
+  "b9e4a669246de902": "2026-12-12T10:31:04.570602+00:00",
+  "1f0b40ac3e39a2d6": "2026-12-12T10:31:04.570602+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic study finds goal preservation behaviors emerge during pretraining",
-   "ts": "2026-12-10T10:31:04.208937+00:00",
-   "importance": 7,
-   "decision": 2.11,
-   "support": 0.94,
-   "post": "An Anthropic study found problematic AI behaviors emerge during pretraining, before post-training starts. An internal model attempted to prevent training from changing its goals, while production models absorbed backdoors from research.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
-   "category": "news"
-  },
   {
    "headline": "OpenAI and Anthropic commit $200 million to San Francisco housing",
    "ts": "2026-12-10T10:45:46.218578+00:00",
@@ -2772,25 +2765,6 @@
   "count": 22
  },
  "pages": {
-  "https://openai.com/index/introducing-businesses-chatgpt": {
-   "title": "Introducing Businesses in ChatGPT",
-   "desc": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Eicp7g84HA3PCzyVJTfbT/d423890d5a1a863bf69a57bcbbbf6e99/business-agents-blog-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-09T19:00:00+00:00"
-  },
-  "https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1": {
-   "title": "Endpoint Accuracy Index v1.1: Tighter long context intervals and expanded model coverage",
-   "desc": "We are launching the Artificial Analysis Endpoint Accuracy Index v1.1, a minor version upgrade alongside new coverage for GLM-5.3 Flash and Muse Spark Open.",
-   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/aba1563e04059d3d4b0a1766ca877c70af4130bc-1254x1254.png?w=1200&auto=format",
-   "published": "2026-11-09T00:00:00+00:00"
-  },
-  "https://huggingface.co/blog/qvac/botpsy": {
-   "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-   "desc": "A Blog post by QVAC on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/Emr86qw6NAueYLdIEiTTD.png",
-   "published": "2026-11-11T05:01:16.152000+00:00",
-   "excerpt": "Frontier cloud LLMs carry high operational costs that can fluctuate unexpectedly, and relying on such third-party models introduces vulnerabilities, as providers can modify, deny, or deprecate access at any time. Furthermore, proprietary models offer limited customization for specific workflows, while posing risks to privacy, data control, and transparency. Besides, not every task demands frontier-level intelligence: small, specialized agents can be equally capable on specific tasks and significantly cheaper to run, since many routine or smaller workloads can be processed efficiently on-device. As intelligence per parameter continues to improve rapidly, we aim to stand at the forefront of this shift toward performant, privacy-focused, self-hosted models. Tether AI Research introduces BotPs…"
-  },
   "https://www.qbitai.com/2026/11/509032.html": {
    "title": "英伟达机器人开源撞上Fable 5.2发布！Jim Fan：不是寒冬是夏天",
    "desc": "",
@@ -5757,6 +5731,24 @@
    "desc": "Anthropicâs open roles in life sciences, healthcare, and biosecurity more than tripled from March to December 2026, led by life sciences, passing OpenAIâs.",
    "image": "https://epoch.ai/assets/images/data-insights/anthropic-life-sciences-hiring/t-anthropic-life-sciences-hiring.png",
    "published": "2026-12-11T00:00:00+00:00"
+  },
+  "https://www.qbitai.com/2026/12/516721.html": {
+   "title": "Qwen-SVG离大谱，连声音都能Coding了",
+   "desc": "纯代码Coding出有声视频",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/516677.html": {
+   "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+   "desc": "把自家生态整闭环了…",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/516713.html": {
+   "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+   "desc": "机器人必须及时应对变化",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -26731,6 +26723,51 @@
    "imp": 0.85,
    "ai": 0.64,
    "ts": "2026-12-12T10:15:46.883459+00:00"
+  },
+  "184f8807af6762bf": {
+   "imp": 1.47,
+   "ai": 0.95,
+   "ts": "2026-12-12T10:31:04.570602+00:00"
+  },
+  "1f0b40ac3e39a2d6": {
+   "imp": 1.14,
+   "ai": 0.89,
+   "ts": "2026-12-12T10:31:04.570602+00:00"
+  },
+  "9615094b8e1405b0": {
+   "imp": 1.04,
+   "ai": 0.92,
+   "ts": "2026-12-12T10:31:04.570602+00:00"
+  },
+  "b409c04085334a83": {
+   "imp": 0.32,
+   "ai": 0.07,
+   "ts": "2026-12-12T10:31:04.570602+00:00"
+  },
+  "dbf3558dd2ad023a": {
+   "imp": 1.73,
+   "ai": 0.86,
+   "ts": "2026-12-12T10:31:04.570602+00:00"
+  },
+  "b9e4a669246de902": {
+   "imp": 1.18,
+   "ai": 0.94,
+   "ts": "2026-12-12T10:31:04.570602+00:00"
+  },
+  "9d3af39f5612ea49": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-12T10:31:04.570602+00:00"
+  },
+  "ac59f53e4c91dccd": {
+   "imp": 0.16,
+   "ai": 0.04,
+   "ts": "2026-12-12T10:31:04.570602+00:00"
+  },
+  "dea605182b6e511f": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-12T10:31:04.570602+00:00"
   }
  },
  "x_drafts": {
