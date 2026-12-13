@@ -1653,7 +1653,8 @@
   "719d57edb44b3d20": "2026-12-13T11:15:47.271278+00:00",
   "697858ac0b67e3aa": "2026-12-13T11:31:04.726637+00:00",
   "d159efe47ae92b1d": "2026-12-13T11:45:47.841605+00:00",
-  "75ea5a05cf4e98e3": "2026-12-13T12:01:16.740639+00:00"
+  "75ea5a05cf4e98e3": "2026-12-13T12:01:16.740639+00:00",
+  "f5cac8da84c75912": "2026-12-13T12:15:45.793057+00:00"
  },
  "covered": [
   {
@@ -2161,11 +2162,22 @@
    "source": "Inc42",
    "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
    "category": "news"
+  },
+  {
+   "headline": "Report links Baidu AI training to restricted Nvidia GPUs",
+   "ts": "2026-12-13T12:15:45.793057+00:00",
+   "importance": 7,
+   "decision": 1.58,
+   "support": 0.92,
+   "post": "Baidu may have trained AI models using 6,144 restricted Nvidia B300 GPUs, according to deleted GitHub bug reports cited by Tom's Hardware.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-13",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://www.qbitai.com/2026/11/509085.html": {
@@ -5627,34 +5639,15 @@
   "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts": "2026-12-12T18:45:44.949703+00:00",
   "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12": "2026-12-12T19:01:27.718231+00:00",
   "https://www.businessinsider.com/openai-math-solutions-list-2026-12": "2026-12-12T20:31:07.034432+00:00",
-  "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform": "2026-12-12T20:45:49.348786+00:00"
+  "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform": "2026-12-12T20:45:49.348786+00:00",
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3": "2026-12-13T12:15:45.793057+00:00"
  },
  "details_daily": {
   "date": "2026-12-13",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "1b32be3b009791b9": {
-   "imp": 0.94,
-   "ai": null,
-   "ts": "2026-12-05T12:07:21.550109+00:00"
-  },
-  "577b2de0959322ed": {
-   "imp": 0.87,
-   "ai": 0.85,
-   "ts": "2026-12-05T12:07:21.550109+00:00"
-  },
-  "2f18305de17f1478": {
-   "imp": 1.38,
-   "ai": 0.86,
-   "ts": "2026-12-05T12:07:21.550109+00:00"
-  },
-  "5a87f9b021353996": {
-   "imp": 0.87,
-   "ai": 0.85,
-   "ts": "2026-12-05T12:07:21.550109+00:00"
-  },
   "3874077239c66ebd": {
    "imp": 1.62,
    "ai": null,
@@ -24959,6 +24952,26 @@
    "imp": 0.07,
    "ai": 0.04,
    "ts": "2026-12-13T12:01:16.740639+00:00"
+  },
+  "af4173991d4b4465": {
+   "imp": 0.38,
+   "ai": 0.06,
+   "ts": "2026-12-13T12:15:45.793057+00:00"
+  },
+  "f5cac8da84c75912": {
+   "imp": 1.58,
+   "ai": 0.96,
+   "ts": "2026-12-13T12:15:45.793057+00:00"
+  },
+  "305367a5ea02955a": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-13T12:15:45.793057+00:00"
+  },
+  "032684a8bdca40b7": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-13T12:15:45.793057+00:00"
   }
  },
  "x_drafts": {
@@ -25723,6 +25736,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-12T20:45:49.348786+00:00"
+  },
+  "f5cac8da84c75912": {
+   "headline": "Report links Baidu AI training to restricted Nvidia GPUs",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+   "post": "Baidu may have trained AI models using 6,144 restricted Nvidia B300 GPUs, according to deleted GitHub bug reports cited by Tom's Hardware.",
+   "takes": [
+    "Baidu apparently trained ERNIE on 6,144 restricted Nvidia B300 GPUs disguised under the B30Z label. It is still hard to know how many came through illicit channels when overseas rentals like Alibaba's setup in Malaysia remain an option.",
+    "A scrubbed PaddlePaddle log suggests Baidu trained ERNIE on 6,144 disguised Nvidia B300 chips. That setup packs three times the 2,048 H800 GPUs DeepSeek used to train V3.",
+    "Baidu scrubbed GitHub logs showing 6,144 disguised Nvidia B300 chips training ERNIE, proving once again that software leaks reveal far more hardware secrets than export paperwork."
+   ],
+   "lead": "take",
+   "photo": "https://cdn.mos.cms.futurecdn.net/HyjkjW3DdAhTdeC82Qiz7Q-1920-80.jpg",
+   "ts": "2026-12-13T12:15:45.793057+00:00"
   }
  }
 }
