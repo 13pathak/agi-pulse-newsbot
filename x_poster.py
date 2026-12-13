@@ -190,6 +190,39 @@ def manual_rows(draft: dict, status: list[dict]) -> list[list[dict]]:
     return [status, *newsbot.thread_buttons(draft["post"], takes, draft.get("lead", "take"), draft["url"])]
 
 
+# What a topic's row shows once the poster is done with it (labels as in run's finish calls).
+DONE_LABELS = {"unknown": "⚠️ Check X", "posting": "⚠️ Check X", "expired": "⌛ Not posted: too old",
+               "too_long": "✋ Not posted: over 280", "missing": "⚠️ Post it by hand"}
+
+
+def trending_rows(key: str, status: list[dict], drafts: dict, posts: dict, taps: dict) -> list[list[dict]]:
+    """All the buttons of a What's hot message (trending.py), which holds several topics,
+    each with its own key. Telegram swaps a message's whole keyboard, so every topic's
+    row is built again: `status` for this one, and for the others what they show now
+    (done, queued with Undo as relay/worker.js shows it, or still to choose)."""
+    import trending   # imported late: it imports newsbot, like this module
+    rows = []
+    for other in drafts[key].get("group") or [key]:
+        draft = drafts.get(other)
+        if not draft:
+            continue
+        letters = "ABC"[:len(draft["takes"])]
+        tap = taps.get(other)
+        if other == key:
+            rows.append(status)
+        elif other in posts and posts[other].get("status") == "posted":
+            rows.append([{"text": "✅ On X ↗", "url": post_link(posts[other]["id"])}])
+        elif other in posts:
+            rows.append([{"text": DONE_LABELS.get(posts[other]["status"], "⚠️ Check X"), "callback_data": "x-done"}])
+        elif tap and tap["action"] == "approve":   # keep in step with undoRow in relay/worker.js
+            rows.append([{"text": f"⏳ Queued {tap['choice']} for X · tap to undo",
+                          "callback_data": f"xc:{other}:{letters}"}])
+        else:
+            rows.append(newsbot.queue_row(other, letters))
+        rows.append(trending.post_row(draft["n"], draft["takes"]))
+    return rows
+
+
 # ───────────────────────── the thread ─────────────────────────
 
 def thread_for(draft: dict, choice: str, reply: bool) -> tuple[str, str]:
@@ -387,7 +420,9 @@ def run(now: datetime | None = None, config_path: Path = newsbot.CONFIG_PATH,
         posts[key] = {"status": status, "at": now.isoformat(), **extra}
         draft = drafts.get(key)
         if draft and tap:
-            telegram.buttons(tap.get("message_id"), manual_rows(draft, [{"text": label, "callback_data": "x-done"}]))
+            status_row = [{"text": label, "callback_data": "x-done"}]
+            telegram.buttons(tap.get("message_id"), trending_rows(key, status_row, drafts, posts, taps)
+                             if draft.get("kind") == "trending" else manual_rows(draft, status_row))
         headline = esc(draft["headline"]) if draft else key
         telegram.say(f"{note}\n<i>{headline}</i>")
 
@@ -490,8 +525,9 @@ def run(now: datetime | None = None, config_path: Path = newsbot.CONFIG_PATH,
                           + newsbot.copyable(second))
     save_book(book, book_path)
     pushed = push(f"x poster: posted {key}")
-    telegram.buttons(tap.get("message_id"), [[{"text": "✅ On X ↗", "url": post_link(tweet_id)}],
-                                             [{"text": "📖 Read article", "url": draft["url"]}]])
+    on_x = [{"text": "✅ On X ↗", "url": post_link(tweet_id)}]
+    telegram.buttons(tap.get("message_id"), trending_rows(key, on_x, drafts, posts, taps)
+                     if draft.get("kind") == "trending" else [on_x, [{"text": "📖 Read article", "url": draft["url"]}]])
     telegram.say(f"✅ <b>Posted on X</b>: <i>{esc(draft['headline'])}</i>{reply_note}\n"
                  + today_line(today_counts(now, s, book_path, events_dir)),
                  [[{"text": "Open on X ↗", "url": post_link(tweet_id)}]], quiet=not reply_note)

@@ -127,6 +127,24 @@ test("an old message without buttons is queued and only answered", async () => {
   assert.equal(reply.method, "answerCallbackQuery");
 });
 
+test("in a What's hot message only the tapped topic's Queue row changes", async () => {
+  const SECOND = "fedcba9876543210";
+  const keyboard = [
+    [{ text: "🤖 Queue A", callback_data: `xa:${KEY}:A` }, { text: "🤖 Queue B", callback_data: `xa:${KEY}:B` }],
+    [{ text: "✅ Post 1A on X", url: "https://x.com/intent/tweet?text=1a" }],
+    [{ text: "🤖 Queue A", callback_data: `xa:${SECOND}:A` }, { text: "🤖 Queue B", callback_data: `xa:${SECOND}:B` },
+      { text: "🤖 Queue C", callback_data: `xa:${SECOND}:C` }],
+    [{ text: "✅ Post 2A on X", url: "https://x.com/intent/tweet?text=2a" }],
+  ];
+  const { reply, calls } = await send(tap(`xa:${SECOND}:C`, keyboard));
+  assert.deepEqual(calls[0].body.inputs, { action: "approve", key: SECOND, choice: "C", message_id: "55" });
+  const rows = reply.reply_markup.inline_keyboard;
+  assert.deepEqual(rows[2], [{ text: "⏳ Queued C for X · tap to undo", callback_data: `xc:${SECOND}:ABC` }]);
+  assert.deepEqual([rows[0], rows[1], rows[3]], [keyboard[0], keyboard[1], keyboard[3]]);
+  const undone = await send(tap(`xc:${SECOND}:ABC`, rows));
+  assert.deepEqual(undone.reply.reply_markup.inline_keyboard, keyboard);
+});
+
 test("numbered Queue buttons of a Takes message work like lettered ones", async () => {
   const keyboard = [[{ text: "🤖 Queue 1", callback_data: `xa:${KEY}:1` }, { text: "🤖 Queue 2", callback_data: `xa:${KEY}:2` }]];
   const { reply, calls } = await send(tap(`xa:${KEY}:2`, keyboard));

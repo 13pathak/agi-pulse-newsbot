@@ -99,6 +99,33 @@ def test_a_queued_take_is_posted_with_the_news_as_its_reply(poster):
     assert "Posted on X" in poster["telegram"].sent[-1]
 
 
+def test_a_whats_hot_post_goes_out_alone_and_the_other_topics_keep_their_rows(poster):
+    third = "aaaaaaaaaaaaaaaa"
+    group = [KEY, OTHER, third]
+    topic = {"url": "https://hn.test", "post": "", "kind": "trending", "group": group, "lead": "take",
+             "photo": "", "ts": NOW.isoformat()}
+    poster["state"].write_text(json.dumps({"x_drafts": {
+        KEY: {**topic, "headline": "One", "n": 1, "takes": ["1A.", "1B.", "1C."]},
+        OTHER: {**topic, "headline": "Two", "n": 2, "takes": ["2A.", "2B."]},
+        third: {**topic, "headline": "Three", "n": 3, "takes": ["3A."]}}}))
+    poster["tap"]("approve", KEY, "B", when=NOW - timedelta(minutes=12))
+    poster["tap"]("approve", OTHER, "A", when=NOW - timedelta(minutes=10))
+    poster["run"]()
+    assert poster["client"].posts == [("1B.", None, None)]   # its post alone, no reply
+    message_id, rows = poster["telegram"].edits[-1]
+    assert message_id == 42 and len(rows) == 6
+    assert rows[0] == [{"text": "✅ On X ↗", "url": "https://x.com/i/status/101"}]
+    assert [b["text"] for b in rows[1]] == ["✅ Post 1A on X", "✅ Post 1B on X", "✅ Post 1C on X"]
+    assert rows[2] == [{"text": "⏳ Queued A for X · tap to undo", "callback_data": f"xc:{OTHER}:AB"}]
+    assert [b["callback_data"] for b in rows[4]] == [f"xa:{third}:A"]
+    assert [b["text"] for b in rows[5]] == ["✅ Post 3A on X"]
+    # The next topic's post later: topic one now shows as posted.
+    poster["run"](when=NOW + timedelta(minutes=61))
+    assert poster["client"].posts[1] == ("2A.", None, None)
+    rows = poster["telegram"].edits[-1][1]
+    assert rows[0][0]["url"] == "https://x.com/i/status/101" and rows[2][0]["url"] == "https://x.com/i/status/102"
+
+
 def test_reply_disabled_publishes_only_the_selected_take(poster):
     cfg = yaml.safe_load(poster["cfg"].read_text())
     cfg["x_posting"]["reply"] = False

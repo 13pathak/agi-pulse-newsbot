@@ -17,6 +17,9 @@ Telegram draft  ──tap 🤖 Queue B──►  relay (Cloudflare)  ──►  
 - **Takes** and **detail pack** messages that arrive on their own get **🤖 Queue 1 / 2 / 3**:
   the numbered draft is posted on its own, with no reply. (Packs you ask for by sending
   the bot a link don't get Queue buttons.)
+- The daily **What's hot** message (TRENDING.md) gets a **🤖 Queue A / B / C** row above
+  each topic's ✅ Post row: that topic's post is posted on its own, with no reply. Each
+  topic is queued apart, so you can queue one post from each.
 - The row turns into **⏳ Queued B for X · tap to undo**. Tap it to take the thread back.
   A thread waits at least 5 minutes after its tap, so an Undo in that time always wins.
   After that, Undo still works unless the thread is already being posted.
@@ -95,7 +98,7 @@ login cookies from your browser. There's no developer account and no per-post fe
 
 | Setting | Default | What it does |
 |---|---|---|
-| `enabled` | `false` | Queue buttons on news drafts, and the poster runs |
+| `enabled` | `false` | Queue buttons on news drafts, Takes, detail packs and What's hot, and the poster runs |
 | `min_gap_minutes` | 15 | Shortest wait between two posts |
 | `max_gap_minutes` | 40 | Longest wait. Each wait is a random value in between |
 | `max_per_day` | 12 | The current configuration allows 30 threads per IST day. Extra threads wait or expire. |

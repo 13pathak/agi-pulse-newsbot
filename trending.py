@@ -13,7 +13,8 @@ tier: they mark the models Reddit is discussing and tell Gemini what is hot ther
 Gemini picks the topics worth a post for this account, skipping what the news bot
 already sent. Each topic's posts are then written from its full page, like the takes
 (article_details.build_pack): the same number check, copied-wording check and voice.
-Nothing is posted automatically. See TRENDING.md.
+Nothing is posted automatically. With X posting on (X_POSTER.md), each topic also gets a
+row of 🤖 Queue buttons that hand one of its posts to the X poster. See TRENDING.md.
 
   python trending.py --due      exit 0 if the message is due now (used by the workflow)
   python trending.py            send it if due, then remember the day
@@ -24,6 +25,7 @@ Nothing is posted automatically. See TRENDING.md.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import logging
@@ -712,9 +714,32 @@ def topic_lines(n: int, pick: dict, pack: dict) -> list[str]:
     return lines
 
 
+def post_row(n: int, texts: list[str]) -> list[dict]:
+    """A topic's Post on X buttons (x_poster.py builds the same row again after posting)."""
+    return [{"text": f"✅ Post {n}{letter} on X", "url": nb.intent_url(text)} for letter, text in zip("ABC", texts)]
+
+
+def x_key(url: str, now: datetime) -> str:
+    """The X poster's key for one topic's posts. The day is part of it, so a topic that is
+    still hot tomorrow can be queued again; "trend:" keeps it apart from other drafts' keys."""
+    day = now.astimezone(nb.IST).date().isoformat()
+    return hashlib.sha1(f"trend:{day}:{nb.normalize_url(url)}".encode()).hexdigest()[:16]
+
+
+def x_draft(n: int, pick: dict, pack: dict, group: list[str], now: datetime) -> dict:
+    """What the X poster needs to post one of a topic's posts on its own (x_poster.py).
+    `group` is every topic key in the message, in order, so the poster can rebuild all
+    of the message's buttons when it changes this topic's row."""
+    return {"headline": pick.get("topic") or pick["title"], "url": pick["url"], "post": "", "kind": "trending",
+            "n": n, "group": group, "takes": [post["text"] for post in pack["posts"]][:3], "lead": "take",
+            "photo": "", "ts": now.isoformat()}
+
+
 def message(topics: list[tuple[dict, dict]], now: datetime, x_used: bool = False,
-            note: str = "", reddit_used: bool = False) -> tuple[str, list[list[dict]]]:
-    """The message, dropping topics from the end until it fits Telegram's limit."""
+            note: str = "", reddit_used: bool = False,
+            keys: list[str] | None = None) -> tuple[str, list[list[dict]]]:
+    """The message, dropping topics from the end until it fits Telegram's limit. With
+    `keys` (X posting is on), each topic's Post row has a row of Queue buttons above it."""
     names = "Hacker News, Hugging Face and Reddit" if reddit_used else "Hacker News and Hugging Face"
     sources = (f"From your X timeline and X's trends, {names}." if x_used
                else f"From {names} (not X's own trends).")
@@ -728,9 +753,12 @@ def message(topics: list[tuple[dict, dict]], now: datetime, x_used: bool = False
             lines += ["", *topic_lines(n, pick, pack)]
         text = "\n".join(lines)
         if len(text) <= nb.TELEGRAM_TEXT_LIMIT:
-            buttons = [[{"text": f"✅ Post {n}{letter} on X", "url": nb.intent_url(post["text"])}
-                        for letter, post in zip("ABC", pack["posts"])]
-                       for n, (pick, pack) in enumerate(topics[:count], 1)]
+            buttons = []
+            for n, (pick, pack) in enumerate(topics[:count], 1):
+                texts = [post["text"] for post in pack["posts"]][:3]
+                if keys:
+                    buttons.append(nb.queue_row(keys[n - 1], "ABC"[:len(texts)]))
+                buttons.append(post_row(n, texts))
             return text, buttons
     raise TrendingError("even one topic is too long for a Telegram message")
 
@@ -768,7 +796,8 @@ def main(argv: list[str] | None = None) -> int:
         log.info("what's hot not due")
         return 0
 
-    covered = nb.load_state(nb.STATE_PATH).get("covered") or []
+    state = nb.load_state(nb.STATE_PATH)
+    covered = state.get("covered") or []
     sent = recent_sent(marker, now)
     x, x_note = load_x(now, cfg)
     found = gather(now, cfg)
@@ -816,8 +845,10 @@ def main(argv: list[str] | None = None) -> int:
             warn(token, chat_id, x_note)
         save_marker({**marker, "done": not picks})
         return 0
+    x_posting = bool((config.get("x_posting") or {}).get("enabled"))
+    keys = [x_key(pick["url"], now) for pick, _ in topics] if x_posting else None
     try:
-        text, buttons = message(topics, now, x_used=bool(x), note=x_note, reddit_used=reddit_used)
+        text, buttons = message(topics, now, x_used=bool(x), note=x_note, reddit_used=reddit_used, keys=keys)
         nb.send_telegram(token, chat_id, text, buttons)
     except (TrendingError, nb.TelegramError, requests.RequestException) as e:
         log.error("what's hot not sent: %s", e)
@@ -825,6 +856,17 @@ def main(argv: list[str] | None = None) -> int:
     sent.update({pick["url"]: now.isoformat() for pick, _ in topics})
     save_marker({**marker, "done": True, "sent": sent})
     log.info("what's hot sent: %d topics", len(topics))
+    if keys:   # the X poster looks a topic's posts up here when its Queue button is pressed
+        try:   # after the marker: Queue buttons that find nothing must never send the message twice
+            shown = [key for key in keys if any(button.get("callback_data", "").startswith(f"xa:{key}:")
+                                                for row in buttons for button in row)]
+            drafts = state.setdefault("x_drafts", {})
+            for n, ((pick, pack), key) in enumerate(zip(topics, keys), 1):
+                if key in shown:
+                    drafts[key] = x_draft(n, pick, pack, shown, now)
+            nb.save_state(state, now, nb.STATE_PATH)
+        except Exception as e:
+            log.warning("What's hot drafts not saved for the X poster: %s", e)
     return 0
 
 

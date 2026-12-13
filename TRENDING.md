@@ -58,7 +58,9 @@ never point people to. Notable repos still arrive through Hacker News.
    skipped, since a title or a post alone can be a rumour.
 5. One Telegram message: each topic with why people are talking about it, how much
    attention it has, links to the source and the discussion (the X post, for a link from
-   your timeline), posts A to C (tap to copy) and a ✅ Post button for each. A problem
+   your timeline), posts A to C (tap to copy) and a ✅ Post button for each. With X
+   posting on (X_POSTER.md), a 🤖 Queue A / B / C row above each topic's Post row hands
+   that post to the X poster. A problem
    with the X reader is noted at the top, or sent on its own on a day with no topics.
 
 Gemini requests: one to pick, then one or two per topic (writing, and the judge if

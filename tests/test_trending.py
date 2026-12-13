@@ -1,4 +1,5 @@
 ﻿"""What's hot: the daily message of AI topics from Hacker News and Hugging Face."""
+import json
 from datetime import datetime, timedelta, timezone
 
 import pytest
@@ -87,6 +88,23 @@ def test_message_shows_each_topic_with_copyable_posts_and_buttons():
     assert [b["text"] for b in buttons[0]] == ["✅ Post 1A on X", "✅ Post 1B on X"]
 
 
+def test_with_x_posting_each_topic_gets_a_queue_row_above_its_post_row():
+    pick = {"topic": "T", "source": "HN", "url": "https://x.test/a", "signal": "s"}
+    keys = ["0" * 16, "1" * 16]
+    _, buttons = tr.message([(pick, pack("A.", "B.", "C.")), (pick, pack("D."))], NOW, keys=keys)
+    assert [b["callback_data"] for b in buttons[0]] == [f"xa:{'0' * 16}:{x}" for x in "ABC"]
+    assert [b["text"] for b in buttons[1]] == ["✅ Post 1A on X", "✅ Post 1B on X", "✅ Post 1C on X"]
+    assert [b["callback_data"] for b in buttons[2]] == [f"xa:{'1' * 16}:A"]
+    assert [b["text"] for b in buttons[3]] == ["✅ Post 2A on X"]
+
+
+def test_topic_keys_are_hex_and_change_with_the_day():
+    key = tr.x_key("https://x.test/a", NOW)
+    assert len(key) == 16 and int(key, 16) >= 0
+    assert key == tr.x_key("https://x.test/a/", NOW) != tr.x_key("https://x.test/a", NOW + timedelta(days=1))
+    assert key != ad.x_key("https://x.test/a")
+
+
 def test_topics_are_dropped_from_the_end_to_fit_telegram():
     pick = {"topic": "T", "why": "w" * 200, "source": "HN", "url": "https://x.test", "signal": "s"}
     topics = [(pick, pack("p" * 270, "q" * 270, "r" * 270, check="c" * 200))] * 5
@@ -117,6 +135,22 @@ def test_a_forced_run_sends_and_remembers_the_topics(run, monkeypatch):
     assert len(run) == 1 and "Math" in run[0]
     marker = tr.load_marker()
     assert marker["done"] and list(marker["sent"]) == ["https://openai.test/math"]
+
+
+def test_with_x_posting_the_shown_topics_are_saved_for_the_x_poster(run, monkeypatch, tmp_path):
+    monkeypatch.setattr(nb, "load_config", lambda: {"settings": {}, "trending": {}, "x_posting": {"enabled": True}})
+    monkeypatch.setattr(nb, "STATE_PATH", tmp_path / "state.json")
+    monkeypatch.setattr(nb, "load_state", lambda path: {"covered": [], "seen": {}})
+    sent_buttons = []
+    monkeypatch.setattr(nb, "send_telegram", lambda token, chat, text, buttons: sent_buttons.append(buttons))
+    monkeypatch.setattr(ad, "call_gemini", lambda prompt, imgs, key, models: {
+        "picks": [{"n": 1, "topic": "Math", "why": "Big claim."}]})
+    assert tr.main(["--force"]) == 0
+    key = sent_buttons[0][0][0]["callback_data"].split(":")[1]
+    assert sent_buttons[0][0][0]["callback_data"] == f"xa:{key}:A" and len(key) == 16
+    draft = json.loads((tmp_path / "state.json").read_text(encoding="utf-8"))["x_drafts"][key]
+    assert draft["kind"] == "trending" and draft["n"] == 1 and draft["group"] == [key]
+    assert draft["takes"] == ["A take."] and draft["post"] == "" and draft["headline"] == "Math"
 
 
 def test_a_day_with_nothing_picked_is_done_without_a_message(run, monkeypatch):
