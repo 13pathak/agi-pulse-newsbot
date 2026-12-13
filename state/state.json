@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ed0d4df28c79d8f8": "2026-12-06T15:01:19.725622+00:00",
   "91da69f1a8966419": "2026-12-06T15:15:48.294067+00:00",
   "8b964e93590c82ae": "2026-12-06T15:15:48.294067+00:00",
   "0bd9be74b11feae5": "2026-12-06T16:01:16.371071+00:00",
@@ -1657,20 +1656,11 @@
   "31f1bdfca8129909": "2026-12-13T13:45:45.509153+00:00",
   "4105b0640d052863": "2026-12-13T14:31:06.941363+00:00",
   "78c63887b0d646b7": "2026-12-13T14:45:52.479147+00:00",
-  "c47aaf8789a7f648": "2026-12-13T15:01:17.850217+00:00"
+  "c47aaf8789a7f648": "2026-12-13T15:01:17.850217+00:00",
+  "cb95e8069a8e0209": "2026-12-13T15:15:47.397177+00:00",
+  "c2a75195b58c6bc3": "2026-12-13T15:15:47.397177+00:00"
  },
  "covered": [
-  {
-   "headline": "Google DeepMind introduces models to ease power grid congestion",
-   "ts": "2026-12-11T15:01:31.063705+00:00",
-   "importance": 7,
-   "decision": 1.63,
-   "support": 0.94,
-   "post": "Google DeepMind introduced two physics-constrained AI models, CANOS-PST and CANOS-Switch. The tools help electrical grid operators clear transmission bottlenecks in milliseconds.",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "category": "primary"
-  },
   {
    "headline": "AWS previews Claude Managed Agents for Bedrock",
    "ts": "2026-12-11T16:15:47.676323+00:00",
@@ -2132,11 +2122,22 @@
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia Research introduces Nanolize code reduction method",
+   "ts": "2026-12-13T15:15:47.397177+00:00",
+   "importance": 7,
+   "decision": 1.82,
+   "support": 0.96,
+   "post": "Nvidia Research introduced Nanolize. The method uses AI agents to rebuild projects with 45 to 59 percent less code while retaining functionality. The code is available on GitHub.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-13",
-  "count": 5
+  "count": 6
  },
  "pages": {
   "https://www.qbitai.com/2026/11/509085.html": {
@@ -5599,29 +5600,15 @@
   "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12": "2026-12-12T19:01:27.718231+00:00",
   "https://www.businessinsider.com/openai-math-solutions-list-2026-12": "2026-12-12T20:31:07.034432+00:00",
   "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform": "2026-12-12T20:45:49.348786+00:00",
-  "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3": "2026-12-13T12:15:45.793057+00:00"
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3": "2026-12-13T12:15:45.793057+00:00",
+  "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch": "2026-12-13T15:15:47.397177+00:00"
  },
  "details_daily": {
   "date": "2026-12-13",
   "count": 0,
-  "takes": 7
+  "takes": 8
  },
  "triage": {
-  "ab6efc768724c87e": {
-   "imp": 1.56,
-   "ai": null,
-   "ts": "2026-12-05T15:07:22.242874+00:00"
-  },
-  "bce22299947c6ba5": {
-   "imp": 0.05,
-   "ai": 0.03,
-   "ts": "2026-12-05T15:07:22.242874+00:00"
-  },
-  "474563e97175b33b": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-12-05T15:07:22.242874+00:00"
-  },
   "84099a80f39a3bf6": {
    "imp": 0.53,
    "ai": null,
@@ -24891,6 +24878,21 @@
    "imp": 0.05,
    "ai": 0.02,
    "ts": "2026-12-13T15:01:17.850217+00:00"
+  },
+  "c2a75195b58c6bc3": {
+   "imp": 1.82,
+   "ai": null,
+   "ts": "2026-12-13T15:15:47.397177+00:00"
+  },
+  "cb95e8069a8e0209": {
+   "imp": 1.47,
+   "ai": 0.98,
+   "ts": "2026-12-13T15:15:47.397177+00:00"
+  },
+  "105985c3d1d40f63": {
+   "imp": 0.49,
+   "ai": 0.14,
+   "ts": "2026-12-13T15:15:47.397177+00:00"
   }
  },
  "x_drafts": {
@@ -25668,6 +25670,19 @@
    "lead": "take",
    "photo": "https://cdn.mos.cms.futurecdn.net/HyjkjW3DdAhTdeC82Qiz7Q-1920-80.jpg",
    "ts": "2026-12-13T12:15:45.793057+00:00"
+  },
+  "c2a75195b58c6bc3": {
+   "headline": "Nvidia Research introduces Nanolize code reduction method",
+   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "post": "Nvidia Research introduced Nanolize. The method uses AI agents to rebuild projects with 45 to 59 percent less code while retaining functionality. The code is available on GitHub.",
+   "takes": [
+    "Nvidia wants Nanolize agents to rebuild legacy codebases from scratch. Separating test designers from writers helps.",
+    "Nvidia launching Nanolize to slash bloated software codebases by up to 59 percent sounds neat on paper.",
+    "Nvidia's Nanolize cuts code by 45 percent. Good luck merging that back into a live repo."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-13T15:15:47.397177+00:00"
   }
  }
 }
