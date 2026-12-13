@@ -1,6 +1,5 @@
 {
  "seen": {
-  "de9e873ad9967df9": "2026-12-06T19:15:50.328101+00:00",
   "2a38e38936a20da8": "2026-12-06T20:31:04.135309+00:00",
   "738dfa4838c1b220": "2026-12-06T20:45:49.252286+00:00",
   "48638c74dabaf83b": "2026-12-06T21:01:14.906133+00:00",
@@ -1661,20 +1660,11 @@
   "f8b6790da116c730": "2026-12-13T18:01:18.694728+00:00",
   "7157eb73c62e52f5": "2026-12-13T18:31:06.349705+00:00",
   "27d20f09973ea047": "2026-12-13T18:45:46.249444+00:00",
-  "a95a144f2693813c": "2026-12-13T18:45:46.249444+00:00"
+  "a95a144f2693813c": "2026-12-13T18:45:46.249444+00:00",
+  "0f2029e1d3de34c5": "2026-12-13T19:31:15.552791+00:00",
+  "3e65dc8e5205f8ea": "2026-12-13T19:31:15.552791+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI disbands math research team, according to reports",
-   "ts": "2026-12-11T19:15:52.042246+00:00",
-   "importance": 7,
-   "decision": 1.87,
-   "support": 0.83,
-   "post": "OpenAI has disbanded its internal math research team, according to reports. The team had previously focused on mathematical reasoning and conjectures.",
-   "source": "QbitAI",
-   "url": "https://www.qbitai.com/2026/12/516523.html",
-   "category": "news"
-  },
   {
    "headline": "Midjourney releases V9 update with expanded prompt handling",
    "ts": "2026-12-11T19:45:48.783672+00:00",
@@ -2015,11 +2005,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic survey finds Claude users worry over cognitive AI dependence",
+   "ts": "2026-12-13T19:31:15.552791+00:00",
+   "importance": 7,
+   "decision": 1.39,
+   "support": 0.95,
+   "post": "An Anthropic survey of nearly 500,000 Claude users across 180 nations found roughly 215,000 respondents raised AI dependence unprompted. Of that group, 62% reported over-reliance on AI, with many citing fears of losing independent thought.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-14",
-  "count": 0
+  "count": 1
  },
  "pages": {
   "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": {
@@ -5486,24 +5487,15 @@
   "https://www.businessinsider.com/openai-math-solutions-list-2026-12": "2026-12-12T20:31:07.034432+00:00",
   "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform": "2026-12-12T20:45:49.348786+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3": "2026-12-13T12:15:45.793057+00:00",
-  "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch": "2026-12-13T15:15:47.397177+00:00"
+  "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch": "2026-12-13T15:15:47.397177+00:00",
+  "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds": "2026-12-13T19:31:15.552791+00:00"
  },
  "details_daily": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "count": 0,
-  "takes": 8
+  "takes": 1
  },
  "triage": {
-  "ed84570214287f93": {
-   "imp": 2.18,
-   "ai": null,
-   "ts": "2026-12-05T19:15:54.519243+00:00"
-  },
-  "929e0001186b7035": {
-   "imp": 2.41,
-   "ai": 0.97,
-   "ts": "2026-12-05T19:31:06.848373+00:00"
-  },
   "aa094c6772274c77": {
    "imp": 2.45,
    "ai": null,
@@ -24768,50 +24760,19 @@
    "imp": 1.67,
    "ai": 0.98,
    "ts": "2026-12-13T18:45:46.249444+00:00"
+  },
+  "3e65dc8e5205f8ea": {
+   "imp": 1.39,
+   "ai": null,
+   "ts": "2026-12-13T19:31:15.552791+00:00"
+  },
+  "0f2029e1d3de34c5": {
+   "imp": 0.94,
+   "ai": 0.59,
+   "ts": "2026-12-13T19:31:15.552791+00:00"
   }
  },
  "x_drafts": {
-  "da265506425ab8b8": {
-   "headline": "OpenAI disbands math research team, according to reports",
-   "url": "https://www.qbitai.com/2026/12/516523.html",
-   "post": "OpenAI has disbanded its internal math research team, according to reports. The team had previously focused on mathematical reasoning and conjectures.",
-   "takes": [
-    "OpenAI reportedly disbanded its dedicated math team. Reassigning top researchers to core product models might boost ARR, but it leaves open frontier research to rivals like Anthropic.",
-    "OpenAI downsized its math team after 736 preprints validated RLVR, but using pure math to drive enterprise revenue remains unproven.",
-    "Why burn thousands of hours of compute on paper floods? OpenAI reportedly disbanded its math team once RLVR benchmarks saturated."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-11T19:15:52.042246+00:00"
-  },
-  "7556f223caa43207": {
-   "headline": "51% of Indian Business Leaders Expect AI Returns Within 12 Months: Accenture",
-   "url": "https://analyticsindiamag.com/ai-news/51-of-indian-business-leaders-expect-ai-returns-within-12-months-accenture",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Why are corporate budgets expanding before results show up? Accenture's survey shows 77% of Indian business leaders plan to raise AI investment, even though just 19% report lasting value. Capital is flowing ahead of proof, driven by fear of falling behind.",
-    "Accenture surveyed Indian C-suite leaders and found 51% expect AI payouts within 12 months, which feels wildly optimistic given how hard enterprise integration actually is.",
-    "Accenture found that 51% of Indian leaders expect AI returns within a year. Most enterprise software rollouts take longer than that."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-11T19:17:45.380211+00:00"
-  },
-  "11ed2dbb4c1b9912": {
-   "headline": "What does the voluntary AI guidance of RBI say about agentic AI",
-   "url": "https://www.medianama.com/2026/12/223-rbi-voluntary-ai-guidance-agentic-ai/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "How can Indian banks enforce kill-switches on third-party agentic AI? The RBI issued voluntary guidance asking firms to suspend autonomous agents when needed, but without clear technical standards for vendor APIs, real-time intervention will be difficult.",
-    "The Reserve Bank of India published voluntary guidance on responsible AI adoption for financial firms. What is missing is any concrete technical threshold for distinguishing medium from high risk, leaving banks to guess where their credit models fit.",
-    "The RBI released voluntary AI guidance requiring kill-switches for agentic AI. For fintech developers, this means building API-level access controls before deploying automated workflows."
-   ],
-   "lead": "take",
-   "photo": "https://www.medianama.com/wp-content/uploads/2018/07/RBI-2.jpg.jpg",
-   "ts": "2026-12-11T19:17:45.380211+00:00"
-  },
   "61fdaeeb669d0625": {
    "headline": "China Drafts AI Rules Barring Humanoid Robots From Forming Emotional Bonds",
    "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/china-drafts-ai-rules-barring-humanoid-robots-from-forming-emotional-bonds",
@@ -25454,6 +25415,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-13T15:15:47.397177+00:00"
+  },
+  "3e65dc8e5205f8ea": {
+   "headline": "Anthropic survey finds Claude users worry over cognitive AI dependence",
+   "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+   "post": "An Anthropic survey of nearly 500,000 Claude users across 180 nations found roughly 215,000 respondents raised AI dependence unprompted. Of that group, 62% reported over-reliance on AI, with many citing fears of losing independent thought.",
+   "takes": [
+    "Can a vendor self-report accurately on its own user addiction? Anthropic polled 490,074 Claude users and found 215,038 raised AI reliance unprompted. Getting users hooked is standard SaaS mechanics, so measuring fear without changing product design means little.",
+    "Anthropic surveyed 490,074 Claude users across 180 countries, finding 215,038 unprompted concerns about AI dependence. The study leaves out the exact test conditions and prompt histories that distinguish real workflow help from habit.",
+    "Anthropic surveyed 490,074 Claude users on AI habits. While 215,038 brought up dependence unprompted, self-reported survey answers rarely capture how much work actually gets offloaded."
+   ],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/ai_dependence.png",
+   "ts": "2026-12-13T19:31:15.552791+00:00"
   }
  }
 }
