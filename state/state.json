@@ -1660,7 +1660,9 @@
   "b6ebf4353b3f7958": "2026-12-13T21:01:15.354048+00:00",
   "d3ad1759c88c0fc5": "2026-12-13T22:01:24.225010+00:00",
   "e92df6d024851bca": "2026-12-13T22:01:24.225010+00:00",
-  "ee9a46c1cdcaac1c": "2026-12-13T22:31:08.760678+00:00"
+  "ee9a46c1cdcaac1c": "2026-12-13T22:31:08.760678+00:00",
+  "b7297753e79ffcdd": "2026-12-13T23:01:22.518791+00:00",
+  "58b053561318c498": "2026-12-13T23:01:22.518791+00:00"
  },
  "covered": [
   {
@@ -1959,11 +1961,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
    "category": "news"
+  },
+  {
+   "headline": "Debt financing backed by AI chips surpasses $200 billion",
+   "ts": "2026-12-13T23:01:22.518791+00:00",
+   "importance": 7,
+   "decision": 2.0,
+   "support": 0.8,
+   "post": "Debt financing backed by AI chips has surpassed $200 billion, according to Financial Times data. The asset class is projected to exceed traditional data center debt, though lenders face hardware depreciation risks.",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-14",
-  "count": 1
+  "count": 2
  },
  "pages": {
   "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": {
@@ -5431,19 +5444,15 @@
   "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform": "2026-12-12T20:45:49.348786+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3": "2026-12-13T12:15:45.793057+00:00",
   "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch": "2026-12-13T15:15:47.397177+00:00",
-  "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds": "2026-12-13T19:31:15.552791+00:00"
+  "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds": "2026-12-13T19:31:15.552791+00:00",
+  "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1": "2026-12-13T23:01:22.518791+00:00"
  },
  "details_daily": {
   "date": "2026-12-14",
   "count": 0,
-  "takes": 1
+  "takes": 2
  },
  "triage": {
-  "f9c8f6bb2c9b4463": {
-   "imp": 0.18,
-   "ai": null,
-   "ts": "2026-12-05T23:01:12.928760+00:00"
-  },
   "5230542e039aea27": {
    "imp": 1.96,
    "ai": 0.96,
@@ -24693,6 +24702,21 @@
    "imp": 2.53,
    "ai": 0.97,
    "ts": "2026-12-13T22:31:08.760678+00:00"
+  },
+  "58b053561318c498": {
+   "imp": 2.0,
+   "ai": 0.94,
+   "ts": "2026-12-13T23:01:22.518791+00:00"
+  },
+  "b7297753e79ffcdd": {
+   "imp": 1.62,
+   "ai": 0.85,
+   "ts": "2026-12-13T23:01:22.518791+00:00"
+  },
+  "f3a04e1ae6d3accf": {
+   "imp": 0.11,
+   "ai": 0.03,
+   "ts": "2026-12-13T23:01:22.518791+00:00"
   }
  },
  "x_drafts": {
@@ -25076,6 +25100,19 @@
    "lead": "take",
    "photo": "https://the-decoder.com/wp-content/uploads/2026/12/ai_dependence.png",
    "ts": "2026-12-13T19:31:15.552791+00:00"
+  },
+  "58b053561318c498": {
+   "headline": "Debt financing backed by AI chips surpasses $200 billion",
+   "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+   "post": "Debt financing backed by AI chips has surpassed $200 billion, according to Financial Times data. The asset class is projected to exceed traditional data center debt, though lenders face hardware depreciation risks.",
+   "takes": [
+    "Chip-backed AI financing passed $200bn and will soon outpace debt taken for data centres. Real estate holds resale value for decades, but processors face brutal write-downs each cycle. Backing debt with chips instead of buildings flips risk upside down.",
+    "Debt deals secured by AI chips passed $200bn. Data centers keep their value for decades, but silicon depreciates the moment next-gen hardware ships. Lenders taking processors as collateral could get stuck holding worthless silicon if borrowers default.",
+    "Lenders poured over $200bn into chip-backed AI debt deals, but whether these processors hold value past two years is unproven."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-13T23:01:22.518791+00:00"
   }
  }
 }
