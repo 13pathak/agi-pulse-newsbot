@@ -1656,31 +1656,12 @@
   "d62b67d03757f7a6": "2026-12-13T16:15:49.923052+00:00",
   "20e7485230e4f27f": "2026-12-13T16:31:02.529892+00:00",
   "803c6f4922d21918": "2026-12-13T16:45:47.421180+00:00",
-  "9de963ea154aefa8": "2026-12-13T17:01:24.414956+00:00"
+  "9de963ea154aefa8": "2026-12-13T17:01:24.414956+00:00",
+  "1bd890979664d85b": "2026-12-13T17:31:04.282540+00:00",
+  "65ef49363a6e2608": "2026-12-13T17:31:04.282540+00:00",
+  "ab4a661aebfb6c12": "2026-12-13T17:31:04.282540+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic launches Claude Duet with Opus 5.5 native support",
-   "ts": "2026-12-11T17:15:58.787042+00:00",
-   "importance": 8,
-   "decision": 2.59,
-   "support": 0.83,
-   "post": "Anthropic launched Claude Duet with native Opus 5.5 support and integrated cloud computer capabilities. The service connects to 15,000 plugins and can direct Claude Code tasks.",
-   "source": "QbitAI",
-   "url": "https://www.qbitai.com/2026/12/516515.html",
-   "category": "news"
-  },
-  {
-   "headline": "MiniMax opens internal MIM model to research institutions",
-   "ts": "2026-12-11T17:31:03.909053+00:00",
-   "importance": 7,
-   "decision": 1.78,
-   "support": 0.93,
-   "post": "MiniMax began opening its internal MIM model to research institutions in a tiered release. The company stated some frontier research capabilities exceeded expectations.",
-   "source": "QbitAI",
-   "url": "https://www.qbitai.com/2026/12/516558.html",
-   "category": "news"
-  },
   {
    "headline": "Mozilla finds 146 Firefox bugs using GPT-6 Cyber",
    "ts": "2026-12-11T17:45:46.984888+00:00",
@@ -2094,21 +2075,6 @@
   "count": 6
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/509085.html": {
-   "title": "卷起来了！11月11日，大模型厂商在天猫打5折",
-   "desc": "大模型厂商智谱、MiniMax、千问办公、阿里云、Qoder都在天猫打5折。",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://claude.com/resources/articles/self-hosted-claude-managed-agents": {
-   "title": "Operate Claude Managed Agents inside your security perimeter",
-   "desc": "Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects.",
-   "image": "https://claude.com/resources/articles/self-hosted-claude-managed-agents/opengraph-image/og",
-   "published": "2026-11-12T00:00:00+00:00"
-  },
-  "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE": {
-   "card": "MiniMax-H3-Image-PE Online API Use MiniMax-H3-Image directly via API. - Global: platform.minimax.io | CN: platform.minimax.cn API docs: - Text-to-image: EN-docs, CN-docs - Image editing: EN-docs, CN-docs - Prompt expansion: EN-docs, CN-docs Introduction MiniMax-H3-Image-PE provides prompt expansion (PE) for MiniMax-H3-Image. It turns a short request into a detailed description of the intended image, together with an aspect-ratio recommendation for image generation. This repository covers two workflows: The examples below explain how to use MiniMax-H3-Image-PE and the image editing task prompt. How to use T2I PE Run the examples from a local copy of this repository so the relative prompt and script paths resolve correctly. Serve MiniMax-H3-Image-PE We recommend SGLang with sglang =0.5.23 and xgrammar =0.2.7 . bash sglang serve \\ --model-path MiniMaxAI/MiniMax-H3-Image-PE \\ --served-model-name MiniMax-H3-Image-PE \\ --model-type llm \\ --reasoning-parser qwen3 \\ --grammar-backend xgrammar \\ --constrained-json-disable-any-whitespace \\ --host 0.0.0.0 \\ --port 30000 SGLang reads the FP4 configuration from the checkpoint. XGrammar constrains the answer to the JSON schema, and the reasoning…"
-  },
   "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": {
    "title": "AlphaGenome 2: Predicting how DNA shapes cells and disease",
    "desc": "AlphaGenome 2 is our next-generation DNA sequence model that bridges single-cell biology and human genetics, predicting how variants affect human cell types.",
@@ -5078,6 +5044,24 @@
    "desc": "“AI时代的奈飞正在冉冉升起”",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/12/516837.html": {
+   "title": "OpenAI证明π与e代数独立，只用21页",
+   "desc": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/516849.html": {
+   "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+   "desc": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/516918.html": {
+   "title": "2026年度AI十大趋势发布｜量子位智库",
+   "desc": "如何组织智能成为关键命题",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -5563,16 +5547,6 @@
   "takes": 8
  },
  "triage": {
-  "e60e38ec0b08d98a": {
-   "imp": 1.31,
-   "ai": null,
-   "ts": "2026-12-05T17:31:00.225861+00:00"
-  },
-  "d71910e3116a8e11": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-05T17:31:00.225861+00:00"
-  },
   "e3090b11ad553bce": {
    "imp": 1.8,
    "ai": 0.89,
@@ -24842,6 +24816,26 @@
    "imp": 1.23,
    "ai": 0.19,
    "ts": "2026-12-13T17:01:24.414956+00:00"
+  },
+  "ab4a661aebfb6c12": {
+   "imp": 0.84,
+   "ai": 0.93,
+   "ts": "2026-12-13T17:31:04.282540+00:00"
+  },
+  "65ef49363a6e2608": {
+   "imp": 1.49,
+   "ai": 0.96,
+   "ts": "2026-12-13T17:31:04.282540+00:00"
+  },
+  "1bd890979664d85b": {
+   "imp": 2.09,
+   "ai": 0.92,
+   "ts": "2026-12-13T17:31:04.282540+00:00"
+  },
+  "33305f9d3314495c": {
+   "imp": 1.33,
+   "ai": 0.56,
+   "ts": "2026-12-13T17:31:04.282540+00:00"
   }
  },
  "x_drafts": {
