@@ -1,6 +1,5 @@
 {
  "seen": {
-  "2c144f2244910def": "2026-12-07T00:45:41.555750+00:00",
   "6c6125cba288542d": "2026-12-07T01:01:10.588642+00:00",
   "0dc339ad060c0326": "2026-12-07T01:01:10.588642+00:00",
   "339c7e1fc85cfc18": "2026-12-07T01:15:45.493641+00:00",
@@ -1663,7 +1662,9 @@
   "57dab6b79850e629": "2026-12-14T00:15:53.209559+00:00",
   "2951412f903dbeae": "2026-12-14T00:15:53.209559+00:00",
   "0cf66518f5d92441": "2026-12-14T00:31:05.902864+00:00",
-  "ff9c61c26fee379e": "2026-12-14T00:31:05.902864+00:00"
+  "ff9c61c26fee379e": "2026-12-14T00:31:05.902864+00:00",
+  "668714d5134d8c84": "2026-12-14T00:45:49.366594+00:00",
+  "6a075f7308f469bb": "2026-12-14T00:45:49.366594+00:00"
  },
  "covered": [
   {
@@ -1973,11 +1974,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4111264996820738?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI releases GPT-6.3 Astra with enhanced robotics evaluation score",
+   "ts": "2026-12-14T00:45:49.366594+00:00",
+   "importance": 9,
+   "decision": 2.08,
+   "support": 0.83,
+   "post": "OpenAI released GPT-6.3 Astra with native audio-video processing and continuous reasoning mode. The model scored 96 on the third-party AA-Robotics v0.1 benchmark, up 17 points from version 6.2, according to CITIC Securities.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4111338896393735?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-14",
-  "count": 3
+  "count": 4
  },
  "pages": {
   "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": {
@@ -5447,19 +5459,15 @@
   "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch": "2026-12-13T15:15:47.397177+00:00",
   "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds": "2026-12-13T19:31:15.552791+00:00",
   "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1": "2026-12-13T23:01:22.518791+00:00",
-  "https://36kr.com/newsflashes/4111264996820738?f=rss": "2026-12-13T23:31:07.817997+00:00"
+  "https://36kr.com/newsflashes/4111264996820738?f=rss": "2026-12-13T23:31:07.817997+00:00",
+  "https://36kr.com/newsflashes/4111338896393735?f=rss": "2026-12-14T00:45:49.366594+00:00"
  },
  "details_daily": {
   "date": "2026-12-14",
   "count": 0,
-  "takes": 3
+  "takes": 4
  },
  "triage": {
-  "c8fd7a8bd007f4e8": {
-   "imp": 1.19,
-   "ai": null,
-   "ts": "2026-12-06T00:45:41.474406+00:00"
-  },
   "13403724223dae24": {
    "imp": 0.59,
    "ai": 0.11,
@@ -24919,6 +24927,31 @@
    "imp": 0.94,
    "ai": 0.58,
    "ts": "2026-12-14T00:31:05.902864+00:00"
+  },
+  "6a075f7308f469bb": {
+   "imp": 2.08,
+   "ai": 0.96,
+   "ts": "2026-12-14T00:45:49.366594+00:00"
+  },
+  "668714d5134d8c84": {
+   "imp": 1.84,
+   "ai": 0.96,
+   "ts": "2026-12-14T00:45:49.366594+00:00"
+  },
+  "45572260c59e2f12": {
+   "imp": 0.24,
+   "ai": 0.05,
+   "ts": "2026-12-14T00:45:49.366594+00:00"
+  },
+  "903ff19ae090da5c": {
+   "imp": 0.13,
+   "ai": 0.05,
+   "ts": "2026-12-14T00:45:49.366594+00:00"
+  },
+  "0b09636638c15ec8": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-14T00:45:49.366594+00:00"
   }
  },
  "x_drafts": {
@@ -25315,6 +25348,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-13T23:31:07.817997+00:00"
+  },
+  "6a075f7308f469bb": {
+   "headline": "OpenAI releases GPT-6.3 Astra with enhanced robotics evaluation score",
+   "url": "https://36kr.com/newsflashes/4111338896393735?f=rss",
+   "post": "OpenAI released GPT-6.3 Astra with native audio-video processing and continuous reasoning mode. The model scored 96 on the third-party AA-Robotics v0.1 benchmark, up 17 points from version 6.2, according to CITIC Securities.",
+   "takes": [
+    "OpenAI put out GPT-6.3 Astra with continuous reasoning. CITIC Securities notes it scored 96 on AA-Robotics v0.1, beating 6.2 Astra by 17 points, but simulation gains rarely translate directly to physical hardware.",
+    "OpenAI introduced continuous reasoning and native video processing in GPT-6.3 Astra. It looks solid for planning, but whether it can handle low-latency control on actual shop floors is another matter.",
+    "OpenAI's GPT-6.3 Astra hit 96 on AA-Robotics, but CITIC Securities admits dual-arm repetitive tasks in real factories are completely unproven."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-14T00:45:49.366594+00:00"
   }
  }
 }
