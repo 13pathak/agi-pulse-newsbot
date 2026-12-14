@@ -1628,20 +1628,15 @@
   "e7b24c7306b4c171": "2026-12-14T11:31:22.715257+00:00",
   "7b626b85e3beffbf": "2026-12-14T11:45:56.545767+00:00",
   "180aeb9cd4492b56": "2026-12-14T11:45:56.545767+00:00",
-  "6cf0917902f908b9": "2026-12-14T12:01:20.594953+00:00"
+  "6cf0917902f908b9": "2026-12-14T12:01:20.594953+00:00",
+  "2f68247de4188b50": "2026-12-14T12:15:49.887521+00:00",
+  "47fe56ce134965c5": "2026-12-14T12:15:49.887521+00:00",
+  "6a752d016cc5a9d0": "2026-12-14T12:15:49.887521+00:00",
+  "0990f6a0828cb53e": "2026-12-14T12:15:49.887521+00:00",
+  "ecfcd031478b0f56": "2026-12-14T12:15:49.887521+00:00",
+  "6dd2adaed7878f54": "2026-12-14T12:15:49.887521+00:00"
  },
  "covered": [
-  {
-   "headline": "Real-world test finds autonomous AI agents fail to turn profit",
-   "ts": "2026-12-12T12:15:48.672791+00:00",
-   "importance": 7,
-   "decision": 1.72,
-   "support": 0.94,
-   "post": "In an Andon Labs test, GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon were each given $1,000 to launch real businesses. None of the 15 ventures turned a profit. Claude made the most sales, while GPT failed to secure a customer.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-   "category": "news"
-  },
   {
    "headline": "Study finds major AI labs share small supplier network",
    "ts": "2026-12-12T12:31:03.864257+00:00",
@@ -2015,19 +2010,24 @@
    "source": "Financial Times",
    "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
    "category": "news"
+  },
+  {
+   "headline": "DeepSeek releases updated DeepSeek-V4.1-Flash-1214 multimodal model",
+   "ts": "2026-12-14T12:15:49.887521+00:00",
+   "importance": 7,
+   "decision": 1.95,
+   "support": 0.9,
+   "post": "DeepSeek released DeepSeek-V4.1-Flash-1214, an updated multimodal model for image and text tasks. The lab said parallel tool calling cuts round trips and end-to-end execution times on coding and long-horizon benchmarks.",
+   "source": "Hugging Face Models",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "category": "model"
   }
  ],
  "daily": {
   "date": "2026-12-14",
-  "count": 23
+  "count": 24
  },
  "pages": {
-  "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": {
-   "title": "AlphaGenome 2: Predicting how DNA shapes cells and disease",
-   "desc": "AlphaGenome 2 is our next-generation DNA sequence model that bridges single-cell biology and human genetics, predicting how variants affect human cell types.",
-   "image": "https://lh3.googleusercontent.com/VPOhADdGu1T7kK_gWBiGzyVawQbKCjpL3-B0L0wxpYCyr8cHxviYmo9Hghy4f1laeIo2YKwuz8E07TR9HWWk2b0EONi0uvju-8TDLHX6YWHG4dXe3w=w1200-h630-n-nu-rw",
-   "published": "2026-11-11T15:00:00+00:00"
-  },
   "https://huggingface.co/blog/token-pooling": {
    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
    "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
@@ -5009,6 +5009,9 @@
    "desc": "如何组织智能成为关键命题",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+   "card": "DeepSeek-V4.1-Flash-1214 Introduction DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017 , systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models. Coding-agent benchmarks for DeepSeek-V4.1-Flash-1214 are evaluated using the Claude Code harness. THU-ResearchMath is a private benchmark from Tsinghua University comprising 65 research-level mathematics problems. Compared with DeepSeek-V4.1-Flash-1017, DeepSeek-V4.1-Flash-1214 keeps total output length comparable while using parallel tool calling to substantially reduce tool-call round trips and wait time, dramatically shortening end-to-end task completion time. Substantial improvement in the performance–wall-clock time Pareto frontier on coding (DeepSWE v1.1) and long-horizon (Terminal-Bench 4.1) tasks. Prompt Encoding The encoding folder contains a self-contained Python reference implementation ( encoding.py ) with test cases for multi-turn conversations, tool calling, thinking mode, numer…"
   }
  },
  "pending": [],
@@ -5498,29 +5501,15 @@
   "https://www.thehindu.com/news/national/andhra-pradesh/modi-checks-on-google-data-centre-in-vizag-during-miami-meeting-with-sundar-pichai/article71813055.ece": "2026-12-14T07:45:55.925081+00:00",
   "https://arxiv.org/abs/2612.17072": "2026-12-14T08:01:18.436937+00:00",
   "https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou": "2026-12-14T08:31:09.563945+00:00",
-  "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1": "2026-12-14T10:45:50.704280+00:00"
+  "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1": "2026-12-14T10:45:50.704280+00:00",
+  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": "2026-12-14T12:15:49.887521+00:00"
  },
  "details_daily": {
   "date": "2026-12-14",
   "count": 0,
-  "takes": 22
+  "takes": 23
  },
  "triage": {
-  "16591b0e3c2d5dcd": {
-   "imp": 0.29,
-   "ai": 0.11,
-   "ts": "2026-12-06T12:15:47.564305+00:00"
-  },
-  "db8b6b708899a198": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-06T12:15:47.564305+00:00"
-  },
-  "9a4688cd5b599495": {
-   "imp": 0.03,
-   "ai": 0.02,
-   "ts": "2026-12-06T12:15:47.564305+00:00"
-  },
   "f99110864072fe1d": {
    "imp": 0.03,
    "ai": 0.03,
@@ -26255,22 +26244,69 @@
    "imp": 0.17,
    "ai": 0.05,
    "ts": "2026-12-14T12:01:20.594953+00:00"
+  },
+  "47fe56ce134965c5": {
+   "imp": 1.62,
+   "ai": null,
+   "ts": "2026-12-14T12:15:49.887521+00:00"
+  },
+  "ecfcd031478b0f56": {
+   "imp": 0.62,
+   "ai": null,
+   "ts": "2026-12-14T12:15:49.887521+00:00"
+  },
+  "6a752d016cc5a9d0": {
+   "imp": 1.29,
+   "ai": null,
+   "ts": "2026-12-14T12:15:49.887521+00:00"
+  },
+  "2f68247de4188b50": {
+   "imp": 1.9,
+   "ai": 0.92,
+   "ts": "2026-12-14T12:15:49.887521+00:00"
+  },
+  "0990f6a0828cb53e": {
+   "imp": 1.73,
+   "ai": 0.93,
+   "ts": "2026-12-14T12:15:49.887521+00:00"
+  },
+  "e4dc93505a7b4b32": {
+   "imp": 0.84,
+   "ai": 0.14,
+   "ts": "2026-12-14T12:15:49.887521+00:00"
+  },
+  "6dd2adaed7878f54": {
+   "imp": 1.95,
+   "ai": null,
+   "ts": "2026-12-14T12:15:49.887521+00:00"
+  },
+  "bd8ba578ba347d63": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-14T12:15:49.887521+00:00"
+  },
+  "18cf21a77270306d": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-14T12:15:49.887521+00:00"
+  },
+  "39c6e1202a431a41": {
+   "imp": 0.05,
+   "ai": 0.03,
+   "ts": "2026-12-14T12:15:49.887521+00:00"
+  },
+  "0782b723aa90a333": {
+   "imp": 0.14,
+   "ai": 0.07,
+   "ts": "2026-12-14T12:15:49.887521+00:00"
+  },
+  "6ece073bd724e5f6": {
+   "imp": 0.74,
+   "ai": 0.11,
+   "ts": "2026-12-14T12:15:49.887521+00:00"
   }
  },
  "x_drafts": {
-  "fca20814fc56037d": {
-   "headline": "Real-world test finds autonomous AI agents fail to turn profit",
-   "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-   "post": "In an Andon Labs test, GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon were each given $1,000 to launch real businesses. None of the 15 ventures turned a profit. Claude made the most sales, while GPT failed to secure a customer.",
-   "takes": [
-    "Three leading AI models failed to turn a profit in tests by Andon Labs. The research firm used its Make Me a Million-Bench to judge selling and risk, but testing synthetic agents in messy real-world markets rarely accounts for how quickly human buyers adapt.",
-    "Andon Labs found three leading AI models could not turn a profit in its Make Me a Million-Bench test. For enterprise buyers hoping to hand sales or pricing directly to autonomous agents, it means humans still have to supervise every single transaction.",
-    "Andon Labs built a real benchmark with Make Me a Million-Bench by testing three AI models on business decisions, but none proved they can handle financial risk without losing money."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-12T12:15:48.672791+00:00"
-  },
   "f8f29f089046b119": {
    "headline": "Study finds major AI labs share small supplier network",
    "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
@@ -26728,6 +26764,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-14T10:45:50.704280+00:00"
+  },
+  "6dd2adaed7878f54": {
+   "headline": "DeepSeek releases updated DeepSeek-V4.1-Flash-1214 multimodal model",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "post": "DeepSeek released DeepSeek-V4.1-Flash-1214, an updated multimodal model for image and text tasks. The lab said parallel tool calling cuts round trips and end-to-end execution times on coding and long-horizon benchmarks.",
+   "takes": [
+    "DeepSeek-V4.1-Flash-1214 hits 61.1 on Terminal-Bench 4.1. Nobody mentioned the hardware cost per run.",
+    "How much VRAM does DeepSeek-V4.1-Flash-1214 need for local inference at 1M tokens? DeepSeek released the weights under the MIT License.",
+    "DeepSeek-V4.1-Flash-1214 uses parallel tool calling to cut round trips and task completion time, but independent audits of real latency remain missing."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+   "ts": "2026-12-14T12:15:49.887521+00:00"
   }
  }
 }
