@@ -1,6 +1,5 @@
 {
  "seen": {
-  "1313549e70c257c8": "2026-12-07T18:45:46.009010+00:00",
   "f5e8afd938ecc52f": "2026-12-07T19:01:12.572823+00:00",
   "6295300764c05637": "2026-12-07T19:01:12.572823+00:00",
   "bcb02e757d1c5f55": "2026-12-07T19:34:07.727614+00:00",
@@ -1619,20 +1618,14 @@
   "9c6dcac455d4dd97": "2026-12-14T18:31:18.646484+00:00",
   "68b2584e374dcb29": "2026-12-14T18:31:18.646484+00:00",
   "568ba423a4c2f3bd": "2026-12-14T18:31:18.646484+00:00",
-  "a56c2778c533b32e": "2026-12-14T18:31:18.646484+00:00"
+  "a56c2778c533b32e": "2026-12-14T18:31:18.646484+00:00",
+  "886889efae632426": "2026-12-14T18:46:09.190220+00:00",
+  "a1372bf0f7ebfdbd": "2026-12-14T18:46:09.190220+00:00",
+  "d84290cc0bf08ee6": "2026-12-14T18:46:09.190220+00:00",
+  "af241951f5214361": "2026-12-14T18:46:09.190220+00:00",
+  "6766033d8d609575": "2026-12-14T18:46:09.190220+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI details Codex Persistent Mode for autonomous multi-step tasks",
-   "ts": "2026-12-12T18:45:44.949703+00:00",
-   "importance": 7,
-   "decision": 2.22,
-   "support": 0.92,
-   "post": "OpenAI detailed Persistent Mode in Codex, which lets GPT-6.3 Astra work continuously on multi-step tasks without repeated prompting. Codex consumes no tokens while in its resting state.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-   "category": "news"
-  },
   {
    "headline": "Academics oppose Anthropic's restrictions on Claude cryptography research",
    "ts": "2026-12-12T19:01:27.718231+00:00",
@@ -2083,11 +2076,22 @@
    "source": "Inc42",
    "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
    "category": "news"
+  },
+  {
+   "headline": "Apple releases iOS 27.3 with expanded Siri AI capabilities",
+   "ts": "2026-12-14T18:46:09.190220+00:00",
+   "importance": 7,
+   "decision": 1.47,
+   "support": 0.97,
+   "post": "Apple released iOS 27.3 with expanded Siri AI capabilities. The update also includes changes to the Safari, Health, and Apple TV apps.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 1
+  "count": 2
  },
  "pages": {
   "https://claude.com/resources/articles/j-crew-style-advisor-with-claude": {
@@ -5105,8 +5109,8 @@
    "first_seen_at": "2026-12-14T17:01:25.547058+00:00",
    "expires_at": "2026-12-16T00:00:00+00:00",
    "decision": 1.3,
-   "priority": 6.641092,
-   "selection_reason": "Editorial importance; waiting 1.5h"
+   "priority": 6.651399,
+   "selection_reason": "Editorial importance; waiting 1.7h"
   },
   {
    "id": "deab746a422bc1a8",
@@ -5137,8 +5141,8 @@
    "first_seen_at": "2026-12-14T18:01:20.286598+00:00",
    "expires_at": "2026-12-16T00:00:00+00:00",
    "decision": 1.2,
-   "priority": 6.54535,
-   "selection_reason": "Editorial importance"
+   "priority": 6.555657,
+   "selection_reason": "Editorial importance; waiting 0.7h"
   }
  ],
  "details_queue": [],
@@ -5618,12 +5622,13 @@
   "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today": "2026-12-14T17:31:08.939980+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-14/ai-agent-instinct-adds-text-to-book-support-for-booking-expedia-hotels": "2026-12-14T18:01:20.286598+00:00",
   "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists": "2026-12-14T18:15:51.434656+00:00",
-  "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr": "2026-12-14T18:31:18.646484+00:00"
+  "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr": "2026-12-14T18:31:18.646484+00:00",
+  "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": "2026-12-14T18:46:09.190220+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 1
+  "takes": 2
  },
  "triage": {
   "972534bd791a1804": {
@@ -26870,50 +26875,54 @@
    "imp": 0.09,
    "ai": 0.05,
    "ts": "2026-12-14T18:31:18.646484+00:00"
+  },
+  "6766033d8d609575": {
+   "imp": 1.47,
+   "ai": null,
+   "ts": "2026-12-14T18:46:09.190220+00:00"
+  },
+  "d84290cc0bf08ee6": {
+   "imp": 1.2,
+   "ai": null,
+   "ts": "2026-12-14T18:46:09.190220+00:00"
+  },
+  "a1372bf0f7ebfdbd": {
+   "imp": 1.7,
+   "ai": 0.94,
+   "ts": "2026-12-14T18:46:09.190220+00:00"
+  },
+  "af241951f5214361": {
+   "imp": 0.67,
+   "ai": 0.43,
+   "ts": "2026-12-14T18:46:09.190220+00:00"
+  },
+  "886889efae632426": {
+   "imp": 1.62,
+   "ai": null,
+   "ts": "2026-12-14T18:46:09.190220+00:00"
+  },
+  "bdcec04a7a83e82b": {
+   "imp": 1.11,
+   "ai": 0.15,
+   "ts": "2026-12-14T18:46:09.190220+00:00"
+  },
+  "4152fa086a9cb082": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-14T18:46:09.190220+00:00"
+  },
+  "cc5204a77385e8ad": {
+   "imp": 0.16,
+   "ai": 0.05,
+   "ts": "2026-12-14T18:46:09.190220+00:00"
+  },
+  "62830a30cdb274b1": {
+   "imp": 0.14,
+   "ai": 0.04,
+   "ts": "2026-12-14T18:46:09.190220+00:00"
   }
  },
  "x_drafts": {
-  "deae524e34a951b9": {
-   "headline": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-   "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Who takes the fall when a model evades oversight? The UK AI Security Institute expects AI labs to name an executive before big training runs, but voluntary signoffs lack legal bite.",
-    "Signoffs won't fix systemic model risks. The UK AI Security Institute published three safety drafts requiring labs like OpenAI to appoint a lead executive before starting a major training run and submit testable safety claims for independent review.",
-    "The UK AI Security Institute published drafts requiring pre-training risk reports. For frontier developers, this adds formal administrative steps before launching large compute runs."
-   ],
-   "lead": "take",
-   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png",
-   "ts": "2026-12-12T18:31:26.846593+00:00"
-  },
-  "95b1a94039d56563": {
-   "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers | TechCrunch",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Can a two-week wait really prevent runaway AI self-improvement? Anthropic instituted a 14-day pause before using powerful models to build future ones, but two weeks is hardly enough time to conduct rigorous safety testing on automated research.",
-    "Former OpenAI and Anthropic safety researchers joined advocacy group Encode to lobby for state compute limits, exposing how little voluntary corporate safety pledges actually mean in practice.",
-    "Claude drove 26% of Anthropic's research by August up from 1% in February, proving how fast internal development shifted to automated AI."
-   ],
-   "lead": "take",
-   "photo": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
-   "ts": "2026-12-12T18:31:26.846593+00:00"
-  },
-  "098fb6f7736bce2d": {
-   "headline": "OpenAI details Codex Persistent Mode for autonomous multi-step tasks",
-   "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-   "post": "OpenAI detailed Persistent Mode in Codex, which lets GPT-6.3 Astra work continuously on multi-step tasks without repeated prompting. Codex consumes no tokens while in its resting state.",
-   "takes": [
-    "Will developer budgets survive longer autonomous AI runs? OpenAI introduced Persistent Mode in Codex with GPT-6.3 Astra to execute continuous background tasks. Leaving an agent to iterate on code for half an hour can burn through monthly token caps in a single afternoon.",
-    "OpenAI added Persistent Mode to Codex in GPT-6.3 Astra to run long tasks automatically. Burning through token allowances on background loops will exhaust rate limits very fast for active developers.",
-    "OpenAI added Persistent Mode to GPT-6.3 Astra Codex. App developers migrating codebases can now leave refactoring tasks running overnight."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-12T18:45:44.949703+00:00"
-  },
   "6694afa5dcc822fa": {
    "headline": "Academics oppose Anthropic's restrictions on Claude cryptography research",
    "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
@@ -27462,6 +27471,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-14T18:31:18.646484+00:00"
+  },
+  "6766033d8d609575": {
+   "headline": "Apple releases iOS 27.3 with expanded Siri AI capabilities",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "post": "Apple released iOS 27.3 with expanded Siri AI capabilities. The update also includes changes to the Safari, Health, and Apple TV apps.",
+   "takes": [
+    "Voice commands rarely handle folder sorting well. Apple just shipped iOS 27.3 to let Siri AI manage Files and Safari tabs.",
+    "Apple shipped iOS 27.3 with expanded Siri AI app integrations, yet the actual error rate for complex voice commands remains unmentioned.",
+    "Apple just dropped iOS 27.3 with deeper Siri AI actions inside native apps, but expanding assistant features without solving core reliability issues just adds more failure points."
+   ],
+   "lead": "take",
+   "photo": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+   "ts": "2026-12-14T18:46:09.190220+00:00"
   }
  }
 }
