@@ -1,9 +1,5 @@
 {
  "seen": {
-  "3d4a1f5ce88b9888": "2026-12-07T17:45:50.337887+00:00",
-  "399dec7e486b6dae": "2026-12-07T17:45:50.337887+00:00",
-  "8bf3ca24857b7a49": "2026-12-07T17:45:50.337887+00:00",
-  "0e9418d9bf20657f": "2026-12-07T17:45:50.337887+00:00",
   "3512e873a6fb1ed4": "2026-12-07T18:01:11.618902+00:00",
   "44da750797d36d67": "2026-12-07T18:01:11.618902+00:00",
   "0dd9242442a0ffe5": "2026-12-07T18:01:11.618902+00:00",
@@ -1626,20 +1622,12 @@
   "77921cb5c7b3b91b": "2026-12-14T17:31:08.939980+00:00",
   "5d978f83c148bbc9": "2026-12-14T17:31:08.939980+00:00",
   "b191d058136aeb6e": "2026-12-14T17:31:08.939980+00:00",
-  "9438f0ee68b1d1d4": "2026-12-14T17:31:08.939980+00:00"
+  "9438f0ee68b1d1d4": "2026-12-14T17:31:08.939980+00:00",
+  "46f3f06781353626": "2026-12-14T17:45:52.651982+00:00",
+  "1c2d2d91c337cea5": "2026-12-14T17:45:52.651982+00:00",
+  "ae77276cff230bae": "2026-12-14T17:45:52.651982+00:00"
  },
  "covered": [
-  {
-   "headline": "TechCrunch reports OpenAI missed majority of November revenue targets",
-   "ts": "2026-12-12T17:31:09.439016+00:00",
-   "importance": 7,
-   "decision": 1.73,
-   "support": 0.75,
-   "post": "TechCrunch reported that OpenAI missed the majority of its monthly revenue targets in November.",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "category": "news"
-  },
   {
    "headline": "UK AI Security Institute issues technical guidelines for frontier developers",
    "ts": "2026-12-12T17:45:58.156067+00:00",
@@ -5114,8 +5102,39 @@
    "first_seen_at": "2026-12-14T17:31:08.939980+00:00",
    "expires_at": "2026-12-16T05:00:19+00:00",
    "decision": 1.83,
-   "priority": 7.595726,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.604249,
+   "selection_reason": "Time-sensitive story",
+   "picture_checks": {
+    "http://www.bing.com/th?id=ONUT.QtJyOvhs2K4-Gu_7X4-r6Q&pid=News&w=1200&h=628&c=7": 0.16
+   },
+   "photo": "",
+   "photo_from": "",
+   "takes_pack": {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-agent-instinct-adds-text-to-book-support-for-booking-expedia-hotels",
+    "source": "Bloomberg",
+    "posts": [
+     {
+      "text": "Startup Instinct added hotel booking via Booking and Expedia. Hard to see how long users stay inside a chat to plan trips.",
+      "picture": null,
+      "verify_chart": false
+     },
+     {
+      "text": "Instinct added hotel reservations via Booking and Expedia inside the chat interface, which could help monetize the free product. Commission terms remain unproven.",
+      "picture": null,
+      "verify_chart": false
+     },
+     {
+      "text": "Which users get the new hotel booking tool? Instinct partnered with Booking and Expedia to let people reserve rooms in chat.",
+      "picture": null,
+      "verify_chart": false
+     }
+    ],
+    "details": [],
+    "check": "Whether the booking feature is available to all users or only a limited test group, and how monetization works between Instinct, Booking, and Expedia.",
+    "summary_only": true,
+    "entry_url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-agent-instinct-adds-text-to-book-support-for-booking-expedia-hotels"
+   },
+   "delivery_attempts": 1
   },
   {
    "id": "e4d3ae5851ae57fd",
@@ -5146,7 +5165,7 @@
    "first_seen_at": "2026-12-14T17:15:54.721143+00:00",
    "expires_at": "2026-12-18T17:01:03+00:00",
    "decision": 1.3,
-   "priority": 6.94398,
+   "priority": 6.956765,
    "selection_reason": "Editorial importance"
   },
   {
@@ -5178,8 +5197,8 @@
    "first_seen_at": "2026-12-14T17:01:25.547058+00:00",
    "expires_at": "2026-12-16T00:00:00+00:00",
    "decision": 1.3,
-   "priority": 6.599313,
-   "selection_reason": "Editorial importance"
+   "priority": 6.609541,
+   "selection_reason": "Editorial importance; waiting 0.7h"
   }
  ],
  "details_queue": [],
@@ -5664,11 +5683,6 @@
   "takes": 32
  },
  "triage": {
-  "35c4864b93062fb6": {
-   "imp": 0.43,
-   "ai": null,
-   "ts": "2026-12-06T17:45:46.343765+00:00"
-  },
   "cb092ee8137a7306": {
    "imp": 0.01,
    "ai": 0.01,
@@ -26858,22 +26872,29 @@
    "imp": 2.07,
    "ai": null,
    "ts": "2026-12-14T17:31:08.939980+00:00"
+  },
+  "ae77276cff230bae": {
+   "imp": 0.78,
+   "ai": null,
+   "ts": "2026-12-14T17:45:52.651982+00:00"
+  },
+  "46f3f06781353626": {
+   "imp": 2.16,
+   "ai": 0.97,
+   "ts": "2026-12-14T17:45:52.651982+00:00"
+  },
+  "1c2d2d91c337cea5": {
+   "imp": 1.4,
+   "ai": 0.91,
+   "ts": "2026-12-14T17:45:52.651982+00:00"
+  },
+  "e8af214b6519ee84": {
+   "imp": 0.61,
+   "ai": 0.32,
+   "ts": "2026-12-14T17:45:52.651982+00:00"
   }
  },
  "x_drafts": {
-  "ee664cb86545b692": {
-   "headline": "TechCrunch reports OpenAI missed majority of November revenue targets",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "post": "TechCrunch reported that OpenAI missed the majority of its monthly revenue targets in November.",
-   "takes": [
-    "OpenAI missed enterprise sales goals by 42% in November. I doubt API price cuts alone explain that kind of drop when heavy users like GitHub and Jane Street cut back their spending at the same time.",
-    "OpenAI saw enterprise revenue targets fall short by 42% in November as key clients reduced usage. For enterprise buyers, the drop gives corporate teams real room to demand flexible volume tiers instead of locking into rigid yearly contracts.",
-    "OpenAI corporate sales grew just 1% month-over-month in November while its consumer subscription business managed 6% growth. Enterprise customers are pulling back much faster than individual users, leaving corporate growth far behind consumer adoption."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-12T17:31:09.439016+00:00"
-  },
   "8080ec5b87650cd0": {
    "headline": "UK AI Security Institute issues technical guidelines for frontier developers",
    "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
