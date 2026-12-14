@@ -1,9 +1,5 @@
 {
  "seen": {
-  "ed27283a4ee30047": "2026-12-07T22:45:44.621203+00:00",
-  "7b538d7b2b837cc9": "2026-12-07T22:45:44.621203+00:00",
-  "7d9d16bbc96c8f94": "2026-12-07T22:45:44.621203+00:00",
-  "bba2cd38dc6034ed": "2026-12-07T22:45:44.621203+00:00",
   "6f50897a9b79f7fb": "2026-12-07T23:15:42.750582+00:00",
   "9d5dd0732a810ae5": "2026-12-07T23:15:42.750582+00:00",
   "6aecbb30050a0c8c": "2026-12-07T23:15:42.750582+00:00",
@@ -1653,7 +1649,12 @@
   "39f1b840cf4de0b6": "2026-12-14T22:31:10.615951+00:00",
   "2a3f4de272c72228": "2026-12-14T22:31:10.615951+00:00",
   "b276788f9c7bc372": "2026-12-14T22:31:10.615951+00:00",
-  "a9ec9a04d548efb0": "2026-12-14T22:31:10.615951+00:00"
+  "a9ec9a04d548efb0": "2026-12-14T22:31:10.615951+00:00",
+  "4158fcb384ca9845": "2026-12-14T22:45:51.251842+00:00",
+  "159b9c9c724dd41e": "2026-12-14T22:45:51.251842+00:00",
+  "f0d19c5249fba569": "2026-12-14T22:45:51.251842+00:00",
+  "2da8a798289b5276": "2026-12-14T22:45:51.251842+00:00",
+  "e63449f863900360": "2026-12-14T22:45:51.251842+00:00"
  },
  "covered": [
   {
@@ -2216,19 +2217,24 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region",
    "category": "news"
+  },
+  {
+   "headline": "Oracle finishes major OpenAI data centre ahead of schedule",
+   "ts": "2026-12-14T22:45:51.251842+00:00",
+   "importance": 7,
+   "decision": 2.15,
+   "support": 0.89,
+   "post": "Oracle has finished building a major data centre for OpenAI ahead of schedule. The company reported the milestone alongside higher-than-expected quarterly revenue.",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 14
+  "count": 15
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/509334.html": {
-   "title": "马斯克已准备好聘请黄仁勋",
-   "desc": "老黄出轨认错、再曝婚外恋",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://claude.com/resources/articles/claude-meetings": {
    "title": "Introducing Claude Meetings, now in beta",
    "desc": "Add Claude to your video calls to take notes, answer questions, and build docs and whiteboards while your team talks.",
@@ -5206,42 +5212,15 @@
    "desc": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
    "published": "2026-11-18T10:00:00+00:00"
+  },
+  "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share": {
+   "title": "Chinaâs AI chip smuggling is shrinking after peaking in 2025",
+   "desc": "An analysis of customs records shows that smuggled AI chip imports into China fell from 9% of world compute supply in early 2025 to below 2% in 2026.",
+   "image": "https://epoch.ai/assets/images/data-insights/china-chip-smuggling-shrinking-share/t-china-chip-smuggling-shrinking-share.png",
+   "published": "2026-12-14T00:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "e63449f863900360",
-   "item": {
-    "id": "e63449f863900360",
-    "title": "Oracle says it has completed major OpenAI data centre early",
-    "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "image": "",
-    "snippet": "Database group reports better than expected revenue in the latest quarter",
-    "published": "2026-12-14T22:27:44+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Oracle finishes major OpenAI data centre ahead of schedule",
-   "post": "Oracle has finished building a major data centre for OpenAI ahead of schedule. The company reported the milestone alongside higher-than-expected quarterly revenue.",
-   "editor_note": "Verify the facility's location, power capacity in megawatts, and operational timeline disclosed during Oracle's earnings announcement.",
-   "tag": [
-    "Oracle",
-    "OpenAI"
-   ],
-   "region": "global",
-   "support": 0.89,
-   "published_at": "2026-12-14T22:27:44+00:00",
-   "first_seen_at": "2026-12-14T22:31:10.615951+00:00",
-   "expires_at": "2026-12-16T10:27:44+00:00",
-   "decision": 2.15,
-   "priority": 7.715072,
-   "selection_reason": "Time-sensitive story"
-  },
   {
    "id": "91f25bb73689731a",
    "item": {
@@ -5271,15 +5250,12 @@
    "first_seen_at": "2026-12-14T22:01:24.592440+00:00",
    "expires_at": "2026-12-16T21:49:44+00:00",
    "decision": 1.31,
-   "priority": 6.953284,
-   "selection_reason": "Editorial importance"
+   "priority": 6.963476,
+   "selection_reason": "Editorial importance; waiting 0.7h"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development": "2026-11-30T16:10:54.693646+00:00",
-  "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1": "2026-11-30T16:38:00.590427+00:00",
-  "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science": "2026-11-30T17:09:33.147273+00:00",
   "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": "2026-12-01T01:09:17.946502+00:00",
   "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2": "2026-12-01T01:38:07.653545+00:00",
   "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": "2026-12-01T02:07:54.050242+00:00",
@@ -5765,12 +5741,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab": "2026-12-14T21:31:04.730052+00:00",
   "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse": "2026-12-14T22:01:24.592440+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project": "2026-12-14T22:16:05.350553+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region": "2026-12-14T22:31:10.615951+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region": "2026-12-14T22:31:10.615951+00:00",
+  "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1": "2026-12-14T22:46:25.362095+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 14
+  "takes": 15
  },
  "triage": {
   "712529ac732cea06": {
@@ -27342,6 +27319,26 @@
    "imp": 0.22,
    "ai": 0.06,
    "ts": "2026-12-14T22:31:10.615951+00:00"
+  },
+  "159b9c9c724dd41e": {
+   "imp": 1.63,
+   "ai": null,
+   "ts": "2026-12-14T22:45:51.251842+00:00"
+  },
+  "2da8a798289b5276": {
+   "imp": 0.98,
+   "ai": 0.4,
+   "ts": "2026-12-14T22:45:51.251842+00:00"
+  },
+  "f0d19c5249fba569": {
+   "imp": 1.11,
+   "ai": 0.64,
+   "ts": "2026-12-14T22:45:51.251842+00:00"
+  },
+  "4158fcb384ca9845": {
+   "imp": 1.72,
+   "ai": null,
+   "ts": "2026-12-14T22:45:51.251842+00:00"
   }
  },
  "x_drafts": {
@@ -28023,6 +28020,29 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-14T22:31:10.615951+00:00"
+  },
+  "e63449f863900360": {
+   "headline": "Oracle finishes major OpenAI data centre ahead of schedule",
+   "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
+   "post": "Oracle has finished building a major data centre for OpenAI ahead of schedule. The company reported the milestone alongside higher-than-expected quarterly revenue.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-14T22:45:51.251842+00:00"
+  },
+  "12c12073718e0dfe": {
+   "headline": "Oracle says it has completed major OpenAI data centre early",
+   "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Grid queues are brutal right now. Oracle still managed to finish a big OpenAI cluster early alongside stronger revenue.",
+    "Oracle finished an OpenAI data centre early. The grid connection details are still missing.",
+    "Oracle built a massive data centre for OpenAI ahead of schedule. No mention of power draw or chip counts."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-14T22:46:25.362095+00:00"
   }
  }
 }
