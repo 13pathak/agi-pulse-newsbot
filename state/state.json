@@ -1,9 +1,5 @@
 {
  "seen": {
-  "0cdabb83f2b06203": "2026-12-07T20:01:12.387839+00:00",
-  "7c87fe03d8106d52": "2026-12-07T20:01:12.387839+00:00",
-  "7e5c1a668624447f": "2026-12-07T20:01:12.387839+00:00",
-  "8b2c2c80c2fe1a6a": "2026-12-07T20:01:12.387839+00:00",
   "7baa63113bf3bade": "2026-12-07T20:15:51.204766+00:00",
   "f96b3f688f567d1d": "2026-12-07T20:30:58.979783+00:00",
   "8e8c2c00b599c8ef": "2026-12-07T20:30:58.979783+00:00",
@@ -1640,7 +1636,9 @@
   "34a2aa26c8041a24": "2026-12-14T19:45:50.712602+00:00",
   "359b4009f9ec8ec6": "2026-12-14T19:45:50.712602+00:00",
   "f25aadfc89a11a23": "2026-12-14T19:45:50.712602+00:00",
-  "cc31a974f6260baa": "2026-12-14T19:45:50.712602+00:00"
+  "cc31a974f6260baa": "2026-12-14T19:45:50.712602+00:00",
+  "e85df29457e5f658": "2026-12-14T20:01:30.257875+00:00",
+  "6de4b230f172b085": "2026-12-14T20:01:30.257875+00:00"
  },
  "covered": [
   {
@@ -2137,11 +2135,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI rolls out voice-driven computer control AI",
+   "ts": "2026-12-14T20:01:30.257875+00:00",
+   "importance": 7,
+   "decision": 2.38,
+   "support": 0.89,
+   "post": "OpenAI released an AI feature that allows users to control their computer through voice commands.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://claude.com/resources/articles/claude-tag-guide-for-startups": {
@@ -5143,7 +5152,20 @@
     "category": "news",
     "source_cap": 3
    },
-   "related": [],
+   "related": [
+    {
+     "id": "405b08c48f78d1b6",
+     "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+     "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+     "source": "CNBC",
+     "image": "",
+     "snippet": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+     "published": "2026-12-14T19:46:06+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
    "importance": 7,
    "urgency": "timely",
    "headline": "Apple delays smartwatch AI listening features indefinitely",
@@ -5158,8 +5180,8 @@
    "first_seen_at": "2026-12-14T19:15:55.877806+00:00",
    "expires_at": "2026-12-16T06:56:09+00:00",
    "decision": 1.86,
-   "priority": 7.628153,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.637215,
+   "selection_reason": "Time-sensitive story; waiting 0.8h"
   },
   {
    "id": "e71d04b4347bc30b",
@@ -5190,8 +5212,8 @@
    "first_seen_at": "2026-12-14T17:01:25.547058+00:00",
    "expires_at": "2026-12-16T00:00:00+00:00",
    "decision": 1.3,
-   "priority": 6.692852,
-   "selection_reason": "Editorial importance; waiting 2.7h"
+   "priority": 6.703726,
+   "selection_reason": "Editorial importance; waiting 3.0h"
   },
   {
    "id": "deab746a422bc1a8",
@@ -5222,8 +5244,8 @@
    "first_seen_at": "2026-12-14T18:01:20.286598+00:00",
    "expires_at": "2026-12-16T00:00:00+00:00",
    "decision": 1.2,
-   "priority": 6.59711,
-   "selection_reason": "Editorial importance; waiting 1.7h"
+   "priority": 6.607984,
+   "selection_reason": "Editorial importance; waiting 2.0h"
   }
  ],
  "details_queue": [],
@@ -5708,12 +5730,13 @@
   "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": "2026-12-14T19:01:36.817042+00:00",
   "https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai": "2026-12-14T19:15:55.877806+00:00",
   "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video": "2026-12-14T19:31:11.801180+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk": "2026-12-14T19:45:50.712602+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk": "2026-12-14T19:45:50.712602+00:00",
+  "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html": "2026-12-14T20:01:30.257875+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
   "4f1413d0d3923113": {
@@ -27130,6 +27153,21 @@
    "imp": 2.57,
    "ai": 0.97,
    "ts": "2026-12-14T19:45:50.712602+00:00"
+  },
+  "405b08c48f78d1b6": {
+   "imp": 1.17,
+   "ai": 0.86,
+   "ts": "2026-12-14T20:01:30.257875+00:00"
+  },
+  "6de4b230f172b085": {
+   "imp": 2.38,
+   "ai": 0.98,
+   "ts": "2026-12-14T20:01:30.257875+00:00"
+  },
+  "e85df29457e5f658": {
+   "imp": 0.69,
+   "ai": null,
+   "ts": "2026-12-14T20:01:30.257875+00:00"
   }
  },
  "x_drafts": {
@@ -27733,6 +27771,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-14T19:45:50.712602+00:00"
+  },
+  "6de4b230f172b085": {
+   "headline": "OpenAI rolls out voice-driven computer control AI",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+   "post": "OpenAI released an AI feature that allows users to control their computer through voice commands.",
+   "takes": [
+    "OpenAI released Skydive for voice desktop control, which is fast, but real world latency on heavy local apps remains unverified.",
+    "OpenAI rolled out the Skydive voice interface on Apple computers, though exact memory consumption per session is unstated.",
+    "OpenAI released Skydive to let users control Apple desktop software through voice commands. Voice parsing errors during complex tasks are common."
+   ],
+   "lead": "take",
+   "photo": "https://s.yimg.com/lo/mysterio/api/cd4c9252f35c2bdf316ac2d2e58234b640e7276d0a733ed0ff66ed3f39acf74c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2Fd3b55cbcf19626167591a06f7981b2d2.jpg",
+   "ts": "2026-12-14T20:01:30.257875+00:00"
   }
  }
 }
