@@ -1,9 +1,5 @@
 {
  "seen": {
-  "5f88643deb8a1280": "2026-12-07T03:15:45.840877+00:00",
-  "e5a0ff68f4c7e30f": "2026-12-07T03:15:45.840877+00:00",
-  "96b4886b50b3add5": "2026-12-07T03:30:58.032043+00:00",
-  "19f01a3dc8734320": "2026-12-07T03:30:58.032043+00:00",
   "2eb3ca54be4f1310": "2026-12-07T03:45:44.892355+00:00",
   "a95d9b6e8b44743f": "2026-12-07T03:45:44.892355+00:00",
   "16f938e4b7f34dc6": "2026-12-07T03:45:44.892355+00:00",
@@ -1663,20 +1659,10 @@
   "d58eb75c8e9774b6": "2026-12-14T03:01:16.962740+00:00",
   "20a2ea2cb5f93468": "2026-12-14T03:01:16.962740+00:00",
   "2c01fc4e838a3af8": "2026-12-14T03:15:45.637868+00:00",
-  "3f7d2ae74933b90b": "2026-12-14T03:15:45.637868+00:00"
+  "3f7d2ae74933b90b": "2026-12-14T03:15:45.637868+00:00",
+  "dea14cb04f19b53d": "2026-12-14T03:31:07.491744+00:00"
  },
  "covered": [
-  {
-   "headline": "DAGroup-PKU introduces PyRUA-Coder 1.0 robot agent",
-   "ts": "2026-12-12T03:30:59.615696+00:00",
-   "importance": 7,
-   "decision": 1.42,
-   "support": 0.97,
-   "post": "A DAGroup-PKU paper introduces PyRUA-Coder 1.0, an open 27B robot-use agent trained in simulation using residual context distillation and reinforcement learning.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.17172",
-   "category": "paper"
-  },
   {
    "headline": "Kimi and Huawei Ascend complete model adaptation",
    "ts": "2026-12-12T04:31:03.568072+00:00",
@@ -5414,26 +5400,6 @@
   "takes": 5
  },
  "triage": {
-  "290cdc796edfaadf": {
-   "imp": 0.05,
-   "ai": 0.03,
-   "ts": "2026-12-06T03:15:49.669379+00:00"
-  },
-  "134a9cd7bde48367": {
-   "imp": 0.1,
-   "ai": 0.05,
-   "ts": "2026-12-06T03:15:49.669379+00:00"
-  },
-  "6bbf18b302741f5d": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-06T03:30:57.188649+00:00"
-  },
-  "9c2668d4509b21d0": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-06T03:30:57.188649+00:00"
-  },
   "1a309c2356851dff": {
    "imp": 0.01,
    "ai": 0.02,
@@ -25058,22 +25024,29 @@
    "imp": 0.06,
    "ai": 0.02,
    "ts": "2026-12-14T03:15:45.637868+00:00"
+  },
+  "dea14cb04f19b53d": {
+   "imp": 1.37,
+   "ai": 0.34,
+   "ts": "2026-12-14T03:31:07.491744+00:00"
+  },
+  "4aaebc13df0f5920": {
+   "imp": 0.57,
+   "ai": 0.05,
+   "ts": "2026-12-14T03:31:07.491744+00:00"
+  },
+  "1f9b9803fa442253": {
+   "imp": 0.34,
+   "ai": 0.07,
+   "ts": "2026-12-14T03:31:07.491744+00:00"
+  },
+  "1c6689676f5b04c3": {
+   "imp": 0.43,
+   "ai": 0.05,
+   "ts": "2026-12-14T03:31:07.491744+00:00"
   }
  },
  "x_drafts": {
-  "1825652f24ef814d": {
-   "headline": "DAGroup-PKU introduces PyRUA-Coder 1.0 robot agent",
-   "url": "https://arxiv.org/abs/2612.17172",
-   "post": "A DAGroup-PKU paper introduces PyRUA-Coder 1.0, an open 27B robot-use agent trained in simulation using residual context distillation and reinforcement learning.",
-   "takes": [
-    "PyRUA-Coder 1.0 uses code and residual context instead of explicit reasoning, dropping token consumption up to 45 times over rival agents.",
-    "PyRUA-Coder 1.0 drops token consumption by 18 to 45 times. That changes compute bills for robot builders deploying on hardware.",
-    "PyRUA-Coder 1.0 runs at roughly 1 s per inference turn with 27B parameters. No real-world latency bounds for edge compute are given."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
-   "ts": "2026-12-12T03:30:59.615696+00:00"
-  },
   "99fa110ac58b4774": {
    "headline": "Kimi and Huawei Ascend complete model adaptation",
    "url": "https://36kr.com/newsflashes/4108672777209608?f=rss",
