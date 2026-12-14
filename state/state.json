@@ -1632,7 +1632,14 @@
   "5c1df6b3684bf9d3": "2026-12-14T19:15:55.877806+00:00",
   "144f1a719faae9af": "2026-12-14T19:15:55.877806+00:00",
   "b95970307bb123b6": "2026-12-14T19:15:55.877806+00:00",
-  "0277d29c72ae95e7": "2026-12-14T19:15:55.877806+00:00"
+  "0277d29c72ae95e7": "2026-12-14T19:15:55.877806+00:00",
+  "250fe17bbcbb989e": "2026-12-14T19:31:11.801180+00:00",
+  "a9429760ca2b8e7c": "2026-12-14T19:31:11.801180+00:00",
+  "70ae6cbd24b50601": "2026-12-14T19:31:11.801180+00:00",
+  "e82a4e78467e989f": "2026-12-14T19:31:11.801180+00:00",
+  "7fcf636c711b5a97": "2026-12-14T19:31:11.801180+00:00",
+  "a36a1df967c896db": "2026-12-14T19:31:11.801180+00:00",
+  "c81e0bb9c76d174c": "2026-12-14T19:31:11.801180+00:00"
  },
  "covered": [
   {
@@ -2107,20 +2114,24 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai",
    "category": "news"
+  },
+  {
+   "headline": "Karman raises $320 million for AI cooling tech",
+   "ts": "2026-12-14T19:31:11.801180+00:00",
+   "importance": 8,
+   "decision": 2.18,
+   "support": 0.95,
+   "post": "Karman has raised 320 million dollars at a 1.6 billion dollar valuation. Google and Microsoft backed the round to fund liquid cooling technology for AI data centers.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 4
+  "count": 5
  },
  "pages": {
-  "https://huggingface.co/blog/3d-lora-finetuning": {
-   "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "image": "https://huggingface.co/blog/assets/3d-lora-finetuning/thumbnail.gif",
-   "published": "2026-11-12T00:00:00.770000+00:00",
-   "excerpt": "TLDR; In this blog, we provide fine-tuning scripts and containers to fine-tune TRELLIS.2, a popular 3D model on your 3D assets, that can run both locally and on Hugging Face Jobs. If you are interested in fine-tuning, you can use our scripts with few arguments (assuming you updated your dataset to Hugging Face Hub) or tinker with them yourself with this repository. If you want to learn more, we go through how the script works. Let’s go! 3D generation has many uses in robotics, simulation, media, and entertainment. In these fields, it is difficult to make generated objects obey strict rules and standardize model and data representations. There are many file formats, such as GLB and PLY. There are also many representations, such as neural radiance fields (NeRFs) and 3D Gaussian splatting (3D…"
-  },
   "https://claude.com/resources/articles/claude-tag-guide-for-startups": {
    "title": "The Claude Tag guide for startups",
    "desc": "Which Slack channels to tag Claude in first: use cases, starter instructions, and a rollout checklist from eight startups using Claude Tag.",
@@ -5097,43 +5108,15 @@
    "desc": "On ATLAS-Finance-AA's investment banking modeling tasks, the top model gets every critical check right with no penalty in only 29.3% of its attempts, though it averages 73.6% of the rubric.",
    "image": "https://artificialanalysiscdn.com/article-assets/2026/atlas-finance-aa.jpg",
    "published": "2026-12-14T00:00:00+00:00"
+  },
+  "https://openai.com/index/meet-skydive": {
+   "title": "Meet Skydive",
+   "desc": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+   "published": "2026-09-03T11:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "c81e0bb9c76d174c",
-   "item": {
-    "id": "c81e0bb9c76d174c",
-    "title": "Google, Microsoft Back AI Cooling Startup Karman",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "Karman Industries has raised $320 million at a $1.6 billion valuation, with backing from Google, Microsoft and Jane Street, to develop next-generation cooling technology for AI data centers. CEO David Tearse discusses how the startup is drawing on aerospace and automotive engineering to rethink liquid cooling, its plans to scale US manufacturing and growing demand from hyperscalers for more effici…",
-    "published": "2026-12-14T18:50:54+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Karman raises $320 million for AI cooling tech",
-   "post": "Karman has raised 320 million dollars at a 1.6 billion dollar valuation. Google and Microsoft backed the round to fund liquid cooling technology for AI data centers.",
-   "editor_note": "Verify the $1.6 billion valuation and backing from Google and Microsoft.",
-   "tag": [
-    "Karman Industries",
-    "Google",
-    "Microsoft"
-   ],
-   "region": "global",
-   "support": 0.95,
-   "published_at": "2026-12-14T18:50:54+00:00",
-   "first_seen_at": "2026-12-14T19:01:36.817042+00:00",
-   "expires_at": "2026-12-16T06:50:54+00:00",
-   "decision": 2.18,
-   "priority": 8.729992,
-   "selection_reason": "Time-sensitive story"
-  },
   {
    "id": "3232918479183b8d",
    "item": {
@@ -5163,7 +5146,7 @@
    "first_seen_at": "2026-12-14T19:15:55.877806+00:00",
    "expires_at": "2026-12-16T06:56:09+00:00",
    "decision": 1.86,
-   "priority": 7.610842,
+   "priority": 7.619676,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -5195,8 +5178,8 @@
    "first_seen_at": "2026-12-14T17:01:25.547058+00:00",
    "expires_at": "2026-12-16T00:00:00+00:00",
    "decision": 1.3,
-   "priority": 6.672078,
-   "selection_reason": "Editorial importance; waiting 2.2h"
+   "priority": 6.682679,
+   "selection_reason": "Editorial importance; waiting 2.5h"
   },
   {
    "id": "deab746a422bc1a8",
@@ -5227,8 +5210,8 @@
    "first_seen_at": "2026-12-14T18:01:20.286598+00:00",
    "expires_at": "2026-12-16T00:00:00+00:00",
    "decision": 1.2,
-   "priority": 6.576336,
-   "selection_reason": "Editorial importance; waiting 1.2h"
+   "priority": 6.586937,
+   "selection_reason": "Editorial importance; waiting 1.5h"
   }
  ],
  "details_queue": [],
@@ -5711,12 +5694,13 @@
   "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr": "2026-12-14T18:31:18.646484+00:00",
   "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": "2026-12-14T18:46:09.190220+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": "2026-12-14T19:01:36.817042+00:00",
-  "https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai": "2026-12-14T19:15:55.877806+00:00"
+  "https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai": "2026-12-14T19:15:55.877806+00:00",
+  "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video": "2026-12-14T19:31:11.801180+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 4
+  "takes": 5
  },
  "triage": {
   "4f1413d0d3923113": {
@@ -27078,6 +27062,36 @@
    "imp": 0.11,
    "ai": 0.02,
    "ts": "2026-12-14T19:15:55.877806+00:00"
+  },
+  "e82a4e78467e989f": {
+   "imp": 1.56,
+   "ai": 0.96,
+   "ts": "2026-12-14T19:31:11.801180+00:00"
+  },
+  "70ae6cbd24b50601": {
+   "imp": 2.07,
+   "ai": 0.93,
+   "ts": "2026-12-14T19:31:11.801180+00:00"
+  },
+  "250fe17bbcbb989e": {
+   "imp": 2.65,
+   "ai": null,
+   "ts": "2026-12-14T19:31:11.801180+00:00"
+  },
+  "a9429760ca2b8e7c": {
+   "imp": 0.28,
+   "ai": null,
+   "ts": "2026-12-14T19:31:11.801180+00:00"
+  },
+  "366db3538f4c700e": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-14T19:31:11.801180+00:00"
+  },
+  "30a86e39484269a4": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-14T19:31:11.801180+00:00"
   }
  },
  "x_drafts": {
@@ -27655,6 +27669,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-14T19:15:55.877806+00:00"
+  },
+  "c81e0bb9c76d174c": {
+   "headline": "Karman raises $320 million for AI cooling tech",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video",
+   "post": "Karman has raised 320 million dollars at a 1.6 billion dollar valuation. Google and Microsoft backed the round to fund liquid cooling technology for AI data centers.",
+   "takes": [
+    "Karman raised $320M from Microsoft and Google for AI cooling. Scaling aerospace tech to server racks usually breaks manufacturing timelines.",
+    "Karman secured $320M from Google and Microsoft to build liquid cooling tech for AI chips. The funding announcement left out how many data centers currently use their hardware.",
+    "Who builds the heat exchangers for dense GPU clusters? Google and Microsoft just backed Karman with $320M to scale US production of liquid cooling gear."
+   ],
+   "lead": "take",
+   "photo": "https://s.yimg.com/lo/mysterio/api/1b2ce676f249958bc108deabf190f7c0532f7dc2c105025cd58afd3db2098456/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2Fbdeb70c0a20b83c84dfa125610b1ca20.jpg",
+   "ts": "2026-12-14T19:31:11.801180+00:00"
   }
  }
 }
