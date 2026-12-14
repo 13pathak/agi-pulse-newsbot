@@ -1,7 +1,5 @@
 {
  "seen": {
-  "e55a4c1f2ee435fb": "2026-12-07T13:45:46.583472+00:00",
-  "55a31ebcfbf8ca73": "2026-12-07T13:45:46.583472+00:00",
   "b13c9990c1a1efe8": "2026-12-07T14:01:17.641180+00:00",
   "d7591afb55561d8b": "2026-12-07T14:01:17.641180+00:00",
   "71d397bce098ccc7": "2026-12-07T14:15:45.607269+00:00",
@@ -1627,7 +1625,11 @@
   "3448f0b7a3532893": "2026-12-14T13:16:07.331167+00:00",
   "9e29e0510344c891": "2026-12-14T13:16:07.331167+00:00",
   "0d51b7ceaea1d2ea": "2026-12-14T13:31:18.630844+00:00",
-  "084608848badc8af": "2026-12-14T13:31:18.630844+00:00"
+  "084608848badc8af": "2026-12-14T13:31:18.630844+00:00",
+  "c0fa7d4919a225e3": "2026-12-14T13:45:51.634801+00:00",
+  "52a6a55f3e7f3dfb": "2026-12-14T13:45:51.634801+00:00",
+  "cc5dbc318dccc4bd": "2026-12-14T13:45:51.634801+00:00",
+  "4ba7dcad9a360694": "2026-12-14T13:45:51.634801+00:00"
  },
  "covered": [
   {
@@ -2010,31 +2012,6 @@
   "count": 25
  },
  "pages": {
-  "https://huggingface.co/blog/token-pooling": {
-   "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "image": "https://huggingface.co/blog/assets/train-sentence-transformers/st-hf-thumbnail.png",
-   "published": "2026-11-11T00:00:00.769000+00:00",
-   "excerpt": "Multi-vector embedding models give each query token its own opportunity to find a match in a document. This makes them wonderfully expressive for search, but those document vectors add up quickly. A corpus with millions of documents can contain hundreds of millions of vectors! Token pooling makes these representations smaller by merging similar token vectors. The more aggressively I compress them, however, the easier it becomes to lose something useful. Pooling-aware training teaches the encoder to preserve the information that matters when its vectors are merged, helping you retrieve better from the same storage budget. In this post, I'll explain how pooling works, train a model for compressed retrieval with Sentence Transformers, and explore the resulting quality and storage tradeoff. Wi…"
-  },
-  "https://x.ai/news/grok-bot-1-0": {
-   "title": "Introducing Grok Bot 1.0",
-   "desc": "Bots now work with your whole team, take on work without being asked, and get more done, faster.",
-   "image": "https://x.ai/images/news/grok-bot-1-0-og-2.png",
-   "published": "2026-11-02T00:00:00+00:00"
-  },
-  "https://openai.com/index/jiostar-vijay-seshadri": {
-   "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-   "desc": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6yXeyZ5Lph5wYnDiSxL1Rf/fe6264331b54720f59b3c7e90a05b2b8/EF_Ep20_16.9.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-12T00:00:00+00:00"
-  },
-  "https://www.qbitai.com/2026/11/509281.html": {
-   "title": "“双十一”机器人在物流仓“埋头苦干”：昆腾动力开启具身智能规模化获客与交付阶段",
-   "desc": "跨境称重量方等场景完成PMF验证并出现客户复购，新一代构型机器人计划12月底发布",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/509214.html": {
    "title": "上海造、香港连，中国AI加速走向全球",
    "desc": "WAIC把中国AI的年度日历排满了",
@@ -4994,6 +4971,30 @@
   },
   "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
    "card": "DeepSeek-V4.1-Flash-1214 Introduction DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017 , systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models. Coding-agent benchmarks for DeepSeek-V4.1-Flash-1214 are evaluated using the Claude Code harness. THU-ResearchMath is a private benchmark from Tsinghua University comprising 65 research-level mathematics problems. Compared with DeepSeek-V4.1-Flash-1017, DeepSeek-V4.1-Flash-1214 keeps total output length comparable while using parallel tool calling to substantially reduce tool-call round trips and wait time, dramatically shortening end-to-end task completion time. Substantial improvement in the performance–wall-clock time Pareto frontier on coding (DeepSWE v1.1) and long-horizon (Terminal-Bench 4.1) tasks. Prompt Encoding The encoding folder contains a self-contained Python reference implementation ( encoding.py ) with test cases for multi-turn conversations, tool calling, thinking mode, numer…"
+  },
+  "https://www.qbitai.com/2026/12/517110.html": {
+   "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+   "desc": "告别Session牢笼",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/517193.html": {
+   "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+   "desc": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/517135.html": {
+   "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+   "desc": "Infra要从GPU Maxxing转向Token Maxxing",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/517224.html": {
+   "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+   "desc": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -26427,6 +26428,61 @@
    "imp": 0.06,
    "ai": 0.03,
    "ts": "2026-12-14T13:31:18.630844+00:00"
+  },
+  "4ba7dcad9a360694": {
+   "imp": 0.45,
+   "ai": 0.9,
+   "ts": "2026-12-14T13:45:51.634801+00:00"
+  },
+  "0eb8aa2a1fdf5969": {
+   "imp": 0.86,
+   "ai": 0.96,
+   "ts": "2026-12-14T13:45:51.634801+00:00"
+  },
+  "3e5c4223f14ceea2": {
+   "imp": 0.13,
+   "ai": 0.06,
+   "ts": "2026-12-14T13:45:51.634801+00:00"
+  },
+  "11dd55c505936700": {
+   "imp": 0.91,
+   "ai": 0.86,
+   "ts": "2026-12-14T13:45:51.634801+00:00"
+  },
+  "69ddf4feaed96b04": {
+   "imp": 0.91,
+   "ai": 0.97,
+   "ts": "2026-12-14T13:45:51.634801+00:00"
+  },
+  "52a6a55f3e7f3dfb": {
+   "imp": 1.44,
+   "ai": 0.87,
+   "ts": "2026-12-14T13:45:51.634801+00:00"
+  },
+  "11aceda92baeac1b": {
+   "imp": 0.72,
+   "ai": 0.09,
+   "ts": "2026-12-14T13:45:51.634801+00:00"
+  },
+  "cc5dbc318dccc4bd": {
+   "imp": 1.25,
+   "ai": 0.95,
+   "ts": "2026-12-14T13:45:51.634801+00:00"
+  },
+  "c0fa7d4919a225e3": {
+   "imp": 1.53,
+   "ai": 0.96,
+   "ts": "2026-12-14T13:45:51.634801+00:00"
+  },
+  "c51b35ee98f31eb4": {
+   "imp": 0.19,
+   "ai": 0.07,
+   "ts": "2026-12-14T13:45:51.634801+00:00"
+  },
+  "e1e4d90136ed36e6": {
+   "imp": 1.03,
+   "ai": 0.9,
+   "ts": "2026-12-14T13:45:51.634801+00:00"
   }
  },
  "x_drafts": {
