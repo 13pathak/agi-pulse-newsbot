@@ -1,9 +1,5 @@
 {
  "seen": {
-  "bcb02e757d1c5f55": "2026-12-07T19:34:07.727614+00:00",
-  "82cdf9a3f7220dfe": "2026-12-07T19:34:07.727614+00:00",
-  "84c676fec84ae494": "2026-12-07T19:45:46.055089+00:00",
-  "fa1c0e423e93b4fb": "2026-12-07T19:45:46.055089+00:00",
   "0cdabb83f2b06203": "2026-12-07T20:01:12.387839+00:00",
   "7c87fe03d8106d52": "2026-12-07T20:01:12.387839+00:00",
   "7e5c1a668624447f": "2026-12-07T20:01:12.387839+00:00",
@@ -1639,7 +1635,12 @@
   "e82a4e78467e989f": "2026-12-14T19:31:11.801180+00:00",
   "7fcf636c711b5a97": "2026-12-14T19:31:11.801180+00:00",
   "a36a1df967c896db": "2026-12-14T19:31:11.801180+00:00",
-  "c81e0bb9c76d174c": "2026-12-14T19:31:11.801180+00:00"
+  "c81e0bb9c76d174c": "2026-12-14T19:31:11.801180+00:00",
+  "39308ed0ac81c6ea": "2026-12-14T19:45:50.712602+00:00",
+  "34a2aa26c8041a24": "2026-12-14T19:45:50.712602+00:00",
+  "359b4009f9ec8ec6": "2026-12-14T19:45:50.712602+00:00",
+  "f25aadfc89a11a23": "2026-12-14T19:45:50.712602+00:00",
+  "cc31a974f6260baa": "2026-12-14T19:45:50.712602+00:00"
  },
  "covered": [
   {
@@ -2125,11 +2126,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video",
    "category": "news"
+  },
+  {
+   "headline": "UK orders Meta to give AI rivals WhatsApp access",
+   "ts": "2026-12-14T19:45:50.712602+00:00",
+   "importance": 8,
+   "decision": 2.34,
+   "support": 0.96,
+   "post": "The UK antitrust watchdog issued an interim order requiring Meta to let rival AI agents use WhatsApp. The action follows the opening of an abuse of dominance investigation.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 5
+  "count": 6
  },
  "pages": {
   "https://claude.com/resources/articles/claude-tag-guide-for-startups": {
@@ -5146,7 +5158,7 @@
    "first_seen_at": "2026-12-14T19:15:55.877806+00:00",
    "expires_at": "2026-12-16T06:56:09+00:00",
    "decision": 1.86,
-   "priority": 7.619676,
+   "priority": 7.628153,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -5178,8 +5190,8 @@
    "first_seen_at": "2026-12-14T17:01:25.547058+00:00",
    "expires_at": "2026-12-16T00:00:00+00:00",
    "decision": 1.3,
-   "priority": 6.682679,
-   "selection_reason": "Editorial importance; waiting 2.5h"
+   "priority": 6.692852,
+   "selection_reason": "Editorial importance; waiting 2.7h"
   },
   {
    "id": "deab746a422bc1a8",
@@ -5210,8 +5222,8 @@
    "first_seen_at": "2026-12-14T18:01:20.286598+00:00",
    "expires_at": "2026-12-16T00:00:00+00:00",
    "decision": 1.2,
-   "priority": 6.586937,
-   "selection_reason": "Editorial importance; waiting 1.5h"
+   "priority": 6.59711,
+   "selection_reason": "Editorial importance; waiting 1.7h"
   }
  ],
  "details_queue": [],
@@ -5695,12 +5707,13 @@
   "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": "2026-12-14T18:46:09.190220+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": "2026-12-14T19:01:36.817042+00:00",
   "https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai": "2026-12-14T19:15:55.877806+00:00",
-  "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video": "2026-12-14T19:31:11.801180+00:00"
+  "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video": "2026-12-14T19:31:11.801180+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk": "2026-12-14T19:45:50.712602+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 5
+  "takes": 6
  },
  "triage": {
   "4f1413d0d3923113": {
@@ -27092,6 +27105,31 @@
    "imp": 0.07,
    "ai": 0.03,
    "ts": "2026-12-14T19:31:11.801180+00:00"
+  },
+  "34a2aa26c8041a24": {
+   "imp": 2.5,
+   "ai": null,
+   "ts": "2026-12-14T19:45:50.712602+00:00"
+  },
+  "359b4009f9ec8ec6": {
+   "imp": 1.64,
+   "ai": null,
+   "ts": "2026-12-14T19:45:50.712602+00:00"
+  },
+  "f25aadfc89a11a23": {
+   "imp": 1.85,
+   "ai": 0.92,
+   "ts": "2026-12-14T19:45:50.712602+00:00"
+  },
+  "cc31a974f6260baa": {
+   "imp": 2.34,
+   "ai": 0.96,
+   "ts": "2026-12-14T19:45:50.712602+00:00"
+  },
+  "39308ed0ac81c6ea": {
+   "imp": 2.57,
+   "ai": 0.97,
+   "ts": "2026-12-14T19:45:50.712602+00:00"
   }
  },
  "x_drafts": {
@@ -27682,6 +27720,19 @@
    "lead": "take",
    "photo": "https://s.yimg.com/lo/mysterio/api/1b2ce676f249958bc108deabf190f7c0532f7dc2c105025cd58afd3db2098456/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2Fbdeb70c0a20b83c84dfa125610b1ca20.jpg",
    "ts": "2026-12-14T19:31:11.801180+00:00"
+  },
+  "cc31a974f6260baa": {
+   "headline": "UK orders Meta to give AI rivals WhatsApp access",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk",
+   "post": "The UK antitrust watchdog issued an interim order requiring Meta to let rival AI agents use WhatsApp. The action follows the opening of an abuse of dominance investigation.",
+   "takes": [
+    "The UK antitrust watchdog acted fast by ordering Meta to open WhatsApp to rival AI agents less than a week into its probe, but enforcement details remain unproven.",
+    "The UK watchdog ordered Meta to give rival AI agents access to WhatsApp. No word on how technical integration works.",
+    "The UK antitrust watchdog ordered Meta to grant rival AI agents access to WhatsApp. That ruling changes things for smaller startups trying to reach messaging users directly."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-14T19:45:50.712602+00:00"
   }
  }
 }
