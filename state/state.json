@@ -1,8 +1,5 @@
 {
  "seen": {
-  "f13cfca942d9a6b5": "2026-12-07T07:15:44.377657+00:00",
-  "5a151e2f5a66f2c9": "2026-12-07T07:15:44.377657+00:00",
-  "4a590decedd9f052": "2026-12-07T07:15:44.377657+00:00",
   "9edd5ffe377b310d": "2026-12-07T07:31:00.267270+00:00",
   "bea038384b301883": "2026-12-07T07:31:00.267270+00:00",
   "4a913d359e0dbc59": "2026-12-07T07:31:00.267270+00:00",
@@ -1652,7 +1649,10 @@
   "320cb73072c66258": "2026-12-14T06:45:51.135065+00:00",
   "2fcae5a41308ac75": "2026-12-14T07:01:25.981282+00:00",
   "cd37440d984a80d6": "2026-12-14T07:01:25.981282+00:00",
-  "904c4878b00a39aa": "2026-12-14T07:01:25.981282+00:00"
+  "904c4878b00a39aa": "2026-12-14T07:01:25.981282+00:00",
+  "186970d9c4b640dd": "2026-12-14T07:15:52.962308+00:00",
+  "56ea16f8b08367ba": "2026-12-14T07:15:52.962308+00:00",
+  "1f706d5ec46fa3e8": "2026-12-14T07:15:52.962308+00:00"
  },
  "covered": [
   {
@@ -1995,11 +1995,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/noidas-alphadroid-enters-warehouse-automation-with-five-indian-made-robots",
    "category": "news"
+  },
+  {
+   "headline": "South Korea launches nationwide agentic AI service",
+   "ts": "2026-12-14T07:15:52.962308+00:00",
+   "importance": 8,
+   "decision": 2.05,
+   "support": 0.92,
+   "post": "South Korea launched a nationwide agentic AI service named AI for All. Citizens can access the platform through text messages, phone calls, and applications for tasks such as booking train tickets and applying for government documents.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-14",
-  "count": 17
+  "count": 18
  },
  "pages": {
   "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": {
@@ -5022,8 +5033,8 @@
    "first_seen_at": "2026-12-14T06:45:51.135065+00:00",
    "expires_at": "2026-12-15T16:35:00+00:00",
    "decision": 1.51,
-   "priority": 7.95177,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+   "priority": 7.960132,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it; waiting 0.5h"
   },
   {
    "id": "f3cebef4336eb384",
@@ -5058,8 +5069,8 @@
    "first_seen_at": "2026-12-14T06:45:51.135065+00:00",
    "expires_at": "2026-12-18T00:00:00+00:00",
    "decision": 1.22,
-   "priority": 6.849731,
-   "selection_reason": "Editorial importance"
+   "priority": 6.862274,
+   "selection_reason": "Editorial importance; waiting 0.5h"
   }
  ],
  "details_queue": [],
@@ -5542,19 +5553,15 @@
   "https://entrackr.com/news/constl-raises-60-mn-led-by-360-one-asset-to-expand-ai-ready-network-infrastructure-12906281": "2026-12-14T06:15:47.534681+00:00",
   "https://36kr.com/newsflashes/4111688000636675?f=rss": "2026-12-14T06:31:06.893399+00:00",
   "https://analyticsindiamag.com/ai-news/openai-plans-ai-computing-data-centre-investment-roadmap-for-telangana": "2026-12-14T06:45:51.135065+00:00",
-  "https://analyticsindiamag.com/ai-news/noidas-alphadroid-enters-warehouse-automation-with-five-indian-made-robots": "2026-12-14T07:01:25.981282+00:00"
+  "https://analyticsindiamag.com/ai-news/noidas-alphadroid-enters-warehouse-automation-with-five-indian-made-robots": "2026-12-14T07:01:25.981282+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps": "2026-12-14T07:15:52.962308+00:00"
  },
  "details_daily": {
   "date": "2026-12-14",
   "count": 0,
-  "takes": 16
+  "takes": 17
  },
  "triage": {
-  "050befc55970daed": {
-   "imp": 0.61,
-   "ai": 0.81,
-   "ts": "2026-12-06T07:15:45.198810+00:00"
-  },
   "6482d246e232e5ec": {
    "imp": 1.03,
    "ai": 0.89,
@@ -25624,6 +25631,61 @@
    "imp": 0.15,
    "ai": 0.02,
    "ts": "2026-12-14T07:01:25.981282+00:00"
+  },
+  "5ba1029e24b3a37c": {
+   "imp": 0.42,
+   "ai": 0.07,
+   "ts": "2026-12-14T07:15:52.962308+00:00"
+  },
+  "186970d9c4b640dd": {
+   "imp": 1.71,
+   "ai": 0.95,
+   "ts": "2026-12-14T07:15:52.962308+00:00"
+  },
+  "56ea16f8b08367ba": {
+   "imp": 2.0,
+   "ai": 0.96,
+   "ts": "2026-12-14T07:15:52.962308+00:00"
+  },
+  "1f706d5ec46fa3e8": {
+   "imp": 2.05,
+   "ai": 0.96,
+   "ts": "2026-12-14T07:15:52.962308+00:00"
+  },
+  "26e7e886c003ac6d": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-14T07:15:52.962308+00:00"
+  },
+  "5203f8ef9a4c1af8": {
+   "imp": 0.19,
+   "ai": 0.04,
+   "ts": "2026-12-14T07:15:52.962308+00:00"
+  },
+  "5bbbe78fb3164654": {
+   "imp": 0.17,
+   "ai": 0.03,
+   "ts": "2026-12-14T07:15:52.962308+00:00"
+  },
+  "409c4de5ca04a308": {
+   "imp": 0.19,
+   "ai": 0.02,
+   "ts": "2026-12-14T07:15:52.962308+00:00"
+  },
+  "a64c603f25008b3d": {
+   "imp": 0.15,
+   "ai": 0.02,
+   "ts": "2026-12-14T07:15:52.962308+00:00"
+  },
+  "2624efbddf46ef51": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-14T07:15:52.962308+00:00"
+  },
+  "76667fc3f4372dcb": {
+   "imp": 0.12,
+   "ai": 0.06,
+   "ts": "2026-12-14T07:15:52.962308+00:00"
   }
  },
  "x_drafts": {
@@ -26045,6 +26107,19 @@
    "lead": "take",
    "photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797229743341-6kd6.webp",
    "ts": "2026-12-14T07:01:25.981282+00:00"
+  },
+  "56ea16f8b08367ba": {
+   "headline": "South Korea launches nationwide agentic AI service",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps",
+   "post": "South Korea launched a nationwide agentic AI service named AI for All. Citizens can access the platform through text messages, phone calls, and applications for tasks such as booking train tickets and applying for government documents.",
+   "takes": [
+    "South Korea launched a nationwide agentic AI service on Monday via calls and text. No word on which models power the backend or what it costs to run at scale.",
+    "South Korea launched a nationwide agentic AI service available through text and calls, but left out hardware requirements.",
+    "A phone interface is a smart way to reach people who skip web apps. South Korea launched a nationwide agentic AI service on Monday via calls and text."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-14T07:15:52.962308+00:00"
   }
  }
 }
