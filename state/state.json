@@ -1625,7 +1625,9 @@
   "841bfb967b9d5175": "2026-12-14T16:01:25.164483+00:00",
   "a40b9eb4cc8f1fa0": "2026-12-14T16:01:25.164483+00:00",
   "2f4a40380fef5974": "2026-12-14T16:15:52.904664+00:00",
-  "ca5fd51ee8bd2f80": "2026-12-14T16:31:08.034907+00:00"
+  "ca5fd51ee8bd2f80": "2026-12-14T16:31:08.034907+00:00",
+  "c6505fc3b65b5540": "2026-12-14T17:01:25.547058+00:00",
+  "b9eb9198d5406156": "2026-12-14T17:01:25.547058+00:00"
  },
  "covered": [
   {
@@ -2056,19 +2058,24 @@
    "source": "Business Insider",
    "url": "https://www.businessinsider.com/meta-project-vellum-ai-training-books-without-paying-authors-2026-12",
    "category": "news"
+  },
+  {
+   "headline": "Google releases redesigned personal agent for Gemini",
+   "ts": "2026-12-14T17:01:25.547058+00:00",
+   "importance": 8,
+   "decision": 2.35,
+   "support": 0.9,
+   "post": "Google released a redesigned personal agent for Gemini. The software is available to users in the United States, Canada, Australia and South Korea.",
+   "source": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-14",
-  "count": 30
+  "count": 31
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/509349.html": {
-   "title": "让AI真正懂业务：璇玑如何成为企业AI的语义基础设施",
-   "desc": "企业 AI 的难题，不只是模型够不够强",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/509291.html": {
    "title": "Anthropic玻璃翼计划被质疑！近4万个候补漏洞，只修了217条",
    "desc": "只管挖不管埋。",
@@ -5046,9 +5053,48 @@
    "desc": "让Agent主动适应人的习惯",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://claude.com/resources/articles/auto-model-router": {
+   "title": "Introducing a model router for Claude Enterprise",
+   "desc": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.",
+   "image": "https://claude.com/resources/articles/auto-model-router/opengraph-image/og",
+   "published": "2026-12-14T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "e71d04b4347bc30b",
+   "item": {
+    "id": "e71d04b4347bc30b",
+    "title": "Introducing a model router for Claude Enterprise",
+    "url": "https://claude.com/resources/articles/auto-model-router",
+    "source": "Claude Product Updates",
+    "image": "https://claude.com/resources/articles/auto-model-router/opengraph-image/og",
+    "snippet": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.",
+    "published": "2026-12-14T00:00:00+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Anthropic introduces model router for Claude Enterprise",
+   "post": "Anthropic released a model router in beta for Claude Enterprise. The feature integrates into the unified platform combining chat and Cowork functions.",
+   "editor_note": "Confirm whether the beta release applies to all Claude Enterprise tiers or select accounts.",
+   "tag": [
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.91,
+   "published_at": "2026-12-14T00:00:00+00:00",
+   "first_seen_at": "2026-12-14T17:01:25.547058+00:00",
+   "expires_at": "2026-12-16T00:00:00+00:00",
+   "decision": 1.3,
+   "priority": 6.578672,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development": "2026-11-30T16:10:54.693646+00:00",
@@ -5520,24 +5566,15 @@
   "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento": "2026-12-14T14:46:33.628263+00:00",
   "https://36kr.com/newsflashes/4112197033756162?f=rss": "2026-12-14T15:16:04.585785+00:00",
   "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips": "2026-12-14T15:31:11.373903+00:00",
-  "https://www.businessinsider.com/meta-project-vellum-ai-training-books-without-paying-authors-2026-12": "2026-12-14T16:06:25.447753+00:00"
+  "https://www.businessinsider.com/meta-project-vellum-ai-training-books-without-paying-authors-2026-12": "2026-12-14T16:06:25.447753+00:00",
+  "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology": "2026-12-14T17:01:25.547058+00:00"
  },
  "details_daily": {
   "date": "2026-12-14",
   "count": 0,
-  "takes": 29
+  "takes": 30
  },
  "triage": {
-  "3b9f6db6afce6287": {
-   "imp": 1.45,
-   "ai": 0.72,
-   "ts": "2026-12-06T17:01:17.701763+00:00"
-  },
-  "4d8fad1c266ee266": {
-   "imp": 0.13,
-   "ai": 0.04,
-   "ts": "2026-12-06T17:01:17.701763+00:00"
-  },
   "5a8b27cf5b0363cb": {
    "imp": 1.04,
    "ai": 0.51,
@@ -26617,6 +26654,51 @@
    "imp": 0.01,
    "ai": 0.02,
    "ts": "2026-12-14T16:45:54.819673+00:00"
+  },
+  "c6505fc3b65b5540": {
+   "imp": 2.35,
+   "ai": 0.96,
+   "ts": "2026-12-14T17:01:25.547058+00:00"
+  },
+  "b9eb9198d5406156": {
+   "imp": 2.2,
+   "ai": null,
+   "ts": "2026-12-14T17:01:25.547058+00:00"
+  },
+  "e71d04b4347bc30b": {
+   "imp": 1.3,
+   "ai": null,
+   "ts": "2026-12-14T17:01:25.547058+00:00"
+  },
+  "fb7f612f7d69d529": {
+   "imp": 0.13,
+   "ai": 0.04,
+   "ts": "2026-12-14T17:01:25.547058+00:00"
+  },
+  "d1a17bbf7874d828": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-14T17:01:25.547058+00:00"
+  },
+  "f06ca37b22cb6d76": {
+   "imp": 0.2,
+   "ai": 0.04,
+   "ts": "2026-12-14T17:01:25.547058+00:00"
+  },
+  "93b29e6f867deb58": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-14T17:01:25.547058+00:00"
+  },
+  "e16771605e6a7b51": {
+   "imp": 0.2,
+   "ai": 0.03,
+   "ts": "2026-12-14T17:01:25.547058+00:00"
+  },
+  "e0d777dfbe6a7376": {
+   "imp": 0.25,
+   "ai": 0.04,
+   "ts": "2026-12-14T17:01:25.547058+00:00"
   }
  },
  "x_drafts": {
@@ -27162,6 +27244,19 @@
    "lead": "take",
    "photo": "https://i.insider.com/6b200a484fa8f1b815ac24da?width=1200&format=jpeg",
    "ts": "2026-12-14T16:06:25.447753+00:00"
+  },
+  "c6505fc3b65b5540": {
+   "headline": "Google releases redesigned personal agent for Gemini",
+   "url": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology",
+   "post": "Google released a redesigned personal agent for Gemini. The software is available to users in the United States, Canada, Australia and South Korea.",
+   "takes": [
+    "Google released a Gemini agent that connects to Drive and Calendar for multi app tasks. Hard to tell how it differs from Minis or Tasks.",
+    "Google launched a Gemini agent that handles multi app requests and phone calls, but the exact rollout timeline for regions outside the initial four countries remains vague.",
+    "How do you keep track of Google launching yet another assistant? Google just released a Gemini agent that places context from previous messages into one conversation tab."
+   ],
+   "lead": "take",
+   "photo": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672",
+   "ts": "2026-12-14T17:01:25.547058+00:00"
   }
  }
 }
