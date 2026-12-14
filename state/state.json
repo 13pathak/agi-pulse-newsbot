@@ -1649,7 +1649,11 @@
   "e3235da3de7cf1df": "2026-12-14T22:01:24.592440+00:00",
   "43775943adf315fc": "2026-12-14T22:01:24.592440+00:00",
   "2db11bc7d74dbef4": "2026-12-14T22:01:24.592440+00:00",
-  "5417577db43e780b": "2026-12-14T22:16:05.350553+00:00"
+  "5417577db43e780b": "2026-12-14T22:16:05.350553+00:00",
+  "39f1b840cf4de0b6": "2026-12-14T22:31:10.615951+00:00",
+  "2a3f4de272c72228": "2026-12-14T22:31:10.615951+00:00",
+  "b276788f9c7bc372": "2026-12-14T22:31:10.615951+00:00",
+  "a9ec9a04d548efb0": "2026-12-14T22:31:10.615951+00:00"
  },
  "covered": [
   {
@@ -2201,11 +2205,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
    "category": "news"
+  },
+  {
+   "headline": "US considers $3.5 billion financing for Argentine AI campus",
+   "ts": "2026-12-14T22:31:10.615951+00:00",
+   "importance": 8,
+   "decision": 2.05,
+   "support": 0.96,
+   "post": "The US Export-Import Bank is willing to back an AI computing campus in Argentina with up to $3.5 billion in financing. The planned facility would be located in the Vaca Muerta shale region.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 13
+  "count": 14
  },
  "pages": {
   "https://www.qbitai.com/2026/11/509334.html": {
@@ -5195,6 +5210,39 @@
  },
  "pending": [
   {
+   "id": "e63449f863900360",
+   "item": {
+    "id": "e63449f863900360",
+    "title": "Oracle says it has completed major OpenAI data centre early",
+    "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "image": "",
+    "snippet": "Database group reports better than expected revenue in the latest quarter",
+    "published": "2026-12-14T22:27:44+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Oracle finishes major OpenAI data centre ahead of schedule",
+   "post": "Oracle has finished building a major data centre for OpenAI ahead of schedule. The company reported the milestone alongside higher-than-expected quarterly revenue.",
+   "editor_note": "Verify the facility's location, power capacity in megawatts, and operational timeline disclosed during Oracle's earnings announcement.",
+   "tag": [
+    "Oracle",
+    "OpenAI"
+   ],
+   "region": "global",
+   "support": 0.89,
+   "published_at": "2026-12-14T22:27:44+00:00",
+   "first_seen_at": "2026-12-14T22:31:10.615951+00:00",
+   "expires_at": "2026-12-16T10:27:44+00:00",
+   "decision": 2.15,
+   "priority": 7.715072,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
    "id": "91f25bb73689731a",
    "item": {
     "id": "91f25bb73689731a",
@@ -5223,7 +5271,7 @@
    "first_seen_at": "2026-12-14T22:01:24.592440+00:00",
    "expires_at": "2026-12-16T21:49:44+00:00",
    "decision": 1.31,
-   "priority": 6.942806,
+   "priority": 6.953284,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -5716,12 +5764,13 @@
   "https://claude.com/resources/articles/make-widgets": "2026-12-14T21:01:21.979995+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab": "2026-12-14T21:31:04.730052+00:00",
   "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse": "2026-12-14T22:01:24.592440+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project": "2026-12-14T22:16:05.350553+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project": "2026-12-14T22:16:05.350553+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region": "2026-12-14T22:31:10.615951+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 13
+  "takes": 14
  },
  "triage": {
   "712529ac732cea06": {
@@ -27258,6 +27307,41 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2026-12-14T22:16:05.350553+00:00"
+  },
+  "b276788f9c7bc372": {
+   "imp": 0.25,
+   "ai": 0.71,
+   "ts": "2026-12-14T22:31:10.615951+00:00"
+  },
+  "2a3f4de272c72228": {
+   "imp": 0.34,
+   "ai": 0.3,
+   "ts": "2026-12-14T22:31:10.615951+00:00"
+  },
+  "a9ec9a04d548efb0": {
+   "imp": 2.05,
+   "ai": 0.85,
+   "ts": "2026-12-14T22:31:10.615951+00:00"
+  },
+  "e63449f863900360": {
+   "imp": 2.15,
+   "ai": 0.95,
+   "ts": "2026-12-14T22:31:10.615951+00:00"
+  },
+  "316622c5a2d35bbc": {
+   "imp": 0.7,
+   "ai": 0.06,
+   "ts": "2026-12-14T22:31:10.615951+00:00"
+  },
+  "39f1b840cf4de0b6": {
+   "imp": 1.36,
+   "ai": 0.81,
+   "ts": "2026-12-14T22:31:10.615951+00:00"
+  },
+  "20e23822fcdc4ec1": {
+   "imp": 0.22,
+   "ai": 0.06,
+   "ts": "2026-12-14T22:31:10.615951+00:00"
   }
  },
  "x_drafts": {
@@ -27926,6 +28010,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-14T22:16:05.350553+00:00"
+  },
+  "a9ec9a04d548efb0": {
+   "headline": "US considers $3.5 billion financing for Argentine AI campus",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region",
+   "post": "The US Export-Import Bank is willing to back an AI computing campus in Argentina with up to $3.5 billion in financing. The planned facility would be located in the Vaca Muerta shale region.",
+   "takes": [
+    "US EXIM Bank indicated $3.5 billion to build an AI computing hub in Argentina's Vaca Muerta. That sum matches major domestic hyperscaler data centers, but Vaca Muerta currently lacks the local fiber links and power grid to support it.",
+    "US EXIM Bank offered $3.5 billion for an AI campus in Argentina. Turning Vaca Muerta shale gas into dependable power for high-density AI clusters takes years of grid buildout.",
+    "US EXIM Bank backing $3.5 billion for an AI computing campus in Argentina's Vaca Muerta shale area looks more like diplomatic support between Trump and Milei than sound tech infrastructure."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-14T22:31:10.615951+00:00"
   }
  }
 }
