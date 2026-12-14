@@ -1654,7 +1654,8 @@
   "159b9c9c724dd41e": "2026-12-14T22:45:51.251842+00:00",
   "f0d19c5249fba569": "2026-12-14T22:45:51.251842+00:00",
   "2da8a798289b5276": "2026-12-14T22:45:51.251842+00:00",
-  "e63449f863900360": "2026-12-14T22:45:51.251842+00:00"
+  "e63449f863900360": "2026-12-14T22:45:51.251842+00:00",
+  "91f25bb73689731a": "2026-12-14T23:01:21.031922+00:00"
  },
  "covered": [
   {
@@ -2228,11 +2229,22 @@
    "source": "Financial Times",
    "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
    "category": "news"
+  },
+  {
+   "headline": "IBM Research introduces Programmatic Inference for Granite",
+   "ts": "2026-12-14T23:01:21.031922+00:00",
+   "importance": 7,
+   "decision": 1.31,
+   "support": 0.96,
+   "post": "IBM Research introduced Programmatic Inference to verify language model outputs. The approach uses a Program Generator trained with a LoRA adapter alongside the Granite base model.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 15
+  "count": 16
  },
  "pages": {
   "https://claude.com/resources/articles/claude-meetings": {
@@ -5220,40 +5232,7 @@
    "published": "2026-12-14T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "91f25bb73689731a",
-   "item": {
-    "id": "91f25bb73689731a",
-    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-    "source": "Hugging Face",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
-    "snippet": "A language model can get the substance of a request right and still miss a checkable requirement. For example, a sentence may exceed a word limit, items may appear in the wrong order, or a total may not match the values in a table. Detecting and correcting these mistakes falls to the application or agent harness, which must check the returned answer and decide how to retry or revise it. At IBM Research, we built Programmatic Inference (ProgInf) to address this (Figure 1). It has two parts: a Program Generator that writes a request-specific Python program, and an Executor that answers the program’s model calls. We demonstrate this approach with Granite 4.1: the generator is trained using a lightweight LoRA adapter, while the executor uses the Granite base model without the adapter or furthe…",
-    "published": "2026-12-14T21:49:44+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "IBM Research introduces Programmatic Inference for Granite",
-   "post": "IBM Research introduced Programmatic Inference to verify language model outputs. The approach uses a Program Generator trained with a LoRA adapter alongside the Granite base model.",
-   "editor_note": "Check license details for the Granite 4.1 model and the ProgInf adapter.",
-   "tag": [
-    "IBM Research"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-14T21:49:44+00:00",
-   "first_seen_at": "2026-12-14T22:01:24.592440+00:00",
-   "expires_at": "2026-12-16T21:49:44+00:00",
-   "decision": 1.31,
-   "priority": 6.963476,
-   "selection_reason": "Editorial importance; waiting 0.7h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": "2026-12-01T01:09:17.946502+00:00",
@@ -5742,24 +5721,15 @@
   "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse": "2026-12-14T22:01:24.592440+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project": "2026-12-14T22:16:05.350553+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region": "2026-12-14T22:31:10.615951+00:00",
-  "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1": "2026-12-14T22:46:25.362095+00:00"
+  "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1": "2026-12-14T22:46:25.362095+00:00",
+  "https://huggingface.co/blog/ibm-research/programmatic-inference": "2026-12-14T23:01:21.031922+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 15
+  "takes": 16
  },
  "triage": {
-  "712529ac732cea06": {
-   "imp": 0.03,
-   "ai": 0.02,
-   "ts": "2026-12-06T23:01:14.294755+00:00"
-  },
-  "dc04ba58f2438583": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-06T23:01:14.294755+00:00"
-  },
   "ecdee904e06dd18e": {
    "imp": 1.24,
    "ai": 0.81,
@@ -28043,6 +28013,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-14T22:46:25.362095+00:00"
+  },
+  "91f25bb73689731a": {
+   "headline": "IBM Research introduces Programmatic Inference for Granite",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "post": "IBM Research introduced Programmatic Inference to verify language model outputs. The approach uses a Program Generator trained with a LoRA adapter alongside the Granite base model.",
+   "takes": [
+    "Granite 4.1 gained 4.7 points on instruction benchmarks with Programmatic Inference, though exact latency costs remain undocumented.",
+    "Local repair beats heavy generation loops by fixing failed calls inside the program trace instead of rewriting everything.",
+    "IBM Research built Programmatic Inference for Granite 4.1. Untrained models failed to run 74 percent of the time at 3B."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+   "ts": "2026-12-14T23:01:21.031922+00:00"
   }
  }
 }
