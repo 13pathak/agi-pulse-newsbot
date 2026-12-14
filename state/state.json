@@ -1,8 +1,5 @@
 {
  "seen": {
-  "efa09eb4f9bb97af": "2026-12-07T21:31:02.399939+00:00",
-  "4112c28d9d910214": "2026-12-07T21:31:02.399939+00:00",
-  "38ecf11138dedfba": "2026-12-07T21:31:02.399939+00:00",
   "36f181b10f355316": "2026-12-07T21:45:47.439224+00:00",
   "eca6e43868df49bc": "2026-12-07T21:45:47.439224+00:00",
   "d081aecc0d0f2cbd": "2026-12-07T21:45:47.439224+00:00",
@@ -1649,7 +1646,9 @@
   "9cf53d23186a6cde": "2026-12-14T21:01:21.979995+00:00",
   "deab746a422bc1a8": "2026-12-14T21:01:21.979995+00:00",
   "0d85f8c3f3c7cf9d": "2026-12-14T21:15:53.349433+00:00",
-  "4e634cd0b8d8774f": "2026-12-14T21:15:53.349433+00:00"
+  "4e634cd0b8d8774f": "2026-12-14T21:15:53.349433+00:00",
+  "ff3a12348f645810": "2026-12-14T21:31:04.730052+00:00",
+  "d57848ce7262b744": "2026-12-14T21:31:04.730052+00:00"
  },
  "covered": [
   {
@@ -2168,11 +2167,22 @@
    "source": "Claude Product Updates",
    "url": "https://claude.com/resources/articles/make-widgets",
    "category": "primary"
+  },
+  {
+   "headline": "Cloudflare signs $8.6 billion computing infrastructure deal",
+   "ts": "2026-12-14T21:31:04.730052+00:00",
+   "importance": 9,
+   "decision": 2.6,
+   "support": 0.95,
+   "post": "Cloudflare has signed a seven-year agreement worth more than $8.6 billion with an artificial intelligence company to supply dedicated computing infrastructure.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 10
+  "count": 11
  },
  "pages": {
   "https://claude.com/resources/articles/claude-for-manufacturing": {
@@ -5159,7 +5169,41 @@
    "published": "2026-12-14T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "5417577db43e780b",
+   "item": {
+    "id": "5417577db43e780b",
+    "title": "Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "Anthropic PBC has agreed to cover part of the interest expense on a $5.25 billion financing for a data center it will lease from TeraWulf Inc., marking the first known instance of an AI computing customer stepping in to help shoulder its landlord’s borrowing costs.",
+    "published": "2026-12-14T13:53:21+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Anthropic to subsidize data center debt costs",
+   "post": "Anthropic has agreed to cover a portion of the interest expenses on a $5.25 billion financing package for a data center leased from TeraWulf.",
+   "editor_note": "Check the exact percentage or amount of interest costs Anthropic will cover.",
+   "tag": [
+    "Anthropic",
+    "TeraWulf"
+   ],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-14T13:53:21+00:00",
+   "first_seen_at": "2026-12-14T21:31:04.730052+00:00",
+   "expires_at": "2026-12-16T01:53:21+00:00",
+   "decision": 2.24,
+   "priority": 8.534755,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development": "2026-11-30T16:10:54.693646+00:00",
@@ -5646,19 +5690,15 @@
   "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html": "2026-12-14T20:01:30.257875+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely": "2026-12-14T20:15:48.288300+00:00",
   "https://claude.com/resources/articles/auto-model-router": "2026-12-14T20:31:08.755799+00:00",
-  "https://claude.com/resources/articles/make-widgets": "2026-12-14T21:01:21.979995+00:00"
+  "https://claude.com/resources/articles/make-widgets": "2026-12-14T21:01:21.979995+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab": "2026-12-14T21:31:04.730052+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 10
+  "takes": 11
  },
  "triage": {
-  "b39ae22ec04f6fa9": {
-   "imp": 1.12,
-   "ai": 0.68,
-   "ts": "2026-12-06T21:31:02.253552+00:00"
-  },
   "7e6dd98f875f246f": {
    "imp": 1.69,
    "ai": null,
@@ -27143,6 +27183,21 @@
    "imp": 1.33,
    "ai": 0.61,
    "ts": "2026-12-14T21:15:53.349433+00:00"
+  },
+  "d57848ce7262b744": {
+   "imp": 2.6,
+   "ai": 0.97,
+   "ts": "2026-12-14T21:31:04.730052+00:00"
+  },
+  "ff3a12348f645810": {
+   "imp": 1.26,
+   "ai": 0.83,
+   "ts": "2026-12-14T21:31:04.730052+00:00"
+  },
+  "5417577db43e780b": {
+   "imp": 2.24,
+   "ai": 0.97,
+   "ts": "2026-12-14T21:31:04.730052+00:00"
   }
  },
  "x_drafts": {
@@ -27772,6 +27827,19 @@
    "lead": "take",
    "photo": "https://assets.claude.com/01cb498ba739498926bf2060b4549afff5255211.png",
    "ts": "2026-12-14T21:01:21.979995+00:00"
+  },
+  "d57848ce7262b744": {
+   "headline": "Cloudflare signs $8.6 billion computing infrastructure deal",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+   "post": "Cloudflare has signed a seven-year agreement worth more than $8.6 billion with an artificial intelligence company to supply dedicated computing infrastructure.",
+   "takes": [
+    "Cloudflare signed an $8.6B deal with an unnamed AI lab. Hard to see how margins hold up.",
+    "Hardware lock-in risks are real here. Cloudflare committed seven years of compute capacity to a single AI lab in an $8.6 billion deal.",
+    "Cloudflare locking in an $8.6B seven-year deal with one AI lab changes their hardware focus fast."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-14T21:31:04.730052+00:00"
   }
  }
 }
