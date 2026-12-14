@@ -1,11 +1,5 @@
 {
  "seen": {
-  "cf4170c845ae15bc": "2026-12-07T04:31:05.055567+00:00",
-  "35597feaa6ad7075": "2026-12-07T04:31:05.055567+00:00",
-  "2c1811272b1bfd34": "2026-12-07T04:31:05.055567+00:00",
-  "50551158097fcf7d": "2026-12-07T04:31:05.055567+00:00",
-  "fd7bf98e68ed0b92": "2026-12-07T04:31:05.055567+00:00",
-  "fa5dbc7c60db8b31": "2026-12-07T04:31:05.055567+00:00",
   "73234af34e5e7779": "2026-12-07T04:45:57.203508+00:00",
   "41d356aa3a7bfc18": "2026-12-07T05:01:23.673153+00:00",
   "c3d9f31d40b9699b": "2026-12-07T05:01:23.673153+00:00",
@@ -1660,20 +1654,13 @@
   "7248773f497e8f61": "2026-12-14T04:01:20.359439+00:00",
   "ecdd41d38bc73724": "2026-12-14T04:01:20.359439+00:00",
   "4a1f288406d1c0c9": "2026-12-14T04:15:49.430093+00:00",
-  "73473cdf303b92e0": "2026-12-14T04:15:49.430093+00:00"
+  "73473cdf303b92e0": "2026-12-14T04:15:49.430093+00:00",
+  "bb0ef3103d468f21": "2026-12-14T04:31:08.289812+00:00",
+  "9f01afb054f6394b": "2026-12-14T04:31:08.289812+00:00",
+  "221952467fc1bd1b": "2026-12-14T04:31:08.289812+00:00",
+  "fb59fec2098fe027": "2026-12-14T04:31:08.289812+00:00"
  },
  "covered": [
-  {
-   "headline": "Kimi and Huawei Ascend complete model adaptation",
-   "ts": "2026-12-12T04:31:03.568072+00:00",
-   "importance": 8,
-   "decision": 1.64,
-   "support": 0.84,
-   "post": "Kimi and Huawei Ascend completed training and inference adaptation for the K3.1Pro model. The integration includes Day zero inference adaptation and training verification on a 128-card Ascend cluster.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4108672777209608?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Nvidia retains hardware ownership for regional cloud providers",
    "ts": "2026-12-12T05:01:18.843974+00:00",
@@ -1937,11 +1924,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4111524235560455?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Doubao Phone Assistant shuts down system-level agents on Nubia devices",
+   "ts": "2026-12-14T04:31:08.289812+00:00",
+   "importance": 7,
+   "decision": 1.42,
+   "support": 0.7,
+   "post": "ByteDance's Doubao Phone Assistant will shut down its system-level AI agent features on Nubia M153 and NaviX Ultra phones starting Dec. 14. The standalone Doubao app and voice assistant services will remain available.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4111566410941954?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-14",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": {
@@ -5404,19 +5402,15 @@
   "https://36kr.com/newsflashes/4111264996820738?f=rss": "2026-12-13T23:31:07.817997+00:00",
   "https://36kr.com/newsflashes/4111338896393735?f=rss": "2026-12-14T00:45:49.366594+00:00",
   "https://36kr.com/newsflashes/4111402044999169?f=rss": "2026-12-14T01:45:49.571440+00:00",
-  "https://36kr.com/newsflashes/4111524235560455?f=rss": "2026-12-14T04:15:49.430093+00:00"
+  "https://36kr.com/newsflashes/4111524235560455?f=rss": "2026-12-14T04:15:49.430093+00:00",
+  "https://36kr.com/newsflashes/4111566410941954?f=rss": "2026-12-14T04:31:08.289812+00:00"
  },
  "details_daily": {
   "date": "2026-12-14",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "ae809009a86f7d33": {
-   "imp": 0.4,
-   "ai": 0.14,
-   "ts": "2026-12-06T04:31:01.523370+00:00"
-  },
   "660e01a430e4f71f": {
    "imp": 1.61,
    "ai": 0.94,
@@ -25141,22 +25135,39 @@
    "imp": 0.38,
    "ai": 0.18,
    "ts": "2026-12-14T04:15:49.430093+00:00"
+  },
+  "fb59fec2098fe027": {
+   "imp": 1.42,
+   "ai": 0.93,
+   "ts": "2026-12-14T04:31:08.289812+00:00"
+  },
+  "221952467fc1bd1b": {
+   "imp": 1.46,
+   "ai": 0.79,
+   "ts": "2026-12-14T04:31:08.289812+00:00"
+  },
+  "bb0ef3103d468f21": {
+   "imp": 1.39,
+   "ai": null,
+   "ts": "2026-12-14T04:31:08.289812+00:00"
+  },
+  "9f01afb054f6394b": {
+   "imp": 1.8,
+   "ai": 0.7,
+   "ts": "2026-12-14T04:31:08.289812+00:00"
+  },
+  "87b813fca2571e02": {
+   "imp": 0.24,
+   "ai": 0.06,
+   "ts": "2026-12-14T04:31:08.289812+00:00"
+  },
+  "258e8668c1be5a13": {
+   "imp": 0.62,
+   "ai": 0.09,
+   "ts": "2026-12-14T04:31:08.289812+00:00"
   }
  },
  "x_drafts": {
-  "99fa110ac58b4774": {
-   "headline": "Kimi and Huawei Ascend complete model adaptation",
-   "url": "https://36kr.com/newsflashes/4108672777209608?f=rss",
-   "post": "Kimi and Huawei Ascend completed training and inference adaptation for the K3.1Pro model. The integration includes Day zero inference adaptation and training verification on a 128-card Ascend cluster.",
-   "takes": [
-    "Kimi and Huawei Ascend did finish K3.1Pro adaptation with 0 Day inference support and 128-card cluster validation, though daily throughput under heavy load remains unproven.",
-    "Kimi and Huawei Ascend wrapped K3.1Pro super-node training adaptation on a 128-card setup, showing domestic stacks are moving past basic single-card inference.",
-    "Kimi and Huawei Ascend completed K3.1Pro adaptation on a 128-card Ascend Atlas 950 SuperPOD LORA, which matches cluster sizes seen in mid-tier lab tests."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-12T04:31:03.568072+00:00"
-  },
   "d30de2f748e3e514": {
    "headline": "Nvidia retains hardware ownership for regional cloud providers",
    "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware/articleshow/136672084.cms",
@@ -25494,6 +25505,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-14T04:15:49.430093+00:00"
+  },
+  "fb59fec2098fe027": {
+   "headline": "Doubao Phone Assistant shuts down system-level agents on Nubia devices",
+   "url": "https://36kr.com/newsflashes/4111566410941954?f=rss",
+   "post": "ByteDance's Doubao Phone Assistant will shut down its system-level AI agent features on Nubia M153 and NaviX Ultra phones starting Dec. 14. The standalone Doubao app and voice assistant services will remain available.",
+   "takes": [
+    "Why are system-level AI agents being pulled from smartphones so quickly? ByteDance is removing Doubao system agent features from Nubia M153 and NaviX Ultra devices due to policy adjustments. Deep OS-level execution creates legal risks that app-level assistants don't face.",
+    "ByteDance is shutting down Doubao's system-level AI agent on Nubia phones, but they haven't disclosed which specific policy rule forced the change.",
+    "ByteDance pulling system-level AI agent features from Nubia phones shows that deep OS integration faces far tougher regulatory hurdles than running a simple chatbot inside a standalone app."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-14T04:31:08.289812+00:00"
   }
  }
 }
