@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ebacc5aff535fb1f": "2026-12-07T22:01:18.834545+00:00",
   "cda57030a0e50e9f": "2026-12-07T22:15:58.285509+00:00",
   "b8cb997f52c5d68f": "2026-12-07T22:15:58.285509+00:00",
   "ed27283a4ee30047": "2026-12-07T22:45:44.621203+00:00",
@@ -1645,7 +1644,13 @@
   "0d85f8c3f3c7cf9d": "2026-12-14T21:15:53.349433+00:00",
   "4e634cd0b8d8774f": "2026-12-14T21:15:53.349433+00:00",
   "ff3a12348f645810": "2026-12-14T21:31:04.730052+00:00",
-  "d57848ce7262b744": "2026-12-14T21:31:04.730052+00:00"
+  "d57848ce7262b744": "2026-12-14T21:31:04.730052+00:00",
+  "6b47347d51fbf3ad": "2026-12-14T22:01:24.592440+00:00",
+  "de0fad6d4fba3e1d": "2026-12-14T22:01:24.592440+00:00",
+  "9406a489f7941687": "2026-12-14T22:01:24.592440+00:00",
+  "e3235da3de7cf1df": "2026-12-14T22:01:24.592440+00:00",
+  "43775943adf315fc": "2026-12-14T22:01:24.592440+00:00",
+  "2db11bc7d74dbef4": "2026-12-14T22:01:24.592440+00:00"
  },
  "covered": [
   {
@@ -2175,25 +2180,24 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
    "category": "news"
+  },
+  {
+   "headline": "Oracle reports record cash burn for data centers",
+   "ts": "2026-12-14T22:01:24.592440+00:00",
+   "importance": 8,
+   "decision": 1.77,
+   "support": 0.91,
+   "post": "Oracle reported $24.4 billion in cash burn for the quarter ending November due to AI data center expenses. Cloud infrastructure sales doubled to $10 billion during the same period.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 11
+  "count": 12
  },
  "pages": {
-  "https://claude.com/resources/articles/claude-for-manufacturing": {
-   "title": "Claude for Manufacturing: AI plugin for plant teams",
-   "desc": "Claude for Manufacturing drafts quotes, quality reports, and supplier requests from your plant’s own records, for your team to review and approve.",
-   "image": "https://claude.com/resources/articles/claude-for-manufacturing/opengraph-image/og",
-   "published": "2026-11-12T00:00:00+00:00"
-  },
-  "https://www.qbitai.com/2026/11/509440.html": {
-   "title": "多模态“源神”！MiniMax开源SOTA生图模型，原生4K，一张两毛",
-   "desc": "「CAD拆解」",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/509334.html": {
    "title": "马斯克已准备好聘请黄仁勋",
    "desc": "老黄出轨认错、再曝婚外恋",
@@ -5164,6 +5168,19 @@
    "desc": "Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies.",
    "image": "https://claude.com/resources/articles/introducing-reseller-program/opengraph-image/og",
    "published": "2026-12-14T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/ibm-research/programmatic-inference": {
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "desc": "A Blog post by IBM Research on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+   "published": "2026-12-14T21:49:44.285000+00:00",
+   "excerpt": "A language model can get the substance of a request right and still miss a checkable requirement. For example, a sentence may exceed a word limit, items may appear in the wrong order, or a total may not match the values in a table. Detecting and correcting these mistakes falls to the application or agent harness, which must check the returned answer and decide how to retry or revise it. At IBM Research, we built Programmatic Inference (ProgInf) to address this (Figure 1). It has two parts: a Program Generator that writes a request-specific Python program, and an Executor that answers the program’s model calls. We demonstrate this approach with Granite 4.1: the generator is trained using a lightweight LoRA adapter, while the executor uses the Granite base model without the adapter or furthe…"
+  },
+  "https://openai.com/index/is-insurance-the-answer": {
+   "title": "Is insurance the answer?",
+   "desc": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-11-18T10:00:00+00:00"
   }
  },
  "pending": [
@@ -5197,8 +5214,40 @@
    "first_seen_at": "2026-12-14T21:31:04.730052+00:00",
    "expires_at": "2026-12-16T01:53:21+00:00",
    "decision": 2.24,
-   "priority": 8.543498,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.552308,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
+  },
+  {
+   "id": "91f25bb73689731a",
+   "item": {
+    "id": "91f25bb73689731a",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "source": "Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+    "snippet": "A language model can get the substance of a request right and still miss a checkable requirement. For example, a sentence may exceed a word limit, items may appear in the wrong order, or a total may not match the values in a table. Detecting and correcting these mistakes falls to the application or agent harness, which must check the returned answer and decide how to retry or revise it. At IBM Research, we built Programmatic Inference (ProgInf) to address this (Figure 1). It has two parts: a Program Generator that writes a request-specific Python program, and an Executor that answers the program’s model calls. We demonstrate this approach with Granite 4.1: the generator is trained using a lightweight LoRA adapter, while the executor uses the Granite base model without the adapter or furthe…",
+    "published": "2026-12-14T21:49:44+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "IBM Research introduces Programmatic Inference for Granite",
+   "post": "IBM Research introduced Programmatic Inference to verify language model outputs. The approach uses a Program Generator trained with a LoRA adapter alongside the Granite base model.",
+   "editor_note": "Check license details for the Granite 4.1 model and the ProgInf adapter.",
+   "tag": [
+    "IBM Research"
+   ],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-14T21:49:44+00:00",
+   "first_seen_at": "2026-12-14T22:01:24.592440+00:00",
+   "expires_at": "2026-12-16T21:49:44+00:00",
+   "decision": 1.31,
+   "priority": 6.932612,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
@@ -5688,29 +5737,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely": "2026-12-14T20:15:48.288300+00:00",
   "https://claude.com/resources/articles/auto-model-router": "2026-12-14T20:31:08.755799+00:00",
   "https://claude.com/resources/articles/make-widgets": "2026-12-14T21:01:21.979995+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab": "2026-12-14T21:31:04.730052+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab": "2026-12-14T21:31:04.730052+00:00",
+  "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse": "2026-12-14T22:01:24.592440+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 11
+  "takes": 12
  },
  "triage": {
-  "f2ecae59643c50af": {
-   "imp": 2.01,
-   "ai": 0.97,
-   "ts": "2026-12-06T22:01:12.289886+00:00"
-  },
-  "97ef6d857152f4f1": {
-   "imp": 1.86,
-   "ai": 0.97,
-   "ts": "2026-12-06T22:01:12.289886+00:00"
-  },
-  "4e9b5c0fd3be6e32": {
-   "imp": 2.01,
-   "ai": 0.96,
-   "ts": "2026-12-06T22:01:12.289886+00:00"
-  },
   "712529ac732cea06": {
    "imp": 0.03,
    "ai": 0.02,
@@ -27205,6 +27240,31 @@
    "imp": 0.03,
    "ai": 0.03,
    "ts": "2026-12-14T21:46:11.167565+00:00"
+  },
+  "2db11bc7d74dbef4": {
+   "imp": 1.31,
+   "ai": 0.47,
+   "ts": "2026-12-14T22:01:24.592440+00:00"
+  },
+  "9406a489f7941687": {
+   "imp": 1.05,
+   "ai": 0.61,
+   "ts": "2026-12-14T22:01:24.592440+00:00"
+  },
+  "6b47347d51fbf3ad": {
+   "imp": 0.88,
+   "ai": null,
+   "ts": "2026-12-14T22:01:24.592440+00:00"
+  },
+  "91f25bb73689731a": {
+   "imp": 1.31,
+   "ai": null,
+   "ts": "2026-12-14T22:01:24.592440+00:00"
+  },
+  "e34af47e56da2b4a": {
+   "imp": 0.19,
+   "ai": 0.04,
+   "ts": "2026-12-14T22:01:24.592440+00:00"
   }
  },
  "x_drafts": {
@@ -27847,6 +27907,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-14T21:31:04.730052+00:00"
+  },
+  "43775943adf315fc": {
+   "headline": "Oracle reports record cash burn for data centers",
+   "url": "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse",
+   "post": "Oracle reported $24.4 billion in cash burn for the quarter ending November due to AI data center expenses. Cloud infrastructure sales doubled to $10 billion during the same period.",
+   "takes": [
+    "How much will customers actually pay upfront? Oracle says upfront rents will reverse their $24.4B cash burn from the Nov quarter, but left out any specifics on contract sizes or default risks.",
+    "Can upfront customer payments really offset a $24.4B cash burn? Oracle spent that much in the Nov quarter on AI infrastructure, yet relies on clients funding future builds.",
+    "Customer prepayments rarely cover this scale of infrastructure debt. Oracle just reported a record $24.4 billion cash burn for the Nov quarter to build out AI capacity."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-14T22:01:24.592440+00:00"
   }
  }
 }
