@@ -1,10 +1,5 @@
 {
  "seen": {
-  "fc40f93275623efd": "2026-12-07T08:01:13.132978+00:00",
-  "2584765d6d3130d5": "2026-12-07T08:01:13.132978+00:00",
-  "913f42cb82772701": "2026-12-07T08:01:13.132978+00:00",
-  "a5c18ce74c660f16": "2026-12-07T08:01:13.132978+00:00",
-  "9822fd838c606149": "2026-12-07T08:01:13.132978+00:00",
   "47db0c8d331f63a8": "2026-12-07T08:15:57.570801+00:00",
   "7ec994722cccdeaf": "2026-12-07T08:15:57.570801+00:00",
   "fad7f1b766ad1c2a": "2026-12-07T08:15:57.570801+00:00",
@@ -1648,7 +1643,13 @@
   "56ea16f8b08367ba": "2026-12-14T07:15:52.962308+00:00",
   "1f706d5ec46fa3e8": "2026-12-14T07:15:52.962308+00:00",
   "c13612adbefdef4c": "2026-12-14T07:31:07.434080+00:00",
-  "b77be0d8325091c1": "2026-12-14T07:45:55.925081+00:00"
+  "b77be0d8325091c1": "2026-12-14T07:45:55.925081+00:00",
+  "ca3df59090181118": "2026-12-14T08:01:18.436937+00:00",
+  "5dbcb94409fd2556": "2026-12-14T08:01:18.436937+00:00",
+  "f3e12eb2b3c0a19a": "2026-12-14T08:01:18.436937+00:00",
+  "73ca89f256305090": "2026-12-14T08:01:18.436937+00:00",
+  "a71c1c203e22e859": "2026-12-14T08:01:18.436937+00:00",
+  "f3cebef4336eb384": "2026-12-14T08:01:18.436937+00:00"
  },
  "covered": [
   {
@@ -2013,11 +2014,22 @@
    "source": "The Hindu",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/modi-checks-on-google-data-centre-in-vizag-during-miami-meeting-with-sundar-pichai/article71813055.ece",
    "category": "news"
+  },
+  {
+   "headline": "OpenSauce framework transfers robot skills without retraining",
+   "ts": "2026-12-14T08:01:18.436937+00:00",
+   "importance": 7,
+   "decision": 1.22,
+   "support": 0.95,
+   "post": "A new research paper introduces OpenSauce, a framework that uses coding agents to convert local robot experience into transferable task skills without retraining.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.17072",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-14",
-  "count": 20
+  "count": 21
  },
  "pages": {
   "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": {
@@ -5009,44 +5021,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "f3cebef4336eb384",
-   "item": {
-    "id": "f3cebef4336eb384",
-    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-    "url": "https://arxiv.org/abs/2612.17072",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Authors: Peiyan Li, Tianyi Xia, Yunfan Lou. Upvotes: 23. Abstract: Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost (0.88 vs. 192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining t…",
-    "published": "2026-12-14T00:00:00+00:00",
-    "upvotes": 23,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17072.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "OpenSauce framework transfers robot skills without retraining",
-   "post": "A new research paper introduces OpenSauce, a framework that uses coding agents to convert local robot experience into transferable task skills without retraining.",
-   "editor_note": "Verify the reported success rate metrics and check whether the framework code is publicly accessible on GitHub.",
-   "tag": [
-    "Peiyan Li",
-    "Tianyi Xia",
-    "Yunfan Lou"
-   ],
-   "region": "global",
-   "support": 0.95,
-   "published_at": "2026-12-14T00:00:00+00:00",
-   "first_seen_at": "2026-12-14T06:45:51.135065+00:00",
-   "expires_at": "2026-12-18T00:00:00+00:00",
-   "decision": 1.22,
-   "priority": 6.888359,
-   "selection_reason": "Editorial importance; waiting 1.0h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4091701308357253?f=rss": "2026-11-30T03:37:59.745991+00:00",
@@ -5530,24 +5505,15 @@
   "https://analyticsindiamag.com/ai-news/noidas-alphadroid-enters-warehouse-automation-with-five-indian-made-robots": "2026-12-14T07:01:25.981282+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps": "2026-12-14T07:15:52.962308+00:00",
   "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html": "2026-12-14T07:31:07.434080+00:00",
-  "https://www.thehindu.com/news/national/andhra-pradesh/modi-checks-on-google-data-centre-in-vizag-during-miami-meeting-with-sundar-pichai/article71813055.ece": "2026-12-14T07:45:55.925081+00:00"
+  "https://www.thehindu.com/news/national/andhra-pradesh/modi-checks-on-google-data-centre-in-vizag-during-miami-meeting-with-sundar-pichai/article71813055.ece": "2026-12-14T07:45:55.925081+00:00",
+  "https://arxiv.org/abs/2612.17072": "2026-12-14T08:01:18.436937+00:00"
  },
  "details_daily": {
   "date": "2026-12-14",
   "count": 0,
-  "takes": 19
+  "takes": 20
  },
  "triage": {
-  "e8958b1916d2dfa8": {
-   "imp": 1.11,
-   "ai": 0.58,
-   "ts": "2026-12-06T08:01:11.361945+00:00"
-  },
-  "4b7cc697c5310e4c": {
-   "imp": 0.35,
-   "ai": 0.66,
-   "ts": "2026-12-06T08:01:11.361945+00:00"
-  },
   "0123339129903105": {
    "imp": 1.26,
    "ai": null,
@@ -25717,6 +25683,51 @@
    "imp": 0.1,
    "ai": 0.03,
    "ts": "2026-12-14T07:45:55.925081+00:00"
+  },
+  "f3e12eb2b3c0a19a": {
+   "imp": 1.29,
+   "ai": 0.55,
+   "ts": "2026-12-14T08:01:18.436937+00:00"
+  },
+  "73ca89f256305090": {
+   "imp": 1.31,
+   "ai": 0.6,
+   "ts": "2026-12-14T08:01:18.436937+00:00"
+  },
+  "a71c1c203e22e859": {
+   "imp": 1.23,
+   "ai": 0.94,
+   "ts": "2026-12-14T08:01:18.436937+00:00"
+  },
+  "5dbcb94409fd2556": {
+   "imp": 1.54,
+   "ai": 0.86,
+   "ts": "2026-12-14T08:01:18.436937+00:00"
+  },
+  "ca3df59090181118": {
+   "imp": 1.73,
+   "ai": null,
+   "ts": "2026-12-14T08:01:18.436937+00:00"
+  },
+  "94a87c25fa8b814b": {
+   "imp": 0.24,
+   "ai": 0.06,
+   "ts": "2026-12-14T08:01:18.436937+00:00"
+  },
+  "b58c977389b76002": {
+   "imp": 0.17,
+   "ai": 0.04,
+   "ts": "2026-12-14T08:01:18.436937+00:00"
+  },
+  "b99c0401bb957ada": {
+   "imp": 0.56,
+   "ai": 0.07,
+   "ts": "2026-12-14T08:01:18.436937+00:00"
+  },
+  "16a48a4aafb54b8b": {
+   "imp": 0.77,
+   "ai": 0.07,
+   "ts": "2026-12-14T08:01:18.436937+00:00"
   }
  },
  "x_drafts": {
@@ -26164,6 +26175,19 @@
    "lead": "take",
    "photo": "https://th-i.thgim.com/public/news/national/andhra-pradesh/pqhbsa/article71813144.ece/alternates/LANDSCAPE_1200/Sundar.jpeg",
    "ts": "2026-12-14T07:45:55.925081+00:00"
+  },
+  "f3cebef4336eb384": {
+   "headline": "OpenSauce framework transfers robot skills without retraining",
+   "url": "https://arxiv.org/abs/2612.17072",
+   "post": "A new research paper introduces OpenSauce, a framework that uses coding agents to convert local robot experience into transferable task skills without retraining.",
+   "takes": [
+    "OpenSauce transfers robot task code between rigs for $0.88 instead of $192 for fine-tuning. That lets small robotics labs experiment across different arms without renting clusters or collecting thousands of fresh teleop runs.",
+    "OpenSauce jumped real-to-real robot transfer success from 30.0% to 94.4% without retraining weights. I wonder how well that holds when physical hardware wear and sensor calibration drift creep in.",
+    "OpenSauce certainly cuts adaptation cost to $0.88 while beating VLA baselines across eight simulators. But they only tested two physical robot embodiments, leaving it unproven whether complex contact dynamics port as cleanly."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17072.png",
+   "ts": "2026-12-14T08:01:18.436937+00:00"
   }
  }
 }
