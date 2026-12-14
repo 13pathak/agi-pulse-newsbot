@@ -1,8 +1,5 @@
 {
  "seen": {
-  "5cedba85c1434a32": "2026-12-07T04:15:48.747762+00:00",
-  "de5860679172d235": "2026-12-07T04:15:48.747762+00:00",
-  "b19a4a9db675b752": "2026-12-07T04:15:48.747762+00:00",
   "cf4170c845ae15bc": "2026-12-07T04:31:05.055567+00:00",
   "35597feaa6ad7075": "2026-12-07T04:31:05.055567+00:00",
   "2c1811272b1bfd34": "2026-12-07T04:31:05.055567+00:00",
@@ -1661,7 +1658,9 @@
   "4af47e0c2739536e": "2026-12-14T03:45:50.111619+00:00",
   "ece2ca762b6861fa": "2026-12-14T04:01:20.359439+00:00",
   "7248773f497e8f61": "2026-12-14T04:01:20.359439+00:00",
-  "ecdd41d38bc73724": "2026-12-14T04:01:20.359439+00:00"
+  "ecdd41d38bc73724": "2026-12-14T04:01:20.359439+00:00",
+  "4a1f288406d1c0c9": "2026-12-14T04:15:49.430093+00:00",
+  "73473cdf303b92e0": "2026-12-14T04:15:49.430093+00:00"
  },
  "covered": [
   {
@@ -1927,11 +1926,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/p/4111461511071235?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "SemiAnalysis reports GPT-6.3 Astra usage matches triple previous version",
+   "ts": "2026-12-14T04:15:49.430093+00:00",
+   "importance": 7,
+   "decision": 1.81,
+   "support": 0.94,
+   "post": "OpenAI model GPT-6.3 Astra usage reaches triple the volume of the previous version according to SemiAnalysis test results. The monthly API token value included in ChatGPT Pro 200 subscriptions equals 10,474 dollars.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4111524235560455?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-14",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": {
@@ -5393,19 +5403,15 @@
   "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1": "2026-12-13T23:01:22.518791+00:00",
   "https://36kr.com/newsflashes/4111264996820738?f=rss": "2026-12-13T23:31:07.817997+00:00",
   "https://36kr.com/newsflashes/4111338896393735?f=rss": "2026-12-14T00:45:49.366594+00:00",
-  "https://36kr.com/newsflashes/4111402044999169?f=rss": "2026-12-14T01:45:49.571440+00:00"
+  "https://36kr.com/newsflashes/4111402044999169?f=rss": "2026-12-14T01:45:49.571440+00:00",
+  "https://36kr.com/newsflashes/4111524235560455?f=rss": "2026-12-14T04:15:49.430093+00:00"
  },
  "details_daily": {
   "date": "2026-12-14",
   "count": 0,
-  "takes": 5
+  "takes": 6
  },
  "triage": {
-  "1a309c2356851dff": {
-   "imp": 0.01,
-   "ai": 0.02,
-   "ts": "2026-12-06T04:15:42.193973+00:00"
-  },
   "ae809009a86f7d33": {
    "imp": 0.4,
    "ai": 0.14,
@@ -25110,6 +25116,31 @@
    "imp": 0.43,
    "ai": 0.04,
    "ts": "2026-12-14T04:01:20.359439+00:00"
+  },
+  "73473cdf303b92e0": {
+   "imp": 1.81,
+   "ai": 0.98,
+   "ts": "2026-12-14T04:15:49.430093+00:00"
+  },
+  "4a1f288406d1c0c9": {
+   "imp": 1.1,
+   "ai": 0.94,
+   "ts": "2026-12-14T04:15:49.430093+00:00"
+  },
+  "c33954df9be4f5e1": {
+   "imp": 0.12,
+   "ai": 0.05,
+   "ts": "2026-12-14T04:15:49.430093+00:00"
+  },
+  "f208bdd272a7812b": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-14T04:15:49.430093+00:00"
+  },
+  "41b6dac96b5f3814": {
+   "imp": 0.38,
+   "ai": 0.18,
+   "ts": "2026-12-14T04:15:49.430093+00:00"
   }
  },
  "x_drafts": {
@@ -25450,6 +25481,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-14T02:45:58.457646+00:00"
+  },
+  "73473cdf303b92e0": {
+   "headline": "SemiAnalysis reports GPT-6.3 Astra usage matches triple previous version",
+   "url": "https://36kr.com/newsflashes/4111524235560455?f=rss",
+   "post": "OpenAI model GPT-6.3 Astra usage reaches triple the volume of the previous version according to SemiAnalysis test results. The monthly API token value included in ChatGPT Pro 200 subscriptions equals 10,474 dollars.",
+   "takes": [
+    "OpenAI now gives ChatGPT Pro subscribers $10,474 in monthly GPT-6.3 Astra API value, according to SemiAnalysis. What these numbers omit is the actual rate of prompt throttling and hardware queuing during peak usage hours for tier subscribers.",
+    "SemiAnalysis verified OpenAI's claim that GPT-6.3 Astra usage tripled over the previous model. But raw volume does not show if developers build real tools or just burn cheap API credits. Usage pushed by heavy discounts drops fast once pricing returns to normal.",
+    "OpenAI giving $10,474 in GPT-6.3 Astra API value on a $200 monthly tier shows how heavily they subsidize power users to defend market share."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-14T04:15:49.430093+00:00"
   }
  }
 }
