@@ -1,7 +1,5 @@
 {
  "seen": {
-  "cda57030a0e50e9f": "2026-12-07T22:15:58.285509+00:00",
-  "b8cb997f52c5d68f": "2026-12-07T22:15:58.285509+00:00",
   "ed27283a4ee30047": "2026-12-07T22:45:44.621203+00:00",
   "7b538d7b2b837cc9": "2026-12-07T22:45:44.621203+00:00",
   "7d9d16bbc96c8f94": "2026-12-07T22:45:44.621203+00:00",
@@ -1650,7 +1648,8 @@
   "9406a489f7941687": "2026-12-14T22:01:24.592440+00:00",
   "e3235da3de7cf1df": "2026-12-14T22:01:24.592440+00:00",
   "43775943adf315fc": "2026-12-14T22:01:24.592440+00:00",
-  "2db11bc7d74dbef4": "2026-12-14T22:01:24.592440+00:00"
+  "2db11bc7d74dbef4": "2026-12-14T22:01:24.592440+00:00",
+  "5417577db43e780b": "2026-12-14T22:16:05.350553+00:00"
  },
  "covered": [
   {
@@ -2191,11 +2190,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic to subsidize data center debt costs",
+   "ts": "2026-12-14T22:16:05.350553+00:00",
+   "importance": 8,
+   "decision": 2.24,
+   "support": 0.96,
+   "post": "Anthropic has agreed to cover a portion of the interest expenses on a $5.25 billion financing package for a data center leased from TeraWulf.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 12
+  "count": 13
  },
  "pages": {
   "https://www.qbitai.com/2026/11/509334.html": {
@@ -5185,39 +5195,6 @@
  },
  "pending": [
   {
-   "id": "5417577db43e780b",
-   "item": {
-    "id": "5417577db43e780b",
-    "title": "Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "Anthropic PBC has agreed to cover part of the interest expense on a $5.25 billion financing for a data center it will lease from TeraWulf Inc., marking the first known instance of an AI computing customer stepping in to help shoulder its landlord’s borrowing costs.",
-    "published": "2026-12-14T13:53:21+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Anthropic to subsidize data center debt costs",
-   "post": "Anthropic has agreed to cover a portion of the interest expenses on a $5.25 billion financing package for a data center leased from TeraWulf.",
-   "editor_note": "Check the exact percentage or amount of interest costs Anthropic will cover.",
-   "tag": [
-    "Anthropic",
-    "TeraWulf"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-14T13:53:21+00:00",
-   "first_seen_at": "2026-12-14T21:31:04.730052+00:00",
-   "expires_at": "2026-12-16T01:53:21+00:00",
-   "decision": 2.24,
-   "priority": 8.552308,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
-  },
-  {
    "id": "91f25bb73689731a",
    "item": {
     "id": "91f25bb73689731a",
@@ -5246,7 +5223,7 @@
    "first_seen_at": "2026-12-14T22:01:24.592440+00:00",
    "expires_at": "2026-12-16T21:49:44+00:00",
    "decision": 1.31,
-   "priority": 6.932612,
+   "priority": 6.942806,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -5738,12 +5715,13 @@
   "https://claude.com/resources/articles/auto-model-router": "2026-12-14T20:31:08.755799+00:00",
   "https://claude.com/resources/articles/make-widgets": "2026-12-14T21:01:21.979995+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab": "2026-12-14T21:31:04.730052+00:00",
-  "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse": "2026-12-14T22:01:24.592440+00:00"
+  "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse": "2026-12-14T22:01:24.592440+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project": "2026-12-14T22:16:05.350553+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 12
+  "takes": 13
  },
  "triage": {
   "712529ac732cea06": {
@@ -27265,6 +27243,21 @@
    "imp": 0.19,
    "ai": 0.04,
    "ts": "2026-12-14T22:01:24.592440+00:00"
+  },
+  "9472a8ae3afaeb49": {
+   "imp": 0.01,
+   "ai": 0.01,
+   "ts": "2026-12-14T22:16:05.350553+00:00"
+  },
+  "a777bb55fc2bbde7": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-14T22:16:05.350553+00:00"
+  },
+  "57a50e53bc3e93c2": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-14T22:16:05.350553+00:00"
   }
  },
  "x_drafts": {
@@ -27920,6 +27913,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-14T22:01:24.592440+00:00"
+  },
+  "5417577db43e780b": {
+   "headline": "Anthropic to subsidize data center debt costs",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
+   "post": "Anthropic has agreed to cover a portion of the interest expenses on a $5.25 billion financing package for a data center leased from TeraWulf.",
+   "takes": [
+    "Anthropic is helping shoulder TeraWulf's borrowing costs on a $5.25 billion data center deal. Hard to see how this holds up if chip demand cools down.",
+    "Tech tenants taking on landlord debt is a stretch. Anthropic just agreed to cover interest expenses on a $5.25 billion TeraWulf facility.",
+    "How much risk does a tenant take on by backing landlord debt? Anthropic just agreed to cover part of the interest on a $5.25 billion financing for a TeraWulf data center."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-14T22:16:05.350553+00:00"
   }
  }
 }
