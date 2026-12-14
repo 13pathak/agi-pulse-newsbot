@@ -1,9 +1,5 @@
 {
  "seen": {
-  "72f80488f5ade48c": "2026-12-07T13:15:58.822090+00:00",
-  "8bf6aa61789be197": "2026-12-07T13:15:58.822090+00:00",
-  "768d5fffc404c9e2": "2026-12-07T13:15:58.822090+00:00",
-  "7ed5970c5b75f1bf": "2026-12-07T13:15:58.822090+00:00",
   "c816834fbab31874": "2026-12-07T13:31:04.098028+00:00",
   "969bf6af002b9e01": "2026-12-07T13:31:04.098028+00:00",
   "fd769bde305c4fd5": "2026-12-07T13:31:04.098028+00:00",
@@ -1627,7 +1623,12 @@
   "3943f10646500f1f": "2026-12-14T12:31:12.084601+00:00",
   "d0d59b1410ced04f": "2026-12-14T12:31:12.084601+00:00",
   "871b1f9ca0d28e32": "2026-12-14T12:31:12.084601+00:00",
-  "d5fc06ae42953af6": "2026-12-14T12:45:56.649477+00:00"
+  "d5fc06ae42953af6": "2026-12-14T12:45:56.649477+00:00",
+  "4667c0873c42a5f0": "2026-12-14T13:16:07.331167+00:00",
+  "f5d9d73e6baad531": "2026-12-14T13:16:07.331167+00:00",
+  "387da716b7be22fe": "2026-12-14T13:16:07.331167+00:00",
+  "3448f0b7a3532893": "2026-12-14T13:16:07.331167+00:00",
+  "9e29e0510344c891": "2026-12-14T13:16:07.331167+00:00"
  },
  "covered": [
   {
@@ -1992,11 +1993,22 @@
    "source": "Hugging Face Models",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "category": "model"
+  },
+  {
+   "headline": "ByteDance releases Seed3D 3.0 generative model",
+   "ts": "2026-12-14T13:16:07.331167+00:00",
+   "importance": 7,
+   "decision": 1.82,
+   "support": 0.97,
+   "post": "ByteDance released Seed3D 3.0, a 3D generative model supporting up to 4K geometry resolution and 8K texture resolution. The update adds multi-view reference generation and component-level refinement tools.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4112074762897157?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-14",
-  "count": 24
+  "count": 25
  },
  "pages": {
   "https://huggingface.co/blog/token-pooling": {
@@ -5473,24 +5485,15 @@
   "https://arxiv.org/abs/2612.17072": "2026-12-14T08:01:18.436937+00:00",
   "https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou": "2026-12-14T08:31:09.563945+00:00",
   "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1": "2026-12-14T10:45:50.704280+00:00",
-  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": "2026-12-14T12:15:49.887521+00:00"
+  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": "2026-12-14T12:15:49.887521+00:00",
+  "https://36kr.com/newsflashes/4112074762897157?f=rss": "2026-12-14T13:16:07.331167+00:00"
  },
  "details_daily": {
   "date": "2026-12-14",
   "count": 0,
-  "takes": 23
+  "takes": 24
  },
  "triage": {
-  "f497bb9fa2cf0cd6": {
-   "imp": 1.28,
-   "ai": 0.94,
-   "ts": "2026-12-06T13:15:49.665118+00:00"
-  },
-  "65507e60a3a752db": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-12-06T13:15:49.665118+00:00"
-  },
   "b4e95ae88f319f9a": {
    "imp": 0.24,
    "ai": 0.14,
@@ -26375,6 +26378,31 @@
    "imp": 0.21,
    "ai": 0.02,
    "ts": "2026-12-14T13:01:30.265505+00:00"
+  },
+  "4667c0873c42a5f0": {
+   "imp": 2.01,
+   "ai": 0.96,
+   "ts": "2026-12-14T13:16:07.331167+00:00"
+  },
+  "263ca3fb5fa8823f": {
+   "imp": 0.3,
+   "ai": 0.06,
+   "ts": "2026-12-14T13:16:07.331167+00:00"
+  },
+  "fd53413d01b7397a": {
+   "imp": 0.24,
+   "ai": 0.08,
+   "ts": "2026-12-14T13:16:07.331167+00:00"
+  },
+  "390364abec3c8da8": {
+   "imp": 0.04,
+   "ai": 0.02,
+   "ts": "2026-12-14T13:16:07.331167+00:00"
+  },
+  "ca53a9ac5c561f3d": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-14T13:16:07.331167+00:00"
   }
  },
  "x_drafts": {
@@ -26822,6 +26850,19 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
    "ts": "2026-12-14T12:15:49.887521+00:00"
+  },
+  "9e29e0510344c891": {
+   "headline": "ByteDance releases Seed3D 3.0 generative model",
+   "url": "https://36kr.com/newsflashes/4112074762897157?f=rss",
+   "post": "ByteDance released Seed3D 3.0, a 3D generative model supporting up to 4K geometry resolution and 8K texture resolution. The update adds multi-view reference generation and component-level refinement tools.",
+   "takes": [
+    "How long does a component-level refinement take to compute? ByteDance released Seed3D 3.0 with multi-view reference generation and 4K geometric resolution. Real production pipelines require predictable latency.",
+    "Better textures do not mean production ready. ByteDance launched Seed3D 3.0 with 8K texture resolution, but actual workflows need stable mesh topologies.",
+    "ByteDance released Seed3D 3.0 with 8K texture resolution and component-level refinement, yet how it handles complex non-manifold geometry is unproven."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-14T13:16:07.331167+00:00"
   }
  }
 }
