@@ -1,6 +1,5 @@
 {
  "seen": {
-  "d585d536acc32418": "2026-12-08T00:45:42.756910+00:00",
   "5f41144497c682b0": "2026-12-08T01:01:22.217330+00:00",
   "04188ba65ad00990": "2026-12-08T01:01:22.217330+00:00",
   "f007ac6e540ff555": "2026-12-08T01:01:22.217330+00:00",
@@ -1653,7 +1652,11 @@
   "9ba54cbb48f6841f": "2026-12-15T00:31:05.487874+00:00",
   "21639185bfde9c1a": "2026-12-15T00:31:05.487874+00:00",
   "5dcc44cdf68eb817": "2026-12-15T00:31:05.487874+00:00",
-  "7acf5eaab9c433ba": "2026-12-15T00:31:05.487874+00:00"
+  "7acf5eaab9c433ba": "2026-12-15T00:31:05.487874+00:00",
+  "48b30cd6ea9f43b0": "2026-12-15T00:46:01.068312+00:00",
+  "7e8b3f4dd9780273": "2026-12-15T00:46:01.068312+00:00",
+  "8fe764c9279b8364": "2026-12-15T00:46:01.068312+00:00",
+  "118e0743a3fae44e": "2026-12-15T00:46:01.068312+00:00"
  },
  "covered": [
   {
@@ -2293,11 +2296,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4112747519559427?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Cloudflare signs 8.6 billion dollar compute deal",
+   "ts": "2026-12-15T00:46:01.068312+00:00",
+   "importance": 8,
+   "decision": 1.86,
+   "support": 0.93,
+   "post": "Cloudflare has announced a seven-year, 8.6 billion dollar agreement with an unnamed US AI company. The majority of the deal, valued at 7.9 billion dollars, is for CPU compute capacity.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 21
+  "count": 22
  },
  "pages": {
   "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
@@ -5285,40 +5299,7 @@
    "published": "2026-12-04T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "118e0743a3fae44e",
-   "item": {
-    "id": "118e0743a3fae44e",
-    "title": "Cloudflare Announces $8.6 Billion Deal With Unnamed Customer",
-    "url": "https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer",
-    "source": "The Information",
-    "image": "",
-    "snippet": "Cloudflare shares rose more than 5% in after-hours trading following its announcement of a seven-year, $8.6 billion agreement with a “leading U.S.-based AI company” that it didn’t name. The vast majority of the deal—$7.9 billion—is for CPU compute capacity, while the rest is for cloud ...",
-    "published": "2026-12-15T00:07:49+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Cloudflare signs 8.6 billion dollar compute deal",
-   "post": "Cloudflare has announced a seven-year, 8.6 billion dollar agreement with an unnamed US AI company. The majority of the deal, valued at 7.9 billion dollars, is for CPU compute capacity.",
-   "editor_note": "Check if the identity of the customer has been disclosed in subsequent updates.",
-   "tag": [
-    "Cloudflare"
-   ],
-   "region": "global",
-   "support": 0.93,
-   "published_at": "2026-12-15T00:07:49+00:00",
-   "first_seen_at": "2026-12-15T00:15:54.025254+00:00",
-   "expires_at": "2026-12-16T12:07:49+00:00",
-   "decision": 1.86,
-   "priority": 8.625049,
-   "selection_reason": "Time-sensitive story"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": "2026-12-01T01:09:17.946502+00:00",
@@ -5813,29 +5794,15 @@
   "https://36kr.com/newsflashes/4112217895667461?f=rss": "2026-12-14T23:31:25.444613+00:00",
   "https://elevenlabs.io/blog/eleven-dubbing-v2-5": "2026-12-15T00:01:28.579756+00:00",
   "https://36kr.com/newsflashes/4112720939648772?f=rss": "2026-12-15T00:15:54.025254+00:00",
-  "https://36kr.com/newsflashes/4112747519559427?f=rss": "2026-12-15T00:31:05.487874+00:00"
+  "https://36kr.com/newsflashes/4112747519559427?f=rss": "2026-12-15T00:31:05.487874+00:00",
+  "https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer": "2026-12-15T00:46:01.068312+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 21
+  "takes": 22
  },
  "triage": {
-  "bf2253bf2cb403f9": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-07T00:45:41.555750+00:00"
-  },
-  "2c144f2244910def": {
-   "imp": 1.12,
-   "ai": 0.94,
-   "ts": "2026-12-07T00:45:41.555750+00:00"
-  },
-  "9d66e3b43a91d8e5": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-07T00:45:41.555750+00:00"
-  },
   "0dc339ad060c0326": {
    "imp": 1.44,
    "ai": 0.81,
@@ -27515,6 +27482,56 @@
    "imp": 0.08,
    "ai": 0.01,
    "ts": "2026-12-15T00:31:05.487874+00:00"
+  },
+  "48b30cd6ea9f43b0": {
+   "imp": 1.6,
+   "ai": 0.95,
+   "ts": "2026-12-15T00:46:01.068312+00:00"
+  },
+  "8fe764c9279b8364": {
+   "imp": 1.38,
+   "ai": 0.79,
+   "ts": "2026-12-15T00:46:01.068312+00:00"
+  },
+  "e31072de2a416794": {
+   "imp": 1.01,
+   "ai": 0.23,
+   "ts": "2026-12-15T00:46:01.068312+00:00"
+  },
+  "7bcc4eed94d7acbc": {
+   "imp": 0.16,
+   "ai": 0.05,
+   "ts": "2026-12-15T00:46:01.068312+00:00"
+  },
+  "83bb22ebd7187505": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-15T00:46:01.068312+00:00"
+  },
+  "918a5dbb6b1c96cf": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-15T00:46:01.068312+00:00"
+  },
+  "e4b827701483a732": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-15T00:46:01.068312+00:00"
+  },
+  "4e033d60b2c090f0": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-15T00:46:01.068312+00:00"
+  },
+  "377a315878679db9": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-15T00:46:01.068312+00:00"
+  },
+  "b2753b83b4040e26": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-15T00:46:01.068312+00:00"
   }
  },
  "x_drafts": {
@@ -28297,6 +28314,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T00:31:05.487874+00:00"
+  },
+  "118e0743a3fae44e": {
+   "headline": "Cloudflare signs 8.6 billion dollar compute deal",
+   "url": "https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer",
+   "post": "Cloudflare has announced a seven-year, 8.6 billion dollar agreement with an unnamed US AI company. The majority of the deal, valued at 7.9 billion dollars, is for CPU compute capacity.",
+   "takes": [
+    "Cloudflare landed an $8.6 billion deal with an unnamed AI firm, which dwarfs typical quarterly revenue figures for them.",
+    "Who is buying $7.9 billion in CPU capacity from Cloudflare over seven years? Cloudflare announced that deal with an unnamed firm.",
+    "Cloudflare shares jumped 5% after they announced an $8.6 billion deal, but the customer identity stays hidden."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T00:46:01.068312+00:00"
   }
  }
 }
