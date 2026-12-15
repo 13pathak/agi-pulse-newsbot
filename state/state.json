@@ -1,8 +1,5 @@
 {
  "seen": {
-  "0436feb8b459b97a": "2026-12-08T23:45:47.174126+00:00",
-  "1bb6c676a24d918a": "2026-12-08T23:45:47.174126+00:00",
-  "b7a779eece6f0559": "2026-12-08T23:45:47.174126+00:00",
   "7c07c9bd03b7924f": "2026-12-09T00:15:56.514400+00:00",
   "f2cf14044f4bdb01": "2026-12-09T00:15:56.514400+00:00",
   "3f850ce7c1cd8721": "2026-12-09T00:15:56.514400+00:00",
@@ -1699,7 +1696,10 @@
   "f77889813244f704": "2026-12-15T23:15:49.825673+00:00",
   "acfce41da321579f": "2026-12-15T23:31:08.558126+00:00",
   "c694c7d6e7889846": "2026-12-15T23:31:08.558126+00:00",
-  "59b202a90a1c8852": "2026-12-15T23:31:08.558126+00:00"
+  "59b202a90a1c8852": "2026-12-15T23:31:08.558126+00:00",
+  "16fc23772113cd1a": "2026-12-15T23:45:51.901449+00:00",
+  "1783c7af7646853e": "2026-12-15T23:45:51.901449+00:00",
+  "8d295b7ed0b69545": "2026-12-15T23:45:51.901449+00:00"
  },
  "covered": [
   {
@@ -2845,11 +2845,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4114111380276736?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Goodfire raises 200 million dollars at 2.1 billion valuation",
+   "ts": "2026-12-15T23:45:51.901449+00:00",
+   "importance": 9,
+   "decision": 1.94,
+   "support": 0.93,
+   "post": "AI safety startup Goodfire has raised 200 million dollars in a funding round valuing the firm at 2.1 billion dollars. The company acts as an external safety auditor for OpenAI.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 12
+  "count": 13
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510382.html": {
@@ -5838,7 +5849,42 @@
    "published": "2026-12-15T21:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "76f645202072d19d",
+   "item": {
+    "id": "76f645202072d19d",
+    "title": "英伟达据悉为甲骨文提供157亿美元设备融资",
+    "url": "https://36kr.com/newsflashes/4114115523610368?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "据报道，甲骨文公司本周披露一笔规模157亿美元的融资安排，其背后的提供者是英伟达；这笔交易将加深这家芯片厂商在其供货的AI基建扩张中的资金支持角色。甲骨文在周一举行的第二季度财报电话会议上披露了这项有担保融资安排，但未透露提供者的名称。首席财务官希拉里·马克森表示，该笔借款的固定利率为5.5%，还款期为五年，并以所融资的设备作为担保；此外，甲骨文并无义务必须使用该融资额度。（新浪财经）",
+    "published": "2026-12-15T23:34:43+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Nvidia provides 15.7 billion dollar equipment financing to Oracle",
+   "post": "Oracle has disclosed a 15.7 billion dollar secured financing arrangement provided by Nvidia for infrastructure expansion. The loan carries a 5.5 percent fixed rate over a five-year repayment term.",
+   "editor_note": "Confirm whether Oracle has started drawing on this specific equipment credit line.",
+   "tag": [
+    "Nvidia",
+    "Oracle"
+   ],
+   "region": "global",
+   "support": 0.82,
+   "published_at": "2026-12-15T23:34:43+00:00",
+   "first_seen_at": "2026-12-15T23:45:51.901449+00:00",
+   "expires_at": "2026-12-17T11:34:43+00:00",
+   "decision": 2.12,
+   "priority": 8.701505,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1": "2026-12-02T01:07:49.899907+00:00",
@@ -6352,12 +6398,13 @@
   "https://huggingface.co/blog/diffusersjs": "2026-12-15T21:31:13.133006+00:00",
   "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": "2026-12-15T22:01:20.010919+00:00",
   "https://36kr.com/newsflashes/4114094259684870?f=rss": "2026-12-15T23:15:49.825673+00:00",
-  "https://36kr.com/newsflashes/4114111380276736?f=rss": "2026-12-15T23:31:08.558126+00:00"
+  "https://36kr.com/newsflashes/4114111380276736?f=rss": "2026-12-15T23:31:08.558126+00:00",
+  "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation": "2026-12-15T23:45:51.901449+00:00"
  },
  "details_daily": {
   "date": "2026-12-16",
   "count": 0,
-  "takes": 21
+  "takes": 22
  },
  "triage": {
   "18f42355dc37153f": {
@@ -28164,6 +28211,66 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-15T23:31:08.558126+00:00"
+  },
+  "1783c7af7646853e": {
+   "imp": 0.1,
+   "ai": 0.29,
+   "ts": "2026-12-15T23:45:51.901449+00:00"
+  },
+  "8d295b7ed0b69545": {
+   "imp": 1.94,
+   "ai": null,
+   "ts": "2026-12-15T23:45:51.901449+00:00"
+  },
+  "16fc23772113cd1a": {
+   "imp": 1.86,
+   "ai": 0.99,
+   "ts": "2026-12-15T23:45:51.901449+00:00"
+  },
+  "23fea2a60eb19cb8": {
+   "imp": 0.16,
+   "ai": 0.01,
+   "ts": "2026-12-15T23:45:51.901449+00:00"
+  },
+  "76f645202072d19d": {
+   "imp": 2.12,
+   "ai": 0.94,
+   "ts": "2026-12-15T23:45:51.901449+00:00"
+  },
+  "fb4dce1b8d097f4c": {
+   "imp": 0.2,
+   "ai": 0.06,
+   "ts": "2026-12-15T23:45:51.901449+00:00"
+  },
+  "05270cdedb032577": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-15T23:45:51.901449+00:00"
+  },
+  "1351ec4563934301": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-15T23:45:51.901449+00:00"
+  },
+  "fc68a04b24f5a130": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-15T23:45:51.901449+00:00"
+  },
+  "e797e6faf6a5aa2e": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-15T23:45:51.901449+00:00"
+  },
+  "df8f833bf1dd9e82": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-15T23:45:51.901449+00:00"
+  },
+  "a914bf0341e02844": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-15T23:45:51.901449+00:00"
   }
  },
  "x_drafts": {
@@ -29639,6 +29746,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T23:31:08.558126+00:00"
+  },
+  "8d295b7ed0b69545": {
+   "headline": "Goodfire raises 200 million dollars at 2.1 billion valuation",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "post": "AI safety startup Goodfire has raised 200 million dollars in a funding round valuing the firm at 2.1 billion dollars. The company acts as an external safety auditor for OpenAI.",
+   "takes": [
+    "Goodfire raised $200M at a $2.1B valuation to audit AI models. The funding announcement left out how many labs actually pay for the service.",
+    "Goodfire grabbed $200M at a $2.1B valuation. For developers building on top of major models, third party safety audits might become another layer of compliance to clear.",
+    "Goodfire raised $200M at a $2.1B valuation backed by NEA, yet independent verification of its interpretability tech remains thin."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T23:45:51.901449+00:00"
   }
  }
 }
