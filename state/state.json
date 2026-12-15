@@ -1,8 +1,5 @@
 {
  "seen": {
-  "ef4a665d35d17669": "2026-12-08T09:15:50.497228+00:00",
-  "d75258fd871d09b4": "2026-12-08T09:15:50.497228+00:00",
-  "a9173aa33a508e1b": "2026-12-08T09:15:50.497228+00:00",
   "480d9af6baa186e1": "2026-12-08T09:31:01.367309+00:00",
   "30b304cfc05edbab": "2026-12-08T09:31:01.367309+00:00",
   "692fa1e2d913e5cc": "2026-12-08T09:45:48.070298+00:00",
@@ -1669,7 +1666,10 @@
   "ff3943f5f0cfde57": "2026-12-15T09:01:26.115863+00:00",
   "29a968244a7249e2": "2026-12-15T09:01:26.115863+00:00",
   "8d47848fd503dd3a": "2026-12-15T09:01:26.115863+00:00",
-  "728fd3f13ea16e1b": "2026-12-15T09:01:26.115863+00:00"
+  "728fd3f13ea16e1b": "2026-12-15T09:01:26.115863+00:00",
+  "be6e5e501a614d54": "2026-12-15T09:15:56.545692+00:00",
+  "52170e6b80e7a85e": "2026-12-15T09:15:56.545692+00:00",
+  "b1618e9f3a3a1c73": "2026-12-15T09:15:56.545692+00:00"
  },
  "covered": [
   {
@@ -2551,11 +2551,22 @@
    "source": "MediaNama",
    "url": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/",
    "category": "news"
+  },
+  {
+   "headline": "US lawmakers query four AI data firms over sales to Chinese developers",
+   "ts": "2026-12-15T09:15:56.545692+00:00",
+   "importance": 7,
+   "decision": 1.7,
+   "support": 0.95,
+   "post": "Two US congressmen sent letters to Mercor, Surge AI, AfterQuery, and Turing over concerns the firms sell AI training data and related services to Chinese developers.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 43
+  "count": 44
  },
  "pages": {
   "https://openai.com/business/customer-stories/gondola": {
@@ -6059,49 +6070,15 @@
   "https://entrackr.com/snippets/ian-alpha-fund-invests-rs-25-cr-in-enterprise-ai-startup-humanizetechai-12910822": "2026-12-15T07:46:00.164484+00:00",
   "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia": "2026-12-15T08:15:54.894701+00:00",
   "https://36kr.com/newsflashes/4113226352461312?f=rss": "2026-12-15T08:31:06.819231+00:00",
-  "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm": "2026-12-15T09:01:26.115863+00:00"
+  "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm": "2026-12-15T09:01:26.115863+00:00",
+  "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business": "2026-12-15T09:15:56.545692+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 43
+  "takes": 44
  },
  "triage": {
-  "c6e07b3d46fa44e0": {
-   "imp": 1.67,
-   "ai": 0.96,
-   "ts": "2026-12-07T09:15:47.753330+00:00"
-  },
-  "b082edacb422f5ff": {
-   "imp": 1.78,
-   "ai": 0.88,
-   "ts": "2026-12-07T09:15:47.753330+00:00"
-  },
-  "25e1b28bb5f3452a": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-07T09:15:47.753330+00:00"
-  },
-  "bb82d3cebafe5705": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-07T09:15:47.753330+00:00"
-  },
-  "b8ff1f1d60a62775": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-07T09:15:47.753330+00:00"
-  },
-  "e60a4f4efc1de777": {
-   "imp": 0.19,
-   "ai": 0.04,
-   "ts": "2026-12-07T09:15:47.753330+00:00"
-  },
-  "5c0456a96e1ce8ce": {
-   "imp": 0.13,
-   "ai": 0.04,
-   "ts": "2026-12-07T09:15:47.753330+00:00"
-  },
   "f2670a0db19a2ae1": {
    "imp": 0.64,
    "ai": 0.21,
@@ -27681,6 +27658,41 @@
    "imp": 0.07,
    "ai": 0.02,
    "ts": "2026-12-15T09:01:26.115863+00:00"
+  },
+  "be6e5e501a614d54": {
+   "imp": 1.37,
+   "ai": 0.89,
+   "ts": "2026-12-15T09:15:56.545692+00:00"
+  },
+  "b1618e9f3a3a1c73": {
+   "imp": 1.7,
+   "ai": 0.96,
+   "ts": "2026-12-15T09:15:56.545692+00:00"
+  },
+  "52170e6b80e7a85e": {
+   "imp": 0.58,
+   "ai": 0.6,
+   "ts": "2026-12-15T09:15:56.545692+00:00"
+  },
+  "aff9ffc4f81c28c5": {
+   "imp": 0.78,
+   "ai": 0.38,
+   "ts": "2026-12-15T09:15:56.545692+00:00"
+  },
+  "4691b544ba2a2e29": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-15T09:15:56.545692+00:00"
+  },
+  "4a4b4ec5ba590684": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-15T09:15:56.545692+00:00"
+  },
+  "2be4f09bb5bc0cf2": {
+   "imp": 0.33,
+   "ai": 0.06,
+   "ts": "2026-12-15T09:15:56.545692+00:00"
   }
  },
  "x_drafts": {
@@ -28749,6 +28761,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T09:01:26.115863+00:00"
+  },
+  "b1618e9f3a3a1c73": {
+   "headline": "US lawmakers query four AI data firms over sales to Chinese developers",
+   "url": "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business",
+   "post": "Two US congressmen sent letters to Mercor, Surge AI, AfterQuery, and Turing over concerns the firms sell AI training data and related services to Chinese developers.",
+   "takes": [
+    "Are AI data sales to foreign labs restricted? Two US congressmen sent letters to Mercor and Surge AI about business in China, showing how vague export rules remain for training data services.",
+    "Two US lawmakers pressed Mercor and Turing over data sales to Chinese AI developers. The letters omit which specific datasets were sold.",
+    "Two US lawmakers questioned Mercor and Surge AI over selling training data to China, which is valid. Whether any rules were broken isn't clear."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T09:15:56.545692+00:00"
   }
  }
 }
