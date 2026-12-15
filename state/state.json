@@ -1,8 +1,5 @@
 {
  "seen": {
-  "b8a31750ec314772": "2026-12-08T15:15:46.648631+00:00",
-  "c2bbf368ec9d0e37": "2026-12-08T15:15:46.648631+00:00",
-  "d81ec07b10c588a3": "2026-12-08T15:15:46.648631+00:00",
   "4ed1b291277e7605": "2026-12-08T15:31:07.143076+00:00",
   "ec9449626276cab4": "2026-12-08T16:01:15.987244+00:00",
   "a1a3b4d4bdfbf94d": "2026-12-08T16:01:15.987244+00:00",
@@ -1710,17 +1707,6 @@
  },
  "covered": [
   {
-   "headline": "Nvidia Research introduces Nanolize code reduction method",
-   "ts": "2026-12-13T15:15:47.397177+00:00",
-   "importance": 7,
-   "decision": 1.82,
-   "support": 0.96,
-   "post": "Nvidia Research introduced Nanolize. The method uses AI agents to rebuild projects with 45 to 59 percent less code while retaining functionality. The code is available on GitHub.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-   "category": "news"
-  },
-  {
    "headline": "Anthropic survey finds Claude users worry over cognitive AI dependence",
    "ts": "2026-12-13T19:31:15.552791+00:00",
    "importance": 7,
@@ -2705,13 +2691,6 @@
   "count": 54
  },
  "pages": {
-  "https://huggingface.co/blog/allenai/xybench": {
-   "title": "XYBench: Helping with the problem behind the question",
-   "desc": "A Blog post by Ai2 on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/aOWdQgZ8ioJcx9Eii4iob.png",
-   "published": "2026-11-13T17:02:35.607000+00:00",
-   "excerpt": "Truly useful AI assistants need to be able to help users who ask misguided questions—not just users who ask the right question with the right amount of detail. We’re releasing XYBench, a benchmark of 8K+ questions that tests how AI assistants respond to requests based on misconceptions, such as asking how to thicken frosting that keeps sliding off cupcakes when the real problem is that the cupcakes are still too warm to frost. XYBench won the Best Resource Paper Award at EMNLP 2026. A mismatch between the approach someone asks about and the goal they want to achieve is known as the XY problem: a person wants to accomplish X, assumes a particular approach Y will work, and asks for help with Y. In the cupcake example, the person is so committed to making the frosting stick that they fail to …"
-  },
   "https://claude.com/resources/articles/building-always-on-agents": {
    "title": "Building always-on agents",
    "desc": "Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.",
@@ -5686,6 +5665,13 @@
    "desc": "给出AI走出手机的新方向",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://huggingface.co/blog/ibm-research/rad-tfm": {
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "desc": "A Blog post by IBM Research on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif",
+   "published": "2026-12-15T15:13:08.185000+00:00",
+   "excerpt": "Tabular foundation models are transforming predictive machine learning, offering the potential to replace hundreds of individually trained models with a single, general-purpose foundation model. Across domains such as healthcare, finance, and engineering, TFMs offer the promise of both stronger predictive performance and substantially reduced model development and management overhead. This makes powerful predictive capabilities easier to integrate into existing workflows, even for teams without dedicated data scientists or ML engineers. But even the strongest foundation models have weaknesses and blind spots. This led us to ask: what if we could systematically uncover these blind spots, address them through targeted training, and tailor these models to the unique demands of different indus…"
   }
  },
  "pending": [],
@@ -5734,7 +5720,6 @@
   }
  ],
  "details_done": {
-  "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": "2026-12-01T15:09:29.648132+00:00",
   "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": "2026-12-01T15:37:57.445467+00:00",
   "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive": "2026-12-01T16:08:04.260753+00:00",
   "https://www.theinformation.com/briefings/anthropic-releases-papers-lattice-cryptography": "2026-12-01T16:37:51.673541+00:00",
@@ -6237,26 +6222,6 @@
   "takes": 50
  },
  "triage": {
-  "4e6fbefe7311081c": {
-   "imp": 2.08,
-   "ai": 0.94,
-   "ts": "2026-12-07T15:15:46.444455+00:00"
-  },
-  "b84244c9c3d0247f": {
-   "imp": 0.15,
-   "ai": 0.04,
-   "ts": "2026-12-07T15:15:46.444455+00:00"
-  },
-  "99a28e8faabc511c": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-07T15:15:46.444455+00:00"
-  },
-  "083cc162c716de80": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-12-07T15:15:46.444455+00:00"
-  },
   "c70988c61db2f064": {
    "imp": 0.19,
    "ai": 0.07,
@@ -27981,22 +27946,39 @@
    "imp": 1.53,
    "ai": null,
    "ts": "2026-12-15T15:01:26.725644+00:00"
+  },
+  "0f14ce5d69155a1c": {
+   "imp": 2.03,
+   "ai": null,
+   "ts": "2026-12-15T15:15:53.775171+00:00"
+  },
+  "69124f23acbe05e8": {
+   "imp": 1.57,
+   "ai": 0.95,
+   "ts": "2026-12-15T15:15:53.775171+00:00"
+  },
+  "43c334001f7e7682": {
+   "imp": 1.0,
+   "ai": 0.37,
+   "ts": "2026-12-15T15:15:53.775171+00:00"
+  },
+  "7b1a45eb0a6a905c": {
+   "imp": 1.19,
+   "ai": null,
+   "ts": "2026-12-15T15:15:53.775171+00:00"
+  },
+  "89748184e06c5908": {
+   "imp": 0.55,
+   "ai": 0.3,
+   "ts": "2026-12-15T15:15:53.775171+00:00"
+  },
+  "9b9e70e12f9c2342": {
+   "imp": 0.55,
+   "ai": 0.26,
+   "ts": "2026-12-15T15:15:53.775171+00:00"
   }
  },
  "x_drafts": {
-  "c2a75195b58c6bc3": {
-   "headline": "Nvidia Research introduces Nanolize code reduction method",
-   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-   "post": "Nvidia Research introduced Nanolize. The method uses AI agents to rebuild projects with 45 to 59 percent less code while retaining functionality. The code is available on GitHub.",
-   "takes": [
-    "Nvidia wants Nanolize agents to rebuild legacy codebases from scratch. Separating test designers from writers helps.",
-    "Nvidia launching Nanolize to slash bloated software codebases by up to 59 percent sounds neat on paper.",
-    "Nvidia's Nanolize cuts code by 45 percent. Good luck merging that back into a live repo."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-13T15:15:47.397177+00:00"
-  },
   "3e65dc8e5205f8ea": {
    "headline": "Anthropic survey finds Claude users worry over cognitive AI dependence",
    "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
