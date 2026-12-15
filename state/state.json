@@ -1,6 +1,5 @@
 {
  "seen": {
-  "90d20c4134a37e1b": "2026-12-08T21:31:06.009293+00:00",
   "31e35f207ae44b6f": "2026-12-08T21:45:44.614292+00:00",
   "e94cbfe696748877": "2026-12-08T21:45:44.614292+00:00",
   "771e42693022c5cb": "2026-12-08T21:45:44.614292+00:00",
@@ -1703,7 +1702,9 @@
   "4c28809e40df36a7": "2026-12-15T21:01:20.608848+00:00",
   "4d96fd5f89c7b855": "2026-12-15T21:01:20.608848+00:00",
   "6239e2dc1d46c27f": "2026-12-15T21:15:47.872003+00:00",
-  "a914997cff1f97cb": "2026-12-15T21:15:47.872003+00:00"
+  "a914997cff1f97cb": "2026-12-15T21:15:47.872003+00:00",
+  "4c8e7aa07bec6362": "2026-12-15T21:31:13.133006+00:00",
+  "1c1029e3ac6adc66": "2026-12-15T21:31:13.133006+00:00"
  },
  "covered": [
   {
@@ -2827,11 +2828,22 @@
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/phonon-small",
    "category": "primary"
+  },
+  {
+   "headline": "Hugging Face releases Diffusers.js for browser-based AI generation",
+   "ts": "2026-12-15T21:31:13.133006+00:00",
+   "importance": 7,
+   "decision": 1.43,
+   "support": 0.95,
+   "post": "Hugging Face released Diffusers.js, a JavaScript library for running diffusion models directly inside web browsers. The tool uses WebGPU to process image, video, and music generation on local hardware without sending data to servers.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510369.html": {
@@ -5820,40 +5832,7 @@
    "published": "2026-12-15T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "1c1029e3ac6adc66",
-   "item": {
-    "id": "1c1029e3ac6adc66",
-    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-    "url": "https://huggingface.co/blog/diffusersjs",
-    "source": "Hugging Face",
-    "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
-    "snippet": "Today we're releasing Diffusers.js, a JavaScript library that runs state-of-the-art diffusion models locally, in your browser. You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels. There's no server and no API key, meaning none of your prompts or generations leave your device. We released Transformers.js in February 2023 to bring 🤗 Transformers to the web. In October 2026 alone, it was downloaded over 24.5 million times on npm. Diffusers was always next on the list, but the technology wasn't ready: Now, that has changed. We recently published @huggingface/kernels: optimized WebGPU kernels on the Hub, tested and benchmarked across real devices. With today's release there are 257 of them, and Diffusers.js b…",
-    "published": "2026-12-15T00:00:00+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Hugging Face releases Diffusers.js for browser-based AI generation",
-   "post": "Hugging Face released Diffusers.js, a JavaScript library for running diffusion models directly inside web browsers. The tool uses WebGPU to process image, video, and music generation on local hardware without sending data to servers.",
-   "editor_note": "Verify WebGPU browser compatibility requirements and initial model support list.",
-   "tag": [
-    "Hugging Face"
-   ],
-   "region": "global",
-   "support": 0.95,
-   "published_at": "2026-12-15T00:00:00+00:00",
-   "first_seen_at": "2026-12-15T17:45:54.487433+00:00",
-   "expires_at": "2026-12-17T00:00:00+00:00",
-   "decision": 1.43,
-   "priority": 6.752316,
-   "selection_reason": "Editorial importance; waiting 3.5h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1": "2026-12-02T01:07:49.899907+00:00",
@@ -6363,39 +6342,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users": "2026-12-15T20:31:09.173945+00:00",
   "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users": "2026-12-15T20:45:53.353245+00:00",
   "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says": "2026-12-15T21:05:16.801873+00:00",
-  "https://huggingface.co/blog/phonon-small": "2026-12-15T21:15:47.872003+00:00"
+  "https://huggingface.co/blog/phonon-small": "2026-12-15T21:15:47.872003+00:00",
+  "https://huggingface.co/blog/diffusersjs": "2026-12-15T21:31:13.133006+00:00"
  },
  "details_daily": {
   "date": "2026-12-16",
   "count": 0,
-  "takes": 17
+  "takes": 18
  },
  "triage": {
-  "efa09eb4f9bb97af": {
-   "imp": 2.36,
-   "ai": null,
-   "ts": "2026-12-07T21:31:02.399939+00:00"
-  },
-  "4112c28d9d910214": {
-   "imp": 1.31,
-   "ai": 0.8,
-   "ts": "2026-12-07T21:31:02.399939+00:00"
-  },
-  "d081aecc0d0f2cbd": {
-   "imp": 0.79,
-   "ai": null,
-   "ts": "2026-12-07T21:31:02.399939+00:00"
-  },
-  "38ecf11138dedfba": {
-   "imp": 1.94,
-   "ai": null,
-   "ts": "2026-12-07T21:31:02.399939+00:00"
-  },
-  "29706b0962c4bc39": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-07T21:31:02.399939+00:00"
-  },
   "eca6e43868df49bc": {
    "imp": 0.56,
    "ai": 0.77,
@@ -28220,6 +28175,11 @@
    "imp": 0.16,
    "ai": 0.05,
    "ts": "2026-12-15T21:15:47.872003+00:00"
+  },
+  "4c8e7aa07bec6362": {
+   "imp": 2.33,
+   "ai": null,
+   "ts": "2026-12-15T21:31:13.133006+00:00"
   }
  },
  "x_drafts": {
@@ -29670,6 +29630,18 @@
    "lead": "take",
    "photo": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
    "ts": "2026-12-15T21:15:47.872003+00:00"
+  },
+  "1c1029e3ac6adc66": {
+   "headline": "Hugging Face releases Diffusers.js for browser-based AI generation",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "post": "Hugging Face released Diffusers.js, a JavaScript library for running diffusion models directly inside web browsers. The tool uses WebGPU to process image, video, and music generation on local hardware without sending data to servers.",
+   "takes": [
+    "Browsers cannot report available GPU memory. Hugging Face released Diffusers.js to run diffusion models locally in browsers without servers.",
+    "What happens when users load a 13.1 GB model on mobile? Hugging Face released Diffusers.js for in-browser media generation using custom WebGPU kernels."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T21:31:13.133006+00:00"
   }
  }
 }
