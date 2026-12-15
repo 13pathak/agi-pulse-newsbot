@@ -1655,7 +1655,8 @@
   "a1cdd0edc3fb996c": "2026-12-15T01:01:27.164212+00:00",
   "b37af375e0a0e028": "2026-12-15T01:15:50.391636+00:00",
   "bc6a3b07af277132": "2026-12-15T01:15:50.391636+00:00",
-  "51c80eec27b65d39": "2026-12-15T01:15:50.391636+00:00"
+  "51c80eec27b65d39": "2026-12-15T01:15:50.391636+00:00",
+  "a853f75961a6cdc8": "2026-12-15T01:45:45.276424+00:00"
  },
  "covered": [
   {
@@ -2317,11 +2318,22 @@
    "source": "Business Insider",
    "url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
    "category": "news"
+  },
+  {
+   "headline": "Sugon launches scaleX supernodes and high density modular data center units",
+   "ts": "2026-12-15T01:45:45.276424+00:00",
+   "importance": 7,
+   "decision": 1.41,
+   "support": 0.92,
+   "post": "Sugon launched its scaleX supernode series featuring 192 fully interconnected compute cards per rack and a 100,000-card AI cluster design. Its scalePod modular data center supports up to 500 kilowatts per rack.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4112822125381124?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 23
+  "count": 24
  },
  "pages": {
   "https://openai.com/business/customer-stories/gondola": {
@@ -5805,29 +5817,15 @@
   "https://36kr.com/newsflashes/4112720939648772?f=rss": "2026-12-15T00:15:54.025254+00:00",
   "https://36kr.com/newsflashes/4112747519559427?f=rss": "2026-12-15T00:31:05.487874+00:00",
   "https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer": "2026-12-15T00:46:01.068312+00:00",
-  "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12": "2026-12-15T01:15:50.391636+00:00"
+  "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12": "2026-12-15T01:15:50.391636+00:00",
+  "https://36kr.com/newsflashes/4112822125381124?f=rss": "2026-12-15T01:45:45.276424+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 23
+  "takes": 24
  },
  "triage": {
-  "061caf6ca88ba976": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-07T01:45:41.609549+00:00"
-  },
-  "8c51074c85adce2c": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-07T01:45:41.609549+00:00"
-  },
-  "08bd9c534094b03a": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-12-07T01:45:41.609549+00:00"
-  },
   "abe04501e162ca98": {
    "imp": 1.74,
    "ai": 0.92,
@@ -27552,6 +27550,31 @@
    "imp": 0.06,
    "ai": 0.02,
    "ts": "2026-12-15T01:31:08.123289+00:00"
+  },
+  "a853f75961a6cdc8": {
+   "imp": 1.41,
+   "ai": 0.96,
+   "ts": "2026-12-15T01:45:45.276424+00:00"
+  },
+  "3f1db536620381b8": {
+   "imp": 0.15,
+   "ai": 0.02,
+   "ts": "2026-12-15T01:45:45.276424+00:00"
+  },
+  "c6887379af3b5116": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-15T01:45:45.276424+00:00"
+  },
+  "ffd452fed31fc7f3": {
+   "imp": 0.13,
+   "ai": 0.05,
+   "ts": "2026-12-15T01:45:45.276424+00:00"
+  },
+  "f39814dc6899101c": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-15T01:45:45.276424+00:00"
   }
  },
  "x_drafts": {
@@ -28360,6 +28383,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T01:15:50.391636+00:00"
+  },
+  "a853f75961a6cdc8": {
+   "headline": "Sugon launches scaleX supernodes and high density modular data center units",
+   "url": "https://36kr.com/newsflashes/4112822125381124?f=rss",
+   "post": "Sugon launched its scaleX supernode series featuring 192 fully interconnected compute cards per rack and a 100,000-card AI cluster design. Its scalePod modular data center supports up to 500 kilowatts per rack.",
+   "takes": [
+    "Sugon launched the scaleX series with a flagship model packing one hundred ninety two cards per cabinet, though actual cluster efficiency remains unproven.",
+    "How do you cool a cabinet that draws 500 kilowatts? Sugon launched scalePod to handle the heat for massive AI clusters.",
+    "Sugon announced a scaleX super node with single rack full interconnection for one hundred ninety two cards, which beats standard multi-cabinet setups for raw cluster density."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T01:45:45.276424+00:00"
   }
  }
 }
