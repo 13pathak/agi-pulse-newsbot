@@ -1,7 +1,5 @@
 {
  "seen": {
-  "cb2ebb200db27f02": "2026-12-08T04:01:14.199005+00:00",
-  "9ebb019a03e48efa": "2026-12-08T04:01:14.199005+00:00",
   "03d2705b0c843e69": "2026-12-08T04:15:45.717044+00:00",
   "23d52b438efb807b": "2026-12-08T04:30:59.246044+00:00",
   "aa88497245a7cc44": "2026-12-08T04:45:47.840484+00:00",
@@ -1652,7 +1650,12 @@
   "345db9d67615996f": "2026-12-15T03:45:50.920494+00:00",
   "a667d521b09ac96d": "2026-12-15T03:45:50.920494+00:00",
   "ffd6ab01d3cfc967": "2026-12-15T03:45:50.920494+00:00",
-  "f12c88b897c7416b": "2026-12-15T03:45:50.920494+00:00"
+  "f12c88b897c7416b": "2026-12-15T03:45:50.920494+00:00",
+  "a780228a9cd0185d": "2026-12-15T04:01:20.635176+00:00",
+  "ee13d99acdf70c4c": "2026-12-15T04:01:20.635176+00:00",
+  "f4a052543a2aa5fb": "2026-12-15T04:01:20.635176+00:00",
+  "9749339493d470b3": "2026-12-15T04:01:20.635176+00:00",
+  "b0c6fbfa4926ddf6": "2026-12-15T04:01:20.635176+00:00"
  },
  "covered": [
   {
@@ -2380,11 +2383,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4112909779158529?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "OpenRSI-Physics introduces OpenPhysics-Bench for AI research evaluation",
+   "ts": "2026-12-15T04:01:20.635176+00:00",
+   "importance": 7,
+   "decision": 1.42,
+   "support": 0.97,
+   "post": "A new research paper introduces OpenPhysics-Bench to measure autonomous AI performance across 50 physics tasks. Evaluated agents advanced beyond established literature references on 30 of 41 open problems.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.18501",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 29
+  "count": 30
  },
  "pages": {
   "https://openai.com/business/customer-stories/gondola": {
@@ -5874,44 +5888,15 @@
   "https://36kr.com/newsflashes/4112872091961089?f=rss": "2026-12-15T02:31:04.434842+00:00",
   "https://36kr.com/newsflashes/4112881159505672?f=rss": "2026-12-15T02:45:50.997996+00:00",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre/articleshow/136744759.cms": "2026-12-15T03:01:32.731947+00:00",
-  "https://36kr.com/newsflashes/4112909779158529?f=rss": "2026-12-15T03:15:52.606774+00:00"
+  "https://36kr.com/newsflashes/4112909779158529?f=rss": "2026-12-15T03:15:52.606774+00:00",
+  "https://arxiv.org/abs/2612.18501": "2026-12-15T04:01:20.635176+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 29
+  "takes": 30
  },
  "triage": {
-  "398a629f8fb0ada3": {
-   "imp": 1.94,
-   "ai": 0.98,
-   "ts": "2026-12-07T04:01:19.039747+00:00"
-  },
-  "49ca9fab814f1bcb": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-07T04:01:19.039747+00:00"
-  },
-  "2536f7c1dd0bc746": {
-   "imp": 0.28,
-   "ai": 0.06,
-   "ts": "2026-12-07T04:01:19.039747+00:00"
-  },
-  "6444e7082786752b": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-07T04:01:19.039747+00:00"
-  },
-  "6033ba30a071312b": {
-   "imp": 0.28,
-   "ai": 0.1,
-   "ts": "2026-12-07T04:01:19.039747+00:00"
-  },
-  "1a98a45ebdb07601": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-07T04:01:19.039747+00:00"
-  },
   "de5860679172d235": {
    "imp": 1.07,
    "ai": 0.37,
@@ -27616,6 +27601,41 @@
    "imp": 1.13,
    "ai": 0.28,
    "ts": "2026-12-15T03:45:50.920494+00:00"
+  },
+  "9749339493d470b3": {
+   "imp": 1.05,
+   "ai": 0.43,
+   "ts": "2026-12-15T04:01:20.635176+00:00"
+  },
+  "a780228a9cd0185d": {
+   "imp": 2.05,
+   "ai": 0.95,
+   "ts": "2026-12-15T04:01:20.635176+00:00"
+  },
+  "b0c6fbfa4926ddf6": {
+   "imp": 1.42,
+   "ai": null,
+   "ts": "2026-12-15T04:01:20.635176+00:00"
+  },
+  "0a49ca48c9622b00": {
+   "imp": 0.23,
+   "ai": 0.06,
+   "ts": "2026-12-15T04:01:20.635176+00:00"
+  },
+  "6db2173b8ca74c4d": {
+   "imp": 1.1,
+   "ai": 0.53,
+   "ts": "2026-12-15T04:01:20.635176+00:00"
+  },
+  "ee13d99acdf70c4c": {
+   "imp": 1.96,
+   "ai": 0.96,
+   "ts": "2026-12-15T04:01:20.635176+00:00"
+  },
+  "f4a052543a2aa5fb": {
+   "imp": 1.85,
+   "ai": 0.96,
+   "ts": "2026-12-15T04:01:20.635176+00:00"
   }
  },
  "x_drafts": {
@@ -28502,6 +28522,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T03:15:52.606774+00:00"
+  },
+  "b0c6fbfa4926ddf6": {
+   "headline": "OpenRSI-Physics introduces OpenPhysics-Bench for AI research evaluation",
+   "url": "https://arxiv.org/abs/2612.18501",
+   "post": "A new research paper introduces OpenPhysics-Bench to measure autonomous AI performance across 50 physics tasks. Evaluated agents advanced beyond established literature references on 30 of 41 open problems.",
+   "takes": [
+    "Formal proofs are where AI research agents actually shine. OpenPhysics-Bench evaluated 20 model configurations over 1,200 six-hour runs and found agents beat existing benchmarks on 30 open physics problems mainly when doing certified calculations.",
+    "OpenPhysics-Bench tested AI models across 1,200 six-hour physics runs. The paper omits total API cost and compute hardware specs.",
+    "OpenPhysics-Bench researchers used AI agents to fix seven quantum error-correcting code tables. Quantum information theorists get instant gains, but still must write the initial verification code."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18501.png",
+   "ts": "2026-12-15T04:01:20.635176+00:00"
   }
  }
 }
