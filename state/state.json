@@ -1,9 +1,5 @@
 {
  "seen": {
-  "f5057674b7581418": "2026-12-08T11:45:44.706915+00:00",
-  "accbf2b39da03782": "2026-12-08T11:45:44.706915+00:00",
-  "4a718f8414da4372": "2026-12-08T11:45:44.706915+00:00",
-  "0d0d957bf34b785e": "2026-12-08T11:45:44.706915+00:00",
   "0f03be365d3fe085": "2026-12-08T12:01:16.937558+00:00",
   "b6bb48b7ed2143c6": "2026-12-08T12:01:16.937558+00:00",
   "b6266ce93111700c": "2026-12-08T12:01:16.937558+00:00",
@@ -1690,7 +1686,15 @@
   "c566d16a30486dbc": "2026-12-15T11:31:12.281724+00:00",
   "85cbf9941794cde8": "2026-12-15T11:31:12.281724+00:00",
   "50f353ef4be533cf": "2026-12-15T11:31:12.281724+00:00",
-  "09910f55c7f5d333": "2026-12-15T11:31:12.281724+00:00"
+  "09910f55c7f5d333": "2026-12-15T11:31:12.281724+00:00",
+  "a4065b25a1271c97": "2026-12-15T11:46:00.522072+00:00",
+  "edb62b0dab231fa6": "2026-12-15T11:46:00.522072+00:00",
+  "a7d9bfa1d0c275db": "2026-12-15T11:46:00.522072+00:00",
+  "11b70fce8e3c33de": "2026-12-15T11:46:00.522072+00:00",
+  "f75bb34ebc0ef46f": "2026-12-15T11:46:00.522072+00:00",
+  "7c17f194478e7a75": "2026-12-15T11:46:00.522072+00:00",
+  "0ebac0a67536318f": "2026-12-15T11:46:00.522072+00:00",
+  "0c9d9e70173df104": "2026-12-15T11:46:00.522072+00:00"
  },
  "covered": [
   {
@@ -2627,11 +2631,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI to propose US federal AI regulatory agency",
+   "ts": "2026-12-15T11:46:00.522072+00:00",
+   "importance": 8,
+   "decision": 2.29,
+   "support": 0.96,
+   "post": "OpenAI CEO Sam Altman and President Greg Brockman plan to propose creating a US federal AI regulator and an international body. The proposed federal agency would establish safety standards and capability limits for advanced AI models.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4113405008054019?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 48
+  "count": 49
  },
  "pages": {
   "https://www.qbitai.com/2026/11/509653.html": {
@@ -5618,7 +5633,42 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "15c03ba65a3634d7",
+   "item": {
+    "id": "15c03ba65a3634d7",
+    "title": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧",
+    "url": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "近日，大晓机器人发布并开源开悟世界模型3.2（Kairos 3.2）。这是具身行业第一个为物理智能体原生设计的世界动作基础模型：在双脑协同架构中，它作为System 1在端侧实时闭环运行，执行System 2下发的多粒度指令，自己判断什么时候该请云端介入。 数字是这样的：20万小时第一视角（ego）视频、22.9亿条多粒度指令树预训练，真机少样本成功率从46.4%提升到75%；面对陌生技能，看一条人类示范视频就能上手，One-Shot成功率从0%升到70%；端侧单次推理100毫秒；一口气拿下控制策略、世界模型、具身视频生成领域的五项榜单SOTA，用的还是同一套通用权重。 发布首日，Kairos 3.2就与沐曦股份、华为云、海光信息、壁仞科技、阿里云等伙伴完成Day-0适配，模型开源与国产算力适配同步落地。 \"具身领域有三类模型。\"大晓机器人董事长、商汤科技联合创始人王晓刚这样定位Kairos 3.2，\"第一类是专用模型，VLA属于这一类，教什么会什么，没有zero-shot，也没有上下文学习；第二类是具身基模型，从头训练，有智能涌现、zero-shot和上下文学习；第三类是过去两个月刚冒出来的通用大模型具身能力，GPT-6 Astra、Opus 5.5是代表，不用额外数据也能探索着完成任务，但慢，token贵。\"Kairos 3.2属于第二类，并且是少数能和第三类配合好的一个。 一、\"原生\"这两个字，落在可操控性上 机器人在执行长任务时，规划器会不断调整指令：面对同一个桌面，可以下达\"收拾桌面\"的整体目标，也可以指定\"先拿起杯子\"的子任务，还可以在抓取出现偏差时改令\"往左一点\"…",
+    "published": "2026-12-15T09:32:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Daxiao Robotics open-sources Kairos 3.2 embodied AI foundation model",
+   "post": "Daxiao Robotics open-sourced Kairos 3.2, an embodied action foundation model for physical AI. The model features 100-millisecond edge inference and increased real-robot few-shot task success rates from 46.4% to 75%.",
+   "editor_note": "Verify open-source license terms and repository availability for Kairos 3.2.",
+   "tag": [
+    "Daxiao Robotics",
+    "Wang Xiaogang"
+   ],
+   "region": "china",
+   "support": 0.95,
+   "published_at": "2026-12-15T09:32:00+00:00",
+   "first_seen_at": "2026-12-15T11:46:00.522072+00:00",
+   "expires_at": "2026-12-16T21:32:00+00:00",
+   "decision": 1.74,
+   "priority": 8.017959,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": "2026-12-01T01:09:17.946502+00:00",
@@ -6140,104 +6190,15 @@
   "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech": "2026-12-15T09:31:07.658483+00:00",
   "https://36kr.com/newsflashes/4113277495740169?f=rss": "2026-12-15T09:45:55.308510+00:00",
   "https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html": "2026-12-15T10:01:35.788948+00:00",
-  "https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips": "2026-12-15T11:01:27.683802+00:00"
+  "https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips": "2026-12-15T11:01:27.683802+00:00",
+  "https://36kr.com/newsflashes/4113405008054019?f=rss": "2026-12-15T11:46:00.522072+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 48
+  "takes": 49
  },
  "triage": {
-  "ba4ab82430bc2b42": {
-   "imp": 1.47,
-   "ai": null,
-   "ts": "2026-12-07T11:31:15.022869+00:00"
-  },
-  "e6330c6d394ce010": {
-   "imp": 1.82,
-   "ai": 0.97,
-   "ts": "2026-12-07T11:31:15.022869+00:00"
-  },
-  "bb86c87db7278993": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-07T11:31:15.022869+00:00"
-  },
-  "ad5a517749ec15e7": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-07T11:31:15.022869+00:00"
-  },
-  "25ee9a44dec682d7": {
-   "imp": 0.68,
-   "ai": 0.39,
-   "ts": "2026-12-07T11:31:15.022869+00:00"
-  },
-  "ab3867ef7ca514c3": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-07T11:31:15.022869+00:00"
-  },
-  "58439ac30acac95f": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-07T11:31:15.022869+00:00"
-  },
-  "779e4d3c7eb952a0": {
-   "imp": 1.93,
-   "ai": null,
-   "ts": "2026-12-07T11:45:48.654585+00:00"
-  },
-  "f76207cd22a79b23": {
-   "imp": 1.98,
-   "ai": 0.98,
-   "ts": "2026-12-07T11:45:48.654585+00:00"
-  },
-  "bc14338748b8e510": {
-   "imp": 0.31,
-   "ai": 0.51,
-   "ts": "2026-12-07T11:45:48.654585+00:00"
-  },
-  "0dba9b3380ebd080": {
-   "imp": 1.71,
-   "ai": 0.97,
-   "ts": "2026-12-07T11:45:48.654585+00:00"
-  },
-  "393e1f75456a09a5": {
-   "imp": 2.1,
-   "ai": 0.61,
-   "ts": "2026-12-07T11:45:48.654585+00:00"
-  },
-  "5c652afeb3d64747": {
-   "imp": 1.48,
-   "ai": 0.9,
-   "ts": "2026-12-07T11:45:48.654585+00:00"
-  },
-  "8292b424f3c2eceb": {
-   "imp": 0.12,
-   "ai": 0.05,
-   "ts": "2026-12-07T11:45:48.654585+00:00"
-  },
-  "9d3812d5ed89f486": {
-   "imp": 0.12,
-   "ai": 0.04,
-   "ts": "2026-12-07T11:45:48.654585+00:00"
-  },
-  "4f25c5bfc131275d": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-07T11:45:48.654585+00:00"
-  },
-  "feec3d9df3529a33": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-07T11:45:48.654585+00:00"
-  },
-  "c1bb8c695427202d": {
-   "imp": 0.22,
-   "ai": 0.1,
-   "ts": "2026-12-07T11:45:48.654585+00:00"
-  },
   "acfb2735541cfbc4": {
    "imp": 1.34,
    "ai": 0.81,
@@ -27872,6 +27833,56 @@
    "imp": 0.18,
    "ai": 0.04,
    "ts": "2026-12-15T11:31:12.281724+00:00"
+  },
+  "0ebac0a67536318f": {
+   "imp": 0.46,
+   "ai": 0.37,
+   "ts": "2026-12-15T11:46:00.522072+00:00"
+  },
+  "f75bb34ebc0ef46f": {
+   "imp": 1.1,
+   "ai": null,
+   "ts": "2026-12-15T11:46:00.522072+00:00"
+  },
+  "a7d9bfa1d0c275db": {
+   "imp": 1.42,
+   "ai": null,
+   "ts": "2026-12-15T11:46:00.522072+00:00"
+  },
+  "edb62b0dab231fa6": {
+   "imp": 1.5,
+   "ai": 0.98,
+   "ts": "2026-12-15T11:46:00.522072+00:00"
+  },
+  "a4065b25a1271c97": {
+   "imp": 1.51,
+   "ai": 0.97,
+   "ts": "2026-12-15T11:46:00.522072+00:00"
+  },
+  "7c17f194478e7a75": {
+   "imp": 1.59,
+   "ai": 0.97,
+   "ts": "2026-12-15T11:46:00.522072+00:00"
+  },
+  "0c9d9e70173df104": {
+   "imp": 2.29,
+   "ai": 0.98,
+   "ts": "2026-12-15T11:46:00.522072+00:00"
+  },
+  "15c03ba65a3634d7": {
+   "imp": 1.74,
+   "ai": 0.99,
+   "ts": "2026-12-15T11:46:00.522072+00:00"
+  },
+  "11b70fce8e3c33de": {
+   "imp": 1.4,
+   "ai": 0.7,
+   "ts": "2026-12-15T11:46:00.522072+00:00"
+  },
+  "ee430b181ff2a298": {
+   "imp": 0.53,
+   "ai": 0.07,
+   "ts": "2026-12-15T11:46:00.522072+00:00"
   }
  },
  "x_drafts": {
@@ -29005,6 +29016,19 @@
    "lead": "take",
    "photo": "https://media.assettype.com/analyticsinsight%2F2026-12-15%2Fnrv8z81m%2FNvidia-halts-China-shipments-of-several-AI-chips-that-meet-US-export-rules-sources-say.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "ts": "2026-12-15T11:01:27.683802+00:00"
+  },
+  "0c9d9e70173df104": {
+   "headline": "OpenAI to propose US federal AI regulatory agency",
+   "url": "https://36kr.com/newsflashes/4113405008054019?f=rss",
+   "post": "OpenAI CEO Sam Altman and President Greg Brockman plan to propose creating a US federal AI regulator and an international body. The proposed federal agency would establish safety standards and capability limits for advanced AI models.",
+   "takes": [
+    "OpenAI wants Washington to set mandatory safety review standards for advanced AI models. For smaller AI startups, complying with pre-release licensing and capability checks created by a federal agency could turn into a costly barrier that favors incumbents.",
+    "OpenAI wants a federal agency to cap advanced AI capabilities. It contrasts with their past pushback on state safety rules, though they now offer to work with California until federal laws pass.",
+    "Why is OpenAI asking the Trump administration to build a federal AI regulator now? Sam Altman and Greg Brockman are taking this proposal to Washington, but federal agency creation usually takes years."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T11:46:00.522072+00:00"
   }
  }
 }
