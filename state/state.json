@@ -1,9 +1,5 @@
 {
  "seen": {
-  "32a73805d6620782": "2026-12-08T21:15:47.012254+00:00",
-  "085e8ace2e031dac": "2026-12-08T21:15:47.012254+00:00",
-  "85cf07db3615298b": "2026-12-08T21:15:47.012254+00:00",
-  "301e3a90028125e2": "2026-12-08T21:15:47.012254+00:00",
   "90d20c4134a37e1b": "2026-12-08T21:31:06.009293+00:00",
   "31e35f207ae44b6f": "2026-12-08T21:45:44.614292+00:00",
   "e94cbfe696748877": "2026-12-08T21:45:44.614292+00:00",
@@ -1705,7 +1701,9 @@
   "5bdd54ba688651ec": "2026-12-15T21:01:20.608848+00:00",
   "6efa88f56a07fb95": "2026-12-15T21:01:20.608848+00:00",
   "4c28809e40df36a7": "2026-12-15T21:01:20.608848+00:00",
-  "4d96fd5f89c7b855": "2026-12-15T21:01:20.608848+00:00"
+  "4d96fd5f89c7b855": "2026-12-15T21:01:20.608848+00:00",
+  "6239e2dc1d46c27f": "2026-12-15T21:15:47.872003+00:00",
+  "a914997cff1f97cb": "2026-12-15T21:15:47.872003+00:00"
  },
  "covered": [
   {
@@ -2818,11 +2816,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
    "category": "news"
+  },
+  {
+   "headline": "Gradium Phonon open-sources smaller text-to-speech models",
+   "ts": "2026-12-15T21:15:47.872003+00:00",
+   "importance": 7,
+   "decision": 1.36,
+   "support": 0.87,
+   "post": "Gradium open-sourced three text-to-speech models ranging from 11.5 MB to 22 MB in size. The 13M parameter model recorded a word error rate of 1.83 percent on test sentences.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510369.html": {
@@ -5813,38 +5822,6 @@
  },
  "pending": [
   {
-   "id": "a914997cff1f97cb",
-   "item": {
-    "id": "a914997cff1f97cb",
-    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-    "url": "https://huggingface.co/blog/phonon-small",
-    "source": "Hugging Face",
-    "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
-    "snippet": "On October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters is still too much for microcontrollers, wearables, toys, cars, browsers and older phones. Today we open-source three much smaller English models, down to an 11.5 MB download, more than 5x smaller. You can design custom voices from a text description or clone one from a short recording in Gradium Studio, then download it for Phonon. No other model this small lets you choose your own voice with that much flexibility (as far as we know). Smaller, and better: on our hard sentences (numbers, dates, currencies, names), Phonon 13M makes fewer errors than the October Phonon 31M (1.83% vs 2.08% word error rate), and it sounds more natural too: in our blin…",
-    "published": "2026-12-15T00:00:00+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Gradium Phonon open-sources smaller text-to-speech models",
-   "post": "Gradium open-sourced three text-to-speech models ranging from 11.5 MB to 22 MB in size. The 13M parameter model recorded a word error rate of 1.83 percent on test sentences.",
-   "editor_note": "Check license terms and whether offline voice cloning is fully supported in the open-source release.",
-   "tag": [
-    "Gradium"
-   ],
-   "region": "global",
-   "support": 0.87,
-   "published_at": "2026-12-15T00:00:00+00:00",
-   "first_seen_at": "2026-12-15T16:31:14.288101+00:00",
-   "expires_at": "2026-12-17T00:00:00+00:00",
-   "decision": 1.36,
-   "priority": 6.796727,
-   "selection_reason": "Editorial importance; waiting 4.5h"
-  },
-  {
    "id": "1c1029e3ac6adc66",
    "item": {
     "id": "1c1029e3ac6adc66",
@@ -5873,8 +5850,8 @@
    "first_seen_at": "2026-12-15T17:45:54.487433+00:00",
    "expires_at": "2026-12-17T00:00:00+00:00",
    "decision": 1.43,
-   "priority": 6.742279,
-   "selection_reason": "Editorial importance; waiting 3.3h"
+   "priority": 6.752316,
+   "selection_reason": "Editorial importance; waiting 3.5h"
   }
  ],
  "details_queue": [],
@@ -6385,24 +6362,15 @@
   "https://www.bloomberg.com/news/videos/2026-12-15/trump-xi-to-discuss-ai-guardrails-at-g20-video": "2026-12-15T20:16:03.280887+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users": "2026-12-15T20:31:09.173945+00:00",
   "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users": "2026-12-15T20:45:53.353245+00:00",
-  "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says": "2026-12-15T21:05:16.801873+00:00"
+  "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says": "2026-12-15T21:05:16.801873+00:00",
+  "https://huggingface.co/blog/phonon-small": "2026-12-15T21:15:47.872003+00:00"
  },
  "details_daily": {
   "date": "2026-12-16",
   "count": 0,
-  "takes": 16
+  "takes": 17
  },
  "triage": {
-  "447c46d5d3e31eef": {
-   "imp": 0.15,
-   "ai": 0.13,
-   "ts": "2026-12-07T21:15:47.444312+00:00"
-  },
-  "352332959ef17fcd": {
-   "imp": 0.18,
-   "ai": 0.05,
-   "ts": "2026-12-07T21:15:47.444312+00:00"
-  },
   "efa09eb4f9bb97af": {
    "imp": 2.36,
    "ai": null,
@@ -28237,6 +28205,21 @@
    "imp": 0.87,
    "ai": 0.83,
    "ts": "2026-12-15T21:01:20.608848+00:00"
+  },
+  "8dc28c83a1500b54": {
+   "imp": 1.5,
+   "ai": 0.14,
+   "ts": "2026-12-15T21:15:47.872003+00:00"
+  },
+  "6239e2dc1d46c27f": {
+   "imp": 1.22,
+   "ai": 0.85,
+   "ts": "2026-12-15T21:15:47.872003+00:00"
+  },
+  "eff003ac3928be93": {
+   "imp": 0.16,
+   "ai": 0.05,
+   "ts": "2026-12-15T21:15:47.872003+00:00"
   }
  },
  "x_drafts": {
@@ -29674,6 +29657,19 @@
    "lead": "take",
    "photo": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
    "ts": "2026-12-15T21:05:16.801873+00:00"
+  },
+  "a914997cff1f97cb": {
+   "headline": "Gradium Phonon open-sources smaller text-to-speech models",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "post": "Gradium open-sourced three text-to-speech models ranging from 11.5 MB to 22 MB in size. The 13M parameter model recorded a word error rate of 1.83 percent on test sentences.",
+   "takes": [
+    "A 1.83% word error rate sounds great, but Gradium tested Phonon 13M on their own hard sentences set without independent audits.",
+    "Gradium open-sourced Phonon 13M and two other small Text-to-Speech models down to an 11.5 MB download. Nobody tested them on actual microcontrollers yet.",
+    "How reliable is an 11.5 MB Text-to-Speech model on older phones? Gradium released Phonon 4.5M and two larger models with a 2.7M parameter codec decoder."
+   ],
+   "lead": "take",
+   "photo": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
+   "ts": "2026-12-15T21:15:47.872003+00:00"
   }
  }
 }
