@@ -1,15 +1,5 @@
 {
  "seen": {
-  "04cd69e36341112a": "2026-12-08T17:15:48.204640+00:00",
-  "2aa63819db6b2c5b": "2026-12-08T17:15:48.204640+00:00",
-  "7ef2a203fd5a6723": "2026-12-08T17:15:48.204640+00:00",
-  "fc20999e4c72583e": "2026-12-08T17:15:48.204640+00:00",
-  "274f8a0eec5db77b": "2026-12-08T17:15:48.204640+00:00",
-  "dae8af6d855396c0": "2026-12-08T17:15:48.204640+00:00",
-  "5356b7cf09b61cde": "2026-12-08T17:15:48.204640+00:00",
-  "681e416e3d0b2e26": "2026-12-08T17:15:48.204640+00:00",
-  "6ba31eae9ec854e0": "2026-12-08T17:15:48.204640+00:00",
-  "e29100b7fac762d3": "2026-12-08T17:15:48.204640+00:00",
   "4e1f3dede36d1858": "2026-12-08T17:45:48.636332+00:00",
   "d5e781b822b1798c": "2026-12-08T17:45:48.636332+00:00",
   "5ccdff7ac16d74e3": "2026-12-08T17:45:48.636332+00:00",
@@ -1708,7 +1698,22 @@
   "ee0c297df332f2fd": "2026-12-15T16:31:14.288101+00:00",
   "a5d44a6c0711224c": "2026-12-15T16:31:14.288101+00:00",
   "c29e30dd411de1c4": "2026-12-15T16:31:14.288101+00:00",
-  "9659e5e6769e7d85": "2026-12-15T16:31:14.288101+00:00"
+  "9659e5e6769e7d85": "2026-12-15T16:31:14.288101+00:00",
+  "84ec13387d6ff943": "2026-12-15T17:15:52.472370+00:00",
+  "74ce1881f8945030": "2026-12-15T17:15:52.472370+00:00",
+  "814537fb560926b1": "2026-12-15T17:15:52.472370+00:00",
+  "a6dff007c9efe4e6": "2026-12-15T17:15:52.472370+00:00",
+  "a1c1a2fb1f3fbc7d": "2026-12-15T17:15:52.472370+00:00",
+  "ed361e3e72665cba": "2026-12-15T17:15:52.472370+00:00",
+  "fe75d1ac1587818b": "2026-12-15T17:15:52.472370+00:00",
+  "30a099f4705a1819": "2026-12-15T17:15:52.472370+00:00",
+  "dd7b1108263f7069": "2026-12-15T17:15:52.472370+00:00",
+  "dce00728c7171791": "2026-12-15T17:15:52.472370+00:00",
+  "a06404bd8c7539b4": "2026-12-15T17:15:52.472370+00:00",
+  "c3305c999d09480a": "2026-12-15T17:15:52.472370+00:00",
+  "ca3ce1f3bb094e05": "2026-12-15T17:15:52.472370+00:00",
+  "b790b8dd77f62d1a": "2026-12-15T17:15:52.472370+00:00",
+  "ba2aeecae33d96a7": "2026-12-15T17:15:52.472370+00:00"
  },
  "covered": [
   {
@@ -2722,19 +2727,24 @@
    "source": "The Economic Times",
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/new-york-times-signs-expanded-ai-content-deal-with-google/articleshow/136764069.cms",
    "category": "news"
+  },
+  {
+   "headline": "Hugging Face runs physical robot arm from Jetson Orin Nano",
+   "ts": "2026-12-15T17:15:52.472370+00:00",
+   "importance": 8,
+   "decision": 1.42,
+   "support": 0.94,
+   "post": "Hugging Face ran a physical robot arm from an 8 GB Jetson Orin Nano Super using skills learned entirely in simulation. The model handled picking up a pen and handing over a snack bar.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 57
+  "count": 58
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/510297.html": {
-   "title": "英伟达上演“奥特曼2.0”，员工集体请愿：让老黄回家！",
-   "desc": "马斯克也签名了",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/510232.html": {
    "title": "「史上最严」湿实验预测基准发布！推理拉满、算力翻5倍也白搭",
    "desc": "斯坦福、哈佛、康奈尔……十余家顶尖团队齐坐一桌了",
@@ -5711,40 +5721,46 @@
    "desc": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with Anthropic's new Salesforce in Claude plugin.",
    "image": "https://claude.com/resources/articles/salesforce-in-claude/opengraph-image/og",
    "published": "2026-12-15T00:00:00+00:00"
+  },
+  "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+   "title": "Disrupting a deceptive recruitment operation",
+   "desc": "How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.",
+   "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+   "published": "2026-12-15T00:00:00+00:00"
   }
  },
  "pending": [
   {
-   "id": "ba2aeecae33d96a7",
+   "id": "12a1b36de72cf296",
    "item": {
-    "id": "ba2aeecae33d96a7",
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "source": "Hugging Face",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/AXHimHKaUOJ24Bl6fAsxP.png",
-    "snippet": "In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation. We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person. We did no teleoperation ourselves: the two tasks come from a custom MuJoCo simulation, a scripted expert and a video model, with no demonstration of either task ever recorded on the real arm. Two real runs, each controlled end to end by the model. Each clip shows the front camera on the left (a Logitech C920 webcam looking down at the desk) and the wrist camera on the right. Those two images and a text instruction are all the model gets. The model was served on board, on a Jetson Orin Nano …",
-    "published": "2026-12-15T15:47:52+00:00",
+    "id": "12a1b36de72cf296",
+    "title": "Disrupting a deceptive recruitment operation",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "source": "Anthropic",
+    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+    "snippet": "How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.",
+    "published": "2026-12-15T00:00:00+00:00",
     "images": true,
     "category": "primary",
     "source_cap": 4
    },
    "related": [],
-   "importance": 8,
+   "importance": 7,
    "urgency": "timely",
-   "headline": "Hugging Face runs physical robot arm from Jetson Orin Nano",
-   "post": "Hugging Face ran a physical robot arm from an 8 GB Jetson Orin Nano Super using skills learned entirely in simulation. The model handled picking up a pen and handing over a snack bar.",
-   "editor_note": "Verify if the task required any real-world teleoperation training data. The source states zero real-arm demonstrations were used.",
+   "headline": "Anthropic disrupts Russian operation misusing Claude for military recruitment",
+   "post": "Anthropic disrupted a Russia-based operation that used Claude to deceptively recruit foreign nationals for the war in Ukraine.",
+   "editor_note": "Verify Anthropic's report details on how the operation was identified and banned.",
    "tag": [
-    "Hugging Face"
+    "Anthropic"
    ],
    "region": "global",
-   "support": 0.94,
-   "published_at": "2026-12-15T15:47:52+00:00",
-   "first_seen_at": "2026-12-15T16:31:14.288101+00:00",
-   "expires_at": "2026-12-17T15:47:52+00:00",
-   "decision": 1.42,
-   "priority": 8.479202,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "support": 0.97,
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "first_seen_at": "2026-12-15T17:15:52.472370+00:00",
+   "expires_at": "2026-12-17T00:00:00+00:00",
+   "decision": 1.52,
+   "priority": 6.646988,
+   "selection_reason": "Editorial importance"
   },
   {
    "id": "a914997cff1f97cb",
@@ -5775,8 +5791,8 @@
    "first_seen_at": "2026-12-15T16:31:14.288101+00:00",
    "expires_at": "2026-12-17T00:00:00+00:00",
    "decision": 1.36,
-   "priority": 6.630081,
-   "selection_reason": "Editorial importance; waiting 0.5h"
+   "priority": 6.640151,
+   "selection_reason": "Editorial importance; waiting 0.7h"
   }
  ],
  "details_queue": [
@@ -5848,10 +5864,18 @@
    "summary": "The New York Times said on Tuesday it would allow Google to use its content in the tech company's AI products and services under an expanded licensing agreement, the latest in a",
    "queued_at": "2026-12-15T16:31:14.288101+00:00",
    "long": true
+  },
+  {
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "source": "Hugging Face",
+   "kind": "takes",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "summary": "In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation. We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person. We did no teleoperation ourselves: the two tasks come from a custom MuJoCo simulation, a scripted expert and a video model, with no demonstration of either task ever recorded on the real arm. Two real runs, each controlled end to end by the model. Each clip shows the front camera on the left (a Logitech C920 webcam looking down at the desk) and the wrist camera on the right. Those two images and a text instruction are all the model gets. The model was served on board, on a Jetson Orin Nano …",
+   "queued_at": "2026-12-15T17:15:52.472370+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": "2026-12-01T17:07:58.648456+00:00",
   "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1": "2026-12-02T01:07:49.899907+00:00",
   "https://36kr.com/newsflashes/4094337673085698?f=rss": "2026-12-02T01:38:17.206693+00:00",
   "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html": "2026-12-02T02:08:12.747298+00:00",
@@ -6350,31 +6374,6 @@
   "takes": 50
  },
  "triage": {
-  "c8bdbc12928beb0c": {
-   "imp": 0.63,
-   "ai": 0.61,
-   "ts": "2026-12-07T17:15:54.204461+00:00"
-  },
-  "a7de7ea9a028cb87": {
-   "imp": 1.12,
-   "ai": 0.78,
-   "ts": "2026-12-07T17:15:54.204461+00:00"
-  },
-  "7e7c43fd560a8721": {
-   "imp": 0.97,
-   "ai": 0.63,
-   "ts": "2026-12-07T17:15:54.204461+00:00"
-  },
-  "4273aa242a2c9802": {
-   "imp": 1.87,
-   "ai": 0.92,
-   "ts": "2026-12-07T17:15:54.204461+00:00"
-  },
-  "664c1a72d801e1b9": {
-   "imp": 0.48,
-   "ai": null,
-   "ts": "2026-12-07T17:15:54.204461+00:00"
-  },
   "4d9f4febe2f96e80": {
    "imp": 0.02,
    "ai": null,
@@ -28009,6 +28008,31 @@
    "imp": 0.02,
    "ai": 0.04,
    "ts": "2026-12-15T17:01:22.469177+00:00"
+  },
+  "ed361e3e72665cba": {
+   "imp": 2.15,
+   "ai": 0.92,
+   "ts": "2026-12-15T17:15:52.472370+00:00"
+  },
+  "c3305c999d09480a": {
+   "imp": 1.22,
+   "ai": 0.87,
+   "ts": "2026-12-15T17:15:52.472370+00:00"
+  },
+  "a1c1a2fb1f3fbc7d": {
+   "imp": 2.21,
+   "ai": 0.92,
+   "ts": "2026-12-15T17:15:52.472370+00:00"
+  },
+  "fe75d1ac1587818b": {
+   "imp": 1.84,
+   "ai": 0.96,
+   "ts": "2026-12-15T17:15:52.472370+00:00"
+  },
+  "12a1b36de72cf296": {
+   "imp": 1.52,
+   "ai": null,
+   "ts": "2026-12-15T17:15:52.472370+00:00"
   }
  },
  "x_drafts": {
@@ -29205,6 +29229,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T16:31:14.288101+00:00"
+  },
+  "ba2aeecae33d96a7": {
+   "headline": "Hugging Face runs physical robot arm from Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "post": "Hugging Face ran a physical robot arm from an 8 GB Jetson Orin Nano Super using skills learned entirely in simulation. The model handled picking up a pen and handing over a snack bar.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/AXHimHKaUOJ24Bl6fAsxP.png",
+   "ts": "2026-12-15T17:15:52.472370+00:00"
   }
  }
 }
