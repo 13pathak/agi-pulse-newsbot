@@ -66,7 +66,7 @@ Discovery logs show per-source and total counts for `seen`, `queued`, `old`, `ke
 
 ## The decision model
 
-`decision_model` (Gemini Decision 1) does not write. It reads some text or a picture and returns a probability for each question asked. It uses the same `GEMINI_API_KEY`. Every use is optional: if a request fails, the run continues as it would without the model.
+`decision_model` (Gemini Decision 2) does not write. It reads some text or a picture and returns a probability for each question asked. It uses the same `GEMINI_API_KEY`. Every use is optional: if a request fails, the run continues as it would without the model.
 
 - **Triage.** Before the writing model sees anything, one request scores every new item from 0 (not worth a post) to 3 (major). Within each category the highest-rated stories are shortlisted first, and stories rated under 0.75 only fill slots that stronger stories leave empty. For general feeds it also asks whether the item is mainly about AI: a keyword miss at 70% or more becomes a candidate, and a keyword match at 20% or less is left out. Verdicts are saved in `state.json` under `triage`, so each item is asked about once. At most 120 new items are scored per run; the rest wait for the next run and use the keyword filter until then. `--inspect-candidates` never calls the model but does use saved verdicts.
 - **Queue order.** The writing model still rates each story 1–10 and decides what qualifies. The triage rating then moves a queued draft up or down by at most `decision_weight` (0.5): a 3 adds 0.5, a 1.5 adds nothing, a 0 subtracts 0.5. This separates drafts that all received the same 1–10 rating. Telegram shows both, for example "importance 7/10 · decision model 2.4/3".
@@ -74,7 +74,7 @@ Discovery logs show per-source and total counts for `seen`, `queued`, `old`, `ke
 - **Picture check.** Before a source picture is attached, the model is asked whether it helps a reader understand the story. Under 50%, or when the story has no picture of its own (Bloomberg and the FT block the bot; some sources are `images: false`), the bot looks for one: first the pictures inside the article itself (charts, screenshots, product photos; only for `images: true` sources), then the preview pictures of other outlets in the story group, then those of outlets a Bing News search for the headline finds. Crops and sizes of one picture count once. It shows the model up to `picture_search_tries` new pictures and attaches the first that passes; the Telegram note says where it came from. If none passes, the draft is sent without a picture.
 - **Takes judge.** See [ARTICLE_DETAILS.md](ARTICLE_DETAILS.md).
 
-The thresholds are constants near the functions `triage`, `fact_check` and `picture_helps` in `newsbot.py`. They are starting values, not tuned ones; the run log prints every score.
+The thresholds are constants near the functions `triage`, `fact_check` and `picture_helps` in `newsbot.py`. They are starting values, not tuned ones; the run log prints every score. They were set when the bot used Gemini Decision 1. Google says Decision 2 is calibrated differently: its probabilities use the full 0–1 range, where Decision 1's stayed between 0.01 and 0.99. They may need adjusting.
 
 ## Sources
 
@@ -180,7 +180,7 @@ All settings live in [`config.yaml`](config.yaml).
 | `takes_for_all_stories` | `true` | Follow every other delivered draft with three opinion takes from its full article. |
 | `takes_max_per_day` | `30` | Daily cap on those takes messages. |
 | `takes_judge` | `true` | A second Gemini request picks the best drafts; `false` skips it. |
-| `decision_model` | `gemini-decision-1` | A model that answers questions with probabilities instead of writing; see [The decision model](#the-decision-model). Empty turns it off. |
+| `decision_model` | `gemini-decision-2` | A model that answers questions with probabilities instead of writing; see [The decision model](#the-decision-model). Empty turns it off. |
 | `picture_check` | `true` | Let the decision model leave out a source picture that adds nothing; `false` always attaches it. |
 | `picture_search_tries` | `5` | When the picture check turns down the source picture, or the story has none, how many other pictures to show the model before sending text only. `0` turns the search off. |
 | `picture_web_search` | `true` | Let that search use a Bing News search for the headline to find other outlets' coverage. Bing allows its news feed for personal, non-commercial use only. |

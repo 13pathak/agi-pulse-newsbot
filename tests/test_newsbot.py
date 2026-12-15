@@ -149,7 +149,7 @@ def test_full_run(env):
 def use_decision_model(env):
     import yaml
     cfg = yaml.safe_load(env["cfg"].read_text())
-    cfg["settings"]["decision_model"] = "gemini-decision-1"
+    cfg["settings"]["decision_model"] = "gemini-decision-2"
     env["cfg"].write_text(yaml.safe_dump(cfg))
 
 
@@ -165,7 +165,7 @@ def test_fact_check_flags_only_doubtful_drafts(env, monkeypatch):
     assert newsbot.run(now=NOW, config_path=env["cfg"], state_path=env["state"]) == 0
     first, second = (m["text"] for m in env["sent"])
     assert "Fact check: 30% chance" in first and "Fact check" not in second
-    assert asked["model"] == "gemini-decision-1" and set(asked["questions"]) == {"s1", "s2"}
+    assert asked["model"] == "gemini-decision-2" and set(asked["questions"]) == {"s1", "s2"}
     assert "DRAFT POST: OpenAI announced GPT-6." in asked["text"] and "OpenAI launches GPT-6. A new model." in asked["text"]
 
 
@@ -173,7 +173,7 @@ def test_fact_check_failure_never_blocks_drafts(env, monkeypatch):
     use_decision_model(env)
 
     def down(*a):
-        raise newsbot.GeminiUnavailable("gemini-decision-1: HTTP 429")
+        raise newsbot.GeminiUnavailable("gemini-decision-2: HTTP 429")
     monkeypatch.setattr(newsbot, "call_decisions", down)
     assert newsbot.run(now=NOW, config_path=env["cfg"], state_path=env["state"]) == 0
     assert len(env["sent"]) == 2 and not any("Fact check" in m["text"] for m in env["sent"])
@@ -231,7 +231,7 @@ def test_triage_failure_keeps_the_keyword_filter(env, monkeypatch):
     use_decision_model(env)
 
     def down(*a):
-        raise newsbot.GeminiUnavailable("gemini-decision-1: HTTP 429")
+        raise newsbot.GeminiUnavailable("gemini-decision-2: HTTP 429")
     monkeypatch.setattr(newsbot, "call_decisions", down)
     assert newsbot.run(now=NOW, config_path=env["cfg"], state_path=env["state"]) == 0
     assert "smartphone" not in env["prompts"][0] and "Sarvam" in env["prompts"][0] and len(env["sent"]) == 2
@@ -249,13 +249,13 @@ def test_picture_check_drops_only_pictures_judged_unhelpful(monkeypatch):
     monkeypatch.setattr(newsbot, "call_decisions", decisions)
     pick = {"headline": "OpenAI releases GPT-6", "post": "OpenAI announced GPT-6."}
     url_of = ["https://x.test/hero.png"]
-    assert not newsbot.picture_helps(pick, url_of[0], "k", "gemini-decision-1")
-    assert not newsbot.picture_helps(pick, url_of[0], "k", "gemini-decision-1") and len(asked) == 1   # remembered
+    assert not newsbot.picture_helps(pick, url_of[0], "k", "gemini-decision-2")
+    assert not newsbot.picture_helps(pick, url_of[0], "k", "gemini-decision-2") and len(asked) == 1   # remembered
     text, image = asked[0]
     assert "DRAFT POST: OpenAI announced GPT-6." in text["text"]
     assert image["type"] == "image" and image["mime_type"] == "image/png" and image["data"]
     url_of[0] = "https://x.test/chart.png"
-    assert newsbot.picture_helps(pick, url_of[0], "k", "gemini-decision-1") and len(asked) == 2
+    assert newsbot.picture_helps(pick, url_of[0], "k", "gemini-decision-2") and len(asked) == 2
     assert newsbot.picture_helps(pick, url_of[0], "k", "")                      # no model: keep the picture
     monkeypatch.setattr(newsbot.requests, "get", lambda url, **kw: Resp(content=b"<html>"))
     assert newsbot.picture_helps({**pick, "picture": None}, "https://x.test/page", "k", "m") and len(asked) == 2
@@ -497,14 +497,14 @@ def test_call_decisions_request_and_errors(monkeypatch):
 
     monkeypatch.setattr(newsbot.requests, "post", post)
     question = {"q": {"type": "noul", "instructions": "Is it?"}}
-    assert newsbot.call_decisions("text", question, "k", "gemini-decision-1")["q"]["noul"] == 0.8
+    assert newsbot.call_decisions("text", question, "k", "gemini-decision-2")["q"]["noul"] == 0.8
     url, body, headers = calls[0]
     assert url == "https://generativelanguage.googleapis.com/v1beta/decisions"
-    assert body == {"model": "gemini-decision-1", "input": "text", "questions": question}
+    assert body == {"model": "gemini-decision-2", "input": "text", "questions": question}
     assert headers == {"x-goog-api-key": "k"}
     for _ in range(2):                                      # a missing answer, then a refused request
         with pytest.raises(newsbot.GeminiUnavailable):
-            newsbot.call_decisions("text", question, "k", "gemini-decision-1")
+            newsbot.call_decisions("text", question, "k", "gemini-decision-2")
 
 
 def test_second_run_sends_nothing_new(env):

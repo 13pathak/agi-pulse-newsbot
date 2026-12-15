@@ -446,9 +446,9 @@ def test_decision_judge_puts_unsupported_drafts_last_and_falls_back(monkeypatch)
     monkeypatch.setattr(ad, "call_gemini", no_writer)
     posts = [{"text": "a"}, {"text": "b"}, {"text": "c"}]
     notes = {}
-    assert ad.judge(posts, "k", ["m"], "Article body.", "gemini-decision-1", "AI news for Indian founders.", notes)
+    assert ad.judge(posts, "k", ["m"], "Article body.", "gemini-decision-2", "AI news for Indian founders.", notes)
     assert [p["text"] for p in posts] == ["a", "c", "b"]      # b reads best but its facts are unsupported
-    assert asked["model"] == "gemini-decision-1" and len(asked["questions"]) == 6 * 3 + len(ad.CHECKS)
+    assert asked["model"] == "gemini-decision-2" and len(asked["questions"]) == 6 * 3 + len(ad.CHECKS)
     assert "Article body." in asked["text"] and "DRAFT 2: b" in asked["text"]
     assert asked["text"].startswith("ACCOUNT: AI news for Indian founders.")
     assert notes["checklist"] == ["✅ price stated", "❌ available now", "❔ independent test cited",
@@ -457,11 +457,11 @@ def test_decision_judge_puts_unsupported_drafts_last_and_falls_back(monkeypatch)
     assert asked["questions"]["human1"]["criteria"] == ad.HUMAN_LEVELS
 
     def down(*a):
-        raise nb.GeminiUnavailable("gemini-decision-1: HTTP 404")
+        raise nb.GeminiUnavailable("gemini-decision-2: HTTP 404")
     monkeypatch.setattr(nb, "call_decisions", down)
     monkeypatch.setattr(ad, "call_gemini", lambda *a, **kw: {"scores": [{"n": n, "human": n, "clear": True}
                                                                    for n in (1, 2, 3)]})
-    assert ad.judge(posts, "k", ["m"], "Article body.", "gemini-decision-1")
+    assert ad.judge(posts, "k", ["m"], "Article body.", "gemini-decision-2")
     assert [p["text"] for p in posts] == ["b", "c", "a"]      # judged by the writing model instead
 
 
@@ -518,6 +518,6 @@ def test_judge_prefers_distinct_drafts_and_penalises_turn_offs(monkeypatch):
                    for name, values in answer.items() for n in (1, 2, 3)}}
     monkeypatch.setattr(nb, "call_decisions", decisions)
     posts = [{"text": "a"}, {"text": "b"}, {"text": "c"}]
-    assert ad.judge(posts, "k", ["m"], "Article.", "gemini-decision-1")
+    assert ad.judge(posts, "k", ["m"], "Article.", "gemini-decision-2")
     assert [p["text"] for p in posts] == ["b", "a", "c"]   # c stands out but would make people mute
     assert "angles most of them will miss" in ad.PROMPT

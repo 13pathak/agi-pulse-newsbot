@@ -63,7 +63,7 @@ settings:
   #   4. Takes judge: facts, clarity, how human each take reads and how your followers
   #      would respond to it. The same request adds a checklist to launch stories.
   # "" turns all four off. If the model fails, the bot carries on as it did without it.
-  decision_model: "gemini-decision-1"
+  decision_model: "gemini-decision-2"
   picture_check: true          # false = always attach the source picture
   # When the check turns a picture down, or the story has none, look for another: inside the
   # article, then other outlets' previews, then outlets a Bing News search finds.

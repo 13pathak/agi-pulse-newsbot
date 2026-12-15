@@ -139,7 +139,7 @@ The aim is drafts that read as written by a person, and that do not all look ali
 - **A second pass picks the best.** Gemini writes four more drafts than are needed.
   A second Gemini request scores the survivors, and the top three (takes) or five
   (packs) are kept. That request goes to the model named in `decision_model`
-  (`gemini-decision-1`), which does not write: it returns a probability for each
+  (`gemini-decision-2`), which does not write: it returns a probability for each
   question. It reads the article next to the drafts and answers six questions
   per draft: are its facts supported by the article, is the news clear, how human
   does it read, how would the account's followers respond (replies, quotes, sending

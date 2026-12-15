@@ -1189,7 +1189,7 @@ FACT_SUPPORT_MIN = 0.5   # below this probability a draft is flagged (news) or r
 
 
 def call_decisions(text: str | list, questions: dict, api_key: str, model: str) -> dict:
-    """Ask a Gemini decision model (gemini-decision-1) many questions about one text.
+    """Ask a Gemini decision model (gemini-decision-2) many questions about one text.
     It writes nothing: every answer is a probability or a score. One attempt only,
     because every caller treats it as optional. Raises GeminiUnavailable on any failure."""
     body = {"model": model, "input": text, "questions": questions}
