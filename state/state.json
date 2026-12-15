@@ -1,6 +1,5 @@
 {
  "seen": {
-  "cf6dd9b3b34ab865": "2026-12-08T02:30:56.950924+00:00",
   "5ede775f9387ca79": "2026-12-08T02:45:52.096910+00:00",
   "da9db286ffc1530d": "2026-12-08T02:45:52.096910+00:00",
   "b956f1a2a685c3ec": "2026-12-08T03:01:11.999484+00:00",
@@ -1653,7 +1652,9 @@
   "a853f75961a6cdc8": "2026-12-15T01:45:45.276424+00:00",
   "8131df3869a1d712": "2026-12-15T02:15:57.302283+00:00",
   "e1f9129bca8a1aaf": "2026-12-15T02:15:57.302283+00:00",
-  "092a23bc02d58188": "2026-12-15T02:15:57.302283+00:00"
+  "092a23bc02d58188": "2026-12-15T02:15:57.302283+00:00",
+  "91c5cc399bdf2df0": "2026-12-15T02:31:04.434842+00:00",
+  "93975c18cd9c8951": "2026-12-15T02:31:04.434842+00:00"
  },
  "covered": [
   {
@@ -2337,11 +2338,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/p/4112828030043906?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Meituan launches Tabbit 2.0 AI browser",
+   "ts": "2026-12-15T02:31:04.434842+00:00",
+   "importance": 7,
+   "decision": 1.27,
+   "support": 0.94,
+   "post": "Meituan has launched version 2.0 of its Tabbit AI browser under the Chinese name Yewen. The update adds a local task mode for processing large files on user devices and a tool creation feature.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4112872091961089?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 25
+  "count": 26
  },
  "pages": {
   "https://openai.com/business/customer-stories/gondola": {
@@ -5827,34 +5839,15 @@
   "https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer": "2026-12-15T00:46:01.068312+00:00",
   "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12": "2026-12-15T01:15:50.391636+00:00",
   "https://36kr.com/newsflashes/4112822125381124?f=rss": "2026-12-15T01:45:45.276424+00:00",
-  "https://36kr.com/p/4112828030043906?f=rss": "2026-12-15T02:15:57.302283+00:00"
+  "https://36kr.com/p/4112828030043906?f=rss": "2026-12-15T02:15:57.302283+00:00",
+  "https://36kr.com/newsflashes/4112872091961089?f=rss": "2026-12-15T02:31:04.434842+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 25
+  "takes": 26
  },
  "triage": {
-  "0c957f77dd971397": {
-   "imp": 1.52,
-   "ai": 0.97,
-   "ts": "2026-12-07T02:30:58.657007+00:00"
-  },
-  "3f316f26bd6a010e": {
-   "imp": 1.77,
-   "ai": 0.95,
-   "ts": "2026-12-07T02:30:58.657007+00:00"
-  },
-  "b49efb8ad1727745": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-07T02:30:58.657007+00:00"
-  },
-  "91b7a2f2c092ce8a": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-07T02:30:58.657007+00:00"
-  },
   "6b1cc1b20840150f": {
    "imp": 1.69,
    "ai": 0.94,
@@ -27594,6 +27587,26 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-15T02:15:57.302283+00:00"
+  },
+  "93975c18cd9c8951": {
+   "imp": 1.27,
+   "ai": 0.96,
+   "ts": "2026-12-15T02:31:04.434842+00:00"
+  },
+  "91c5cc399bdf2df0": {
+   "imp": 1.21,
+   "ai": null,
+   "ts": "2026-12-15T02:31:04.434842+00:00"
+  },
+  "1adbba8b4bca2138": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-15T02:31:04.434842+00:00"
+  },
+  "bd8df9d8e43f81b8": {
+   "imp": 0.03,
+   "ai": 0.02,
+   "ts": "2026-12-15T02:31:04.434842+00:00"
   }
  },
  "x_drafts": {
@@ -28428,6 +28441,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T02:15:57.302283+00:00"
+  },
+  "93975c18cd9c8951": {
+   "headline": "Meituan launches Tabbit 2.0 AI browser",
+   "url": "https://36kr.com/newsflashes/4112872091961089?f=rss",
+   "post": "Meituan has launched version 2.0 of its Tabbit AI browser under the Chinese name Yewen. The update adds a local task mode for processing large files on user devices and a tool creation feature.",
+   "takes": [
+    "美团推出页问2.0浏览器，把AI执行环境搬到本机上，但本地跑大文件的硬件损耗还没说明白。",
+    "美团发布页问2.0浏览器支持一句话做小软件。桌面端装个AI应用搭建功能，到底会占用多少系统内存是个问题。",
+    "本地跑大文件真吃配置吗。美团上线的页问2.0浏览器把AI执行环境从云端拉到了本地电脑上运行。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T02:31:04.434842+00:00"
   }
  }
 }
