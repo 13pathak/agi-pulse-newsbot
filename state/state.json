@@ -1,15 +1,5 @@
 {
  "seen": {
-  "07244deaab6ed975": "2026-12-08T06:45:58.311657+00:00",
-  "ec631b21fd1ef29b": "2026-12-08T06:45:58.311657+00:00",
-  "66498e8af0920e25": "2026-12-08T07:01:15.459882+00:00",
-  "fc62cb2742f4d022": "2026-12-08T07:01:15.459882+00:00",
-  "684407fb9891b5b7": "2026-12-08T07:01:15.459882+00:00",
-  "19feac6c8d20a6c7": "2026-12-08T07:01:15.459882+00:00",
-  "3cead77da84e1816": "2026-12-08T07:01:15.459882+00:00",
-  "d31610b6bb1d4ada": "2026-12-08T07:01:15.459882+00:00",
-  "815654602f3ca609": "2026-12-08T07:01:15.459882+00:00",
-  "7134d62f77645967": "2026-12-08T07:01:15.459882+00:00",
   "40e5cd7b1f88246e": "2026-12-08T07:15:43.293911+00:00",
   "58b934a41ffdc688": "2026-12-08T07:45:49.144714+00:00",
   "58d0d9593df83b1a": "2026-12-08T07:45:49.144714+00:00",
@@ -1671,7 +1661,12 @@
   "76d8325473a91481": "2026-12-15T06:31:06.763099+00:00",
   "bc66e38c6f0006de": "2026-12-15T06:45:49.278074+00:00",
   "081fe1540ec38374": "2026-12-15T06:45:49.278074+00:00",
-  "bbb17b6070ab00f0": "2026-12-15T06:45:49.278074+00:00"
+  "bbb17b6070ab00f0": "2026-12-15T06:45:49.278074+00:00",
+  "f788f686fdf0ed2d": "2026-12-15T07:01:24.342258+00:00",
+  "5e2583bfb25b6654": "2026-12-15T07:01:24.342258+00:00",
+  "2b647e3efe69165a": "2026-12-15T07:01:24.342258+00:00",
+  "6a0c5e50d5b505c6": "2026-12-15T07:01:24.342258+00:00",
+  "6d520137186b38da": "2026-12-15T07:01:24.342258+00:00"
  },
  "covered": [
   {
@@ -2487,11 +2482,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4113106175247874?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Oracle quarterly cloud sales more than double",
+   "ts": "2026-12-15T07:01:24.342258+00:00",
+   "importance": 8,
+   "decision": 1.53,
+   "support": 0.91,
+   "post": "Oracle reported quarterly cloud infrastructure revenue that more than doubled to 10 billion dollars in the period ending November 30. The growth was driven by demand for AI workloads.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 37
+  "count": 38
  },
  "pages": {
   "https://openai.com/business/customer-stories/gondola": {
@@ -5989,39 +5995,15 @@
   "https://36kr.com/newsflashes/4113043903366919?f=rss": "2026-12-15T05:45:48.781638+00:00",
   "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?mod=rss_Technology": "2026-12-15T06:01:18.353524+00:00",
   "https://arxiv.org/abs/2612.20313": "2026-12-15T06:15:52.205186+00:00",
-  "https://36kr.com/newsflashes/4113106175247874?f=rss": "2026-12-15T06:31:06.763099+00:00"
+  "https://36kr.com/newsflashes/4113106175247874?f=rss": "2026-12-15T06:31:06.763099+00:00",
+  "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video": "2026-12-15T07:01:24.342258+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 37
+  "takes": 38
  },
  "triage": {
-  "25a82c4741e2bd2d": {
-   "imp": 0.58,
-   "ai": 0.87,
-   "ts": "2026-12-07T07:01:12.521370+00:00"
-  },
-  "af4396860de45c8a": {
-   "imp": 1.89,
-   "ai": 0.97,
-   "ts": "2026-12-07T07:01:12.521370+00:00"
-  },
-  "156f95dbe97210bd": {
-   "imp": 1.58,
-   "ai": 0.91,
-   "ts": "2026-12-07T07:01:12.521370+00:00"
-  },
-  "712dc397109bec56": {
-   "imp": 1.43,
-   "ai": null,
-   "ts": "2026-12-07T07:01:12.521370+00:00"
-  },
-  "5fa91ade91e4b9a1": {
-   "imp": 0.2,
-   "ai": 0.05,
-   "ts": "2026-12-07T07:01:12.521370+00:00"
-  },
   "5a151e2f5a66f2c9": {
    "imp": 0.63,
    "ai": null,
@@ -27696,6 +27678,46 @@
    "imp": 0.14,
    "ai": 0.02,
    "ts": "2026-12-15T06:45:49.278074+00:00"
+  },
+  "6d520137186b38da": {
+   "imp": 1.53,
+   "ai": 0.78,
+   "ts": "2026-12-15T07:01:24.342258+00:00"
+  },
+  "6a0c5e50d5b505c6": {
+   "imp": 1.49,
+   "ai": 0.85,
+   "ts": "2026-12-15T07:01:24.342258+00:00"
+  },
+  "2b647e3efe69165a": {
+   "imp": 0.95,
+   "ai": 0.87,
+   "ts": "2026-12-15T07:01:24.342258+00:00"
+  },
+  "bcfe8523e64b79ee": {
+   "imp": 0.64,
+   "ai": 0.2,
+   "ts": "2026-12-15T07:01:24.342258+00:00"
+  },
+  "5e2583bfb25b6654": {
+   "imp": 1.57,
+   "ai": 0.69,
+   "ts": "2026-12-15T07:01:24.342258+00:00"
+  },
+  "f788f686fdf0ed2d": {
+   "imp": 1.24,
+   "ai": null,
+   "ts": "2026-12-15T07:01:24.342258+00:00"
+  },
+  "1b4b86e4390bbc13": {
+   "imp": 0.16,
+   "ai": 0.04,
+   "ts": "2026-12-15T07:01:24.342258+00:00"
+  },
+  "48a535c4dd7e765e": {
+   "imp": 1.21,
+   "ai": 0.32,
+   "ts": "2026-12-15T07:01:24.342258+00:00"
   }
  },
  "x_drafts": {
@@ -28686,6 +28708,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T06:31:06.763099+00:00"
+  },
+  "6d520137186b38da": {
+   "headline": "Oracle quarterly cloud sales more than double",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video",
+   "post": "Oracle reported quarterly cloud infrastructure revenue that more than doubled to 10 billion dollars in the period ending November 30. The growth was driven by demand for AI workloads.",
+   "takes": [
+    "Oracle cloud sales doubled. Hard to see how long hardware supply lasts.",
+    "Oracle proved demand for AI work is real by doubling quarterly cloud sales to $10 billion. Yet margins on that infrastructure remain unproven.",
+    "Oracle hitting $10 billion in quarterly cloud sales shows how hard firms lean on rented chips."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T07:01:24.342258+00:00"
   }
  }
 }
