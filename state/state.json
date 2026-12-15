@@ -1,9 +1,5 @@
 {
  "seen": {
-  "5f41144497c682b0": "2026-12-08T01:01:22.217330+00:00",
-  "04188ba65ad00990": "2026-12-08T01:01:22.217330+00:00",
-  "f007ac6e540ff555": "2026-12-08T01:01:22.217330+00:00",
-  "3009d08457288c31": "2026-12-08T01:01:22.217330+00:00",
   "1087f03a13c94f0a": "2026-12-08T01:15:44.442051+00:00",
   "57fde06cfa22d0fa": "2026-12-08T01:15:44.442051+00:00",
   "261be76e51068f57": "2026-12-08T01:15:44.442051+00:00",
@@ -1656,7 +1652,12 @@
   "48b30cd6ea9f43b0": "2026-12-15T00:46:01.068312+00:00",
   "7e8b3f4dd9780273": "2026-12-15T00:46:01.068312+00:00",
   "8fe764c9279b8364": "2026-12-15T00:46:01.068312+00:00",
-  "118e0743a3fae44e": "2026-12-15T00:46:01.068312+00:00"
+  "118e0743a3fae44e": "2026-12-15T00:46:01.068312+00:00",
+  "e7d1442e165695bf": "2026-12-15T01:01:27.164212+00:00",
+  "057b12c4dff9b3ff": "2026-12-15T01:01:27.164212+00:00",
+  "375bba7ee0e5e4a0": "2026-12-15T01:01:27.164212+00:00",
+  "e31072de2a416794": "2026-12-15T01:01:27.164212+00:00",
+  "a1cdd0edc3fb996c": "2026-12-15T01:01:27.164212+00:00"
  },
  "covered": [
   {
@@ -2314,13 +2315,6 @@
   "count": 22
  },
  "pages": {
-  "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
-   "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-   "desc": "A Blog post by IBM Granite on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6484ca4d5ff9a3d2ee52a83b/6KFZDHIJkxpICiErHLqAw.gif",
-   "published": "2026-11-12T19:07:35.672000+00:00",
-   "excerpt": "LLMs rely on their context to generate the next set of tokens. Over a long trajectory, the context fills with numerous types of components: a system prompt, past conversation turns, instructions that act on retrieved documents, tool responses or user data, requirements constraining the allowed output, and reasoning chains. The context carries a rich structure, most of which is either implicit to the model or encoded in formats such as JSON that were not designed to be digested by LLMs. This is one of the main reasons LLMs, particularly those on the smaller end of the scale, are brittle and sometimes fail in unexpected ways. The lack of explicit structure can also be exploited by attackers, for example, in the form of prompt injections. To address this, we developed LLMON (LLM Object Notati…"
-  },
   "https://openai.com/business/customer-stories/gondola": {
    "title": "Gondola doubles revenue as its team builds more with Codex",
    "desc": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
@@ -5297,6 +5291,12 @@
    "desc": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
    "published": "2026-12-04T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "desc": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
+   "published": "2026-05-29T12:00:00+00:00"
   }
  },
  "pending": [],
@@ -5803,46 +5803,6 @@
   "takes": 22
  },
  "triage": {
-  "0dc339ad060c0326": {
-   "imp": 1.44,
-   "ai": 0.81,
-   "ts": "2026-12-07T01:01:10.588642+00:00"
-  },
-  "0fe4f4a70550488a": {
-   "imp": 0.73,
-   "ai": 0.15,
-   "ts": "2026-12-07T01:01:10.588642+00:00"
-  },
-  "6c6125cba288542d": {
-   "imp": 1.7,
-   "ai": 0.97,
-   "ts": "2026-12-07T01:01:10.588642+00:00"
-  },
-  "5f78c9573266ec5a": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-07T01:01:10.588642+00:00"
-  },
-  "487f57013ca9bc7e": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-07T01:01:10.588642+00:00"
-  },
-  "9d384da6e6183e3b": {
-   "imp": 0.11,
-   "ai": 0.01,
-   "ts": "2026-12-07T01:01:10.588642+00:00"
-  },
-  "7eabf07dae958e2a": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-12-07T01:01:10.588642+00:00"
-  },
-  "ad552029335d17e0": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-07T01:01:10.588642+00:00"
-  },
   "9098f3debb8c808d": {
    "imp": 1.09,
    "ai": 0.88,
@@ -27532,6 +27492,51 @@
    "imp": 0.09,
    "ai": 0.02,
    "ts": "2026-12-15T00:46:01.068312+00:00"
+  },
+  "375bba7ee0e5e4a0": {
+   "imp": 1.29,
+   "ai": null,
+   "ts": "2026-12-15T01:01:27.164212+00:00"
+  },
+  "057b12c4dff9b3ff": {
+   "imp": 1.83,
+   "ai": 0.97,
+   "ts": "2026-12-15T01:01:27.164212+00:00"
+  },
+  "a1cdd0edc3fb996c": {
+   "imp": 0.56,
+   "ai": 0.47,
+   "ts": "2026-12-15T01:01:27.164212+00:00"
+  },
+  "e7d1442e165695bf": {
+   "imp": 1.25,
+   "ai": null,
+   "ts": "2026-12-15T01:01:27.164212+00:00"
+  },
+  "78e3b5aecf663435": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-15T01:01:27.164212+00:00"
+  },
+  "bb07a04cd991a1ef": {
+   "imp": 0.12,
+   "ai": 0.01,
+   "ts": "2026-12-15T01:01:27.164212+00:00"
+  },
+  "d2ebc4cbf33ac5c0": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-15T01:01:27.164212+00:00"
+  },
+  "9f4bcf436ad0e079": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-15T01:01:27.164212+00:00"
+  },
+  "7f96c426f252e2b8": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-15T01:01:27.164212+00:00"
   }
  },
  "x_drafts": {
