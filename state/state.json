@@ -1,7 +1,5 @@
 {
  "seen": {
-  "85de188ac3390d13": "2026-12-08T16:31:02.553514+00:00",
-  "c04126a69788601a": "2026-12-08T16:31:02.553514+00:00",
   "33569646fdf52947": "2026-12-08T16:46:00.018894+00:00",
   "5e66fe1c49745670": "2026-12-08T16:46:00.018894+00:00",
   "04cd69e36341112a": "2026-12-08T17:15:48.204640+00:00",
@@ -1704,7 +1702,15 @@
   "75ba6b33ba8d79a0": "2026-12-15T15:31:09.375153+00:00",
   "49e0dfe6c60ca2ea": "2026-12-15T15:31:09.375153+00:00",
   "6b30b654d2673d05": "2026-12-15T15:31:09.375153+00:00",
-  "87a4a9ae55c4f2ec": "2026-12-15T15:45:52.268306+00:00"
+  "87a4a9ae55c4f2ec": "2026-12-15T15:45:52.268306+00:00",
+  "c36efaf2a10a3f8c": "2026-12-15T16:31:14.288101+00:00",
+  "b95e6ed4999cb077": "2026-12-15T16:31:14.288101+00:00",
+  "2899465e08a39591": "2026-12-15T16:31:14.288101+00:00",
+  "40206f3274b4400f": "2026-12-15T16:31:14.288101+00:00",
+  "ee0c297df332f2fd": "2026-12-15T16:31:14.288101+00:00",
+  "a5d44a6c0711224c": "2026-12-15T16:31:14.288101+00:00",
+  "c29e30dd411de1c4": "2026-12-15T16:31:14.288101+00:00",
+  "9659e5e6769e7d85": "2026-12-15T16:31:14.288101+00:00"
  },
  "covered": [
   {
@@ -2707,19 +2713,24 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/irregular-triples-valuation-to-1-5-billion-in-fundraising",
    "category": "news"
+  },
+  {
+   "headline": "The New York Times signs expanded AI content deal with Google",
+   "ts": "2026-12-15T16:31:14.288101+00:00",
+   "importance": 8,
+   "decision": 1.93,
+   "support": 0.9,
+   "post": "The New York Times has signed an expanded licensing agreement allowing Google to use its published content across AI products and services.",
+   "source": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/new-york-times-signs-expanded-ai-content-deal-with-google/articleshow/136764069.cms",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 56
+  "count": 57
  },
  "pages": {
-  "https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website": {
-   "title": "AI agents attempted exploits on our website",
-   "desc": "Three October 2026 events involving Trajectory Labs, PBC, in which agents probed our site and impersonated staff. No private data was accessed.",
-   "image": "https://epoch.ai/assets/images/thumbnails/general.png",
-   "published": "2026-11-13T00:00:00+00:00"
-  },
   "https://www.qbitai.com/2026/11/510003.html": {
    "title": "突发！DeepSeek开放全家桶API",
    "desc": "官方App功能均可自由组合调用",
@@ -5696,41 +5707,78 @@
    "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
    "published": "2026-12-15T00:00:00.791000+00:00",
    "excerpt": "On October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters is still too much for microcontrollers, wearables, toys, cars, browsers and older phones. Today we open-source three much smaller English models, down to an 11.5 MB download, more than 5x smaller. You can design custom voices from a text description or clone one from a short recording in Gradium Studio, then download it for Phonon. No other model this small lets you choose your own voice with that much flexibility (as far as we know). Smaller, and better: on our hard sentences (numbers, dates, currencies, names), Phonon 13M makes fewer errors than the October Phonon 31M (1.83% vs 2.08% word error rate), and it sounds more natural too: in our blin…"
+  },
+  "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision": {
+   "title": "NVIDIA's Nemotron 3.5 Decision lands on the open weights Decision Index frontier",
+   "desc": "NVIDIA's Nemotron 3.5 Decision scores 66 on the Artificial Analysis Decision Index, tying for #1 among open weights decision models under 10B parameters",
+   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/77d3d7f79e0bb066396a39b9eeabb9a88d28f615-4800x4800.png?w=1200&auto=format",
+   "published": "2026-12-15T00:00:00+00:00"
   }
  },
  "pending": [
   {
-   "id": "9659e5e6769e7d85",
+   "id": "ba2aeecae33d96a7",
    "item": {
-    "id": "9659e5e6769e7d85",
-    "title": "New York Times signs expanded AI content deal with Google",
-    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/new-york-times-signs-expanded-ai-content-deal-with-google/articleshow/136764069.cms",
-    "source": "The Economic Times",
-    "image": "https://img.etimg.com/photo/msid-136764069,imgsize-5630443.cms",
-    "snippet": "The New York Times said on Tuesday it would allow Google to use its content in the tech company's AI products and services under an expanded licensing agreement, the latest in a",
-    "published": "2026-12-15T15:24:12+00:00",
+    "id": "ba2aeecae33d96a7",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "source": "Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/AXHimHKaUOJ24Bl6fAsxP.png",
+    "snippet": "In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation. We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person. We did no teleoperation ourselves: the two tasks come from a custom MuJoCo simulation, a scripted expert and a video model, with no demonstration of either task ever recorded on the real arm. Two real runs, each controlled end to end by the model. Each clip shows the front camera on the left (a Logitech C920 webcam looking down at the desk) and the wrist camera on the right. Those two images and a text instruction are all the model gets. The model was served on board, on a Jetson Orin Nano …",
+    "published": "2026-12-15T15:47:52+00:00",
     "images": true,
-    "category": "news",
-    "source_cap": 3
+    "category": "primary",
+    "source_cap": 4
    },
    "related": [],
    "importance": 8,
    "urgency": "timely",
-   "headline": "The New York Times signs expanded AI content deal with Google",
-   "post": "The New York Times has signed an expanded licensing agreement allowing Google to use its published content across AI products and services.",
-   "editor_note": "Check if financial terms or duration of the expanded Google licensing agreement were disclosed by either company.",
+   "headline": "Hugging Face runs physical robot arm from Jetson Orin Nano",
+   "post": "Hugging Face ran a physical robot arm from an 8 GB Jetson Orin Nano Super using skills learned entirely in simulation. The model handled picking up a pen and handing over a snack bar.",
+   "editor_note": "Verify if the task required any real-world teleoperation training data. The source states zero real-arm demonstrations were used.",
    "tag": [
-    "The New York Times",
-    "Google"
+    "Hugging Face"
    ],
    "region": "global",
-   "support": 0.9,
-   "published_at": "2026-12-15T15:24:12+00:00",
-   "first_seen_at": "2026-12-15T15:31:09.375153+00:00",
-   "expires_at": "2026-12-17T03:24:12+00:00",
-   "decision": 1.93,
-   "priority": 8.666003,
-   "selection_reason": "Time-sensitive story; waiting 0.7h"
+   "support": 0.94,
+   "published_at": "2026-12-15T15:47:52+00:00",
+   "first_seen_at": "2026-12-15T16:31:14.288101+00:00",
+   "expires_at": "2026-12-17T15:47:52+00:00",
+   "decision": 1.42,
+   "priority": 8.458274,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "a914997cff1f97cb",
+   "item": {
+    "id": "a914997cff1f97cb",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "source": "Hugging Face",
+    "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
+    "snippet": "On October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters is still too much for microcontrollers, wearables, toys, cars, browsers and older phones. Today we open-source three much smaller English models, down to an 11.5 MB download, more than 5x smaller. You can design custom voices from a text description or clone one from a short recording in Gradium Studio, then download it for Phonon. No other model this small lets you choose your own voice with that much flexibility (as far as we know). Smaller, and better: on our hard sentences (numbers, dates, currencies, names), Phonon 13M makes fewer errors than the October Phonon 31M (1.83% vs 2.08% word error rate), and it sounds more natural too: in our blin…",
+    "published": "2026-12-15T00:00:00+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Gradium Phonon open-sources smaller text-to-speech models",
+   "post": "Gradium open-sourced three text-to-speech models ranging from 11.5 MB to 22 MB in size. The 13M parameter model recorded a word error rate of 1.83 percent on test sentences.",
+   "editor_note": "Check license terms and whether offline voice cloning is fully supported in the open-source release.",
+   "tag": [
+    "Gradium"
+   ],
+   "region": "global",
+   "support": 0.87,
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "first_seen_at": "2026-12-15T16:31:14.288101+00:00",
+   "expires_at": "2026-12-17T00:00:00+00:00",
+   "decision": 1.36,
+   "priority": 6.609153,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [
@@ -5792,6 +5840,15 @@
    "title": "Irregular Triples Valuation to $1.5 Billion in Fundraising",
    "summary": "Irregular, an Israeli startup that does security testing for artificial intelligence companies, said it more than tripled its valuation to $1.5 billion in a fundraising round as alarm grows over AI-powered cyberattacks.",
    "queued_at": "2026-12-15T15:45:52.268306+00:00",
+   "long": true
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/new-york-times-signs-expanded-ai-content-deal-with-google/articleshow/136764069.cms",
+   "source": "The Economic Times",
+   "kind": "takes",
+   "title": "New York Times signs expanded AI content deal with Google",
+   "summary": "The New York Times said on Tuesday it would allow Google to use its content in the tech company's AI products and services under an expanded licensing agreement, the latest in a",
+   "queued_at": "2026-12-15T16:31:14.288101+00:00",
    "long": true
   }
  ],
@@ -6296,66 +6353,6 @@
   "takes": 50
  },
  "triage": {
-  "d61a1e50e1b7ee66": {
-   "imp": 1.73,
-   "ai": 0.95,
-   "ts": "2026-12-07T16:31:00.874508+00:00"
-  },
-  "51aa43d555025525": {
-   "imp": 1.11,
-   "ai": null,
-   "ts": "2026-12-07T16:31:00.874508+00:00"
-  },
-  "007e03f65aa51228": {
-   "imp": 0.15,
-   "ai": null,
-   "ts": "2026-12-07T16:31:00.874508+00:00"
-  },
-  "3512e873a6fb1ed4": {
-   "imp": 0.29,
-   "ai": null,
-   "ts": "2026-12-07T16:31:00.874508+00:00"
-  },
-  "44da750797d36d67": {
-   "imp": 0.27,
-   "ai": null,
-   "ts": "2026-12-07T16:31:00.874508+00:00"
-  },
-  "edd33ae5f1c4203b": {
-   "imp": 0.56,
-   "ai": null,
-   "ts": "2026-12-07T16:31:00.874508+00:00"
-  },
-  "9670c5327bcff901": {
-   "imp": 0.59,
-   "ai": null,
-   "ts": "2026-12-07T16:31:00.874508+00:00"
-  },
-  "4945a78c422effa8": {
-   "imp": 0.58,
-   "ai": null,
-   "ts": "2026-12-07T16:31:00.874508+00:00"
-  },
-  "5d94d1309a87ee52": {
-   "imp": 0.76,
-   "ai": null,
-   "ts": "2026-12-07T16:31:00.874508+00:00"
-  },
-  "871e7b1ed8e64258": {
-   "imp": 0.76,
-   "ai": null,
-   "ts": "2026-12-07T16:31:00.874508+00:00"
-  },
-  "2b3ff94d57d2d714": {
-   "imp": 0.9,
-   "ai": null,
-   "ts": "2026-12-07T16:31:00.874508+00:00"
-  },
-  "298fa499bc04a4d7": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-12-07T16:31:00.874508+00:00"
-  },
   "81ebd6d6bb04a6c3": {
    "imp": 2.46,
    "ai": 0.98,
@@ -27985,6 +27982,31 @@
    "imp": 0.06,
    "ai": 0.02,
    "ts": "2026-12-15T16:15:53.709051+00:00"
+  },
+  "b95e6ed4999cb077": {
+   "imp": 1.35,
+   "ai": null,
+   "ts": "2026-12-15T16:31:14.288101+00:00"
+  },
+  "c36efaf2a10a3f8c": {
+   "imp": 1.61,
+   "ai": null,
+   "ts": "2026-12-15T16:31:14.288101+00:00"
+  },
+  "6b35e0ec0ef330ff": {
+   "imp": 0.04,
+   "ai": 0.03,
+   "ts": "2026-12-15T16:31:14.288101+00:00"
+  },
+  "b5de118d689c75c8": {
+   "imp": 0.12,
+   "ai": 0.04,
+   "ts": "2026-12-15T16:31:14.288101+00:00"
+  },
+  "28b49f78ce5e2872": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-15T16:31:14.288101+00:00"
   }
  },
  "x_drafts": {
@@ -29172,6 +29194,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T15:45:52.268306+00:00"
+  },
+  "9659e5e6769e7d85": {
+   "headline": "The New York Times signs expanded AI content deal with Google",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/new-york-times-signs-expanded-ai-content-deal-with-google/articleshow/136764069.cms",
+   "post": "The New York Times has signed an expanded licensing agreement allowing Google to use its published content across AI products and services.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T16:31:14.288101+00:00"
   }
  }
 }
