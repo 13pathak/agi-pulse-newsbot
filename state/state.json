@@ -1,7 +1,5 @@
 {
  "seen": {
-  "861ead37fa261382": "2026-12-08T06:01:13.200191+00:00",
-  "c97eb997858ae8cc": "2026-12-08T06:01:13.200191+00:00",
   "cdef2e714fcab4c8": "2026-12-08T06:31:04.888546+00:00",
   "24ae0774f5627710": "2026-12-08T06:31:04.888546+00:00",
   "e7d8a5ccc43f0fa1": "2026-12-08T06:31:04.888546+00:00",
@@ -1666,7 +1664,12 @@
   "8eeabf29631aa6b7": "2026-12-15T05:45:48.781638+00:00",
   "5d69d381fe0706b1": "2026-12-15T05:45:48.781638+00:00",
   "30e5fb7f756f1ce3": "2026-12-15T05:45:48.781638+00:00",
-  "c36edd6a11f25eba": "2026-12-15T05:45:48.781638+00:00"
+  "c36edd6a11f25eba": "2026-12-15T05:45:48.781638+00:00",
+  "f00a61d1be6053c4": "2026-12-15T06:01:18.353524+00:00",
+  "0f5d5ee102556a9f": "2026-12-15T06:01:18.353524+00:00",
+  "9d42f2d46a1aa05a": "2026-12-15T06:01:18.353524+00:00",
+  "3ab040686050c41b": "2026-12-15T06:01:18.353524+00:00",
+  "0002f16a746996b0": "2026-12-15T06:01:18.353524+00:00"
  },
  "covered": [
   {
@@ -2449,11 +2452,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4113043903366919?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "DeepSeek upgrades workhorse AI model using Nvidia and Huawei chips",
+   "ts": "2026-12-15T06:01:18.353524+00:00",
+   "importance": 9,
+   "decision": 2.58,
+   "support": 0.77,
+   "post": "DeepSeek has upgraded its workhorse AI model using both Nvidia and Huawei Technologies chips. The Chinese startup released the update following prior development work.",
+   "source": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?mod=rss_Technology",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 34
+  "count": 35
  },
  "pages": {
   "https://openai.com/business/customer-stories/gondola": {
@@ -5473,8 +5487,8 @@
    "first_seen_at": "2026-12-15T05:31:08.325236+00:00",
    "expires_at": "2026-12-19T00:00:00+00:00",
    "decision": 1.33,
-   "priority": 6.898582,
-   "selection_reason": "Editorial importance"
+   "priority": 6.912031,
+   "selection_reason": "Editorial importance; waiting 0.5h"
   }
  ],
  "details_queue": [],
@@ -5984,12 +5998,13 @@
   "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html": "2026-12-15T05:01:19.918225+00:00",
   "https://36kr.com/newsflashes/4113021293987335?f=rss": "2026-12-15T05:16:02.510038+00:00",
   "https://www.leiphone.com/category/industrynews/goQtpZFHRVAwdb7j.html": "2026-12-15T05:31:08.325236+00:00",
-  "https://36kr.com/newsflashes/4113043903366919?f=rss": "2026-12-15T05:45:48.781638+00:00"
+  "https://36kr.com/newsflashes/4113043903366919?f=rss": "2026-12-15T05:45:48.781638+00:00",
+  "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?mod=rss_Technology": "2026-12-15T06:01:18.353524+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 34
+  "takes": 35
  },
  "triage": {
   "5062478d6134ebad": {
@@ -27676,6 +27691,41 @@
    "imp": 0.07,
    "ai": 0.02,
    "ts": "2026-12-15T05:45:48.781638+00:00"
+  },
+  "0002f16a746996b0": {
+   "imp": 2.58,
+   "ai": 0.97,
+   "ts": "2026-12-15T06:01:18.353524+00:00"
+  },
+  "0f5d5ee102556a9f": {
+   "imp": 2.61,
+   "ai": 0.97,
+   "ts": "2026-12-15T06:01:18.353524+00:00"
+  },
+  "3ab040686050c41b": {
+   "imp": 2.21,
+   "ai": 0.97,
+   "ts": "2026-12-15T06:01:18.353524+00:00"
+  },
+  "9d42f2d46a1aa05a": {
+   "imp": 1.76,
+   "ai": 0.94,
+   "ts": "2026-12-15T06:01:18.353524+00:00"
+  },
+  "f00a61d1be6053c4": {
+   "imp": 1.17,
+   "ai": null,
+   "ts": "2026-12-15T06:01:18.353524+00:00"
+  },
+  "7b54484bcdd4e7f9": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-15T06:01:18.353524+00:00"
+  },
+  "4f7336a8ff8e162c": {
+   "imp": 0.04,
+   "ai": 0.03,
+   "ts": "2026-12-15T06:01:18.353524+00:00"
   }
  },
  "x_drafts": {
@@ -28627,6 +28677,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T05:45:48.781638+00:00"
+  },
+  "0002f16a746996b0": {
+   "headline": "DeepSeek upgrades workhorse AI model using Nvidia and Huawei chips",
+   "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?mod=rss_Technology",
+   "post": "DeepSeek has upgraded its workhorse AI model using both Nvidia and Huawei Technologies chips. The Chinese startup released the update following prior development work.",
+   "takes": [
+    "DeepSeek shipped a model upgrade built on Nvidia and Huawei hardware. Granting that mixed clusters work in labs, running them at scale on real workloads is unproven.",
+    "Mixed silicon works if the interconnect holds up. DeepSeek just upgraded its workhorse model using a mix of Nvidia and Huawei chips.",
+    "How did they manage the interconnect bottlenecks between Nvidia and Huawei silicon? DeepSeek upgraded its workhorse model using both chip brands."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T06:01:18.353524+00:00"
   }
  }
 }
