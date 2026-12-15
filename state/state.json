@@ -1669,7 +1669,9 @@
   "0f5d5ee102556a9f": "2026-12-15T06:01:18.353524+00:00",
   "9d42f2d46a1aa05a": "2026-12-15T06:01:18.353524+00:00",
   "3ab040686050c41b": "2026-12-15T06:01:18.353524+00:00",
-  "0002f16a746996b0": "2026-12-15T06:01:18.353524+00:00"
+  "0002f16a746996b0": "2026-12-15T06:01:18.353524+00:00",
+  "6369f091bc9a536e": "2026-12-15T06:15:52.205186+00:00",
+  "7eeea3425cf06530": "2026-12-15T06:15:52.205186+00:00"
  },
  "covered": [
   {
@@ -2463,11 +2465,22 @@
    "source": "The Wall Street Journal",
    "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?mod=rss_Technology",
    "category": "news"
+  },
+  {
+   "headline": "Physion Labs introduces NexTron training engine",
+   "ts": "2026-12-15T06:15:52.205186+00:00",
+   "importance": 7,
+   "decision": 1.33,
+   "support": 0.95,
+   "post": "Physion Labs has introduced NexTron, a GPU-agnostic training engine. A new paper reports the engine achieved up to 54.9 percent model FLOPs utilization on NVIDIA H100 GPUs across fourteen open models.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.20313",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 35
+  "count": 36
  },
  "pages": {
   "https://openai.com/business/customer-stories/gondola": {
@@ -5454,43 +5467,7 @@
    "published": "2026-05-29T12:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "7eeea3425cf06530",
-   "item": {
-    "id": "7eeea3425cf06530",
-    "title": "NexTron: Next-Generation Training Engine for Frontier Models",
-    "url": "https://arxiv.org/abs/2612.20313",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: Physion Labs Corporation. Authors: Zhengqing Yuan, Jiahao Li, Qin Zhang. Upvotes: 20. Abstract: The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6times the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4times that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44times the throughput of ROCm + Megatron, and 1.22--1.67times its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3times the GRPO iteration thro…",
-    "published": "2026-12-15T00:00:00+00:00",
-    "upvotes": 20,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20313.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Physion Labs introduces NexTron training engine",
-   "post": "Physion Labs has introduced NexTron, a GPU-agnostic training engine. A new paper reports the engine achieved up to 54.9 percent model FLOPs utilization on NVIDIA H100 GPUs across fourteen open models.",
-   "editor_note": "Check benchmark details and GPU scale mentioned in the Physion Labs paper abstract.",
-   "tag": [
-    "Physion Labs",
-    "Zhengqing Yuan"
-   ],
-   "region": "global",
-   "support": 0.95,
-   "published_at": "2026-12-15T00:00:00+00:00",
-   "first_seen_at": "2026-12-15T05:31:08.325236+00:00",
-   "expires_at": "2026-12-19T00:00:00+00:00",
-   "decision": 1.33,
-   "priority": 6.912031,
-   "selection_reason": "Editorial importance; waiting 0.5h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": "2026-12-01T01:09:17.946502+00:00",
@@ -5999,94 +5976,15 @@
   "https://36kr.com/newsflashes/4113021293987335?f=rss": "2026-12-15T05:16:02.510038+00:00",
   "https://www.leiphone.com/category/industrynews/goQtpZFHRVAwdb7j.html": "2026-12-15T05:31:08.325236+00:00",
   "https://36kr.com/newsflashes/4113043903366919?f=rss": "2026-12-15T05:45:48.781638+00:00",
-  "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?mod=rss_Technology": "2026-12-15T06:01:18.353524+00:00"
+  "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?mod=rss_Technology": "2026-12-15T06:01:18.353524+00:00",
+  "https://arxiv.org/abs/2612.20313": "2026-12-15T06:15:52.205186+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 35
+  "takes": 36
  },
  "triage": {
-  "5062478d6134ebad": {
-   "imp": 1.33,
-   "ai": null,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "9bdb4bb7fdc0d809": {
-   "imp": 1.65,
-   "ai": 0.95,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "6426b53009361676": {
-   "imp": 1.69,
-   "ai": 0.9,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "ba7f84ea2111ce62": {
-   "imp": 0.95,
-   "ai": 0.24,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "5248a30f4bfd5502": {
-   "imp": 0.75,
-   "ai": 0.85,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "f142efa50b96e7b4": {
-   "imp": 1.1,
-   "ai": 0.31,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "f3fa86778c296426": {
-   "imp": 1.91,
-   "ai": 0.94,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "585da181025520c5": {
-   "imp": 1.37,
-   "ai": null,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "279c06314bc4bd41": {
-   "imp": 0.52,
-   "ai": 0.12,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "9c25225efc032751": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "e6ed6f47753e567f": {
-   "imp": 0.23,
-   "ai": 0.04,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "87981fb2651a48a6": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "304b6a65f3427953": {
-   "imp": 0.17,
-   "ai": 0.03,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "36085ff568940c33": {
-   "imp": 0.22,
-   "ai": 0.04,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "200868cb4964fd49": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
-  "0d79105bddbb51e3": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-07T06:15:45.284829+00:00"
-  },
   "371ca5fc66c04052": {
    "imp": 1.88,
    "ai": 0.94,
@@ -27726,6 +27624,31 @@
    "imp": 0.04,
    "ai": 0.03,
    "ts": "2026-12-15T06:01:18.353524+00:00"
+  },
+  "6369f091bc9a536e": {
+   "imp": 1.43,
+   "ai": 0.93,
+   "ts": "2026-12-15T06:15:52.205186+00:00"
+  },
+  "cea1ce4f5d4f3148": {
+   "imp": 0.14,
+   "ai": 0.03,
+   "ts": "2026-12-15T06:15:52.205186+00:00"
+  },
+  "0f2e39a4dd7e1af5": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-15T06:15:52.205186+00:00"
+  },
+  "8c341a82114b8575": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-15T06:15:52.205186+00:00"
+  },
+  "96a8ade042b85091": {
+   "imp": 0.24,
+   "ai": 0.04,
+   "ts": "2026-12-15T06:15:52.205186+00:00"
   }
  },
  "x_drafts": {
@@ -28690,6 +28613,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T06:01:18.353524+00:00"
+  },
+  "7eeea3425cf06530": {
+   "headline": "Physion Labs introduces NexTron training engine",
+   "url": "https://arxiv.org/abs/2612.20313",
+   "post": "Physion Labs has introduced NexTron, a GPU-agnostic training engine. A new paper reports the engine achieved up to 54.9 percent model FLOPs utilization on NVIDIA H100 GPUs across fourteen open models.",
+   "takes": [
+    "Physion Labs pushed NexTron to train a 2.8T model at a million-token context length. The paper skips power draw numbers for all that host RAM shuffling.",
+    "Physion Labs claims NexTron beats Megatron Core by up to 21.4x. Real-world cluster latency at scale usually tells a messier story.",
+    "Physion Labs built NexTron to offload persistent states to host RAM, which sounds clever until you hit PCI bus bandwidth walls."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20313.png",
+   "ts": "2026-12-15T06:15:52.205186+00:00"
   }
  }
 }
