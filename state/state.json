@@ -1,12 +1,5 @@
 {
  "seen": {
-  "554819691c69c960": "2026-12-08T20:01:26.951817+00:00",
-  "75868dfac9d31446": "2026-12-08T20:01:26.951817+00:00",
-  "9a9e5e58b443c712": "2026-12-08T20:01:26.951817+00:00",
-  "b24393802793c0f0": "2026-12-08T20:01:26.951817+00:00",
-  "acf59a98276e4001": "2026-12-08T20:01:26.951817+00:00",
-  "6ee2db711f2dcb5d": "2026-12-08T20:01:26.951817+00:00",
-  "34908e4f426c9803": "2026-12-08T20:01:26.951817+00:00",
   "01364f2b70e809b8": "2026-12-08T20:15:45.821378+00:00",
   "58d43a2cd77d027c": "2026-12-08T20:15:45.821378+00:00",
   "12de874bbb95a722": "2026-12-08T20:15:45.821378+00:00",
@@ -1711,7 +1704,11 @@
   "94b54823de061efb": "2026-12-15T19:45:53.118711+00:00",
   "3765540da7d1ce82": "2026-12-15T19:45:53.118711+00:00",
   "167479ad78065c84": "2026-12-15T19:45:53.118711+00:00",
-  "4afa42db7b1f7a2c": "2026-12-15T19:45:53.118711+00:00"
+  "4afa42db7b1f7a2c": "2026-12-15T19:45:53.118711+00:00",
+  "b68be167f1889800": "2026-12-15T20:01:38.946308+00:00",
+  "319f9605f97eff3e": "2026-12-15T20:01:38.946308+00:00",
+  "8084db0a1cc2ddb9": "2026-12-15T20:01:38.946308+00:00",
+  "c431160b015c0d84": "2026-12-15T20:01:38.946308+00:00"
  },
  "covered": [
   {
@@ -2769,11 +2766,22 @@
    "source": "METR",
    "url": "https://metr.org/blog/2026-12-15-monitorability/",
    "category": "research"
+  },
+  {
+   "headline": "DeepSeek releases V4.1 Flash 1214 model with top leaderboard rank",
+   "ts": "2026-12-15T20:01:38.946308+00:00",
+   "importance": 7,
+   "decision": 2.21,
+   "support": 0.8,
+   "post": "DeepSeek released the Deepseek V4.1 Flash 1214 open-weights model. It solved 37 of 100 hacking tasks on the Blackbox Arena leaderboard at $1.08 per solution.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 2
+  "count": 3
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510369.html": {
@@ -5764,38 +5772,6 @@
  },
  "pending": [
   {
-   "id": "c431160b015c0d84",
-   "item": {
-    "id": "c431160b015c0d84",
-    "title": "Deepseek's newest model beat rivals on hacking performance and price",
-    "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-    "source": "The Decoder",
-    "image": "",
-    "snippet": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The article Deepseek's newest model beat rivals on hacking performance and price appeared first on The De…",
-    "published": "2026-12-15T18:47:30+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "DeepSeek releases V4.1 Flash 1214 model with top leaderboard rank",
-   "post": "DeepSeek released the Deepseek V4.1 Flash 1214 open-weights model. It solved 37 of 100 hacking tasks on the Blackbox Arena leaderboard at $1.08 per solution.",
-   "editor_note": "Verify safety refusal criteria and test parameters on the Blackbox Arena leaderboard.",
-   "tag": [
-    "DeepSeek"
-   ],
-   "region": "china",
-   "support": 0.8,
-   "published_at": "2026-12-15T18:47:30+00:00",
-   "first_seen_at": "2026-12-15T19:45:53.118711+00:00",
-   "expires_at": "2026-12-17T06:47:30+00:00",
-   "decision": 2.21,
-   "priority": 8.209636,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
-  },
-  {
    "id": "169888abbaf4f615",
    "item": {
     "id": "169888abbaf4f615",
@@ -5824,7 +5800,7 @@
    "first_seen_at": "2026-12-15T19:45:53.118711+00:00",
    "expires_at": "2026-12-17T07:20:13+00:00",
    "decision": 1.86,
-   "priority": 7.608116,
+   "priority": 7.617239,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -5856,7 +5832,7 @@
    "first_seen_at": "2026-12-15T19:45:53.118711+00:00",
    "expires_at": "2026-12-17T07:27:47+00:00",
    "decision": 1.54,
-   "priority": 7.504953,
+   "priority": 7.514075,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -5888,8 +5864,8 @@
    "first_seen_at": "2026-12-15T16:31:14.288101+00:00",
    "expires_at": "2026-12-17T00:00:00+00:00",
    "decision": 1.36,
-   "priority": 6.744325,
-   "selection_reason": "Editorial importance; waiting 3.2h"
+   "priority": 6.755272,
+   "selection_reason": "Editorial importance; waiting 3.5h"
   },
   {
    "id": "1c1029e3ac6adc66",
@@ -5920,8 +5896,8 @@
    "first_seen_at": "2026-12-15T17:45:54.487433+00:00",
    "expires_at": "2026-12-17T00:00:00+00:00",
    "decision": 1.43,
-   "priority": 6.689877,
-   "selection_reason": "Editorial importance; waiting 2.0h"
+   "priority": 6.700824,
+   "selection_reason": "Editorial importance; waiting 2.3h"
   }
  ],
  "details_queue": [],
@@ -6427,39 +6403,15 @@
   "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": "2026-12-15T19:16:20.623679+00:00",
   "https://openai.com/business/customer-stories/meesho-code-review-codex": "2026-12-15T19:16:20.623679+00:00",
   "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-15T19:31:38.759980+00:00",
-  "https://metr.org/blog/2026-12-15-monitorability": "2026-12-15T19:45:53.118711+00:00"
+  "https://metr.org/blog/2026-12-15-monitorability": "2026-12-15T19:45:53.118711+00:00",
+  "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price": "2026-12-15T20:01:38.946308+00:00"
  },
  "details_daily": {
   "date": "2026-12-16",
   "count": 0,
-  "takes": 11
+  "takes": 12
  },
  "triage": {
-  "8b2c2c80c2fe1a6a": {
-   "imp": 1.48,
-   "ai": 0.88,
-   "ts": "2026-12-07T20:01:12.387839+00:00"
-  },
-  "7c87fe03d8106d52": {
-   "imp": 1.79,
-   "ai": 0.74,
-   "ts": "2026-12-07T20:01:12.387839+00:00"
-  },
-  "0cdabb83f2b06203": {
-   "imp": 1.91,
-   "ai": 0.92,
-   "ts": "2026-12-07T20:01:12.387839+00:00"
-  },
-  "7e5c1a668624447f": {
-   "imp": 1.63,
-   "ai": 0.82,
-   "ts": "2026-12-07T20:01:12.387839+00:00"
-  },
-  "6305fe6b2b9abd63": {
-   "imp": 0.21,
-   "ai": 0.05,
-   "ts": "2026-12-07T20:01:12.387839+00:00"
-  },
   "7baa63113bf3bade": {
    "imp": 1.64,
    "ai": 0.88,
@@ -28239,6 +28191,36 @@
    "imp": 0.12,
    "ai": 0.03,
    "ts": "2026-12-15T19:45:53.118711+00:00"
+  },
+  "8084db0a1cc2ddb9": {
+   "imp": 1.15,
+   "ai": null,
+   "ts": "2026-12-15T20:01:38.946308+00:00"
+  },
+  "b68be167f1889800": {
+   "imp": 1.84,
+   "ai": null,
+   "ts": "2026-12-15T20:01:38.946308+00:00"
+  },
+  "76e880f1a93f5297": {
+   "imp": 0.68,
+   "ai": 0.1,
+   "ts": "2026-12-15T20:01:38.946308+00:00"
+  },
+  "319f9605f97eff3e": {
+   "imp": 1.16,
+   "ai": 0.84,
+   "ts": "2026-12-15T20:01:38.946308+00:00"
+  },
+  "be68ba416fce3e77": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-15T20:01:38.946308+00:00"
+  },
+  "e6f8fd0643089a3f": {
+   "imp": 0.33,
+   "ai": 0.07,
+   "ts": "2026-12-15T20:01:38.946308+00:00"
   }
  },
  "x_drafts": {
@@ -29601,6 +29583,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T19:45:53.118711+00:00"
+  },
+  "c431160b015c0d84": {
+   "headline": "DeepSeek releases V4.1 Flash 1214 model with top leaderboard rank",
+   "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+   "post": "DeepSeek released the Deepseek V4.1 Flash 1214 open-weights model. It solved 37 of 100 hacking tasks on the Blackbox Arena leaderboard at $1.08 per solution.",
+   "takes": [
+    "Deepseek V4.1 Flash 1214 ranked first in Blackbox Arena tests by solving 37 out of 100 hacking tasks. But benchmark environments do not mirror real enterprise networks, where custom security controls and unpatched legacy systems break standardized exploit scripts.",
+    "Deepseek V4.1 Flash 1214 genuinely leads Blackbox Arena benchmarks by solving 37 of 100 cyber tasks at $1.08 per solution. However, top scores in access control tests do not prove the model can discover zero-day vulnerabilities in complex, multi-layered codebases.",
+    "Deepseek V4.1 Flash 1214 solved 37 of 100 hacking tasks at $1.08 each. Defense teams now face automated exploit scripts running at minimal cost."
+   ],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/bb_arena_hack_deepseek.png",
+   "ts": "2026-12-15T20:01:38.946308+00:00"
   }
  }
 }
