@@ -1,10 +1,5 @@
 {
  "seen": {
-  "a1ad70ee325e3708": "2026-12-08T00:15:43.987656+00:00",
-  "8af1ea74027435a7": "2026-12-08T00:15:43.987656+00:00",
-  "d7e66166dfabb6e9": "2026-12-08T00:15:43.987656+00:00",
-  "d29f285c6b1a958b": "2026-12-08T00:15:43.987656+00:00",
-  "dc9add28d463fc5f": "2026-12-08T00:15:43.987656+00:00",
   "1b5afc5e4f8dbb18": "2026-12-08T00:31:01.800430+00:00",
   "3ce8ade8c459efcf": "2026-12-08T00:31:01.800430+00:00",
   "0d2ebfa1be6f8e86": "2026-12-08T00:31:01.800430+00:00",
@@ -1653,7 +1648,11 @@
   "613147135303e1a1": "2026-12-15T00:01:28.579756+00:00",
   "9e70abb82b50ceea": "2026-12-15T00:01:28.579756+00:00",
   "5d947c1587bcc75a": "2026-12-15T00:01:28.579756+00:00",
-  "a3e56ad4ab5fad0f": "2026-12-15T00:01:28.579756+00:00"
+  "a3e56ad4ab5fad0f": "2026-12-15T00:01:28.579756+00:00",
+  "b14c2b6f4293d599": "2026-12-15T00:15:54.025254+00:00",
+  "ca498dd151df83aa": "2026-12-15T00:15:54.025254+00:00",
+  "15b7068f13304cc5": "2026-12-15T00:15:54.025254+00:00",
+  "87944c5865840196": "2026-12-15T00:15:54.025254+00:00"
  },
  "covered": [
   {
@@ -2271,19 +2270,24 @@
    "source": "ElevenLabs",
    "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
    "category": "primary"
+  },
+  {
+   "headline": "OpenAI releases GPT-6.3 Astra multimodal model",
+   "ts": "2026-12-15T00:15:54.025254+00:00",
+   "importance": 9,
+   "decision": 1.81,
+   "support": 0.92,
+   "post": "OpenAI has released the GPT-6.3 Astra model. The system directly perceives dynamic sights and sounds and understands audio-visual correspondence.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4112720939648772?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 19
+  "count": 20
  },
  "pages": {
-  "https://deepmind.google/blog/introducing-gemini-4-hydrogen/": {
-   "title": "Introducing Gemini 4 Hydrogen",
-   "desc": "Today, we’re introducing Gemini 4 Hydrogen, our daily driver for agentic workflows",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-hydrogen__key-art__lockup__16-9.width-1300.jpg",
-   "published": "2026-11-12T18:00:00+00:00"
-  },
   "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
    "desc": "A Blog post by IBM Granite on Hugging Face",
@@ -5261,9 +5265,48 @@
    "desc": "An AI capability index built on lower-quality benchmark data scores today's best model at 168 instead of 172, a gap of about three months of frontier progress.",
    "image": "https://epoch.ai/assets/images/data-insights/naive-eci-frontier/t-naive-eci-frontier.png",
    "published": "2026-12-14T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/mixi-codex": {
+   "title": "How teams across MIXI build software with Codex",
+   "desc": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-04T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "118e0743a3fae44e",
+   "item": {
+    "id": "118e0743a3fae44e",
+    "title": "Cloudflare Announces $8.6 Billion Deal With Unnamed Customer",
+    "url": "https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer",
+    "source": "The Information",
+    "image": "",
+    "snippet": "Cloudflare shares rose more than 5% in after-hours trading following its announcement of a seven-year, $8.6 billion agreement with a “leading U.S.-based AI company” that it didn’t name. The vast majority of the deal—$7.9 billion—is for CPU compute capacity, while the rest is for cloud ...",
+    "published": "2026-12-15T00:07:49+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Cloudflare signs 8.6 billion dollar compute deal",
+   "post": "Cloudflare has announced a seven-year, 8.6 billion dollar agreement with an unnamed US AI company. The majority of the deal, valued at 7.9 billion dollars, is for CPU compute capacity.",
+   "editor_note": "Check if the identity of the customer has been disclosed in subsequent updates.",
+   "tag": [
+    "Cloudflare"
+   ],
+   "region": "global",
+   "support": 0.93,
+   "published_at": "2026-12-15T00:07:49+00:00",
+   "first_seen_at": "2026-12-15T00:15:54.025254+00:00",
+   "expires_at": "2026-12-16T12:07:49+00:00",
+   "decision": 1.86,
+   "priority": 8.616258,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": "2026-12-01T01:09:17.946502+00:00",
@@ -5756,39 +5799,15 @@
   "https://huggingface.co/blog/ibm-research/programmatic-inference": "2026-12-14T23:01:21.031922+00:00",
   "https://36kr.com/newsflashes/4112650320512768?f=rss": "2026-12-14T23:15:50.759008+00:00",
   "https://36kr.com/newsflashes/4112217895667461?f=rss": "2026-12-14T23:31:25.444613+00:00",
-  "https://elevenlabs.io/blog/eleven-dubbing-v2-5": "2026-12-15T00:01:28.579756+00:00"
+  "https://elevenlabs.io/blog/eleven-dubbing-v2-5": "2026-12-15T00:01:28.579756+00:00",
+  "https://36kr.com/newsflashes/4112720939648772?f=rss": "2026-12-15T00:15:54.025254+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 19
+  "takes": 20
  },
  "triage": {
-  "4ba0977a2ec152f3": {
-   "imp": 0.28,
-   "ai": 0.07,
-   "ts": "2026-12-07T00:15:48.338159+00:00"
-  },
-  "6defc18de0273a46": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-07T00:15:48.338159+00:00"
-  },
-  "bed7c0a7bf6ed175": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-07T00:15:48.338159+00:00"
-  },
-  "c67577544e86b169": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-07T00:15:48.338159+00:00"
-  },
-  "37783d608883d9bf": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-07T00:15:48.338159+00:00"
-  },
   "69964864add058c2": {
    "imp": 0.3,
    "ai": 0.15,
@@ -27413,6 +27432,61 @@
    "imp": 0.1,
    "ai": 0.02,
    "ts": "2026-12-15T00:01:28.579756+00:00"
+  },
+  "118e0743a3fae44e": {
+   "imp": 1.86,
+   "ai": 0.85,
+   "ts": "2026-12-15T00:15:54.025254+00:00"
+  },
+  "ca498dd151df83aa": {
+   "imp": 1.81,
+   "ai": 0.94,
+   "ts": "2026-12-15T00:15:54.025254+00:00"
+  },
+  "15b7068f13304cc5": {
+   "imp": 1.2,
+   "ai": 0.73,
+   "ts": "2026-12-15T00:15:54.025254+00:00"
+  },
+  "87944c5865840196": {
+   "imp": 1.81,
+   "ai": 0.62,
+   "ts": "2026-12-15T00:15:54.025254+00:00"
+  },
+  "b14c2b6f4293d599": {
+   "imp": 0.76,
+   "ai": null,
+   "ts": "2026-12-15T00:15:54.025254+00:00"
+  },
+  "9e3827857ac796cf": {
+   "imp": 0.22,
+   "ai": 0.05,
+   "ts": "2026-12-15T00:15:54.025254+00:00"
+  },
+  "bf44207cecd2ecad": {
+   "imp": 0.54,
+   "ai": 0.1,
+   "ts": "2026-12-15T00:15:54.025254+00:00"
+  },
+  "467817486ef05835": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-15T00:15:54.025254+00:00"
+  },
+  "c4546449c0aff962": {
+   "imp": 0.12,
+   "ai": 0.05,
+   "ts": "2026-12-15T00:15:54.025254+00:00"
+  },
+  "6d9e85c503824a1e": {
+   "imp": 0.19,
+   "ai": 0.04,
+   "ts": "2026-12-15T00:15:54.025254+00:00"
+  },
+  "12f4fbba9e3c4479": {
+   "imp": 0.29,
+   "ai": 0.05,
+   "ts": "2026-12-15T00:15:54.025254+00:00"
   }
  },
  "x_drafts": {
@@ -28169,6 +28243,19 @@
    "lead": "take",
    "photo": "https://elevenlabs.io/_next/image?url=https%3A%2F%2Feleven-public-cdn.elevenlabs.io%2Fpayloadcms%2Fjnquqtgfu4g-Triptych.webp&w=3840&q=80",
    "ts": "2026-12-15T00:01:28.579756+00:00"
+  },
+  "87944c5865840196": {
+   "headline": "OpenAI releases GPT-6.3 Astra multimodal model",
+   "url": "https://36kr.com/newsflashes/4112720939648772?f=rss",
+   "post": "OpenAI has released the GPT-6.3 Astra model. The system directly perceives dynamic sights and sounds and understands audio-visual correspondence.",
+   "takes": [
+    "Securities Times reported that thirty-two AI concept stocks saw daily turnover rise over ten percent since December after OpenAI launched GPT-6.3 Astra, though market values sit at 1.33 trillion yuan without clear revenue backing.",
+    "OpenAI launched GPT-6.3 Astra with direct audio and visual perception. No benchmark accuracy figures were provided for the new release.",
+    "Institutional buying in thirty-two AI stocks grew as OpenAI shipped GPT-6.3 Astra. Whether retail volume sustains this bump remains unproven."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T00:15:54.025254+00:00"
   }
  }
 }
