@@ -51,7 +51,9 @@ class SignInRequired(ClipError):
 
 
 class RateLimited(ClipError):
-    """YouTube answered HTTP 429: too many requests from this machine or account."""
+    """YouTube is refusing downloads for a while: HTTP 429, or "This content isn't available"
+    (with HTTP 403) for a video that downloaded fine minutes earlier, which is YouTube's
+    newer way of saying the same. Seen 2026-12-16 after three runs within an hour."""
 
 
 # ───────────────────────── download ─────────────────────────
@@ -106,6 +108,8 @@ def download_once(video_id: str, start: float, end: float, workdir: Path, cookie
         output = (done.stderr or done.stdout or "")
         if re.search(r"HTTP Error 429|Too Many Requests", output):
             raise RateLimited("YouTube is rate-limiting downloads right now (HTTP 429)")
+        if re.search(r"content isn.t available", output, re.I):
+            raise RateLimited("YouTube is blocking downloads for now (\"This content isn't available\")")
         error = output.strip().splitlines()
         last = next((line for line in reversed(error) if "ERROR" in line), error[-1] if error else "no output")
         log.warning("yt-dlp failed: %s", last[:300])

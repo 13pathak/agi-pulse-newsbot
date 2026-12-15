@@ -148,3 +148,12 @@ def test_rate_limit_stops_the_clips_with_one_message(tmp_path, monkeypatch):
     result = {"id": "abcdefghijk", "channel": "C", "moments": [{"start": 10}, {"start": 200}]}
     assert pc.send_clips(result, "t", "c", None, notes.append) == 0
     assert calls == [1] and len(notes) == 1 and "again in an hour" in notes[0]
+
+
+def test_content_not_available_counts_as_a_rate_limit(tmp_path):
+    # The exact output from the 2026-12-16 run (curly apostrophe included).
+    run = lambda *a, **k: Done(1, "WARNING: [youtube] RCHv_id4yJU: Unable to download API page: "
+                                  "HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)\n"
+                                  "ERROR: [youtube] RCHv_id4yJU: Video unavailable. This content isn’t available.")
+    with pytest.raises(pc.RateLimited, match="blocking downloads"):
+        pc.download("RCHv_id4yJU", 10, 70, tmp_path, "c.txt", run)
