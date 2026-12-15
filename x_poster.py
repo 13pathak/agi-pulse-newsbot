@@ -85,6 +85,74 @@ def record(action: str, key: str, choice: str, message_id: str, now: datetime,
     return path
 
 
+class NoDraft(Exception):
+    """A reply that names no draft for sure; the message says why, for Telegram."""
+
+
+def draft_letters(draft: dict) -> str:
+    """A news draft's Queue letters, as newsbot.queue_letters gives them."""
+    return "ABCDEFGH"[:len(draft["takes"])] if draft.get("takes") else "N"
+
+
+def find_draft(choice: str, sent_at: datetime, now: datetime, config_path: Path = newsbot.CONFIG_PATH,
+               state_path: Path = newsbot.STATE_PATH, book_path: Path = POSTED_PATH) -> str:
+    """The news draft a bare reply means ("B", sent from the notification's Reply, which
+    quotes nothing): the newest one delivered before the reply. Only news drafts have
+    letters, so a What's hot message or a detail pack sent after it doesn't get in the
+    way. A post can't be taken back, so anything less than certain is refused."""
+    if not re.fullmatch(r"[A-HN]", choice):
+        raise NoDraft("reply with a take's letter, like A (or N for a draft without takes).")
+    drafts = newsbot.load_state(state_path).get("x_drafts", {})
+    news = {key: draft for key, draft in drafts.items()
+            if not draft.get("kind") and datetime.fromisoformat(draft["ts"]) <= sent_at}
+    if not news:
+        raise NoDraft("no news draft to queue. Open the chat and tap 🤖 Queue.")
+    newest = max(datetime.fromisoformat(draft["ts"]) for draft in news.values())
+    max_age = timedelta(hours=float(settings(newsbot.load_config(config_path))["max_age_hours"]))
+    if now - newest > max_age:
+        raise NoDraft("the last news draft is too old to post.")
+    keys = [key for key, draft in news.items() if datetime.fromisoformat(draft["ts"]) == newest]
+    if len(keys) > 1:   # one news run's drafts share its start time: no way to tell which was meant
+        names = "\n".join(f"• <i>{html.escape(news[key]['headline'])}</i>" for key in keys)
+        raise NoDraft(f"{len(keys)} drafts arrived together:\n{names}\n"
+                      "In the chat, swipe the one you mean to reply to it, or tap its 🤖 Queue button.")
+    key = keys[0]
+    draft = news[key]
+    headline = html.escape(draft["headline"])
+    # What's hot uses the same letters: after one arrives, a bare letter may mean its topics.
+    if any(other.get("kind") == "trending" and newest < datetime.fromisoformat(other["ts"]) <= sent_at
+           for other in drafts.values()):
+        raise NoDraft(f"What's hot arrived after <i>{headline}</i>, so a letter could mean either. "
+                      "In the chat, swipe the message you mean to reply to it, or tap its 🤖 Queue button.")
+    letters = draft_letters(draft)
+    if choice not in letters:
+        has = "no takes: reply N" if letters == "N" else f"takes {letters[0]}–{letters[-1]}"
+        raise NoDraft(f"<i>{headline}</i> has {has}.")
+    if key in load_book(book_path)["posts"]:
+        raise NoDraft(f"the X poster is already done with <i>{headline}</i>.")
+    return key
+
+
+def tell_reply(key: str, choice: str, telegram, now: datetime | None = None,
+               config_path: Path = newsbot.CONFIG_PATH, state_path: Path = newsbot.STATE_PATH,
+               book_path: Path = POSTED_PATH, events_dir: Path = EVENTS_DIR) -> None:
+    """After a reply queued a draft: say which story and take, out loud (it is the only way
+    to see what a notification reply picked), with an Undo button relay/worker.js handles."""
+    now = now or datetime.now(timezone.utc)
+    s = settings(newsbot.load_config(config_path))
+    draft = newsbot.load_state(state_path).get("x_drafts", {}).get(key)
+    if not draft:
+        telegram.say(f"⏳ Queued {choice} for X\n{today_line(today_counts(now, s, book_path, events_dir))}")
+        return
+    first, _ = thread_for(draft, choice, False)
+    letters = "12345678"[:len(draft["takes"])] if draft.get("kind") == "pack" else draft_letters(draft)
+    what = "Queued for X" if choice == "N" else f"Queued {choice} for X"   # as undoRow in relay/worker.js
+    preview = first if len(first) <= 200 else first[:200].rsplit(" ", 1)[0] + "…"
+    telegram.say(f"⏳ <b>{what}</b>: <i>{html.escape(draft['headline'])}</i>\n{html.escape(preview)}\n\n"
+                 f"{today_line(today_counts(now, s, book_path, events_dir))}",
+                 buttons=[[{"text": f"⏳ {what} · tap to undo", "callback_data": f"xc:{key}:{letters}"}]])
+
+
 def latest_taps(events_dir: Path = EVENTS_DIR) -> dict[str, dict]:
     """The last tap on each draft: a Queue, or an Undo that takes it back."""
     latest = {}
@@ -630,6 +698,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--key", default="")
     ap.add_argument("--choice", default="")
     ap.add_argument("--message-id", default="")
+    ap.add_argument("--sent-at", default="",
+                    help="a reply's Telegram time (Unix seconds); with --key latest, the draft is the newest before it")
+    ap.add_argument("--tell-reply", action="store_true",
+                    help="after a reply queued a draft: say which one, with Undo (with --key and --choice)")
     ap.add_argument("--check-login", action="store_true", help="check the X login and tell Telegram")
     ap.add_argument("--dry-run", action="store_true", help="say what would be posted; post and save nothing")
     ap.add_argument("--tell-today", choices=["approve", "cancel"],
@@ -643,12 +715,29 @@ def main(argv: list[str] | None = None) -> int:
     if args.next_wait:
         print(next_wait())
         return 0
-    if args.record:
-        path = record(args.record, args.key, args.choice, args.message_id, datetime.now(timezone.utc))
-        log.info("saved %s", path.name)
-        return 0
     token, chat_id = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     telegram = Telegram(token, chat_id) if token and chat_id and not args.dry_run else Silent()
+    if args.record:
+        # The last line printed is the draft's key, for the workflow; nothing when no tap was saved.
+        now, key = datetime.now(timezone.utc), args.key
+        if key == "latest":
+            if args.record != "approve" or not args.sent_at.isdigit():
+                raise ValueError("--key latest needs approve and --sent-at")
+            try:
+                key = find_draft(args.choice, datetime.fromtimestamp(int(args.sent_at), timezone.utc), now)
+            except NoDraft as e:
+                log.info("reply not queued: %s", e)
+                telegram.say(f"⚠️ Not queued: {e}")
+                return 0
+        path = record(args.record, key, args.choice, args.message_id, now)
+        log.info("saved %s", path.name)
+        print(key)
+        return 0
+    if args.tell_reply:
+        if not KEY_RE.match(args.key) or not CHOICE_RE.match(args.choice):
+            raise ValueError("bad draft key or choice")
+        tell_reply(args.key, args.choice, telegram)
+        return 0
     if args.check_login:
         return check_login(telegram)
     if args.tell_today:

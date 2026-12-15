@@ -1,5 +1,6 @@
 """The X poster: Queue taps become posts on X, at most once each (X_POSTER.md)."""
 import json
+import re
 import sys
 import types
 from datetime import timedelta
@@ -426,3 +427,115 @@ def test_a_numbered_draft_is_posted_alone(poster):
     poster["run"]()
     assert poster["client"].posts == [("Draft two.", None, None)]
     assert xp.manual_rows(pack, [])[1][0]["text"] == "✅ Post 1 on X"
+
+
+# ───────────────────────── queueing by replying with a letter ─────────────────────────
+
+THIRD = "00112233445566ff"
+
+
+@pytest.fixture
+def replies(tmp_path):
+    """Drafts as the news runs saved them: one older, two from a later run (same start time)."""
+    cfg = tmp_path / "config.yaml"
+    cfg.write_text(yaml.safe_dump({"x_posting": {"enabled": True}}))
+    state = tmp_path / "state.json"
+    earlier = NOW - timedelta(hours=1)
+    state.write_text(json.dumps({"x_drafts": {
+        KEY: {**DRAFT, "ts": earlier.isoformat()},
+        OTHER: {**DRAFT, "headline": "Run two, first", "takes": [], "ts": NOW.isoformat()},
+        THIRD: {**DRAFT, "headline": "Run two, second", "ts": NOW.isoformat()},
+        "aaaaaaaaaaaaaaaa": {**DRAFT, "kind": "pack", "ts": (earlier + timedelta(minutes=5)).isoformat()},
+    }}))
+    book = tmp_path / "x_posted.json"
+    return lambda choice, sent_at, now=NOW + timedelta(minutes=5): xp.find_draft(
+        choice, sent_at, now, cfg, state, book), state, book
+
+
+def test_a_reply_picks_the_newest_news_draft_before_it(replies):
+    find, _, _ = replies
+    # Sent between the runs: the earlier run's draft; the detail pack after it has no letters.
+    assert find("B", NOW - timedelta(minutes=30)) == KEY
+
+
+def test_a_reply_never_picks_a_draft_saved_after_it(replies):
+    find, _, _ = replies
+    with pytest.raises(xp.NoDraft, match="no news draft"):
+        find("A", NOW - timedelta(hours=2))
+
+
+def test_drafts_that_arrived_together_are_refused_with_their_headlines(replies):
+    find, _, _ = replies
+    with pytest.raises(xp.NoDraft) as refused:
+        find("A", NOW + timedelta(minutes=1))
+    assert "Run two, first" in str(refused.value) and "Run two, second" in str(refused.value)
+
+
+def test_a_letter_the_draft_lacks_or_a_posted_draft_is_refused(replies):
+    find, state, book = replies
+    with pytest.raises(xp.NoDraft, match="takes A–C"):
+        find("D", NOW - timedelta(minutes=30))
+    with pytest.raises(xp.NoDraft, match="letter"):
+        find("2", NOW - timedelta(minutes=30))
+    book.write_text(json.dumps({"posts": {KEY: {"status": "posted", "at": NOW.isoformat(), "id": "1"}}}))
+    with pytest.raises(xp.NoDraft, match="already done"):
+        find("A", NOW - timedelta(minutes=30))
+
+
+def test_an_old_draft_is_refused(replies):
+    find, _, _ = replies
+    with pytest.raises(xp.NoDraft, match="too old"):
+        find("A", NOW - timedelta(minutes=30), now=NOW + timedelta(hours=13))
+
+
+def test_the_reply_confirmation_names_the_story_and_has_undo(replies, tmp_path):
+    _, state, book = replies
+    telegram = Spy()
+    xp.tell_reply(KEY, "B", telegram, NOW, tmp_path / "config.yaml", state, book, tmp_path / "taps")
+    text, buttons = telegram.said[0]
+    assert "Queued B for X" in text and "OpenAI releases GPT-6" in text and "Take B." in text
+    assert buttons == [[{"text": "⏳ Queued B for X · tap to undo", "callback_data": f"xc:{KEY}:ABC"}]]
+
+
+class Spy:
+    def __init__(self):
+        self.said = []
+
+    def say(self, text, buttons=None, quiet=False):
+        self.said.append((text, buttons))
+
+
+def test_record_latest_saves_the_tap_and_prints_its_key(replies, tmp_path, monkeypatch, capsys):
+    _, state, book = replies
+    monkeypatch.setattr(newsbot, "STATE_PATH", state)
+    monkeypatch.setattr(xp, "POSTED_PATH", book)
+    monkeypatch.setattr(xp, "EVENTS_DIR", tmp_path / "taps")
+    monkeypatch.setattr(xp, "find_draft", lambda choice, sent_at, now: KEY)
+    monkeypatch.setattr(xp, "record", lambda action, key, choice, message_id, now: tmp_path / f"{key}.json")
+    sent = str(int((NOW - timedelta(minutes=30)).timestamp()))
+    assert xp.main(["--record", "approve", "--key", "latest", "--choice", "B", "--sent-at", sent]) == 0
+    assert capsys.readouterr().out.strip().splitlines()[-1] == KEY
+
+
+def test_record_latest_without_a_draft_saves_nothing_and_says_why(tmp_path, monkeypatch, capsys):
+    def nothing(choice, sent_at, now):
+        raise xp.NoDraft("no news draft to queue.")
+    monkeypatch.setattr(xp, "find_draft", nothing)
+    monkeypatch.setattr(xp, "record", lambda *a: pytest.fail("nothing must be saved"))
+    monkeypatch.delenv("TELEGRAM_BOT_TOKEN", raising=False)
+    assert xp.main(["--record", "approve", "--key", "latest", "--choice", "B", "--sent-at", "1765000000"]) == 0
+    last = capsys.readouterr().out.strip().splitlines()[-1]
+    assert "Not queued" in last and not re.fullmatch(r"[0-9a-f]{16}", last)
+    with pytest.raises(ValueError):
+        xp.main(["--record", "approve", "--key", "latest", "--choice", "B", "--sent-at", "soon"])
+
+
+def test_a_reply_after_whats_hot_is_refused(replies):
+    find, state, _ = replies
+    drafts = json.loads(state.read_text())
+    drafts["x_drafts"]["bbbbbbbbbbbbbbbb"] = {**DRAFT, "kind": "trending", "group": ["bbbbbbbbbbbbbbbb"],
+                                              "ts": (NOW - timedelta(minutes=40)).isoformat()}
+    state.write_text(json.dumps(drafts))
+    with pytest.raises(xp.NoDraft, match="What's hot"):
+        find("A", NOW - timedelta(minutes=30))
+    assert find("A", NOW - timedelta(minutes=45)) == KEY   # sent before What's hot: still the news draft

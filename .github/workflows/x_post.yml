@@ -21,6 +21,9 @@ on:
       message_id:
         description: "approve/cancel only: the Telegram message"
         default: ""
+      sent_at:
+        description: "a reply's Telegram time (Unix seconds): set when you queue by replying with a letter"
+        default: ""
 
 permissions:
   contents: write   # saves taps and the posting record to state/
@@ -32,7 +35,7 @@ jobs:
   record:
     if: ${{ inputs.action == 'approve' || inputs.action == 'cancel' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 50   # a reply may wait up to 35 minutes for a news run (below)
     steps:
       - uses: actions/checkout@v4
 
@@ -43,14 +46,58 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      # A reply with just a letter (key "latest") means the newest news draft before it. A news
+      # run saves its drafts only when it ends, so wait for any run that started before the
+      # reply, or the reply would pick the story before the one you meant.
+      - name: Wait for the news run
+        id: wait
+        if: ${{ inputs.key == 'latest' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SENT_AT: ${{ inputs.sent_at }}
+        run: |
+          [[ "$SENT_AT" =~ ^[0-9]{9,11}$ ]] || { echo "bad sent_at"; exit 1; }
+          before=$(date -u -d "@$SENT_AT" +%Y-%m-%dT%H:%M:%SZ)
+          for attempt in $(seq 1 47); do
+            busy=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow newsbot.yml --limit 10 \
+                     --json status,createdAt \
+                     --jq "[.[] | select(.status != \"completed\" and .createdAt < \"$before\")] | length")
+            if [ "$busy" = "0" ]; then
+              git pull --rebase --quiet
+              echo "ready=yes" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "a news run from before the reply is still going; waiting"
+            sleep 45
+          done
+          # Still going after 35 minutes: its draft isn't saved, so any pick now could be the wrong story.
+          curl -sS -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=⚠️ Not queued: the news run that sent the draft is still going. Tap its 🤖 Queue button instead."
+
       - name: Save the tap
+        id: save
+        if: ${{ inputs.key != 'latest' || steps.wait.outputs.ready == 'yes' }}
         env:   # inputs go through env and are checked by x_poster.py, never pasted into the script
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}   # tells you when a reply names no draft
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ACTION: ${{ inputs.action }}
           KEY: ${{ inputs.key }}
           CHOICE: ${{ inputs.choice }}
           MESSAGE_ID: ${{ inputs.message_id }}
+          SENT_AT: ${{ inputs.sent_at }}
         run: |
-          python x_poster.py --record "$ACTION" --key "$KEY" --choice "$CHOICE" --message-id "$MESSAGE_ID"
+          # Captured first, not piped: a crash must fail this step (and say the tap was lost).
+          out=$(python x_poster.py --record "$ACTION" --key "$KEY" --choice "$CHOICE" \
+                  --message-id "$MESSAGE_ID" --sent-at "$SENT_AT")
+          key=$(printf '%s\n' "$out" | tail -n 1)
+          if ! [[ "$key" =~ ^[0-9a-f]{16}$ ]]; then
+            echo "nothing saved: the reply named no draft (Telegram was told why)"
+            exit 0
+          fi
+          echo "key=$key" >> "$GITHUB_OUTPUT"
           git config user.name  "agi-pulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/x_approvals
@@ -62,17 +109,30 @@ jobs:
           exit 1
 
       - name: Tell Telegram today's count
+        if: ${{ steps.save.outputs.key != '' && inputs.sent_at == '' }}
         continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ACTION: ${{ inputs.action }}
-          KEY: ${{ inputs.key }}
+          KEY: ${{ steps.save.outputs.key }}
         run: python x_poster.py --tell-today "$ACTION" --key "$KEY"
+
+      - name: Tell Telegram which draft the reply queued
+        # Out loud, with the story, the take and an Undo button: from a notification, this
+        # message is the only way to see what was picked.
+        if: ${{ steps.save.outputs.key != '' && inputs.sent_at != '' }}
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          KEY: ${{ steps.save.outputs.key }}
+          CHOICE: ${{ inputs.choice }}
+        run: python x_poster.py --tell-reply --key "$KEY" --choice "$CHOICE"
 
       - name: Post soon if a slot is free
         # After the 5 minutes in which Undo can still take the thread back (x_poster.UNDO_GRACE).
-        if: ${{ inputs.action == 'approve' }}
+        if: ${{ inputs.action == 'approve' && steps.save.outputs.key != '' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

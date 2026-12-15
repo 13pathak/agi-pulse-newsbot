@@ -3,7 +3,8 @@
 // Telegram calls this Worker the moment a message reaches the bot. The Worker
 // starts the "Telegram requests" workflow (.github/workflows/telegram.yml): a
 // message with a link gets a detail pack for that article. A 🤖 Queue button under a
-// news draft starts the "X poster" workflow (.github/workflows/x_post.yml, X_POSTER.md).
+// news draft, or a reply of just its letter, starts the "X poster" workflow
+// (.github/workflows/x_post.yml, X_POSTER.md).
 // It answers Telegram in the same response, so it never needs the bot token.
 //
 // Worker secrets: GITHUB_TOKEN (fine-grained, Actions: read and write on the repo),
@@ -11,7 +12,8 @@
 // Optional: GITHUB_REF (default "main").
 
 const HELP = "Send me an article link and I'll reply with a detail pack: facts, figures and draft posts. "
-  + "Send a YouTube podcast link and I'll pick its best clip-worthy moments.";
+  + "Send a YouTube podcast link and I'll pick its best clip-worthy moments. "
+  + "Reply to a news draft with a take's letter (like B) to queue it for X.";
 const YOUTUBE = /^https?:\/\/(?:[\w-]+\.)?(?:youtube\.com|youtu\.be)\//i;
 
 const answer = (payload) => Response.json(payload);
@@ -44,6 +46,47 @@ async function startWorkflow(env, inputs, workflow = "telegram.yml") {
   return response.status;
 }
 
+// A reply that is just a take's letter ("B", from the notification's Reply button, or a
+// swipe-reply in the chat) queues that take, like its 🤖 Queue button.
+const PICK = /^\s*([a-hn1-8])\s*\.?\s*$/i;
+
+// The one draft whose Queue (or Undo) buttons are on a message, and its letters; null
+// when the message has none, "several" for a What's hot message with several topics.
+export function quotedDraft(quoted) {
+  const keys = new Map();
+  for (const button of (quoted?.reply_markup?.inline_keyboard ?? []).flat()) {
+    const match = /^x([ac]):([0-9a-f]{16}):([A-HN1-8]{1,8})$/.exec(button.callback_data ?? "");
+    if (match) keys.set(match[2], (keys.get(match[2]) ?? "") + match[3]);
+  }
+  if (keys.size > 1) return "several";
+  const [entry] = keys;
+  return entry ? { key: entry[0], letters: entry[1] } : null;
+}
+
+async function onPick(message, choice, reply, env) {
+  const quoted = message.reply_to_message;
+  const draft = quotedDraft(quoted);
+  if (draft === "several") {
+    return reply("That message has several topics: tap the 🤖 Queue button under the one you want.");
+  }
+  if (draft && !draft.letters.includes(choice)) {
+    return reply(`⚠️ That draft has no ${choice}: its Queue buttons are ${[...draft.letters].join(", ")}.`);
+  }
+  if (!draft && !/^[A-HN]$/.test(choice)) {
+    return reply("To queue a numbered draft, swipe its message to reply to it, or tap its 🤖 Queue button.");
+  }
+  // Without a quoted draft, the X poster takes the newest news draft sent before this reply,
+  // or before the quoted message (one that came without its buttons).
+  const status = await startWorkflow(env, {
+    action: "approve", key: draft ? draft.key : "latest", choice,
+    message_id: draft ? String(quoted.message_id ?? "") : "", sent_at: String(quoted?.date ?? message.date ?? ""),
+  }, "x_post.yml").catch(() => 0);
+  if (status !== 204) {
+    return reply(`⚠️ Not queued: GitHub answered ${status || "nothing"}. Check the relay's GitHub token, then try again.`);
+  }
+  return reply(`⏳ Queueing ${choice === "N" ? "it" : choice} for X. A message with the story and an Undo button follows.`);
+}
+
 async function onMessage(message, env) {
   if (String(message.chat?.id) !== String(env.TELEGRAM_CHAT_ID)) return nothing();  // strangers get no reply
   const reply = (text) => answer({
@@ -51,6 +94,8 @@ async function onMessage(message, env) {
     reply_parameters: { message_id: message.message_id, allow_sending_without_reply: true },
     link_preview_options: { is_disabled: true },
   });
+  const pick = PICK.exec(message.text ?? "");
+  if (pick) return onPick(message, pick[1].toUpperCase(), reply, env);
   const link = firstLink(message);
   if (!link) return reply(HELP);
   if (link.length > 2000) return reply("⚠️ That link is too long to process.");

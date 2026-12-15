@@ -31,6 +31,26 @@ Telegram draft  ──tap 🤖 Queue B──►  relay (Cloudflare)  ──►  
   to it.
 - The **Post on X** buttons are still there, so you can always post by hand instead.
 
+## Queue from the notification
+
+Telegram's notifications only offer **Reply** and **Mark as read**: a bot can't add its own
+buttons there. So the bot treats a reply of just a take's letter as a Queue tap:
+
+- Tap **Reply** on the notification, send `B` (or `N` for a draft without takes). The relay
+  answers **⏳ Queueing B for X** at once.
+- A reply from a notification quotes nothing, so the X poster takes the **newest news draft
+  sent before your reply**. If a news run is still going, it waits for that run to finish
+  first (up to 35 minutes), so it never picks the story before the one you meant.
+- A message then names the story and the take, with **⏳ Queued B for X · tap to undo**.
+  Check it: the usual 5 minutes for Undo apply.
+- It refuses rather than guess: when one run sent several drafts together (it lists their
+  headlines), when What's hot arrived after the draft (its topics use the same letters),
+  when the draft has no such letter, or when it is too old or already done.
+  Then swipe the draft in the chat to reply to it with the letter (that names it exactly),
+  or tap its 🤖 Queue button.
+- Numbered drafts (Takes and detail packs) and What's hot topics can't be picked from the
+  notification: swipe-reply to the message with the number, or tap the button.
+
 ## How many are left today
 
 Telegram shows the day's count (IST) in three places:

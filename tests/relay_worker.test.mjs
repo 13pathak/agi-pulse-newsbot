@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import worker, { firstLink } from "../relay/worker.js";
+import worker, { firstLink, quotedDraft } from "../relay/worker.js";
 
 const ENV = { GITHUB_TOKEN: "gh-token", GITHUB_REPO: "owner/repo", TELEGRAM_CHAT_ID: "123", WEBHOOK_SECRET: "s3cret" };
 
@@ -152,4 +152,61 @@ test("numbered Queue buttons of a Takes message work like lettered ones", async 
   assert.deepEqual(reply.reply_markup.inline_keyboard[0], [{ text: "⏳ Queued 2 for X · tap to undo", callback_data: `xc:${KEY}:12` }]);
   const undone = await send(tap(`xc:${KEY}:12`, reply.reply_markup.inline_keyboard));
   assert.deepEqual(undone.reply.reply_markup.inline_keyboard, keyboard);
+});
+
+// Queueing by replying with a take's letter (from the notification's Reply button).
+const pick = (text, extra = {}) => message(text, { date: 1765000000, ...extra });
+
+test("a bare letter queues the newest news draft before the reply", async () => {
+  const { reply, calls } = await send(pick(" b "));
+  assert.equal(calls[0].url, "https://api.github.com/repos/owner/repo/actions/workflows/x_post.yml/dispatches");
+  assert.deepEqual(calls[0].body.inputs,
+    { action: "approve", key: "latest", choice: "B", message_id: "", sent_at: "1765000000" });
+  assert.equal(reply.method, "sendMessage");
+  assert.match(reply.text, /^⏳ Queueing B for X/);
+});
+
+test("a letter quoting a draft queues that draft", async () => {
+  const quoted = { message_id: 55, date: 1764990000, reply_markup: { inline_keyboard: draftButtons() } };
+  const { calls } = await send(pick("A", { reply_to_message: quoted }));
+  assert.deepEqual(calls[0].body.inputs,
+    { action: "approve", key: KEY, choice: "A", message_id: "55", sent_at: "1764990000" });
+});
+
+test("a quoted message without buttons is looked up by its own time", async () => {
+  const { calls } = await send(pick("N", { reply_to_message: { message_id: 50, date: 1764980000 } }));
+  assert.deepEqual(calls[0].body.inputs,
+    { action: "approve", key: "latest", choice: "N", message_id: "", sent_at: "1764980000" });
+});
+
+test("letters a draft doesn't have, numbers without a quote and What's hot are refused", async () => {
+  const quoted = { message_id: 55, date: 1, reply_markup: { inline_keyboard: draftButtons() } };
+  const missing = await send(pick("C", { reply_to_message: quoted }));
+  assert.deepEqual([missing.calls.length, /no C/.test(missing.reply.text)], [0, true]);
+  const number = await send(pick("2"));
+  assert.deepEqual([number.calls.length, /swipe/.test(number.reply.text)], [0, true]);
+  const hot = { message_id: 56, date: 1, reply_markup: { inline_keyboard: [
+    [{ text: "🤖 Queue A", callback_data: `xa:${KEY}:A` }], [{ text: "🤖 Queue A", callback_data: "xa:fedcba9876543210:A" }]] } };
+  const several = await send(pick("A", { reply_to_message: hot }));
+  assert.deepEqual([several.calls.length, /several topics/.test(several.reply.text)], [0, true]);
+});
+
+test("only a lone letter is a pick; other chats and GitHub failures are handled", async () => {
+  for (const text of ["ab", "A B", "Z", "hello"]) {
+    const { calls, reply } = await send(pick(text));
+    assert.equal(calls.length, 0);
+    assert.match(reply.text, /article link/);
+  }
+  const stranger = await send(pick("A", { chat: { id: 999 } }));
+  assert.deepEqual([stranger.reply, stranger.calls.length], [null, 0]);
+  const failed = await send(pick("A"), { github: 401 });
+  assert.match(failed.reply.text, /Not queued.*401/);
+});
+
+test("quotedDraft reads the key and letters from Queue or Undo buttons", () => {
+  assert.deepEqual(quotedDraft({ reply_markup: { inline_keyboard: draftButtons() } }), { key: KEY, letters: "AB" });
+  assert.deepEqual(quotedDraft({ reply_markup: { inline_keyboard: [[{ text: "⏳", callback_data: `xc:${KEY}:ABC` }]] } }),
+    { key: KEY, letters: "ABC" });
+  assert.equal(quotedDraft({ text: "no buttons" }), null);
+  assert.equal(quotedDraft(undefined), null);
 });
