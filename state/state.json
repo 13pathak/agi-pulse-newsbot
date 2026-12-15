@@ -1,8 +1,5 @@
 {
  "seen": {
-  "4e1f3dede36d1858": "2026-12-08T17:45:48.636332+00:00",
-  "d5e781b822b1798c": "2026-12-08T17:45:48.636332+00:00",
-  "5ccdff7ac16d74e3": "2026-12-08T17:45:48.636332+00:00",
   "09bf8d139f5d9a42": "2026-12-08T18:31:10.253137+00:00",
   "4904b6c2b0b1d710": "2026-12-08T18:31:10.253137+00:00",
   "57ee126b9d9cd96b": "2026-12-08T18:31:10.253137+00:00",
@@ -1715,7 +1712,11 @@
   "b790b8dd77f62d1a": "2026-12-15T17:15:52.472370+00:00",
   "ba2aeecae33d96a7": "2026-12-15T17:15:52.472370+00:00",
   "fbccf987533168d7": "2026-12-15T17:31:09.854819+00:00",
-  "b998739adf02806a": "2026-12-15T17:31:09.854819+00:00"
+  "b998739adf02806a": "2026-12-15T17:31:09.854819+00:00",
+  "4a027f04eea33748": "2026-12-15T17:45:54.487433+00:00",
+  "8d413df07c824948": "2026-12-15T17:45:54.487433+00:00",
+  "c74ec99ec965df38": "2026-12-15T17:45:54.487433+00:00",
+  "12a1b36de72cf296": "2026-12-15T17:45:54.487433+00:00"
  },
  "covered": [
   {
@@ -2751,19 +2752,24 @@
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
    "category": "primary"
+  },
+  {
+   "headline": "Anthropic disrupts Russian operation misusing Claude for military recruitment",
+   "ts": "2026-12-15T17:45:54.487433+00:00",
+   "importance": 7,
+   "decision": 1.52,
+   "support": 0.97,
+   "post": "Anthropic disrupted a Russia-based operation that used Claude to deceptively recruit foreign nationals for the war in Ukraine.",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 59
+  "count": 60
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/510094.html": {
-   "title": "绿电进Token出！联想重新定义词元工厂",
-   "desc": "年产2000万亿Token，成本狂降70%",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://openai.com/index/step-toward-defining-the-standard-model": {
    "title": "A step toward defining the Standard Model on a lattice",
    "desc": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
@@ -5740,41 +5746,16 @@
    "desc": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
    "published": "2026-12-08T08:00:00+00:00"
+  },
+  "https://huggingface.co/blog/diffusersjs": {
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+   "published": "2026-12-15T00:00:00.792000+00:00",
+   "excerpt": "Today we're releasing Diffusers.js, a JavaScript library that runs state-of-the-art diffusion models locally, in your browser. You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels. There's no server and no API key, meaning none of your prompts or generations leave your device. We released Transformers.js in February 2023 to bring 🤗 Transformers to the web. In October 2026 alone, it was downloaded over 24.5 million times on npm. Diffusers was always next on the list, but the technology wasn't ready: Now, that has changed. We recently published @huggingface/kernels: optimized WebGPU kernels on the Hub, tested and benchmarked across real devices. With today's release there are 257 of them, and Diffusers.js b…"
   }
  },
  "pending": [
-  {
-   "id": "12a1b36de72cf296",
-   "item": {
-    "id": "12a1b36de72cf296",
-    "title": "Disrupting a deceptive recruitment operation",
-    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-    "source": "Anthropic",
-    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
-    "snippet": "How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.",
-    "published": "2026-12-15T00:00:00+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Anthropic disrupts Russian operation misusing Claude for military recruitment",
-   "post": "Anthropic disrupted a Russia-based operation that used Claude to deceptively recruit foreign nationals for the war in Ukraine.",
-   "editor_note": "Verify Anthropic's report details on how the operation was identified and banned.",
-   "tag": [
-    "Anthropic"
-   ],
-   "region": "global",
-   "support": 0.97,
-   "published_at": "2026-12-15T00:00:00+00:00",
-   "first_seen_at": "2026-12-15T17:15:52.472370+00:00",
-   "expires_at": "2026-12-17T00:00:00+00:00",
-   "decision": 1.52,
-   "priority": 6.657606,
-   "selection_reason": "Editorial importance"
-  },
   {
    "id": "a914997cff1f97cb",
    "item": {
@@ -5804,8 +5785,40 @@
    "first_seen_at": "2026-12-15T16:31:14.288101+00:00",
    "expires_at": "2026-12-17T00:00:00+00:00",
    "decision": 1.36,
-   "priority": 6.650769,
-   "selection_reason": "Editorial importance; waiting 1.0h"
+   "priority": 6.661008,
+   "selection_reason": "Editorial importance; waiting 1.2h"
+  },
+  {
+   "id": "1c1029e3ac6adc66",
+   "item": {
+    "id": "1c1029e3ac6adc66",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "source": "Hugging Face",
+    "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+    "snippet": "Today we're releasing Diffusers.js, a JavaScript library that runs state-of-the-art diffusion models locally, in your browser. You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels. There's no server and no API key, meaning none of your prompts or generations leave your device. We released Transformers.js in February 2023 to bring 🤗 Transformers to the web. In October 2026 alone, it was downloaded over 24.5 million times on npm. Diffusers was always next on the list, but the technology wasn't ready: Now, that has changed. We recently published @huggingface/kernels: optimized WebGPU kernels on the Hub, tested and benchmarked across real devices. With today's release there are 257 of them, and Diffusers.js b…",
+    "published": "2026-12-15T00:00:00+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Hugging Face releases Diffusers.js for browser-based AI generation",
+   "post": "Hugging Face released Diffusers.js, a JavaScript library for running diffusion models directly inside web browsers. The tool uses WebGPU to process image, video, and music generation on local hardware without sending data to servers.",
+   "editor_note": "Verify WebGPU browser compatibility requirements and initial model support list.",
+   "tag": [
+    "Hugging Face"
+   ],
+   "region": "global",
+   "support": 0.95,
+   "published_at": "2026-12-15T00:00:00+00:00",
+   "first_seen_at": "2026-12-15T17:45:54.487433+00:00",
+   "expires_at": "2026-12-17T00:00:00+00:00",
+   "decision": 1.43,
+   "priority": 6.60656,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [
@@ -5894,6 +5907,15 @@
    "title": "How Meesho lets AI clear low-risk pull requests",
    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
    "queued_at": "2026-12-15T17:31:09.854819+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "source": "Anthropic",
+   "kind": "takes",
+   "title": "Disrupting a deceptive recruitment operation",
+   "summary": "How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.",
+   "queued_at": "2026-12-15T17:45:54.487433+00:00",
    "long": true
   }
  ],
@@ -6396,36 +6418,6 @@
   "takes": 50
  },
  "triage": {
-  "0e9418d9bf20657f": {
-   "imp": 1.24,
-   "ai": 0.35,
-   "ts": "2026-12-07T17:45:50.337887+00:00"
-  },
-  "bb85023bc7a16054": {
-   "imp": 0.23,
-   "ai": 0.07,
-   "ts": "2026-12-07T17:45:50.337887+00:00"
-  },
-  "8bf3ca24857b7a49": {
-   "imp": 2.03,
-   "ai": 0.96,
-   "ts": "2026-12-07T17:45:50.337887+00:00"
-  },
-  "65d7aeb7ba72da5d": {
-   "imp": 0.22,
-   "ai": 0.03,
-   "ts": "2026-12-07T17:45:50.337887+00:00"
-  },
-  "9eaa2f5622648eb6": {
-   "imp": 0.2,
-   "ai": 0.06,
-   "ts": "2026-12-07T17:45:50.337887+00:00"
-  },
-  "1f58b1188e2d792d": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-12-07T17:45:50.337887+00:00"
-  },
   "0dd9242442a0ffe5": {
    "imp": 2.14,
    "ai": 0.97,
@@ -28080,6 +28072,26 @@
    "imp": 0.07,
    "ai": 0.03,
    "ts": "2026-12-15T17:31:09.854819+00:00"
+  },
+  "8d413df07c824948": {
+   "imp": 2.11,
+   "ai": null,
+   "ts": "2026-12-15T17:45:54.487433+00:00"
+  },
+  "c74ec99ec965df38": {
+   "imp": 1.17,
+   "ai": 0.81,
+   "ts": "2026-12-15T17:45:54.487433+00:00"
+  },
+  "4a027f04eea33748": {
+   "imp": 1.24,
+   "ai": null,
+   "ts": "2026-12-15T17:45:54.487433+00:00"
+  },
+  "1c1029e3ac6adc66": {
+   "imp": 1.43,
+   "ai": null,
+   "ts": "2026-12-15T17:45:54.487433+00:00"
   }
  },
  "x_drafts": {
@@ -29294,6 +29306,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T17:31:09.854819+00:00"
+  },
+  "12a1b36de72cf296": {
+   "headline": "Anthropic disrupts Russian operation misusing Claude for military recruitment",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "post": "Anthropic disrupted a Russia-based operation that used Claude to deceptively recruit foreign nationals for the war in Ukraine.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://assets.claude.com/03175c3bd0526afd90452d29adc82090a9c4f85f.webp?w=2560&q=70&fm=webp&fit=max",
+   "ts": "2026-12-15T17:45:54.487433+00:00"
   }
  }
 }
