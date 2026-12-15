@@ -1,11 +1,5 @@
 {
  "seen": {
-  "ec9449626276cab4": "2026-12-08T16:01:15.987244+00:00",
-  "a1a3b4d4bdfbf94d": "2026-12-08T16:01:15.987244+00:00",
-  "409f0cd55d9b0642": "2026-12-08T16:01:15.987244+00:00",
-  "168f06d5252834e2": "2026-12-08T16:01:15.987244+00:00",
-  "137d5263da91226e": "2026-12-08T16:01:15.987244+00:00",
-  "c315317a87c31669": "2026-12-08T16:01:15.987244+00:00",
   "bb7c7a3c98a3c0b7": "2026-12-08T16:15:48.564167+00:00",
   "6caeb31d8eb344b2": "2026-12-08T16:15:48.564167+00:00",
   "38a85e6d9c515919": "2026-12-08T16:15:48.564167+00:00",
@@ -2725,19 +2719,6 @@
   "count": 56
  },
  "pages": {
-  "https://claude.com/resources/articles/building-always-on-agents": {
-   "title": "Building always-on agents",
-   "desc": "Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.",
-   "image": "https://claude.com/resources/articles/building-always-on-agents/opengraph-image/og",
-   "published": "2026-11-13T00:00:00+00:00"
-  },
-  "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place": {
-   "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-   "desc": "A Blog post by NVIDIA on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6abfe9e7d7cf09a9b38ef308/HFZWtQ2i9VN_agjeUw2HB.gif",
-   "published": "2026-11-13T18:00:39.078000+00:00",
-   "excerpt": "This walkthrough showcases a beverage can pick-and-place task that uses the UR17G arm, Robotiq 2F-140 gripper, and beverage can to compose a scene in Isaac Sim, check their behavior, and run a pick-and-place example with agent-generated controls. For robotics workflows, SimReady means an OpenUSD asset has been prepared with the properties needed for a defined simulation use case, such as collisions, mass, joints, and joint drives. SimReady Central, an open asset library on Hugging Face, lets you reuse robot and object assets with authored simulation properties and profile-validation evidence. For more about the library and its launch, read the announcement blog. SimReady Foundation defines what features the OpenUSD asset needs for a simulation use case. Its specifications connect three lev…"
-  },
   "https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website": {
    "title": "AI agents attempted exploits on our website",
    "desc": "Three October 2026 events involving Trajectory Labs, PBC, in which agents probed our site and impersonated staff. No private data was accessed.",
@@ -5706,6 +5687,20 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif",
    "published": "2026-12-15T15:13:08.185000+00:00",
    "excerpt": "Tabular foundation models are transforming predictive machine learning, offering the potential to replace hundreds of individually trained models with a single, general-purpose foundation model. Across domains such as healthcare, finance, and engineering, TFMs offer the promise of both stronger predictive performance and substantially reduced model development and management overhead. This makes powerful predictive capabilities easier to integrate into existing workflows, even for teams without dedicated data scientists or ML engineers. But even the strongest foundation models have weaknesses and blind spots. This led us to ask: what if we could systematically uncover these blind spots, address them through targeted training, and tailor these models to the unique demands of different indus…"
+  },
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "desc": "A Blog post by Multiverse Computing on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/AXHimHKaUOJ24Bl6fAsxP.png",
+   "published": "2026-12-15T15:47:52.998000+00:00",
+   "excerpt": "In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation. We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person. We did no teleoperation ourselves: the two tasks come from a custom MuJoCo simulation, a scripted expert and a video model, with no demonstration of either task ever recorded on the real arm. Two real runs, each controlled end to end by the model. Each clip shows the front camera on the left (a Logitech C920 webcam looking down at the desk) and the wrist camera on the right. Those two images and a text instruction are all the model gets. The model was served on board, on a Jetson Orin Nano …"
+  },
+  "https://huggingface.co/blog/phonon-small": {
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
+   "published": "2026-12-15T00:00:00.791000+00:00",
+   "excerpt": "On October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters is still too much for microcontrollers, wearables, toys, cars, browsers and older phones. Today we open-source three much smaller English models, down to an 11.5 MB download, more than 5x smaller. You can design custom voices from a text description or clone one from a short recording in Gradium Studio, then download it for Phonon. No other model this small lets you choose your own voice with that much flexibility (as far as we know). Smaller, and better: on our hard sentences (numbers, dates, currencies, names), Phonon 13M makes fewer errors than the October Phonon 31M (1.83% vs 2.08% word error rate), and it sounds more natural too: in our blin…"
   }
  },
  "pending": [
@@ -5739,8 +5734,8 @@
    "first_seen_at": "2026-12-15T15:31:09.375153+00:00",
    "expires_at": "2026-12-17T03:24:12+00:00",
    "decision": 1.93,
-   "priority": 8.648628,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.657611,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   }
  ],
  "details_queue": [
@@ -6307,56 +6302,6 @@
   "takes": 50
  },
  "triage": {
-  "dde32f4c696f7d72": {
-   "imp": 1.6,
-   "ai": null,
-   "ts": "2026-12-07T16:01:14.038507+00:00"
-  },
-  "608487160f31d4f5": {
-   "imp": 1.22,
-   "ai": 0.77,
-   "ts": "2026-12-07T16:01:14.038507+00:00"
-  },
-  "8634a0c22f97d2ca": {
-   "imp": 1.83,
-   "ai": 0.87,
-   "ts": "2026-12-07T16:01:14.038507+00:00"
-  },
-  "44630347482ecfa6": {
-   "imp": 0.49,
-   "ai": null,
-   "ts": "2026-12-07T16:01:14.038507+00:00"
-  },
-  "5cb0778647469ac9": {
-   "imp": 0.6,
-   "ai": null,
-   "ts": "2026-12-07T16:01:14.038507+00:00"
-  },
-  "89f09913d4a8f461": {
-   "imp": 0.75,
-   "ai": null,
-   "ts": "2026-12-07T16:01:14.038507+00:00"
-  },
-  "10d695bf0ca62142": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-07T16:01:14.038507+00:00"
-  },
-  "c2aeec0e47ad6046": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-12-07T16:01:14.038507+00:00"
-  },
-  "c87d58e8713f90d6": {
-   "imp": 0.14,
-   "ai": 0.08,
-   "ts": "2026-12-07T16:01:14.038507+00:00"
-  },
-  "676a00cb079e256b": {
-   "imp": 2.27,
-   "ai": 0.87,
-   "ts": "2026-12-07T16:01:14.038507+00:00"
-  },
   "0716557ec858c623": {
    "imp": 1.74,
    "ai": null,
@@ -28066,6 +28011,31 @@
    "imp": 0.15,
    "ai": 0.04,
    "ts": "2026-12-15T15:45:52.268306+00:00"
+  },
+  "a5d44a6c0711224c": {
+   "imp": 0.5,
+   "ai": null,
+   "ts": "2026-12-15T16:01:23.593908+00:00"
+  },
+  "ba2aeecae33d96a7": {
+   "imp": 1.42,
+   "ai": null,
+   "ts": "2026-12-15T16:01:23.593908+00:00"
+  },
+  "a914997cff1f97cb": {
+   "imp": 1.36,
+   "ai": null,
+   "ts": "2026-12-15T16:01:23.593908+00:00"
+  },
+  "5be5affadb2008d9": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-15T16:01:23.593908+00:00"
+  },
+  "580e606053ec36a6": {
+   "imp": 0.04,
+   "ai": 0.03,
+   "ts": "2026-12-15T16:01:23.593908+00:00"
   }
  },
  "x_drafts": {
