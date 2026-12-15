@@ -1,7 +1,5 @@
 {
  "seen": {
-  "480d9af6baa186e1": "2026-12-08T09:31:01.367309+00:00",
-  "30b304cfc05edbab": "2026-12-08T09:31:01.367309+00:00",
   "692fa1e2d913e5cc": "2026-12-08T09:45:48.070298+00:00",
   "20f5f03598b4cae5": "2026-12-08T09:45:48.070298+00:00",
   "4fb5b2539444f827": "2026-12-08T09:45:48.070298+00:00",
@@ -1669,7 +1667,12 @@
   "728fd3f13ea16e1b": "2026-12-15T09:01:26.115863+00:00",
   "be6e5e501a614d54": "2026-12-15T09:15:56.545692+00:00",
   "52170e6b80e7a85e": "2026-12-15T09:15:56.545692+00:00",
-  "b1618e9f3a3a1c73": "2026-12-15T09:15:56.545692+00:00"
+  "b1618e9f3a3a1c73": "2026-12-15T09:15:56.545692+00:00",
+  "4c61b8d3dea819be": "2026-12-15T09:31:07.658483+00:00",
+  "7c3741293b04e964": "2026-12-15T09:31:07.658483+00:00",
+  "9cecaf8183cb5a7e": "2026-12-15T09:31:07.658483+00:00",
+  "007db562d2239d87": "2026-12-15T09:31:07.658483+00:00",
+  "afd22b8216bd4413": "2026-12-15T09:31:07.658483+00:00"
  },
  "covered": [
   {
@@ -2562,11 +2565,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business",
    "category": "news"
+  },
+  {
+   "headline": "ASTRM Intelligence Labs raises $8.3 million for military AI",
+   "ts": "2026-12-15T09:31:07.658483+00:00",
+   "importance": 8,
+   "decision": 2.1,
+   "support": 0.91,
+   "post": "Indian defense tech startup ASTRM Intelligence Labs raised $8.3 million. The company builds AI software and hardware that link military sensors, drones, and command systems.",
+   "source": "YourStory",
+   "url": "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 44
+  "count": 45
  },
  "pages": {
   "https://openai.com/business/customer-stories/gondola": {
@@ -5553,7 +5567,41 @@
    "published": "2026-05-29T12:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "e5acf8b1e2aabb7e",
+   "item": {
+    "id": "e5acf8b1e2aabb7e",
+    "title": "阿里巴巴发布实时视频生成世界模型HappyOyster 1.5",
+    "url": "https://36kr.com/newsflashes/4113277495740169?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，阿里巴巴发布实时视频生成世界模型HappyOyster 1.5。HappyOyster 1.5优化了长程持续生成中的画面闪烁与纹理漂移，也支持更高分辨率到720p，时长三分钟以上。在移动与视角控制的基础上，1.5新增了文本指令控制实时视频生成的能力。",
+    "published": "2026-12-15T09:22:14+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Alibaba releases HappyOyster 1.5 real-time video world model",
+   "post": "Alibaba released HappyOyster 1.5, a real-time video generation world model. The update adds text command control, supports 720p resolution, and generates videos over three minutes long.",
+   "editor_note": "Check whether model weights or API access are publicly released.",
+   "tag": [
+    "Alibaba"
+   ],
+   "region": "china",
+   "support": 0.96,
+   "published_at": "2026-12-15T09:22:14+00:00",
+   "first_seen_at": "2026-12-15T09:31:07.658483+00:00",
+   "expires_at": "2026-12-16T21:22:14+00:00",
+   "decision": 2.04,
+   "priority": 8.175882,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": "2026-12-01T01:09:17.946502+00:00",
@@ -6071,44 +6119,15 @@
   "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia": "2026-12-15T08:15:54.894701+00:00",
   "https://36kr.com/newsflashes/4113226352461312?f=rss": "2026-12-15T08:31:06.819231+00:00",
   "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm": "2026-12-15T09:01:26.115863+00:00",
-  "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business": "2026-12-15T09:15:56.545692+00:00"
+  "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business": "2026-12-15T09:15:56.545692+00:00",
+  "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech": "2026-12-15T09:31:07.658483+00:00"
  },
  "details_daily": {
   "date": "2026-12-15",
   "count": 0,
-  "takes": 44
+  "takes": 45
  },
  "triage": {
-  "f2670a0db19a2ae1": {
-   "imp": 0.64,
-   "ai": 0.21,
-   "ts": "2026-12-07T09:31:06.227821+00:00"
-  },
-  "36672272b65911a1": {
-   "imp": 0.89,
-   "ai": 0.69,
-   "ts": "2026-12-07T09:31:06.227821+00:00"
-  },
-  "c7a6d7f4285f3855": {
-   "imp": 0.17,
-   "ai": 0.04,
-   "ts": "2026-12-07T09:31:06.227821+00:00"
-  },
-  "af47e448082c8411": {
-   "imp": 0.18,
-   "ai": 0.04,
-   "ts": "2026-12-07T09:31:06.227821+00:00"
-  },
-  "32beb0357bd928b8": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-07T09:31:06.227821+00:00"
-  },
-  "709704bb9bbb4a33": {
-   "imp": 0.42,
-   "ai": 0.04,
-   "ts": "2026-12-07T09:31:06.227821+00:00"
-  },
   "ccd0cf2c83e25489": {
    "imp": 2.39,
    "ai": null,
@@ -27693,6 +27712,56 @@
    "imp": 0.33,
    "ai": 0.06,
    "ts": "2026-12-15T09:15:56.545692+00:00"
+  },
+  "7c3741293b04e964": {
+   "imp": 1.3,
+   "ai": 0.95,
+   "ts": "2026-12-15T09:31:07.658483+00:00"
+  },
+  "007db562d2239d87": {
+   "imp": 0.7,
+   "ai": 0.72,
+   "ts": "2026-12-15T09:31:07.658483+00:00"
+  },
+  "9cecaf8183cb5a7e": {
+   "imp": 1.1,
+   "ai": 0.92,
+   "ts": "2026-12-15T09:31:07.658483+00:00"
+  },
+  "2f3795793aa43d21": {
+   "imp": 0.85,
+   "ai": 0.92,
+   "ts": "2026-12-15T09:31:07.658483+00:00"
+  },
+  "4c61b8d3dea819be": {
+   "imp": 1.68,
+   "ai": 0.9,
+   "ts": "2026-12-15T09:31:07.658483+00:00"
+  },
+  "afd22b8216bd4413": {
+   "imp": 2.1,
+   "ai": 0.94,
+   "ts": "2026-12-15T09:31:07.658483+00:00"
+  },
+  "2818ea0a9ebb91ea": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-15T09:31:07.658483+00:00"
+  },
+  "e5acf8b1e2aabb7e": {
+   "imp": 2.04,
+   "ai": 0.97,
+   "ts": "2026-12-15T09:31:07.658483+00:00"
+  },
+  "79346dde27091deb": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-15T09:31:07.658483+00:00"
+  },
+  "4fcb3a6aaad34505": {
+   "imp": 1.56,
+   "ai": 0.37,
+   "ts": "2026-12-15T09:31:07.658483+00:00"
   }
  },
  "x_drafts": {
@@ -28774,6 +28843,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-15T09:15:56.545692+00:00"
+  },
+  "afd22b8216bd4413": {
+   "headline": "ASTRM Intelligence Labs raises $8.3 million for military AI",
+   "url": "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech",
+   "post": "Indian defense tech startup ASTRM Intelligence Labs raised $8.3 million. The company builds AI software and hardware that link military sensors, drones, and command systems.",
+   "takes": [
+    "ASTRM raised $8.3M to network disparate drones and sensors. Getting legacy military hardware from competing contractors to expose proprietary data feeds remains very difficult.",
+    "ASTRM raised $8.3M to unify drone feeds, and breaking military sensor data out of separate silos is a genuine operational problem. Still, building a unified operating system means convincing closed defense suppliers to share their telemetry.",
+    "Why would defense contractors let a third party control their data streams? ASTRM raised $8.3M to build that integration layer, but vendor lock-in is a stubborn defense habit."
+   ],
+   "lead": "take",
+   "photo": "https://images.yourstory.com/cs/2/d99b1110116911ed9e63f54395117598/ASTRM-1797324837835.png",
+   "ts": "2026-12-15T09:31:07.658483+00:00"
   }
  }
 }
