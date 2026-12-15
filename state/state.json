@@ -1713,7 +1713,9 @@
   "c3305c999d09480a": "2026-12-15T17:15:52.472370+00:00",
   "ca3ce1f3bb094e05": "2026-12-15T17:15:52.472370+00:00",
   "b790b8dd77f62d1a": "2026-12-15T17:15:52.472370+00:00",
-  "ba2aeecae33d96a7": "2026-12-15T17:15:52.472370+00:00"
+  "ba2aeecae33d96a7": "2026-12-15T17:15:52.472370+00:00",
+  "fbccf987533168d7": "2026-12-15T17:31:09.854819+00:00",
+  "b998739adf02806a": "2026-12-15T17:31:09.854819+00:00"
  },
  "covered": [
   {
@@ -2738,19 +2740,24 @@
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
    "category": "primary"
+  },
+  {
+   "headline": "Meesho uses OpenAI models to automate code pull request reviews",
+   "ts": "2026-12-15T17:31:09.854819+00:00",
+   "importance": 7,
+   "decision": 1.87,
+   "support": 0.74,
+   "post": "Indian e-commerce company Meesho built an automated code review tool using OpenAI's GPT-6.1 Sol and Codex SDK. The system approves low-risk pull requests and routes higher-risk changes to human developers for review.",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-15",
-  "count": 58
+  "count": 59
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/510232.html": {
-   "title": "「史上最严」湿实验预测基准发布！推理拉满、算力翻5倍也白搭",
-   "desc": "斯坦福、哈佛、康奈尔……十余家顶尖团队齐坐一桌了",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/510094.html": {
    "title": "绿电进Token出！联想重新定义词元工厂",
    "desc": "年产2000万亿Token，成本狂降70%",
@@ -5727,6 +5734,12 @@
    "desc": "How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.",
    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
    "published": "2026-12-15T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/meesho-code-review-codex": {
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "desc": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-08T08:00:00+00:00"
   }
  },
  "pending": [
@@ -5759,7 +5772,7 @@
    "first_seen_at": "2026-12-15T17:15:52.472370+00:00",
    "expires_at": "2026-12-17T00:00:00+00:00",
    "decision": 1.52,
-   "priority": 6.646988,
+   "priority": 6.657606,
    "selection_reason": "Editorial importance"
   },
   {
@@ -5791,8 +5804,8 @@
    "first_seen_at": "2026-12-15T16:31:14.288101+00:00",
    "expires_at": "2026-12-17T00:00:00+00:00",
    "decision": 1.36,
-   "priority": 6.640151,
-   "selection_reason": "Editorial importance; waiting 0.7h"
+   "priority": 6.650769,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   }
  ],
  "details_queue": [
@@ -5872,6 +5885,15 @@
    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
    "summary": "In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation. We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person. We did no teleoperation ourselves: the two tasks come from a custom MuJoCo simulation, a scripted expert and a video model, with no demonstration of either task ever recorded on the real arm. Two real runs, each controlled end to end by the model. Each clip shows the front camera on the left (a Logitech C920 webcam looking down at the desk) and the wrist camera on the right. Those two images and a text instruction are all the model gets. The model was served on board, on a Jetson Orin Nano …",
    "queued_at": "2026-12-15T17:15:52.472370+00:00",
+   "long": true
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "source": "OpenAI",
+   "kind": "takes",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "queued_at": "2026-12-15T17:31:09.854819+00:00",
    "long": true
   }
  ],
@@ -6374,16 +6396,6 @@
   "takes": 50
  },
  "triage": {
-  "4d9f4febe2f96e80": {
-   "imp": 0.02,
-   "ai": null,
-   "ts": "2026-12-07T17:31:02.247177+00:00"
-  },
-  "59ab3e514acbce16": {
-   "imp": 0.01,
-   "ai": 0.03,
-   "ts": "2026-12-07T17:31:02.247177+00:00"
-  },
   "0e9418d9bf20657f": {
    "imp": 1.24,
    "ai": 0.35,
@@ -28033,6 +28045,41 @@
    "imp": 1.52,
    "ai": null,
    "ts": "2026-12-15T17:15:52.472370+00:00"
+  },
+  "b998739adf02806a": {
+   "imp": 1.87,
+   "ai": null,
+   "ts": "2026-12-15T17:31:09.854819+00:00"
+  },
+  "a42d9186ac30b666": {
+   "imp": 0.24,
+   "ai": 0.07,
+   "ts": "2026-12-15T17:31:09.854819+00:00"
+  },
+  "b8930ef32d8efa8f": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-15T17:31:09.854819+00:00"
+  },
+  "578ca7ae307f8fd4": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-15T17:31:09.854819+00:00"
+  },
+  "44a563bf699f2e11": {
+   "imp": 0.1,
+   "ai": 0.04,
+   "ts": "2026-12-15T17:31:09.854819+00:00"
+  },
+  "3da15fb9c964356e": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-15T17:31:09.854819+00:00"
+  },
+  "964f8dc984a417d8": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-15T17:31:09.854819+00:00"
   }
  },
  "x_drafts": {
@@ -29238,6 +29285,15 @@
    "lead": "take",
    "photo": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/AXHimHKaUOJ24Bl6fAsxP.png",
    "ts": "2026-12-15T17:15:52.472370+00:00"
+  },
+  "b998739adf02806a": {
+   "headline": "Meesho uses OpenAI models to automate code pull request reviews",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "post": "Indian e-commerce company Meesho built an automated code review tool using OpenAI's GPT-6.1 Sol and Codex SDK. The system approves low-risk pull requests and routes higher-risk changes to human developers for review.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T17:31:09.854819+00:00"
   }
  }
 }
