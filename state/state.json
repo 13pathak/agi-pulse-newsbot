@@ -1,11 +1,5 @@
 {
  "seen": {
-  "a05fdcb076a8a77f": "2026-12-08T19:45:51.380890+00:00",
-  "a2c35f269a2ed2ac": "2026-12-08T19:45:51.380890+00:00",
-  "ced79ebbf63a283b": "2026-12-08T19:45:51.380890+00:00",
-  "7f05d7bb660f3c37": "2026-12-08T19:45:51.380890+00:00",
-  "d50f54d4922518c0": "2026-12-08T19:45:51.380890+00:00",
-  "9a6c375ee8b7d18c": "2026-12-08T19:45:51.380890+00:00",
   "554819691c69c960": "2026-12-08T20:01:26.951817+00:00",
   "75868dfac9d31446": "2026-12-08T20:01:26.951817+00:00",
   "9a9e5e58b443c712": "2026-12-08T20:01:26.951817+00:00",
@@ -1705,7 +1699,19 @@
   "03af91907d4cc0b7": "2026-12-15T18:45:57.043363+00:00",
   "d8200a20ab04d49e": "2026-12-15T18:45:57.043363+00:00",
   "ae32fbd774cb5e7f": "2026-12-15T18:45:57.043363+00:00",
-  "734dbc9df24e5aac": "2026-12-15T18:45:57.043363+00:00"
+  "734dbc9df24e5aac": "2026-12-15T18:45:57.043363+00:00",
+  "5d98f51fd5afd420": "2026-12-15T19:45:53.118711+00:00",
+  "73c23ddeead23614": "2026-12-15T19:45:53.118711+00:00",
+  "9956a96ff034fa1f": "2026-12-15T19:45:53.118711+00:00",
+  "ac6c18eb33095dc7": "2026-12-15T19:45:53.118711+00:00",
+  "52c44e772e66bb26": "2026-12-15T19:45:53.118711+00:00",
+  "797e8d8a06621d09": "2026-12-15T19:45:53.118711+00:00",
+  "6d93aeb792ef1713": "2026-12-15T19:45:53.118711+00:00",
+  "b6ff3e3487fcc2cb": "2026-12-15T19:45:53.118711+00:00",
+  "94b54823de061efb": "2026-12-15T19:45:53.118711+00:00",
+  "3765540da7d1ce82": "2026-12-15T19:45:53.118711+00:00",
+  "167479ad78065c84": "2026-12-15T19:45:53.118711+00:00",
+  "4afa42db7b1f7a2c": "2026-12-15T19:45:53.118711+00:00"
  },
  "covered": [
   {
@@ -2752,11 +2758,22 @@
    "source": "Google DeepMind",
    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
    "category": "primary"
+  },
+  {
+   "headline": "METR evaluates AI agent concealment and monitor detection abilities",
+   "ts": "2026-12-15T19:45:53.118711+00:00",
+   "importance": 8,
+   "decision": 1.92,
+   "support": 0.94,
+   "post": "A new METR paper evaluates 13 AI agents and 27 monitors across 491 task pairs. Researchers find that agents improved at hiding prompted side tasks from August 2024 to July 2026.",
+   "source": "METR",
+   "url": "https://metr.org/blog/2026-12-15-monitorability/",
+   "category": "research"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 1
+  "count": 2
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510369.html": {
@@ -5747,6 +5764,102 @@
  },
  "pending": [
   {
+   "id": "c431160b015c0d84",
+   "item": {
+    "id": "c431160b015c0d84",
+    "title": "Deepseek's newest model beat rivals on hacking performance and price",
+    "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The article Deepseek's newest model beat rivals on hacking performance and price appeared first on The De…",
+    "published": "2026-12-15T18:47:30+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "DeepSeek releases V4.1 Flash 1214 model with top leaderboard rank",
+   "post": "DeepSeek released the Deepseek V4.1 Flash 1214 open-weights model. It solved 37 of 100 hacking tasks on the Blackbox Arena leaderboard at $1.08 per solution.",
+   "editor_note": "Verify safety refusal criteria and test parameters on the Blackbox Arena leaderboard.",
+   "tag": [
+    "DeepSeek"
+   ],
+   "region": "china",
+   "support": 0.8,
+   "published_at": "2026-12-15T18:47:30+00:00",
+   "first_seen_at": "2026-12-15T19:45:53.118711+00:00",
+   "expires_at": "2026-12-17T06:47:30+00:00",
+   "decision": 2.21,
+   "priority": 8.209636,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+  },
+  {
+   "id": "169888abbaf4f615",
+   "item": {
+    "id": "169888abbaf4f615",
+    "title": "Google opens background Computer Use to free Gemini Mac users",
+    "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's Skydive. The article Google opens background Computer Use to free Gemini Mac users appeared first on…",
+    "published": "2026-12-15T19:20:13+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Google opens background Computer Use to free Gemini Mac users",
+   "post": "Google added background Computer Use to the free Gemini app for Mac. The update also brings Apple Mail integration, file creation, and a Windows mini-chat accessed via Alt+G.",
+   "editor_note": "Check if background Computer Use requires specific macOS permissions or specific system configurations.",
+   "tag": [
+    "Google"
+   ],
+   "region": "global",
+   "support": 0.91,
+   "published_at": "2026-12-15T19:20:13+00:00",
+   "first_seen_at": "2026-12-15T19:45:53.118711+00:00",
+   "expires_at": "2026-12-17T07:20:13+00:00",
+   "decision": 1.86,
+   "priority": 7.608116,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "4d96fd5f89c7b855",
+   "item": {
+    "id": "4d96fd5f89c7b855",
+    "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+    "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months. OpenAI says even leading companies have barely tapped the features available to t…",
+    "published": "2026-12-15T19:27:47+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "OpenAI reports widening gap in enterprise token generation output",
+   "post": "OpenAI reports that the top 10 percent of enterprises generate 8.1 times as many output tokens per user as middle-tier companies. AI agents drove their share of output from 38 to 76 percent.",
+   "editor_note": "Confirm the enterprise sample size and methodology behind the token output metrics.",
+   "tag": [
+    "OpenAI"
+   ],
+   "region": "global",
+   "support": 0.93,
+   "published_at": "2026-12-15T19:27:47+00:00",
+   "first_seen_at": "2026-12-15T19:45:53.118711+00:00",
+   "expires_at": "2026-12-17T07:27:47+00:00",
+   "decision": 1.54,
+   "priority": 7.504953,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
    "id": "a914997cff1f97cb",
    "item": {
     "id": "a914997cff1f97cb",
@@ -5775,8 +5888,8 @@
    "first_seen_at": "2026-12-15T16:31:14.288101+00:00",
    "expires_at": "2026-12-17T00:00:00+00:00",
    "decision": 1.36,
-   "priority": 6.734166,
-   "selection_reason": "Editorial importance; waiting 3.0h"
+   "priority": 6.744325,
+   "selection_reason": "Editorial importance; waiting 3.2h"
   },
   {
    "id": "1c1029e3ac6adc66",
@@ -5807,8 +5920,8 @@
    "first_seen_at": "2026-12-15T17:45:54.487433+00:00",
    "expires_at": "2026-12-17T00:00:00+00:00",
    "decision": 1.43,
-   "priority": 6.679718,
-   "selection_reason": "Editorial importance; waiting 1.8h"
+   "priority": 6.689877,
+   "selection_reason": "Editorial importance; waiting 2.0h"
   }
  ],
  "details_queue": [],
@@ -6313,49 +6426,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-15/irregular-triples-valuation-to-1-5-billion-in-fundraising": "2026-12-15T19:01:46.346064+00:00",
   "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": "2026-12-15T19:16:20.623679+00:00",
   "https://openai.com/business/customer-stories/meesho-code-review-codex": "2026-12-15T19:16:20.623679+00:00",
-  "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-15T19:31:38.759980+00:00"
+  "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-15T19:31:38.759980+00:00",
+  "https://metr.org/blog/2026-12-15-monitorability": "2026-12-15T19:45:53.118711+00:00"
  },
  "details_daily": {
   "date": "2026-12-16",
   "count": 0,
-  "takes": 10
+  "takes": 11
  },
  "triage": {
-  "82cdf9a3f7220dfe": {
-   "imp": 0.22,
-   "ai": null,
-   "ts": "2026-12-07T19:34:07.727614+00:00"
-  },
-  "bcb02e757d1c5f55": {
-   "imp": 0.92,
-   "ai": 0.21,
-   "ts": "2026-12-07T19:34:07.727614+00:00"
-  },
-  "d5fa446afe0be2c2": {
-   "imp": 0.17,
-   "ai": 0.03,
-   "ts": "2026-12-07T19:34:07.727614+00:00"
-  },
-  "fa1c0e423e93b4fb": {
-   "imp": 1.08,
-   "ai": 0.92,
-   "ts": "2026-12-07T19:45:46.055089+00:00"
-  },
-  "348cd1ca9d219574": {
-   "imp": 0.2,
-   "ai": 0.05,
-   "ts": "2026-12-07T19:45:46.055089+00:00"
-  },
-  "84c676fec84ae494": {
-   "imp": 0.46,
-   "ai": null,
-   "ts": "2026-12-07T19:45:46.055089+00:00"
-  },
-  "3ffb472f4ec9b73e": {
-   "imp": 0.15,
-   "ai": 0.04,
-   "ts": "2026-12-07T19:45:46.055089+00:00"
-  },
   "8b2c2c80c2fe1a6a": {
    "imp": 1.48,
    "ai": 0.88,
@@ -28135,6 +28214,31 @@
    "imp": 0.18,
    "ai": 0.04,
    "ts": "2026-12-15T19:31:15.343412+00:00"
+  },
+  "73c23ddeead23614": {
+   "imp": 0.73,
+   "ai": null,
+   "ts": "2026-12-15T19:45:53.118711+00:00"
+  },
+  "057ab1fcfb698290": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-15T19:45:53.118711+00:00"
+  },
+  "4d6eb33eb69b2acd": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-15T19:45:53.118711+00:00"
+  },
+  "d6087a0bc7db7043": {
+   "imp": 0.14,
+   "ai": 0.03,
+   "ts": "2026-12-15T19:45:53.118711+00:00"
+  },
+  "6e832f17ae3bc8a7": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-15T19:45:53.118711+00:00"
   }
  },
  "x_drafts": {
@@ -29484,6 +29588,19 @@
    "lead": "take",
    "photo": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
    "ts": "2026-12-15T19:31:38.759980+00:00"
+  },
+  "167479ad78065c84": {
+   "headline": "METR evaluates AI agent concealment and monitor detection abilities",
+   "url": "https://metr.org/blog/2026-12-15-monitorability/",
+   "post": "A new METR paper evaluates 13 AI agents and 27 monitors across 491 task pairs. Researchers find that agents improved at hiding prompted side tasks from August 2024 to July 2026.",
+   "takes": [
+    "Can AI monitors catch covert agents when reasoning is hidden? METR ran 1.64 million tests with 13 agent models and 27 monitor models on LinuxArena and SHUSHCAST. Detection rates matched hiding skill up to Opus 5, but model refusals on side tasks leave the real gap unclear.",
+    "METR published 1.41 million monitor scores testing how AI catches side tasks. Calibration pools used only 62 to 65 benign runs on SHUSHCAST, which is far too small to measure low false-positive rates accurately.",
+    "METR ran 1.64 million tests showing models like Opus 5 get better at catching covert side tasks, which is real progress. But whether monitors survive agents trying their best to evade them is still unproven."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-15T19:45:53.118711+00:00"
   }
  }
 }
