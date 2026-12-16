@@ -1,11 +1,5 @@
 {
  "seen": {
-  "7cc4dbe59d7505c6": "2026-12-09T18:01:17.405551+00:00",
-  "5c362c3d49b56d6d": "2026-12-09T18:01:17.405551+00:00",
-  "e761496d2471c8e6": "2026-12-09T18:01:17.405551+00:00",
-  "4b1864f487e59a44": "2026-12-09T18:01:17.405551+00:00",
-  "5f4904d937a4793f": "2026-12-09T18:01:17.405551+00:00",
-  "d51a8aa4f9d56e6f": "2026-12-09T18:01:17.405551+00:00",
   "5ef91082205a4ae7": "2026-12-09T18:15:49.989804+00:00",
   "4881ca19300f71f0": "2026-12-09T18:15:49.989804+00:00",
   "26fafb0f1a652d8a": "2026-12-09T18:15:49.989804+00:00",
@@ -1707,20 +1701,19 @@
   "ba2c7e8c6d557307": "2026-12-16T17:45:53.197922+00:00",
   "d3376d7163b3080a": "2026-12-16T17:45:53.197922+00:00",
   "e80e7a97bc3cf9bf": "2026-12-16T17:45:53.197922+00:00",
-  "9eb7ea3c610915a5": "2026-12-16T17:45:53.197922+00:00"
+  "9eb7ea3c610915a5": "2026-12-16T17:45:53.197922+00:00",
+  "0418693892c96973": "2026-12-16T18:01:26.136567+00:00",
+  "5f77e90727d09824": "2026-12-16T18:01:26.136567+00:00",
+  "61928550e0d7d14c": "2026-12-16T18:01:26.136567+00:00",
+  "8e4f72a928b64310": "2026-12-16T18:01:26.136567+00:00",
+  "ed0c767e01fee88f": "2026-12-16T18:01:26.136567+00:00",
+  "0d594a80eba8d9c9": "2026-12-16T18:01:26.136567+00:00",
+  "24f8da0b746e7b89": "2026-12-16T18:01:26.136567+00:00",
+  "6fbab0d374f506e2": "2026-12-16T18:01:26.136567+00:00",
+  "5a63369f1e55ddf5": "2026-12-16T18:01:26.136567+00:00",
+  "496182feac958de1": "2026-12-16T18:01:26.136567+00:00"
  },
  "covered": [
-  {
-   "headline": "Instinct AI agent adds hotel booking support",
-   "ts": "2026-12-14T18:01:20.286598+00:00",
-   "importance": 7,
-   "decision": 1.83,
-   "support": 0.93,
-   "post": "Instinct has partnered with Booking Holdings and Expedia Group. The digital assistant now lets users make hotel reservations inside the chat interface.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-agent-instinct-adds-text-to-book-support-for-booking-expedia-hotels",
-   "category": "news"
-  },
   {
    "headline": "Microsoft Research studies AI refusal behavior and defenses",
    "ts": "2026-12-14T18:15:51.434656+00:00",
@@ -3106,40 +3099,24 @@
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
    "category": "news"
+  },
+  {
+   "headline": "Hygon unveils 290-billion-transistor AI accelerator",
+   "ts": "2026-12-16T18:01:26.136567+00:00",
+   "importance": 7,
+   "decision": 1.55,
+   "support": 0.97,
+   "post": "Hygon has introduced an AI accelerator with 290 billion transistors. The company states the processor achieves up to 70 percent of the performance of a GB300.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 65
+  "count": 66
  },
  "pages": {
-  "https://openai.com/business/customer-stories/holiday-extras-dots": {
-   "title": "At Holiday Extras, dots get to work before anyone asks",
-   "desc": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Vrrt2eTu8OfGbuliOLQ99/cddb51f7a917c176c63b4d2318a20f15/holiday-extras-dots-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-12T09:30:00+00:00"
-  },
-  "https://huggingface.co/facebook/meta-encoder-v1": {
-   "card": "MetaEncoder v1 Usage Requires transformers =5.15 (the first release with muse glimmer ); see requirements.txt . One 80 GB GPU holds the model in bf16. python from modeling metaencoder import MetaEncoder model = MetaEncoder.from pretrained(\"facebook/meta-encoder-v1\") MetaEncoder has three calls. Callers pass content and task descriptions; the wrapper writes every prompt itself, in the layout the encoder was trained on (see Prompt formatting). Inputs encode and retrieve take items . An item is a string, a PIL image, or a dict with any of text , image , images , video (a list of frames) and instruction . The instruction says what the embedding is for, e.g. \"Represent the given image.\" or \"Find a document image that matches the given query.\"; the same input embeds differently under different instructions, and queries and documents usually take different ones. 1. Encode python from PIL import Image docs = model.encode([{\"image\": Image.open(\"chart.png\")}, {\"image\": Image.open(\"slide.png\")}], instruction=\"Understand the content of the provided document image.\") MetaEncoder.similarity(docs, docs) cosine similarity matrix inputs is one item or a list of them; instruction applies to the item…"
-  },
-  "https://www.qbitai.com/2026/11/510688.html": {
-   "title": "李沐加盟的Aimotion，是一家什么AI公司？",
-   "desc": "瞄准「产业级世界模型」",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/510592.html": {
-   "title": "奥特曼共情黄仁勋，“英雄也有缺陷”，但支持他重返英伟达CEO嘛…",
-   "desc": "奥特曼首谈黄仁勋离职",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/510652.html": {
-   "title": "材料科学智能体MatOS正式开源！大幅提高材料研发任务成功率",
-   "desc": "筛材料、找配方、开发新模型…拿下多项科研任务",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/510695.html": {
    "title": "并购完成，李飞飞正式率队加入AMD！苏妈亲自欢迎",
    "desc": "82亿美元股票，46天闪电交割",
@@ -6098,46 +6075,39 @@
    "desc": "How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data.",
    "image": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og",
    "published": "2026-12-16T00:00:00+00:00"
+  },
+  "https://www.qbitai.com/2026/12/517511.html": {
+   "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+   "desc": "“每瓦吞吐量就是收入。”",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/517531.html": {
+   "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+   "desc": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/517519.html": {
+   "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+   "desc": "怎么开的？没准你也能自己搓一个",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/517503.html": {
+   "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+   "desc": "重塑算力分配",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/517567.html": {
+   "title": "李连杰，已经在用Seedance 2.6了！",
+   "desc": "用上了5年前的芯片",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
- "pending": [
-  {
-   "id": "496182feac958de1",
-   "item": {
-    "id": "496182feac958de1",
-    "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
-    "source": "Tom's Hardware",
-    "image": "https://cdn.mos.cms.futurecdn.net/Fn3ow3yCprehsoJL9pFdBm-1920-80.png",
-    "snippet": "<p>Anton Shilov has been in the PC industry since 1990s playing games, building PCs, and writing stories about pretty much everything that relates to PCs, Macs, smartphones, tablets, and even fab equipment. Over his career, he has worked at a variety of high-ranking websites, including AnandTech, EE Times, TechRadar, X-bit Labs, and now Tom's Hardware. He is also a regular features contributor to …",
-    "published": "2026-12-16T17:37:42+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Hygon unveils 290-billion-transistor AI accelerator",
-   "post": "Hygon has introduced an AI accelerator with 290 billion transistors. The company states the processor achieves up to 70 percent of the performance of a GB300.",
-   "editor_note": "Verify the efficiency trade-offs and specific benchmark conditions mentioned in the full article.",
-   "tag": [
-    "Hygon"
-   ],
-   "region": "china",
-   "support": 0.97,
-   "published_at": "2026-12-16T17:37:42+00:00",
-   "first_seen_at": "2026-12-16T17:45:53.197922+00:00",
-   "expires_at": "2026-12-18T05:37:42+00:00",
-   "decision": 1.55,
-   "priority": 7.512877,
-   "selection_reason": "Editorial importance; China story, few accounts cover it",
-   "picture_checks": {
-    "https://cdn.mos.cms.futurecdn.net/Fn3ow3yCprehsoJL9pFdBm-1920-80.png": 0.74
-   },
-   "delivery_attempts": 1
-  }
- ],
+ "pending": [],
  "details_queue": [
   {
    "url": "https://analyticsindiamag.com/ai-news/ai-can-handle-44-of-work-tasks-but-hasnt-cut-jobs-yet-says-anthropic",
@@ -6372,6 +6342,15 @@
    "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
    "summary": "Demonstrators gather outside Google’s offices to protest the company’s policies on artificial intelligence in schools in November in Chicago.",
    "queued_at": "2026-12-16T17:31:10.770885+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+   "source": "Tom's Hardware",
+   "kind": "takes",
+   "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency",
+   "summary": "Anton Shilov has been in the PC industry since 1990s playing games, building PCs, and writing stories about pretty much everything that relates to PCs, Macs, smartphones, tablets, and even fab equipment. Over his career, he has worked at a variety of high-ranking websites, including AnandTech, EE Times, TechRadar, X-bit Labs, and now Tom's Hardware. He is also a regular features contributor to …",
+   "queued_at": "2026-12-16T18:01:26.136567+00:00",
    "long": true
   }
  ],
@@ -6892,41 +6871,6 @@
   "takes": 50
  },
  "triage": {
-  "e76e2cccc9cdb5cb": {
-   "imp": 1.73,
-   "ai": null,
-   "ts": "2026-12-08T18:01:16.827535+00:00"
-  },
-  "58019c7e2bace4cc": {
-   "imp": 1.58,
-   "ai": null,
-   "ts": "2026-12-08T18:01:16.827535+00:00"
-  },
-  "c1dac8410497b061": {
-   "imp": 1.31,
-   "ai": null,
-   "ts": "2026-12-08T18:01:16.827535+00:00"
-  },
-  "fb75e1930de88e9e": {
-   "imp": 1.62,
-   "ai": null,
-   "ts": "2026-12-08T18:01:16.827535+00:00"
-  },
-  "5915a6d3829a63f8": {
-   "imp": 1.48,
-   "ai": 0.93,
-   "ts": "2026-12-08T18:01:16.827535+00:00"
-  },
-  "89884fb5d96c122f": {
-   "imp": 1.67,
-   "ai": 0.91,
-   "ts": "2026-12-08T18:01:16.827535+00:00"
-  },
-  "09bf8d139f5d9a42": {
-   "imp": 1.3,
-   "ai": null,
-   "ts": "2026-12-08T18:01:16.827535+00:00"
-  },
   "a12d468119e77098": {
    "imp": 1.01,
    "ai": null,
@@ -28631,22 +28575,89 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-16T17:45:53.197922+00:00"
+  },
+  "0418693892c96973": {
+   "imp": 2.48,
+   "ai": null,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "6fbab0d374f506e2": {
+   "imp": 0.02,
+   "ai": null,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "8e4f72a928b64310": {
+   "imp": 1.56,
+   "ai": 0.87,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "61928550e0d7d14c": {
+   "imp": 1.62,
+   "ai": 0.99,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "acd62dc992a176a1": {
+   "imp": 0.92,
+   "ai": 0.96,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "ed0c767e01fee88f": {
+   "imp": 1.3,
+   "ai": 0.99,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "1f6938fe0d0fc83f": {
+   "imp": 0.81,
+   "ai": 0.97,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "0d594a80eba8d9c9": {
+   "imp": 1.26,
+   "ai": 0.98,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "5f77e90727d09824": {
+   "imp": 2.02,
+   "ai": 0.98,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "24f8da0b746e7b89": {
+   "imp": 0.43,
+   "ai": 0.96,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "a6edff64324d2a35": {
+   "imp": 0.17,
+   "ai": 0.01,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "d2176a81910d6a3b": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "aaac88f9c589bdd6": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "ec4e980371b46557": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "5a63369f1e55ddf5": {
+   "imp": 0.23,
+   "ai": 0.72,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
+  },
+  "8e5e5fdfd5adc938": {
+   "imp": 0.77,
+   "ai": 0.96,
+   "ts": "2026-12-16T18:01:26.136567+00:00"
   }
  },
  "x_drafts": {
-  "1ff2d379e968c8c3": {
-   "headline": "Instinct AI agent adds hotel booking support",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-agent-instinct-adds-text-to-book-support-for-booking-expedia-hotels",
-   "post": "Instinct has partnered with Booking Holdings and Expedia Group. The digital assistant now lets users make hotel reservations inside the chat interface.",
-   "takes": [
-    "Startup Instinct added hotel booking via Booking and Expedia. Hard to see how long users stay inside a chat to plan trips.",
-    "Instinct added hotel reservations via Booking and Expedia inside the chat interface, which could help monetize the free product. Commission terms remain unproven.",
-    "Which users get the new hotel booking tool? Instinct partnered with Booking and Expedia to let people reserve rooms in chat."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-14T18:01:20.286598+00:00"
-  },
   "e4d3ae5851ae57fd": {
    "headline": "Microsoft Research studies AI refusal behavior and defenses",
    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
@@ -30310,6 +30321,15 @@
    "lead": "take",
    "photo": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
    "ts": "2026-12-16T17:31:10.770885+00:00"
+  },
+  "496182feac958de1": {
+   "headline": "Hygon unveils 290-billion-transistor AI accelerator",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+   "post": "Hygon has introduced an AI accelerator with 290 billion transistors. The company states the processor achieves up to 70 percent of the performance of a GB300.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://cdn.mos.cms.futurecdn.net/Fn3ow3yCprehsoJL9pFdBm-1920-80.png",
+   "ts": "2026-12-16T18:01:26.136567+00:00"
   }
  }
 }
