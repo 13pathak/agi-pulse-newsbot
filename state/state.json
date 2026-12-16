@@ -1,10 +1,5 @@
 {
  "seen": {
-  "64b7957f506d8fa5": "2026-12-09T15:01:20.222363+00:00",
-  "ab4748cc2a30db4b": "2026-12-09T15:01:20.222363+00:00",
-  "8f15e3915103dea7": "2026-12-09T15:01:20.222363+00:00",
-  "db67c53a8d6069eb": "2026-12-09T15:01:20.222363+00:00",
-  "5b075026662e04dc": "2026-12-09T15:01:20.222363+00:00",
   "f176fe470c1fa6b0": "2026-12-09T15:45:48.269162+00:00",
   "ed6a70b9bc5a0637": "2026-12-09T15:45:48.269162+00:00",
   "57d69d276c8a8d8a": "2026-12-09T15:45:48.269162+00:00",
@@ -1702,7 +1697,12 @@
   "97b8fa557988bff8": "2026-12-16T14:31:24.407136+00:00",
   "754c9637480026cc": "2026-12-16T14:31:24.407136+00:00",
   "79ce273863c6c05a": "2026-12-16T14:31:24.407136+00:00",
-  "8e2be7aaf4d03d7f": "2026-12-16T14:31:24.407136+00:00"
+  "8e2be7aaf4d03d7f": "2026-12-16T14:31:24.407136+00:00",
+  "075b3019fff451df": "2026-12-16T15:01:26.826764+00:00",
+  "1f0fa2569a654f94": "2026-12-16T15:01:26.826764+00:00",
+  "ea22d969e594c9d1": "2026-12-16T15:01:26.826764+00:00",
+  "579449be8a2554a2": "2026-12-16T15:01:26.826764+00:00",
+  "c1dec526c30fb9bd": "2026-12-16T15:01:26.826764+00:00"
  },
  "covered": [
   {
@@ -3090,11 +3090,22 @@
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity",
    "category": "news"
+  },
+  {
+   "headline": "Replit acquires open-source coding startup Cline",
+   "ts": "2026-12-16T15:01:26.826764+00:00",
+   "importance": 8,
+   "decision": 2.01,
+   "support": 0.94,
+   "post": "Replit has acquired open-source coding startup Cline. Replit president Michele Catasta confirmed the deal to The Information, with the price close to Cline's recent valuation of 110 million dollars.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 58
+  "count": 59
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510382.html": {
@@ -6113,8 +6124,8 @@
    "first_seen_at": "2026-12-16T14:15:49.198426+00:00",
    "expires_at": "2026-12-18T02:00:00+00:00",
    "decision": 1.29,
-   "priority": 7.440088,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "priority": 7.449081,
+   "selection_reason": "Time-sensitive story; waiting 0.8h"
   }
  ],
  "details_queue": [
@@ -6272,6 +6283,15 @@
    "title": "ByteDance CEO: no, AI short dramas aren’t eating up all our computing capacity",
    "summary": "ByteDance runs its video-generation artificial intelligence models on repurposed five-year-old chips, said CEO and chairman Liang Rubo, refuting market speculation that short-drama production absorbs the bulk of the company’s computing capacity. Speaking at the Volcano Engine Force conference in Shanghai on Wednesday, Liang said the models did not require the most advanced chips built with high-ba…",
    "queued_at": "2026-12-16T14:31:24.407136+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee",
+   "source": "The Information",
+   "kind": "takes",
+   "title": "Replit Buys Small Coding Rival, Paying $6.5 Million Per Employee",
+   "summary": "A consolidation wave is still washing over the AI coding industry. In the latest example, Replit , a coding startup privately valued at $9 billion, has acquired open-source coding startup Cline , Replit president Michele Catasta told The Information exclusively. Replit paid a price that was “not too far” from Cline’s most recent valuation of $110 million, a person with knowledge of the deal said. …",
+   "queued_at": "2026-12-16T15:01:26.826764+00:00",
    "long": true
   }
  ],
@@ -6797,36 +6817,6 @@
   "takes": 50
  },
  "triage": {
-  "d4c4b63621de949a": {
-   "imp": 0.24,
-   "ai": 0.15,
-   "ts": "2026-12-08T15:01:21.024349+00:00"
-  },
-  "82fcfc71c65eec31": {
-   "imp": 0.85,
-   "ai": null,
-   "ts": "2026-12-08T15:01:21.024349+00:00"
-  },
-  "e095e6816957ecd8": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-12-08T15:01:21.024349+00:00"
-  },
-  "943865ccdbe02dac": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-08T15:01:21.024349+00:00"
-  },
-  "e02385213146a221": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-12-08T15:01:21.024349+00:00"
-  },
-  "a2e48f0b18e48856": {
-   "imp": 0.27,
-   "ai": 0.04,
-   "ts": "2026-12-08T15:01:21.024349+00:00"
-  },
   "c2bbf368ec9d0e37": {
    "imp": 2.15,
    "ai": null,
@@ -28471,23 +28461,39 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-16T14:45:54.439606+00:00"
+  },
+  "1f0fa2569a654f94": {
+   "imp": 1.57,
+   "ai": 0.99,
+   "ts": "2026-12-16T15:01:26.826764+00:00"
+  },
+  "d1631b35e36d5359": {
+   "imp": 0.44,
+   "ai": 0.12,
+   "ts": "2026-12-16T15:01:26.826764+00:00"
+  },
+  "ea22d969e594c9d1": {
+   "imp": 0.72,
+   "ai": 0.93,
+   "ts": "2026-12-16T15:01:26.826764+00:00"
+  },
+  "c1dec526c30fb9bd": {
+   "imp": 2.01,
+   "ai": 0.99,
+   "ts": "2026-12-16T15:01:26.826764+00:00"
+  },
+  "e48675b4736503b1": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-16T15:01:26.826764+00:00"
+  },
+  "075b3019fff451df": {
+   "imp": 0.63,
+   "ai": null,
+   "ts": "2026-12-16T15:01:26.826764+00:00"
   }
  },
  "x_drafts": {
-  "df8986c91297a473": {
-   "headline": "A Faster Route To Scale: Antler-Backed OneCap’s Founder On Selling To Melento",
-   "url": "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Melento acquired Antler-backed OneCap to automate reconciliation across ledgers and bank statements. The announcement left out the acquisition price and any metrics showing how accurately OneCap's agents match invoices against actual enterprise contracts.",
-    "Melento buying OneCap gives its AI reconciliation agents immediate access to thousands of finance clients. That solves distribution, but whether agents can parse messy GST returns and ledgers without constant human oversight is another matter.",
-    "Melento bought OneCap to plug reconciliation agents into 3,000 corporate clients. Compare that to Verloop.io bringing 150 clients when NuPlay acquired it. Distribution scale makes or breaks these exits."
-   ],
-   "lead": "take",
-   "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/soc-34.jpg",
-   "ts": "2026-12-14T14:46:33.628263+00:00"
-  },
   "2032d0d2ca61240e": {
    "headline": "Kling 4.5 Preview video generation model released",
    "url": "https://36kr.com/newsflashes/4112197033756162?f=rss",
@@ -30189,6 +30195,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-16T14:31:24.407136+00:00"
+  },
+  "c1dec526c30fb9bd": {
+   "headline": "Replit acquires open-source coding startup Cline",
+   "url": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee",
+   "post": "Replit has acquired open-source coding startup Cline. Replit president Michele Catasta confirmed the deal to The Information, with the price close to Cline's recent valuation of 110 million dollars.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-16T15:01:26.826764+00:00"
   }
  }
 }
