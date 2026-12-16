@@ -1,12 +1,5 @@
 {
  "seen": {
-  "36478a895203846f": "2026-12-09T14:15:48.711715+00:00",
-  "c9066cbdc01608b9": "2026-12-09T14:15:48.711715+00:00",
-  "a238565ab542e191": "2026-12-09T14:15:48.711715+00:00",
-  "48bb7eb2bcbdf3e2": "2026-12-09T14:15:48.711715+00:00",
-  "9c7ad635505820f1": "2026-12-09T14:15:48.711715+00:00",
-  "ccd73af9f064a76a": "2026-12-09T14:15:48.711715+00:00",
-  "b25b0beecd683e9b": "2026-12-09T14:15:48.711715+00:00",
   "26005cd2c688a9cc": "2026-12-09T14:31:18.369037+00:00",
   "c019b2654075fa03": "2026-12-09T14:31:18.369037+00:00",
   "1b9bedc3d687c810": "2026-12-09T14:31:18.369037+00:00",
@@ -1710,7 +1703,10 @@
   "066ef46f87246e5e": "2026-12-16T14:01:26.234224+00:00",
   "8a0274001126e4e1": "2026-12-16T14:01:26.234224+00:00",
   "fb7df71019f7168c": "2026-12-16T14:01:26.234224+00:00",
-  "ff3a2840eb734602": "2026-12-16T14:01:26.234224+00:00"
+  "ff3a2840eb734602": "2026-12-16T14:01:26.234224+00:00",
+  "3d3d3af8454595fc": "2026-12-16T14:15:49.198426+00:00",
+  "628aa122ff78eb02": "2026-12-16T14:15:49.198426+00:00",
+  "d8656303d20ba4f0": "2026-12-16T14:15:49.198426+00:00"
  },
  "covered": [
   {
@@ -3098,11 +3094,22 @@
    "source": "India Today",
    "url": "https://www.indiatoday.in/technology/news/story/mapmyindia-makes-google-earth-rival-mappls-world-with-3d-ai-powered-mapping-and-navigation-3062688-2026-12-16?utm_source=rss",
    "category": "news"
+  },
+  {
+   "headline": "Commerce Secretary Lutnick delayed GPT-6.2 release over safety concerns",
+   "ts": "2026-12-16T14:15:49.198426+00:00",
+   "importance": 8,
+   "decision": 2.14,
+   "support": 0.97,
+   "post": "Commerce Secretary Howard Lutnick delayed the release of OpenAI's GPT-6.2 model family by about a week in November over concerns regarding safeguards and cyber-related queries.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 56
+  "count": 57
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510382.html": {
@@ -6122,8 +6129,40 @@
    "first_seen_at": "2026-12-16T13:31:10.653727+00:00",
    "expires_at": "2026-12-18T01:30:06+00:00",
    "decision": 1.15,
-   "priority": 7.900346,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it; waiting 0.5h"
+   "priority": 7.908669,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it; waiting 0.7h"
+  },
+  {
+   "id": "c871c7e258dc7245",
+   "item": {
+    "id": "c871c7e258dc7245",
+    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "source": "TechCrunch",
+    "image": "",
+    "snippet": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+    "published": "2026-12-16T14:00:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Adobe introduces setting to disable generative AI in editing apps",
+   "post": "Adobe is adding a setting for Photoshop and Lightroom users to turn off generative AI features like Generative Fill following concerns over image authenticity.",
+   "editor_note": "Check which specific versions of Photoshop and Lightroom receive this setting.",
+   "tag": [
+    "Adobe"
+   ],
+   "region": "global",
+   "support": 0.98,
+   "published_at": "2026-12-16T14:00:00+00:00",
+   "first_seen_at": "2026-12-16T14:15:49.198426+00:00",
+   "expires_at": "2026-12-18T02:00:00+00:00",
+   "decision": 1.29,
+   "priority": 7.422676,
+   "selection_reason": "Time-sensitive story"
   }
  ],
  "details_queue": [
@@ -6264,10 +6303,18 @@
    "summary": "MapmyIndia makes Google Earth rival Mappls World with 3D AI-powered mapping and navigation",
    "queued_at": "2026-12-16T14:01:26.234224+00:00",
    "long": true
+  },
+  {
+   "url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
+   "source": "The Information",
+   "kind": "takes",
+   "title": "Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week",
+   "summary": "In November, OpenAI received an unexpected message from Commerce Secretary Howard Lutnick as the company prepared to release its GPT-6.2 family of models. Lutnick raised concerns late in the review process about the models’ safeguards and their willingness to answer cyber-related queries, delaying the release by about a week, according to two people familiar with the matter. While the Commerce Dep…",
+   "queued_at": "2026-12-16T14:15:49.198426+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout": "2026-12-02T14:08:36.135111+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users": "2026-12-02T14:39:31.925351+00:00",
   "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund": "2026-12-02T15:08:03.647781+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says": "2026-12-02T15:38:12.351483+00:00",
@@ -6790,46 +6837,6 @@
   "takes": 50
  },
  "triage": {
-  "8f7f8a8427d58023": {
-   "imp": 1.81,
-   "ai": null,
-   "ts": "2026-12-08T14:15:53.268421+00:00"
-  },
-  "146937541112c246": {
-   "imp": 1.61,
-   "ai": null,
-   "ts": "2026-12-08T14:15:53.268421+00:00"
-  },
-  "3ea5da8dbfd561af": {
-   "imp": 2.17,
-   "ai": 0.97,
-   "ts": "2026-12-08T14:15:53.268421+00:00"
-  },
-  "37597a2e61f48d05": {
-   "imp": 1.58,
-   "ai": 0.95,
-   "ts": "2026-12-08T14:15:53.268421+00:00"
-  },
-  "05c19434bed90aa7": {
-   "imp": 1.59,
-   "ai": 0.95,
-   "ts": "2026-12-08T14:15:53.268421+00:00"
-  },
-  "a9d65433bdb5eafe": {
-   "imp": 0.84,
-   "ai": 0.57,
-   "ts": "2026-12-08T14:15:53.268421+00:00"
-  },
-  "f9aec273b9e88f9e": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-12-08T14:15:53.268421+00:00"
-  },
-  "ca373dd73afa9340": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-08T14:15:53.268421+00:00"
-  },
   "9bdffa8aa6db0c6a": {
    "imp": 2.08,
    "ai": null,
@@ -28464,6 +28471,31 @@
    "imp": 0.01,
    "ai": 0.0,
    "ts": "2026-12-16T14:01:26.234224+00:00"
+  },
+  "c871c7e258dc7245": {
+   "imp": 1.29,
+   "ai": null,
+   "ts": "2026-12-16T14:15:49.198426+00:00"
+  },
+  "628aa122ff78eb02": {
+   "imp": 1.25,
+   "ai": null,
+   "ts": "2026-12-16T14:15:49.198426+00:00"
+  },
+  "d8656303d20ba4f0": {
+   "imp": 2.14,
+   "ai": 0.98,
+   "ts": "2026-12-16T14:15:49.198426+00:00"
+  },
+  "3d3d3af8454595fc": {
+   "imp": 1.53,
+   "ai": 0.9,
+   "ts": "2026-12-16T14:15:49.198426+00:00"
+  },
+  "e7571cb4bedc1360": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-16T14:15:49.198426+00:00"
   }
  },
  "x_drafts": {
@@ -30186,6 +30218,15 @@
    "lead": "take",
    "photo": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/mappls-165526572-16x9_0.png?VersionId=2t9iFv_JjmAWmjPVMKrV1ekra2etNrly",
    "ts": "2026-12-16T14:01:26.234224+00:00"
+  },
+  "d8656303d20ba4f0": {
+   "headline": "Commerce Secretary Lutnick delayed GPT-6.2 release over safety concerns",
+   "url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
+   "post": "Commerce Secretary Howard Lutnick delayed the release of OpenAI's GPT-6.2 model family by about a week in November over concerns regarding safeguards and cyber-related queries.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-16T14:15:49.198426+00:00"
   }
  }
 }
