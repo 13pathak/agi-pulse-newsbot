@@ -1700,17 +1700,6 @@
  },
  "covered": [
   {
-   "headline": "IBM Research introduces Programmatic Inference for Granite",
-   "ts": "2026-12-14T23:01:21.031922+00:00",
-   "importance": 7,
-   "decision": 1.31,
-   "support": 0.96,
-   "post": "IBM Research introduced Programmatic Inference to verify language model outputs. The approach uses a Program Generator trained with a LoRA adapter alongside the Granite base model.",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "category": "primary"
-  },
-  {
    "headline": "Apple Intelligence launches in China with Qianwen integration",
    "ts": "2026-12-14T23:15:50.759008+00:00",
    "importance": 8,
@@ -6594,16 +6583,6 @@
   "takes": 35
  },
  "triage": {
-  "f2037503c0abc496": {
-   "imp": 0.76,
-   "ai": 0.38,
-   "ts": "2026-12-08T23:01:17.670294+00:00"
-  },
-  "76cd27f8c8e35565": {
-   "imp": 0.21,
-   "ai": 0.06,
-   "ts": "2026-12-08T23:01:17.670294+00:00"
-  },
   "7d2d9fe0a0262cf7": {
    "imp": 0.22,
    "ai": 0.45,
@@ -28353,36 +28332,19 @@
    "imp": 2.01,
    "ai": 0.94,
    "ts": "2026-12-16T22:46:05.786730+00:00"
+  },
+  "fc0668b492f1c88c": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-16T23:01:24.030220+00:00"
+  },
+  "b9307f2bdfd452ec": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-16T23:01:24.030220+00:00"
   }
  },
  "x_drafts": {
-  "12c12073718e0dfe": {
-   "headline": "Oracle says it has completed major OpenAI data centre early",
-   "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Grid queues are brutal right now. Oracle still managed to finish a big OpenAI cluster early alongside stronger revenue.",
-    "Oracle finished an OpenAI data centre early. The grid connection details are still missing.",
-    "Oracle built a massive data centre for OpenAI ahead of schedule. No mention of power draw or chip counts."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-14T22:46:25.362095+00:00"
-  },
-  "91f25bb73689731a": {
-   "headline": "IBM Research introduces Programmatic Inference for Granite",
-   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "post": "IBM Research introduced Programmatic Inference to verify language model outputs. The approach uses a Program Generator trained with a LoRA adapter alongside the Granite base model.",
-   "takes": [
-    "Granite 4.1 gained 4.7 points on instruction benchmarks with Programmatic Inference, though exact latency costs remain undocumented.",
-    "Local repair beats heavy generation loops by fixing failed calls inside the program trace instead of rewriting everything.",
-    "IBM Research built Programmatic Inference for Granite 4.1. Untrained models failed to run 74 percent of the time at 3B."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
-   "ts": "2026-12-14T23:01:21.031922+00:00"
-  },
   "b22c6adfff69fdd1": {
    "headline": "Apple Intelligence launches in China with Qianwen integration",
    "url": "https://36kr.com/newsflashes/4112650320512768?f=rss",
