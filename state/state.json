@@ -1,8 +1,5 @@
 {
  "seen": {
-  "dda5784839365c80": "2026-12-09T21:15:56.173011+00:00",
-  "3156e57c18bd819f": "2026-12-09T21:15:56.173011+00:00",
-  "0d3b05a8972e50f3": "2026-12-09T21:15:56.173011+00:00",
   "e76431827bf285ba": "2026-12-09T21:31:02.124828+00:00",
   "0cbb3cff36880822": "2026-12-09T21:31:02.124828+00:00",
   "632d89193a917863": "2026-12-09T21:31:02.124828+00:00",
@@ -1713,7 +1710,8 @@
   "0e6810e98ddb2524": "2026-12-16T21:01:26.140328+00:00",
   "57e55e4fa5c80337": "2026-12-16T21:01:26.140328+00:00",
   "d8ba55a853df8696": "2026-12-16T21:01:26.140328+00:00",
-  "f5a7bd13723f1bfc": "2026-12-16T21:01:26.140328+00:00"
+  "f5a7bd13723f1bfc": "2026-12-16T21:01:26.140328+00:00",
+  "75f1c26c640e77a5": "2026-12-16T21:16:07.693866+00:00"
  },
  "covered": [
   {
@@ -6082,31 +6080,6 @@
  "pending": [],
  "details_queue": [
   {
-   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-   "source": "TechCrunch",
-   "kind": "takes",
-   "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
-   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-   "queued_at": "2026-12-16T16:45:55.896445+00:00",
-   "long": true,
-   "attempts": 1
-  },
-  {
-   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-   "source": "Anthropic",
-   "kind": "takes",
-   "title": "Advancing the Model Hardware Standard with Arm",
-   "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-   "queued_at": "2026-12-16T17:01:25.415223+00:00",
-   "alternates": [
-    {
-     "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
-     "source": "Bloomberg"
-    }
-   ],
-   "long": true
-  },
-  {
    "url": "https://huggingface.co/blog/tokenizers-v1-release",
    "source": "Hugging Face",
    "kind": "takes",
@@ -6678,44 +6651,16 @@
   "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks": "2026-12-16T20:46:02.483602+00:00",
   "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai": "2026-12-16T20:46:40.263274+00:00",
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": "2026-12-16T20:46:40.263274+00:00",
-  "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium": "2026-12-16T21:01:26.140328+00:00"
+  "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium": "2026-12-16T21:01:26.140328+00:00",
+  "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise": "2026-12-16T21:16:30.175791+00:00",
+  "https://www.anthropic.com/news/model-hardware-standard-arm": "2026-12-16T21:16:30.175791+00:00"
  },
  "details_daily": {
   "date": "2026-12-17",
   "count": 0,
-  "takes": 26
+  "takes": 28
  },
  "triage": {
-  "85cf07db3615298b": {
-   "imp": 2.02,
-   "ai": null,
-   "ts": "2026-12-08T21:15:47.012254+00:00"
-  },
-  "fcfb5262bbbfd50f": {
-   "imp": 0.37,
-   "ai": 0.14,
-   "ts": "2026-12-08T21:15:47.012254+00:00"
-  },
-  "301e3a90028125e2": {
-   "imp": 1.61,
-   "ai": 0.89,
-   "ts": "2026-12-08T21:15:47.012254+00:00"
-  },
-  "32a73805d6620782": {
-   "imp": 1.42,
-   "ai": null,
-   "ts": "2026-12-08T21:15:47.012254+00:00"
-  },
-  "085e8ace2e031dac": {
-   "imp": 0.53,
-   "ai": null,
-   "ts": "2026-12-08T21:15:47.012254+00:00"
-  },
-  "1c8f0c861e37400b": {
-   "imp": 0.08,
-   "ai": 0.04,
-   "ts": "2026-12-08T21:15:47.012254+00:00"
-  },
   "90d20c4134a37e1b": {
    "imp": 0.73,
    "ai": 0.63,
@@ -28460,6 +28405,26 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-16T21:01:26.140328+00:00"
+  },
+  "75f1c26c640e77a5": {
+   "imp": 1.84,
+   "ai": 0.98,
+   "ts": "2026-12-16T21:16:07.693866+00:00"
+  },
+  "155df6537cdf1153": {
+   "imp": 0.24,
+   "ai": 0.18,
+   "ts": "2026-12-16T21:16:07.693866+00:00"
+  },
+  "4e8fbc7ca6c1b048": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-16T21:16:07.693866+00:00"
+  },
+  "df00020826e26c91": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-16T21:16:07.693866+00:00"
   }
  },
  "x_drafts": {
@@ -30356,6 +30321,34 @@
    "lead": "take",
    "photo": "https://cdn.mos.cms.futurecdn.net/BJ5FXsWCTPbQmjsJHuQG9b-1920-80.png",
    "ts": "2026-12-16T21:01:26.140328+00:00"
+  },
+  "bf50a3217f655227": {
+   "headline": "Ramp’s valuation nearly doubles in 6 months with $3B raise | TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Ramp secured a $3 billion financing round at a $78 billion valuation to build out new AI tools. I doubt internal metrics like 74% coding agent pull requests translate to external software buyers.",
+    "Ramp raised $3 billion at a $78 billion valuation for financial tools and AI products, but token spending remains flat.",
+    "Expense platform Ramp just pulled in $3 billion at a $78 billion valuation, yet there is no word on user adoption for Router."
+   ],
+   "lead": "take",
+   "photo": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
+   "ts": "2026-12-16T21:16:30.175791+00:00"
+  },
+  "ed5b0866f4b0e089": {
+   "headline": "Advancing the Model Hardware Standard with Arm",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Anthropic and Arm let AI agents operate physical machinery across a network. The announcement lists big names like Oracle and NXP, but leaves out any performance metrics or failure rates for the safety limits.",
+    "Anthropic partnered with Arm to let AI agents run on tiny chips, which seems risky without independent safety audits.",
+    "Infineon chips work with the new Anthropic hardware standard, which is real progress for edge computing devices, but nobody mentioned when normal buyers can actually purchase compatible units."
+   ],
+   "lead": "take",
+   "photo": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+   "ts": "2026-12-16T21:16:30.175791+00:00"
   }
  }
 }
