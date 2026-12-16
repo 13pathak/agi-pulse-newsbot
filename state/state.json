@@ -1,13 +1,5 @@
 {
  "seen": {
-  "e76431827bf285ba": "2026-12-09T21:31:02.124828+00:00",
-  "0cbb3cff36880822": "2026-12-09T21:31:02.124828+00:00",
-  "632d89193a917863": "2026-12-09T21:31:02.124828+00:00",
-  "e6b206c696a2fed4": "2026-12-09T21:31:02.124828+00:00",
-  "4b53673b615901cc": "2026-12-09T21:31:02.124828+00:00",
-  "084f4aacc4dcdf60": "2026-12-09T21:31:02.124828+00:00",
-  "42538f26c44c8734": "2026-12-09T21:31:02.124828+00:00",
-  "0b9ce3e1305c0dfb": "2026-12-09T21:31:02.124828+00:00",
   "8368c57bf5aa175f": "2026-12-09T21:45:48.195076+00:00",
   "d579fb52cad74c49": "2026-12-09T21:45:48.195076+00:00",
   "6c9de9b35b721262": "2026-12-09T22:01:14.284995+00:00",
@@ -1711,20 +1703,10 @@
   "57e55e4fa5c80337": "2026-12-16T21:01:26.140328+00:00",
   "d8ba55a853df8696": "2026-12-16T21:01:26.140328+00:00",
   "f5a7bd13723f1bfc": "2026-12-16T21:01:26.140328+00:00",
-  "75f1c26c640e77a5": "2026-12-16T21:16:07.693866+00:00"
+  "75f1c26c640e77a5": "2026-12-16T21:16:07.693866+00:00",
+  "c5b95d926a8ef2d0": "2026-12-16T21:31:08.693060+00:00"
  },
  "covered": [
-  {
-   "headline": "Cloudflare signs $8.6 billion computing infrastructure deal",
-   "ts": "2026-12-14T21:31:04.730052+00:00",
-   "importance": 9,
-   "decision": 2.6,
-   "support": 0.95,
-   "post": "Cloudflare has signed a seven-year agreement worth more than $8.6 billion with an artificial intelligence company to supply dedicated computing infrastructure.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
-   "category": "news"
-  },
   {
    "headline": "Oracle reports record cash burn for data centers",
    "ts": "2026-12-14T22:01:24.592440+00:00",
@@ -6080,24 +6062,6 @@
  "pending": [],
  "details_queue": [
   {
-   "url": "https://huggingface.co/blog/tokenizers-v1-release",
-   "source": "Hugging Face",
-   "kind": "takes",
-   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-   "summary": "This post looks best in dark mode: switch the theme at the bottom of the page. Three months after the first release candidate, we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23, with the same token ids in 99.99% of encodes. Our pledge: making huggingface tokenizers the open reference for tokenization, fast enough for production and most flexible for research. We are committed to pushing the boundaries of performance for both inference and training of tokenizers. This release is the materialization of a year of innovation and improvement in the tokenization ecosystem, done in the open alongside the projects that empowered the field. Get started in Python, Rust or JavaScript. Upgrading from 0.x? See the migration guide. 2026 has se…",
-   "queued_at": "2026-12-16T17:15:52.370555+00:00",
-   "long": true
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-   "source": "The New York Times",
-   "kind": "takes",
-   "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-   "summary": "Demonstrators gather outside Google’s offices to protest the company’s policies on artificial intelligence in schools in November in Chicago.",
-   "queued_at": "2026-12-16T17:31:10.770885+00:00",
-   "long": true
-  },
-  {
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
    "source": "Tom's Hardware",
    "kind": "takes",
@@ -6653,19 +6617,16 @@
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": "2026-12-16T20:46:40.263274+00:00",
   "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium": "2026-12-16T21:01:26.140328+00:00",
   "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise": "2026-12-16T21:16:30.175791+00:00",
-  "https://www.anthropic.com/news/model-hardware-standard-arm": "2026-12-16T21:16:30.175791+00:00"
+  "https://www.anthropic.com/news/model-hardware-standard-arm": "2026-12-16T21:16:30.175791+00:00",
+  "https://huggingface.co/blog/tokenizers-v1-release": "2026-12-16T21:31:57.065275+00:00",
+  "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html": "2026-12-16T21:31:57.065275+00:00"
  },
  "details_daily": {
   "date": "2026-12-17",
   "count": 0,
-  "takes": 28
+  "takes": 30
  },
  "triage": {
-  "90d20c4134a37e1b": {
-   "imp": 0.73,
-   "ai": 0.63,
-   "ts": "2026-12-08T21:31:06.009293+00:00"
-  },
   "e94cbfe696748877": {
    "imp": 1.97,
    "ai": null,
@@ -28425,22 +28386,19 @@
    "imp": 0.12,
    "ai": 0.02,
    "ts": "2026-12-16T21:16:07.693866+00:00"
+  },
+  "c5b95d926a8ef2d0": {
+   "imp": 0.2,
+   "ai": 0.85,
+   "ts": "2026-12-16T21:31:08.693060+00:00"
+  },
+  "91d9b37470919b57": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-16T21:31:08.693060+00:00"
   }
  },
  "x_drafts": {
-  "d57848ce7262b744": {
-   "headline": "Cloudflare signs $8.6 billion computing infrastructure deal",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
-   "post": "Cloudflare has signed a seven-year agreement worth more than $8.6 billion with an artificial intelligence company to supply dedicated computing infrastructure.",
-   "takes": [
-    "Cloudflare signed an $8.6B deal with an unnamed AI lab. Hard to see how margins hold up.",
-    "Hardware lock-in risks are real here. Cloudflare committed seven years of compute capacity to a single AI lab in an $8.6 billion deal.",
-    "Cloudflare locking in an $8.6B seven-year deal with one AI lab changes their hardware focus fast."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-14T21:31:04.730052+00:00"
-  },
   "43775943adf315fc": {
    "headline": "Oracle reports record cash burn for data centers",
    "url": "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse",
@@ -30349,6 +30307,34 @@
    "lead": "take",
    "photo": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
    "ts": "2026-12-16T21:16:30.175791+00:00"
+  },
+  "3306bb65e0eb09e2": {
+   "headline": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Hugging Face released tokenizers v1.0.0 with major speed gains, though the training API remains unfinished and missing features require transformers to stay on 0.23 for now.",
+    "How much memory does tokenizer state actually need on edge devices? Hugging Face released tokenizers v1.0.0 with Llama 3 memory down to 9.8 MiB from 27.1 MiB. The new version replaces regex engines with SIMD bitstreams and perfect hashes.",
+    "Hugging Face released tokenizers v1.0.0, dropping Llama 3 memory usage to 9.8 MiB from 27.1 MiB, which makes local model loading noticeably lighter on constrained hardware."
+   ],
+   "lead": "take",
+   "photo": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
+   "ts": "2026-12-16T21:31:57.065275+00:00"
+  },
+  "93c00ad8544c027d": {
+   "headline": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Google agreeing to pay $1 billion to let students search online without artificial intelligence is a strange way to handle classroom software.",
+    "Google granting students a way to search online without artificial intelligence alongside a $1 billion payment is real cash, but classroom tracking remains active.",
+    "Why is Google paying $1 billion to let students search online without artificial intelligence? The company settled to keep search default status intact."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-16T21:31:57.065275+00:00"
   }
  }
 }
