@@ -1,10 +1,5 @@
 {
  "seen": {
-  "26005cd2c688a9cc": "2026-12-09T14:31:18.369037+00:00",
-  "c019b2654075fa03": "2026-12-09T14:31:18.369037+00:00",
-  "1b9bedc3d687c810": "2026-12-09T14:31:18.369037+00:00",
-  "e027dfec12400a10": "2026-12-09T14:31:18.369037+00:00",
-  "05cea067717200d7": "2026-12-09T14:31:18.369037+00:00",
   "84183a937ddc205d": "2026-12-09T14:45:46.015956+00:00",
   "c3184c86bff881ea": "2026-12-09T14:45:46.015956+00:00",
   "b9c9d1a89af85a3c": "2026-12-09T14:45:46.015956+00:00",
@@ -1706,20 +1701,14 @@
   "ff3a2840eb734602": "2026-12-16T14:01:26.234224+00:00",
   "3d3d3af8454595fc": "2026-12-16T14:15:49.198426+00:00",
   "628aa122ff78eb02": "2026-12-16T14:15:49.198426+00:00",
-  "d8656303d20ba4f0": "2026-12-16T14:15:49.198426+00:00"
+  "d8656303d20ba4f0": "2026-12-16T14:15:49.198426+00:00",
+  "f9b95e78cb7b4e0c": "2026-12-16T14:31:24.407136+00:00",
+  "97b8fa557988bff8": "2026-12-16T14:31:24.407136+00:00",
+  "754c9637480026cc": "2026-12-16T14:31:24.407136+00:00",
+  "79ce273863c6c05a": "2026-12-16T14:31:24.407136+00:00",
+  "8e2be7aaf4d03d7f": "2026-12-16T14:31:24.407136+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI APAC MD Kiran Mani departs",
-   "ts": "2026-12-14T14:31:19.548622+00:00",
-   "importance": 7,
-   "decision": 2.24,
-   "support": 0.92,
-   "post": "OpenAI Asia Pacific and Japan managing director Kiran Mani has left the company less than six months after joining. The company confirmed the departure.",
-   "source": "Inc42",
-   "url": "https://inc42.com/buzz/openai-apac-md-kiran-mani-quits-within-six-months-of-joining/",
-   "category": "news"
-  },
   {
    "headline": "Melento acquires enterprise AI startup OneCap",
    "ts": "2026-12-14T14:45:54.507428+00:00",
@@ -3105,11 +3094,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
    "category": "news"
+  },
+  {
+   "headline": "ByteDance runs video AI models on five-year-old chips",
+   "ts": "2026-12-16T14:31:24.407136+00:00",
+   "importance": 7,
+   "decision": 1.15,
+   "support": 0.84,
+   "post": "ByteDance uses five-year-old repurposed chips to power its video generation AI models, CEO Liang Rubo said. At the Volcano Engine Force conference, Liang stated that these video models do not need advanced high-bandwidth memory hardware.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 57
+  "count": 58
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510382.html": {
@@ -6100,39 +6100,6 @@
  },
  "pending": [
   {
-   "id": "8e2be7aaf4d03d7f",
-   "item": {
-    "id": "8e2be7aaf4d03d7f",
-    "title": "ByteDance CEO: no, AI short dramas aren’t eating up all our computing capacity",
-    "url": "https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/861d54a2-0166-4c84-8ccf-4932432dea6a_c1ffe959.jpg?itok=2qHQOw7s&v=1797421597",
-    "snippet": "ByteDance runs its video-generation artificial intelligence models on repurposed five-year-old chips, said CEO and chairman Liang Rubo, refuting market speculation that short-drama production absorbs the bulk of the company’s computing capacity. Speaking at the Volcano Engine Force conference in Shanghai on Wednesday, Liang said the models did not require the most advanced chips built with high-ba…",
-    "published": "2026-12-16T13:30:06+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "ByteDance runs video AI models on five-year-old chips",
-   "post": "ByteDance uses five-year-old repurposed chips to power its video generation AI models, CEO Liang Rubo said. At the Volcano Engine Force conference, Liang stated that these video models do not need advanced high-bandwidth memory hardware.",
-   "editor_note": "Verify whether Liang Rubo specified the exact chip architecture or hardware supplier used for video generation.",
-   "tag": [
-    "ByteDance",
-    "Liang Rubo"
-   ],
-   "region": "china",
-   "support": 0.84,
-   "published_at": "2026-12-16T13:30:06+00:00",
-   "first_seen_at": "2026-12-16T13:31:10.653727+00:00",
-   "expires_at": "2026-12-18T01:30:06+00:00",
-   "decision": 1.15,
-   "priority": 7.908669,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it; waiting 0.7h"
-  },
-  {
    "id": "c871c7e258dc7245",
    "item": {
     "id": "c871c7e258dc7245",
@@ -6161,7 +6128,7 @@
    "first_seen_at": "2026-12-16T14:15:49.198426+00:00",
    "expires_at": "2026-12-18T02:00:00+00:00",
    "decision": 1.29,
-   "priority": 7.422676,
+   "priority": 7.431696,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -6311,6 +6278,15 @@
    "title": "Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week",
    "summary": "In November, OpenAI received an unexpected message from Commerce Secretary Howard Lutnick as the company prepared to release its GPT-6.2 family of models. Lutnick raised concerns late in the review process about the models’ safeguards and their willingness to answer cyber-related queries, delaying the release by about a week, according to two people familiar with the matter. While the Commerce Dep…",
    "queued_at": "2026-12-16T14:15:49.198426+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity",
+   "source": "South China Morning Post",
+   "kind": "takes",
+   "title": "ByteDance CEO: no, AI short dramas aren’t eating up all our computing capacity",
+   "summary": "ByteDance runs its video-generation artificial intelligence models on repurposed five-year-old chips, said CEO and chairman Liang Rubo, refuting market speculation that short-drama production absorbs the bulk of the company’s computing capacity. Speaking at the Volcano Engine Force conference in Shanghai on Wednesday, Liang said the models did not require the most advanced chips built with high-ba…",
+   "queued_at": "2026-12-16T14:31:24.407136+00:00",
    "long": true
   }
  ],
@@ -6837,46 +6813,6 @@
   "takes": 50
  },
  "triage": {
-  "9bdffa8aa6db0c6a": {
-   "imp": 2.08,
-   "ai": null,
-   "ts": "2026-12-08T14:31:04.536819+00:00"
-  },
-  "c8fe137c3e31b6fe": {
-   "imp": 1.06,
-   "ai": 0.73,
-   "ts": "2026-12-08T14:31:04.536819+00:00"
-  },
-  "86c668a365006d6d": {
-   "imp": 1.77,
-   "ai": 0.95,
-   "ts": "2026-12-08T14:31:04.536819+00:00"
-  },
-  "84967405d71245d3": {
-   "imp": 1.78,
-   "ai": 0.96,
-   "ts": "2026-12-08T14:31:04.536819+00:00"
-  },
-  "8f8e5ac8ddc625a9": {
-   "imp": 0.89,
-   "ai": 0.86,
-   "ts": "2026-12-08T14:31:04.536819+00:00"
-  },
-  "cc3355731c3ba2c7": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-08T14:31:04.536819+00:00"
-  },
-  "bd95efa88af02b71": {
-   "imp": 0.04,
-   "ai": 0.03,
-   "ts": "2026-12-08T14:31:04.536819+00:00"
-  },
-  "0f1e622af7e9c8bb": {
-   "imp": 0.24,
-   "ai": 0.04,
-   "ts": "2026-12-08T14:31:04.536819+00:00"
-  },
   "090aee4e9f8453ca": {
    "imp": 2.32,
    "ai": 0.97,
@@ -28496,22 +28432,54 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-16T14:15:49.198426+00:00"
+  },
+  "754c9637480026cc": {
+   "imp": 1.17,
+   "ai": null,
+   "ts": "2026-12-16T14:31:24.407136+00:00"
+  },
+  "97b8fa557988bff8": {
+   "imp": 1.35,
+   "ai": 0.96,
+   "ts": "2026-12-16T14:31:24.407136+00:00"
+  },
+  "79ce273863c6c05a": {
+   "imp": 1.0,
+   "ai": 0.9,
+   "ts": "2026-12-16T14:31:24.407136+00:00"
+  },
+  "f9b95e78cb7b4e0c": {
+   "imp": 2.03,
+   "ai": 0.99,
+   "ts": "2026-12-16T14:31:24.407136+00:00"
+  },
+  "865d98f7bbcf93d1": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-16T14:31:24.407136+00:00"
+  },
+  "61fb83100b156b05": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-16T14:31:24.407136+00:00"
+  },
+  "f939cacaadaffed4": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-16T14:31:24.407136+00:00"
+  },
+  "7266f25194d81721": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-16T14:31:24.407136+00:00"
+  },
+  "955ee60a933805e9": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-16T14:31:24.407136+00:00"
   }
  },
  "x_drafts": {
-  "23a9ce96c0176a0e": {
-   "headline": "OpenAI APAC MD Kiran Mani departs",
-   "url": "https://inc42.com/buzz/openai-apac-md-kiran-mani-quits-within-six-months-of-joining/",
-   "post": "OpenAI Asia Pacific and Japan managing director Kiran Mani has left the company less than six months after joining. The company confirmed the departure.",
-   "takes": [
-    "OpenAI lost APAC MD Kiran Mani in six months. Oliver Jay taking interim charge feels like a patch on a fast-growing market.",
-    "Kiran Mani left OpenAI after six months. That leaves developers in India watching regional strategy stall just as the user base doubles.",
-    "OpenAI confirmed Kiran Mani left his APAC MD role after six months, but gave zero details on why he stepped down so fast."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-14T14:31:19.548622+00:00"
-  },
   "58df29ff2d088b57": {
    "headline": "Melento acquires enterprise AI startup OneCap",
    "url": "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento/",
@@ -30227,6 +30195,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-16T14:15:49.198426+00:00"
+  },
+  "8e2be7aaf4d03d7f": {
+   "headline": "ByteDance runs video AI models on five-year-old chips",
+   "url": "https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity",
+   "post": "ByteDance uses five-year-old repurposed chips to power its video generation AI models, CEO Liang Rubo said. At the Volcano Engine Force conference, Liang stated that these video models do not need advanced high-bandwidth memory hardware.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-16T14:31:24.407136+00:00"
   }
  }
 }
