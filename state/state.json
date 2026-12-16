@@ -1,9 +1,5 @@
 {
  "seen": {
-  "bf6bad898912a338": "2026-12-09T13:15:45.736977+00:00",
-  "c47bd8b024c9a7f2": "2026-12-09T13:15:45.736977+00:00",
-  "95e39d0b0e9ab4f5": "2026-12-09T13:15:45.736977+00:00",
-  "85fb689bfc0077cf": "2026-12-09T13:15:45.736977+00:00",
   "444c53c0675c7d71": "2026-12-09T13:31:17.769127+00:00",
   "84699ee070725516": "2026-12-09T13:31:17.769127+00:00",
   "45712838a327c362": "2026-12-09T13:31:17.769127+00:00",
@@ -1701,20 +1697,13 @@
   "da4425c12bb38824": "2026-12-16T12:46:00.182023+00:00",
   "3d4be6348ce6a6e8": "2026-12-16T13:01:30.218284+00:00",
   "3e457bc6400d79a1": "2026-12-16T13:01:30.218284+00:00",
-  "c32d24d229557dcd": "2026-12-16T13:01:30.218284+00:00"
+  "c32d24d229557dcd": "2026-12-16T13:01:30.218284+00:00",
+  "f326135ed5de05cd": "2026-12-16T13:15:54.611869+00:00",
+  "f8eaca83c5f17275": "2026-12-16T13:15:54.611869+00:00",
+  "50a4dae2f9d5a998": "2026-12-16T13:15:54.611869+00:00",
+  "210f267c7d2b838a": "2026-12-16T13:15:54.611869+00:00"
  },
  "covered": [
-  {
-   "headline": "ByteDance releases Seed3D 3.0 generative model",
-   "ts": "2026-12-14T13:16:07.331167+00:00",
-   "importance": 7,
-   "decision": 1.82,
-   "support": 0.97,
-   "post": "ByteDance released Seed3D 3.0, a 3D generative model supporting up to 4K geometry resolution and 8K texture resolution. The update adds multi-view reference generation and component-level refinement tools.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4112074762897157?f=rss",
-   "category": "news"
-  },
   {
    "headline": "OpenAI APAC MD Kiran Mani departs",
    "ts": "2026-12-14T14:31:19.548622+00:00",
@@ -3056,11 +3045,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency",
    "category": "news"
+  },
+  {
+   "headline": "Databricks raises $4 billion at $236 billion valuation",
+   "ts": "2026-12-16T13:15:54.611869+00:00",
+   "importance": 8,
+   "decision": 2.69,
+   "support": 0.93,
+   "post": "Databricks is raising $4 billion in new funding at a $236 billion valuation, The Wall Street Journal reported. The software firm reached an annual revenue run rate of $8 billion.",
+   "source": "The Wall Street Journal",
+   "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 52
+  "count": 53
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510382.html": {
@@ -6064,7 +6064,20 @@
     "category": "news",
     "source_cap": 3
    },
-   "related": [],
+   "related": [
+    {
+     "id": "c08d0e268cda34e0",
+     "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+     "source": "The Verge",
+     "image": "",
+     "snippet": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+     "published": "2026-12-16T13:13:06+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
    "importance": 8,
    "urgency": "timely",
    "headline": "Four US states sue AI developers over safety concerns",
@@ -6080,8 +6093,8 @@
    "published_at": "2026-12-16T12:48:14+00:00",
    "first_seen_at": "2026-12-16T13:01:30.218284+00:00",
    "expires_at": "2026-12-18T00:48:14+00:00",
-   "decision": 2.05,
-   "priority": 8.67719,
+   "decision": 2.21,
+   "priority": 8.73886,
    "selection_reason": "Time-sensitive story",
    "picture_checks": {
     "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080": 0.13,
@@ -6184,10 +6197,18 @@
    "summary": "OpenAI has submitted its first in-house AI inference chip, codenamed Jalapeño, to the AgentX benchmark, with results showing up to 17 times better performance per watt than NVIDIA’s Vera Rubin NVL72 system, according to AI research firm SemiAnalysis. The chip was tested on Meta’s Muse Spark Open 816B model, showing it can handle workloads beyond OpenAI’s own models. The submission marks the first …",
    "queued_at": "2026-12-16T12:46:00.182023+00:00",
    "long": true
+  },
+  {
+   "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology",
+   "source": "The Wall Street Journal",
+   "kind": "takes",
+   "title": "Databricks Hits $236 Billion Valuation With New Investment",
+   "summary": "The startup is raising $4 billion and reached an annual revenue run rate of $8 billion.",
+   "queued_at": "2026-12-16T13:15:54.611869+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture": "2026-12-02T13:09:58.302325+00:00",
   "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents": "2026-12-02T13:39:00.540764+00:00",
   "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout": "2026-12-02T14:08:36.135111+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users": "2026-12-02T14:39:31.925351+00:00",
@@ -6712,41 +6733,6 @@
   "takes": 50
  },
  "triage": {
-  "c06e0feab8be9a53": {
-   "imp": 1.35,
-   "ai": null,
-   "ts": "2026-12-08T13:15:59.240159+00:00"
-  },
-  "4ea9b58bde8f7406": {
-   "imp": 1.15,
-   "ai": 0.86,
-   "ts": "2026-12-08T13:15:59.240159+00:00"
-  },
-  "6a3f06860746f427": {
-   "imp": 1.28,
-   "ai": null,
-   "ts": "2026-12-08T13:15:59.240159+00:00"
-  },
-  "2670e71d49c10d28": {
-   "imp": 0.1,
-   "ai": 0.01,
-   "ts": "2026-12-08T13:15:59.240159+00:00"
-  },
-  "f32b98347eaefdc7": {
-   "imp": 0.64,
-   "ai": 0.07,
-   "ts": "2026-12-08T13:15:59.240159+00:00"
-  },
-  "d9815991cc59687b": {
-   "imp": 0.17,
-   "ai": 0.04,
-   "ts": "2026-12-08T13:15:59.240159+00:00"
-  },
-  "8840814025dd3009": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-08T13:15:59.240159+00:00"
-  },
   "bc78c6b4153f00ea": {
    "imp": 1.75,
    "ai": 0.97,
@@ -28346,22 +28332,69 @@
    "imp": 0.07,
    "ai": 0.01,
    "ts": "2026-12-16T13:01:30.218284+00:00"
+  },
+  "c08d0e268cda34e0": {
+   "imp": 2.21,
+   "ai": null,
+   "ts": "2026-12-16T13:15:54.611869+00:00"
+  },
+  "50a4dae2f9d5a998": {
+   "imp": 0.23,
+   "ai": null,
+   "ts": "2026-12-16T13:15:54.611869+00:00"
+  },
+  "f326135ed5de05cd": {
+   "imp": 0.21,
+   "ai": 0.94,
+   "ts": "2026-12-16T13:15:54.611869+00:00"
+  },
+  "f8eaca83c5f17275": {
+   "imp": 0.23,
+   "ai": 0.87,
+   "ts": "2026-12-16T13:15:54.611869+00:00"
+  },
+  "210f267c7d2b838a": {
+   "imp": 2.69,
+   "ai": 0.89,
+   "ts": "2026-12-16T13:15:54.611869+00:00"
+  },
+  "68892bfc800a1c6e": {
+   "imp": 0.14,
+   "ai": 0.01,
+   "ts": "2026-12-16T13:15:54.611869+00:00"
+  },
+  "5d1fcd179b7193c5": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-16T13:15:54.611869+00:00"
+  },
+  "3bec106e99ed3aa2": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-16T13:15:54.611869+00:00"
+  },
+  "53c351ebf23d97a4": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-16T13:15:54.611869+00:00"
+  },
+  "bb7640935a5d8e5b": {
+   "imp": 0.42,
+   "ai": 0.1,
+   "ts": "2026-12-16T13:15:54.611869+00:00"
+  },
+  "ed8e03649ba46d3a": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-16T13:15:54.611869+00:00"
+  },
+  "f57dfeed02ecb81e": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-16T13:15:54.611869+00:00"
   }
  },
  "x_drafts": {
-  "9e29e0510344c891": {
-   "headline": "ByteDance releases Seed3D 3.0 generative model",
-   "url": "https://36kr.com/newsflashes/4112074762897157?f=rss",
-   "post": "ByteDance released Seed3D 3.0, a 3D generative model supporting up to 4K geometry resolution and 8K texture resolution. The update adds multi-view reference generation and component-level refinement tools.",
-   "takes": [
-    "How long does a component-level refinement take to compute? ByteDance released Seed3D 3.0 with multi-view reference generation and 4K geometric resolution. Real production pipelines require predictable latency.",
-    "Better textures do not mean production ready. ByteDance launched Seed3D 3.0 with 8K texture resolution, but actual workflows need stable mesh topologies.",
-    "ByteDance released Seed3D 3.0 with 8K texture resolution and component-level refinement, yet how it handles complex non-manifold geometry is unproven."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-14T13:16:07.331167+00:00"
-  },
   "23a9ce96c0176a0e": {
    "headline": "OpenAI APAC MD Kiran Mani departs",
    "url": "https://inc42.com/buzz/openai-apac-md-kiran-mani-quits-within-six-months-of-joining/",
@@ -30045,6 +30078,15 @@
    "lead": "take",
    "photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1782320410364-14fckr.webp",
    "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "210f267c7d2b838a": {
+   "headline": "Databricks raises $4 billion at $236 billion valuation",
+   "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology",
+   "post": "Databricks is raising $4 billion in new funding at a $236 billion valuation, The Wall Street Journal reported. The software firm reached an annual revenue run rate of $8 billion.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-16T13:15:54.611869+00:00"
   }
  }
 }
