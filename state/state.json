@@ -1,11 +1,5 @@
 {
  "seen": {
-  "ea9365aaf40a5383": "2026-12-09T17:15:46.570270+00:00",
-  "3539a2a00d2b9938": "2026-12-09T17:15:46.570270+00:00",
-  "720d64ab776e5373": "2026-12-09T17:15:46.570270+00:00",
-  "c6f5a6f06c67ddee": "2026-12-09T17:15:46.570270+00:00",
-  "c2d6246f3eafa4ff": "2026-12-09T17:15:46.570270+00:00",
-  "8e05b799ef76b856": "2026-12-09T17:15:46.570270+00:00",
   "7745e1d94ac89d8d": "2026-12-09T17:31:05.353690+00:00",
   "8fdd9cb3ad6ba9d4": "2026-12-09T17:31:05.353690+00:00",
   "8f018ed47028f949": "2026-12-09T17:31:05.353690+00:00",
@@ -1708,20 +1702,14 @@
   "94f9d8397ad6445d": "2026-12-16T17:01:25.415223+00:00",
   "8607a88c2347b58a": "2026-12-16T17:01:25.415223+00:00",
   "03613f4deef3f163": "2026-12-16T17:01:25.415223+00:00",
-  "6560c540d3983c19": "2026-12-16T17:01:25.415223+00:00"
+  "6560c540d3983c19": "2026-12-16T17:01:25.415223+00:00",
+  "063456e388411b09": "2026-12-16T17:15:52.370555+00:00",
+  "4c652b4198480763": "2026-12-16T17:15:52.370555+00:00",
+  "31f18b2101e8a2d7": "2026-12-16T17:15:52.370555+00:00",
+  "46bea58caf21c0be": "2026-12-16T17:15:52.370555+00:00",
+  "f258e33b5eb5e3ad": "2026-12-16T17:15:52.370555+00:00"
  },
  "covered": [
-  {
-   "headline": "Perplexity valued at 35 billion dollars in funding",
-   "ts": "2026-12-14T17:15:54.721143+00:00",
-   "importance": 9,
-   "decision": 2.52,
-   "support": 0.92,
-   "post": "Perplexity has raised a new funding round at a 35 billion dollar valuation. Chief Executive Officer Aravind Srinivas confirmed the figure.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
-   "category": "news"
-  },
   {
    "headline": "Google launches Gemini Agent in Gemini app",
    "ts": "2026-12-14T17:31:08.939980+00:00",
@@ -3107,25 +3095,24 @@
    "source": "Anthropic",
    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
    "category": "primary"
+  },
+  {
+   "headline": "Hugging Face releases tokenizers library version 1.0.0",
+   "ts": "2026-12-16T17:15:52.370555+00:00",
+   "importance": 7,
+   "decision": 0.93,
+   "support": 0.14,
+   "post": "Hugging Face has released version 1.0.0 of its tokenizers library. The update is up to 50 times faster than version 0.23 with identical token IDs.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 63
+  "count": 64
  },
  "pages": {
-  "https://openai.com/index/expanding-chatgpt-for-academic-researchers": {
-   "title": "Broadening access to AI for scientists",
-   "desc": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/793p1h1iUmksoWkDep5NRR/580e87d687cea7ef8e8288bef51c7bd4/academic-researchers-seo-card.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-16T12:00:00+00:00"
-  },
-  "https://openai.com/index/strengthening-online-child-safety": {
-   "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-   "desc": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/48yJpyhKNBj3OvZAAEeLWN/5a888045c242da8cc8f8dc539f5f92fe/strengthening-online-child-safety-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-16T08:00:00+00:00"
-  },
   "https://openai.com/index/science-at-the-frontier": {
    "title": "Science at the Frontier: How scientists use ChatGPT",
    "desc": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
@@ -6099,42 +6086,21 @@
    "desc": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
    "image": "https://claude.com/resources/articles/connect-plugins-with-claude-account/opengraph-image/og",
    "published": "2026-12-16T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": {
+   "title": "Advancing Claude for Microsoft 365",
+   "desc": "Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word.",
+   "image": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise/opengraph-image/og",
+   "published": "2026-12-16T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "desc": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-11T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "f258e33b5eb5e3ad",
-   "item": {
-    "id": "f258e33b5eb5e3ad",
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "url": "https://huggingface.co/blog/tokenizers-v1-release",
-    "source": "Hugging Face",
-    "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
-    "snippet": "This post looks best in dark mode: switch the theme at the bottom of the page. Three months after the first release candidate, we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23, with the same token ids in 99.99% of encodes. Our pledge: making huggingface tokenizers the open reference for tokenization, fast enough for production and most flexible for research. We are committed to pushing the boundaries of performance for both inference and training of tokenizers. This release is the materialization of a year of innovation and improvement in the tokenization ecosystem, done in the open alongside the projects that empowered the field. Get started in Python, Rust or JavaScript. Upgrading from 0.x? See the migration guide. 2026 has se…",
-    "published": "2026-12-16T00:00:00+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Hugging Face releases tokenizers library version 1.0.0",
-   "post": "Hugging Face has released version 1.0.0 of its tokenizers library. The update is up to 50 times faster than version 0.23 with identical token IDs.",
-   "editor_note": "Confirm Python, Rust, and JavaScript support requirements for the update.",
-   "tag": [
-    "Hugging Face"
-   ],
-   "region": "global",
-   "support": 0.14,
-   "published_at": "2026-12-16T00:00:00+00:00",
-   "first_seen_at": "2026-12-16T16:16:23.181738+00:00",
-   "expires_at": "2026-12-18T00:00:00+00:00",
-   "decision": 0.93,
-   "priority": 6.502253,
-   "selection_reason": "Editorial importance; waiting 0.8h"
-  }
- ],
+ "pending": [],
  "details_queue": [
   {
    "url": "https://analyticsindiamag.com/ai-news/ai-can-handle-44-of-work-tasks-but-hasnt-cut-jobs-yet-says-anthropic",
@@ -6352,10 +6318,18 @@
     }
    ],
    "long": true
+  },
+  {
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "Hugging Face",
+   "kind": "takes",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "summary": "This post looks best in dark mode: switch the theme at the bottom of the page. Three months after the first release candidate, we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23, with the same token ids in 99.99% of encodes. Our pledge: making huggingface tokenizers the open reference for tokenization, fast enough for production and most flexible for research. We are committed to pushing the boundaries of performance for both inference and training of tokenizers. This release is the materialization of a year of innovation and improvement in the tokenization ecosystem, done in the open alongside the projects that empowered the field. Get started in Python, Rust or JavaScript. Upgrading from 0.x? See the migration guide. 2026 has se…",
+   "queued_at": "2026-12-16T17:15:52.370555+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether": "2026-12-02T17:08:02.061719+00:00",
   "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate": "2026-12-03T01:08:14.244839+00:00",
   "https://www.livemint.com/technology/indiaai-mission-invites-proposals-for-ai-based-cancer-care-solutions-offers-pilot-grants-of-up-to-rs-50-lakh-11796225894328.html": "2026-12-03T01:37:51.889311+00:00",
   "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training": "2026-12-03T02:09:56.108734+00:00",
@@ -6872,46 +6846,6 @@
   "takes": 50
  },
  "triage": {
-  "fc20999e4c72583e": {
-   "imp": 0.85,
-   "ai": 0.82,
-   "ts": "2026-12-08T17:15:48.204640+00:00"
-  },
-  "2aa63819db6b2c5b": {
-   "imp": 1.17,
-   "ai": 0.74,
-   "ts": "2026-12-08T17:15:48.204640+00:00"
-  },
-  "e29100b7fac762d3": {
-   "imp": 1.81,
-   "ai": null,
-   "ts": "2026-12-08T17:15:48.204640+00:00"
-  },
-  "7ef2a203fd5a6723": {
-   "imp": 1.04,
-   "ai": 0.75,
-   "ts": "2026-12-08T17:15:48.204640+00:00"
-  },
-  "5356b7cf09b61cde": {
-   "imp": 1.87,
-   "ai": null,
-   "ts": "2026-12-08T17:15:48.204640+00:00"
-  },
-  "04cd69e36341112a": {
-   "imp": 0.4,
-   "ai": null,
-   "ts": "2026-12-08T17:15:48.204640+00:00"
-  },
-  "274f8a0eec5db77b": {
-   "imp": 0.8,
-   "ai": 0.74,
-   "ts": "2026-12-08T17:15:48.204640+00:00"
-  },
-  "2ef559489b62cd6a": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-08T17:15:48.204640+00:00"
-  },
   "8a2789cbe9d5f025": {
    "imp": 1.99,
    "ai": 0.9,
@@ -28601,22 +28535,39 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-16T17:01:25.415223+00:00"
+  },
+  "46bea58caf21c0be": {
+   "imp": 0.27,
+   "ai": null,
+   "ts": "2026-12-16T17:15:52.370555+00:00"
+  },
+  "31f18b2101e8a2d7": {
+   "imp": 1.73,
+   "ai": 0.98,
+   "ts": "2026-12-16T17:15:52.370555+00:00"
+  },
+  "4c652b4198480763": {
+   "imp": 0.66,
+   "ai": null,
+   "ts": "2026-12-16T17:15:52.370555+00:00"
+  },
+  "063456e388411b09": {
+   "imp": 1.25,
+   "ai": null,
+   "ts": "2026-12-16T17:15:52.370555+00:00"
+  },
+  "dfbfe34f01aee67b": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-16T17:15:52.370555+00:00"
+  },
+  "c8fb868053318f8d": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-16T17:15:52.370555+00:00"
   }
  },
  "x_drafts": {
-  "eaebe5100e1443cf": {
-   "headline": "Perplexity valued at 35 billion dollars in funding",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
-   "post": "Perplexity has raised a new funding round at a 35 billion dollar valuation. Chief Executive Officer Aravind Srinivas confirmed the figure.",
-   "takes": [
-    "Perplexity landed a $35b valuation in a new funding round. No word on total cash raised.",
-    "Perplexity closed a new funding round valuing the search startup at $35b, which shifts expectations for enterprise pricing.",
-    "Valuations are detaching from reality again. Perplexity secured a $35b price tag in a fresh funding round."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-14T17:15:54.721143+00:00"
-  },
   "d6ede1bb534fade7": {
    "headline": "Google launches Gemini Agent in Gemini app",
    "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
@@ -30288,6 +30239,15 @@
    "lead": "take",
    "photo": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-16-08-47-46.png",
    "ts": "2026-12-16T17:01:25.415223+00:00"
+  },
+  "f258e33b5eb5e3ad": {
+   "headline": "Hugging Face releases tokenizers library version 1.0.0",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "post": "Hugging Face has released version 1.0.0 of its tokenizers library. The update is up to 50 times faster than version 0.23 with identical token IDs.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://huggingface.co/buckets/tokenizers-community/blog-assets/resolve/v1-announcement/speedup-by-language-light.webp",
+   "ts": "2026-12-16T17:15:52.370555+00:00"
   }
  }
 }
