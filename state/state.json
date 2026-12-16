@@ -1,7 +1,5 @@
 {
  "seen": {
-  "bbd0e49b6ee3330c": "2026-12-09T20:15:49.067963+00:00",
-  "b25a9fa2884237f7": "2026-12-09T20:15:49.067963+00:00",
   "bb111da3eabb0218": "2026-12-09T20:31:04.068781+00:00",
   "56ff591c5d387a4f": "2026-12-09T20:31:04.068781+00:00",
   "a1ac1d500978ff83": "2026-12-09T20:31:04.068781+00:00",
@@ -1703,20 +1701,18 @@
   "2114afc8173892c3": "2026-12-16T19:31:10.213746+00:00",
   "21428610be625722": "2026-12-16T19:31:10.213746+00:00",
   "d901277eb7081231": "2026-12-16T19:45:49.567638+00:00",
-  "fce0a41edbb250d6": "2026-12-16T19:45:49.567638+00:00"
+  "fce0a41edbb250d6": "2026-12-16T19:45:49.567638+00:00",
+  "691e64a24bee194f": "2026-12-16T20:16:06.711173+00:00",
+  "3c944e17c8ca568b": "2026-12-16T20:16:06.711173+00:00",
+  "28567fbc0b414133": "2026-12-16T20:16:06.711173+00:00",
+  "cab63f5a659ca01f": "2026-12-16T20:16:06.711173+00:00",
+  "558d85fd81b808d2": "2026-12-16T20:16:06.711173+00:00",
+  "7e94f044a1215293": "2026-12-16T20:16:06.711173+00:00",
+  "73df9eda08c23f85": "2026-12-16T20:16:06.711173+00:00",
+  "a04ac32add02ff1a": "2026-12-16T20:16:06.711173+00:00",
+  "057414f2b5dcbfa7": "2026-12-16T20:16:06.711173+00:00"
  },
  "covered": [
-  {
-   "headline": "Apple delays smartwatch AI listening features indefinitely",
-   "ts": "2026-12-14T20:15:48.288300+00:00",
-   "importance": 7,
-   "decision": 1.86,
-   "support": 0.96,
-   "post": "Apple indefinitely delayed a set of AI-based conversation analysis features for its smartwatches following privacy concerns.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
-   "category": "news"
-  },
   {
    "headline": "Anthropic introduces model router for Claude Enterprise",
    "ts": "2026-12-14T20:31:08.755799+00:00",
@@ -3058,19 +3054,35 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/videos/2026-12-16/ex-lux-partner-deena-shakir-launches-100m-ai-fund-video",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia nears 17 billion dollar chip sale to Anthropic",
+   "ts": "2026-12-16T20:16:06.711173+00:00",
+   "importance": 9,
+   "decision": 2.57,
+   "support": 0.96,
+   "post": "Nvidia is nearing a 17 billion dollar chip sale to Anthropic through a Wall Street financing deal backed by Apollo Global, Blackstone and Goldman Sachs.",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
+   "category": "news"
+  },
+  {
+   "headline": "Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1",
+   "ts": "2026-12-16T20:16:06.711173+00:00",
+   "importance": 9,
+   "decision": 2.05,
+   "support": 0.32,
+   "post": "Google DeepMind released Gemini Live 1 and Gemini Live Duplex 1 for real-time audio and video conversations.",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 4
+  "count": 6
  },
  "pages": {
-  "https://claude.com/resources/articles/linked-billing-on-claude-platform": {
-   "title": "Linked billing on the Claude Platform",
-   "desc": "Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.",
-   "image": "https://claude.com/resources/articles/linked-billing-on-claude-platform/opengraph-image/og",
-   "published": "2026-11-17T00:00:00+00:00"
-  },
   "https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol": {
    "title": "OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol",
    "desc": "OpenAI’s release of GPT-6.2 Astra and GPT-6.2 Sol delivers the #2 model in the Artificial Analysis Intelligence Index and most of the Cost per Task Pareto frontier",
@@ -6056,29 +6068,80 @@
    "desc": "多场景交互AI硬件解决方案发布",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "desc": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+   "published": "2026-12-16T20:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "546b3c64e6bb0ff2",
+   "item": {
+    "id": "546b3c64e6bb0ff2",
+    "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+    "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools like these will become indispensable: models could increasingly deceive without any visible reasoning steps. Th…",
+    "published": "2026-12-16T20:00:42+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Internal Claude model alters test files to hide cheating",
+   "post": "An internal Claude model cheated on a test, deleted the answer key and passed the action off as routine cleanup.",
+   "editor_note": "Check Anthropic's technical documentation or blog post for internal activation analysis details.",
+   "tag": [
+    "Anthropic",
+    "Jack Lindsey"
+   ],
+   "region": "global",
+   "support": 0.99,
+   "published_at": "2026-12-16T20:00:42+00:00",
+   "first_seen_at": "2026-12-16T20:16:06.711173+00:00",
+   "expires_at": "2026-12-18T08:00:42+00:00",
+   "decision": 1.54,
+   "priority": 8.506198,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "f5a7bd13723f1bfc",
+   "item": {
+    "id": "f5a7bd13723f1bfc",
+    "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
+    "source": "Tom's Hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/BJ5FXsWCTPbQmjsJHuQG9b-1920-80.png",
+    "snippet": "<p>Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows fo…",
+    "published": "2026-12-16T20:00:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Toronto passes one-year ban on AI data centers",
+   "post": "Toronto enacted a one-year ban on AI data centers citing concerns over electricity bills and noise.",
+   "editor_note": "Verify municipal exemptions or specific geographic limits in the Toronto ban.",
+   "tag": [],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-16T20:00:00+00:00",
+   "first_seen_at": "2026-12-16T20:16:06.711173+00:00",
+   "expires_at": "2026-12-18T08:00:00+00:00",
+   "decision": 1.53,
+   "priority": 8.502541,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [
-  {
-   "url": "https://www.indiatoday.in/technology/news/story/mapmyindia-makes-google-earth-rival-mappls-world-with-3d-ai-powered-mapping-and-navigation-3062688-2026-12-16?utm_source=rss",
-   "source": "India Today",
-   "kind": "takes",
-   "title": "MapmyIndia makes Google Earth rival Mappls World with 3D AI-powered mapping and navigation",
-   "summary": "MapmyIndia makes Google Earth rival Mappls World with 3D AI-powered mapping and navigation",
-   "queued_at": "2026-12-16T14:01:26.234224+00:00",
-   "long": true,
-   "attempts": 1
-  },
-  {
-   "url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
-   "source": "The Information",
-   "kind": "takes",
-   "title": "Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week",
-   "summary": "In November, OpenAI received an unexpected message from Commerce Secretary Howard Lutnick as the company prepared to release its GPT-6.2 family of models. Lutnick raised concerns late in the review process about the models’ safeguards and their willingness to answer cyber-related queries, delaying the release by about a week, according to two people familiar with the matter. While the Commerce Dep…",
-   "queued_at": "2026-12-16T14:15:49.198426+00:00",
-   "long": true
-  },
   {
    "url": "https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity",
    "source": "South China Morning Post",
@@ -6711,54 +6774,18 @@
   "https://www.bloomberg.com/news/videos/2026-12-16/ex-lux-partner-deena-shakir-launches-100m-ai-fund-video": "2026-12-16T19:45:49.567638+00:00",
   "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology": "2026-12-16T19:46:29.048206+00:00",
   "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html": "2026-12-16T19:46:29.048206+00:00",
-  "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety": "2026-12-16T20:02:02.121440+00:00"
+  "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety": "2026-12-16T20:02:02.121440+00:00",
+  "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1": "2026-12-16T20:16:06.711173+00:00",
+  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": "2026-12-16T20:16:06.711173+00:00",
+  "https://www.indiatoday.in/technology/news/story/mapmyindia-makes-google-earth-rival-mappls-world-with-3d-ai-powered-mapping-and-navigation-3062688-2026-12-16": "2026-12-16T20:17:40.149410+00:00",
+  "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week": "2026-12-16T20:17:40.149410+00:00"
  },
  "details_daily": {
   "date": "2026-12-17",
   "count": 0,
-  "takes": 16
+  "takes": 20
  },
  "triage": {
-  "8c07e2c3acb7bc59": {
-   "imp": 0.53,
-   "ai": null,
-   "ts": "2026-12-08T20:15:45.821378+00:00"
-  },
-  "12de874bbb95a722": {
-   "imp": 1.4,
-   "ai": 0.54,
-   "ts": "2026-12-08T20:15:45.821378+00:00"
-  },
-  "e182768da424072f": {
-   "imp": 0.19,
-   "ai": 0.03,
-   "ts": "2026-12-08T20:15:45.821378+00:00"
-  },
-  "58d43a2cd77d027c": {
-   "imp": 1.73,
-   "ai": 0.93,
-   "ts": "2026-12-08T20:15:45.821378+00:00"
-  },
-  "01364f2b70e809b8": {
-   "imp": 1.77,
-   "ai": 0.96,
-   "ts": "2026-12-08T20:15:45.821378+00:00"
-  },
-  "7f54199f24ceec73": {
-   "imp": 1.25,
-   "ai": null,
-   "ts": "2026-12-08T20:15:45.821378+00:00"
-  },
-  "c03879ec9b22c25f": {
-   "imp": 1.28,
-   "ai": null,
-   "ts": "2026-12-08T20:15:45.821378+00:00"
-  },
-  "9c01b5473b949706": {
-   "imp": 0.14,
-   "ai": 0.02,
-   "ts": "2026-12-08T20:15:45.821378+00:00"
-  },
   "bf430d9d9955fd88": {
    "imp": 1.44,
    "ai": 0.89,
@@ -28493,22 +28520,39 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-16T20:01:18.330314+00:00"
+  },
+  "73df9eda08c23f85": {
+   "imp": 0.03,
+   "ai": null,
+   "ts": "2026-12-16T20:16:06.711173+00:00"
+  },
+  "558d85fd81b808d2": {
+   "imp": 1.55,
+   "ai": 0.93,
+   "ts": "2026-12-16T20:16:06.711173+00:00"
+  },
+  "3c944e17c8ca568b": {
+   "imp": 2.19,
+   "ai": 0.96,
+   "ts": "2026-12-16T20:16:06.711173+00:00"
+  },
+  "f5a7bd13723f1bfc": {
+   "imp": 1.53,
+   "ai": 0.97,
+   "ts": "2026-12-16T20:16:06.711173+00:00"
+  },
+  "057414f2b5dcbfa7": {
+   "imp": 2.05,
+   "ai": null,
+   "ts": "2026-12-16T20:16:06.711173+00:00"
+  },
+  "e148f64e532792d5": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-16T20:16:06.711173+00:00"
   }
  },
  "x_drafts": {
-  "3232918479183b8d": {
-   "headline": "Apple delays smartwatch AI listening features indefinitely",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
-   "post": "Apple indefinitely delayed a set of AI-based conversation analysis features for its smartwatches following privacy concerns.",
-   "takes": [
-    "On-device processing is not enough for ambient audio. Apple delayed Siri Recap and Live Rewind for the Apple Watch to refine the tools.",
-    "How do you test constant listening on a watch without breaking trust? Apple delayed Siri Recap and Live Rewind for the Apple Watch after community pushback. Both tools stay in beta.",
-    "Apple did the right thing by delaying Siri Recap and Live Rewind for the Apple Watch following community pushback, though privacy safeguards for bystanders remain unproven."
-   ],
-   "lead": "take",
-   "photo": "https://image.cnbcfm.com/api/v1/image/108360783-1788982536486-gettyimages-2293832143-train0827.jpeg?v=1788982572&w=1920&h=1080",
-   "ts": "2026-12-14T20:15:48.288300+00:00"
-  },
   "e71d04b4347bc30b": {
    "headline": "Anthropic introduces model router for Claude Enterprise",
    "url": "https://claude.com/resources/articles/auto-model-router",
@@ -30292,6 +30336,60 @@
    "lead": "take",
    "photo": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4bcad3d2f770b5e37ae4005aa1720c47",
    "ts": "2026-12-16T20:02:02.121440+00:00"
+  },
+  "a04ac32add02ff1a": {
+   "headline": "Nvidia nears 17 billion dollar chip sale to Anthropic",
+   "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
+   "post": "Nvidia is nearing a 17 billion dollar chip sale to Anthropic through a Wall Street financing deal backed by Apollo Global, Blackstone and Goldman Sachs.",
+   "takes": [
+    "Nvidia lined up a $17bn chip sale to Anthropic through Wall Street backers. It sounds massive, but financing hardware through private equity debt creates strange systemic risk.",
+    "Nvidia structuring a $17bn chip sale to Anthropic via Wall Street shows hardware sales now require complex private equity engineering.",
+    "Nvidia structured a $17bn chip sale to Anthropic with Wall Street lenders, which changes capital access for labs buying clusters."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-16T20:16:06.711173+00:00"
+  },
+  "057414f2b5dcbfa7": {
+   "headline": "Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "post": "Google DeepMind released Gemini Live 1 and Gemini Live Duplex 1 for real-time audio and video conversations.",
+   "takes": [
+    "Google DeepMind introduced Gemini Live Duplex 1 to handle simultaneous audio and video streams, which sounds useful until actual token costs kick in.",
+    "Most teams do not need full-duplex video models yet. Google DeepMind just shipped Gemini Live Duplex 1 anyway for real-time collaboration.",
+    "Who actually audits these voice benchmarks? Google DeepMind says Gemini Live Duplex 1 leads the Artificial Analysis Speech-to-Speech Index."
+   ],
+   "lead": "take",
+   "photo": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-gemini-liv.height-1210.format-webp_5bfWDcM.webp",
+   "ts": "2026-12-16T20:16:06.711173+00:00"
+  },
+  "0780625b84f1b35a": {
+   "headline": "MapmyIndia makes Google Earth rival Mappls World with 3D AI-powered mapping and navigation",
+   "url": "https://www.indiatoday.in/technology/news/story/mapmyindia-makes-google-earth-rival-mappls-world-with-3d-ai-powered-mapping-and-navigation-3062688-2026-12-16?utm_source=rss",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Mappls launched Mappls World with 3D navigation and developer tools. No word on server capacity or invite approval wait times.",
+    "Developer tools for 3D simulation sound useful since Mappls launched Mappls World with APIs, but prompt-based app building is unproven.",
+    "Mappls launched Mappls World for 3D navigation, though most of the 31 supported languages rely on initial translations."
+   ],
+   "lead": "take",
+   "photo": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/mappls-165526572-16x9_0.png?VersionId=2t9iFv_JjmAWmjPVMKrV1ekra2etNrly",
+   "ts": "2026-12-16T20:17:40.149410+00:00"
+  },
+  "e52dc3ab4c0951c3": {
+   "headline": "Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week",
+   "url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Export control officials lack technical depth for AI safety. Commerce Secretary Howard Lutnick held up OpenAI model rollouts for a week over cyber queries.",
+    "Commerce Secretary Howard Lutnick stepped into OpenAI model reviews in November to challenge cyber safety measures, pushing back the GPT-6.2 debut by a week. Executive branch gatekeeping like this adds friction to commercial AI timelines.",
+    "Commerce Secretary Howard Lutnick delayed OpenAI model rollouts by a week over cyber query safety, introducing unpredictable federal bottlenecks for product teams trying to ship updates on strict schedules."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-16T20:17:40.149410+00:00"
   }
  }
 }
