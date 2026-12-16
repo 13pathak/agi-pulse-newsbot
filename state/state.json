@@ -1,9 +1,5 @@
 {
  "seen": {
-  "7745e1d94ac89d8d": "2026-12-09T17:31:05.353690+00:00",
-  "8fdd9cb3ad6ba9d4": "2026-12-09T17:31:05.353690+00:00",
-  "8f018ed47028f949": "2026-12-09T17:31:05.353690+00:00",
-  "55e327dde743e5da": "2026-12-09T17:31:05.353690+00:00",
   "f061ded2c8a28163": "2026-12-09T17:45:44.725922+00:00",
   "e320f84203fc7e8b": "2026-12-09T17:45:44.725922+00:00",
   "3db4b79d8fba5f60": "2026-12-09T17:45:44.725922+00:00",
@@ -1707,20 +1703,12 @@
   "4c652b4198480763": "2026-12-16T17:15:52.370555+00:00",
   "31f18b2101e8a2d7": "2026-12-16T17:15:52.370555+00:00",
   "46bea58caf21c0be": "2026-12-16T17:15:52.370555+00:00",
-  "f258e33b5eb5e3ad": "2026-12-16T17:15:52.370555+00:00"
+  "f258e33b5eb5e3ad": "2026-12-16T17:15:52.370555+00:00",
+  "0523dece6a19665b": "2026-12-16T17:31:10.770885+00:00",
+  "8173df42b08e210b": "2026-12-16T17:31:10.770885+00:00",
+  "75c5a1ef40a9c946": "2026-12-16T17:31:10.770885+00:00"
  },
  "covered": [
-  {
-   "headline": "Google launches Gemini Agent in Gemini app",
-   "ts": "2026-12-14T17:31:08.939980+00:00",
-   "importance": 8,
-   "decision": 2.51,
-   "support": 0.88,
-   "post": "Google is rolling out the Gemini Agent in the Gemini app. The proactive assistant is initially available in the United States, Canada, Australia and South Korea.",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-   "category": "news"
-  },
   {
    "headline": "Instinct AI agent adds hotel booking support",
    "ts": "2026-12-14T18:01:20.286598+00:00",
@@ -3106,19 +3094,24 @@
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/tokenizers-v1-release",
    "category": "primary"
+  },
+  {
+   "headline": "Google to pay $1 billion and allow non-AI student search",
+   "ts": "2026-12-16T17:31:10.770885+00:00",
+   "importance": 7,
+   "decision": 1.89,
+   "support": 0.75,
+   "post": "Google agreed to pay $1 billion and permit students to search online without AI features. The decision follows protests regarding the company's AI policies in schools.",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 64
+  "count": 65
  },
  "pages": {
-  "https://openai.com/index/science-at-the-frontier": {
-   "title": "Science at the Frontier: How scientists use ChatGPT",
-   "desc": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/r0NQL0JSQTS1Kzvpq9Fqm/6b10f87bd44e394bb04737e1ca00b017/science-at-the-frontier-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-16T17:00:00+00:00"
-  },
   "https://openai.com/business/customer-stories/holiday-extras-dots": {
    "title": "At Holiday Extras, dots get to work before anyone asks",
    "desc": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
@@ -6098,6 +6091,12 @@
    "desc": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill",
    "published": "2026-12-11T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": {
+   "title": "How the Claude Code team uses Artifacts",
+   "desc": "How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data.",
+   "image": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og",
+   "published": "2026-12-16T00:00:00+00:00"
   }
  },
  "pending": [],
@@ -6326,6 +6325,15 @@
    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
    "summary": "This post looks best in dark mode: switch the theme at the bottom of the page. Three months after the first release candidate, we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23, with the same token ids in 99.99% of encodes. Our pledge: making huggingface tokenizers the open reference for tokenization, fast enough for production and most flexible for research. We are committed to pushing the boundaries of performance for both inference and training of tokenizers. This release is the materialization of a year of innovation and improvement in the tokenization ecosystem, done in the open alongside the projects that empowered the field. Get started in Python, Rust or JavaScript. Upgrading from 0.x? See the migration guide. 2026 has se…",
    "queued_at": "2026-12-16T17:15:52.370555+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+   "source": "The New York Times",
+   "kind": "takes",
+   "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+   "summary": "Demonstrators gather outside Google’s offices to protest the company’s policies on artificial intelligence in schools in November in Chicago.",
+   "queued_at": "2026-12-16T17:31:10.770885+00:00",
    "long": true
   }
  ],
@@ -6846,26 +6854,6 @@
   "takes": 50
  },
  "triage": {
-  "8a2789cbe9d5f025": {
-   "imp": 1.99,
-   "ai": 0.9,
-   "ts": "2026-12-08T17:31:07.274884+00:00"
-  },
-  "696c49d8460370ba": {
-   "imp": 1.98,
-   "ai": null,
-   "ts": "2026-12-08T17:31:07.274884+00:00"
-  },
-  "4e1f3dede36d1858": {
-   "imp": 2.49,
-   "ai": null,
-   "ts": "2026-12-08T17:31:07.274884+00:00"
-  },
-  "8433b21d747e5498": {
-   "imp": 2.12,
-   "ai": 0.92,
-   "ts": "2026-12-08T17:31:07.274884+00:00"
-  },
   "d5e781b822b1798c": {
    "imp": 2.38,
    "ai": 0.98,
@@ -28565,22 +28553,34 @@
    "imp": 0.09,
    "ai": 0.01,
    "ts": "2026-12-16T17:15:52.370555+00:00"
+  },
+  "75c5a1ef40a9c946": {
+   "imp": 1.89,
+   "ai": 0.93,
+   "ts": "2026-12-16T17:31:10.770885+00:00"
+  },
+  "8173df42b08e210b": {
+   "imp": 1.61,
+   "ai": null,
+   "ts": "2026-12-16T17:31:10.770885+00:00"
+  },
+  "0523dece6a19665b": {
+   "imp": 0.44,
+   "ai": null,
+   "ts": "2026-12-16T17:31:10.770885+00:00"
+  },
+  "55b7f2b9ea18e412": {
+   "imp": 0.01,
+   "ai": 0.0,
+   "ts": "2026-12-16T17:31:10.770885+00:00"
+  },
+  "6c7c0f42dc8c3597": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-16T17:31:10.770885+00:00"
   }
  },
  "x_drafts": {
-  "d6ede1bb534fade7": {
-   "headline": "Google launches Gemini Agent in Gemini app",
-   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-   "post": "Google is rolling out the Gemini Agent in the Gemini app. The proactive assistant is initially available in the United States, Canada, Australia and South Korea.",
-   "takes": [
-    "Google launched the free Gemini Agent today, but free accounts still share the same strict daily compute limits.",
-    "Privacy controls matter more when an AI reads your email. Google says agent processing runs in secure virtual machines.",
-    "Google rolled out the Gemini Agent today for accounts ranging from free to Ultra tiers. Android users get Google Messages integration in beta."
-   ],
-   "lead": "take",
-   "photo": "http://www.bing.com/th?id=ONUT.uA7KQ8lJeppYrT2Sgkp9Iw&pid=News&w=1200&h=628&c=7",
-   "ts": "2026-12-14T17:31:08.939980+00:00"
-  },
   "1ff2d379e968c8c3": {
    "headline": "Instinct AI agent adds hotel booking support",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-agent-instinct-adds-text-to-book-support-for-booking-expedia-hotels",
@@ -30248,6 +30248,15 @@
    "lead": "take",
    "photo": "https://huggingface.co/buckets/tokenizers-community/blog-assets/resolve/v1-announcement/speedup-by-language-light.webp",
    "ts": "2026-12-16T17:15:52.370555+00:00"
+  },
+  "75c5a1ef40a9c946": {
+   "headline": "Google to pay $1 billion and allow non-AI student search",
+   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+   "post": "Google agreed to pay $1 billion and permit students to search online without AI features. The decision follows protests regarding the company's AI policies in schools.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
+   "ts": "2026-12-16T17:31:10.770885+00:00"
   }
  }
 }
