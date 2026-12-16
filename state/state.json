@@ -1,7 +1,5 @@
 {
  "seen": {
-  "f8558cd6672076d2": "2026-12-09T09:15:47.765222+00:00",
-  "32f87eb073f98eda": "2026-12-09T09:15:47.765222+00:00",
   "9fe289e1310ffcda": "2026-12-09T09:31:06.194011+00:00",
   "2c904fd112b43b50": "2026-12-09T09:31:06.194011+00:00",
   "56e732aec3416308": "2026-12-09T09:31:06.194011+00:00",
@@ -1706,7 +1704,10 @@
   "502136f9737d5f62": "2026-12-16T08:46:03.938772+00:00",
   "f6382c1ccaa191b4": "2026-12-16T09:01:35.950326+00:00",
   "60f834ea038cc77f": "2026-12-16T09:01:35.950326+00:00",
-  "f09f30b755e1fa9b": "2026-12-16T09:01:35.950326+00:00"
+  "f09f30b755e1fa9b": "2026-12-16T09:01:35.950326+00:00",
+  "95685c6e96dce3bb": "2026-12-16T09:15:58.829347+00:00",
+  "cf3b10b20661a1ce": "2026-12-16T09:15:58.829347+00:00",
+  "4b418c76bf6bf5c1": "2026-12-16T09:15:58.829347+00:00"
  },
  "covered": [
   {
@@ -2984,11 +2985,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/ai-can-handle-44-of-work-tasks-but-hasnt-cut-jobs-yet-says-anthropic",
    "category": "news"
+  },
+  {
+   "headline": "Google DeepMind releases Lyria 4 AI music model",
+   "ts": "2026-12-16T09:15:58.829347+00:00",
+   "importance": 8,
+   "decision": 2.09,
+   "support": 0.98,
+   "post": "Google DeepMind released Lyria 4, an AI music model that enables text-based editing of specific lyrics, audio stems, and sections without remaking entire tracks. Users can also upload personal recordings to build songs upon.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 43
+  "count": 44
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510382.html": {
@@ -5979,6 +5991,38 @@
  },
  "pending": [
   {
+   "id": "eaf0f186235cf9e2",
+   "item": {
+    "id": "eaf0f186235cf9e2",
+    "title": "India leads global AI talent pool with 7.29 lakh professionals, ahead of US and China: Report",
+    "url": "https://www.livemint.com/technology/india-leads-global-ai-talent-pool-with-7-29-lakh-professionals-ahead-of-us-and-china-report-11797412061774.html",
+    "source": "Mint",
+    "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
+    "snippet": "India has emerged as the world's largest artificial intelligence (AI) development talent hub, with approximately 7.29 lakh professionals, ahead of the United States and Mainland China, according to a report by CBRE.",
+    "published": "2026-12-16T09:07:41+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "CBRE report ranks India first in AI talent",
+   "post": "A report by CBRE found that India is the top global hub for AI development talent, counting around 729,000 professionals. That total places the country ahead of both the US and mainland China.",
+   "editor_note": "Check CBRE's definition and scope for AI development professionals across compared countries.",
+   "tag": [
+    "CBRE"
+   ],
+   "region": "india",
+   "support": 0.95,
+   "published_at": "2026-12-16T09:07:41+00:00",
+   "first_seen_at": "2026-12-16T09:15:58.829347+00:00",
+   "expires_at": "2026-12-17T21:07:41+00:00",
+   "decision": 2.05,
+   "priority": 7.679492,
+   "selection_reason": "Editorial importance; India story, few accounts cover it"
+  },
+  {
    "id": "bf84052377870b24",
    "item": {
     "id": "bf84052377870b24",
@@ -6007,8 +6051,8 @@
    "first_seen_at": "2026-12-16T06:01:32.503704+00:00",
    "expires_at": "2026-12-17T17:49:12+00:00",
    "decision": 0.74,
-   "priority": 6.845153,
-   "selection_reason": "Editorial importance; waiting 3.0h"
+   "priority": 6.853475,
+   "selection_reason": "Editorial importance; waiting 3.2h"
   }
  ],
  "details_queue": [
@@ -6020,10 +6064,18 @@
    "summary": "AI can now perform 44% of workers' tasks independently, up from 36% in April, but its growing capabilities have yet to translate into a measurable increase in unemployment or a decline in wages, according to Anthropic ’s latest Economic Index report. The report, published on December 15, examines AI's impact on productivity, employment and wages in the US, drawing on labour market data, company re…",
    "queued_at": "2026-12-16T09:01:35.950326+00:00",
    "long": true
+  },
+  {
+   "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+   "source": "The Decoder",
+   "kind": "takes",
+   "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+   "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services, but full editing capabilities and broader access will arrive in the coming months.…",
+   "queued_at": "2026-12-16T09:15:58.829347+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources": "2026-12-02T09:10:04.583274+00:00",
   "https://inc42.com/buzz/zoho-schools-halts-new-software-training-due-to-poor-job-prospects": "2026-12-02T09:39:01.644136+00:00",
   "https://analyticsindiamag.com/ai-news/nvidia-unveils-nemotron-4-vera-rubin-ramps-to-1000-racks-a-month": "2026-12-02T10:08:04.430048+00:00",
   "https://36kr.com/newsflashes/4094615182869253?f=rss": "2026-12-02T10:38:14.179683+00:00",
@@ -6556,51 +6608,6 @@
   "takes": 50
  },
  "triage": {
-  "d75258fd871d09b4": {
-   "imp": 1.11,
-   "ai": 0.89,
-   "ts": "2026-12-08T09:15:50.497228+00:00"
-  },
-  "a9173aa33a508e1b": {
-   "imp": 2.21,
-   "ai": 0.97,
-   "ts": "2026-12-08T09:15:50.497228+00:00"
-  },
-  "ef4a665d35d17669": {
-   "imp": 1.29,
-   "ai": null,
-   "ts": "2026-12-08T09:15:50.497228+00:00"
-  },
-  "49b161512967a10a": {
-   "imp": 0.11,
-   "ai": 0.01,
-   "ts": "2026-12-08T09:15:50.497228+00:00"
-  },
-  "a65669b514ec1949": {
-   "imp": 0.15,
-   "ai": 0.04,
-   "ts": "2026-12-08T09:15:50.497228+00:00"
-  },
-  "ae855cac97f69157": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-12-08T09:15:50.497228+00:00"
-  },
-  "9d28400f7662e9b5": {
-   "imp": 0.28,
-   "ai": 0.13,
-   "ts": "2026-12-08T09:15:50.497228+00:00"
-  },
-  "334f168629a0a9b7": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-12-08T09:15:50.497228+00:00"
-  },
-  "50d46c14def0d3d1": {
-   "imp": 0.27,
-   "ai": 0.03,
-   "ts": "2026-12-08T09:15:50.497228+00:00"
-  },
   "480d9af6baa186e1": {
    "imp": 0.54,
    "ai": 0.47,
@@ -28235,6 +28242,51 @@
    "imp": 0.04,
    "ai": 0.02,
    "ts": "2026-12-16T09:01:35.950326+00:00"
+  },
+  "4b418c76bf6bf5c1": {
+   "imp": 2.09,
+   "ai": null,
+   "ts": "2026-12-16T09:15:58.829347+00:00"
+  },
+  "95685c6e96dce3bb": {
+   "imp": 1.21,
+   "ai": 0.99,
+   "ts": "2026-12-16T09:15:58.829347+00:00"
+  },
+  "62840eb3a805cf42": {
+   "imp": 0.09,
+   "ai": 0.04,
+   "ts": "2026-12-16T09:15:58.829347+00:00"
+  },
+  "cf3b10b20661a1ce": {
+   "imp": 0.69,
+   "ai": 0.8,
+   "ts": "2026-12-16T09:15:58.829347+00:00"
+  },
+  "eaf0f186235cf9e2": {
+   "imp": 2.05,
+   "ai": 0.97,
+   "ts": "2026-12-16T09:15:58.829347+00:00"
+  },
+  "a8add8802e2054c1": {
+   "imp": 1.56,
+   "ai": 0.1,
+   "ts": "2026-12-16T09:15:58.829347+00:00"
+  },
+  "835b9d520999fc40": {
+   "imp": 1.11,
+   "ai": 0.26,
+   "ts": "2026-12-16T09:15:58.829347+00:00"
+  },
+  "f068cc9944f1f40f": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-16T09:15:58.829347+00:00"
+  },
+  "408f8fd9248c3a4b": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-16T09:15:58.829347+00:00"
   }
  },
  "x_drafts": {
@@ -29879,6 +29931,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-16T09:01:35.950326+00:00"
+  },
+  "4b418c76bf6bf5c1": {
+   "headline": "Google DeepMind releases Lyria 4 AI music model",
+   "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+   "post": "Google DeepMind released Lyria 4, an AI music model that enables text-based editing of specific lyrics, audio stems, and sections without remaking entire tracks. Users can also upload personal recordings to build songs upon.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://images.martincid.com/2026/12/google-lyria-4-stem-editing.jpg?f=orig",
+   "ts": "2026-12-16T09:15:58.829347+00:00"
   }
  }
 }
