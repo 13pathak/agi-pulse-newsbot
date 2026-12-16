@@ -1,8 +1,5 @@
 {
  "seen": {
-  "9fe289e1310ffcda": "2026-12-09T09:31:06.194011+00:00",
-  "2c904fd112b43b50": "2026-12-09T09:31:06.194011+00:00",
-  "56e732aec3416308": "2026-12-09T09:31:06.194011+00:00",
   "268ab1ee101644c9": "2026-12-09T09:45:45.845967+00:00",
   "a8efe95f1a13bb05": "2026-12-09T09:45:45.845967+00:00",
   "be5b1495ce6a0b82": "2026-12-09T10:01:16.648119+00:00",
@@ -1707,7 +1704,10 @@
   "f09f30b755e1fa9b": "2026-12-16T09:01:35.950326+00:00",
   "95685c6e96dce3bb": "2026-12-16T09:15:58.829347+00:00",
   "cf3b10b20661a1ce": "2026-12-16T09:15:58.829347+00:00",
-  "4b418c76bf6bf5c1": "2026-12-16T09:15:58.829347+00:00"
+  "4b418c76bf6bf5c1": "2026-12-16T09:15:58.829347+00:00",
+  "9e3f9dbecbb29695": "2026-12-16T09:31:13.482697+00:00",
+  "f50dd43633c0e8e6": "2026-12-16T09:31:13.482697+00:00",
+  "eaf0f186235cf9e2": "2026-12-16T09:31:13.482697+00:00"
  },
  "covered": [
   {
@@ -2996,11 +2996,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
    "category": "news"
+  },
+  {
+   "headline": "CBRE report ranks India first in AI talent",
+   "ts": "2026-12-16T09:31:13.482697+00:00",
+   "importance": 7,
+   "decision": 2.05,
+   "support": 0.95,
+   "post": "A report by CBRE found that India is the top global hub for AI development talent, counting around 729,000 professionals. That total places the country ahead of both the US and mainland China.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/technology/india-leads-global-ai-talent-pool-with-7-29-lakh-professionals-ahead-of-us-and-china-report-11797412061774.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 44
+  "count": 45
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510382.html": {
@@ -5991,38 +6002,6 @@
  },
  "pending": [
   {
-   "id": "eaf0f186235cf9e2",
-   "item": {
-    "id": "eaf0f186235cf9e2",
-    "title": "India leads global AI talent pool with 7.29 lakh professionals, ahead of US and China: Report",
-    "url": "https://www.livemint.com/technology/india-leads-global-ai-talent-pool-with-7-29-lakh-professionals-ahead-of-us-and-china-report-11797412061774.html",
-    "source": "Mint",
-    "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
-    "snippet": "India has emerged as the world's largest artificial intelligence (AI) development talent hub, with approximately 7.29 lakh professionals, ahead of the United States and Mainland China, according to a report by CBRE.",
-    "published": "2026-12-16T09:07:41+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "CBRE report ranks India first in AI talent",
-   "post": "A report by CBRE found that India is the top global hub for AI development talent, counting around 729,000 professionals. That total places the country ahead of both the US and mainland China.",
-   "editor_note": "Check CBRE's definition and scope for AI development professionals across compared countries.",
-   "tag": [
-    "CBRE"
-   ],
-   "region": "india",
-   "support": 0.95,
-   "published_at": "2026-12-16T09:07:41+00:00",
-   "first_seen_at": "2026-12-16T09:15:58.829347+00:00",
-   "expires_at": "2026-12-17T21:07:41+00:00",
-   "decision": 2.05,
-   "priority": 7.679492,
-   "selection_reason": "Editorial importance; India story, few accounts cover it"
-  },
-  {
    "id": "bf84052377870b24",
    "item": {
     "id": "bf84052377870b24",
@@ -6051,8 +6030,8 @@
    "first_seen_at": "2026-12-16T06:01:32.503704+00:00",
    "expires_at": "2026-12-17T17:49:12+00:00",
    "decision": 0.74,
-   "priority": 6.853475,
-   "selection_reason": "Editorial importance; waiting 3.2h"
+   "priority": 6.862297,
+   "selection_reason": "Editorial importance; waiting 3.5h"
   }
  ],
  "details_queue": [
@@ -6072,6 +6051,15 @@
    "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
    "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services, but full editing capabilities and broader access will arrive in the coming months.…",
    "queued_at": "2026-12-16T09:15:58.829347+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.livemint.com/technology/india-leads-global-ai-talent-pool-with-7-29-lakh-professionals-ahead-of-us-and-china-report-11797412061774.html",
+   "source": "Mint",
+   "kind": "takes",
+   "title": "India leads global AI talent pool with 7.29 lakh professionals, ahead of US and China: Report",
+   "summary": "India has emerged as the world's largest artificial intelligence (AI) development talent hub, with approximately 7.29 lakh professionals, ahead of the United States and Mainland China, according to a report by CBRE.",
+   "queued_at": "2026-12-16T09:31:13.482697+00:00",
    "long": true
   }
  ],
@@ -6608,21 +6596,6 @@
   "takes": 50
  },
  "triage": {
-  "480d9af6baa186e1": {
-   "imp": 0.54,
-   "ai": 0.47,
-   "ts": "2026-12-08T09:31:01.367309+00:00"
-  },
-  "4cd7b578cb869b3e": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-12-08T09:31:01.367309+00:00"
-  },
-  "abe2e40f80824996": {
-   "imp": 0.23,
-   "ai": 0.1,
-   "ts": "2026-12-08T09:31:01.367309+00:00"
-  },
   "692fa1e2d913e5cc": {
    "imp": 0.94,
    "ai": 0.59,
@@ -28287,6 +28260,41 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-16T09:15:58.829347+00:00"
+  },
+  "9e3f9dbecbb29695": {
+   "imp": 1.94,
+   "ai": 0.41,
+   "ts": "2026-12-16T09:31:13.482697+00:00"
+  },
+  "f50dd43633c0e8e6": {
+   "imp": 0.64,
+   "ai": 0.99,
+   "ts": "2026-12-16T09:31:13.482697+00:00"
+  },
+  "ac75da04d4ad7831": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-16T09:31:13.482697+00:00"
+  },
+  "d01b9106e3bbd30f": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-16T09:31:13.482697+00:00"
+  },
+  "07e0a1fe7ffa12fe": {
+   "imp": 1.47,
+   "ai": 0.44,
+   "ts": "2026-12-16T09:31:13.482697+00:00"
+  },
+  "ddeaa5ece15a7d5d": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-16T09:31:13.482697+00:00"
+  },
+  "350a710fd7ff61c5": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-16T09:31:13.482697+00:00"
   }
  },
  "x_drafts": {
@@ -29940,6 +29948,15 @@
    "lead": "take",
    "photo": "https://images.martincid.com/2026/12/google-lyria-4-stem-editing.jpg?f=orig",
    "ts": "2026-12-16T09:15:58.829347+00:00"
+  },
+  "eaf0f186235cf9e2": {
+   "headline": "CBRE report ranks India first in AI talent",
+   "url": "https://www.livemint.com/technology/india-leads-global-ai-talent-pool-with-7-29-lakh-professionals-ahead-of-us-and-china-report-11797412061774.html",
+   "post": "A report by CBRE found that India is the top global hub for AI development talent, counting around 729,000 professionals. That total places the country ahead of both the US and mainland China.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-16T09:31:13.482697+00:00"
   }
  }
 }
