@@ -1,8 +1,5 @@
 {
  "seen": {
-  "204c03e4b3280b41": "2026-12-09T13:45:45.780401+00:00",
-  "dd8294d9692a0cfb": "2026-12-09T13:45:45.780401+00:00",
-  "6f893b86a0281c52": "2026-12-09T13:45:45.780401+00:00",
   "36478a895203846f": "2026-12-09T14:15:48.711715+00:00",
   "c9066cbdc01608b9": "2026-12-09T14:15:48.711715+00:00",
   "a238565ab542e191": "2026-12-09T14:15:48.711715+00:00",
@@ -1702,7 +1699,12 @@
   "6d89168211dc3fea": "2026-12-16T13:31:10.653727+00:00",
   "1a6936fc1b10b69e": "2026-12-16T13:31:10.653727+00:00",
   "74a6c81d7e855b89": "2026-12-16T13:31:10.653727+00:00",
-  "c08d0e268cda34e0": "2026-12-16T13:31:10.653727+00:00"
+  "c08d0e268cda34e0": "2026-12-16T13:31:10.653727+00:00",
+  "78c4a068f52d81d9": "2026-12-16T13:45:52.078622+00:00",
+  "da0fdfa970b48fc2": "2026-12-16T13:45:52.078622+00:00",
+  "aac311bfdf9c11eb": "2026-12-16T13:45:52.078622+00:00",
+  "dba64e12b8b4ccfa": "2026-12-16T13:45:52.078622+00:00",
+  "ab2527f639d85206": "2026-12-16T13:45:52.078622+00:00"
  },
  "covered": [
   {
@@ -3068,11 +3070,22 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
    "category": "news"
+  },
+  {
+   "headline": "Four US states sue AI developers over safety",
+   "ts": "2026-12-16T13:45:52.078622+00:00",
+   "importance": 8,
+   "decision": 2.09,
+   "support": 0.98,
+   "post": "Four US states filed a lawsuit against major American and Chinese AI companies. The complaint seeks a court order to block releases over risks to public safety.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 54
+  "count": 55
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510382.html": {
@@ -6092,7 +6105,7 @@
    "first_seen_at": "2026-12-16T13:31:10.653727+00:00",
    "expires_at": "2026-12-18T01:30:06+00:00",
    "decision": 1.15,
-   "priority": 7.882834,
+   "priority": 7.891336,
    "selection_reason": "Time-sensitive story; China story, few accounts cover it"
   }
  ],
@@ -6210,10 +6223,24 @@
     }
    ],
    "long": true
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+   "source": "The Guardian",
+   "kind": "takes",
+   "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+   "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety Four US states have ⁠sued major American and Chinese AI ⁠companies, seeking a court ​order to block the development and release of AI systems they say pose unacceptable risks to children and public safety, according to a complaint reviewed by Reuters. The lawsuit, filed on Wednesday in…",
+   "queued_at": "2026-12-16T13:45:52.078622+00:00",
+   "alternates": [
+    {
+     "url": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
+     "source": "CNBC"
+    }
+   ],
+   "long": true
   }
  ],
  "details_done": {
-  "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents": "2026-12-02T13:39:00.540764+00:00",
   "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout": "2026-12-02T14:08:36.135111+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users": "2026-12-02T14:39:31.925351+00:00",
   "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund": "2026-12-02T15:08:03.647781+00:00",
@@ -6737,51 +6764,6 @@
   "takes": 50
  },
  "triage": {
-  "0dbc1a0270e7c997": {
-   "imp": 0.41,
-   "ai": 0.34,
-   "ts": "2026-12-08T13:45:47.243081+00:00"
-  },
-  "1d57f0c6bde26bb9": {
-   "imp": 0.22,
-   "ai": null,
-   "ts": "2026-12-08T13:45:47.243081+00:00"
-  },
-  "05b47e1ac4043929": {
-   "imp": 1.9,
-   "ai": 0.97,
-   "ts": "2026-12-08T13:45:47.243081+00:00"
-  },
-  "5b1ed5dcb58e5e76": {
-   "imp": 1.91,
-   "ai": 0.95,
-   "ts": "2026-12-08T13:45:47.243081+00:00"
-  },
-  "664af87e9b32d275": {
-   "imp": 1.37,
-   "ai": null,
-   "ts": "2026-12-08T13:45:47.243081+00:00"
-  },
-  "a6709bf8be88bc2c": {
-   "imp": 1.12,
-   "ai": null,
-   "ts": "2026-12-08T13:45:47.243081+00:00"
-  },
-  "5f6e3713b0465a98": {
-   "imp": 0.45,
-   "ai": 0.1,
-   "ts": "2026-12-08T13:45:47.243081+00:00"
-  },
-  "93b0af49026b78b1": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-08T13:45:47.243081+00:00"
-  },
-  "0f166548247e9046": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-08T13:45:47.243081+00:00"
-  },
   "6ef683c0e465a972": {
    "imp": 1.28,
    "ai": null,
@@ -28406,6 +28388,41 @@
    "imp": 0.04,
    "ai": 0.0,
    "ts": "2026-12-16T13:31:10.653727+00:00"
+  },
+  "02fa109916c229c7": {
+   "imp": 0.17,
+   "ai": 0.06,
+   "ts": "2026-12-16T13:45:52.078622+00:00"
+  },
+  "dba64e12b8b4ccfa": {
+   "imp": 2.09,
+   "ai": null,
+   "ts": "2026-12-16T13:45:52.078622+00:00"
+  },
+  "78c4a068f52d81d9": {
+   "imp": 1.66,
+   "ai": 0.97,
+   "ts": "2026-12-16T13:45:52.078622+00:00"
+  },
+  "ab2527f639d85206": {
+   "imp": 1.61,
+   "ai": 0.99,
+   "ts": "2026-12-16T13:45:52.078622+00:00"
+  },
+  "da0fdfa970b48fc2": {
+   "imp": 1.48,
+   "ai": 0.98,
+   "ts": "2026-12-16T13:45:52.078622+00:00"
+  },
+  "aac311bfdf9c11eb": {
+   "imp": 1.2,
+   "ai": 0.93,
+   "ts": "2026-12-16T13:45:52.078622+00:00"
+  },
+  "8e6730a47a9075a9": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-16T13:45:52.078622+00:00"
   }
  },
  "x_drafts": {
@@ -30110,6 +30127,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-16T13:31:10.653727+00:00"
+  },
+  "dba64e12b8b4ccfa": {
+   "headline": "Four US states sue AI developers over safety",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+   "post": "Four US states filed a lawsuit against major American and Chinese AI companies. The complaint seeks a court order to block releases over risks to public safety.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-16T13:45:52.078622+00:00"
   }
  }
 }
