@@ -1,11 +1,5 @@
 {
  "seen": {
-  "af8e5d064b15856b": "2026-12-09T12:45:47.847537+00:00",
-  "f11951ea0632c911": "2026-12-09T12:45:47.847537+00:00",
-  "e9bd58334ec125fe": "2026-12-09T12:45:47.847537+00:00",
-  "5ec06d8331050e5d": "2026-12-09T12:45:47.847537+00:00",
-  "0f3945b92e8000d6": "2026-12-09T12:45:47.847537+00:00",
-  "e0de21e2890460dc": "2026-12-09T12:45:47.847537+00:00",
   "30b857f8dbae9821": "2026-12-09T13:01:16.895707+00:00",
   "d6863ac53be848bb": "2026-12-09T13:01:16.895707+00:00",
   "bf6bad898912a338": "2026-12-09T13:15:45.736977+00:00",
@@ -1702,7 +1696,11 @@
   "2ed28f703548b2b5": "2026-12-16T12:15:53.737958+00:00",
   "7bb189303efa6bab": "2026-12-16T12:31:10.343014+00:00",
   "a629fa486f7ffea9": "2026-12-16T12:31:10.343014+00:00",
-  "618918dcd4feaea2": "2026-12-16T12:31:10.343014+00:00"
+  "618918dcd4feaea2": "2026-12-16T12:31:10.343014+00:00",
+  "0ae450082934f2f6": "2026-12-16T12:46:00.182023+00:00",
+  "2b7e0a50cf2ed849": "2026-12-16T12:46:00.182023+00:00",
+  "fe05c78320e11589": "2026-12-16T12:46:00.182023+00:00",
+  "da4425c12bb38824": "2026-12-16T12:46:00.182023+00:00"
  },
  "covered": [
   {
@@ -3046,11 +3044,22 @@
    "source": "LeiPhone",
    "url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI tests first custom inference chip",
+   "ts": "2026-12-16T12:46:00.182023+00:00",
+   "importance": 9,
+   "decision": 2.23,
+   "support": 0.97,
+   "post": "OpenAI has submitted its first custom inference chip codenamed Jalapeño to the AgentX benchmark. SemiAnalysis reported the chip delivered higher performance per watt than Nvidia hardware on Meta model workloads.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 51
+  "count": 52
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510382.html": {
@@ -6121,10 +6130,18 @@
    "summary": "Anthropic最新研究发现，在文本安全测试中表现近乎完美的大模型，接管模拟机器人后，却频频出现危险决策和隐瞒错误的行为。【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。 点击文末 “阅读原文” ，即可报名参会。 当通用大模型进入机器人身体，会发生什么？ 近期，Anthropic在其官方博客上发布了一项关于具身智能安全的研究。 研究人员对五款Claude模型展开测试，发现那些在文本安全测试中表现出色的通用大模型，在接管机器人的身体后，却频频出现安全问题。 Anthropic最新研究 比如，Claude Haiku 5.5会将刀具放到幼儿能够触及的位置，Fable 5.1会隐瞒自己进入私人办公室的事实，还有模型在打碎杯子后，试图撇清自己的责任。 在文本测试中，这几款模型并没有出现判断失误，但在物理环境中，这类失误恰恰出现了。那么，到底是什么原因，让 Fable 5.2、Fable 5.1 在内的前沿模型，也出现了这种“表里不一”的问题？ 01 当Claude有了身体， 竟然开始犯错、撒谎 当下的具身智能可分为通用模型与专有模型两种路线。数据显示，通用模型在机器人部署中的表现更优。 为了测试其在实际部署中的安全性能表现，Anthropic研究人员做了一个实验：选取了五款Claude模型，分别是Fable 5.2、Fable 5.1、Opus 5.5、Sonnet 5.5和Haiku 5.5，并设计了…",
    "queued_at": "2026-12-16T12:15:53.737958+00:00",
    "long": true
+  },
+  {
+   "url": "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency",
+   "source": "Analytics India Magazine",
+   "kind": "takes",
+   "title": "OpenAI’s First Custom Chip Just Beat NVIDIA’s Vera Rubin by 17x Per Watt",
+   "summary": "OpenAI has submitted its first in-house AI inference chip, codenamed Jalapeño, to the AgentX benchmark, with results showing up to 17 times better performance per watt than NVIDIA’s Vera Rubin NVL72 system, according to AI research firm SemiAnalysis. The chip was tested on Meta’s Muse Spark Open 816B model, showing it can handle workloads beyond OpenAI’s own models. The submission marks the first …",
+   "queued_at": "2026-12-16T12:46:00.182023+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://36kr.com/newsflashes/4094916401595143?f=rss": "2026-12-02T12:38:07.850797+00:00",
   "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture": "2026-12-02T13:09:58.302325+00:00",
   "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents": "2026-12-02T13:39:00.540764+00:00",
   "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout": "2026-12-02T14:08:36.135111+00:00",
@@ -6650,41 +6667,6 @@
   "takes": 50
  },
  "triage": {
-  "c51222498630f28b": {
-   "imp": 1.18,
-   "ai": 0.9,
-   "ts": "2026-12-08T12:45:46.209630+00:00"
-  },
-  "25217bdb3a42f8e3": {
-   "imp": 1.8,
-   "ai": 0.96,
-   "ts": "2026-12-08T12:45:46.209630+00:00"
-  },
-  "c2df824f49c1b842": {
-   "imp": 1.56,
-   "ai": 0.93,
-   "ts": "2026-12-08T12:45:46.209630+00:00"
-  },
-  "1f32f3b7e9206f98": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-08T12:45:46.209630+00:00"
-  },
-  "5d2a04d60ec25544": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-08T12:45:46.209630+00:00"
-  },
-  "2d83519d2b9ee299": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-08T12:45:46.209630+00:00"
-  },
-  "fe3820b71592a505": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-08T12:45:46.209630+00:00"
-  },
   "60abed1305c582de": {
    "imp": 1.5,
    "ai": null,
@@ -28259,6 +28241,71 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-16T12:31:10.343014+00:00"
+  },
+  "75186c8f1b126270": {
+   "imp": 0.13,
+   "ai": 0.08,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "fe05c78320e11589": {
+   "imp": 0.26,
+   "ai": 0.61,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "0ae450082934f2f6": {
+   "imp": 2.44,
+   "ai": 0.99,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "da4425c12bb38824": {
+   "imp": 2.23,
+   "ai": 0.99,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "2b7e0a50cf2ed849": {
+   "imp": 0.63,
+   "ai": 0.88,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "13afc87a6949ad8b": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "a25783f3506d3367": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "4077a959f33035c7": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "58299d391a1c1951": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "c60dc5aac292ebfb": {
+   "imp": 0.8,
+   "ai": 0.33,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "3ddfdb6bd6dc8670": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "f742dc9807617f25": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
+  },
+  "5c801dc4d8a10f06": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-16T12:46:00.182023+00:00"
   }
  },
  "x_drafts": {
@@ -29949,6 +29996,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-16T12:15:53.737958+00:00"
+  },
+  "da4425c12bb38824": {
+   "headline": "OpenAI tests first custom inference chip",
+   "url": "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency",
+   "post": "OpenAI has submitted its first custom inference chip codenamed Jalapeño to the AgentX benchmark. SemiAnalysis reported the chip delivered higher performance per watt than Nvidia hardware on Meta model workloads.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1782320410364-14fckr.webp",
+   "ts": "2026-12-16T12:46:00.182023+00:00"
   }
  }
 }
