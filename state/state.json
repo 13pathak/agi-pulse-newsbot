@@ -1,7 +1,5 @@
 {
  "seen": {
-  "839ab3447bb19a15": "2026-12-09T16:45:48.624627+00:00",
-  "12ad480e3b515878": "2026-12-09T16:45:48.624627+00:00",
   "ad2356f0b3b10892": "2026-12-09T17:01:24.998885+00:00",
   "01a988fef634332a": "2026-12-09T17:01:24.998885+00:00",
   "40e5b3b576d11483": "2026-12-09T17:01:24.998885+00:00",
@@ -1702,7 +1700,14 @@
   "3cec60e80b7af1c0": "2026-12-16T16:16:23.181738+00:00",
   "c5fc3d19ee437b40": "2026-12-16T16:16:23.181738+00:00",
   "6d1aade10c4ed9f3": "2026-12-16T16:16:23.181738+00:00",
-  "23695ecd0b830734": "2026-12-16T16:16:23.181738+00:00"
+  "23695ecd0b830734": "2026-12-16T16:16:23.181738+00:00",
+  "75512a333c884699": "2026-12-16T16:45:55.896445+00:00",
+  "dab79a89e42d507a": "2026-12-16T16:45:55.896445+00:00",
+  "c7aeeb00af0583b8": "2026-12-16T16:45:55.896445+00:00",
+  "ae3ce59917d20fc5": "2026-12-16T16:45:55.896445+00:00",
+  "dbde044a9fb0e435": "2026-12-16T16:45:55.896445+00:00",
+  "b58f395e0bf10354": "2026-12-16T16:45:55.896445+00:00",
+  "07a97e6e0ca072f7": "2026-12-16T16:45:55.896445+00:00"
  },
  "covered": [
   {
@@ -3090,20 +3095,24 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium",
    "category": "news"
+  },
+  {
+   "headline": "Ramp raises 3 billion dollars at 78 billion valuation",
+   "ts": "2026-12-16T16:45:55.896445+00:00",
+   "importance": 8,
+   "decision": 2.03,
+   "support": 0.34,
+   "post": "Ramp has raised 3 billion dollars at a 78 billion dollar valuation in its third funding round of the year to expand its financial and AI operations platform.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 61
+  "count": 62
  },
  "pages": {
-  "https://huggingface.co/blog/openrouter": {
-   "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "image": "https://huggingface.co/blog/assets/openrouter/thumbnail.jpg",
-   "published": "2026-11-16T00:00:00.771000+00:00",
-   "excerpt": "Hugging Face and OpenRouter are teaming up to make open-weight models easy to run. Every major open-weight release is already being published on the Hugging Face Hub, and OpenRouter serves those models at scale, routing each request across 80+ providers based on live measurements of each one. Together, every open-weight model on the Hub that a provider serves can be called with your Hugging Face token, through the same API, with the best provider picked for each request. Today, we are switching Inference Providers from our own custom router to OpenRouter's. Requests made to language models now go through OpenRouter, which picks the best provider for each call based on live price, speed and reliability, and retries on another provider if the first one fails. Your code stays the same. The ro…"
-  },
   "https://openai.com/index/expanding-chatgpt-for-academic-researchers": {
    "title": "Broadening access to AI for scientists",
    "desc": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
@@ -6083,41 +6092,15 @@
    "desc": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
    "published": "2026-12-16T16:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/connect-plugins-with-claude-account": {
+   "title": "Let users sign up and connect to your plugin with their Claude account",
+   "desc": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+   "image": "https://claude.com/resources/articles/connect-plugins-with-claude-account/opengraph-image/og",
+   "published": "2026-12-16T00:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "07a97e6e0ca072f7",
-   "item": {
-    "id": "07a97e6e0ca072f7",
-    "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
-    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-    "source": "TechCrunch",
-    "image": "",
-    "snippet": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-    "published": "2026-12-16T15:54:58+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "routine",
-   "headline": "Ramp raises 3 billion dollars at 78 billion valuation",
-   "post": "Ramp has raised 3 billion dollars at a 78 billion dollar valuation in its third funding round of the year to expand its financial and AI operations platform.",
-   "editor_note": "Verify lead investors for the 3 billion dollar funding round.",
-   "tag": [
-    "Ramp"
-   ],
-   "region": "global",
-   "support": 0.34,
-   "published_at": "2026-12-16T15:54:58+00:00",
-   "first_seen_at": "2026-12-16T16:16:23.181738+00:00",
-   "expires_at": "2026-12-18T03:54:58+00:00",
-   "decision": 2.03,
-   "priority": 8.175307,
-   "selection_reason": "Editorial importance"
-  },
   {
    "id": "03613f4deef3f163",
    "item": {
@@ -6161,7 +6144,7 @@
    "first_seen_at": "2026-12-16T16:16:23.181738+00:00",
    "expires_at": "2026-12-18T00:00:00+00:00",
    "decision": 1.81,
-   "priority": 7.774579,
+   "priority": 7.784828,
    "selection_reason": "Editorial importance"
   },
   {
@@ -6193,7 +6176,7 @@
    "first_seen_at": "2026-12-16T16:16:23.181738+00:00",
    "expires_at": "2026-12-18T00:00:00+00:00",
    "decision": 0.93,
-   "priority": 6.481245,
+   "priority": 6.491494,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -6390,10 +6373,18 @@
     }
    ],
    "long": true
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "source": "TechCrunch",
+   "kind": "takes",
+   "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+   "queued_at": "2026-12-16T16:45:55.896445+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://spectrum.ieee.org/riemann-ai-proof": "2026-12-02T16:38:28.522663+00:00",
   "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether": "2026-12-02T17:08:02.061719+00:00",
   "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate": "2026-12-03T01:08:14.244839+00:00",
   "https://www.livemint.com/technology/indiaai-mission-invites-proposals-for-ai-based-cancer-care-solutions-offers-pilot-grants-of-up-to-rs-50-lakh-11796225894328.html": "2026-12-03T01:37:51.889311+00:00",
@@ -6911,21 +6902,6 @@
   "takes": 50
  },
  "triage": {
-  "33569646fdf52947": {
-   "imp": 1.06,
-   "ai": null,
-   "ts": "2026-12-08T16:46:00.018894+00:00"
-  },
-  "5e66fe1c49745670": {
-   "imp": 0.44,
-   "ai": 0.41,
-   "ts": "2026-12-08T16:46:00.018894+00:00"
-  },
-  "5fda50d19169a80a": {
-   "imp": 0.18,
-   "ai": 0.1,
-   "ts": "2026-12-08T16:46:00.018894+00:00"
-  },
   "6ba31eae9ec854e0": {
    "imp": 2.58,
    "ai": null,
@@ -28630,6 +28606,31 @@
    "imp": 0.5,
    "ai": 0.1,
    "ts": "2026-12-16T16:31:10.375730+00:00"
+  },
+  "b58f395e0bf10354": {
+   "imp": 0.74,
+   "ai": null,
+   "ts": "2026-12-16T16:45:55.896445+00:00"
+  },
+  "c7aeeb00af0583b8": {
+   "imp": 2.13,
+   "ai": 0.99,
+   "ts": "2026-12-16T16:45:55.896445+00:00"
+  },
+  "75512a333c884699": {
+   "imp": 0.96,
+   "ai": null,
+   "ts": "2026-12-16T16:45:55.896445+00:00"
+  },
+  "dab79a89e42d507a": {
+   "imp": 0.39,
+   "ai": null,
+   "ts": "2026-12-16T16:45:55.896445+00:00"
+  },
+  "6df2c606b85767e9": {
+   "imp": 0.17,
+   "ai": 0.1,
+   "ts": "2026-12-16T16:45:55.896445+00:00"
   }
  },
  "x_drafts": {
@@ -30312,6 +30313,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-16T16:16:23.181738+00:00"
+  },
+  "07a97e6e0ca072f7": {
+   "headline": "Ramp raises 3 billion dollars at 78 billion valuation",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "post": "Ramp has raised 3 billion dollars at a 78 billion dollar valuation in its third funding round of the year to expand its financial and AI operations platform.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-16T16:45:55.896445+00:00"
   }
  }
 }
