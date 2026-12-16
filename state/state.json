@@ -1,10 +1,5 @@
 {
  "seen": {
-  "ad2356f0b3b10892": "2026-12-09T17:01:24.998885+00:00",
-  "01a988fef634332a": "2026-12-09T17:01:24.998885+00:00",
-  "40e5b3b576d11483": "2026-12-09T17:01:24.998885+00:00",
-  "225819438e512611": "2026-12-09T17:01:24.998885+00:00",
-  "7ac7363a03b952a3": "2026-12-09T17:01:24.998885+00:00",
   "ea9365aaf40a5383": "2026-12-09T17:15:46.570270+00:00",
   "3539a2a00d2b9938": "2026-12-09T17:15:46.570270+00:00",
   "720d64ab776e5373": "2026-12-09T17:15:46.570270+00:00",
@@ -1707,20 +1702,15 @@
   "ae3ce59917d20fc5": "2026-12-16T16:45:55.896445+00:00",
   "dbde044a9fb0e435": "2026-12-16T16:45:55.896445+00:00",
   "b58f395e0bf10354": "2026-12-16T16:45:55.896445+00:00",
-  "07a97e6e0ca072f7": "2026-12-16T16:45:55.896445+00:00"
+  "07a97e6e0ca072f7": "2026-12-16T16:45:55.896445+00:00",
+  "8c47e3bc889d8953": "2026-12-16T17:01:25.415223+00:00",
+  "97ceca6842a7bc61": "2026-12-16T17:01:25.415223+00:00",
+  "94f9d8397ad6445d": "2026-12-16T17:01:25.415223+00:00",
+  "8607a88c2347b58a": "2026-12-16T17:01:25.415223+00:00",
+  "03613f4deef3f163": "2026-12-16T17:01:25.415223+00:00",
+  "6560c540d3983c19": "2026-12-16T17:01:25.415223+00:00"
  },
  "covered": [
-  {
-   "headline": "Google releases redesigned personal agent for Gemini",
-   "ts": "2026-12-14T17:01:25.547058+00:00",
-   "importance": 8,
-   "decision": 2.35,
-   "support": 0.9,
-   "post": "Google released a redesigned personal agent for Gemini. The software is available to users in the United States, Canada, Australia and South Korea.",
-   "source": "The Wall Street Journal",
-   "url": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology",
-   "category": "news"
-  },
   {
    "headline": "Perplexity valued at 35 billion dollars in funding",
    "ts": "2026-12-14T17:15:54.721143+00:00",
@@ -3106,11 +3096,22 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic and Arm partner on AI hardware standard",
+   "ts": "2026-12-16T17:01:25.415223+00:00",
+   "importance": 8,
+   "decision": 1.81,
+   "support": 0.96,
+   "post": "Anthropic and Arm have partnered on a software standard to expand the range of physical devices AI agents can operate across robotics and manufacturing.",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 62
+  "count": 63
  },
  "pages": {
   "https://openai.com/index/expanding-chatgpt-for-academic-researchers": {
@@ -6102,52 +6103,6 @@
  },
  "pending": [
   {
-   "id": "03613f4deef3f163",
-   "item": {
-    "id": "03613f4deef3f163",
-    "title": "Advancing the Model Hardware Standard with Arm",
-    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-    "source": "Anthropic",
-    "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
-    "snippet": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-    "published": "2026-12-16T00:00:00+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [
-    {
-     "id": "6560c540d3983c19",
-     "title": "Anthropic, Arm Partner on Standard for AI to Operate Devices",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
-     "source": "Bloomberg",
-     "image": "",
-     "snippet": "Anthropic PBC is partnering with Arm Holdings Plc on a software standard that allows artificial intelligence tools like Claude to work better with robotics, science, manufacturing and other hardware, letting its technology control devices across industries.",
-     "published": "2026-12-16T16:00:00+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Anthropic and Arm partner on AI hardware standard",
-   "post": "Anthropic and Arm have partnered on a software standard to expand the range of physical devices AI agents can operate across robotics and manufacturing.",
-   "editor_note": "Check participating hardware manufacturers beyond HHMI Janelia.",
-   "tag": [
-    "Anthropic",
-    "Arm"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-16T00:00:00+00:00",
-   "first_seen_at": "2026-12-16T16:16:23.181738+00:00",
-   "expires_at": "2026-12-18T00:00:00+00:00",
-   "decision": 1.81,
-   "priority": 7.784828,
-   "selection_reason": "Editorial importance"
-  },
-  {
    "id": "f258e33b5eb5e3ad",
    "item": {
     "id": "f258e33b5eb5e3ad",
@@ -6176,8 +6131,8 @@
    "first_seen_at": "2026-12-16T16:16:23.181738+00:00",
    "expires_at": "2026-12-18T00:00:00+00:00",
    "decision": 0.93,
-   "priority": 6.491494,
-   "selection_reason": "Editorial importance"
+   "priority": 6.502253,
+   "selection_reason": "Editorial importance; waiting 0.8h"
   }
  ],
  "details_queue": [
@@ -6381,6 +6336,21 @@
    "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
    "queued_at": "2026-12-16T16:45:55.896445+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "source": "Anthropic",
+   "kind": "takes",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+   "queued_at": "2026-12-16T17:01:25.415223+00:00",
+   "alternates": [
+    {
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
+     "source": "Bloomberg"
+    }
+   ],
    "long": true
   }
  ],
@@ -6902,36 +6872,6 @@
   "takes": 50
  },
  "triage": {
-  "6ba31eae9ec854e0": {
-   "imp": 2.58,
-   "ai": null,
-   "ts": "2026-12-08T17:01:17.443335+00:00"
-  },
-  "749c5dc272712a4a": {
-   "imp": 1.48,
-   "ai": null,
-   "ts": "2026-12-08T17:01:17.443335+00:00"
-  },
-  "681e416e3d0b2e26": {
-   "imp": 2.64,
-   "ai": null,
-   "ts": "2026-12-08T17:01:17.443335+00:00"
-  },
-  "5ccdff7ac16d74e3": {
-   "imp": 2.1,
-   "ai": 0.98,
-   "ts": "2026-12-08T17:01:17.443335+00:00"
-  },
-  "dae8af6d855396c0": {
-   "imp": 2.4,
-   "ai": null,
-   "ts": "2026-12-08T17:01:17.443335+00:00"
-  },
-  "be2cbdf7960c605f": {
-   "imp": 0.03,
-   "ai": 0.02,
-   "ts": "2026-12-08T17:01:17.443335+00:00"
-  },
   "fc20999e4c72583e": {
    "imp": 0.85,
    "ai": 0.82,
@@ -28631,22 +28571,39 @@
    "imp": 0.17,
    "ai": 0.1,
    "ts": "2026-12-16T16:45:55.896445+00:00"
+  },
+  "97ceca6842a7bc61": {
+   "imp": 1.18,
+   "ai": 0.86,
+   "ts": "2026-12-16T17:01:25.415223+00:00"
+  },
+  "8607a88c2347b58a": {
+   "imp": 0.13,
+   "ai": 0.72,
+   "ts": "2026-12-16T17:01:25.415223+00:00"
+  },
+  "94f9d8397ad6445d": {
+   "imp": 1.98,
+   "ai": 0.99,
+   "ts": "2026-12-16T17:01:25.415223+00:00"
+  },
+  "8c47e3bc889d8953": {
+   "imp": 2.42,
+   "ai": 0.98,
+   "ts": "2026-12-16T17:01:25.415223+00:00"
+  },
+  "2137a39d747bf2d5": {
+   "imp": 0.01,
+   "ai": 0.0,
+   "ts": "2026-12-16T17:01:25.415223+00:00"
+  },
+  "06ee6e33f2f9656a": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-16T17:01:25.415223+00:00"
   }
  },
  "x_drafts": {
-  "c6505fc3b65b5540": {
-   "headline": "Google releases redesigned personal agent for Gemini",
-   "url": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology",
-   "post": "Google released a redesigned personal agent for Gemini. The software is available to users in the United States, Canada, Australia and South Korea.",
-   "takes": [
-    "Google released a Gemini agent that connects to Drive and Calendar for multi app tasks. Hard to tell how it differs from Minis or Tasks.",
-    "Google launched a Gemini agent that handles multi app requests and phone calls, but the exact rollout timeline for regions outside the initial four countries remains vague.",
-    "How do you keep track of Google launching yet another assistant? Google just released a Gemini agent that places context from previous messages into one conversation tab."
-   ],
-   "lead": "take",
-   "photo": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672",
-   "ts": "2026-12-14T17:01:25.547058+00:00"
-  },
   "eaebe5100e1443cf": {
    "headline": "Perplexity valued at 35 billion dollars in funding",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
@@ -30322,6 +30279,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-16T16:45:55.896445+00:00"
+  },
+  "03613f4deef3f163": {
+   "headline": "Anthropic and Arm partner on AI hardware standard",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "post": "Anthropic and Arm have partnered on a software standard to expand the range of physical devices AI agents can operate across robotics and manufacturing.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-16-08-47-46.png",
+   "ts": "2026-12-16T17:01:25.415223+00:00"
   }
  }
 }
