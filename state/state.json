@@ -1,8 +1,5 @@
 {
  "seen": {
-  "dd86b9c84b138dfe": "2026-12-09T01:01:09.672029+00:00",
-  "65c937baf045ee36": "2026-12-09T01:01:09.672029+00:00",
-  "9d0a9141e28c20bf": "2026-12-09T01:01:09.672029+00:00",
   "49ef3895f7e07c01": "2026-12-09T01:15:46.645188+00:00",
   "2e54cb6aead1acbc": "2026-12-09T01:15:46.645188+00:00",
   "0e765afdcc473840": "2026-12-09T01:31:04.312455+00:00",
@@ -1708,20 +1705,13 @@
   "a6a64d9da3d54a64": "2026-12-16T00:45:47.165090+00:00",
   "528c9d5cca46f87e": "2026-12-16T00:45:47.165090+00:00",
   "a3fe71abfd5d9edd": "2026-12-16T00:45:47.165090+00:00",
-  "a41d5a20e7edb467": "2026-12-16T00:45:47.165090+00:00"
+  "a41d5a20e7edb467": "2026-12-16T00:45:47.165090+00:00",
+  "26014f39c0a66ca3": "2026-12-16T01:01:20.441427+00:00",
+  "1b43ab36f5824c77": "2026-12-16T01:01:20.441427+00:00",
+  "0176e173deaac424": "2026-12-16T01:01:20.441427+00:00",
+  "d8977d988581f8c5": "2026-12-16T01:01:20.441427+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI releases GPT-6.3 Astra with enhanced robotics evaluation score",
-   "ts": "2026-12-14T00:45:49.366594+00:00",
-   "importance": 9,
-   "decision": 2.08,
-   "support": 0.83,
-   "post": "OpenAI released GPT-6.3 Astra with native audio-video processing and continuous reasoning mode. The model scored 96 on the third-party AA-Robotics v0.1 benchmark, up 17 points from version 6.2, according to CITIC Securities.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4111338896393735?f=rss",
-   "category": "news"
-  },
   {
    "headline": "RayNeo launches RayNeo 4B model for smart glasses",
    "ts": "2026-12-14T01:45:49.571440+00:00",
@@ -2909,11 +2899,22 @@
    "source": "Business Insider",
    "url": "https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12",
    "category": "news"
+  },
+  {
+   "headline": "Mettle Capital closes $335 million fund for Indian startups",
+   "ts": "2026-12-16T01:01:20.441427+00:00",
+   "importance": 8,
+   "decision": 2.54,
+   "support": 0.97,
+   "post": "Venture capital firm Mettle Capital raised $335 million for its debut fund. Founded by former Peak XV Partners executives, the firm plans to back technology and AI startups in India.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-16",
-  "count": 17
+  "count": 18
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510382.html": {
@@ -5904,6 +5905,39 @@
  },
  "pending": [
   {
+   "id": "75865cba96a374b7",
+   "item": {
+    "id": "75865cba96a374b7",
+    "title": "Anthropic为Claude Code新增语音对话功能",
+    "url": "https://36kr.com/newsflashes/4114176078759683?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "Anthropic在网页版和桌面版Claude Code中推出语音对话功能。该语音功能目前以测试版形式向Claude Pro、Max、Ultra和Team套餐用户开放。（财联社）",
+    "published": "2026-12-16T00:55:13+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Anthropic adds voice conversation feature to Claude Code",
+   "post": "Anthropic added a voice conversation feature to the web and desktop versions of Claude Code. The feature is available in beta for Claude Pro, Max, Ultra, and Team subscribers.",
+   "editor_note": "Confirm if voice input requires specific OS permissions on desktop.",
+   "tag": [
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.99,
+   "published_at": "2026-12-16T00:55:13+00:00",
+   "first_seen_at": "2026-12-16T01:01:20.441427+00:00",
+   "expires_at": "2026-12-17T12:55:13+00:00",
+   "decision": 1.46,
+   "priority": 7.483831,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
    "id": "6e041aacb59626e3",
    "item": {
     "id": "6e041aacb59626e3",
@@ -5932,8 +5966,8 @@
    "first_seen_at": "2026-12-16T00:01:23.041318+00:00",
    "expires_at": "2026-12-17T11:48:41+00:00",
    "decision": 1.45,
-   "priority": 7.003149,
-   "selection_reason": "Editorial importance; waiting 0.7h"
+   "priority": 7.012151,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   },
   {
    "id": "7344ed33687facbf",
@@ -5965,8 +5999,8 @@
    "first_seen_at": "2026-12-16T00:01:23.041318+00:00",
    "expires_at": "2026-12-17T11:58:05+00:00",
    "decision": 1.1,
-   "priority": 6.890834,
-   "selection_reason": "Editorial importance; waiting 0.7h"
+   "priority": 6.899836,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   }
  ],
  "details_queue": [],
@@ -6487,12 +6521,13 @@
   "https://36kr.com/newsflashes/4114115523610368?f=rss": "2026-12-16T00:01:23.041318+00:00",
   "https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834?mod=rss_Technology": "2026-12-16T00:18:10.877167+00:00",
   "https://36kr.com/newsflashes/4114149504927236?f=rss": "2026-12-16T00:31:09.197790+00:00",
-  "https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12": "2026-12-16T00:45:47.165090+00:00"
+  "https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12": "2026-12-16T00:45:47.165090+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups": "2026-12-16T01:01:20.441427+00:00"
  },
  "details_daily": {
   "date": "2026-12-16",
   "count": 0,
-  "takes": 26
+  "takes": 27
  },
  "triage": {
   "04188ba65ad00990": {
@@ -28324,22 +28359,59 @@
    "imp": 0.11,
    "ai": 0.02,
    "ts": "2026-12-16T00:45:47.165090+00:00"
+  },
+  "d8977d988581f8c5": {
+   "imp": 2.54,
+   "ai": 0.75,
+   "ts": "2026-12-16T01:01:20.441427+00:00"
+  },
+  "aef8789fbe034237": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-16T01:01:20.441427+00:00"
+  },
+  "1b43ab36f5824c77": {
+   "imp": 1.49,
+   "ai": 0.99,
+   "ts": "2026-12-16T01:01:20.441427+00:00"
+  },
+  "75865cba96a374b7": {
+   "imp": 1.46,
+   "ai": 0.99,
+   "ts": "2026-12-16T01:01:20.441427+00:00"
+  },
+  "0176e173deaac424": {
+   "imp": 0.54,
+   "ai": 0.78,
+   "ts": "2026-12-16T01:01:20.441427+00:00"
+  },
+  "042306b399ea926a": {
+   "imp": 0.89,
+   "ai": 0.18,
+   "ts": "2026-12-16T01:01:20.441427+00:00"
+  },
+  "890b60238b1dec6c": {
+   "imp": 0.04,
+   "ai": 0.0,
+   "ts": "2026-12-16T01:01:20.441427+00:00"
+  },
+  "5b6696050527c4f2": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-16T01:01:20.441427+00:00"
+  },
+  "26014f39c0a66ca3": {
+   "imp": 0.73,
+   "ai": 0.79,
+   "ts": "2026-12-16T01:01:20.441427+00:00"
+  },
+  "cc4c4d38c43b9ae0": {
+   "imp": 0.5,
+   "ai": 0.5,
+   "ts": "2026-12-16T01:01:20.441427+00:00"
   }
  },
  "x_drafts": {
-  "6a075f7308f469bb": {
-   "headline": "OpenAI releases GPT-6.3 Astra with enhanced robotics evaluation score",
-   "url": "https://36kr.com/newsflashes/4111338896393735?f=rss",
-   "post": "OpenAI released GPT-6.3 Astra with native audio-video processing and continuous reasoning mode. The model scored 96 on the third-party AA-Robotics v0.1 benchmark, up 17 points from version 6.2, according to CITIC Securities.",
-   "takes": [
-    "OpenAI put out GPT-6.3 Astra with continuous reasoning. CITIC Securities notes it scored 96 on AA-Robotics v0.1, beating 6.2 Astra by 17 points, but simulation gains rarely translate directly to physical hardware.",
-    "OpenAI introduced continuous reasoning and native video processing in GPT-6.3 Astra. It looks solid for planning, but whether it can handle low-latency control on actual shop floors is another matter.",
-    "OpenAI's GPT-6.3 Astra hit 96 on AA-Robotics, but CITIC Securities admits dual-arm repetitive tasks in real factories are completely unproven."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-14T00:45:49.366594+00:00"
-  },
   "7fa0ddf0a4993f61": {
    "headline": "RayNeo launches RayNeo 4B model for smart glasses",
    "url": "https://36kr.com/newsflashes/4111402044999169?f=rss",
@@ -29874,6 +29946,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-16T00:45:47.165090+00:00"
+  },
+  "d8977d988581f8c5": {
+   "headline": "Mettle Capital closes $335 million fund for Indian startups",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups",
+   "post": "Venture capital firm Mettle Capital raised $335 million for its debut fund. Founded by former Peak XV Partners executives, the firm plans to back technology and AI startups in India.",
+   "takes": [
+    "Mettle Capital raised a $335 million debut fund. Whether former Peak XV managers can pick better winners than incumbent funds is unproven.",
+    "Mettle Capital pulled in $335 million for its debut fund. That sum sits well below the multibillion-dollar pools raised by older firms operating in the same market.",
+    "Mettle Capital secured $335 million for its debut fund. No word on how many startups they plan to back with that pool."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-16T01:01:20.441427+00:00"
   }
  }
 }
