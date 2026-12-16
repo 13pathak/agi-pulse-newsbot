@@ -1703,20 +1703,11 @@
   "7cd7823ce94617ef": "2026-12-16T22:15:52.349927+00:00",
   "863abee4f834d9e5": "2026-12-16T22:15:52.349927+00:00",
   "21d69ccac4a1688e": "2026-12-16T22:15:52.349927+00:00",
-  "c3693b28594dee34": "2026-12-16T22:15:52.349927+00:00"
+  "c3693b28594dee34": "2026-12-16T22:15:52.349927+00:00",
+  "728bf1c50966e700": "2026-12-16T22:31:05.076398+00:00",
+  "a99963f107354474": "2026-12-16T22:31:05.076398+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic to subsidize data center debt costs",
-   "ts": "2026-12-14T22:16:05.350553+00:00",
-   "importance": 8,
-   "decision": 2.24,
-   "support": 0.96,
-   "post": "Anthropic has agreed to cover a portion of the interest expenses on a $5.25 billion financing package for a data center leased from TeraWulf.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
-   "category": "news"
-  },
   {
    "headline": "US considers $3.5 billion financing for Argentine AI campus",
    "ts": "2026-12-14T22:31:10.615951+00:00",
@@ -3058,49 +3049,24 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom",
    "category": "news"
+  },
+  {
+   "headline": "Epoch AI tests inference scaling limits in research mathematics",
+   "ts": "2026-12-16T22:31:05.076398+00:00",
+   "importance": 7,
+   "decision": 1.55,
+   "support": 0.92,
+   "post": "An Epoch AI research paper finds that math capability gains did not plateau when researchers scaled inference budgets using longer trajectories and multi-agent setups.",
+   "source": "Epoch AI",
+   "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+   "category": "research"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 9
+  "count": 10
  },
  "pages": {
-  "https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol": {
-   "title": "OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol",
-   "desc": "OpenAI’s release of GPT-6.2 Astra and GPT-6.2 Sol delivers the #2 model in the Artificial Analysis Intelligence Index and most of the Cost per Task Pareto frontier",
-   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/a972a1fe0ca8149e1d20ca0e3d1d311965e37359-1024x1024.webp?w=1200&auto=format",
-   "published": "2026-11-17T00:00:00+00:00"
-  },
-  "https://epoch.ai/publications/how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work": {
-   "title": "How good are Fable 5.2 and GPT-6.2 Astra at real work?",
-   "desc": "We tested Fable 5.2, GPT-6.2 Astra, and four other models on real Epoch work tasks. None met our employee standard, including the two that top our ECI.",
-   "image": "https://epoch.ai/assets/images/posts/2026/how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work/t-how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work.png",
-   "published": "2026-11-17T00:00:00+00:00"
-  },
-  "https://www.qbitai.com/2026/11/510707.html": {
-   "title": "GPT-6.2 Astra和Sol王炸双发！3D又危了",
-   "desc": "Sol逼近旗舰性能",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/510726.html": {
-   "title": "黄仁勋不再沉默：我愿重掌英伟达！董事会：不考虑",
-   "desc": "英伟达公布了老黄离职后的首份财报",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/510610.html": {
-   "title": "真勇啊！00后团队参加具身挑战赛，仅48小时竟敢从零手搓数据，还夺冠了！",
-   "desc": "斩获80000元奖金",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/510737.html": {
-   "title": "潜伏小红书48h：AI时代，顶尖技术人才都在聊什么？",
-   "desc": "小红书校招沙龙，一群技术高手认真对待年轻人的野心",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://huggingface.co/tencent/Hy4-flash": {
    "card": "中文 ｜ English Official Website | GitHub | GGUF --- Table of Contents - Model Introduction - Pretrained model capability - Practicality and Cost Efficiency - Optimization Approach - Task Performance and Cost - User Blind Evaluation - Appendix: Benchmark results - News - Model Links - Quickstart - Transformers - OpenAI-compatible API - Deployment - DFly2 for Speculative Decoding - Quantization - Inference Frameworks - vLLM - SGLang - Finetuning - License - Contact Us Model Introduction Hy4 flash is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens. Its 42-layer language backbone consists of one dense feed-forward layer and 41 MoE layers, with identity Hyper-Connections (iHC) supporting inter-layer information flow. A vision encoder (adapted from SigLIP2-So400m-Patch16-Res512) is connected to the backbone through an MLP projector. In addition to the backbone, a built-in 5-layer drafter, DFly2 (0.85B parameters), reuses the target model's KV cache and sparse indices to support long…"
   },
@@ -6056,42 +6022,45 @@
    "desc": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
    "published": "2026-12-16T20:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop": {
+   "title": "Building agents: When to fold subagents into your main agent loop",
+   "desc": "When to consider using fewer subagents and how to migrate the into your main loop.",
+   "image": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop/opengraph-image/og",
+   "published": "2026-10-22T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai": {
+   "title": "Uber's CISO on building an insider threat program for AI",
+   "desc": "The importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Anthropic's Enterprise Frontier Safeguards.",
+   "image": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai/opengraph-image/og",
+   "published": "2026-10-13T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests": {
+   "title": "How Block orchestrates Claude Fable across thousands of pull requests",
+   "desc": "Bradley Axen, Head of AI Capabilities at Block, on why safeguards are a critical part of deploying frontier intelligence responsibly.",
+   "image": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests/opengraph-image/og",
+   "published": "2026-10-08T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases": {
+   "title": "How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases",
+   "desc": "Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.",
+   "image": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases/opengraph-image/og",
+   "published": "2026-10-06T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/j-crew-style-advisor-with-claude": {
+   "title": "J.Crew’s Style Advisor: an AI stylist built with Claude",
+   "desc": "J.Crew’s new Style Advisor uses Claude to help customers shop JCrew.com by complete outfit, drawing on looks created by J.Crew’s own stylists.",
+   "image": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude/opengraph-image/og",
+   "published": "2026-11-12T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/jpmorganchase-expands-claude-code": {
+   "title": "JPMorganChase expands Claude Code to more employees",
+   "desc": "JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers.",
+   "image": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code/opengraph-image/og",
+   "published": "2026-11-09T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "a99963f107354474",
-   "item": {
-    "id": "a99963f107354474",
-    "title": "Testing the limits of inference scaling for research mathematics",
-    "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
-    "source": "Epoch AI",
-    "image": "",
-    "snippet": "We scaled inference budgets in three ways — more attempts, longer trajectories, and more agents working together — to test whether math capability gains would plateau. With longer trajectories and more agents, they did not.",
-    "published": "2026-12-16T00:00:00+00:00",
-    "images": true,
-    "category": "research",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Epoch AI tests inference scaling limits in research mathematics",
-   "post": "An Epoch AI research paper finds that math capability gains did not plateau when researchers scaled inference budgets using longer trajectories and multi-agent setups.",
-   "editor_note": "Confirm the specific scaling methods and absence of performance plateaus mentioned in the research abstract.",
-   "tag": [
-    "Epoch AI"
-   ],
-   "region": "global",
-   "support": 0.92,
-   "published_at": "2026-12-16T00:00:00+00:00",
-   "first_seen_at": "2026-12-16T22:15:52.349927+00:00",
-   "expires_at": "2026-12-20T00:00:00+00:00",
-   "decision": 1.55,
-   "priority": 6.784744,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate": "2026-12-03T01:08:14.244839+00:00",
@@ -6635,29 +6604,15 @@
   "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html": "2026-12-16T21:31:57.065275+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations": "2026-12-16T21:46:23.602129+00:00",
   "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war": "2026-12-16T21:46:23.602129+00:00",
-  "https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom": "2026-12-16T22:15:52.349927+00:00"
+  "https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom": "2026-12-16T22:15:52.349927+00:00",
+  "https://epoch.ai/publications/inference-scaling-research-mathematics": "2026-12-16T22:31:05.076398+00:00"
  },
  "details_daily": {
   "date": "2026-12-17",
   "count": 0,
-  "takes": 33
+  "takes": 34
  },
  "triage": {
-  "e8c0c9f21f6d312b": {
-   "imp": 1.53,
-   "ai": 0.88,
-   "ts": "2026-12-08T22:15:59.300333+00:00"
-  },
-  "05549dc588d53b31": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-08T22:15:59.300333+00:00"
-  },
-  "83bfcfa8cd0934cc": {
-   "imp": 0.03,
-   "ai": 0.02,
-   "ts": "2026-12-08T22:15:59.300333+00:00"
-  },
   "cc1fe0592ffbe473": {
    "imp": 0.48,
    "ai": 0.61,
@@ -28432,22 +28387,29 @@
    "imp": 1.55,
    "ai": null,
    "ts": "2026-12-16T22:15:52.349927+00:00"
+  },
+  "728bf1c50966e700": {
+   "imp": 2.14,
+   "ai": 0.78,
+   "ts": "2026-12-16T22:31:05.076398+00:00"
+  },
+  "a4d92262a4cbccc5": {
+   "imp": 0.17,
+   "ai": 0.13,
+   "ts": "2026-12-16T22:31:05.076398+00:00"
+  },
+  "4402577e73b8ba03": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-16T22:31:05.076398+00:00"
+  },
+  "6b26cd5306d2ff43": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-16T22:31:05.076398+00:00"
   }
  },
  "x_drafts": {
-  "5417577db43e780b": {
-   "headline": "Anthropic to subsidize data center debt costs",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
-   "post": "Anthropic has agreed to cover a portion of the interest expenses on a $5.25 billion financing package for a data center leased from TeraWulf.",
-   "takes": [
-    "Anthropic is helping shoulder TeraWulf's borrowing costs on a $5.25 billion data center deal. Hard to see how this holds up if chip demand cools down.",
-    "Tech tenants taking on landlord debt is a stretch. Anthropic just agreed to cover interest expenses on a $5.25 billion TeraWulf facility.",
-    "How much risk does a tenant take on by backing landlord debt? Anthropic just agreed to cover part of the interest on a $5.25 billion financing for a TeraWulf data center."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-14T22:16:05.350553+00:00"
-  },
   "a9ec9a04d548efb0": {
    "headline": "US considers $3.5 billion financing for Argentine AI campus",
    "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region",
@@ -30399,6 +30361,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-16T22:15:52.349927+00:00"
+  },
+  "a99963f107354474": {
+   "headline": "Epoch AI tests inference scaling limits in research mathematics",
+   "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+   "post": "An Epoch AI research paper finds that math capability gains did not plateau when researchers scaled inference budgets using longer trajectories and multi-agent setups.",
+   "takes": [
+    "Independent attempts plateaued above $1,500 while swarms kept scaling, showing raw compute needs coordination to matter.",
+    "A 32-agent swarm of GPT-6.2 Astra matched a three-week single agent run without a parallelization penalty, which is neat.",
+    "Raw model progress beats brute force compute every time. Epoch AI proved model release dates matter more than 32x budgets."
+   ],
+   "lead": "take",
+   "photo": "https://epoch.ai/assets/images/posts/2026/inference-scaling-research-mathematics/t-32-agent.png",
+   "ts": "2026-12-16T22:31:05.076398+00:00"
   }
  }
 }
