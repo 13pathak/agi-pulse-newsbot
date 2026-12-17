@@ -1,8 +1,5 @@
 {
  "seen": {
-  "c116a397e92a6a22": "2026-12-10T12:31:07.246776+00:00",
-  "018d726cb13d3b6f": "2026-12-10T12:31:07.246776+00:00",
-  "702fa7bb0c0793e0": "2026-12-10T12:31:07.246776+00:00",
   "71776bc688c01b22": "2026-12-10T12:45:57.504232+00:00",
   "55682abc1445fe99": "2026-12-10T12:45:57.504232+00:00",
   "156ca4ac4d7e907f": "2026-12-10T12:45:57.504232+00:00",
@@ -1673,20 +1670,12 @@
   "f4ca3f8ba4774fb7": "2026-12-17T12:15:53.673706+00:00",
   "f9bde772213f6f47": "2026-12-17T12:15:53.673706+00:00",
   "b185a361e8f41247": "2026-12-17T12:15:53.673706+00:00",
-  "ece37cb9f4897cdd": "2026-12-17T12:15:53.673706+00:00"
+  "ece37cb9f4897cdd": "2026-12-17T12:15:53.673706+00:00",
+  "f6106967438bd1e5": "2026-12-17T12:31:08.712728+00:00",
+  "6f8e9140fef8cb22": "2026-12-17T12:31:08.712728+00:00",
+  "7c194105b336e29d": "2026-12-17T12:31:08.712728+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic updates Claude mobile app to generate custom widgets",
-   "ts": "2026-12-15T12:31:08.921200+00:00",
-   "importance": 7,
-   "decision": 1.74,
-   "support": 0.9,
-   "post": "Anthropic updated its mobile Claude app for iOS and Android to generate custom home screen widgets from text prompts. The widgets run locally on devices as mini-applications without requiring app store approval.",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "category": "news"
-  },
   {
    "headline": "Tesla secures EU approval for assisted driving software",
    "ts": "2026-12-15T13:01:25.478035+00:00",
@@ -3006,11 +2995,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
    "category": "news"
+  },
+  {
+   "headline": "Hygon unveils DCU-4G processor for AI training",
+   "ts": "2026-12-17T12:31:08.712728+00:00",
+   "importance": 7,
+   "decision": 1.7,
+   "support": 0.98,
+   "post": "Chinese AI chipmaker Hygon Information Technology has unveiled its DCU-4G processor, aiming to support domestic AI training toward the 10-trillion-parameter scale amid US sanctions.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 45
+  "count": 46
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510922.html": {
@@ -6008,6 +6008,39 @@
  },
  "pending": [
   {
+   "id": "a6bec05e4e204486",
+   "item": {
+    "id": "a6bec05e4e204486",
+    "title": "Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "Israeli firm Candiru used AI tools to exploit a security vulnerability in Tencent Holdings Ltd.’s ubiquitous WeChat messaging and social media app, researchers found, in one of the first known instances of artificial intelligence being deployed by spyware companies.",
+    "published": "2026-12-17T12:00:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Researchers find Candiru used AI to hack WeChat",
+   "post": "Israeli spyware firm Candiru deployed AI tools to exploit a security vulnerability in Tencent's WeChat app, according to a security research report.",
+   "editor_note": "Confirm details of the security vulnerability and the specific AI tools used in the exploit.",
+   "tag": [
+    "Candiru",
+    "Tencent"
+   ],
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-17T12:00:00+00:00",
+   "first_seen_at": "2026-12-17T12:31:08.712728+00:00",
+   "expires_at": "2026-12-19T00:00:00+00:00",
+   "decision": 1.75,
+   "priority": 7.568914,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
    "id": "1ed9645e688281b5",
    "item": {
     "id": "1ed9645e688281b5",
@@ -6050,7 +6083,7 @@
    "first_seen_at": "2026-12-17T12:15:53.673706+00:00",
    "expires_at": "2026-12-18T23:45:16+00:00",
    "decision": 1.38,
-   "priority": 7.44582,
+   "priority": 7.454646,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -6224,6 +6257,15 @@
    "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
    "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets. The article Open…",
    "queued_at": "2026-12-17T12:15:53.673706+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
+   "source": "South China Morning Post",
+   "kind": "takes",
+   "title": "Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push",
+   "summary": "Chinese AI chipmaker Hygon Information Technology is betting that its newly unveiled DCU-4G processor and compatibility with mainstream software will help scale domestic artificial intelligence training towards the 10-trillion-parameter era, as US sanctions accelerate the shift away from foreign chips. “Using domestic chips to train domestic models is already a fact,” Hygon vice-president Ying Zhi…",
+   "queued_at": "2026-12-17T12:31:08.712728+00:00",
    "long": true
   }
  ],
@@ -6771,71 +6813,6 @@
   "takes": 50
  },
  "triage": {
-  "97ab3d137e140d1f": {
-   "imp": 1.77,
-   "ai": null,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
-  "3576c0ed0eacd55b": {
-   "imp": 1.9,
-   "ai": 0.96,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
-  "f3ca64605f751929": {
-   "imp": 1.77,
-   "ai": 0.88,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
-  "00722686a6ad294c": {
-   "imp": 0.16,
-   "ai": 0.02,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
-  "2b04c633deda4cf2": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
-  "3a78d5b8668c54eb": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
-  "7279186a41fcf7bc": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
-  "ef86f7772447db26": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
-  "332d36848db64c26": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
-  "2c91ed781659285f": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
-  "1aa43b02fed743c1": {
-   "imp": 0.16,
-   "ai": 0.03,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
-  "190a1fe21d718976": {
-   "imp": 0.49,
-   "ai": 0.04,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
-  "cb08692ccf807449": {
-   "imp": 0.23,
-   "ai": 0.04,
-   "ts": "2026-12-09T12:31:09.351918+00:00"
-  },
   "f11951ea0632c911": {
    "imp": 1.25,
    "ai": 0.72,
@@ -28545,18 +28522,69 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "f6106967438bd1e5": {
+   "imp": 1.97,
+   "ai": 0.79,
+   "ts": "2026-12-17T12:31:08.712728+00:00"
+  },
+  "a6bec05e4e204486": {
+   "imp": 1.75,
+   "ai": 0.94,
+   "ts": "2026-12-17T12:31:08.712728+00:00"
+  },
+  "7c194105b336e29d": {
+   "imp": 1.7,
+   "ai": 0.99,
+   "ts": "2026-12-17T12:31:08.712728+00:00"
+  },
+  "6f8e9140fef8cb22": {
+   "imp": 1.07,
+   "ai": 0.53,
+   "ts": "2026-12-17T12:31:08.712728+00:00"
+  },
+  "65ec4d3b105b28ef": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-17T12:31:08.712728+00:00"
+  },
+  "9302f1cfbb3f7d63": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T12:31:08.712728+00:00"
+  },
+  "228904a5d1dd0b13": {
+   "imp": 0.16,
+   "ai": 0.02,
+   "ts": "2026-12-17T12:31:08.712728+00:00"
+  },
+  "6b7cef2d4f8443ef": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T12:31:08.712728+00:00"
+  },
+  "13401ecb7df80df3": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-17T12:31:08.712728+00:00"
+  },
+  "3391dddf6942e792": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T12:31:08.712728+00:00"
+  },
+  "165e0a21ee8b4072": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T12:31:08.712728+00:00"
+  },
+  "b0cd2a248b0a8b0d": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-17T12:31:08.712728+00:00"
   }
  },
  "x_drafts": {
-  "9eb48f9693ecf948": {
-   "headline": "Anthropic updates Claude mobile app to generate custom widgets",
-   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "post": "Anthropic updated its mobile Claude app for iOS and Android to generate custom home screen widgets from text prompts. The widgets run locally on devices as mini-applications without requiring app store approval.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T12:31:08.921200+00:00"
-  },
   "adb9faaace6e2d5c": {
    "headline": "Tesla secures EU approval for assisted driving software",
    "url": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1",
@@ -30408,6 +30436,15 @@
    "lead": "take",
    "photo": "https://the-decoder.com/wp-content/uploads/2026/12/nginx_exploit_handling-770x516.png",
    "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "7c194105b336e29d": {
+   "headline": "Hygon unveils DCU-4G processor for AI training",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
+   "post": "Chinese AI chipmaker Hygon Information Technology has unveiled its DCU-4G processor, aiming to support domestic AI training toward the 10-trillion-parameter scale amid US sanctions.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://static.tweaktown.com/news/1/1/115302_1_hygon-unveils-3-000w-dcu-4g-ai-chip-with-288gb-hbm3e-claims-60-of-nvidia-b300s-compute_full.png?v=1797362192",
+   "ts": "2026-12-17T12:31:08.712728+00:00"
   }
  }
 }
