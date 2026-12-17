@@ -1,6 +1,5 @@
 {
  "seen": {
-  "47521cbe5dd6ab46": "2026-12-10T13:45:50.910721+00:00",
   "a59a7e0cdefb4761": "2026-12-10T14:01:18.998432+00:00",
   "9b739c3f41c91b26": "2026-12-10T14:01:18.998432+00:00",
   "85003d960b91438f": "2026-12-10T14:15:50.218108+00:00",
@@ -1665,7 +1664,10 @@
   "a6bec05e4e204486": "2026-12-17T13:15:50.857366+00:00",
   "cc9c057b091a9027": "2026-12-17T13:31:17.042923+00:00",
   "212209a89208cccb": "2026-12-17T13:31:17.042923+00:00",
-  "a4535728751f250c": "2026-12-17T13:31:17.042923+00:00"
+  "a4535728751f250c": "2026-12-17T13:31:17.042923+00:00",
+  "c2e719bbe8358b72": "2026-12-17T13:46:01.073550+00:00",
+  "fcb1ec913b066d28": "2026-12-17T13:46:01.073550+00:00",
+  "beea060f09140f09": "2026-12-17T13:46:01.073550+00:00"
  },
  "covered": [
   {
@@ -3009,11 +3011,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
    "category": "news"
+  },
+  {
+   "headline": "HSBC restricts AI agent access to customer accounts",
+   "ts": "2026-12-17T13:46:01.073550+00:00",
+   "importance": 7,
+   "decision": 1.72,
+   "support": 0.99,
+   "post": "HSBC is blocking AI agents from accessing customer accounts. The bank cited concerns that autonomous assistants could go astray and stated that banking requires a safe route before fully adopting the technology.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 49
+  "count": 50
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510922.html": {
@@ -6053,8 +6066,8 @@
    "first_seen_at": "2026-12-17T12:15:53.673706+00:00",
    "expires_at": "2026-12-18T23:45:16+00:00",
    "decision": 1.38,
-   "priority": 7.489449,
-   "selection_reason": "Time-sensitive story; waiting 1.3h"
+   "priority": 7.497975,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   }
  ],
  "details_queue": [
@@ -6263,6 +6276,21 @@
    "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
    "summary": "China’s biggest buyers of AI servers are trying to back away from their memory chip purchase commitments, potentially signaling the impact of new U.S. rules cutting off AI processors from the Chinese firms. Companies that can’t get AI chips have less use for memory chips. Alibaba Group, ByteDance and Tencent Holdings are each trying to cut the amount of memory they previously agreed to buy under m…",
    "queued_at": "2026-12-17T13:31:17.042923+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+   "source": "The Guardian",
+   "kind": "takes",
+   "title": "HSBC prevents AI agents from accessing customer accounts",
+   "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading British bank, which has 41 million global customers, said banking needs a “safe route” for agents before it fully embraces the technology and…",
+   "queued_at": "2026-12-17T13:46:01.073550+00:00",
+   "alternates": [
+    {
+     "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+     "source": "The Verge"
+    }
+   ],
    "long": true
   }
  ],
@@ -6808,26 +6836,6 @@
   "takes": 50
  },
  "triage": {
-  "204c03e4b3280b41": {
-   "imp": 2.32,
-   "ai": null,
-   "ts": "2026-12-09T13:45:45.780401+00:00"
-  },
-  "6f893b86a0281c52": {
-   "imp": 1.98,
-   "ai": 0.96,
-   "ts": "2026-12-09T13:45:45.780401+00:00"
-  },
-  "dd8294d9692a0cfb": {
-   "imp": 0.82,
-   "ai": 0.88,
-   "ts": "2026-12-09T13:45:45.780401+00:00"
-  },
-  "c3ac08e03008f309": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-09T13:45:45.780401+00:00"
-  },
   "a238565ab542e191": {
    "imp": 1.18,
    "ai": null,
@@ -28592,6 +28600,51 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-17T13:31:17.042923+00:00"
+  },
+  "beea060f09140f09": {
+   "imp": 1.3,
+   "ai": null,
+   "ts": "2026-12-17T13:46:01.073550+00:00"
+  },
+  "fcb1ec913b066d28": {
+   "imp": 1.72,
+   "ai": null,
+   "ts": "2026-12-17T13:46:01.073550+00:00"
+  },
+  "c2e719bbe8358b72": {
+   "imp": 2.19,
+   "ai": 0.98,
+   "ts": "2026-12-17T13:46:01.073550+00:00"
+  },
+  "d8be517719a66d10": {
+   "imp": 0.12,
+   "ai": 0.01,
+   "ts": "2026-12-17T13:46:01.073550+00:00"
+  },
+  "ec3cef1c1bfd43aa": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-17T13:46:01.073550+00:00"
+  },
+  "603eaa789f7f116e": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-17T13:46:01.073550+00:00"
+  },
+  "11602ee8bc0bbaf0": {
+   "imp": 0.17,
+   "ai": 0.03,
+   "ts": "2026-12-17T13:46:01.073550+00:00"
+  },
+  "c0db35d600e9c110": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T13:46:01.073550+00:00"
+  },
+  "b36256498fffdfb0": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T13:46:01.073550+00:00"
   }
  },
  "x_drafts": {
@@ -30464,6 +30517,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T13:31:17.042923+00:00"
+  },
+  "fcb1ec913b066d28": {
+   "headline": "HSBC restricts AI agent access to customer accounts",
+   "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+   "post": "HSBC is blocking AI agents from accessing customer accounts. The bank cited concerns that autonomous assistants could go astray and stated that banking requires a safe route before fully adopting the technology.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T13:46:01.073550+00:00"
   }
  }
 }
