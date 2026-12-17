@@ -1,11 +1,5 @@
 {
  "seen": {
-  "dd812e396b66c428": "2026-12-10T04:15:46.187479+00:00",
-  "d82471e31c1988c9": "2026-12-10T04:15:46.187479+00:00",
-  "30c6dc2d720deb55": "2026-12-10T04:15:46.187479+00:00",
-  "3f46834bb9523d47": "2026-12-10T04:15:46.187479+00:00",
-  "4e27e01cb249e9fa": "2026-12-10T04:15:46.187479+00:00",
-  "fa6564d80a026ece": "2026-12-10T04:15:46.187479+00:00",
   "1cddff27eb3b2e8a": "2026-12-10T04:31:15.172411+00:00",
   "534425dbad4f4bc1": "2026-12-10T04:31:15.172411+00:00",
   "74d0987a94d30db3": "2026-12-10T04:31:15.172411+00:00",
@@ -1680,7 +1674,15 @@
   "d4a41a9dfe237f06": "2026-12-17T03:31:07.934203+00:00",
   "9cb1316bcdae89e3": "2026-12-17T03:45:46.271076+00:00",
   "a56d74965ec773ce": "2026-12-17T03:45:46.271076+00:00",
-  "5ad5b6d71cc20681": "2026-12-17T03:45:46.271076+00:00"
+  "5ad5b6d71cc20681": "2026-12-17T03:45:46.271076+00:00",
+  "e7adac2dcf90269a": "2026-12-17T04:15:50.054653+00:00",
+  "a06ed531d36b1071": "2026-12-17T04:15:50.054653+00:00",
+  "519fc48f797b7b5d": "2026-12-17T04:15:50.054653+00:00",
+  "1faf6c685bd95d52": "2026-12-17T04:15:50.054653+00:00",
+  "eaa2f2c85500f9e2": "2026-12-17T04:15:50.054653+00:00",
+  "0405eebd6913839f": "2026-12-17T04:15:50.054653+00:00",
+  "1552878a6b52f8a4": "2026-12-17T04:15:50.054653+00:00",
+  "04b85fb1abf7c20f": "2026-12-17T04:15:50.054653+00:00"
  },
  "covered": [
   {
@@ -3013,28 +3015,24 @@
    "source": "The Economic Times",
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/character-ai-gets-court-approval-to-sell-its-business-for-25-million/articleshow/136807870.cms",
    "category": "news"
+  },
+  {
+   "headline": "Alibaba launches HappyWan 4K and 4K HDR video modes",
+   "ts": "2026-12-17T04:15:50.054653+00:00",
+   "importance": 7,
+   "decision": 1.25,
+   "support": 0.98,
+   "post": "Alibaba has released 4K and 4K HDR modes for its HappyWan video model. The upgrade supports native UHD and DCI 4K direct output for cinematic and television formats.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4115754297116167?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 25
+  "count": 26
  },
  "pages": {
-  "https://huggingface.co/tencent/Hy4-flash": {
-   "card": "中文 ｜ English Official Website | GitHub | GGUF --- Table of Contents - Model Introduction - Pretrained model capability - Practicality and Cost Efficiency - Optimization Approach - Task Performance and Cost - User Blind Evaluation - Appendix: Benchmark results - News - Model Links - Quickstart - Transformers - OpenAI-compatible API - Deployment - DFly2 for Speculative Decoding - Quantization - Inference Frameworks - vLLM - SGLang - Finetuning - License - Contact Us Model Introduction Hy4 flash is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens. Its 42-layer language backbone consists of one dense feed-forward layer and 41 MoE layers, with identity Hyper-Connections (iHC) supporting inter-layer information flow. A vision encoder (adapted from SigLIP2-So400m-Patch16-Res512) is connected to the backbone through an MLP projector. In addition to the backbone, a built-in 5-layer drafter, DFly2 (0.85B parameters), reuses the target model's KV cache and sparse indices to support long…"
-  },
-  "https://www.qbitai.com/2026/11/510821.html": {
-   "title": "英伟达AMD首次联手押注！Genesis完成A轮融资，估值超230亿",
-   "desc": "具身全栈玩家",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/510811.html": {
-   "title": "思维链一作Jason Wei离职！怎么去Meta待一年都跑路",
-   "desc": "入职Meta刚满一年出头，竟然直接提桶跑路了！",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/510916.html": {
    "title": "全球首个医疗健康AI独立评测与分析平台InclusionMed正式上线",
    "desc": "近日，全球首个医疗健康 AI 独立评测与分析平台InclusionMed 正式上线",
@@ -6011,6 +6009,24 @@
    "desc": "JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers.",
    "image": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code/opengraph-image/og",
    "published": "2026-11-09T00:00:00+00:00"
+  },
+  "https://www.qbitai.com/2026/12/517636.html": {
+   "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+   "desc": "任务时间跨度提升10倍",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/517675.html": {
+   "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+   "desc": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/517659.html": {
+   "title": "浙大博士的JEPA还没发，开源复现版本都有2个了",
+   "desc": "",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [
@@ -6045,8 +6061,8 @@
    "first_seen_at": "2026-12-17T03:01:19.325028+00:00",
    "expires_at": "2026-12-18T14:44:18+00:00",
    "decision": 1.2,
-   "priority": 6.926864,
-   "selection_reason": "Editorial importance; waiting 1.0h"
+   "priority": 6.93524,
+   "selection_reason": "Editorial importance; waiting 1.2h"
   }
  ],
  "details_queue": [],
@@ -6606,54 +6622,15 @@
   "https://36kr.com/newsflashes/4115728314812161?f=rss": "2026-12-17T03:01:19.325028+00:00",
   "https://36kr.com/newsflashes/4115713474791169?f=rss": "2026-12-17T03:16:00.590649+00:00",
   "https://36kr.com/newsflashes/4115724794480391?f=rss": "2026-12-17T03:31:07.934203+00:00",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/character-ai-gets-court-approval-to-sell-its-business-for-25-million/articleshow/136807870.cms": "2026-12-17T03:45:46.271076+00:00"
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/character-ai-gets-court-approval-to-sell-its-business-for-25-million/articleshow/136807870.cms": "2026-12-17T03:45:46.271076+00:00",
+  "https://36kr.com/newsflashes/4115754297116167?f=rss": "2026-12-17T04:15:50.054653+00:00"
  },
  "details_daily": {
   "date": "2026-12-17",
   "count": 0,
-  "takes": 49
+  "takes": 50
  },
  "triage": {
-  "4550362d2cd3b249": {
-   "imp": 1.94,
-   "ai": 0.97,
-   "ts": "2026-12-09T04:15:47.393382+00:00"
-  },
-  "2f7b5255a071d27b": {
-   "imp": 2.27,
-   "ai": 0.98,
-   "ts": "2026-12-09T04:15:47.393382+00:00"
-  },
-  "86a45104b578ee59": {
-   "imp": 1.9,
-   "ai": 0.98,
-   "ts": "2026-12-09T04:15:47.393382+00:00"
-  },
-  "897baf4c7180183d": {
-   "imp": 0.68,
-   "ai": 0.12,
-   "ts": "2026-12-09T04:15:47.393382+00:00"
-  },
-  "cc587c77b0332db9": {
-   "imp": 0.18,
-   "ai": 0.05,
-   "ts": "2026-12-09T04:15:47.393382+00:00"
-  },
-  "73a5a0e542caf9eb": {
-   "imp": 0.22,
-   "ai": 0.04,
-   "ts": "2026-12-09T04:15:47.393382+00:00"
-  },
-  "3ed4eba65e11470f": {
-   "imp": 0.11,
-   "ai": 0.01,
-   "ts": "2026-12-09T04:15:47.393382+00:00"
-  },
-  "9a633cb62f88c438": {
-   "imp": 0.45,
-   "ai": 0.04,
-   "ts": "2026-12-09T04:15:47.393382+00:00"
-  },
   "8c8d6a58ed217a10": {
    "imp": 1.51,
    "ai": 0.98,
@@ -28338,6 +28315,41 @@
    "imp": 1.48,
    "ai": 0.93,
    "ts": "2026-12-17T04:01:21.604839+00:00"
+  },
+  "a06ed531d36b1071": {
+   "imp": 1.8,
+   "ai": 0.99,
+   "ts": "2026-12-17T04:15:50.054653+00:00"
+  },
+  "1552878a6b52f8a4": {
+   "imp": 0.44,
+   "ai": 0.99,
+   "ts": "2026-12-17T04:15:50.054653+00:00"
+  },
+  "e7adac2dcf90269a": {
+   "imp": 2.77,
+   "ai": 0.97,
+   "ts": "2026-12-17T04:15:50.054653+00:00"
+  },
+  "eaa2f2c85500f9e2": {
+   "imp": 1.66,
+   "ai": 0.99,
+   "ts": "2026-12-17T04:15:50.054653+00:00"
+  },
+  "0405eebd6913839f": {
+   "imp": 0.77,
+   "ai": 0.97,
+   "ts": "2026-12-17T04:15:50.054653+00:00"
+  },
+  "bfacb5e0215a7b27": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T04:15:50.054653+00:00"
+  },
+  "bb1e9d2ed51d86c5": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T04:15:50.054653+00:00"
   }
  },
  "x_drafts": {
@@ -30277,6 +30289,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T03:45:46.271076+00:00"
+  },
+  "04b85fb1abf7c20f": {
+   "headline": "Alibaba launches HappyWan 4K and 4K HDR video modes",
+   "url": "https://36kr.com/newsflashes/4115754297116167?f=rss",
+   "post": "Alibaba has released 4K and 4K HDR modes for its HappyWan video model. The upgrade supports native UHD and DCI 4K direct output for cinematic and television formats.",
+   "takes": [
+    "谁来给大模型喂够那么多4K素材？阿里巴巴旗下的HappyWan更新了，支持影院宽画幅。影视工业没那么容易吃下全套自动生成流。",
+    "阿里巴巴推出HappyWan的4K与4K HDR模式。真机实测吞吐速度一直是个谜。",
+    "阿里巴巴的HappyWan上了4K模式，但直出大片能否扛住专业后期还得看成片。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T04:15:50.054653+00:00"
   }
  }
 }
