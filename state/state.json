@@ -1,9 +1,5 @@
 {
  "seen": {
-  "3db8a430ca0c9540": "2026-12-10T06:15:48.275941+00:00",
-  "7ab4fd0c9fd791e8": "2026-12-10T06:15:48.275941+00:00",
-  "c9465b918a39c584": "2026-12-10T06:15:48.275941+00:00",
-  "081622565f6f340e": "2026-12-10T06:15:48.275941+00:00",
   "13a91f68b74772b9": "2026-12-10T06:31:01.104829+00:00",
   "4a9eab566bb6306e": "2026-12-10T06:31:01.104829+00:00",
   "26a3ceca0972536f": "2026-12-10T06:31:01.104829+00:00",
@@ -1678,20 +1674,16 @@
   "b122f9a02e67ffea": "2026-12-17T05:45:50.713913+00:00",
   "8eadd5b576d64a88": "2026-12-17T05:45:50.713913+00:00",
   "88ccc9ccff85e315": "2026-12-17T05:45:50.713913+00:00",
-  "b81e108b405eb795": "2026-12-17T05:45:50.713913+00:00"
+  "b81e108b405eb795": "2026-12-17T05:45:50.713913+00:00",
+  "274a4b80784dc8a9": "2026-12-17T06:15:48.387662+00:00",
+  "5a1c9a1194bc0ac3": "2026-12-17T06:15:48.387662+00:00",
+  "deb3324bcae7c381": "2026-12-17T06:15:48.387662+00:00",
+  "6adeb816896ff62c": "2026-12-17T06:15:48.387662+00:00",
+  "baa0a1be3c8454c5": "2026-12-17T06:15:48.387662+00:00",
+  "559fc16076293982": "2026-12-17T06:15:48.387662+00:00",
+  "fe8c24078afc057c": "2026-12-17T06:15:48.387662+00:00"
  },
  "covered": [
-  {
-   "headline": "Physion Labs introduces NexTron training engine",
-   "ts": "2026-12-15T06:15:52.205186+00:00",
-   "importance": 7,
-   "decision": 1.33,
-   "support": 0.95,
-   "post": "Physion Labs has introduced NexTron, a GPU-agnostic training engine. A new paper reports the engine achieved up to 54.9 percent model FLOPs utilization on NVIDIA H100 GPUs across fourteen open models.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.20313",
-   "category": "paper"
-  },
   {
    "headline": "Anthropic declines to give full safety report to UK parliament",
    "ts": "2026-12-15T06:31:06.763099+00:00",
@@ -3011,11 +3003,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4115884495161095?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Alibaba MaaS ARR exceeds 30 billion yuan",
+   "ts": "2026-12-17T06:15:48.387662+00:00",
+   "importance": 7,
+   "decision": 1.92,
+   "support": 0.92,
+   "post": "Alibaba reported its Model-as-a-Service annual recurring revenue surpassed 30 billion yuan. The milestone came three months ahead of its fiscal year target following the release of the HappyWan video model.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4115918998832901?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 30
+  "count": 31
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510916.html": {
@@ -6014,7 +6017,41 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "0a0df60a54176396",
+   "item": {
+    "id": "0a0df60a54176396",
+    "title": "VAST新一代旗舰AI 3D大模型Tripo H3.5发布",
+    "url": "https://36kr.com/newsflashes/4115890325128969?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，近日，人工智能公司VAST正式发布新一代旗舰AI 3D大模型Tripo H3.5。据了解，相较于上一代模型，H3.5在几何细节、复杂结构还原、材质表现及不可见部位推断等方面实现提升，生成网格更加完整，可直接进入3D打印切片和数字资产生产流程。",
+    "published": "2026-12-17T05:53:03+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "VAST releases Tripo H3.5 3D model",
+   "post": "VAST released its Tripo H3.5 flagship 3D AI model. The system generates meshes intended for 3D printing workflows and digital asset production with improvements in geometric details.",
+   "editor_note": "Check exact licensing terms and availability details for the Tripo H3.5 model release.",
+   "tag": [
+    "VAST"
+   ],
+   "region": "china",
+   "support": 0.96,
+   "published_at": "2026-12-17T05:53:03+00:00",
+   "first_seen_at": "2026-12-17T06:15:48.387662+00:00",
+   "expires_at": "2026-12-18T17:53:03+00:00",
+   "decision": 1.53,
+   "priority": 7.999465,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+  }
+ ],
  "details_queue": [
   {
    "url": "https://economictimes.indiatimes.com/tech/technology/tsmc-confirms-new-22-6-billion-factory-in-texas/articleshow/136807491.cms",
@@ -6051,10 +6088,18 @@
    "summary": "36氪获悉，火山引擎在Force原动力大会期间举办Agent主论坛，介绍企业Agent产品与服务，发布全托管平台Managed Agents、知识引擎veKnow，升级Agent开发工具AgentKit。火山引擎总裁谭待提出从AI个人提效走向组织提效的五步路径，涵盖豆包工作与飞书结合、AI同事协作、知识沉淀、统一Agent API与基础设施、FDE及客户成功服务。携程商旅、Dairy Queen、大北农、四川航空、货拉拉、国金证券等分享落地经验，涉及金融、航空、物流、零售等行业。火山引擎表示将通过FDE驻场与客户共同验证方案。",
    "queued_at": "2026-12-17T05:45:50.713913+00:00",
    "long": true
+  },
+  {
+   "url": "https://36kr.com/newsflashes/4115918998832901?f=rss",
+   "source": "36Kr",
+   "kind": "takes",
+   "title": "HappyWan上线一周，阿里MaaS ARR突破300亿元",
+   "summary": "36氪获悉，在新模型HappyWan的推动下，阿里巴巴MaaS ARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标（至2027年3月底）。HappyWan上线后，阿里视频模型单日收入一周时间暴增250%。",
+   "queued_at": "2026-12-17T06:15:48.387662+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://analyticsindiamag.com/ai-news/azim-premjis-investment-firm-announces-15-bn-fund-to-back-ai-semiconductors-and-robotics-startups": "2026-12-03T06:07:51.753475+00:00",
   "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption": "2026-12-03T06:38:08.144533+00:00",
   "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115": "2026-12-03T07:08:01.924506+00:00",
   "https://analyticsindiamag.com/ai-news/deepinder-goyal-opens-ether-enterprise-ai-platform-built-by-rogue-zomato-engineers": "2026-12-03T07:39:27.168724+00:00",
@@ -6610,51 +6655,6 @@
   "takes": 50
  },
  "triage": {
-  "dab6c86f87c3dbe4": {
-   "imp": 1.37,
-   "ai": 0.95,
-   "ts": "2026-12-09T06:15:49.062198+00:00"
-  },
-  "95c3c3eb560de55a": {
-   "imp": 2.05,
-   "ai": 0.93,
-   "ts": "2026-12-09T06:15:49.062198+00:00"
-  },
-  "adc76ac90417de70": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-09T06:15:49.062198+00:00"
-  },
-  "5e2e54c64f6a9ef1": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-12-09T06:15:49.062198+00:00"
-  },
-  "697f76474360ea3e": {
-   "imp": 0.74,
-   "ai": 0.22,
-   "ts": "2026-12-09T06:15:49.062198+00:00"
-  },
-  "782a87024c0d0766": {
-   "imp": 0.2,
-   "ai": 0.03,
-   "ts": "2026-12-09T06:15:49.062198+00:00"
-  },
-  "cb294ba503f3508b": {
-   "imp": 0.15,
-   "ai": 0.02,
-   "ts": "2026-12-09T06:15:49.062198+00:00"
-  },
-  "d08b1b7036738c59": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-09T06:15:49.062198+00:00"
-  },
-  "c660ddbb0c816e0a": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-12-09T06:15:49.062198+00:00"
-  },
   "6a41da00341f4a3c": {
    "imp": 1.48,
    "ai": 0.93,
@@ -28349,22 +28349,54 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-17T06:01:18.831338+00:00"
+  },
+  "deb3324bcae7c381": {
+   "imp": 1.29,
+   "ai": 0.78,
+   "ts": "2026-12-17T06:15:48.387662+00:00"
+  },
+  "fe8c24078afc057c": {
+   "imp": 1.92,
+   "ai": 0.99,
+   "ts": "2026-12-17T06:15:48.387662+00:00"
+  },
+  "6adeb816896ff62c": {
+   "imp": 1.46,
+   "ai": 0.99,
+   "ts": "2026-12-17T06:15:48.387662+00:00"
+  },
+  "5a1c9a1194bc0ac3": {
+   "imp": 2.04,
+   "ai": 0.99,
+   "ts": "2026-12-17T06:15:48.387662+00:00"
+  },
+  "7abe1fb2b072730c": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-17T06:15:48.387662+00:00"
+  },
+  "1bb8976f293c0d95": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T06:15:48.387662+00:00"
+  },
+  "63190108050d25f1": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-17T06:15:48.387662+00:00"
+  },
+  "d425e13ae46ff97b": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-17T06:15:48.387662+00:00"
+  },
+  "ab30630d41b97ceb": {
+   "imp": 1.19,
+   "ai": 0.2,
+   "ts": "2026-12-17T06:15:48.387662+00:00"
   }
  },
  "x_drafts": {
-  "7eeea3425cf06530": {
-   "headline": "Physion Labs introduces NexTron training engine",
-   "url": "https://arxiv.org/abs/2612.20313",
-   "post": "Physion Labs has introduced NexTron, a GPU-agnostic training engine. A new paper reports the engine achieved up to 54.9 percent model FLOPs utilization on NVIDIA H100 GPUs across fourteen open models.",
-   "takes": [
-    "Physion Labs pushed NexTron to train a 2.8T model at a million-token context length. The paper skips power draw numbers for all that host RAM shuffling.",
-    "Physion Labs claims NexTron beats Megatron Core by up to 21.4x. Real-world cluster latency at scale usually tells a messier story.",
-    "Physion Labs built NexTron to offload persistent states to host RAM, which sounds clever until you hit PCI bus bandwidth walls."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20313.png",
-   "ts": "2026-12-15T06:15:52.205186+00:00"
-  },
   "76d8325473a91481": {
    "headline": "Anthropic declines to give full safety report to UK parliament",
    "url": "https://36kr.com/newsflashes/4113106175247874?f=rss",
@@ -30272,6 +30304,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T05:45:50.713913+00:00"
+  },
+  "fe8c24078afc057c": {
+   "headline": "Alibaba MaaS ARR exceeds 30 billion yuan",
+   "url": "https://36kr.com/newsflashes/4115918998832901?f=rss",
+   "post": "Alibaba reported its Model-as-a-Service annual recurring revenue surpassed 30 billion yuan. The milestone came three months ahead of its fiscal year target following the release of the HappyWan video model.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T06:15:48.387662+00:00"
   }
  }
 }
