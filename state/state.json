@@ -1688,7 +1688,10 @@
   "0a1fec14b70bd75b": "2026-12-17T21:45:56.405821+00:00",
   "3df2963f802c4611": "2026-12-17T22:01:49.389584+00:00",
   "cdc41b42f54c7b29": "2026-12-17T22:01:49.389584+00:00",
-  "08b40269223fad66": "2026-12-17T22:01:49.389584+00:00"
+  "08b40269223fad66": "2026-12-17T22:01:49.389584+00:00",
+  "48bb9d48ae6e64cb": "2026-12-17T22:15:54.878765+00:00",
+  "9f49091739d378b0": "2026-12-17T22:15:54.878765+00:00",
+  "b7179f5afc54b353": "2026-12-17T22:15:54.878765+00:00"
  },
  "covered": [
   {
@@ -3120,11 +3123,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic adds voice dictation and live translation to Claude",
+   "ts": "2026-12-17T22:15:54.878765+00:00",
+   "importance": 7,
+   "decision": 1.65,
+   "support": 0.76,
+   "post": "Anthropic added voice capabilities to its Claude desktop app. Users can dictate text across computer applications, trigger tasks, and translate spoken conversations in real time.",
+   "source": "Claude Product Updates",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 12
+  "count": 13
  },
  "pages": {
   "https://www.qbitai.com/2026/11/511679.html": {
@@ -6122,53 +6136,7 @@
    "excerpt": "📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin A few weeks ago we released Molmo 3, an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks. I will leave the details of Molmo 3 to the original post and the tech report. Here, I am going to describe my adventure porting Molmo 3 into vLLM, a codebase for optimized LLM and VLM inference. vLLM is a great open-source tool, but it is not set up to accommodate these kinds of modeling changes, so this involved a number of hacks to sneak the components Molmo 3 needs into its model pipeline. I will also discuss my experience coding the project and the m…"
   }
  },
- "pending": [
-  {
-   "id": "9f49091739d378b0",
-   "item": {
-    "id": "9f49091739d378b0",
-    "title": "Talk instead of type with Claude in more apps and languages",
-    "url": "https://claude.com/resources/articles/talk-instead-of-type",
-    "source": "Claude Product Updates",
-    "image": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
-    "snippet": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
-    "published": "2026-12-17T00:00:00+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 3
-   },
-   "related": [
-    {
-     "id": "b7179f5afc54b353",
-     "title": "Claude will now let you trigger tasks and write emails by voice",
-     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-     "source": "TechCrunch",
-     "image": "",
-     "snippet": "Claude can also now live translate a conversation with another person",
-     "published": "2026-12-17T18:00:08+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Anthropic adds voice dictation and live translation to Claude",
-   "post": "Anthropic added voice capabilities to its Claude desktop app. Users can dictate text across computer applications, trigger tasks, and translate spoken conversations in real time.",
-   "editor_note": "Verify if live conversation translation is available across both macOS and Windows desktop apps.",
-   "tag": [
-    "Anthropic"
-   ],
-   "region": "global",
-   "support": 0.76,
-   "published_at": "2026-12-17T00:00:00+00:00",
-   "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
-   "expires_at": "2026-12-19T00:00:00+00:00",
-   "decision": 1.65,
-   "priority": 6.841293,
-   "selection_reason": "Editorial importance; waiting 4.0h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation": "2026-12-04T01:10:23.054273+00:00",
@@ -6741,54 +6709,15 @@
   "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": "2026-12-17T21:46:39.140284+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say": "2026-12-17T22:01:49.389584+00:00",
   "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology": "2026-12-17T22:02:30.675705+00:00",
-  "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply": "2026-12-17T22:02:30.675705+00:00"
+  "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply": "2026-12-17T22:02:30.675705+00:00",
+  "https://claude.com/resources/articles/talk-instead-of-type": "2026-12-17T22:15:54.878765+00:00"
  },
  "details_daily": {
   "date": "2026-12-18",
   "count": 0,
-  "takes": 42
+  "takes": 43
  },
  "triage": {
-  "c0272ef5f59bf45d": {
-   "imp": 1.49,
-   "ai": 0.9,
-   "ts": "2026-12-09T22:15:44.742141+00:00"
-  },
-  "081cc03721f3be97": {
-   "imp": 0.9,
-   "ai": 0.76,
-   "ts": "2026-12-09T22:15:44.742141+00:00"
-  },
-  "0f48a06de4b5bdf0": {
-   "imp": 0.98,
-   "ai": 0.83,
-   "ts": "2026-12-09T22:15:44.742141+00:00"
-  },
-  "419df12408e524c4": {
-   "imp": 0.44,
-   "ai": 0.77,
-   "ts": "2026-12-09T22:15:44.742141+00:00"
-  },
-  "343c0aff9b83f711": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-09T22:15:44.742141+00:00"
-  },
-  "42c2f0b47cffaa33": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-09T22:15:44.742141+00:00"
-  },
-  "3140405348471ec4": {
-   "imp": 1.32,
-   "ai": 0.66,
-   "ts": "2026-12-09T22:15:44.742141+00:00"
-  },
-  "2cfd2abc11ec46c1": {
-   "imp": 0.24,
-   "ai": 0.04,
-   "ts": "2026-12-09T22:15:44.742141+00:00"
-  },
   "0ddb83a481ac7f09": {
    "imp": 0.19,
    "ai": 0.3,
@@ -28743,6 +28672,21 @@
    "imp": 0.07,
    "ai": 0.01,
    "ts": "2026-12-17T22:01:49.389584+00:00"
+  },
+  "48bb9d48ae6e64cb": {
+   "imp": 0.89,
+   "ai": 0.55,
+   "ts": "2026-12-17T22:15:54.878765+00:00"
+  },
+  "95522b213dbfbd55": {
+   "imp": 0.17,
+   "ai": 0.11,
+   "ts": "2026-12-17T22:15:54.878765+00:00"
+  },
+  "17cf75fb5146acbf": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-17T22:15:54.878765+00:00"
   }
  },
  "x_drafts": {
@@ -30978,6 +30922,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T22:02:30.675705+00:00"
+  },
+  "9f49091739d378b0": {
+   "headline": "Anthropic adds voice dictation and live translation to Claude",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "post": "Anthropic added voice capabilities to its Claude desktop app. Users can dictate text across computer applications, trigger tasks, and translate spoken conversations in real time.",
+   "takes": [
+    "Anthropic launched quick write in beta for desktop apps. Few users will trust desktop audio tools running background hooks without clear enterprise controls.",
+    "Anthropic expanded voice mode to 50 languages, up from 15 previously. That is a massive jump for non-English speakers, though translation accuracy on technical terms remains untested.",
+    "Anthropic rolled out quick write in beta on desktop apps, bringing audio dictation to external windows. Privacy policies state requests are saved as text."
+   ],
+   "lead": "take",
+   "photo": "https://assets.claude.com/e7322b92dc297a104c4812f4f24c6c367c4ccbf2.png",
+   "ts": "2026-12-17T22:15:54.878765+00:00"
   }
  }
 }
