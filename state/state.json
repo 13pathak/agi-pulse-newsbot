@@ -1,6 +1,5 @@
 {
  "seen": {
-  "0dad00f150b6701a": "2026-12-10T09:01:23.329184+00:00",
   "8583ee5b5f3632ec": "2026-12-10T09:15:45.283201+00:00",
   "33c598c11c6df69b": "2026-12-10T09:15:45.283201+00:00",
   "cf2104577f432ae6": "2026-12-10T09:15:45.283201+00:00",
@@ -1667,20 +1666,13 @@
   "83f337ec2c663d4b": "2026-12-17T08:31:07.729755+00:00",
   "36d544dd75b287b0": "2026-12-17T08:45:48.925376+00:00",
   "e36e1dc619212c57": "2026-12-17T08:45:48.925376+00:00",
-  "734c529af3407d0d": "2026-12-17T08:45:48.925376+00:00"
+  "734c529af3407d0d": "2026-12-17T08:45:48.925376+00:00",
+  "bfd95c1e9045d8ae": "2026-12-17T09:01:38.302858+00:00",
+  "f1ad4ced634f4227": "2026-12-17T09:01:38.302858+00:00",
+  "4f7ccc2d7031a309": "2026-12-17T09:01:38.302858+00:00",
+  "c76d1d22036b3d92": "2026-12-17T09:01:38.302858+00:00"
  },
  "covered": [
-  {
-   "headline": "Nvidia acquires 14% stake in Larsen & Toubro AI compute unit",
-   "ts": "2026-12-15T09:01:26.115863+00:00",
-   "importance": 8,
-   "decision": 2.52,
-   "support": 0.87,
-   "post": "Nvidia acquired a 14% stake in Larsen & Toubro's AI compute division. The capital will support L&T's rollout of AI factories and expansion of its data center business in India.",
-   "source": "MediaNama",
-   "url": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/",
-   "category": "news"
-  },
   {
    "headline": "US lawmakers query four AI data firms over sales to Chinese developers",
    "ts": "2026-12-15T09:15:56.545692+00:00",
@@ -2989,11 +2981,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/cert-ins-cyber-drill-brings-together-over-400-bfsi-companies-to-fight-ai-driven-threats",
    "category": "news"
+  },
+  {
+   "headline": "Wipro survey indicates widespread enterprise AI spending growth",
+   "ts": "2026-12-17T09:01:38.302858+00:00",
+   "importance": 8,
+   "decision": 0.71,
+   "support": 0.97,
+   "post": "A Wipro survey reports that 96 percent of enterprises plan to increase AI spending in 2027. Most companies have not yet used AI to transform their entire businesses.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/technology/96-of-enterprises-plan-to-increase-ai-spending-in-2027-wipro-survey-11797497174628.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 36
+  "count": 37
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510914.html": {
@@ -5991,6 +5994,39 @@
  },
  "pending": [
   {
+   "id": "9133607982e06d58",
+   "item": {
+    "id": "9133607982e06d58",
+    "title": "Kyndryl Partners With Claude Mythos For AI-Led Offensive Security Service",
+    "url": "https://analyticsindiamag.com/ai-news/kyndryl-partners-with-claude-mythos-for-ai-led-offensive-security-service",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768893286324-2516946b-6b2d-4028-acc9-fccde31aff8b-mcwx3.webp",
+    "snippet": "Enterprise technology service provider Kyndryl announced a collaboration with Anthropic's frontier series of large language models, Claude Mythos, on December 16, providing an AI-enhanced security and modernisation service that enables customers to fix vulnerabilities across infrastructure, applications and AI systems. As organisations put AI into production, they must account for previously unide…",
+    "published": "2026-12-17T08:49:39+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Kyndryl partners with Anthropic for security services",
+   "post": "Kyndryl announced a partnership with Anthropic using Claude models to launch an AI-enhanced security service. The offering helps customers fix vulnerabilities across infrastructure and AI systems.",
+   "editor_note": "Check availability details and specific security capabilities of the service.",
+   "tag": [
+    "Kyndryl",
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.94,
+   "published_at": "2026-12-17T08:49:39+00:00",
+   "first_seen_at": "2026-12-17T09:01:38.302858+00:00",
+   "expires_at": "2026-12-18T20:49:39+00:00",
+   "decision": 1.45,
+   "priority": 7.477783,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
    "id": "fe2e27102ae013f2",
    "item": {
     "id": "fe2e27102ae013f2",
@@ -6020,7 +6056,7 @@
    "first_seen_at": "2026-12-17T08:45:48.925376+00:00",
    "expires_at": "2026-12-18T20:38:07+00:00",
    "decision": 1.41,
-   "priority": 7.466436,
+   "priority": 7.475593,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -6113,6 +6149,15 @@
    "title": "After AI Agent Warnings, CERT-In Tests Cyber Readiness With 400+ BFSI Firms",
    "summary": "The Indian Computer Emergency Response Team (CERT-In) conducted a cybersecurity drill involving more than 400 organisations across India's banking, financial services and insurance (BFSI) sector, focusing on threats emerging from artificial intelligence (AI) and quantum computing. The four-day exercise was conducted in 13 batches with over 1,800 participants. It was supported by financial sector r…",
    "queued_at": "2026-12-17T08:45:48.925376+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.livemint.com/technology/96-of-enterprises-plan-to-increase-ai-spending-in-2027-wipro-survey-11797497174628.html",
+   "source": "Mint",
+   "kind": "takes",
+   "title": "96% of enterprises plan to increase AI spending in 2027: Wipro Survey",
+   "summary": "Nearly all enterprises surveyed by Wipro expect to increase spending on artificial intelligence (AI) in 2027, signalling continued investment in the technology even as most companies have yet to use it to transform their entire businesses, according to a report released by the company.",
+   "queued_at": "2026-12-17T09:01:38.302858+00:00",
    "long": true
   }
  ],
@@ -6667,51 +6712,6 @@
   "takes": 50
  },
  "triage": {
-  "26d5932a40990897": {
-   "imp": 0.71,
-   "ai": 0.17,
-   "ts": "2026-12-09T09:01:23.962615+00:00"
-  },
-  "00c0d3320498d516": {
-   "imp": 1.25,
-   "ai": 0.88,
-   "ts": "2026-12-09T09:01:23.962615+00:00"
-  },
-  "8920fd31daeee0ab": {
-   "imp": 1.42,
-   "ai": 0.94,
-   "ts": "2026-12-09T09:01:23.962615+00:00"
-  },
-  "a160c503d177f1d6": {
-   "imp": 1.55,
-   "ai": 0.96,
-   "ts": "2026-12-09T09:01:23.962615+00:00"
-  },
-  "99843cd15fd003af": {
-   "imp": 1.03,
-   "ai": 0.88,
-   "ts": "2026-12-09T09:01:23.962615+00:00"
-  },
-  "71f361445eec9cac": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-09T09:01:23.962615+00:00"
-  },
-  "a41973e4277598df": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-09T09:01:23.962615+00:00"
-  },
-  "2035d84e41f6611f": {
-   "imp": 0.08,
-   "ai": 0.04,
-   "ts": "2026-12-09T09:01:23.962615+00:00"
-  },
-  "2a2bb4a14927c5f7": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-09T09:01:23.962615+00:00"
-  },
   "f8558cd6672076d2": {
    "imp": 1.85,
    "ai": 0.95,
@@ -28326,22 +28326,54 @@
    "imp": 0.11,
    "ai": 0.02,
    "ts": "2026-12-17T08:45:48.925376+00:00"
+  },
+  "4f7ccc2d7031a309": {
+   "imp": 0.22,
+   "ai": 0.66,
+   "ts": "2026-12-17T09:01:38.302858+00:00"
+  },
+  "f1ad4ced634f4227": {
+   "imp": 1.42,
+   "ai": 0.97,
+   "ts": "2026-12-17T09:01:38.302858+00:00"
+  },
+  "9133607982e06d58": {
+   "imp": 1.45,
+   "ai": 0.98,
+   "ts": "2026-12-17T09:01:38.302858+00:00"
+  },
+  "c76d1d22036b3d92": {
+   "imp": 0.71,
+   "ai": 0.96,
+   "ts": "2026-12-17T09:01:38.302858+00:00"
+  },
+  "bfd95c1e9045d8ae": {
+   "imp": 1.59,
+   "ai": 0.96,
+   "ts": "2026-12-17T09:01:38.302858+00:00"
+  },
+  "af0316277b4edea9": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T09:01:38.302858+00:00"
+  },
+  "b567a82c996500ef": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T09:01:38.302858+00:00"
+  },
+  "d2da9fd18f784204": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T09:01:38.302858+00:00"
+  },
+  "d5ad09033d78dcc2": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T09:01:38.302858+00:00"
   }
  },
  "x_drafts": {
-  "728fd3f13ea16e1b": {
-   "headline": "Nvidia acquires 14% stake in Larsen & Toubro AI compute unit",
-   "url": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/",
-   "post": "Nvidia acquired a 14% stake in Larsen & Toubro's AI compute division. The capital will support L&T's rollout of AI factories and expansion of its data center business in India.",
-   "takes": [
-    "NVIDIA acquired a 14.04% stake in L&T unit LTN Compute for Rs 218.6 crore. Whether local data centers can secure enough stable power for these factories is another matter.",
-    "NVIDIA putting Rs 218.6 crore into L&T subsidiary LTN Compute for a 14.04% stake makes sense for hardware distribution, though actual gigawatt-scale rollout timelines remain vague.",
-    "NVIDIA took a 14.04% stake in L&T subsidiary LTN Compute through a Rs 218.6 crore share allotment. The announcement left out how many operational units will actually launch this year."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T09:01:26.115863+00:00"
-  },
   "b1618e9f3a3a1c73": {
    "headline": "US lawmakers query four AI data firms over sales to Chinese developers",
    "url": "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business",
@@ -30212,6 +30244,15 @@
    "lead": "take",
    "photo": "https://analyticsindiamag.com/cdn-cgi/image/width=800,quality=60,format=auto,fit=scale-down/https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1792396220212-i2xyq.webp",
    "ts": "2026-12-17T08:45:48.925376+00:00"
+  },
+  "c76d1d22036b3d92": {
+   "headline": "Wipro survey indicates widespread enterprise AI spending growth",
+   "url": "https://www.livemint.com/technology/96-of-enterprises-plan-to-increase-ai-spending-in-2027-wipro-survey-11797497174628.html",
+   "post": "A Wipro survey reports that 96 percent of enterprises plan to increase AI spending in 2027. Most companies have not yet used AI to transform their entire businesses.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T09:01:38.302858+00:00"
   }
  }
 }
