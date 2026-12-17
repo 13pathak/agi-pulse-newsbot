@@ -1,6 +1,5 @@
 {
  "seen": {
-  "23cf1a9ede7985c1": "2026-12-10T08:31:05.618940+00:00",
   "edfc37743da1cc8b": "2026-12-10T08:45:53.607522+00:00",
   "69839eb6c9d5426f": "2026-12-10T08:45:53.607522+00:00",
   "d87d54b1894fabea": "2026-12-10T08:45:53.607522+00:00",
@@ -1663,20 +1662,14 @@
   "1c627fba95f857e7": "2026-12-17T07:31:36.278301+00:00",
   "41967aa06d87717a": "2026-12-17T07:46:15.508403+00:00",
   "7823716a815bb3c4": "2026-12-17T08:01:22.414875+00:00",
-  "5548334b7050ade6": "2026-12-17T08:15:48.303637+00:00"
+  "5548334b7050ade6": "2026-12-17T08:15:48.303637+00:00",
+  "72cc749938cba23b": "2026-12-17T08:31:07.729755+00:00",
+  "379a11c16d78a805": "2026-12-17T08:31:07.729755+00:00",
+  "eba22b38427c78a7": "2026-12-17T08:31:07.729755+00:00",
+  "0b7238786ee6c273": "2026-12-17T08:31:07.729755+00:00",
+  "83f337ec2c663d4b": "2026-12-17T08:31:07.729755+00:00"
  },
  "covered": [
-  {
-   "headline": "China releases domestic super-node for AI training",
-   "ts": "2026-12-15T08:31:06.819231+00:00",
-   "importance": 8,
-   "decision": 1.38,
-   "support": 0.93,
-   "post": "The National Advanced Computing Industrial Innovation Center released a domestic super-node system that integrates 192 computing cards per cabinet. It supports training and inference for large models.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4113226352461312?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Nvidia acquires 14% stake in Larsen & Toubro AI compute unit",
    "ts": "2026-12-15T09:01:26.115863+00:00",
@@ -2974,11 +2967,22 @@
    "source": "Hugging Face Models",
    "url": "https://huggingface.co/apple/FLiTo",
    "category": "model"
+  },
+  {
+   "headline": "Humain plans Riyadh AI cluster launch in 2027",
+   "ts": "2026-12-17T08:31:07.729755+00:00",
+   "importance": 7,
+   "decision": 1.67,
+   "support": 0.96,
+   "post": "Humain scheduled its first AI computing cluster in Riyadh to go online in Q1 2027, spanning about one-third the area of Manhattan. CEO Tariq Amin said it is testing infrastructure for clients including Amazon, SpaceX, xAI and Luma.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4116053326939913?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 34
+  "count": 35
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510914.html": {
@@ -6047,6 +6051,15 @@
    "summary": "Open model apple/FLiTo by apple. Task: image-to-3d. Likes: 62. Model card: FLiTo: Fast High-Fidelity 3D Generation via Image Supervision Paper · Project page · Code FLiTo is a fast one-step image-to-3D model: it takes 0.2 s on B200 and 3.2 s on a MacBook with M5 Max. We design novel losses that retain the high quality of LiTo (Surface Light Field Tokenization, ICLR 2026) during distillation. FLiTo generates the latent tokens of LiTo's tokenizer, which decodes them into 3D Gaussians with view-dependent appearance, and into meshes. Files Runtime is from an input image to 3D Gaussians: generating the latent tokens plus decoding them into 3D Gaussians, averaged over 50 Objaverse objects. It excludes background removal and saving the result. All the generators take 518 x 518 input images. The files leave out what the code builds itself whenever it creates a model: Meta's stock DINOv2, the generators' image encoder, which it downloads through torch.hub, and the tokenizer's LPIPS training loss. How to use Set up the code first, on a Mac or on Linux with an NVIDIA GPU; see the GitHub README. The demo and the training recipes download the checkpoints they need from this repo, each file once, into artifacts/checkpoints/ . This starts the demo with FLiTo 1-step: bas…",
    "queued_at": "2026-12-17T07:01:22.715924+00:00",
    "long": true
+  },
+  {
+   "url": "https://36kr.com/newsflashes/4116053326939913?f=rss",
+   "source": "36Kr",
+   "kind": "takes",
+   "title": "Humain计划2027年一季度启用大型AI集群",
+   "summary": "Humain首席执行官塔里克·阿明在接受采访时表示，公司正准备从基础设施建设阶段转入商业化运营，首个大型AI集群定于2027年一季度上线。Humain目前正在利雅得的该集群开展基础设施测试，服务客户包括亚马逊、SpaceX、xAI以及Luma。阿明称，该集群是沙特规划建设的七个同类项目中的首个，占地约为曼哈顿的三分之一。公司目标在2026年底推出基于AMD和英伟达算力、参数规模达2.7万亿的本土大模型及算力平台。（新浪财经）",
+   "queued_at": "2026-12-17T08:31:07.729755+00:00",
+   "long": true
   }
  ],
  "details_done": {
@@ -6601,36 +6614,6 @@
   "takes": 50
  },
  "triage": {
-  "2bbf948a20fbe1bb": {
-   "imp": 1.99,
-   "ai": 0.96,
-   "ts": "2026-12-09T08:31:05.262167+00:00"
-  },
-  "eae4fe744751e18f": {
-   "imp": 1.24,
-   "ai": 0.85,
-   "ts": "2026-12-09T08:31:05.262167+00:00"
-  },
-  "1a6a347f7ec90471": {
-   "imp": 0.15,
-   "ai": 0.06,
-   "ts": "2026-12-09T08:31:05.262167+00:00"
-  },
-  "f412d04f464da388": {
-   "imp": 0.44,
-   "ai": 0.15,
-   "ts": "2026-12-09T08:31:05.262167+00:00"
-  },
-  "d978fa3fce73edc2": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-09T08:31:05.262167+00:00"
-  },
-  "4ea8b9d643bfcbfe": {
-   "imp": 0.88,
-   "ai": 0.09,
-   "ts": "2026-12-09T08:31:05.262167+00:00"
-  },
   "0bf848873ae2968f": {
    "imp": 0.91,
    "ai": 0.8,
@@ -28285,22 +28268,64 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-17T08:15:48.303637+00:00"
+  },
+  "eba22b38427c78a7": {
+   "imp": 0.99,
+   "ai": 0.96,
+   "ts": "2026-12-17T08:31:07.729755+00:00"
+  },
+  "960120a58f9f4614": {
+   "imp": 0.09,
+   "ai": 0.02,
+   "ts": "2026-12-17T08:31:07.729755+00:00"
+  },
+  "7f6e23d164f733fe": {
+   "imp": 0.29,
+   "ai": 0.04,
+   "ts": "2026-12-17T08:31:07.729755+00:00"
+  },
+  "83f337ec2c663d4b": {
+   "imp": 1.67,
+   "ai": 0.98,
+   "ts": "2026-12-17T08:31:07.729755+00:00"
+  },
+  "0b7238786ee6c273": {
+   "imp": 0.4,
+   "ai": 0.91,
+   "ts": "2026-12-17T08:31:07.729755+00:00"
+  },
+  "72cc749938cba23b": {
+   "imp": 1.96,
+   "ai": 0.99,
+   "ts": "2026-12-17T08:31:07.729755+00:00"
+  },
+  "379a11c16d78a805": {
+   "imp": 1.8,
+   "ai": 0.27,
+   "ts": "2026-12-17T08:31:07.729755+00:00"
+  },
+  "4b539dbcba116842": {
+   "imp": 0.04,
+   "ai": 0.0,
+   "ts": "2026-12-17T08:31:07.729755+00:00"
+  },
+  "4484ad3f581d52b3": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-17T08:31:07.729755+00:00"
+  },
+  "3335cde2aefb14ad": {
+   "imp": 0.28,
+   "ai": 0.63,
+   "ts": "2026-12-17T08:31:07.729755+00:00"
+  },
+  "42b7d5ea0c950748": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-17T08:31:07.729755+00:00"
   }
  },
  "x_drafts": {
-  "9e607b2389e3bbc8": {
-   "headline": "China releases domestic super-node for AI training",
-   "url": "https://36kr.com/newsflashes/4113226352461312?f=rss",
-   "post": "The National Advanced Computing Industrial Innovation Center released a domestic super-node system that integrates 192 computing cards per cabinet. It supports training and inference for large models.",
-   "takes": [
-    "China's National Advanced Computing Center unveiled a domestic supernode carrying 192 cards per cabinet for 10-trillion parameter AI training. They left out the interconnect bandwidth specs between those 192 cards, which determines if compute power actually scales.",
-    "China's National Advanced Computing Center launched a domestic supernode with 192 cards per rack. Getting 192 GPUs in one cabinet to run at high utilization without thermal throttling is notoriously hard.",
-    "China's Advanced Computing Center putting 192 domestic cards in one supernode cabinet certainly solves physical density challenges. But fitting that density into a cluster for 10-trillion parameter models without hitting memory bandwidth limits stays unproven on real workloads."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T08:31:06.819231+00:00"
-  },
   "728fd3f13ea16e1b": {
    "headline": "Nvidia acquires 14% stake in Larsen & Toubro AI compute unit",
    "url": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/",
@@ -30166,6 +30191,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T07:01:22.715924+00:00"
+  },
+  "83f337ec2c663d4b": {
+   "headline": "Humain plans Riyadh AI cluster launch in 2027",
+   "url": "https://36kr.com/newsflashes/4116053326939913?f=rss",
+   "post": "Humain scheduled its first AI computing cluster in Riyadh to go online in Q1 2027, spanning about one-third the area of Manhattan. CEO Tariq Amin said it is testing infrastructure for clients including Amazon, SpaceX, xAI and Luma.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T08:31:07.729755+00:00"
   }
  }
 }
