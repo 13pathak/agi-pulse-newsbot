@@ -1,8 +1,5 @@
 {
  "seen": {
-  "8d1d48ee03e46f29": "2026-12-10T21:31:09.639509+00:00",
-  "2428f0133924e16a": "2026-12-10T21:31:09.639509+00:00",
-  "81558f0d65648e36": "2026-12-10T21:31:09.639509+00:00",
   "13615128f8652e93": "2026-12-10T21:45:57.336476+00:00",
   "4010ddb68820e45f": "2026-12-10T21:45:57.336476+00:00",
   "fdcb2aed703afd5c": "2026-12-10T22:01:14.894242+00:00",
@@ -1684,20 +1681,12 @@
   "6c5f962414b29bba": "2026-12-17T21:01:43.604881+00:00",
   "f17cd330eb807852": "2026-12-17T21:15:52.236673+00:00",
   "c670bb9dd1d91ca4": "2026-12-17T21:15:52.236673+00:00",
-  "dfab742cb5743ddb": "2026-12-17T21:15:52.236673+00:00"
+  "dfab742cb5743ddb": "2026-12-17T21:15:52.236673+00:00",
+  "e7a1d1686d2f5d59": "2026-12-17T21:31:07.921283+00:00",
+  "4e5ce482463b5272": "2026-12-17T21:31:07.921283+00:00",
+  "5b3db633fad01755": "2026-12-17T21:31:07.921283+00:00"
  },
  "covered": [
-  {
-   "headline": "Hugging Face releases Diffusers.js for browser-based AI generation",
-   "ts": "2026-12-15T21:31:13.133006+00:00",
-   "importance": 7,
-   "decision": 1.43,
-   "support": 0.95,
-   "post": "Hugging Face released Diffusers.js, a JavaScript library for running diffusion models directly inside web browsers. The tool uses WebGPU to process image, video, and music generation on local hardware without sending data to servers.",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/diffusersjs",
-   "category": "primary"
-  },
   {
    "headline": "Google DeepMind releases Gemini Decision 2 API",
    "ts": "2026-12-15T22:01:20.010919+00:00",
@@ -3105,11 +3094,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
    "category": "news"
+  },
+  {
+   "headline": "Indian music labels challenge OpenAI training order",
+   "ts": "2026-12-17T21:31:07.921283+00:00",
+   "importance": 8,
+   "decision": 2.62,
+   "support": 0.91,
+   "post": "Several Indian music labels have filed an application in the Delhi High Court against an interim order allowing OpenAI to use copyrighted material for training ChatGPT.",
+   "source": "Inc42",
+   "url": "https://inc42.com/resources/music-labels-challenge-openais-use-of-copyrighted-material-for-training/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 9
+  "count": 10
  },
  "pages": {
   "https://www.qbitai.com/2026/11/511679.html": {
@@ -6138,8 +6138,8 @@
    "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
    "expires_at": "2026-12-19T03:57:00+00:00",
    "decision": 1.44,
-   "priority": 7.534767,
-   "selection_reason": "Time-sensitive story; waiting 3.2h"
+   "priority": 7.543599,
+   "selection_reason": "Time-sensitive story; waiting 3.5h"
   },
   {
    "id": "9f49091739d378b0",
@@ -6183,29 +6183,11 @@
    "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
    "expires_at": "2026-12-19T00:00:00+00:00",
    "decision": 1.65,
-   "priority": 6.809381,
-   "selection_reason": "Editorial importance; waiting 3.2h"
+   "priority": 6.81998,
+   "selection_reason": "Editorial importance; waiting 3.5h"
   }
  ],
  "details_queue": [
-  {
-   "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
-   "source": "The New York Times",
-   "kind": "takes",
-   "title": "Lutnick Says Indictments Coming for Alice Huang and Kang Wei",
-   "summary": "During a Senate hearing, the commerce department secretary said that the Department of Justice would soon indict the woman at the center of a scandal embroiling Nvidia.",
-   "queued_at": "2026-12-17T16:31:17.562032+00:00",
-   "long": true
-  },
-  {
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "source": "Hugging Face Models",
-   "kind": "takes",
-   "title": "mistralai releases NemoChonk-Nano-95B-A7B-Preview on Hugging Face",
-   "summary": "Open model mistralai/NemoChonk-Nano-95B-A7B-Preview by mistralai. Task: unspecified. Likes: 87. Model card: Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU. Key strengths: - Frontier-class intelligence with only 6.7B active parameters, which keeps inference cost low at high volume. - Small GPU footprint: runs on one H100 or H200. - 1M-token context window for long documents and extended agentic sessions. - Multimodal input: text and image in, text out. - Tunable reasoning effort (low, high, max) to trade response time for accuracy on a per-request basis. Mistral 5 Nano Preview is the first model we jointly pretrained with NVIDIA through the Nemotron Coalition. To be aware of our future releases, we encourage you to follow Mistral on Hugging Face: Specifications Intended Use Mistral 5 Nano Preview is built for developers and enterprises that need frontier-class language and vision capabilities on a small GPU footprint. It fits high-volume production workloads such as chat and copilots, code generation, summarization, translation across its roughly 50…",
-   "queued_at": "2026-12-17T17:01:23.528975+00:00",
-   "long": true
-  },
   {
    "url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
    "source": "Business Insider",
@@ -6805,69 +6787,17 @@
   "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html": "2026-12-17T21:02:21.743053+00:00",
   "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry": "2026-12-17T21:15:52.236673+00:00",
   "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon": "2026-12-17T21:18:28.958528+00:00",
-  "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january": "2026-12-17T21:18:28.958528+00:00"
+  "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january": "2026-12-17T21:18:28.958528+00:00",
+  "https://inc42.com/resources/music-labels-challenge-openais-use-of-copyrighted-material-for-training": "2026-12-17T21:31:07.921283+00:00",
+  "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html": "2026-12-17T21:33:14.886720+00:00",
+  "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": "2026-12-17T21:33:14.886720+00:00"
  },
  "details_daily": {
   "date": "2026-12-18",
   "count": 0,
-  "takes": 33
+  "takes": 36
  },
  "triage": {
-  "d579fb52cad74c49": {
-   "imp": 1.58,
-   "ai": null,
-   "ts": "2026-12-09T21:31:02.124828+00:00"
-  },
-  "632d89193a917863": {
-   "imp": 1.62,
-   "ai": null,
-   "ts": "2026-12-09T21:31:02.124828+00:00"
-  },
-  "0cbb3cff36880822": {
-   "imp": 1.61,
-   "ai": null,
-   "ts": "2026-12-09T21:31:02.124828+00:00"
-  },
-  "4b53673b615901cc": {
-   "imp": 1.47,
-   "ai": 0.93,
-   "ts": "2026-12-09T21:31:02.124828+00:00"
-  },
-  "0b9ce3e1305c0dfb": {
-   "imp": 1.61,
-   "ai": 0.92,
-   "ts": "2026-12-09T21:31:02.124828+00:00"
-  },
-  "084f4aacc4dcdf60": {
-   "imp": 1.41,
-   "ai": 0.87,
-   "ts": "2026-12-09T21:31:02.124828+00:00"
-  },
-  "24a1ae5de3e4f137": {
-   "imp": 0.2,
-   "ai": 0.04,
-   "ts": "2026-12-09T21:31:02.124828+00:00"
-  },
-  "42538f26c44c8734": {
-   "imp": 1.78,
-   "ai": 0.88,
-   "ts": "2026-12-09T21:31:02.124828+00:00"
-  },
-  "e6b206c696a2fed4": {
-   "imp": 1.37,
-   "ai": 0.79,
-   "ts": "2026-12-09T21:31:02.124828+00:00"
-  },
-  "e76431827bf285ba": {
-   "imp": 1.3,
-   "ai": null,
-   "ts": "2026-12-09T21:31:02.124828+00:00"
-  },
-  "c94f4c96544b63be": {
-   "imp": 0.12,
-   "ai": 0.04,
-   "ts": "2026-12-09T21:31:02.124828+00:00"
-  },
   "8368c57bf5aa175f": {
    "imp": 0.61,
    "ai": 0.33,
@@ -28812,21 +28742,54 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-17T21:15:52.236673+00:00"
+  },
+  "4e5ce482463b5272": {
+   "imp": 0.13,
+   "ai": null,
+   "ts": "2026-12-17T21:31:07.921283+00:00"
+  },
+  "e7a1d1686d2f5d59": {
+   "imp": 1.15,
+   "ai": 0.93,
+   "ts": "2026-12-17T21:31:07.921283+00:00"
+  },
+  "5b3db633fad01755": {
+   "imp": 2.62,
+   "ai": 0.98,
+   "ts": "2026-12-17T21:31:07.921283+00:00"
+  },
+  "6aff12a8a9e33f6f": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T21:31:07.921283+00:00"
+  },
+  "46ce7d4be24a4fe8": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-17T21:31:07.921283+00:00"
+  },
+  "f7cb71a10c751705": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-17T21:31:07.921283+00:00"
+  },
+  "006edd3580860493": {
+   "imp": 0.14,
+   "ai": 0.02,
+   "ts": "2026-12-17T21:31:07.921283+00:00"
+  },
+  "ac968c903ccd3145": {
+   "imp": 0.3,
+   "ai": 0.16,
+   "ts": "2026-12-17T21:31:07.921283+00:00"
+  },
+  "67b002383a05ea9a": {
+   "imp": 0.12,
+   "ai": 0.01,
+   "ts": "2026-12-17T21:31:07.921283+00:00"
   }
  },
  "x_drafts": {
-  "1c1029e3ac6adc66": {
-   "headline": "Hugging Face releases Diffusers.js for browser-based AI generation",
-   "url": "https://huggingface.co/blog/diffusersjs",
-   "post": "Hugging Face released Diffusers.js, a JavaScript library for running diffusion models directly inside web browsers. The tool uses WebGPU to process image, video, and music generation on local hardware without sending data to servers.",
-   "takes": [
-    "Browsers cannot report available GPU memory. Hugging Face released Diffusers.js to run diffusion models locally in browsers without servers.",
-    "What happens when users load a 13.1 GB model on mobile? Hugging Face released Diffusers.js for in-browser media generation using custom WebGPU kernels."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T21:31:13.133006+00:00"
-  },
   "547eb3e54a832c10": {
    "headline": "Google DeepMind releases Gemini Decision 2 API",
    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
@@ -30951,6 +30914,47 @@
    "lead": "take",
    "photo": "https://images.yourstory.com/cs/2/a0bad530ce5d11e9a3fb4360e4b9139b/Imagesxu4-1616596856899.jpg",
    "ts": "2026-12-17T21:18:28.958528+00:00"
+  },
+  "5b3db633fad01755": {
+   "headline": "Indian music labels challenge OpenAI training order",
+   "url": "https://inc42.com/resources/music-labels-challenge-openais-use-of-copyrighted-material-for-training/",
+   "post": "Several Indian music labels have filed an application in the Delhi High Court against an interim order allowing OpenAI to use copyrighted material for training ChatGPT.",
+   "takes": [
+    "T Series and Universal Music India asking the Delhi High Court to block OpenAI training misses the core issue of how to price data.",
+    "Does private use cover training commercial models? Warner Music India and T Series asked the Delhi High Court to review Justice Amit Bansal ruling.",
+    "T Series and Sony Music India have a point on commercial risk, but March 2027 is a very long wait for clarity."
+   ],
+   "lead": "take",
+   "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/labels-vs-Openai-social-.png",
+   "ts": "2026-12-17T21:31:07.921283+00:00"
+  },
+  "8e98d619c4ec4b9d": {
+   "headline": "Lutnick Says Indictments Coming for Alice Huang and Kang Wei",
+   "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "What evidence supports the upcoming legal action? Commerce secretary Lutnick stated during a Senate hearing that the Department of Justice will soon indict Alice Huang and Kang Wei.",
+    "A Senate hearing revealed little. Commerce secretary Lutnick stated that the Department of Justice will soon indict Alice Huang and Kang Wei.",
+    "Commerce secretary Lutnick stated that the Department of Justice will soon indict Alice Huang and Kang Wei, though no specific timeline was given."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T21:33:14.886720+00:00"
+  },
+  "7458d6d00f6fa537": {
+   "headline": "mistralai/NemoChonk-Nano-95B-A7B-Preview · Hugging Face",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Mistral runs its new 95B model on one H100, but commercial use needs a separate deal if your revenue tops $1B.",
+    "How much does running Mistral 5 Nano actually cost at high volume? Mistral released the 95B model with 6.7B active parameters.",
+    "Mistral built Nano with 95.2B total parameters, yet only 6.7B are active during inference on a single H100 or H200."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png",
+   "ts": "2026-12-17T21:33:14.886720+00:00"
   }
  }
 }
