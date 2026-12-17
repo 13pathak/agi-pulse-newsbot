@@ -1,9 +1,5 @@
 {
  "seen": {
-  "2a964702e794a8be": "2026-12-10T09:31:08.244380+00:00",
-  "9163f1253b242533": "2026-12-10T09:31:08.244380+00:00",
-  "bf27f309c176f8d2": "2026-12-10T09:31:08.244380+00:00",
-  "8f4b9fb85c47a2e4": "2026-12-10T09:31:08.244380+00:00",
   "59c0a9d2ad0580ef": "2026-12-10T09:45:47.384893+00:00",
   "4002c754e0a08f67": "2026-12-10T09:45:47.384893+00:00",
   "349d8a932b676866": "2026-12-10T09:45:47.384893+00:00",
@@ -1668,20 +1664,14 @@
   "f1ad4ced634f4227": "2026-12-17T09:01:38.302858+00:00",
   "4f7ccc2d7031a309": "2026-12-17T09:01:38.302858+00:00",
   "c76d1d22036b3d92": "2026-12-17T09:01:38.302858+00:00",
-  "9133607982e06d58": "2026-12-17T09:16:01.993287+00:00"
+  "9133607982e06d58": "2026-12-17T09:16:01.993287+00:00",
+  "3bf7f4bcfffbb288": "2026-12-17T09:31:16.762787+00:00",
+  "c938e820ac23eb61": "2026-12-17T09:31:16.762787+00:00",
+  "d611f3dda478dd3b": "2026-12-17T09:31:16.762787+00:00",
+  "6e9894f934e87478": "2026-12-17T09:31:16.762787+00:00",
+  "fe2e27102ae013f2": "2026-12-17T09:31:16.762787+00:00"
  },
  "covered": [
-  {
-   "headline": "ASTRM Intelligence Labs raises $8.3 million for military AI",
-   "ts": "2026-12-15T09:31:07.658483+00:00",
-   "importance": 8,
-   "decision": 2.1,
-   "support": 0.91,
-   "post": "Indian defense tech startup ASTRM Intelligence Labs raised $8.3 million. The company builds AI software and hardware that link military sensors, drones, and command systems.",
-   "source": "YourStory",
-   "url": "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech",
-   "category": "news"
-  },
   {
    "headline": "Alibaba releases HappyOyster 1.5 real-time video world model",
    "ts": "2026-12-15T09:45:55.308510+00:00",
@@ -2990,19 +2980,24 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/kyndryl-partners-with-claude-mythos-for-ai-led-offensive-security-service",
    "category": "news"
+  },
+  {
+   "headline": "AAAI reports over 50,000 paper submissions",
+   "ts": "2026-12-17T09:31:16.762787+00:00",
+   "importance": 7,
+   "decision": 1.41,
+   "support": 0.94,
+   "post": "The Association for the Advancement of Artificial Intelligence reported submission volumes exceeding 50,000 papers. The organization plans to introduce submission fees and large language model screening tools to manage review pressures.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4116065276167684?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 38
+  "count": 39
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/510914.html": {
-   "title": "GPT-6.2难产！OpenAI怕了",
-   "desc": "OpenAI也终于活成了2022年谷歌的样子",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/510922.html": {
    "title": "Gemini新模型Neon箭在弦上，网友：遍历元素周期表？",
    "desc": "氖人寻味！",
@@ -5988,42 +5983,15 @@
   },
   "https://huggingface.co/apple/FLiTo": {
    "card": "FLiTo: Fast High-Fidelity 3D Generation via Image Supervision Paper · Project page · Code FLiTo is a fast one-step image-to-3D model: it takes 0.2 s on B200 and 3.2 s on a MacBook with M5 Max. We design novel losses that retain the high quality of LiTo (Surface Light Field Tokenization, ICLR 2026) during distillation. FLiTo generates the latent tokens of LiTo's tokenizer, which decodes them into 3D Gaussians with view-dependent appearance, and into meshes. Files Runtime is from an input image to 3D Gaussians: generating the latent tokens plus decoding them into 3D Gaussians, averaged over 50 Objaverse objects. It excludes background removal and saving the result. All the generators take 518 x 518 input images. The files leave out what the code builds itself whenever it creates a model: Meta's stock DINOv2, the generators' image encoder, which it downloads through torch.hub, and the tokenizer's LPIPS training loss. How to use Set up the code first, on a Mac or on Linux with an NVIDIA GPU; see the GitHub README. The demo and the training recipes download the checkpoints they need from this repo, each file once, into artifacts/checkpoints/ . This starts the demo with FLiTo 1-step: bas…"
+  },
+  "https://openai.com/business/customer-stories/perfectted": {
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "desc": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+   "published": "2025-11-12T11:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "fe2e27102ae013f2",
-   "item": {
-    "id": "fe2e27102ae013f2",
-    "title": "AI催生的论文通胀冲击同行评审，多家期刊被迫暂停投稿",
-    "url": "https://36kr.com/newsflashes/4116065276167684?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "AI驱动的论文投稿浪潮给传统同行评审正带来前所未有的压力。多家期刊近期宣布暂时关闭投稿，顶会考虑投稿收费、设置投稿上限。而投稿过载背后，既有AI技术带来的生产力变革，也折射出学术评价体系的深层矛盾。成立于1979年的国际人工智能协会（AAAI）是人工智能领域的全球性学术共同体，旗下国际人工智能大会是机器学习领域的顶级会议之一。12月15日，AAAI披露大会投稿规模暴涨，投稿数量已超5万篇，因评审体系承压，计划未来转向投稿收费模式，并使用大模型工具辅助审查。（财联社）",
-    "published": "2026-12-17T08:38:07+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "AAAI reports over 50,000 paper submissions",
-   "post": "The Association for the Advancement of Artificial Intelligence reported submission volumes exceeding 50,000 papers. The organization plans to introduce submission fees and large language model screening tools to manage review pressures.",
-   "editor_note": "Check the exact fee structure proposed by AAAI for future conference submissions.",
-   "tag": [
-    "Association for the Advancement of Artificial Intelligence"
-   ],
-   "region": "global",
-   "support": 0.94,
-   "published_at": "2026-12-17T08:38:07+00:00",
-   "first_seen_at": "2026-12-17T08:45:48.925376+00:00",
-   "expires_at": "2026-12-18T20:38:07+00:00",
-   "decision": 1.41,
-   "priority": 7.483923,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
-  },
   {
    "id": "f9a290abddb3b75d",
    "item": {
@@ -6055,7 +6023,7 @@
    "first_seen_at": "2026-12-17T09:16:01.993287+00:00",
    "expires_at": "2026-12-21T00:00:00+00:00",
    "decision": 1.62,
-   "priority": 7.443466,
+   "priority": 7.456701,
    "selection_reason": "Editorial importance; China story, few accounts cover it"
   }
  ],
@@ -6166,6 +6134,15 @@
    "title": "Kyndryl Partners With Claude Mythos For AI-Led Offensive Security Service",
    "summary": "Enterprise technology service provider Kyndryl announced a collaboration with Anthropic's frontier series of large language models, Claude Mythos, on December 16, providing an AI-enhanced security and modernisation service that enables customers to fix vulnerabilities across infrastructure, applications and AI systems. As organisations put AI into production, they must account for previously unide…",
    "queued_at": "2026-12-17T09:16:01.993287+00:00",
+   "long": true
+  },
+  {
+   "url": "https://36kr.com/newsflashes/4116065276167684?f=rss",
+   "source": "36Kr",
+   "kind": "takes",
+   "title": "AI催生的论文通胀冲击同行评审，多家期刊被迫暂停投稿",
+   "summary": "AI驱动的论文投稿浪潮给传统同行评审正带来前所未有的压力。多家期刊近期宣布暂时关闭投稿，顶会考虑投稿收费、设置投稿上限。而投稿过载背后，既有AI技术带来的生产力变革，也折射出学术评价体系的深层矛盾。成立于1979年的国际人工智能协会（AAAI）是人工智能领域的全球性学术共同体，旗下国际人工智能大会是机器学习领域的顶级会议之一。12月15日，AAAI披露大会投稿规模暴涨，投稿数量已超5万篇，因评审体系承压，计划未来转向投稿收费模式，并使用大模型工具辅助审查。（财联社）",
+   "queued_at": "2026-12-17T09:31:16.762787+00:00",
    "long": true
   }
  ],
@@ -6720,51 +6697,6 @@
   "takes": 50
  },
  "triage": {
-  "56e732aec3416308": {
-   "imp": 1.94,
-   "ai": 0.88,
-   "ts": "2026-12-09T09:31:06.194011+00:00"
-  },
-  "9fe289e1310ffcda": {
-   "imp": 1.26,
-   "ai": 0.71,
-   "ts": "2026-12-09T09:31:06.194011+00:00"
-  },
-  "2c904fd112b43b50": {
-   "imp": 0.6,
-   "ai": 0.28,
-   "ts": "2026-12-09T09:31:06.194011+00:00"
-  },
-  "a8efe95f1a13bb05": {
-   "imp": 2.22,
-   "ai": 0.41,
-   "ts": "2026-12-09T09:31:06.194011+00:00"
-  },
-  "e4271ef475dbd2ec": {
-   "imp": 0.17,
-   "ai": 0.04,
-   "ts": "2026-12-09T09:31:06.194011+00:00"
-  },
-  "fbe79945093c6f5c": {
-   "imp": 0.12,
-   "ai": 0.01,
-   "ts": "2026-12-09T09:31:06.194011+00:00"
-  },
-  "2fe31f384a480121": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-09T09:31:06.194011+00:00"
-  },
-  "d02df6b0b8e5205d": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-09T09:31:06.194011+00:00"
-  },
-  "e549181f4baf9809": {
-   "imp": 0.37,
-   "ai": 0.05,
-   "ts": "2026-12-09T09:31:06.194011+00:00"
-  },
   "268ab1ee101644c9": {
    "imp": 1.02,
    "ai": 0.64,
@@ -28384,22 +28316,59 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-17T09:16:01.993287+00:00"
+  },
+  "c938e820ac23eb61": {
+   "imp": 1.19,
+   "ai": 0.95,
+   "ts": "2026-12-17T09:31:16.762787+00:00"
+  },
+  "6e9894f934e87478": {
+   "imp": 1.08,
+   "ai": 0.96,
+   "ts": "2026-12-17T09:31:16.762787+00:00"
+  },
+  "d611f3dda478dd3b": {
+   "imp": 1.21,
+   "ai": 0.97,
+   "ts": "2026-12-17T09:31:16.762787+00:00"
+  },
+  "3bf7f4bcfffbb288": {
+   "imp": 0.14,
+   "ai": null,
+   "ts": "2026-12-17T09:31:16.762787+00:00"
+  },
+  "eefe0853873d7eb7": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-17T09:31:16.762787+00:00"
+  },
+  "981245bbcd0e91ac": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T09:31:16.762787+00:00"
+  },
+  "4b169be9695bd3b3": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T09:31:16.762787+00:00"
+  },
+  "8811b7e7d3ab982e": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T09:31:16.762787+00:00"
+  },
+  "d637430ff230b3d8": {
+   "imp": 0.17,
+   "ai": 0.09,
+   "ts": "2026-12-17T09:31:16.762787+00:00"
+  },
+  "8b03d369afd3c67e": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-17T09:31:16.762787+00:00"
   }
  },
  "x_drafts": {
-  "afd22b8216bd4413": {
-   "headline": "ASTRM Intelligence Labs raises $8.3 million for military AI",
-   "url": "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech",
-   "post": "Indian defense tech startup ASTRM Intelligence Labs raised $8.3 million. The company builds AI software and hardware that link military sensors, drones, and command systems.",
-   "takes": [
-    "ASTRM raised $8.3M to network disparate drones and sensors. Getting legacy military hardware from competing contractors to expose proprietary data feeds remains very difficult.",
-    "ASTRM raised $8.3M to unify drone feeds, and breaking military sensor data out of separate silos is a genuine operational problem. Still, building a unified operating system means convincing closed defense suppliers to share their telemetry.",
-    "Why would defense contractors let a third party control their data streams? ASTRM raised $8.3M to build that integration layer, but vendor lock-in is a stubborn defense habit."
-   ],
-   "lead": "take",
-   "photo": "https://images.yourstory.com/cs/2/d99b1110116911ed9e63f54395117598/ASTRM-1797324837835.png",
-   "ts": "2026-12-15T09:31:07.658483+00:00"
-  },
   "e5acf8b1e2aabb7e": {
    "headline": "Alibaba releases HappyOyster 1.5 real-time video world model",
    "url": "https://36kr.com/newsflashes/4113277495740169?f=rss",
@@ -30262,6 +30231,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T09:16:01.993287+00:00"
+  },
+  "fe2e27102ae013f2": {
+   "headline": "AAAI reports over 50,000 paper submissions",
+   "url": "https://36kr.com/newsflashes/4116065276167684?f=rss",
+   "post": "The Association for the Advancement of Artificial Intelligence reported submission volumes exceeding 50,000 papers. The organization plans to introduce submission fees and large language model screening tools to manage review pressures.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T09:31:16.762787+00:00"
   }
  }
 }
