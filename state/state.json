@@ -1,8 +1,5 @@
 {
  "seen": {
-  "cf110853a2fa5f53": "2026-12-10T15:15:50.186984+00:00",
-  "6038bf24f14a4bd6": "2026-12-10T15:15:50.186984+00:00",
-  "45bc32881a88434a": "2026-12-10T15:15:50.186984+00:00",
   "0a858c58a6fe9e3a": "2026-12-10T15:31:21.648942+00:00",
   "af0d78f4ca50c825": "2026-12-10T15:31:21.648942+00:00",
   "8474899cf0fe0912": "2026-12-10T15:31:21.648942+00:00",
@@ -1672,7 +1669,9 @@
   "0fefa541990cf9bd": "2026-12-17T15:01:51.192312+00:00",
   "72e49d1eb7e0206d": "2026-12-17T15:01:51.192312+00:00",
   "67b9785e2c796314": "2026-12-17T15:01:51.192312+00:00",
-  "92f448c477cdf2fd": "2026-12-17T15:01:51.192312+00:00"
+  "92f448c477cdf2fd": "2026-12-17T15:01:51.192312+00:00",
+  "55c050e3cb463cc7": "2026-12-17T15:15:59.114391+00:00",
+  "2c1440efaab00c96": "2026-12-17T15:15:59.114391+00:00"
  },
  "covered": [
   {
@@ -3060,11 +3059,22 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
    "category": "news"
+  },
+  {
+   "headline": "Physical Intelligence details pi1 robotics model with extended task horizon",
+   "ts": "2026-12-17T15:15:59.114391+00:00",
+   "importance": 8,
+   "decision": 1.99,
+   "support": 0.95,
+   "post": "Physical Intelligence trained its pi1 robotics model on physical movement together with language, image, and video data. In internal benchmarks, pi1 completed tasks lasting nearly seven minutes, compared to 39 seconds previously.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 54
+  "count": 55
  },
  "pages": {
   "https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft": {
@@ -6060,7 +6070,41 @@
    "published": "2026-12-17T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "a768d0126acb2897",
+   "item": {
+    "id": "a768d0126acb2897",
+    "title": "Dream11 to relaunch as AI-powered sports platform in January",
+    "url": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january",
+    "source": "YourStory",
+    "image": "",
+    "snippet": "Dream11 will launch a revamped version of its platform in mid-January 2027, moving away from gaming to become an artificial intelligence-powered platform for sports fans and content creators, Co-founder Harsh Jain said on Thursday. “We @Dream11 have always been only about Sports. Super excited for the new D11, which will pivot away from gaming, as an AI Platform for sports fans & creators!!!” Jain…",
+    "published": "2026-12-17T15:01:50+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Dream11 to pivot from gaming to AI sports platform",
+   "post": "Indian tech firm Dream11 plans to transform its platform in mid-January 2027 into an AI-driven service for sports fans and creators. Co-founder Harsh Jain confirmed the platform will pivot away from gaming.",
+   "editor_note": "Verify the official relaunch date and whether specific AI capabilities were detailed.",
+   "tag": [
+    "Dream11",
+    "Harsh Jain"
+   ],
+   "region": "india",
+   "support": 0.3,
+   "published_at": "2026-12-17T15:01:50+00:00",
+   "first_seen_at": "2026-12-17T15:15:59.114391+00:00",
+   "expires_at": "2026-12-19T03:01:50+00:00",
+   "decision": 1.98,
+   "priority": 8.153448,
+   "selection_reason": "Time-sensitive story; India story, few accounts cover it"
+  }
+ ],
  "details_queue": [
   {
    "url": "https://economictimes.indiatimes.com/tech/technology/tsmc-confirms-new-22-6-billion-factory-in-texas/articleshow/136807491.cms",
@@ -6325,10 +6369,18 @@
    "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
    "queued_at": "2026-12-17T15:01:51.192312+00:00",
    "long": true
+  },
+  {
+   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+   "source": "The Decoder",
+   "kind": "takes",
+   "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+   "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a specialized model like π1 can compete with fast general-purpose agents like OpenAI's Skydive. The article Physical Inte…",
+   "queued_at": "2026-12-17T15:15:59.114391+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai": "2026-12-03T15:08:07.729160+00:00",
   "https://36kr.com/newsflashes/4096388782031620?f=rss": "2026-12-03T16:08:02.796101+00:00",
   "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1": "2026-12-03T16:37:57.495636+00:00",
   "https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation": "2026-12-04T01:10:23.054273+00:00",
@@ -6867,21 +6919,6 @@
   "takes": 50
  },
  "triage": {
-  "ed6a70b9bc5a0637": {
-   "imp": 1.34,
-   "ai": 0.87,
-   "ts": "2026-12-09T15:15:54.127933+00:00"
-  },
-  "a0fa1e73c07096e9": {
-   "imp": 2.01,
-   "ai": 0.95,
-   "ts": "2026-12-09T15:15:54.127933+00:00"
-  },
-  "e1fccd2cfa188c08": {
-   "imp": 2.04,
-   "ai": 0.97,
-   "ts": "2026-12-09T15:15:54.127933+00:00"
-  },
   "12ad480e3b515878": {
    "imp": 1.55,
    "ai": null,
@@ -28686,6 +28723,31 @@
    "imp": 0.17,
    "ai": 0.02,
    "ts": "2026-12-17T15:01:51.192312+00:00"
+  },
+  "2c1440efaab00c96": {
+   "imp": 1.99,
+   "ai": null,
+   "ts": "2026-12-17T15:15:59.114391+00:00"
+  },
+  "5d73f4cd5a7362b8": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-17T15:15:59.114391+00:00"
+  },
+  "a768d0126acb2897": {
+   "imp": 1.98,
+   "ai": 0.82,
+   "ts": "2026-12-17T15:15:59.114391+00:00"
+  },
+  "55c050e3cb463cc7": {
+   "imp": 0.72,
+   "ai": 0.96,
+   "ts": "2026-12-17T15:15:59.114391+00:00"
+  },
+  "e8f11314078246ef": {
+   "imp": 0.43,
+   "ai": 0.12,
+   "ts": "2026-12-17T15:15:59.114391+00:00"
   }
  },
  "x_drafts": {
@@ -30594,6 +30656,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T15:01:51.192312+00:00"
+  },
+  "2c1440efaab00c96": {
+   "headline": "Physical Intelligence details pi1 robotics model with extended task horizon",
+   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+   "post": "Physical Intelligence trained its pi1 robotics model on physical movement together with language, image, and video data. In internal benchmarks, pi1 completed tasks lasting nearly seven minutes, compared to 39 seconds previously.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/Pi-1-Robot-Cutting-1200x675.png",
+   "ts": "2026-12-17T15:15:59.114391+00:00"
   }
  }
 }
