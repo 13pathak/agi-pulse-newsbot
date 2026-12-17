@@ -1,7 +1,5 @@
 {
  "seen": {
-  "e3c333c55af496a4": "2026-12-10T07:01:26.191502+00:00",
-  "ba501cb566605854": "2026-12-10T07:01:26.191502+00:00",
   "6e8baab3d4526e08": "2026-12-10T07:15:47.322037+00:00",
   "8dc537ee5fa32a4c": "2026-12-10T07:15:47.322037+00:00",
   "6769b845ee7b335e": "2026-12-10T07:15:47.322037+00:00",
@@ -1677,20 +1675,14 @@
   "e9931155ae78ac73": "2026-12-17T06:31:06.722612+00:00",
   "a291124729b2d1de": "2026-12-17T06:31:06.722612+00:00",
   "619e4f0a025843c3": "2026-12-17T06:31:06.722612+00:00",
-  "0a0df60a54176396": "2026-12-17T06:45:47.253114+00:00"
+  "0a0df60a54176396": "2026-12-17T06:45:47.253114+00:00",
+  "7211f24b307f8bd4": "2026-12-17T07:01:22.715924+00:00",
+  "f998526eba3b4ca7": "2026-12-17T07:01:22.715924+00:00",
+  "a4d5a3aaf8a0f909": "2026-12-17T07:01:22.715924+00:00",
+  "6b1d8fe1e9ba7af3": "2026-12-17T07:01:22.715924+00:00",
+  "5d22a5e8a6802646": "2026-12-17T07:01:22.715924+00:00"
  },
  "covered": [
-  {
-   "headline": "Oracle quarterly cloud sales more than double",
-   "ts": "2026-12-15T07:01:24.342258+00:00",
-   "importance": 8,
-   "decision": 1.53,
-   "support": 0.91,
-   "post": "Oracle reported quarterly cloud infrastructure revenue that more than doubled to 10 billion dollars in the period ending November 30. The growth was driven by demand for AI workloads.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video",
-   "category": "news"
-  },
   {
    "headline": "Tencent renames CodeBuddy to WorkBuddy Code and releases version 5.0",
    "ts": "2026-12-15T07:31:09.411450+00:00",
@@ -3021,11 +3013,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4115890325128969?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Apple releases FLiTo image-to-3D model on Hugging Face",
+   "ts": "2026-12-17T07:01:22.715924+00:00",
+   "importance": 7,
+   "decision": 1.58,
+   "support": 0.96,
+   "post": "Apple has released FLiTo, a one-step image-to-3D model on Hugging Face. The model processes inputs in 0.2 seconds on an NVIDIA B200 and 3.2 seconds on a MacBook with an M5 Max chip.",
+   "source": "Hugging Face Models",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "category": "model"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 33
+  "count": 34
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510914.html": {
@@ -6021,42 +6024,7 @@
    "card": "FLiTo: Fast High-Fidelity 3D Generation via Image Supervision Paper · Project page · Code FLiTo is a fast one-step image-to-3D model: it takes 0.2 s on B200 and 3.2 s on a MacBook with M5 Max. We design novel losses that retain the high quality of LiTo (Surface Light Field Tokenization, ICLR 2026) during distillation. FLiTo generates the latent tokens of LiTo's tokenizer, which decodes them into 3D Gaussians with view-dependent appearance, and into meshes. Files Runtime is from an input image to 3D Gaussians: generating the latent tokens plus decoding them into 3D Gaussians, averaged over 50 Objaverse objects. It excludes background removal and saving the result. All the generators take 518 x 518 input images. The files leave out what the code builds itself whenever it creates a model: Meta's stock DINOv2, the generators' image encoder, which it downloads through torch.hub, and the tokenizer's LPIPS training loss. How to use Set up the code first, on a Mac or on Linux with an NVIDIA GPU; see the GitHub README. The demo and the training recipes download the checkpoints they need from this repo, each file once, into artifacts/checkpoints/ . This starts the demo with FLiTo 1-step: bas…"
   }
  },
- "pending": [
-  {
-   "id": "5d22a5e8a6802646",
-   "item": {
-    "id": "5d22a5e8a6802646",
-    "title": "apple releases FLiTo on Hugging Face",
-    "url": "https://huggingface.co/apple/FLiTo",
-    "source": "Hugging Face Models",
-    "kind": "model",
-    "snippet": "Open model apple/FLiTo by apple. Task: image-to-3d. Likes: 62. Model card: FLiTo: Fast High-Fidelity 3D Generation via Image Supervision Paper · Project page · Code FLiTo is a fast one-step image-to-3D model: it takes 0.2 s on B200 and 3.2 s on a MacBook with M5 Max. We design novel losses that retain the high quality of LiTo (Surface Light Field Tokenization, ICLR 2026) during distillation. FLiTo generates the latent tokens of LiTo's tokenizer, which decodes them into 3D Gaussians with view-dependent appearance, and into meshes. Files Runtime is from an input image to 3D Gaussians: generating the latent tokens plus decoding them into 3D Gaussians, averaged over 50 Objaverse objects. It excludes background removal and saving the result. All the generators take 518 x 518 input images. The files leave out what the code builds itself whenever it creates a model: Meta's stock DINOv2, the generators' image encoder, which it downloads through torch.hub, and the tokenizer's LPIPS training loss. How to use Set up the code first, on a Mac or on Linux with an NVIDIA GPU; see the GitHub README. The demo and the training recipes download the checkpoints they need from this repo, each file once, into artifacts/checkpoints/ . This starts the demo with FLiTo 1-step: bas…",
-    "published": "2026-12-14T20:22:01+00:00",
-    "trend": 60,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/apple/FLiTo.png",
-    "images": true,
-    "category": "model",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Apple releases FLiTo image-to-3D model on Hugging Face",
-   "post": "Apple has released FLiTo, a one-step image-to-3D model on Hugging Face. The model processes inputs in 0.2 seconds on an NVIDIA B200 and 3.2 seconds on a MacBook with an M5 Max chip.",
-   "editor_note": "Check exact license terms and dependencies specified in the model card.",
-   "tag": [
-    "Apple"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-14T20:22:01+00:00",
-   "first_seen_at": "2026-12-17T06:31:06.722612+00:00",
-   "expires_at": "2026-12-21T20:22:01+00:00",
-   "decision": 1.58,
-   "priority": 6.694357,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [
   {
    "url": "https://economictimes.indiatimes.com/tech/technology/tsmc-confirms-new-22-6-billion-factory-in-texas/articleshow/136807491.cms",
@@ -6119,6 +6087,15 @@
    "title": "VAST新一代旗舰AI 3D大模型Tripo H3.5发布",
    "summary": "36氪获悉，近日，人工智能公司VAST正式发布新一代旗舰AI 3D大模型Tripo H3.5。据了解，相较于上一代模型，H3.5在几何细节、复杂结构还原、材质表现及不可见部位推断等方面实现提升，生成网格更加完整，可直接进入3D打印切片和数字资产生产流程。",
    "queued_at": "2026-12-17T06:45:47.253114+00:00",
+   "long": true
+  },
+  {
+   "url": "https://huggingface.co/apple/FLiTo",
+   "source": "Hugging Face Models",
+   "kind": "takes",
+   "title": "apple releases FLiTo on Hugging Face",
+   "summary": "Open model apple/FLiTo by apple. Task: image-to-3d. Likes: 62. Model card: FLiTo: Fast High-Fidelity 3D Generation via Image Supervision Paper · Project page · Code FLiTo is a fast one-step image-to-3D model: it takes 0.2 s on B200 and 3.2 s on a MacBook with M5 Max. We design novel losses that retain the high quality of LiTo (Surface Light Field Tokenization, ICLR 2026) during distillation. FLiTo generates the latent tokens of LiTo's tokenizer, which decodes them into 3D Gaussians with view-dependent appearance, and into meshes. Files Runtime is from an input image to 3D Gaussians: generating the latent tokens plus decoding them into 3D Gaussians, averaged over 50 Objaverse objects. It excludes background removal and saving the result. All the generators take 518 x 518 input images. The files leave out what the code builds itself whenever it creates a model: Meta's stock DINOv2, the generators' image encoder, which it downloads through torch.hub, and the tokenizer's LPIPS training loss. How to use Set up the code first, on a Mac or on Linux with an NVIDIA GPU; see the GitHub README. The demo and the training recipes download the checkpoints they need from this repo, each file once, into artifacts/checkpoints/ . This starts the demo with FLiTo 1-step: bas…",
+   "queued_at": "2026-12-17T07:01:22.715924+00:00",
    "long": true
   }
  ],
@@ -6677,31 +6654,6 @@
   "takes": 50
  },
  "triage": {
-  "45bdfb92cf403e48": {
-   "imp": 1.8,
-   "ai": 0.95,
-   "ts": "2026-12-09T07:01:17.615453+00:00"
-  },
-  "4f54d30d6755ea2a": {
-   "imp": 0.15,
-   "ai": 0.05,
-   "ts": "2026-12-09T07:01:17.615453+00:00"
-  },
-  "b91c332d950c5248": {
-   "imp": 0.8,
-   "ai": 0.15,
-   "ts": "2026-12-09T07:01:17.615453+00:00"
-  },
-  "2e3b14b8218301b3": {
-   "imp": 0.11,
-   "ai": 0.04,
-   "ts": "2026-12-09T07:01:17.615453+00:00"
-  },
-  "00a86b901c620180": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-12-09T07:01:17.615453+00:00"
-  },
   "a6de3fbae5e7cbdd": {
    "imp": 1.51,
    "ai": 0.65,
@@ -28416,22 +28368,54 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-17T06:45:47.253114+00:00"
+  },
+  "f998526eba3b4ca7": {
+   "imp": 0.44,
+   "ai": 0.22,
+   "ts": "2026-12-17T07:01:22.715924+00:00"
+  },
+  "7211f24b307f8bd4": {
+   "imp": 1.21,
+   "ai": 0.98,
+   "ts": "2026-12-17T07:01:22.715924+00:00"
+  },
+  "a4d5a3aaf8a0f909": {
+   "imp": 0.43,
+   "ai": 0.87,
+   "ts": "2026-12-17T07:01:22.715924+00:00"
+  },
+  "6b1d8fe1e9ba7af3": {
+   "imp": 0.26,
+   "ai": 0.35,
+   "ts": "2026-12-17T07:01:22.715924+00:00"
+  },
+  "5839e3fbfcb3f9ae": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T07:01:22.715924+00:00"
+  },
+  "cdd4399dbdcd86b8": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T07:01:22.715924+00:00"
+  },
+  "8d9c0b1f436bc3af": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-17T07:01:22.715924+00:00"
+  },
+  "c929805889cf540b": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-17T07:01:22.715924+00:00"
+  },
+  "562bf158dd23206a": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-17T07:01:22.715924+00:00"
   }
  },
  "x_drafts": {
-  "6d520137186b38da": {
-   "headline": "Oracle quarterly cloud sales more than double",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video",
-   "post": "Oracle reported quarterly cloud infrastructure revenue that more than doubled to 10 billion dollars in the period ending November 30. The growth was driven by demand for AI workloads.",
-   "takes": [
-    "Oracle cloud sales doubled. Hard to see how long hardware supply lasts.",
-    "Oracle proved demand for AI work is real by doubling quarterly cloud sales to $10 billion. Yet margins on that infrastructure remain unproven.",
-    "Oracle hitting $10 billion in quarterly cloud sales shows how hard firms lean on rented chips."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T07:01:24.342258+00:00"
-  },
   "2b0398b43881528b": {
    "headline": "Tencent renames CodeBuddy to WorkBuddy Code and releases version 5.0",
    "url": "https://36kr.com/newsflashes/4113162590635782?f=rss",
@@ -30340,6 +30324,15 @@
    "lead": "take",
    "photo": "https://s.yimg.com/lo/mysterio/api/e17a6385986c1498be9e46507e92ddc81f6bf6320ffb26dbd373e6828c5f548a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F926d8d36d3c5459f16c6c460fa8f624c.jpg",
    "ts": "2026-12-17T06:45:47.253114+00:00"
+  },
+  "5d22a5e8a6802646": {
+   "headline": "Apple releases FLiTo image-to-3D model on Hugging Face",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "post": "Apple has released FLiTo, a one-step image-to-3D model on Hugging Face. The model processes inputs in 0.2 seconds on an NVIDIA B200 and 3.2 seconds on a MacBook with an M5 Max chip.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T07:01:22.715924+00:00"
   }
  }
 }
