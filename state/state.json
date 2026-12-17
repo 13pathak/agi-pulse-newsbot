@@ -1681,7 +1681,10 @@
   "6c6e93adcb5ed18c": "2026-12-17T03:16:00.590649+00:00",
   "c8f36884bb527a2a": "2026-12-17T03:16:00.590649+00:00",
   "ca4cbe8d796cb0e8": "2026-12-17T03:16:00.590649+00:00",
-  "d4a41a9dfe237f06": "2026-12-17T03:31:07.934203+00:00"
+  "d4a41a9dfe237f06": "2026-12-17T03:31:07.934203+00:00",
+  "9cb1316bcdae89e3": "2026-12-17T03:45:46.271076+00:00",
+  "a56d74965ec773ce": "2026-12-17T03:45:46.271076+00:00",
+  "5ad5b6d71cc20681": "2026-12-17T03:45:46.271076+00:00"
  },
  "covered": [
   {
@@ -3014,11 +3017,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4115724794480391?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Character.AI receives court approval for 25 million dollar business sale",
+   "ts": "2026-12-17T03:45:46.271076+00:00",
+   "importance": 8,
+   "decision": 1.78,
+   "support": 0.83,
+   "post": "A US bankruptcy judge approved the sale of Character.AI and its chatbot business for 24.7 million dollars. The court overruled an objection from a disqualified higher bidder.",
+   "source": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/character-ai-gets-court-approval-to-sell-its-business-for-25-million/articleshow/136807870.cms",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 24
+  "count": 25
  },
  "pages": {
   "https://huggingface.co/tencent/Hy4-flash": {
@@ -6046,8 +6060,8 @@
    "first_seen_at": "2026-12-17T03:01:19.325028+00:00",
    "expires_at": "2026-12-18T14:44:18+00:00",
    "decision": 1.2,
-   "priority": 6.909371,
-   "selection_reason": "Editorial importance"
+   "priority": 6.917842,
+   "selection_reason": "Editorial importance; waiting 0.7h"
   }
  ],
  "details_queue": [],
@@ -6606,12 +6620,13 @@
   "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html": "2026-12-17T02:45:52.516460+00:00",
   "https://36kr.com/newsflashes/4115728314812161?f=rss": "2026-12-17T03:01:19.325028+00:00",
   "https://36kr.com/newsflashes/4115713474791169?f=rss": "2026-12-17T03:16:00.590649+00:00",
-  "https://36kr.com/newsflashes/4115724794480391?f=rss": "2026-12-17T03:31:07.934203+00:00"
+  "https://36kr.com/newsflashes/4115724794480391?f=rss": "2026-12-17T03:31:07.934203+00:00",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/character-ai-gets-court-approval-to-sell-its-business-for-25-million/articleshow/136807870.cms": "2026-12-17T03:45:46.271076+00:00"
  },
  "details_daily": {
   "date": "2026-12-17",
   "count": 0,
-  "takes": 48
+  "takes": 49
  },
  "triage": {
   "efe5fedc58a0d50a": {
@@ -28348,6 +28363,36 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2026-12-17T03:31:07.934203+00:00"
+  },
+  "109a82cd38e187cb": {
+   "imp": 0.09,
+   "ai": 0.04,
+   "ts": "2026-12-17T03:45:46.271076+00:00"
+  },
+  "9cb1316bcdae89e3": {
+   "imp": 1.78,
+   "ai": 0.98,
+   "ts": "2026-12-17T03:45:46.271076+00:00"
+  },
+  "5ad5b6d71cc20681": {
+   "imp": 1.78,
+   "ai": 0.98,
+   "ts": "2026-12-17T03:45:46.271076+00:00"
+  },
+  "a56d74965ec773ce": {
+   "imp": 1.37,
+   "ai": 0.98,
+   "ts": "2026-12-17T03:45:46.271076+00:00"
+  },
+  "7f9b9b0643454917": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-17T03:45:46.271076+00:00"
+  },
+  "3a2aefc72e1f94a6": {
+   "imp": 0.3,
+   "ai": 0.04,
+   "ts": "2026-12-17T03:45:46.271076+00:00"
   }
  },
  "x_drafts": {
@@ -30287,6 +30332,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T03:31:07.934203+00:00"
+  },
+  "5ad5b6d71cc20681": {
+   "headline": "Character.AI receives court approval for 25 million dollar business sale",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/character-ai-gets-court-approval-to-sell-its-business-for-25-million/articleshow/136807870.cms",
+   "post": "A US bankruptcy judge approved the sale of Character.AI and its chatbot business for 24.7 million dollars. The court overruled an objection from a disqualified higher bidder.",
+   "takes": [
+    "Character.AI just sold its entire business for $25 million, which is a fraction of the capital poured into consumer chat startups during the peak years.",
+    "Character.AI selling its business for $25 million via court approval shows how fast high-flying chat startups can lose their value.",
+    "Can a $25 million court-approved buyout save Character.AI? The business just sold for that sum with little public detail on debt."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T03:45:46.271076+00:00"
   }
  }
 }
