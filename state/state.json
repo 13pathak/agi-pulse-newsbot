@@ -1,12 +1,5 @@
 {
  "seen": {
-  "e4bd59c3e5021c65": "2026-12-10T19:31:10.722897+00:00",
-  "d02666a7309a68d7": "2026-12-10T19:31:10.722897+00:00",
-  "db7c508c3af65e01": "2026-12-10T19:31:10.722897+00:00",
-  "57f6a8ddbab6799e": "2026-12-10T19:31:10.722897+00:00",
-  "c6c262ae6894d196": "2026-12-10T19:31:10.722897+00:00",
-  "debc155b187fc489": "2026-12-10T19:31:10.722897+00:00",
-  "d296e8b34dda4d80": "2026-12-10T19:31:10.722897+00:00",
   "6e2c1c62753515e6": "2026-12-10T19:45:48.592472+00:00",
   "fedf994e30489883": "2026-12-10T19:45:48.592472+00:00",
   "12c8527129dad59f": "2026-12-10T19:45:48.592472+00:00",
@@ -1676,7 +1669,21 @@
   "e785fa94e5a3b723": "2026-12-17T19:01:23.755321+00:00",
   "5ecab2cb2bd73776": "2026-12-17T19:01:23.755321+00:00",
   "407be1c77a436a22": "2026-12-17T19:01:23.755321+00:00",
-  "9d83717f7a180d0c": "2026-12-17T19:01:23.755321+00:00"
+  "9d83717f7a180d0c": "2026-12-17T19:01:23.755321+00:00",
+  "826ff95d406e8277": "2026-12-17T19:31:30.867635+00:00",
+  "e09f546e3d1c26d0": "2026-12-17T19:31:30.867635+00:00",
+  "06192441321072ae": "2026-12-17T19:31:30.867635+00:00",
+  "fde492212da2c349": "2026-12-17T19:31:30.867635+00:00",
+  "314173d4f39dbf75": "2026-12-17T19:31:30.867635+00:00",
+  "c9ed5adece991ecf": "2026-12-17T19:31:30.867635+00:00",
+  "2907e158b0854aad": "2026-12-17T19:31:30.867635+00:00",
+  "014a9761ab587d8d": "2026-12-17T19:31:30.867635+00:00",
+  "c50527b5af0c3cc8": "2026-12-17T19:31:30.867635+00:00",
+  "f9813ab91efcb476": "2026-12-17T19:31:30.867635+00:00",
+  "0cc0c60580025b0d": "2026-12-17T19:31:30.867635+00:00",
+  "20727025ebf6ec1b": "2026-12-17T19:31:30.867635+00:00",
+  "4c1ecd2700a0e5d4": "2026-12-17T19:31:30.867635+00:00",
+  "cf6ec3f5a188d86d": "2026-12-17T19:31:30.867635+00:00"
  },
  "covered": [
   {
@@ -3097,19 +3104,24 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-touts-13-billion-hugging-face-deal-amid-huang-scrutiny",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia proposes new revenue-sharing cloud terms",
+   "ts": "2026-12-17T19:31:30.867635+00:00",
+   "importance": 8,
+   "decision": 1.97,
+   "support": 0.97,
+   "post": "Nvidia has proposed new business terms to retain ownership of data center servers outside the United States. The chipmaker plans to share revenue with cloud providers under the arrangement.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 2
+  "count": 3
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/511610.html": {
-   "title": "昇腾算力训出了双榜SOTA的具身世界模型，华为云这次想把整套底座开放出来",
-   "desc": "国产算力的成熟，把具身竞争维度从「芯片有多强」，拉入了一个比拼训练效率、数据规模、部署成本和场景落地速度的多维战场。",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/511679.html": {
    "title": "给万卡国产芯装个“超级外挂”！清华团队要造最强国产Token工厂",
    "desc": "联合华为昇腾，五年冲刺十万卡",
@@ -6096,41 +6108,16 @@
    "desc": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://huggingface.co/blog/allenai/molmo3-vllm": {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "desc": "A Blog post by Ai2 on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+   "published": "2026-12-17T19:24:18.643000+00:00",
+   "excerpt": "📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin A few weeks ago we released Molmo 3, an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks. I will leave the details of Molmo 3 to the original post and the tech report. Here, I am going to describe my adventure porting Molmo 3 into vLLM, a codebase for optimized LLM and VLM inference. vLLM is a great open-source tool, but it is not set up to accommodate these kinds of modeling changes, so this involved a number of hacks to sneak the components Molmo 3 needs into its model pipeline. I will also discuss my experience coding the project and the m…"
   }
  },
  "pending": [
-  {
-   "id": "cf6ec3f5a188d86d",
-   "item": {
-    "id": "cf6ec3f5a188d86d",
-    "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "Nvidia Corp. has begun proposing pricing terms and other details of a new business model under which it will retain ownership of data center servers outside the US and share revenue with cloud providers.",
-    "published": "2026-12-17T18:40:55+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Nvidia proposes new revenue-sharing cloud terms",
-   "post": "Nvidia has proposed new business terms to retain ownership of data center servers outside the United States. The chipmaker plans to share revenue with cloud providers under the arrangement.",
-   "editor_note": "Confirm which international regions are included in the proposed server ownership terms.",
-   "tag": [
-    "Nvidia"
-   ],
-   "region": "global",
-   "support": 0.97,
-   "published_at": "2026-12-17T18:40:55+00:00",
-   "first_seen_at": "2026-12-17T19:01:23.755321+00:00",
-   "expires_at": "2026-12-19T06:40:55+00:00",
-   "decision": 1.97,
-   "priority": 8.655576,
-   "selection_reason": "Time-sensitive story"
-  },
   {
    "id": "f6dcb713a7b3d3ba",
    "item": {
@@ -6160,8 +6147,8 @@
    "first_seen_at": "2026-12-17T19:01:23.755321+00:00",
    "expires_at": "2026-12-19T06:39:41+00:00",
    "decision": 1.5,
-   "priority": 8.498338,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.507378,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "c8e41075ba2c5d72",
@@ -6192,8 +6179,8 @@
    "first_seen_at": "2026-12-17T18:31:09.566970+00:00",
    "expires_at": "2026-12-19T06:09:35+00:00",
    "decision": 1.82,
-   "priority": 7.622566,
-   "selection_reason": "Time-sensitive story; waiting 0.7h"
+   "priority": 7.631605,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "6c5f962414b29bba",
@@ -6224,8 +6211,8 @@
    "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
    "expires_at": "2026-12-19T06:00:31+00:00",
    "decision": 1.74,
-   "priority": 7.62252,
-   "selection_reason": "Time-sensitive story; waiting 1.2h"
+   "priority": 7.631559,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "dfab742cb5743ddb",
@@ -6257,8 +6244,8 @@
    "first_seen_at": "2026-12-17T17:45:54.052921+00:00",
    "expires_at": "2026-12-19T05:41:20+00:00",
    "decision": 1.49,
-   "priority": 7.546632,
-   "selection_reason": "Time-sensitive story; waiting 1.5h"
+   "priority": 7.555671,
+   "selection_reason": "Time-sensitive story; waiting 1.8h"
   },
   {
    "id": "0a1fec14b70bd75b",
@@ -6290,8 +6277,8 @@
    "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
    "expires_at": "2026-12-19T03:57:00+00:00",
    "decision": 1.44,
-   "priority": 7.465336,
-   "selection_reason": "Time-sensitive story; waiting 1.2h"
+   "priority": 7.474376,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "9f49091739d378b0",
@@ -6335,29 +6322,11 @@
    "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
    "expires_at": "2026-12-19T00:00:00+00:00",
    "decision": 1.65,
-   "priority": 6.726065,
-   "selection_reason": "Editorial importance; waiting 1.2h"
+   "priority": 6.736912,
+   "selection_reason": "Editorial importance; waiting 1.5h"
   }
  ],
  "details_queue": [
-  {
-   "url": "https://arxiv.org/abs/2612.25958",
-   "source": "Hugging Face Papers",
-   "kind": "takes",
-   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-   "summary": "Lab: DAGroup-PKU. Authors: Lionel Deng, Muyuan Lin, Jason Chen. Upvotes: 44. Abstract: We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality. PixVerse-Omni supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. These controls combine detailed instruction following, character and product consistency, text rendering, and joint audiovisual generation with multilingual speech for cinema…",
-   "queued_at": "2026-12-17T10:01:42.154156+00:00",
-   "long": true
-  },
-  {
-   "url": "https://36kr.com/newsflashes/4116136944764674?f=rss",
-   "source": "36Kr",
-   "kind": "takes",
-   "title": "韩国明年将在5至6座城市投入3000辆汽车开展自动驾驶测试",
-   "summary": "韩国国土交通部12月17日发布“自动驾驶人工智能技术测试及商用化路线图”，计划明年将自动驾驶测试城市扩至5至6座，并投入约3000辆汽车开展测试。韩国国土部当天同韩国交通安全公团、现代汽车·起亚、三星火灾保险公司等参与测试的企业，以及当地出租车行业劳资双方代表等共14家机构签署合作协议，以推动测试工作顺利进行。韩国国土部计划通过此次测试于明年开发出本土L4级自动驾驶技术，从2028年起逐步将测试车辆转为无人驾驶出租车，实现商用化运营。（界面）",
-   "queued_at": "2026-12-17T10:15:49.639569+00:00",
-   "long": true
-  },
   {
    "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
    "source": "The Decoder",
@@ -7090,39 +7059,17 @@
   "https://www.livemint.com/technology/96-of-enterprises-plan-to-increase-ai-spending-in-2027-wipro-survey-11797497174628.html": "2026-12-17T19:04:41.082928+00:00",
   "https://analyticsindiamag.com/ai-news/kyndryl-partners-with-claude-mythos-for-ai-led-offensive-security-service": "2026-12-17T19:04:41.082928+00:00",
   "https://36kr.com/newsflashes/4116065276167684?f=rss": "2026-12-17T19:16:18.456835+00:00",
-  "https://36kr.com/newsflashes/4116129011517184?f=rss": "2026-12-17T19:16:18.456835+00:00"
+  "https://36kr.com/newsflashes/4116129011517184?f=rss": "2026-12-17T19:16:18.456835+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers": "2026-12-17T19:31:30.867635+00:00",
+  "https://arxiv.org/abs/2612.25958": "2026-12-17T19:32:10.075018+00:00",
+  "https://36kr.com/newsflashes/4116136944764674?f=rss": "2026-12-17T19:32:10.075018+00:00"
  },
  "details_daily": {
   "date": "2026-12-18",
   "count": 0,
-  "takes": 10
+  "takes": 13
  },
  "triage": {
-  "0e8074df34c83910": {
-   "imp": 1.25,
-   "ai": null,
-   "ts": "2026-12-09T19:31:09.459500+00:00"
-  },
-  "7a05e8f862dad8d5": {
-   "imp": 0.9,
-   "ai": 0.9,
-   "ts": "2026-12-09T19:31:09.459500+00:00"
-  },
-  "1964121a71913ccc": {
-   "imp": 1.43,
-   "ai": 0.88,
-   "ts": "2026-12-09T19:31:09.459500+00:00"
-  },
-  "985e84063a13bee2": {
-   "imp": 2.39,
-   "ai": 0.95,
-   "ts": "2026-12-09T19:31:09.459500+00:00"
-  },
-  "0d737e7d675ef70b": {
-   "imp": 1.72,
-   "ai": 0.93,
-   "ts": "2026-12-09T19:31:09.459500+00:00"
-  },
   "1072b373a3df80bf": {
    "imp": 2.04,
    "ai": 0.96,
@@ -29032,51 +28979,59 @@
    "imp": 0.09,
    "ai": 0.02,
    "ts": "2026-12-17T19:15:53.660800+00:00"
+  },
+  "2907e158b0854aad": {
+   "imp": 1.09,
+   "ai": 0.79,
+   "ts": "2026-12-17T19:31:30.867635+00:00"
+  },
+  "4c1ecd2700a0e5d4": {
+   "imp": 0.17,
+   "ai": null,
+   "ts": "2026-12-17T19:31:30.867635+00:00"
+  },
+  "20727025ebf6ec1b": {
+   "imp": 0.37,
+   "ai": null,
+   "ts": "2026-12-17T19:31:30.867635+00:00"
+  },
+  "c9ed5adece991ecf": {
+   "imp": 1.47,
+   "ai": null,
+   "ts": "2026-12-17T19:31:30.867635+00:00"
+  },
+  "0cc0c60580025b0d": {
+   "imp": 0.56,
+   "ai": 0.37,
+   "ts": "2026-12-17T19:31:30.867635+00:00"
+  },
+  "fde492212da2c349": {
+   "imp": 1.82,
+   "ai": 0.99,
+   "ts": "2026-12-17T19:31:30.867635+00:00"
+  },
+  "c50527b5af0c3cc8": {
+   "imp": 1.84,
+   "ai": 0.98,
+   "ts": "2026-12-17T19:31:30.867635+00:00"
+  },
+  "f9813ab91efcb476": {
+   "imp": 1.77,
+   "ai": 0.93,
+   "ts": "2026-12-17T19:31:30.867635+00:00"
+  },
+  "826ff95d406e8277": {
+   "imp": 0.95,
+   "ai": null,
+   "ts": "2026-12-17T19:31:30.867635+00:00"
+  },
+  "06192441321072ae": {
+   "imp": 1.39,
+   "ai": null,
+   "ts": "2026-12-17T19:31:30.867635+00:00"
   }
  },
  "x_drafts": {
-  "ad739f52de030090": {
-   "headline": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Multiverse Computing proved Ash-Droid can pick up a pen and hand over a snack bar using only an 8 GB Jetson board. Success rates over hundreds of unscripted trials remain completely unmeasured.",
-    "Multiverse Computing drove a robot arm with Ash-Droid running entirely on an 8 GB Jetson board. It is unclear if simulation training transfers reliably to messy real-world clutter beyond a clean desk.",
-    "Simulation data rarely survives first contact with real friction. Multiverse Computing trained Ash-Droid entirely in MuJoCo and NVIDIA Cosmos before running it on a physical SO-101 arm."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
-   "ts": "2026-12-15T19:16:20.623679+00:00"
-  },
-  "9466ff79a0b41d06": {
-   "headline": "How Meesho lets AI clear low-risk pull requests",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Meesho built mReview using GPT-6.1 Sol and the Codex SDK to clear low-risk pull requests, but the company left out any concrete metrics on error rates.",
-    "Meesho agents powered by GPT-6.1 Sol and the Codex SDK do catch broken tests before merge, yet there is zero data on how often they create false blockers.",
-    "Engineers only trust automated reviews if they fix the comments. Meesho deployed GPT-6.1 Sol and the Codex SDK to check code across multiple dependent services."
-   ],
-   "lead": "take",
-   "photo": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
-   "ts": "2026-12-15T19:16:20.623679+00:00"
-  },
-  "dc702c05c2194545": {
-   "headline": "Disrupting a deceptive recruitment operation",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Anthropic discovered a 52-person Moscow operation using Claude to trick foreign job seekers into Russian military service. The firm spent just $390 on Meta ads to generate 1,153 leads, yet charged up to 3.4 million rubles or roughly $41,500 per delivered recruit.",
-    "How did basic Claude prompts evade safety filters while building a human trafficking backend? Anthropic revealed a Moscow network disguised routine software tasks across 12 accounts to manage deceptive military recruitment without triggering single-prompt bans.",
-    "Anthropic banned accounts that used Claude to build recruitment CRM software for Russia's military. Single prompt safety checks will rarely catch back office workflows spread across multiple accounts."
-   ],
-   "lead": "take",
-   "photo": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
-   "ts": "2026-12-15T19:31:38.759980+00:00"
-  },
   "167479ad78065c84": {
    "headline": "METR evaluates AI agent concealment and monitor detection abilities",
    "url": "https://metr.org/blog/2026-12-15-monitorability/",
@@ -30999,6 +30954,47 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T19:16:18.456835+00:00"
+  },
+  "cf6ec3f5a188d86d": {
+   "headline": "Nvidia proposes new revenue-sharing cloud terms",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+   "post": "Nvidia has proposed new business terms to retain ownership of data center servers outside the United States. The chipmaker plans to share revenue with cloud providers under the arrangement.",
+   "takes": [
+    "Nvidia proposed keeping server ownership abroad and sharing revenue. Hard to see providers agreeing to permanent landlord terms.",
+    "Nvidia proposed keeping server ownership outside the US and sharing revenue, which shifts balance sheets for overseas cloud buyers.",
+    "Nvidia proposed sharing revenue while keeping ownership of servers outside the US, which sounds like hardware leasing. Still unclear how margins work out."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T19:31:30.867635+00:00"
+  },
+  "33a4eacbafb6d274": {
+   "headline": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "url": "https://arxiv.org/abs/2612.25958",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "PixVerse-Omni hits 90 seconds at 2K resolution through sparse attention, but we lack independent tests on whether fine motion detail holds up under heavy token sparsity.",
+    "PixVerse-Omni runs 90-second video generation. No word on real-world memory footprints during long renders.",
+    "PixVerse-Omni generates 90-second clips natively, though single-backbone claims still need independent replication."
+   ],
+   "lead": "take",
+   "photo": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "ts": "2026-12-17T19:32:10.075018+00:00"
+  },
+  "91878a066573a4e0": {
+   "headline": "韩国明年将在5至6座城市投入3000辆汽车开展自动驾驶测试",
+   "url": "https://36kr.com/newsflashes/4116136944764674?f=rss",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "South Korea plans to deploy 3,000 test autonomous cars next year. I doubt local suppliers can deliver that much sensor hardware on time.",
+    "South Korea launching 3,000 autonomous test vehicles next year and aiming for robotaxis by 2028 gives local automakers like Hyundai a structured playground to compete against Waymo.",
+    "South Korea testing 3,000 self-driving cars next year is ambitious, but reaching true Level 4 tech within twelve months seems unrealistic."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T19:32:10.075018+00:00"
   }
  }
 }
