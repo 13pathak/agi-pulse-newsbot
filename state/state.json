@@ -1,8 +1,5 @@
 {
  "seen": {
-  "8583ee5b5f3632ec": "2026-12-10T09:15:45.283201+00:00",
-  "33c598c11c6df69b": "2026-12-10T09:15:45.283201+00:00",
-  "cf2104577f432ae6": "2026-12-10T09:15:45.283201+00:00",
   "2a964702e794a8be": "2026-12-10T09:31:08.244380+00:00",
   "9163f1253b242533": "2026-12-10T09:31:08.244380+00:00",
   "bf27f309c176f8d2": "2026-12-10T09:31:08.244380+00:00",
@@ -1670,20 +1667,10 @@
   "bfd95c1e9045d8ae": "2026-12-17T09:01:38.302858+00:00",
   "f1ad4ced634f4227": "2026-12-17T09:01:38.302858+00:00",
   "4f7ccc2d7031a309": "2026-12-17T09:01:38.302858+00:00",
-  "c76d1d22036b3d92": "2026-12-17T09:01:38.302858+00:00"
+  "c76d1d22036b3d92": "2026-12-17T09:01:38.302858+00:00",
+  "9133607982e06d58": "2026-12-17T09:16:01.993287+00:00"
  },
  "covered": [
-  {
-   "headline": "US lawmakers query four AI data firms over sales to Chinese developers",
-   "ts": "2026-12-15T09:15:56.545692+00:00",
-   "importance": 7,
-   "decision": 1.7,
-   "support": 0.95,
-   "post": "Two US congressmen sent letters to Mercor, Surge AI, AfterQuery, and Turing over concerns the firms sell AI training data and related services to Chinese developers.",
-   "source": "The Information",
-   "url": "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business",
-   "category": "news"
-  },
   {
    "headline": "ASTRM Intelligence Labs raises $8.3 million for military AI",
    "ts": "2026-12-15T09:31:07.658483+00:00",
@@ -2992,11 +2979,22 @@
    "source": "Mint",
    "url": "https://www.livemint.com/technology/96-of-enterprises-plan-to-increase-ai-spending-in-2027-wipro-survey-11797497174628.html",
    "category": "news"
+  },
+  {
+   "headline": "Kyndryl partners with Anthropic for security services",
+   "ts": "2026-12-17T09:16:01.993287+00:00",
+   "importance": 7,
+   "decision": 1.45,
+   "support": 0.94,
+   "post": "Kyndryl announced a partnership with Anthropic using Claude models to launch an AI-enhanced security service. The offering helps customers fix vulnerabilities across infrastructure and AI systems.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/kyndryl-partners-with-claude-mythos-for-ai-led-offensive-security-service",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 37
+  "count": 38
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510914.html": {
@@ -5994,39 +5992,6 @@
  },
  "pending": [
   {
-   "id": "9133607982e06d58",
-   "item": {
-    "id": "9133607982e06d58",
-    "title": "Kyndryl Partners With Claude Mythos For AI-Led Offensive Security Service",
-    "url": "https://analyticsindiamag.com/ai-news/kyndryl-partners-with-claude-mythos-for-ai-led-offensive-security-service",
-    "source": "Analytics India Magazine",
-    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768893286324-2516946b-6b2d-4028-acc9-fccde31aff8b-mcwx3.webp",
-    "snippet": "Enterprise technology service provider Kyndryl announced a collaboration with Anthropic's frontier series of large language models, Claude Mythos, on December 16, providing an AI-enhanced security and modernisation service that enables customers to fix vulnerabilities across infrastructure, applications and AI systems. As organisations put AI into production, they must account for previously unide…",
-    "published": "2026-12-17T08:49:39+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Kyndryl partners with Anthropic for security services",
-   "post": "Kyndryl announced a partnership with Anthropic using Claude models to launch an AI-enhanced security service. The offering helps customers fix vulnerabilities across infrastructure and AI systems.",
-   "editor_note": "Check availability details and specific security capabilities of the service.",
-   "tag": [
-    "Kyndryl",
-    "Anthropic"
-   ],
-   "region": "global",
-   "support": 0.94,
-   "published_at": "2026-12-17T08:49:39+00:00",
-   "first_seen_at": "2026-12-17T09:01:38.302858+00:00",
-   "expires_at": "2026-12-18T20:49:39+00:00",
-   "decision": 1.45,
-   "priority": 7.477783,
-   "selection_reason": "Time-sensitive story"
-  },
-  {
    "id": "fe2e27102ae013f2",
    "item": {
     "id": "fe2e27102ae013f2",
@@ -6056,8 +6021,42 @@
    "first_seen_at": "2026-12-17T08:45:48.925376+00:00",
    "expires_at": "2026-12-18T20:38:07+00:00",
    "decision": 1.41,
-   "priority": 7.475593,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.483923,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
+  },
+  {
+   "id": "f9a290abddb3b75d",
+   "item": {
+    "id": "f9a290abddb3b75d",
+    "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+    "url": "https://arxiv.org/abs/2612.25958",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: DAGroup-PKU. Authors: Lionel Deng, Muyuan Lin, Jason Chen. Upvotes: 44. Abstract: We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality. PixVerse-Omni supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. These controls combine detailed instruction following, character and product consistency, text rendering, and joint audiovisual generation with multilingual speech for cinematic and commercial creation. On the December 15, 2026 Artificial Analysis leaderboards,…",
+    "published": "2026-12-17T00:00:00+00:00",
+    "upvotes": 44,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25958.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Peking University researchers detail PixVerse-Omni video generation model",
+   "post": "A DAGroup-PKU paper details PixVerse-Omni, an omni-modal video model designed to generate 90-second videos at 2K resolution. The architecture reduces serving compute costs by about 60% compared to a full-precision baseline.",
+   "editor_note": "Paper abstract claims 90-second 2K output and 60% compute savings; check for independent benchmark verification.",
+   "tag": [
+    "Peking University"
+   ],
+   "region": "china",
+   "support": 0.98,
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "first_seen_at": "2026-12-17T09:16:01.993287+00:00",
+   "expires_at": "2026-12-21T00:00:00+00:00",
+   "decision": 1.62,
+   "priority": 7.443466,
+   "selection_reason": "Editorial importance; China story, few accounts cover it"
   }
  ],
  "details_queue": [
@@ -6158,6 +6157,15 @@
    "title": "96% of enterprises plan to increase AI spending in 2027: Wipro Survey",
    "summary": "Nearly all enterprises surveyed by Wipro expect to increase spending on artificial intelligence (AI) in 2027, signalling continued investment in the technology even as most companies have yet to use it to transform their entire businesses, according to a report released by the company.",
    "queued_at": "2026-12-17T09:01:38.302858+00:00",
+   "long": true
+  },
+  {
+   "url": "https://analyticsindiamag.com/ai-news/kyndryl-partners-with-claude-mythos-for-ai-led-offensive-security-service",
+   "source": "Analytics India Magazine",
+   "kind": "takes",
+   "title": "Kyndryl Partners With Claude Mythos For AI-Led Offensive Security Service",
+   "summary": "Enterprise technology service provider Kyndryl announced a collaboration with Anthropic's frontier series of large language models, Claude Mythos, on December 16, providing an AI-enhanced security and modernisation service that enables customers to fix vulnerabilities across infrastructure, applications and AI systems. As organisations put AI into production, they must account for previously unide…",
+   "queued_at": "2026-12-17T09:16:01.993287+00:00",
    "long": true
   }
  ],
@@ -6712,31 +6720,6 @@
   "takes": 50
  },
  "triage": {
-  "f8558cd6672076d2": {
-   "imp": 1.85,
-   "ai": 0.95,
-   "ts": "2026-12-09T09:15:47.765222+00:00"
-  },
-  "af9dfd8ec8de193f": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-12-09T09:15:47.765222+00:00"
-  },
-  "26c41447836c85cc": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-09T09:15:47.765222+00:00"
-  },
-  "7dd4e0a8d63997d0": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-12-09T09:15:47.765222+00:00"
-  },
-  "45b9bcbacece2819": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-12-09T09:15:47.765222+00:00"
-  },
   "56e732aec3416308": {
    "imp": 1.94,
    "ai": 0.88,
@@ -28371,22 +28354,39 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-17T09:01:38.302858+00:00"
+  },
+  "12d0f94b1643f8b1": {
+   "imp": 0.29,
+   "ai": 0.09,
+   "ts": "2026-12-17T09:16:01.993287+00:00"
+  },
+  "f9a290abddb3b75d": {
+   "imp": 1.62,
+   "ai": null,
+   "ts": "2026-12-17T09:16:01.993287+00:00"
+  },
+  "9ad2444a791ad881": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T09:16:01.993287+00:00"
+  },
+  "83c30771686e80bf": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T09:16:01.993287+00:00"
+  },
+  "4e8b635d02cdda0c": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T09:16:01.993287+00:00"
+  },
+  "c08bbf3e57f80408": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T09:16:01.993287+00:00"
   }
  },
  "x_drafts": {
-  "b1618e9f3a3a1c73": {
-   "headline": "US lawmakers query four AI data firms over sales to Chinese developers",
-   "url": "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business",
-   "post": "Two US congressmen sent letters to Mercor, Surge AI, AfterQuery, and Turing over concerns the firms sell AI training data and related services to Chinese developers.",
-   "takes": [
-    "Are AI data sales to foreign labs restricted? Two US congressmen sent letters to Mercor and Surge AI about business in China, showing how vague export rules remain for training data services.",
-    "Two US lawmakers pressed Mercor and Turing over data sales to Chinese AI developers. The letters omit which specific datasets were sold.",
-    "Two US lawmakers questioned Mercor and Surge AI over selling training data to China, which is valid. Whether any rules were broken isn't clear."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T09:15:56.545692+00:00"
-  },
   "afd22b8216bd4413": {
    "headline": "ASTRM Intelligence Labs raises $8.3 million for military AI",
    "url": "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech",
@@ -30253,6 +30253,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T09:01:38.302858+00:00"
+  },
+  "9133607982e06d58": {
+   "headline": "Kyndryl partners with Anthropic for security services",
+   "url": "https://analyticsindiamag.com/ai-news/kyndryl-partners-with-claude-mythos-for-ai-led-offensive-security-service",
+   "post": "Kyndryl announced a partnership with Anthropic using Claude models to launch an AI-enhanced security service. The offering helps customers fix vulnerabilities across infrastructure and AI systems.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T09:16:01.993287+00:00"
   }
  }
 }
