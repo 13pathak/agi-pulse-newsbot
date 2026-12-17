@@ -1,8 +1,5 @@
 {
  "seen": {
-  "7cb169b3f69ba96c": "2026-12-10T15:01:19.700854+00:00",
-  "77e51cc4a09ceccd": "2026-12-10T15:01:19.700854+00:00",
-  "7b28f439dea54246": "2026-12-10T15:01:19.700854+00:00",
   "cf110853a2fa5f53": "2026-12-10T15:15:50.186984+00:00",
   "6038bf24f14a4bd6": "2026-12-10T15:15:50.186984+00:00",
   "45bc32881a88434a": "2026-12-10T15:15:50.186984+00:00",
@@ -1669,7 +1666,13 @@
   "c0476f1df4d2bd58": "2026-12-17T14:31:12.624802+00:00",
   "fd799736359e72eb": "2026-12-17T14:31:12.624802+00:00",
   "4dbb277e6989c634": "2026-12-17T14:45:52.541584+00:00",
-  "d920a088ff9c2d04": "2026-12-17T14:45:52.541584+00:00"
+  "d920a088ff9c2d04": "2026-12-17T14:45:52.541584+00:00",
+  "35bdd332ade6ee4d": "2026-12-17T15:01:51.192312+00:00",
+  "eaf86248b948ea01": "2026-12-17T15:01:51.192312+00:00",
+  "0fefa541990cf9bd": "2026-12-17T15:01:51.192312+00:00",
+  "72e49d1eb7e0206d": "2026-12-17T15:01:51.192312+00:00",
+  "67b9785e2c796314": "2026-12-17T15:01:51.192312+00:00",
+  "92f448c477cdf2fd": "2026-12-17T15:01:51.192312+00:00"
  },
  "covered": [
   {
@@ -3046,11 +3049,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
    "category": "news"
+  },
+  {
+   "headline": "JPMorgan provides wealth advisors with multiple AI agents",
+   "ts": "2026-12-17T15:01:51.192312+00:00",
+   "importance": 7,
+   "decision": 1.52,
+   "support": 0.94,
+   "post": "JPMorgan is equipping its nearly 11,000 wealth advisors with more than 25 AI agents. The system is built to mimic the behaviors of top-performing bankers.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 53
+  "count": 54
  },
  "pages": {
   "https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft": {
@@ -6302,6 +6316,15 @@
    "summary": "OpenAI leaders Sam Altman and Greg Brockman are trying to stem delays for the company’s long-awaited first hardware device. They also need to figure out how it fits into the ChatGPT maker’s shifting business strategy. The timing for launching the device—expected to be a donut-shaped, AI-powered speaker that will retail for more than $300—has slipped from February of next year to March or April at …",
    "queued_at": "2026-12-17T14:45:52.541584+00:00",
    "long": true
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "source": "CNBC",
+   "kind": "takes",
+   "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+   "queued_at": "2026-12-17T15:01:51.192312+00:00",
+   "long": true
   }
  ],
  "details_done": {
@@ -6844,41 +6867,6 @@
   "takes": 50
  },
  "triage": {
-  "5b075026662e04dc": {
-   "imp": 1.54,
-   "ai": 0.89,
-   "ts": "2026-12-09T15:01:20.222363+00:00"
-  },
-  "43b107adcc000225": {
-   "imp": 0.48,
-   "ai": 0.19,
-   "ts": "2026-12-09T15:01:20.222363+00:00"
-  },
-  "8f15e3915103dea7": {
-   "imp": 2.13,
-   "ai": null,
-   "ts": "2026-12-09T15:01:20.222363+00:00"
-  },
-  "db67c53a8d6069eb": {
-   "imp": 1.78,
-   "ai": 0.88,
-   "ts": "2026-12-09T15:01:20.222363+00:00"
-  },
-  "64b7957f506d8fa5": {
-   "imp": 2.16,
-   "ai": 0.97,
-   "ts": "2026-12-09T15:01:20.222363+00:00"
-  },
-  "ab4748cc2a30db4b": {
-   "imp": 2.08,
-   "ai": 0.97,
-   "ts": "2026-12-09T15:01:20.222363+00:00"
-  },
-  "66b80d172b35b74c": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-09T15:01:20.222363+00:00"
-  },
   "ed6a70b9bc5a0637": {
    "imp": 1.34,
    "ai": 0.87,
@@ -28648,6 +28636,56 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-17T14:45:52.541584+00:00"
+  },
+  "0387c522a9b84803": {
+   "imp": 0.31,
+   "ai": 0.11,
+   "ts": "2026-12-17T15:01:51.192312+00:00"
+  },
+  "0fefa541990cf9bd": {
+   "imp": 0.43,
+   "ai": null,
+   "ts": "2026-12-17T15:01:51.192312+00:00"
+  },
+  "72e49d1eb7e0206d": {
+   "imp": 0.32,
+   "ai": 0.87,
+   "ts": "2026-12-17T15:01:51.192312+00:00"
+  },
+  "35bdd332ade6ee4d": {
+   "imp": 1.77,
+   "ai": 0.91,
+   "ts": "2026-12-17T15:01:51.192312+00:00"
+  },
+  "67b9785e2c796314": {
+   "imp": 0.29,
+   "ai": 0.95,
+   "ts": "2026-12-17T15:01:51.192312+00:00"
+  },
+  "92f448c477cdf2fd": {
+   "imp": 1.52,
+   "ai": 0.98,
+   "ts": "2026-12-17T15:01:51.192312+00:00"
+  },
+  "eaf86248b948ea01": {
+   "imp": 0.88,
+   "ai": 0.94,
+   "ts": "2026-12-17T15:01:51.192312+00:00"
+  },
+  "043f4ea8f1f1839c": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-17T15:01:51.192312+00:00"
+  },
+  "3d4319ac006ffb43": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-17T15:01:51.192312+00:00"
+  },
+  "0e33f29625c1186a": {
+   "imp": 0.17,
+   "ai": 0.02,
+   "ts": "2026-12-17T15:01:51.192312+00:00"
   }
  },
  "x_drafts": {
@@ -30547,6 +30585,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T14:45:52.541584+00:00"
+  },
+  "92f448c477cdf2fd": {
+   "headline": "JPMorgan provides wealth advisors with multiple AI agents",
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "post": "JPMorgan is equipping its nearly 11,000 wealth advisors with more than 25 AI agents. The system is built to mimic the behaviors of top-performing bankers.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T15:01:51.192312+00:00"
   }
  }
 }
