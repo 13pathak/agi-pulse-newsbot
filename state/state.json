@@ -1,9 +1,5 @@
 {
  "seen": {
-  "0d593f04cf2cedb0": "2026-12-10T00:01:26.430456+00:00",
-  "11e054c32be78f99": "2026-12-10T00:01:26.430456+00:00",
-  "d27359954c2ee9c3": "2026-12-10T00:01:26.430456+00:00",
-  "9a6979c3618be802": "2026-12-10T00:01:26.430456+00:00",
   "771a89ea67315764": "2026-12-10T00:15:41.194152+00:00",
   "934532f279aebdc4": "2026-12-10T00:15:41.194152+00:00",
   "a0b71c4667ed69e6": "2026-12-10T00:15:41.194152+00:00",
@@ -1689,20 +1685,13 @@
   "e331f547279d208f": "2026-12-16T23:31:13.002318+00:00",
   "8c59ad5e7b8bbd71": "2026-12-16T23:45:48.896049+00:00",
   "37af45eb8defc409": "2026-12-16T23:45:48.896049+00:00",
-  "e966e9736a19f301": "2026-12-16T23:45:48.896049+00:00"
+  "e966e9736a19f301": "2026-12-16T23:45:48.896049+00:00",
+  "fe3450fddfbf2b14": "2026-12-17T00:01:30.091096+00:00",
+  "770aafac1148b9c7": "2026-12-17T00:01:30.091096+00:00",
+  "5b7aee8779138acc": "2026-12-17T00:01:30.091096+00:00",
+  "138c9bd704cef846": "2026-12-17T00:01:30.091096+00:00"
  },
  "covered": [
-  {
-   "headline": "ElevenLabs releases Dubbing v2.5 with singing capabilities",
-   "ts": "2026-12-15T00:01:28.579756+00:00",
-   "importance": 8,
-   "decision": 1.78,
-   "support": 0.95,
-   "post": "ElevenLabs has introduced Dubbing v2.5. It is the first dubbing model capable of singing while preserving the original voice and performance across more than 90 languages.",
-   "source": "ElevenLabs",
-   "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
-   "category": "primary"
-  },
   {
    "headline": "OpenAI releases GPT-6.3 Astra multimodal model",
    "ts": "2026-12-15T00:15:54.025254+00:00",
@@ -3011,11 +3000,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4115525084349952?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "US government launches plan tracking AI employment impact",
+   "ts": "2026-12-17T00:01:30.091096+00:00",
+   "importance": 7,
+   "decision": 1.31,
+   "support": 0.98,
+   "post": "The United States government has launched the SI Workforce Hub to track the impact of AI on the labor market. Preliminary analysis indicates AI is altering job roles rather than directly replacing them, alongside rising demand for construction workers.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4115546340476679?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 12
+  "count": 13
  },
  "pages": {
   "https://huggingface.co/tencent/Hy4-flash": {
@@ -6558,64 +6558,15 @@
   "https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom": "2026-12-16T22:15:52.349927+00:00",
   "https://epoch.ai/publications/inference-scaling-research-mathematics": "2026-12-16T22:31:05.076398+00:00",
   "https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work": "2026-12-16T22:46:05.786730+00:00",
-  "https://36kr.com/newsflashes/4115525084349952?f=rss": "2026-12-16T23:45:48.896049+00:00"
+  "https://36kr.com/newsflashes/4115525084349952?f=rss": "2026-12-16T23:45:48.896049+00:00",
+  "https://36kr.com/newsflashes/4115546340476679?f=rss": "2026-12-17T00:01:30.091096+00:00"
  },
  "details_daily": {
   "date": "2026-12-17",
   "count": 0,
-  "takes": 36
+  "takes": 37
  },
  "triage": {
-  "3f850ce7c1cd8721": {
-   "imp": 0.26,
-   "ai": null,
-   "ts": "2026-12-09T00:01:26.245442+00:00"
-  },
-  "aa2bcb19df054066": {
-   "imp": 2.17,
-   "ai": 0.92,
-   "ts": "2026-12-09T00:01:26.245442+00:00"
-  },
-  "e3029feffd1db5a9": {
-   "imp": 1.22,
-   "ai": 0.17,
-   "ts": "2026-12-09T00:01:26.245442+00:00"
-  },
-  "9a95d3c62f0ea64d": {
-   "imp": 0.27,
-   "ai": 0.04,
-   "ts": "2026-12-09T00:01:26.245442+00:00"
-  },
-  "f0483e83e4e5a00a": {
-   "imp": 0.57,
-   "ai": 0.14,
-   "ts": "2026-12-09T00:01:26.245442+00:00"
-  },
-  "7c07c9bd03b7924f": {
-   "imp": 2.07,
-   "ai": 0.98,
-   "ts": "2026-12-09T00:01:26.245442+00:00"
-  },
-  "a4f66e3b93ba2c7b": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-12-09T00:01:26.245442+00:00"
-  },
-  "fa86be3df99cb1d6": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-09T00:01:26.245442+00:00"
-  },
-  "d2e5cc97e5d7d058": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-09T00:01:26.245442+00:00"
-  },
-  "d261cea80ad1e9df": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-09T00:01:26.245442+00:00"
-  },
   "4f16cd316ade0b50": {
    "imp": 1.97,
    "ai": 0.95,
@@ -28335,22 +28286,59 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-16T23:45:48.896049+00:00"
+  },
+  "138c9bd704cef846": {
+   "imp": 1.31,
+   "ai": 0.98,
+   "ts": "2026-12-17T00:01:30.091096+00:00"
+  },
+  "f9b36a6415db318a": {
+   "imp": 0.19,
+   "ai": 0.04,
+   "ts": "2026-12-17T00:01:30.091096+00:00"
+  },
+  "5b7aee8779138acc": {
+   "imp": 0.79,
+   "ai": 0.82,
+   "ts": "2026-12-17T00:01:30.091096+00:00"
+  },
+  "fe3450fddfbf2b14": {
+   "imp": 2.04,
+   "ai": 0.92,
+   "ts": "2026-12-17T00:01:30.091096+00:00"
+  },
+  "9a36207f22b1dc07": {
+   "imp": 0.11,
+   "ai": 0.14,
+   "ts": "2026-12-17T00:01:30.091096+00:00"
+  },
+  "1d54b0c01bd44ed9": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T00:01:30.091096+00:00"
+  },
+  "93bc1458ac798301": {
+   "imp": 0.98,
+   "ai": 0.23,
+   "ts": "2026-12-17T00:01:30.091096+00:00"
+  },
+  "bf42344a80886dda": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T00:01:30.091096+00:00"
+  },
+  "770aafac1148b9c7": {
+   "imp": 1.3,
+   "ai": 0.75,
+   "ts": "2026-12-17T00:01:30.091096+00:00"
+  },
+  "007f6723bcc1c75f": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-17T00:01:30.091096+00:00"
   }
  },
  "x_drafts": {
-  "a3e56ad4ab5fad0f": {
-   "headline": "ElevenLabs releases Dubbing v2.5 with singing capabilities",
-   "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
-   "post": "ElevenLabs has introduced Dubbing v2.5. It is the first dubbing model capable of singing while preserving the original voice and performance across more than 90 languages.",
-   "takes": [
-    "ElevenLabs just launched Eleven Dubbing v2.5 across 90 languages. The company claims a 51% drop in source accent leakage, but target language accents often vary wildly by region, making a flat benchmark claim hard to take at face value without clear test sets.",
-    "ElevenLabs released Eleven Dubbing v2.5 for 90 languages with direct vocal dubbing for music, but relying on internal stats like a 60% lower error rate without public testing methodology makes it hard to evaluate before trying.",
-    "How well does audio localization handle full songs? ElevenLabs launched Eleven Dubbing v2.5, claiming it dubs vocals without stem separation. Automated mixing across 90 languages still sounds risky."
-   ],
-   "lead": "take",
-   "photo": "https://elevenlabs.io/_next/image?url=https%3A%2F%2Feleven-public-cdn.elevenlabs.io%2Fpayloadcms%2Fjnquqtgfu4g-Triptych.webp&w=3840&q=80",
-   "ts": "2026-12-15T00:01:28.579756+00:00"
-  },
   "87944c5865840196": {
    "headline": "OpenAI releases GPT-6.3 Astra multimodal model",
    "url": "https://36kr.com/newsflashes/4112720939648772?f=rss",
@@ -30253,6 +30241,19 @@
    "lead": "take",
    "photo": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
    "ts": "2026-12-16T23:45:48.896049+00:00"
+  },
+  "138c9bd704cef846": {
+   "headline": "US government launches plan tracking AI employment impact",
+   "url": "https://36kr.com/newsflashes/4115546340476679?f=rss",
+   "post": "The United States government has launched the SI Workforce Hub to track the impact of AI on the labor market. Preliminary analysis indicates AI is altering job roles rather than directly replacing them, alongside rising demand for construction workers.",
+   "takes": [
+    "The Trump administration launched the SI Workforce Hub on December 16. Early findings claim roles change instead of disappearing entirely.",
+    "Initial tracking points to role shifts over outright job loss. The Trump administration launched the SI Workforce Hub on December 16.",
+    "The Trump administration launched the SI Workforce Hub on December 16, which points to job roles changing rather than vanishing outright."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T00:01:30.091096+00:00"
   }
  }
 }
