@@ -1,11 +1,5 @@
 {
  "seen": {
-  "df95dec2b2197337": "2026-12-10T02:31:12.351487+00:00",
-  "8e0abbfeedb8931c": "2026-12-10T02:31:12.351487+00:00",
-  "295d216778a76595": "2026-12-10T02:31:12.351487+00:00",
-  "2e87b9e477a3a735": "2026-12-10T02:31:12.351487+00:00",
-  "c7132f7f2a9416b0": "2026-12-10T02:45:44.355058+00:00",
-  "90a6dc379062317c": "2026-12-10T02:45:44.355058+00:00",
   "490a2c09dd96d8b1": "2026-12-10T03:15:56.345339+00:00",
   "8bcbb803717f2829": "2026-12-10T03:15:56.345339+00:00",
   "1359b9a1931d2451": "2026-12-10T03:15:56.345339+00:00",
@@ -1690,20 +1684,11 @@
   "bec5c94977f65ad7": "2026-12-17T01:45:46.302850+00:00",
   "941421d0ed5a24c9": "2026-12-17T02:01:21.671731+00:00",
   "24e390ea4421bb9e": "2026-12-17T02:01:21.671731+00:00",
-  "6697f5ea3108bc18": "2026-12-17T02:15:48.689896+00:00"
+  "6697f5ea3108bc18": "2026-12-17T02:15:48.689896+00:00",
+  "3b269b2988bacff1": "2026-12-17T02:45:52.516460+00:00",
+  "4f1457e28784a0b5": "2026-12-17T02:45:52.516460+00:00"
  },
  "covered": [
-  {
-   "headline": "Kling 4.5 Preview released with member access",
-   "ts": "2026-12-15T02:45:50.997996+00:00",
-   "importance": 7,
-   "decision": 1.97,
-   "support": 0.96,
-   "post": "Kling AI has released the Kling 4.5 Preview video generation model with early access for members. The model reached the top rank on the LibTV text-to-video blind test leaderboard with 1,175 points.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4112881159505672?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Macquarie Technology signs 15-year Sydney data center lease with Anthropic",
    "ts": "2026-12-15T03:01:32.731947+00:00",
@@ -3012,11 +2997,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4115671095756294?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Microsoft and Amazon join White House AI safety pact",
+   "ts": "2026-12-17T02:45:52.516460+00:00",
+   "importance": 7,
+   "decision": 1.69,
+   "support": 0.9,
+   "post": "Microsoft and Amazon joined six other companies in a White House agreement committing to internal safety teams, independent audits and board oversight.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 20
+  "count": 21
  },
  "pages": {
   "https://huggingface.co/tencent/Hy4-flash": {
@@ -6014,36 +6010,38 @@
  },
  "pending": [
   {
-   "id": "4f1457e28784a0b5",
+   "id": "ca4cbe8d796cb0e8",
    "item": {
-    "id": "4f1457e28784a0b5",
-    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-    "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-    "source": "CNBC",
+    "id": "ca4cbe8d796cb0e8",
+    "title": "马斯克否认SpaceX正与博通合作开发自研AI芯片",
+    "url": "https://36kr.com/newsflashes/4115713474791169?f=rss",
+    "source": "36Kr",
     "image": "",
-    "snippet": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-    "published": "2026-12-17T01:22:57+00:00",
-    "images": true,
+    "snippet": "有报道称SpaceX正与博通合作开发自研人工智能芯片，目标最早于2028年完成设计。马斯克对此回应称“不属实”。（界面）",
+    "published": "2026-12-17T02:40:15+00:00",
+    "images": false,
     "category": "news",
+    "language": "zh",
     "source_cap": 3
    },
    "related": [],
    "importance": 7,
    "urgency": "timely",
-   "headline": "Microsoft and Amazon join White House AI safety pact",
-   "post": "Microsoft and Amazon joined six other companies in a White House agreement committing to internal safety teams, independent audits and board oversight.",
-   "editor_note": "Confirm the names of the other participating companies in the pact.",
+   "headline": "Musk denies SpaceX custom AI chip report",
+   "post": "Elon Musk stated that reports of SpaceX collaborating with Broadcom on custom AI chips are false.",
+   "editor_note": "Verify against previous reports claiming a 2028 design target date for the chip.",
    "tag": [
-    "Microsoft",
-    "Amazon"
+    "SpaceX",
+    "Broadcom",
+    "Elon Musk"
    ],
    "region": "global",
-   "support": 0.9,
-   "published_at": "2026-12-17T01:22:57+00:00",
-   "first_seen_at": "2026-12-17T02:01:21.671731+00:00",
-   "expires_at": "2026-12-18T13:22:57+00:00",
-   "decision": 1.69,
-   "priority": 7.562755,
+   "support": 0.97,
+   "published_at": "2026-12-17T02:40:15+00:00",
+   "first_seen_at": "2026-12-17T02:45:52.516460+00:00",
+   "expires_at": "2026-12-18T14:40:15+00:00",
+   "decision": 0.7,
+   "priority": 7.230729,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -6599,34 +6597,15 @@
   "https://36kr.com/newsflashes/4115580074952200?f=rss": "2026-12-17T01:31:04.611079+00:00",
   "https://36kr.com/newsflashes/4115597154928385?f=rss": "2026-12-17T01:45:46.302850+00:00",
   "https://36kr.com/newsflashes/4115606775351041?f=rss": "2026-12-17T02:03:38.310132+00:00",
-  "https://36kr.com/newsflashes/4115671095756294?f=rss": "2026-12-17T02:15:48.689896+00:00"
+  "https://36kr.com/newsflashes/4115671095756294?f=rss": "2026-12-17T02:15:48.689896+00:00",
+  "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html": "2026-12-17T02:45:52.516460+00:00"
  },
  "details_daily": {
   "date": "2026-12-17",
   "count": 0,
-  "takes": 44
+  "takes": 45
  },
  "triage": {
-  "10da3d7eeded2462": {
-   "imp": 1.82,
-   "ai": 0.89,
-   "ts": "2026-12-09T02:45:42.326441+00:00"
-  },
-  "e3773e5db6a60d4c": {
-   "imp": 1.5,
-   "ai": null,
-   "ts": "2026-12-09T02:45:42.326441+00:00"
-  },
-  "818d6b95fbdb56df": {
-   "imp": 0.57,
-   "ai": 0.29,
-   "ts": "2026-12-09T02:45:42.326441+00:00"
-  },
-  "f9eef77d25da3eaf": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-09T02:45:42.326441+00:00"
-  },
   "23339602b2dfbabd": {
    "imp": 1.35,
    "ai": 0.81,
@@ -28351,22 +28330,29 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-17T02:31:05.400395+00:00"
+  },
+  "ca4cbe8d796cb0e8": {
+   "imp": 0.7,
+   "ai": 0.96,
+   "ts": "2026-12-17T02:45:52.516460+00:00"
+  },
+  "dbb2546d6efdca28": {
+   "imp": 0.6,
+   "ai": 0.18,
+   "ts": "2026-12-17T02:45:52.516460+00:00"
+  },
+  "b4b27fa464da2631": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T02:45:52.516460+00:00"
+  },
+  "b05495982fdbb5f8": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T02:45:52.516460+00:00"
   }
  },
  "x_drafts": {
-  "d1da50790b57aa70": {
-   "headline": "Kling 4.5 Preview released with member access",
-   "url": "https://36kr.com/newsflashes/4112881159505672?f=rss",
-   "post": "Kling AI has released the Kling 4.5 Preview video generation model with early access for members. The model reached the top rank on the LibTV text-to-video blind test leaderboard with 1,175 points.",
-   "takes": [
-    "可灵AI推出Kling 4.5 Preview登顶LibTV盲测，新闻里没提具体跑分用的测试集规模和提示词类型。",
-    "可灵AI发布的Kling 4.5 Preview确实在LibTV盲测里拿了1175分登顶，但匿名盲测样本的偏好跟商业影视的实际需求差距多大没说。",
-    "可灵AI发布Kling 4.5 Preview后直接登顶LibTV盲测榜。对开发者来说，会员优先开放意味着早期测试成本主要集中在订阅费上。"
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T02:45:50.997996+00:00"
-  },
   "daccfd93eb0e06e1": {
    "headline": "Macquarie Technology signs 15-year Sydney data center lease with Anthropic",
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre/articleshow/136744759.cms",
@@ -30277,6 +30263,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T02:15:48.689896+00:00"
+  },
+  "4f1457e28784a0b5": {
+   "headline": "Microsoft and Amazon join White House AI safety pact",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "post": "Microsoft and Amazon joined six other companies in a White House agreement committing to internal safety teams, independent audits and board oversight.",
+   "takes": [
+    "Voluntary pacts solve very little without hard enforcement. Amazon and Microsoft just added their names to a White House accord that lacks independent penalties.",
+    "Microsoft and Amazon joined the White House AI pact, which changes little for developers until Congress actually passes binding safety laws.",
+    "Amazon joined the White House AI safety accord, but the announcement skipped details on how outside audits will actually work in practice."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T02:45:52.516460+00:00"
   }
  }
 }
