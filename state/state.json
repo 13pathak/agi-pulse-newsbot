@@ -1,9 +1,5 @@
 {
  "seen": {
-  "5f3b928eae01311b": "2026-12-10T12:15:58.349618+00:00",
-  "5502eb05d44ac0af": "2026-12-10T12:15:58.349618+00:00",
-  "512bfeb4781b1f4e": "2026-12-10T12:15:58.349618+00:00",
-  "7a89a71d7a02c0bb": "2026-12-10T12:15:58.349618+00:00",
   "c116a397e92a6a22": "2026-12-10T12:31:07.246776+00:00",
   "018d726cb13d3b6f": "2026-12-10T12:31:07.246776+00:00",
   "702fa7bb0c0793e0": "2026-12-10T12:31:07.246776+00:00",
@@ -1672,7 +1668,12 @@
   "4e6bcfac5ab9c8b1": "2026-12-17T12:01:24.314134+00:00",
   "ca3163270378d6dc": "2026-12-17T12:01:24.314134+00:00",
   "579c40e28a8cb5c2": "2026-12-17T12:01:24.314134+00:00",
-  "b5547fd7f169c4e3": "2026-12-17T12:01:24.314134+00:00"
+  "b5547fd7f169c4e3": "2026-12-17T12:01:24.314134+00:00",
+  "3a8b6748dd9f24fb": "2026-12-17T12:15:53.673706+00:00",
+  "f4ca3f8ba4774fb7": "2026-12-17T12:15:53.673706+00:00",
+  "f9bde772213f6f47": "2026-12-17T12:15:53.673706+00:00",
+  "b185a361e8f41247": "2026-12-17T12:15:53.673706+00:00",
+  "ece37cb9f4897cdd": "2026-12-17T12:15:53.673706+00:00"
  },
  "covered": [
   {
@@ -2994,11 +2995,22 @@
    "source": "The Economic Times",
    "url": "https://economictimes.indiatimes.com/tech/technology/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-bessent-says/articleshow/136819186.cms",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI details AI dynamic exploit adaptation technique",
+   "ts": "2026-12-17T12:15:53.673706+00:00",
+   "importance": 8,
+   "decision": 1.8,
+   "support": 0.86,
+   "post": "OpenAI described a technique termed Dynamic Weird Machine Programming, which lets GPT-6 Cyber adjust exploit code in real time based on a target system's memory state. In testing on an NGINX flaw, the system succeeded in every run.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 44
+  "count": 45
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510922.html": {
@@ -5994,7 +6006,54 @@
    "published": "2025-11-12T11:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "1ed9645e688281b5",
+   "item": {
+    "id": "1ed9645e688281b5",
+    "title": "Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "Hon Hai Precision Industry Co. said it dismissed all employees at a subsidiary linked to the alleged sale of stolen Nvidia Corp. chips to China, adding to concern about smuggling powerful AI semiconductors.",
+    "published": "2026-12-17T11:45:16+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [
+    {
+     "id": "f3e3663614ef41d1",
+     "title": "US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chips in Taiwan",
+     "url": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
+     "source": "Tom's Hardware",
+     "image": "https://cdn.mos.cms.futurecdn.net/ipgCNgLaTUebcxZ99hdU36-1920-80.png",
+     "snippet": "<p>Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows fo…",
+     "published": "2026-12-17T12:10:37+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Hon Hai fires workers linked to Nvidia chip smuggling",
+   "post": "Hon Hai Precision Industry fired employees at a subsidiary involved in selling stolen Nvidia processors to China. Reports also indicate the US government received warnings about AI chip smuggling in Taiwan.",
+   "editor_note": "Confirm which subsidiary of Hon Hai was involved and the number of employees terminated.",
+   "tag": [
+    "Hon Hai Precision Industry",
+    "Nvidia"
+   ],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-17T11:45:16+00:00",
+   "first_seen_at": "2026-12-17T12:15:53.673706+00:00",
+   "expires_at": "2026-12-18T23:45:16+00:00",
+   "decision": 1.38,
+   "priority": 7.44582,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [
   {
    "url": "https://economictimes.indiatimes.com/tech/technology/tsmc-confirms-new-22-6-billion-factory-in-texas/articleshow/136807491.cms",
@@ -6157,10 +6216,18 @@
    "summary": "US President Donald Trump\" has repeatedly said they can't have our best things. They can't have our crown jewels,\" Bessent said during an on-stage conversation at the America Business Forum in Miami.",
    "queued_at": "2026-12-17T11:31:07.691024+00:00",
    "long": true
+  },
+  {
+   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+   "source": "The Decoder",
+   "kind": "takes",
+   "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+   "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets. The article Open…",
+   "queued_at": "2026-12-17T12:15:53.673706+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages": "2026-12-03T12:08:01.623951+00:00",
   "https://analyticsindiamag.com/ai-news/isomorph-raises-35-million-in-seed-funding-to-secure-what-modern-age-vibecoders-are-building-in-enterprises": "2026-12-03T12:38:21.030572+00:00",
   "https://36kr.com/newsflashes/4096474069746688?f=rss": "2026-12-03T13:08:03.853137+00:00",
   "https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03T14:09:52.010158+00:00",
@@ -6704,41 +6771,6 @@
   "takes": 50
  },
  "triage": {
-  "6de4709edc950ce3": {
-   "imp": 1.26,
-   "ai": null,
-   "ts": "2026-12-09T12:15:47.181779+00:00"
-  },
-  "7cdd97a69e44c70c": {
-   "imp": 1.3,
-   "ai": 0.94,
-   "ts": "2026-12-09T12:15:47.181779+00:00"
-  },
-  "e04087f0b764aec9": {
-   "imp": 1.4,
-   "ai": 0.83,
-   "ts": "2026-12-09T12:15:47.181779+00:00"
-  },
-  "5fb3600ce564c7a2": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-09T12:15:47.181779+00:00"
-  },
-  "d93dee30f213fcbf": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-09T12:15:47.181779+00:00"
-  },
-  "231c6a65dc87e120": {
-   "imp": 0.34,
-   "ai": 0.08,
-   "ts": "2026-12-09T12:15:47.181779+00:00"
-  },
-  "8850d6e31b1ffeed": {
-   "imp": 0.24,
-   "ai": 0.06,
-   "ts": "2026-12-09T12:15:47.181779+00:00"
-  },
   "97ab3d137e140d1f": {
    "imp": 1.77,
    "ai": null,
@@ -28438,6 +28470,81 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-17T12:01:24.314134+00:00"
+  },
+  "f4ca3f8ba4774fb7": {
+   "imp": 0.29,
+   "ai": null,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "ece37cb9f4897cdd": {
+   "imp": 1.8,
+   "ai": null,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "f9bde772213f6f47": {
+   "imp": 0.25,
+   "ai": null,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "b185a361e8f41247": {
+   "imp": 0.18,
+   "ai": null,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "3a8b6748dd9f24fb": {
+   "imp": 1.4,
+   "ai": 0.97,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "1ed9645e688281b5": {
+   "imp": 1.38,
+   "ai": 0.94,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "f3e3663614ef41d1": {
+   "imp": 1.26,
+   "ai": 0.8,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "ccbe29877380425c": {
+   "imp": 0.21,
+   "ai": 0.03,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "5b72161bff75bcf5": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "5952f3d5cc9efb74": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "6b45b25ad6d3bb48": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "aa8420c9076cf4b8": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "3d31e5b755f9da0f": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "aac811bdb877d5cd": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
+  },
+  "571d8fdb14248f70": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-17T12:15:53.673706+00:00"
   }
  },
  "x_drafts": {
@@ -30292,6 +30399,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T11:31:07.691024+00:00"
+  },
+  "ece37cb9f4897cdd": {
+   "headline": "OpenAI details AI dynamic exploit adaptation technique",
+   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+   "post": "OpenAI described a technique termed Dynamic Weird Machine Programming, which lets GPT-6 Cyber adjust exploit code in real time based on a target system's memory state. In testing on an NGINX flaw, the system succeeded in every run.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/nginx_exploit_handling-770x516.png",
+   "ts": "2026-12-17T12:15:53.673706+00:00"
   }
  }
 }
