@@ -1,7 +1,5 @@
 {
  "seen": {
-  "1d272029eafe8e79": "2026-12-10T18:01:21.883876+00:00",
-  "0e439c15cab8ad30": "2026-12-10T18:01:21.883876+00:00",
   "380d729c38792f25": "2026-12-10T18:31:14.847915+00:00",
   "84b41e3b58a690ab": "2026-12-10T18:31:14.847915+00:00",
   "ce12b257dd3ab10e": "2026-12-10T18:45:48.033132+00:00",
@@ -1662,7 +1660,10 @@
   "3e8f8d3eac1496c9": "2026-12-17T17:31:09.564697+00:00",
   "7379159793efdd5e": "2026-12-17T17:45:54.052921+00:00",
   "24e2662b400b1538": "2026-12-17T17:45:54.052921+00:00",
-  "acb7c61b4a76708d": "2026-12-17T17:45:54.052921+00:00"
+  "acb7c61b4a76708d": "2026-12-17T17:45:54.052921+00:00",
+  "f4110be563fa6a85": "2026-12-17T18:01:34.451547+00:00",
+  "1aebd744c296e539": "2026-12-17T18:01:34.451547+00:00",
+  "0c735583f4357a38": "2026-12-17T18:01:34.451547+00:00"
  },
  "covered": [
   {
@@ -3061,35 +3062,24 @@
    "source": "The Wall Street Journal",
    "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology",
    "category": "news"
+  },
+  {
+   "headline": "Microsoft withheld Copilot seat figures as growth slowed",
+   "ts": "2026-12-17T18:01:34.451547+00:00",
+   "importance": 7,
+   "decision": 1.92,
+   "support": 0.9,
+   "post": "Microsoft reached around 38 million paid Microsoft 365 Copilot seats by the end of September, The Information reported. The company did not disclose the number in its latest quarterly report after sharing it in the prior three.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 61
+  "count": 62
  },
  "pages": {
-  "https://huggingface.co/apple/FastFrames-S": {
-   "card": "FastFrames: Video Generation at Interactive Latency This repository contains the official implementation of FastFrames: Video Generation at Interactive Latency . We release FastFrames-S (1.3B) and FastFrames-L (14B). Both are autoregressive, two-step video diffusion models that generate 480p video at interactive latency. We also release an optimized version of LingBot 1.3B that is 16x faster than the official model and allows fluid camera-conditioned control. - Latency profiling - Interactive demo with LingBot - T2V generation - VBench evaluation - Training - Citation Installation Linux x86-64 with an NVIDIA GPU and a CUDA 12.8-compatible driver. From the repository root: bash uv sync Download FastFrames and third-party weights using the checkpoint guide. Latency Profiling bash uv run python evaluation/latency/benchmark.py ff-s uv run python evaluation/latency/benchmark.py ff-l --gpus 8 Example component timings for FastFrames-S, 1 GPU, 480p , with a full KV cache. See the profiling guide for details and baselines. Interactive Demo with LingBot Complete the demo setup, then launch one of: bash CUDA VISIBLE DEVICES=0 uv run --extra lingbot --extra demo python apps/lingbot/demo.py --…"
-  },
-  "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain": {
-   "title": "Google continues to accelerate its release cadence with Gemini 4 Neon",
-   "desc": "Google continues to accelerate its release cadence with Gemini 4 Neon, delivering a small Intelligence gain over Gemini 4 Carbon at a ~17% lower Cost per Task",
-   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/ecbfb9b3786a82eaeb8f03824f74cc9a5d7c1f38-1254x1254.png?w=1200&auto=format",
-   "published": "2026-11-18T00:00:00+00:00"
-  },
-  "https://deepmind.google/blog/introducing-gemini-4-neon/": {
-   "title": "Introducing Gemini 4 Neon",
-   "desc": "Today, we’re introducing Gemini 4 Neon",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png",
-   "published": "2026-11-18T21:00:00+00:00"
-  },
-  "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin": {
-   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-   "desc": "A Blog post by RadixArk on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6aeabf9f2efd990530425e58/faP4Su889q_DIgN3wmU9M.png",
-   "published": "2026-11-18T19:54:56.521000+00:00",
-   "excerpt": "Today we are releasing DaisyRose-27B, RadixArk’s first model, built on Qwen3.8-27B and trained with reinforcement learning using Miles. We trained it on long-horizon agent tasks with sessions up to 1M tokens, with just 1,200 curated tasks in 18 days on 144 H200 GPUs. DaisyRose-27B improves Terminal-Bench 4.1 pass@1 from 5.6% to 12.0%. Beyond Terminal-Bench 4.1, it also delivers gains on a variety of other reasoning, instruction following, and coding benchmarks. The model retains Qwen3.8-27B’s architecture, tokenizer, chat template, image understanding, and 256K-token context window. The longer training sessions use harness summarization to span multiple trajectories. See the model card for model properties and inference settings. We recommend serving DaisyRose-27B with SGLang and DSpark sp…"
-  },
   "https://deepmind.google/blog/genie-4-is-now-available/": {
    "title": "Genie 4 is now available",
    "desc": "We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening access to our new Genie 4 world model.",
@@ -6055,41 +6045,34 @@
    "desc": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-10T15:00:00+00:00"
+  },
+  "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
+   "title": "Anthropic prices initial public offering",
+   "desc": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+   "published": "2026-11-18T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/talk-instead-of-type": {
+   "title": "Talk instead of type with Claude in more apps and languages",
+   "desc": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+   "image": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
+   "published": "2026-12-17T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start": {
+   "title": "The path to an AI-native SDLC: where and how to start",
+   "desc": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
+   "image": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start/opengraph-image/og",
+   "published": "2026-12-17T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "desc": "A Blog post by IBM Granite on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+   "published": "2026-12-17T17:52:43.629000+00:00",
+   "excerpt": "The Granite Switch project enables a modular approach to model development. In October, we released Granite Switch 4.1.0 and Granite Switch 4.1.1, showing how decision, guardian, and speech capabilities can be combined and updated without retraining the base model. Our Granite Switch 4.1.2 release focuses on our improved Decision adapter's performance and how a small Switch model and closed frontier models can work together. This update features: For Granite Switch 4.1.2, we retrained our Decision adapter for Granite 4.1 8B and 30B with a new training objective. It rewards ranking the right option first and giving probabilities that match the model's actual confidence. The result is large gains in every category of the Jev Decision Index. The 30B LoRA improves from 53.8 to 67.6 overall and…"
   }
  },
  "pending": [
-  {
-   "id": "0c735583f4357a38",
-   "item": {
-    "id": "0c735583f4357a38",
-    "title": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply",
-    "url": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
-    "source": "The Information",
-    "image": "",
-    "snippet": "Microsoft ended September with about 38 million paid seats for Microsoft 365 Copilot, a number the company didn’t disclose because it showed sharply slowing growth in its flagship AI product for businesses, according to two people with direct knowledge of the figure. Microsoft had disclosed the paid seat figure in each of its three previous quarterly reports, but didn’t include it in its report in…",
-    "published": "2026-12-17T17:19:39+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Microsoft withheld Copilot seat figures as growth slowed",
-   "post": "Microsoft reached around 38 million paid Microsoft 365 Copilot seats by the end of September, The Information reported. The company did not disclose the number in its latest quarterly report after sharing it in the prior three.",
-   "editor_note": "The Information based the 38 million figure on two unnamed sources with direct knowledge.",
-   "tag": [
-    "Microsoft"
-   ],
-   "region": "global",
-   "support": 0.9,
-   "published_at": "2026-12-17T17:19:39+00:00",
-   "first_seen_at": "2026-12-17T17:31:09.564697+00:00",
-   "expires_at": "2026-12-19T05:19:39+00:00",
-   "decision": 1.92,
-   "priority": 7.643203,
-   "selection_reason": "Time-sensitive story"
-  },
   {
    "id": "49a39313f4689185",
    "item": {
@@ -6116,6 +6099,30 @@
      "images": true,
      "category": "news",
      "source_cap": 3
+    },
+    {
+     "id": "3ff809fcd5a654fb",
+     "title": "Senators Ask Nvidia’s Board and Others to Testify",
+     "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+     "source": "The New York Times",
+     "image": "https://static01.nyt.com/images/2026/11/20/multimedia/17lutnick-live-Nvidia-testify/20biz-Nvidia-SEC-kblz-mediumSquareAt3X.jpg",
+     "snippet": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
+     "published": "2026-12-17T17:41:16+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    },
+    {
+     "id": "c054b6ccaaf76928",
+     "title": "'Want to Hear from Bessent, Rubio' on Nvidia Scandal Says Sen. Warren",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-17/want-to-hear-from-bessent-rubio-on-nvidia-sen-warren-video",
+     "source": "Bloomberg",
+     "image": "",
+     "snippet": "Senator Warren, speaking to reporters, says she now wants to hear testimony from Secretary Bessent and Secretary Rubio, both of which Lutnick pointed to variously during today’s testimony. (Source: Bloomberg)",
+     "published": "2026-12-17T17:55:11+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
     }
    ],
    "importance": 7,
@@ -6133,7 +6140,39 @@
    "first_seen_at": "2026-12-17T17:31:09.564697+00:00",
    "expires_at": "2026-12-19T05:11:42+00:00",
    "decision": 1.92,
-   "priority": 7.639522,
+   "priority": 7.648592,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
+  },
+  {
+   "id": "6c5f962414b29bba",
+   "item": {
+    "id": "6c5f962414b29bba",
+    "title": "Meta’s Muse wants to be the voice of your app",
+    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+    "source": "TechCrunch",
+    "image": "",
+    "snippet": "The same model powering Muse's voice interactions is now available to developers.",
+    "published": "2026-12-17T18:00:31+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Meta releases Muse voice AI model to external developers",
+   "post": "Meta released the voice model powering its Muse assistant to third-party developers. Developers can now integrate the voice interaction model into external applications.",
+   "editor_note": "Confirm whether Meta released open model weights for Muse or provided access via API.",
+   "tag": [
+    "Meta"
+   ],
+   "region": "global",
+   "support": 0.93,
+   "published_at": "2026-12-17T18:00:31+00:00",
+   "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
+   "expires_at": "2026-12-19T06:00:31+00:00",
+   "decision": 1.74,
+   "priority": 7.57951,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -6166,8 +6205,86 @@
    "first_seen_at": "2026-12-17T17:45:54.052921+00:00",
    "expires_at": "2026-12-19T05:41:20+00:00",
    "decision": 1.49,
-   "priority": 7.494552,
+   "priority": 7.503622,
    "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "0a1fec14b70bd75b",
+   "item": {
+    "id": "0a1fec14b70bd75b",
+    "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+    "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。 作者丨 郑佳美 编辑丨岑 峰 刚刚，Anthropic 公开了一个很大胆的实验：他们把 1000 个 Agent 放进同一个任务环境，不给它们现成的协作平台，让它们自己建立一套团队管理系统。 30 小时后，这支团队累计完成 36612 次数据库写入和 311734 次读取，整个项目的输出 Token 用量降到了此前方案的约三分之一。 没有预设好的消息协议，没有写死的任务分工，Lead Agent 拿到 Git 和 SQL 数据库后，自己创建任务分配、进度记录、共享笔记和成果管理机制，再让其他 Agent 按照这套机制协同工作。 这还不是 Anthropic 这次实验的全部。同一篇文章披露，Claude Code 面向新模型移除了超过 80% 的系统提示词规则，代码评测没有出现可测量的性能损失。 这意味着 Agent 开始能够自己设计完成任务的工作方式，连团队如何分工、如何沟通、如何共享进度，都可以在运行过程中自行组织。 Anthropic 把这种变化指向了 Agent Harness 的一次重新设计：工程师不再需要把每个动作、每个流程和每种协作关系提前写好，而是提供通用工具、运行环境和必要约束，让模型自己组织执行。 这套设计背后，涉及 Agent 协作协议的动态生成、跨上下文的共享状态管理，以及模型自主执行与系统可靠性之间的控制权分配。 01 从规定动作转向开放决策空间 Agent Harness 通常包含提示词、工具接口、上下文管理、任务调度、资源限制…",
+    "published": "2026-12-17T15:57:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Anthropic tests 1,000-agent system and cuts system prompt rules",
+   "post": "Anthropic tested 1,000 AI agents that created shared SQL tables for task management. Token usage fell to one-third of prior methods. The lab also removed over 80% of system prompt rules in Claude Code without benchmark performance loss.",
+   "editor_note": "Verify if Anthropic published technical code or a paper detailing the Agent Harness setup.",
+   "tag": [
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-17T15:57:00+00:00",
+   "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
+   "expires_at": "2026-12-19T03:57:00+00:00",
+   "decision": 1.44,
+   "priority": 7.422327,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "9f49091739d378b0",
+   "item": {
+    "id": "9f49091739d378b0",
+    "title": "Talk instead of type with Claude in more apps and languages",
+    "url": "https://claude.com/resources/articles/talk-instead-of-type",
+    "source": "Claude Product Updates",
+    "image": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
+    "snippet": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+    "published": "2026-12-17T00:00:00+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 3
+   },
+   "related": [
+    {
+     "id": "b7179f5afc54b353",
+     "title": "Claude will now let you trigger tasks and write emails by voice",
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+     "source": "TechCrunch",
+     "image": "",
+     "snippet": "Claude can also now live translate a conversation with another person",
+     "published": "2026-12-17T18:00:08+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Anthropic adds voice dictation and live translation to Claude",
+   "post": "Anthropic added voice capabilities to its Claude desktop app. Users can dictate text across computer applications, trigger tasks, and translate spoken conversations in real time.",
+   "editor_note": "Verify if live conversation translation is available across both macOS and Windows desktop apps.",
+   "tag": [
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.76,
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
+   "expires_at": "2026-12-19T00:00:00+00:00",
+   "decision": 1.65,
+   "priority": 6.674453,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [
@@ -6460,6 +6577,15 @@
    "title": "Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.",
    "summary": "The first known wrongful-death lawsuit involving SpaceX’s Grok alleges the AI chatbot fueled a man’s sports-betting addiction.",
    "queued_at": "2026-12-17T17:45:54.052921+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
+   "source": "The Information",
+   "kind": "takes",
+   "title": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply",
+   "summary": "Microsoft ended September with about 38 million paid seats for Microsoft 365 Copilot, a number the company didn’t disclose because it showed sharply slowing growth in its flagship AI product for businesses, according to two people with direct knowledge of the figure. Microsoft had disclosed the paid seat figure in each of its three previous quarterly reports, but didn’t include it in its report in…",
+   "queued_at": "2026-12-17T18:01:34.451547+00:00",
    "long": true
   }
  ],
@@ -7000,36 +7126,6 @@
   "takes": 50
  },
  "triage": {
-  "5c362c3d49b56d6d": {
-   "imp": 1.63,
-   "ai": null,
-   "ts": "2026-12-09T18:01:17.405551+00:00"
-  },
-  "4b1864f487e59a44": {
-   "imp": 0.67,
-   "ai": null,
-   "ts": "2026-12-09T18:01:17.405551+00:00"
-  },
-  "7cc4dbe59d7505c6": {
-   "imp": 2.1,
-   "ai": null,
-   "ts": "2026-12-09T18:01:17.405551+00:00"
-  },
-  "e761496d2471c8e6": {
-   "imp": 0.91,
-   "ai": 0.8,
-   "ts": "2026-12-09T18:01:17.405551+00:00"
-  },
-  "5f4904d937a4793f": {
-   "imp": 1.37,
-   "ai": null,
-   "ts": "2026-12-09T18:01:17.405551+00:00"
-  },
-  "d51a8aa4f9d56e6f": {
-   "imp": 1.34,
-   "ai": null,
-   "ts": "2026-12-09T18:01:17.405551+00:00"
-  },
   "26fafb0f1a652d8a": {
    "imp": 1.52,
    "ai": null,
@@ -28854,6 +28950,51 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-17T17:45:54.052921+00:00"
+  },
+  "3ff809fcd5a654fb": {
+   "imp": 1.5,
+   "ai": 0.85,
+   "ts": "2026-12-17T18:01:34.451547+00:00"
+  },
+  "6c5f962414b29bba": {
+   "imp": 1.74,
+   "ai": null,
+   "ts": "2026-12-17T18:01:34.451547+00:00"
+  },
+  "b7179f5afc54b353": {
+   "imp": 1.65,
+   "ai": null,
+   "ts": "2026-12-17T18:01:34.451547+00:00"
+  },
+  "c054b6ccaaf76928": {
+   "imp": 0.7,
+   "ai": 0.72,
+   "ts": "2026-12-17T18:01:34.451547+00:00"
+  },
+  "0a1fec14b70bd75b": {
+   "imp": 1.44,
+   "ai": 0.99,
+   "ts": "2026-12-17T18:01:34.451547+00:00"
+  },
+  "f4110be563fa6a85": {
+   "imp": 1.0,
+   "ai": null,
+   "ts": "2026-12-17T18:01:34.451547+00:00"
+  },
+  "9f49091739d378b0": {
+   "imp": 1.46,
+   "ai": null,
+   "ts": "2026-12-17T18:01:34.451547+00:00"
+  },
+  "1aebd744c296e539": {
+   "imp": 0.39,
+   "ai": null,
+   "ts": "2026-12-17T18:01:34.451547+00:00"
+  },
+  "0a8b35a711cd9276": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-17T18:01:34.451547+00:00"
   }
  },
  "x_drafts": {
@@ -30771,6 +30912,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T17:45:54.052921+00:00"
+  },
+  "0c735583f4357a38": {
+   "headline": "Microsoft withheld Copilot seat figures as growth slowed",
+   "url": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
+   "post": "Microsoft reached around 38 million paid Microsoft 365 Copilot seats by the end of September, The Information reported. The company did not disclose the number in its latest quarterly report after sharing it in the prior three.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T18:01:34.451547+00:00"
   }
  }
 }
