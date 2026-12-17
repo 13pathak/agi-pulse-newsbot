@@ -1,7 +1,5 @@
 {
  "seen": {
-  "380d729c38792f25": "2026-12-10T18:31:14.847915+00:00",
-  "84b41e3b58a690ab": "2026-12-10T18:31:14.847915+00:00",
   "ce12b257dd3ab10e": "2026-12-10T18:45:48.033132+00:00",
   "1a9b990b6c81fbdc": "2026-12-10T18:45:48.033132+00:00",
   "093e5356094053ea": "2026-12-10T18:45:48.033132+00:00",
@@ -1663,7 +1661,25 @@
   "acb7c61b4a76708d": "2026-12-17T17:45:54.052921+00:00",
   "f4110be563fa6a85": "2026-12-17T18:01:34.451547+00:00",
   "1aebd744c296e539": "2026-12-17T18:01:34.451547+00:00",
-  "0c735583f4357a38": "2026-12-17T18:01:34.451547+00:00"
+  "0c735583f4357a38": "2026-12-17T18:01:34.451547+00:00",
+  "329aa057841bfb64": "2026-12-17T18:31:09.566970+00:00",
+  "2b742380fd162a0b": "2026-12-17T18:31:09.566970+00:00",
+  "513b8a967fa29782": "2026-12-17T18:31:09.566970+00:00",
+  "388a4a6f627fb3a6": "2026-12-17T18:31:09.566970+00:00",
+  "460b149b75d27da1": "2026-12-17T18:31:09.566970+00:00",
+  "e3d5420e9ae74cb3": "2026-12-17T18:31:09.566970+00:00",
+  "efabef45ff8a93ad": "2026-12-17T18:31:09.566970+00:00",
+  "3d57441a6211fb1b": "2026-12-17T18:31:09.566970+00:00",
+  "f39f9165b09b8ddf": "2026-12-17T18:31:09.566970+00:00",
+  "f2a7f59d8cd385b5": "2026-12-17T18:31:09.566970+00:00",
+  "bd3f7bc849b7ce60": "2026-12-17T18:31:09.566970+00:00",
+  "117e77df9afb3f2c": "2026-12-17T18:31:09.566970+00:00",
+  "757e7b3e0a7d766c": "2026-12-17T18:31:09.566970+00:00",
+  "8353171cdda11a1a": "2026-12-17T18:31:09.566970+00:00",
+  "49a39313f4689185": "2026-12-17T18:31:09.566970+00:00",
+  "8a351246812d9d8b": "2026-12-17T18:31:09.566970+00:00",
+  "3ff809fcd5a654fb": "2026-12-17T18:31:09.566970+00:00",
+  "c054b6ccaaf76928": "2026-12-17T18:31:09.566970+00:00"
  },
  "covered": [
   {
@@ -3073,19 +3089,24 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
    "category": "news"
+  },
+  {
+   "headline": "US lawmakers summon Nvidia board over China chip smuggling",
+   "ts": "2026-12-17T18:31:09.566970+00:00",
+   "importance": 7,
+   "decision": 1.92,
+   "support": 0.51,
+   "post": "US lawmakers ordered Nvidia general counsel Tim Teter and multiple board members to testify publicly within six weeks, Bloomberg reported. The hearing forms part of a probe into the illicit flow of advanced AI chips to China.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify",
+   "category": "news"
   }
  ],
  "daily": {
-  "date": "2026-12-17",
-  "count": 62
+  "date": "2026-12-18",
+  "count": 1
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/511079.html": {
-   "title": "安谋科技深度解析Arm Cortex-M42，发布“星辰100e”AIoT原型平台，助力打造AI性能更强的嵌入式设计",
-   "desc": "11月18日，安谋科技（中国）有限公司举办Arm® Cortex®-M CPU新品说明会",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B": {
    "card": "Aion 1.0 Instruct Microsoft Windows Applied Sciences Group Model Description Aion Instruct serves as the foundational Small Language Model (SLM) in the Windows ecosystem, specifically optimized for on-device AI, text and operating system use cases. This 2.3B parameters base model delivers enterprise-grade language understanding and generation capabilities directly at the edge, enabling responsive, private, and cost-effective AI-powered scenarios without requiring constant cloud connectivity. A further optimized version of Aion Instruct, coupled with Microsoft’s content moderation model, will become the Windows OS SLM by the end of January 2027. This Hugging Face version is meant to be an introduction to what’s coming and a way to maximize transparency with our users, as well as welcome their feedback. We are publishing the unquantized model first, to be followed by quantized versions. Model Details - Languages: English, German, Spanish, Portuguese, Italian, French, Chinese, Japanese - License: MIT - Library names: PyTorch, ONNX, GGUF - Task: Text generation - Tags: Summarization, rewriting, chat - Authors: Applied Sciences Group @ Microsoft Windows & Devices - Related GitHub reposi…"
   },
@@ -6069,78 +6090,46 @@
    "desc": "威云创达以空间智能与异构算力底座支撑物理AI落地",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index": {
+   "title": "Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index",
+   "desc": "Pairing Gemini 4 Carbon with a Claude Opus 5.5 critic scores 60, 5 points above Gemini 4 Carbon alone in Antigravity CLI",
+   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/43cb55b46e011b050570e6976169cd7d82a36911-1080x1080.png?w=1200&auto=format",
+   "published": "2026-12-17T00:00:00+00:00"
   }
  },
  "pending": [
   {
-   "id": "49a39313f4689185",
+   "id": "c8e41075ba2c5d72",
    "item": {
-    "id": "49a39313f4689185",
-    "title": "Nvidia Board, Top Attorney Summoned by US Senators to Testify",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify",
-    "source": "Bloomberg",
+    "id": "c8e41075ba2c5d72",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "source": "TechCrunch",
     "image": "",
-    "snippet": "Several Nvidia Corp. board members and the chipmaker’s general counsel Tim Teter were summoned by US lawmakers to appear within the next six weeks at a public hearing as part of an ongoing investigation into the smuggling of advanced chips into China.",
-    "published": "2026-12-17T17:11:42+00:00",
+    "snippet": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+    "published": "2026-12-17T18:09:35+00:00",
     "images": true,
     "category": "news",
     "source_cap": 3
    },
-   "related": [
-    {
-     "id": "8a351246812d9d8b",
-     "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-     "source": "TechCrunch",
-     "image": "",
-     "snippet": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-     "published": "2026-12-17T17:42:57+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    },
-    {
-     "id": "3ff809fcd5a654fb",
-     "title": "Senators Ask Nvidia’s Board and Others to Testify",
-     "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/11/20/multimedia/17lutnick-live-Nvidia-testify/20biz-Nvidia-SEC-kblz-mediumSquareAt3X.jpg",
-     "snippet": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
-     "published": "2026-12-17T17:41:16+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    },
-    {
-     "id": "c054b6ccaaf76928",
-     "title": "'Want to Hear from Bessent, Rubio' on Nvidia Scandal Says Sen. Warren",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-17/want-to-hear-from-bessent-rubio-on-nvidia-sen-warren-video",
-     "source": "Bloomberg",
-     "image": "",
-     "snippet": "Senator Warren, speaking to reporters, says she now wants to hear testimony from Secretary Bessent and Secretary Rubio, both of which Lutnick pointed to variously during today’s testimony. (Source: Bloomberg)",
-     "published": "2026-12-17T17:55:11+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
+   "related": [],
    "importance": 7,
    "urgency": "timely",
-   "headline": "US lawmakers summon Nvidia board over China chip smuggling",
-   "post": "US lawmakers ordered Nvidia general counsel Tim Teter and multiple board members to testify publicly within six weeks, Bloomberg reported. The hearing forms part of a probe into the illicit flow of advanced AI chips to China.",
-   "editor_note": "Bloomberg did not name the specific board members summoned to testify.",
+   "headline": "Lovable platform adds native iOS and Android app building",
+   "post": "Lovable now lets users build, test, and submit native mobile apps to Apple and Google app stores.",
+   "editor_note": "Check exact supported app store submission workflows and pricing changes.",
    "tag": [
-    "Nvidia",
-    "Tim Teter"
+    "Lovable"
    ],
    "region": "global",
-   "support": 0.51,
-   "published_at": "2026-12-17T17:11:42+00:00",
-   "first_seen_at": "2026-12-17T17:31:09.564697+00:00",
-   "expires_at": "2026-12-19T05:11:42+00:00",
-   "decision": 1.92,
-   "priority": 7.656998,
-   "selection_reason": "Time-sensitive story; waiting 0.7h"
+   "support": 0.98,
+   "published_at": "2026-12-17T18:09:35+00:00",
+   "first_seen_at": "2026-12-17T18:31:09.566970+00:00",
+   "expires_at": "2026-12-19T06:09:35+00:00",
+   "decision": 1.82,
+   "priority": 7.596678,
+   "selection_reason": "Time-sensitive story"
   },
   {
    "id": "6c5f962414b29bba",
@@ -6171,7 +6160,7 @@
    "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
    "expires_at": "2026-12-19T06:00:31+00:00",
    "decision": 1.74,
-   "priority": 7.587916,
+   "priority": 7.596632,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -6204,8 +6193,8 @@
    "first_seen_at": "2026-12-17T17:45:54.052921+00:00",
    "expires_at": "2026-12-19T05:41:20+00:00",
    "decision": 1.49,
-   "priority": 7.512028,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
+   "priority": 7.520743,
+   "selection_reason": "Time-sensitive story; waiting 0.8h"
   },
   {
    "id": "0a1fec14b70bd75b",
@@ -6237,7 +6226,7 @@
    "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
    "expires_at": "2026-12-19T03:57:00+00:00",
    "decision": 1.44,
-   "priority": 7.430732,
+   "priority": 7.439448,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -6282,38 +6271,11 @@
    "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
    "expires_at": "2026-12-19T00:00:00+00:00",
    "decision": 1.65,
-   "priority": 6.68454,
+   "priority": 6.694999,
    "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [
-  {
-   "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
-   "source": "Analytics India Magazine",
-   "kind": "takes",
-   "title": "MapmyIndia Maker Launches 3D AI World Platform on Mappls",
-   "summary": "CE Info Systems, the company behind MapmyIndia, has launched Mappls World, a 3D mapping and navigation platform powered by what the company describes as a foundational World Model of the physical environment. The platform is being rolled out as a limited, invite-only beta, starting with its web version. Mappls World combines a 3D representation of the Earth with real-time visual and voice navigati…",
-   "queued_at": "2026-12-17T06:31:06.722612+00:00",
-   "long": true
-  },
-  {
-   "url": "https://36kr.com/newsflashes/4115890325128969?f=rss",
-   "source": "36Kr",
-   "kind": "takes",
-   "title": "VAST新一代旗舰AI 3D大模型Tripo H3.5发布",
-   "summary": "36氪获悉，近日，人工智能公司VAST正式发布新一代旗舰AI 3D大模型Tripo H3.5。据了解，相较于上一代模型，H3.5在几何细节、复杂结构还原、材质表现及不可见部位推断等方面实现提升，生成网格更加完整，可直接进入3D打印切片和数字资产生产流程。",
-   "queued_at": "2026-12-17T06:45:47.253114+00:00",
-   "long": true
-  },
-  {
-   "url": "https://huggingface.co/apple/FLiTo",
-   "source": "Hugging Face Models",
-   "kind": "takes",
-   "title": "apple releases FLiTo on Hugging Face",
-   "summary": "Open model apple/FLiTo by apple. Task: image-to-3d. Likes: 62. Model card: FLiTo: Fast High-Fidelity 3D Generation via Image Supervision Paper · Project page · Code FLiTo is a fast one-step image-to-3D model: it takes 0.2 s on B200 and 3.2 s on a MacBook with M5 Max. We design novel losses that retain the high quality of LiTo (Surface Light Field Tokenization, ICLR 2026) during distillation. FLiTo generates the latent tokens of LiTo's tokenizer, which decodes them into 3D Gaussians with view-dependent appearance, and into meshes. Files Runtime is from an input image to 3D Gaussians: generating the latent tokens plus decoding them into 3D Gaussians, averaged over 50 Objaverse objects. It excludes background removal and saving the result. All the generators take 518 x 518 input images. The files leave out what the code builds itself whenever it creates a model: Meta's stock DINOv2, the generators' image encoder, which it downloads through torch.hub, and the tokenizer's LPIPS training loss. How to use Set up the code first, on a Mac or on Linux with an NVIDIA GPU; see the GitHub README. The demo and the training recipes download the checkpoints they need from this repo, each file once, into artifacts/checkpoints/ . This starts the demo with FLiTo 1-step: bas…",
-   "queued_at": "2026-12-17T07:01:22.715924+00:00",
-   "long": true
-  },
   {
    "url": "https://36kr.com/newsflashes/4116053326939913?f=rss",
    "source": "36Kr",
@@ -7108,54 +7070,17 @@
   "https://36kr.com/newsflashes/4115713474791169?f=rss": "2026-12-17T03:16:00.590649+00:00",
   "https://36kr.com/newsflashes/4115724794480391?f=rss": "2026-12-17T03:31:07.934203+00:00",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/character-ai-gets-court-approval-to-sell-its-business-for-25-million/articleshow/136807870.cms": "2026-12-17T03:45:46.271076+00:00",
-  "https://36kr.com/newsflashes/4115754297116167?f=rss": "2026-12-17T04:15:50.054653+00:00"
+  "https://36kr.com/newsflashes/4115754297116167?f=rss": "2026-12-17T04:15:50.054653+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify": "2026-12-17T18:31:09.566970+00:00",
+  "https://36kr.com/newsflashes/4115890325128969?f=rss": "2026-12-17T18:32:49.110045+00:00",
+  "https://huggingface.co/apple/FLiTo": "2026-12-17T18:32:49.110045+00:00"
  },
  "details_daily": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "count": 0,
-  "takes": 50
+  "takes": 3
  },
  "triage": {
-  "47fc7aab10293ab0": {
-   "imp": 2.03,
-   "ai": 0.91,
-   "ts": "2026-12-09T18:31:06.362593+00:00"
-  },
-  "f7dad23ebb3da7f5": {
-   "imp": 0.14,
-   "ai": null,
-   "ts": "2026-12-09T18:31:06.362593+00:00"
-  },
-  "7d3a8b5df23ed8c7": {
-   "imp": 1.73,
-   "ai": 0.95,
-   "ts": "2026-12-09T18:31:06.362593+00:00"
-  },
-  "f53e15ede8252cfd": {
-   "imp": 1.86,
-   "ai": 0.94,
-   "ts": "2026-12-09T18:31:06.362593+00:00"
-  },
-  "f4bcdbf37d8a3bda": {
-   "imp": 1.14,
-   "ai": 0.79,
-   "ts": "2026-12-09T18:31:06.362593+00:00"
-  },
-  "7e849a90f532420a": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-09T18:31:06.362593+00:00"
-  },
-  "074a3100c2eb7fae": {
-   "imp": 0.22,
-   "ai": 0.11,
-   "ts": "2026-12-09T18:31:06.362593+00:00"
-  },
-  "d30061b19e57a765": {
-   "imp": 1.92,
-   "ai": 0.83,
-   "ts": "2026-12-09T18:31:06.362593+00:00"
-  },
   "866e7537c4e69888": {
    "imp": 1.98,
    "ai": 0.95,
@@ -29055,37 +28980,34 @@
    "imp": 0.26,
    "ai": 0.09,
    "ts": "2026-12-17T18:16:05.924889+00:00"
+  },
+  "e3d7346ce673ea20": {
+   "imp": 0.25,
+   "ai": 0.13,
+   "ts": "2026-12-17T18:31:09.566970+00:00"
+  },
+  "460b149b75d27da1": {
+   "imp": 2.15,
+   "ai": null,
+   "ts": "2026-12-17T18:31:09.566970+00:00"
+  },
+  "f2a7f59d8cd385b5": {
+   "imp": 1.22,
+   "ai": null,
+   "ts": "2026-12-17T18:31:09.566970+00:00"
+  },
+  "329aa057841bfb64": {
+   "imp": 2.08,
+   "ai": null,
+   "ts": "2026-12-17T18:31:09.566970+00:00"
+  },
+  "388a4a6f627fb3a6": {
+   "imp": 1.21,
+   "ai": null,
+   "ts": "2026-12-17T18:31:09.566970+00:00"
   }
  },
  "x_drafts": {
-  "2d4f65ef776e4ae3": {
-   "headline": "Claude now lets you create widgets on iOS and Android | TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Anthropic rolled out custom widget generation for Claude on mobile devices. Giving users mini-apps without app store approval sounds great, but relying on connected sites as a knowledge base will likely lead to broken UI elements when target web layouts change.",
-    "Anthropic now lets Claude build custom mobile widgets from prompts, but there is no word on execution speed or real-time data limits.",
-    "Anthropic's new feature lets Claude build mobile home screen widgets from prompts. Bypassing app stores is useful, but whether non-technical users can prompt reliable mini-apps is still unproven."
-   ],
-   "lead": "take",
-   "photo": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024",
-   "ts": "2026-12-15T18:31:33.937557+00:00"
-  },
-  "2229bd3c063a0ba2": {
-   "headline": "Tesla gets EU approval for ‘hands-off’ driving technology",
-   "url": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Which safety tests did regulators review? Countries representing two-thirds of the EU population just approved Tesla to roll out hands-off driving software. Approval doesn't equal real-world reliability.",
-    "Tesla secured EU approval for hands-off driving software. National regulators across member states could still delay local rollouts.",
-    "Tesla winning EU approval for hands-off driving with two-thirds population backing won't instantly fix driver oversight concerns."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T18:31:33.937557+00:00"
-  },
   "ae32fbd774cb5e7f": {
    "headline": "Google DeepMind releases Lyria 4 music generation model",
    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -30981,6 +30903,47 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T18:01:34.451547+00:00"
+  },
+  "49a39313f4689185": {
+   "headline": "US lawmakers summon Nvidia board over China chip smuggling",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify",
+   "post": "US lawmakers ordered Nvidia general counsel Tim Teter and multiple board members to testify publicly within six weeks, Bloomberg reported. The hearing forms part of a probe into the illicit flow of advanced AI chips to China.",
+   "takes": [
+    "Nvidia general counsel Tim Teter was summoned by the Senate Banking Committee over illegal chip exports. Since Teter's previous House statements contradicted CEO Jensen Huang's public account, I doubt Nvidia's leadership can present a unified defense under oath.",
+    "Senate leaders calling Nvidia Chairman Harvey Jones to testify on illegal chip exports shows export controls lack real enforcement tools.",
+    "The Senate Banking Committee called Nvidia Chairman Harvey Jones to testify in January about smuggled AI chips. What the request omits is who verified the informal administration clearance."
+   ],
+   "lead": "take",
+   "photo": "https://static01.nyt.com/images/2026/11/20/multimedia/17lutnick-live-Nvidia-testify/20biz-Nvidia-SEC-kblz-mediumSquareAt3X.jpg",
+   "ts": "2026-12-17T18:31:09.566970+00:00"
+  },
+  "50d68e84803f9b06": {
+   "headline": "VAST新一代旗舰AI 3D大模型Tripo H3.5发布",
+   "url": "https://36kr.com/newsflashes/4115890325128969?f=rss",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Direct slicing from raw AI output is hard to believe until tested on tight tolerances. VAST just released Tripo H3.5, claiming its generated 3D meshes are complete enough to skip cleanup and head straight into printing or asset production.",
+    "VAST launching Tripo H3.5 with direct 3D printing slicing support sounds promising, but AI-generated geometry usually falls apart on thin mechanical walls.",
+    "VAST released Tripo H3.5 with better surface materials, but predicting hidden geometry reliably without human review is still unproven."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T18:32:49.110045+00:00"
+  },
+  "08e1a3e2b1b5a7d0": {
+   "headline": "apple/FLiTo · Hugging Face",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Apple released FLiTo to generate 3D Gaussians from a single 518 x 518 image in 0.2 seconds. Game developers get fast asset drafting, but the non-commercial license on default dependencies stops commercial deployment.",
+    "Apple released FLiTo to generate 3D Gaussians in 0.2 seconds on B200 GPUs, but reliance on non-commercial background removers limits real use.",
+    "Apple released FLiTo, an image-to-3D model that generates 3D Gaussians in 0.2 seconds on an NVIDIA B200. That is a massive drop from its 25-step teacher model, which takes 5.1 seconds on the same hardware and 188 seconds on Apple hardware."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/apple/FLiTo.png",
+   "ts": "2026-12-17T18:32:49.110045+00:00"
   }
  }
 }
