@@ -1,10 +1,5 @@
 {
  "seen": {
-  "0a858c58a6fe9e3a": "2026-12-10T15:31:21.648942+00:00",
-  "af0d78f4ca50c825": "2026-12-10T15:31:21.648942+00:00",
-  "8474899cf0fe0912": "2026-12-10T15:31:21.648942+00:00",
-  "f85277cb2d32998b": "2026-12-10T15:31:21.648942+00:00",
-  "bf9a3e51bbb98c02": "2026-12-10T15:31:21.648942+00:00",
   "349bca1a08ccae47": "2026-12-10T15:45:50.462986+00:00",
   "39bd7ed19a5f435f": "2026-12-10T16:01:17.760883+00:00",
   "dae19261a58f6d66": "2026-12-10T16:01:17.760883+00:00",
@@ -1675,17 +1670,6 @@
  },
  "covered": [
   {
-   "headline": "UK orders Meta to permit rival AI agents on WhatsApp",
-   "ts": "2026-12-15T15:31:09.375153+00:00",
-   "importance": 8,
-   "decision": 1.99,
-   "support": 0.95,
-   "post": "Britain's competition regulator has ordered Meta to allow rival AI agents to use its WhatsApp messaging platform amid an ongoing dominance investigation.",
-   "source": "The Economic Times",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/uk-orders-meta-to-let-rival-ai-agents-on-whatsapp/articleshow/136764161.cms",
-   "category": "news"
-  },
-  {
    "headline": "Irregular reaches 1.5 billion dollar valuation in new funding",
    "ts": "2026-12-15T15:45:52.268306+00:00",
    "importance": 8,
@@ -3077,9 +3061,6 @@
   "count": 55
  },
  "pages": {
-  "https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft": {
-   "card": "Model Overview Description: The NVIDIA Qwen3.5-4B-Qwen3.8-27B-Draft model is an external draft model for Qwen’s Qwen3.8-27B – a complete language model rather than a draft head, sharing the target's tokenizer and vocabulary. It proposes blocks of candidate tokens which Qwen3.8-27B verifies by rejection sampling, reducing decode latency without changing the target's output distribution. Trained with NVIDIA Model Optimizer in external speculative decoding mode. This model is ready for commercial or non-commercial use. License/Terms of Use: GOVERNING DOWNLOAD TERMS: Use of this model is governed by the NVIDIA Open Model Agreement. ADDITIONAL INFORMATION : The Qwen3.5-4B draft base is governed by the Apache 2.0 License. Qwen3.5-4B . The Qwen3.8-27B target model is governed by the Apache 2.0 License. Qwen3.8-27B . Deployment Geography: Global Use Case: Developers and inference providers serving Qwen3.8-27B who want lower decode latency through speculative decoding. Recommended for this target. Release Date: Huggingface 11/17/2026 via https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft References NVIDIA Model Optimizer: https://github.com/NVIDIA/Model-Optimizer Model Architecture:…"
-  },
   "https://huggingface.co/blog/rumble-2-flash": {
    "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
    "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
@@ -6068,6 +6049,13 @@
    "desc": "Salesforce has debuted at #1 on the Artificial Analysis Decision Index v2.1, with Koa Decisions (Preview) scoring 81",
    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/ec2188ec5570fb9e33119db904740ffc86c07b44-1200x1200.png?w=1200&auto=format",
    "published": "2026-12-17T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/smolswarm": {
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+   "published": "2026-12-17T00:00:00.794000+00:00",
+   "excerpt": "We show how a simple training recipe can turn open models into effective teammates, matching the performance of larger swarms with a fraction of the tokens. In an agent swarm, multiple agents work towards a common goal in parallel, exploring different approaches and building on each other's findings. While this allows swarms to tackle complex problems faster, the number of tokens consumed can quickly add up. For example, it took 1,000 agents nearly half a trillion tokens to build PyBot, a pure Python chatbot that rivaled SmolLM-360M on everyday conversations. That's a lot of tokens! At this scale, token efficiency becomes a critical question. How much of what we achieve by scaling the number of agents could we achieve by training them to collaborate more effectively? To investigate this qu…"
   }
  },
  "pending": [
@@ -6101,7 +6089,7 @@
    "first_seen_at": "2026-12-17T15:15:59.114391+00:00",
    "expires_at": "2026-12-19T03:01:50+00:00",
    "decision": 1.98,
-   "priority": 8.153448,
+   "priority": 8.162207,
    "selection_reason": "Time-sensitive story; India story, few accounts cover it"
   }
  ],
@@ -6919,26 +6907,6 @@
   "takes": 50
  },
  "triage": {
-  "12ad480e3b515878": {
-   "imp": 1.55,
-   "ai": null,
-   "ts": "2026-12-09T15:31:07.523594+00:00"
-  },
-  "f176fe470c1fa6b0": {
-   "imp": 1.43,
-   "ai": null,
-   "ts": "2026-12-09T15:31:07.523594+00:00"
-  },
-  "57d69d276c8a8d8a": {
-   "imp": 0.68,
-   "ai": 0.53,
-   "ts": "2026-12-09T15:31:07.523594+00:00"
-  },
-  "26170fca34d3e12c": {
-   "imp": 0.39,
-   "ai": 0.37,
-   "ts": "2026-12-09T15:31:07.523594+00:00"
-  },
   "01b19eb7b9b8e746": {
    "imp": 2.04,
    "ai": 0.95,
@@ -28748,18 +28716,49 @@
    "imp": 0.43,
    "ai": 0.12,
    "ts": "2026-12-17T15:15:59.114391+00:00"
+  },
+  "dd7959584f006e0f": {
+   "imp": 1.33,
+   "ai": null,
+   "ts": "2026-12-17T15:31:07.250181+00:00"
+  },
+  "df0f0f3de217d295": {
+   "imp": 1.12,
+   "ai": null,
+   "ts": "2026-12-17T15:31:07.250181+00:00"
+  },
+  "ad1c79490784b311": {
+   "imp": 0.51,
+   "ai": 0.89,
+   "ts": "2026-12-17T15:31:07.250181+00:00"
+  },
+  "f1f67b2278d56095": {
+   "imp": 1.61,
+   "ai": 0.95,
+   "ts": "2026-12-17T15:31:07.250181+00:00"
+  },
+  "69b5b5f942b03065": {
+   "imp": 0.62,
+   "ai": 0.68,
+   "ts": "2026-12-17T15:31:07.250181+00:00"
+  },
+  "beff4ddb6a06b4c2": {
+   "imp": 1.52,
+   "ai": 0.75,
+   "ts": "2026-12-17T15:31:07.250181+00:00"
+  },
+  "824bc9422260b81c": {
+   "imp": 1.1,
+   "ai": null,
+   "ts": "2026-12-17T15:31:07.250181+00:00"
+  },
+  "ec4cde28f13847a0": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-17T15:31:07.250181+00:00"
   }
  },
  "x_drafts": {
-  "6b30b654d2673d05": {
-   "headline": "UK orders Meta to permit rival AI agents on WhatsApp",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/uk-orders-meta-to-let-rival-ai-agents-on-whatsapp/articleshow/136764161.cms",
-   "post": "Britain's competition regulator has ordered Meta to allow rival AI agents to use its WhatsApp messaging platform amid an ongoing dominance investigation.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T15:31:09.375153+00:00"
-  },
   "87a4a9ae55c4f2ec": {
    "headline": "Irregular reaches 1.5 billion dollar valuation in new funding",
    "url": "https://www.bloomberg.com/news/articles/2026-12-15/irregular-triples-valuation-to-1-5-billion-in-fundraising",
