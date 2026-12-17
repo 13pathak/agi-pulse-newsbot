@@ -1,9 +1,5 @@
 {
  "seen": {
-  "13a91f68b74772b9": "2026-12-10T06:31:01.104829+00:00",
-  "4a9eab566bb6306e": "2026-12-10T06:31:01.104829+00:00",
-  "26a3ceca0972536f": "2026-12-10T06:31:01.104829+00:00",
-  "662e3f8a8fdea293": "2026-12-10T06:31:01.104829+00:00",
   "50bfcf8452fdad01": "2026-12-10T06:45:47.045123+00:00",
   "ff015694129bc795": "2026-12-10T06:45:47.045123+00:00",
   "cf9ca9ce9d75f4dd": "2026-12-10T06:45:47.045123+00:00",
@@ -1681,20 +1677,13 @@
   "6adeb816896ff62c": "2026-12-17T06:15:48.387662+00:00",
   "baa0a1be3c8454c5": "2026-12-17T06:15:48.387662+00:00",
   "559fc16076293982": "2026-12-17T06:15:48.387662+00:00",
-  "fe8c24078afc057c": "2026-12-17T06:15:48.387662+00:00"
+  "fe8c24078afc057c": "2026-12-17T06:15:48.387662+00:00",
+  "9c87a9152abe1f29": "2026-12-17T06:31:06.722612+00:00",
+  "e9931155ae78ac73": "2026-12-17T06:31:06.722612+00:00",
+  "a291124729b2d1de": "2026-12-17T06:31:06.722612+00:00",
+  "619e4f0a025843c3": "2026-12-17T06:31:06.722612+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic declines to give full safety report to UK parliament",
-   "ts": "2026-12-15T06:31:06.763099+00:00",
-   "importance": 7,
-   "decision": 1.8,
-   "support": 0.76,
-   "post": "Anthropic missed a second deadline to submit an unredacted third-party AI safety evaluation report to the UK Parliament's Business and Trade Committee. The panel said it may ask government ministers to intervene.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4113106175247874?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Oracle quarterly cloud sales more than double",
    "ts": "2026-12-15T07:01:24.342258+00:00",
@@ -3014,19 +3003,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4115918998832901?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "MapmyIndia maker launches Mappls World 3D AI platform",
+   "ts": "2026-12-17T06:31:06.722612+00:00",
+   "importance": 8,
+   "decision": 2.55,
+   "support": 0.99,
+   "post": "CE Info Systems has launched Mappls World, a 3D mapping and navigation platform powered by a foundational world model. The platform is currently rolling out in a limited invite-only web beta.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 31
+  "count": 32
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/510916.html": {
-   "title": "全球首个医疗健康AI独立评测与分析平台InclusionMed正式上线",
-   "desc": "近日，全球首个医疗健康 AI 独立评测与分析平台InclusionMed 正式上线",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/510914.html": {
    "title": "GPT-6.2难产！OpenAI怕了",
    "desc": "OpenAI也终于活成了2022年谷歌的样子",
@@ -6015,6 +6009,9 @@
    "desc": "",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://huggingface.co/apple/FLiTo": {
+   "card": "FLiTo: Fast High-Fidelity 3D Generation via Image Supervision Paper · Project page · Code FLiTo is a fast one-step image-to-3D model: it takes 0.2 s on B200 and 3.2 s on a MacBook with M5 Max. We design novel losses that retain the high quality of LiTo (Surface Light Field Tokenization, ICLR 2026) during distillation. FLiTo generates the latent tokens of LiTo's tokenizer, which decodes them into 3D Gaussians with view-dependent appearance, and into meshes. Files Runtime is from an input image to 3D Gaussians: generating the latent tokens plus decoding them into 3D Gaussians, averaged over 50 Objaverse objects. It excludes background removal and saving the result. All the generators take 518 x 518 input images. The files leave out what the code builds itself whenever it creates a model: Meta's stock DINOv2, the generators' image encoder, which it downloads through torch.hub, and the tokenizer's LPIPS training loss. How to use Set up the code first, on a Mac or on Linux with an NVIDIA GPU; see the GitHub README. The demo and the training recipes download the checkpoints they need from this repo, each file once, into artifacts/checkpoints/ . This starts the demo with FLiTo 1-step: bas…"
   }
  },
  "pending": [
@@ -6048,8 +6045,42 @@
    "first_seen_at": "2026-12-17T06:15:48.387662+00:00",
    "expires_at": "2026-12-18T17:53:03+00:00",
    "decision": 1.53,
-   "priority": 7.999465,
+   "priority": 8.008322,
    "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+  },
+  {
+   "id": "5d22a5e8a6802646",
+   "item": {
+    "id": "5d22a5e8a6802646",
+    "title": "apple releases FLiTo on Hugging Face",
+    "url": "https://huggingface.co/apple/FLiTo",
+    "source": "Hugging Face Models",
+    "kind": "model",
+    "snippet": "Open model apple/FLiTo by apple. Task: image-to-3d. Likes: 62. Model card: FLiTo: Fast High-Fidelity 3D Generation via Image Supervision Paper · Project page · Code FLiTo is a fast one-step image-to-3D model: it takes 0.2 s on B200 and 3.2 s on a MacBook with M5 Max. We design novel losses that retain the high quality of LiTo (Surface Light Field Tokenization, ICLR 2026) during distillation. FLiTo generates the latent tokens of LiTo's tokenizer, which decodes them into 3D Gaussians with view-dependent appearance, and into meshes. Files Runtime is from an input image to 3D Gaussians: generating the latent tokens plus decoding them into 3D Gaussians, averaged over 50 Objaverse objects. It excludes background removal and saving the result. All the generators take 518 x 518 input images. The files leave out what the code builds itself whenever it creates a model: Meta's stock DINOv2, the generators' image encoder, which it downloads through torch.hub, and the tokenizer's LPIPS training loss. How to use Set up the code first, on a Mac or on Linux with an NVIDIA GPU; see the GitHub README. The demo and the training recipes download the checkpoints they need from this repo, each file once, into artifacts/checkpoints/ . This starts the demo with FLiTo 1-step: bas…",
+    "published": "2026-12-14T20:22:01+00:00",
+    "trend": 60,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/apple/FLiTo.png",
+    "images": true,
+    "category": "model",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Apple releases FLiTo image-to-3D model on Hugging Face",
+   "post": "Apple has released FLiTo, a one-step image-to-3D model on Hugging Face. The model processes inputs in 0.2 seconds on an NVIDIA B200 and 3.2 seconds on a MacBook with an M5 Max chip.",
+   "editor_note": "Check exact license terms and dependencies specified in the model card.",
+   "tag": [
+    "Apple"
+   ],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-14T20:22:01+00:00",
+   "first_seen_at": "2026-12-17T06:31:06.722612+00:00",
+   "expires_at": "2026-12-21T20:22:01+00:00",
+   "decision": 1.58,
+   "priority": 6.680526,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [
@@ -6096,6 +6127,15 @@
    "title": "HappyWan上线一周，阿里MaaS ARR突破300亿元",
    "summary": "36氪获悉，在新模型HappyWan的推动下，阿里巴巴MaaS ARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标（至2027年3月底）。HappyWan上线后，阿里视频模型单日收入一周时间暴增250%。",
    "queued_at": "2026-12-17T06:15:48.387662+00:00",
+   "long": true
+  },
+  {
+   "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+   "source": "Analytics India Magazine",
+   "kind": "takes",
+   "title": "MapmyIndia Maker Launches 3D AI World Platform on Mappls",
+   "summary": "CE Info Systems, the company behind MapmyIndia, has launched Mappls World, a 3D mapping and navigation platform powered by what the company describes as a foundational World Model of the physical environment. The platform is being rolled out as a limited, invite-only beta, starting with its web version. Mappls World combines a 3D representation of the Earth with real-time visual and voice navigati…",
+   "queued_at": "2026-12-17T06:31:06.722612+00:00",
    "long": true
   }
  ],
@@ -6655,41 +6695,6 @@
   "takes": 50
  },
  "triage": {
-  "6a41da00341f4a3c": {
-   "imp": 1.48,
-   "ai": 0.93,
-   "ts": "2026-12-09T06:31:02.056500+00:00"
-  },
-  "a513951a9768fbba": {
-   "imp": 1.82,
-   "ai": 0.97,
-   "ts": "2026-12-09T06:31:02.056500+00:00"
-  },
-  "6f9595a42df0d673": {
-   "imp": 1.15,
-   "ai": 0.63,
-   "ts": "2026-12-09T06:31:02.056500+00:00"
-  },
-  "6988d1b37a612a35": {
-   "imp": 0.18,
-   "ai": 0.04,
-   "ts": "2026-12-09T06:31:02.056500+00:00"
-  },
-  "f00f4e4a9a8f57ed": {
-   "imp": 0.35,
-   "ai": 0.07,
-   "ts": "2026-12-09T06:31:02.056500+00:00"
-  },
-  "556bf7aa73a7c155": {
-   "imp": 0.16,
-   "ai": 0.04,
-   "ts": "2026-12-09T06:31:02.056500+00:00"
-  },
-  "98bd902ffb1b982a": {
-   "imp": 0.17,
-   "ai": 0.02,
-   "ts": "2026-12-09T06:31:02.056500+00:00"
-  },
   "fbb2ddf61e33bca2": {
    "imp": 2.09,
    "ai": 0.93,
@@ -28394,22 +28399,59 @@
    "imp": 1.19,
    "ai": 0.2,
    "ts": "2026-12-17T06:15:48.387662+00:00"
+  },
+  "9c87a9152abe1f29": {
+   "imp": 1.26,
+   "ai": 0.95,
+   "ts": "2026-12-17T06:31:06.722612+00:00"
+  },
+  "619e4f0a025843c3": {
+   "imp": 2.55,
+   "ai": 0.98,
+   "ts": "2026-12-17T06:31:06.722612+00:00"
+  },
+  "5d22a5e8a6802646": {
+   "imp": 1.58,
+   "ai": null,
+   "ts": "2026-12-17T06:31:06.722612+00:00"
+  },
+  "65f444d6533a1cdb": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T06:31:06.722612+00:00"
+  },
+  "e712807ae645d4a2": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T06:31:06.722612+00:00"
+  },
+  "c4637047f2e6a443": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-17T06:31:06.722612+00:00"
+  },
+  "2b4ee7e500bc27b4": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T06:31:06.722612+00:00"
+  },
+  "952fdd7ede249503": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T06:31:06.722612+00:00"
+  },
+  "b866d439b90e3ce8": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T06:31:06.722612+00:00"
+  },
+  "95fcc8a30a0d3b0c": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-17T06:31:06.722612+00:00"
   }
  },
  "x_drafts": {
-  "76d8325473a91481": {
-   "headline": "Anthropic declines to give full safety report to UK parliament",
-   "url": "https://36kr.com/newsflashes/4113106175247874?f=rss",
-   "post": "Anthropic missed a second deadline to submit an unredacted third-party AI safety evaluation report to the UK Parliament's Business and Trade Committee. The panel said it may ask government ministers to intervene.",
-   "takes": [
-    "Anthropic missed a second deadline from the UK Parliament Business and Trade Committee to hand over a full safety evaluation. Hard to see how voluntary oversight works here.",
-    "The UK Parliament Business and Trade Committee might pull in government ministers after Anthropic withheld an unedited safety audit. No word on what specific redactions worried them.",
-    "Voluntary safety commitments lack teeth. Anthropic just proved it by ignoring a second deadline from the UK Parliament Business and Trade Committee to hand over an unedited report."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T06:31:06.763099+00:00"
-  },
   "6d520137186b38da": {
    "headline": "Oracle quarterly cloud sales more than double",
    "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video",
@@ -30313,6 +30355,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T06:15:48.387662+00:00"
+  },
+  "619e4f0a025843c3": {
+   "headline": "MapmyIndia maker launches Mappls World 3D AI platform",
+   "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+   "post": "CE Info Systems has launched Mappls World, a 3D mapping and navigation platform powered by a foundational world model. The platform is currently rolling out in a limited invite-only web beta.",
+   "takes": [],
+   "lead": "take",
+   "photo": "http://www.bing.com/th?id=ONUT.mOcGW__XDzyoLlPKehLXyA&pid=News&w=1200&h=628&c=7",
+   "ts": "2026-12-17T06:31:06.722612+00:00"
   }
  }
 }
