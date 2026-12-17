@@ -1,6 +1,5 @@
 {
  "seen": {
-  "63ac3dcd4812ec53": "2026-12-10T21:15:49.295880+00:00",
   "8d1d48ee03e46f29": "2026-12-10T21:31:09.639509+00:00",
   "2428f0133924e16a": "2026-12-10T21:31:09.639509+00:00",
   "81558f0d65648e36": "2026-12-10T21:31:09.639509+00:00",
@@ -1682,20 +1681,12 @@
   "c8e41075ba2c5d72": "2026-12-17T20:45:55.071790+00:00",
   "309c84e12d388005": "2026-12-17T21:01:43.604881+00:00",
   "f5bb7c120a91d1c9": "2026-12-17T21:01:43.604881+00:00",
-  "6c5f962414b29bba": "2026-12-17T21:01:43.604881+00:00"
+  "6c5f962414b29bba": "2026-12-17T21:01:43.604881+00:00",
+  "f17cd330eb807852": "2026-12-17T21:15:52.236673+00:00",
+  "c670bb9dd1d91ca4": "2026-12-17T21:15:52.236673+00:00",
+  "dfab742cb5743ddb": "2026-12-17T21:15:52.236673+00:00"
  },
  "covered": [
-  {
-   "headline": "Gradium Phonon open-sources smaller text-to-speech models",
-   "ts": "2026-12-15T21:15:47.872003+00:00",
-   "importance": 7,
-   "decision": 1.36,
-   "support": 0.87,
-   "post": "Gradium open-sourced three text-to-speech models ranging from 11.5 MB to 22 MB in size. The 13M parameter model recorded a word error rate of 1.83 percent on test sentences.",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/phonon-small",
-   "category": "primary"
-  },
   {
    "headline": "Hugging Face releases Diffusers.js for browser-based AI generation",
    "ts": "2026-12-15T21:31:13.133006+00:00",
@@ -3103,11 +3094,22 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
    "category": "news"
+  },
+  {
+   "headline": "Arm and Anthropic expand Model Hardware Standard",
+   "ts": "2026-12-17T21:15:52.236673+00:00",
+   "importance": 7,
+   "decision": 1.49,
+   "support": 0.98,
+   "post": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard to robotics and industrial automation. An open-source release is scheduled for the first half of 2027.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://www.qbitai.com/2026/11/511679.html": {
@@ -6107,39 +6109,6 @@
  },
  "pending": [
   {
-   "id": "dfab742cb5743ddb",
-   "item": {
-    "id": "dfab742cb5743ddb",
-    "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-    "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-    "source": "The Decoder",
-    "image": "",
-    "snippet": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal Robots are already testing MHS, with an open-source release planned for the first half of 2027. The article Arm and Anthr…",
-    "published": "2026-12-17T17:41:20+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Arm and Anthropic expand Model Hardware Standard",
-   "post": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard to robotics and industrial automation. An open-source release is scheduled for the first half of 2027.",
-   "editor_note": "Check which companies are currently testing the standard and confirm the open-source release window.",
-   "tag": [
-    "Arm",
-    "Anthropic"
-   ],
-   "region": "global",
-   "support": 0.98,
-   "published_at": "2026-12-17T17:41:20+00:00",
-   "first_seen_at": "2026-12-17T17:45:54.052921+00:00",
-   "expires_at": "2026-12-19T05:41:20+00:00",
-   "decision": 1.49,
-   "priority": 7.607877,
-   "selection_reason": "Time-sensitive story; waiting 3.3h"
-  },
-  {
    "id": "0a1fec14b70bd75b",
    "item": {
     "id": "0a1fec14b70bd75b",
@@ -6169,8 +6138,8 @@
    "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
    "expires_at": "2026-12-19T03:57:00+00:00",
    "decision": 1.44,
-   "priority": 7.526582,
-   "selection_reason": "Time-sensitive story; waiting 3.0h"
+   "priority": 7.534767,
+   "selection_reason": "Time-sensitive story; waiting 3.2h"
   },
   {
    "id": "9f49091739d378b0",
@@ -6214,29 +6183,11 @@
    "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
    "expires_at": "2026-12-19T00:00:00+00:00",
    "decision": 1.65,
-   "priority": 6.799559,
-   "selection_reason": "Editorial importance; waiting 3.0h"
+   "priority": 6.809381,
+   "selection_reason": "Editorial importance; waiting 3.2h"
   }
  ],
  "details_queue": [
-  {
-   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-   "source": "The Decoder",
-   "kind": "takes",
-   "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-   "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a specialized model like π1 can compete with fast general-purpose agents like OpenAI's Skydive. The article Physical Inte…",
-   "queued_at": "2026-12-17T15:15:59.114391+00:00",
-   "long": true
-  },
-  {
-   "url": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january",
-   "source": "YourStory",
-   "kind": "takes",
-   "title": "Dream11 to relaunch as AI-powered sports platform in January",
-   "summary": "Dream11 will launch a revamped version of its platform in mid-January 2027, moving away from gaming to become an artificial intelligence-powered platform for sports fans and content creators, Co-founder Harsh Jain said on Thursday. “We @Dream11 have always been only about Sports. Super excited for the new D11, which will pivot away from gaming, as an AI Platform for sports fans & creators!!!” Jain…",
-   "queued_at": "2026-12-17T16:15:54.545662+00:00",
-   "long": true
-  },
   {
    "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
    "source": "The New York Times",
@@ -6851,39 +6802,17 @@
   "https://elevenlabs.io/blog/eleven-lipsync": "2026-12-17T20:47:14.747732+00:00",
   "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app": "2026-12-17T21:01:43.604881+00:00",
   "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses": "2026-12-17T21:02:21.743053+00:00",
-  "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html": "2026-12-17T21:02:21.743053+00:00"
+  "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html": "2026-12-17T21:02:21.743053+00:00",
+  "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry": "2026-12-17T21:15:52.236673+00:00",
+  "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon": "2026-12-17T21:18:28.958528+00:00",
+  "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january": "2026-12-17T21:18:28.958528+00:00"
  },
  "details_daily": {
   "date": "2026-12-18",
   "count": 0,
-  "takes": 30
+  "takes": 33
  },
  "triage": {
-  "3156e57c18bd819f": {
-   "imp": 1.63,
-   "ai": null,
-   "ts": "2026-12-09T21:15:56.173011+00:00"
-  },
-  "0d3b05a8972e50f3": {
-   "imp": 1.46,
-   "ai": 0.91,
-   "ts": "2026-12-09T21:15:56.173011+00:00"
-  },
-  "dda5784839365c80": {
-   "imp": 1.05,
-   "ai": null,
-   "ts": "2026-12-09T21:15:56.173011+00:00"
-  },
-  "58dec7d33392e8f7": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-12-09T21:15:56.173011+00:00"
-  },
-  "a4dfa222b0471094": {
-   "imp": 1.2,
-   "ai": 0.11,
-   "ts": "2026-12-09T21:15:56.173011+00:00"
-  },
   "d579fb52cad74c49": {
    "imp": 1.58,
    "ai": null,
@@ -28868,36 +28797,24 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-17T21:01:43.604881+00:00"
+  },
+  "c670bb9dd1d91ca4": {
+   "imp": 0.91,
+   "ai": 0.67,
+   "ts": "2026-12-17T21:15:52.236673+00:00"
+  },
+  "f17cd330eb807852": {
+   "imp": 0.39,
+   "ai": null,
+   "ts": "2026-12-17T21:15:52.236673+00:00"
+  },
+  "97e920ce29a46120": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T21:15:52.236673+00:00"
   }
  },
  "x_drafts": {
-  "81601c333b70f3cc": {
-   "headline": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-   "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "OpenAI says top companies generated 8.1 times more tokens per user than the middle tier by November 2026, but the data leaves out actual revenue impact.",
-    "OpenAI points out that top firms widened their token output gap to 8.1 times the middle pack, but high usage numbers do not automatically prove positive financial returns for those businesses.",
-    "OpenAI reports agent output share hit 76 percent. Hard to verify if those tokens actually drive useful work."
-   ],
-   "lead": "take",
-   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
-   "ts": "2026-12-15T21:05:16.801873+00:00"
-  },
-  "a914997cff1f97cb": {
-   "headline": "Gradium Phonon open-sources smaller text-to-speech models",
-   "url": "https://huggingface.co/blog/phonon-small",
-   "post": "Gradium open-sourced three text-to-speech models ranging from 11.5 MB to 22 MB in size. The 13M parameter model recorded a word error rate of 1.83 percent on test sentences.",
-   "takes": [
-    "A 1.83% word error rate sounds great, but Gradium tested Phonon 13M on their own hard sentences set without independent audits.",
-    "Gradium open-sourced Phonon 13M and two other small Text-to-Speech models down to an 11.5 MB download. Nobody tested them on actual microcontrollers yet.",
-    "How reliable is an 11.5 MB Text-to-Speech model on older phones? Gradium released Phonon 4.5M and two larger models with a 2.7M parameter codec decoder."
-   ],
-   "lead": "take",
-   "photo": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
-   "ts": "2026-12-15T21:15:47.872003+00:00"
-  },
   "1c1029e3ac6adc66": {
    "headline": "Hugging Face releases Diffusers.js for browser-based AI generation",
    "url": "https://huggingface.co/blog/diffusersjs",
@@ -30993,6 +30910,47 @@
    "lead": "take",
    "photo": "https://image.cnbcfm.com/api/v1/image/106875153-1619623289180-jpm.PNG?v=1619623342&w=1920&h=1080",
    "ts": "2026-12-17T21:02:21.743053+00:00"
+  },
+  "dfab742cb5743ddb": {
+   "headline": "Arm and Anthropic expand Model Hardware Standard",
+   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+   "post": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard to robotics and industrial automation. An open-source release is scheduled for the first half of 2027.",
+   "takes": [
+    "Will developers actually drop custom code for this? Arm and Anthropic are pushing a shared hardware standard for AI agents in industrial automation. Open source details arrive in 2027.",
+    "Arm and Anthropic want a shared standard for AI agents in robotics, but waiting until 2027 for open source details is a long gap.",
+    "Arm and Anthropic are pushing a shared standard for AI agents in hardware, while AWS builds it into Strands Agents."
+   ],
+   "lead": "take",
+   "photo": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-16-08-47-46.png",
+   "ts": "2026-12-17T21:15:52.236673+00:00"
+  },
+  "19fd204c40d58a77": {
+   "headline": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%CF%801-hitting-a-nearly-seven-minute-task-horizon/",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Physical Intelligence claims pi1 runs for nearly seven minutes on complex tasks, but these are just internal tests.",
+    "How long can a robot run before it fails? Physical Intelligence claims its pi1 model hits a seven-minute task horizon in lab tests.",
+    "Physical Intelligence claims its pi1 model reaches a seven-minute task horizon, though it relies entirely on internal lab data."
+   ],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/Pi-1-Robot-Cutting-1200x675.png",
+   "ts": "2026-12-17T21:18:28.958528+00:00"
+  },
+  "bf7d470868bd1dd9": {
+   "headline": "Dream11 to relaunch as AI-powered sports platform in January",
+   "url": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Dream11 is moving away from paid fantasy sports to become an AI platform for creators in January 2027, though losing 95 percent of revenue overnight makes this pivot look like a desperate scramble to survive.",
+    "How do you keep 300 million users engaged without cash prizes? Dream11 is betting on AI tools for sports creators next January.",
+    "Dream11 lost 95 percent of its revenue from a gaming ban, so Harsh Jain is pivoting the app to AI sports content."
+   ],
+   "lead": "take",
+   "photo": "https://images.yourstory.com/cs/2/a0bad530ce5d11e9a3fb4360e4b9139b/Imagesxu4-1616596856899.jpg",
+   "ts": "2026-12-17T21:18:28.958528+00:00"
   }
  }
 }
