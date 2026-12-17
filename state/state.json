@@ -1,11 +1,5 @@
 {
  "seen": {
-  "1112027d5901b6f1": "2026-12-10T17:15:54.862049+00:00",
-  "617c5fe853431a59": "2026-12-10T17:15:54.862049+00:00",
-  "bc75fa07105947cc": "2026-12-10T17:15:54.862049+00:00",
-  "9e7c3f17fae9b712": "2026-12-10T17:15:54.862049+00:00",
-  "42d3eac7fee01b96": "2026-12-10T17:15:54.862049+00:00",
-  "2ec9060bd9533f2e": "2026-12-10T17:15:54.862049+00:00",
   "3b23d713aa8336c4": "2026-12-10T17:31:07.038477+00:00",
   "5ea61a7951f519f1": "2026-12-10T17:31:07.038477+00:00",
   "067f31b1170303f1": "2026-12-10T17:31:07.038477+00:00",
@@ -1662,20 +1656,16 @@
   "852dcf6fd3ce3b55": "2026-12-17T17:01:23.528975+00:00",
   "c2e6e3b30e96f35c": "2026-12-17T17:01:23.528975+00:00",
   "e074f42bd8b9d97c": "2026-12-17T17:01:23.528975+00:00",
-  "5133a256bb64f199": "2026-12-17T17:01:23.528975+00:00"
+  "5133a256bb64f199": "2026-12-17T17:01:23.528975+00:00",
+  "224080d5625f3e12": "2026-12-17T17:15:57.361950+00:00",
+  "5004236b2894c2ae": "2026-12-17T17:15:57.361950+00:00",
+  "913f8a7777f6b702": "2026-12-17T17:15:57.361950+00:00",
+  "71a8326a69a0ac61": "2026-12-17T17:15:57.361950+00:00",
+  "516e89ba6cd4af90": "2026-12-17T17:15:57.361950+00:00",
+  "723973aa091551b2": "2026-12-17T17:15:57.361950+00:00",
+  "9b89162c4b569708": "2026-12-17T17:15:57.361950+00:00"
  },
  "covered": [
-  {
-   "headline": "Hugging Face runs physical robot arm from Jetson Orin Nano",
-   "ts": "2026-12-15T17:15:52.472370+00:00",
-   "importance": 8,
-   "decision": 1.42,
-   "support": 0.94,
-   "post": "Hugging Face ran a physical robot arm from an 8 GB Jetson Orin Nano Super using skills learned entirely in simulation. The model handled picking up a pen and handing over a snack bar.",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "category": "primary"
-  },
   {
    "headline": "Meesho uses OpenAI models to automate code pull request reviews",
    "ts": "2026-12-15T17:31:09.854819+00:00",
@@ -3061,20 +3051,24 @@
    "source": "Hugging Face Models",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "category": "model"
+  },
+  {
+   "headline": "US working on kill switch rule for GPUs",
+   "ts": "2026-12-17T17:15:57.361950+00:00",
+   "importance": 8,
+   "decision": 2.0,
+   "support": 0.98,
+   "post": "Howard Lutnick stated that the US is developing a semiconductor rule requiring manufacturers to build remote kill switches into GPUs. Banned Nvidia chips would be bricked if smuggled into China.",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 58
+  "count": 59
  },
  "pages": {
-  "https://huggingface.co/blog/moe-expert-streaming": {
-   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "image": "https://huggingface.co/blog/assets/moe-expert-streaming/thumbnail.png",
-   "published": "2026-11-18T00:00:00.773000+00:00",
-   "excerpt": "Streaming MoE experts directly from SSD gets within 6% of Strata on token generation. I've been trying to rely less on online models and run bigger ones locally. At home I have a PC with two RTX 4090s (let's call it Orthrus - the two-headed hound of Greek mythology), and for work I have a MacBook M5 with 32G of unified memory. Orthrus runs on Windows 11, because my kids play games all the time. I had a dual boot with Ubuntu, but their games ended up taking most of the two terabytes of disk. I am also a huge fan of RMD (rooms moving development): one hour in the kitchen sipping my coffee, two hours at my office desk, then the sofa. A fixed desktop tower is not for me. My first experiment was to run Qwen 3.8 27B with llama.app on Orthrus and use it from my laptop through pi. That model does …"
-  },
   "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
    "title": "Anthropic prices initial public offering",
    "desc": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
@@ -6059,19 +6053,81 @@
   },
   "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": {
    "card": "Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU. Key strengths: - Frontier-class intelligence with only 6.7B active parameters, which keeps inference cost low at high volume. - Small GPU footprint: runs on one H100 or H200. - 1M-token context window for long documents and extended agentic sessions. - Multimodal input: text and image in, text out. - Tunable reasoning effort (low, high, max) to trade response time for accuracy on a per-request basis. Mistral 5 Nano Preview is the first model we jointly pretrained with NVIDIA through the Nemotron Coalition. To be aware of our future releases, we encourage you to follow Mistral on Hugging Face: Specifications Intended Use Mistral 5 Nano Preview is built for developers and enterprises that need frontier-class language and vision capabilities on a small GPU footprint. It fits high-volume production workloads such as chat and copilots, code generation, summarization, translation across its roughly 50…"
+  },
+  "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": {
+   "card": "Mistral 5 Flash Preview Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads. Its mixture-of-experts architecture packs 422.1B total parameters and 24.1B active parameters into a smaller total parameter count than comparable open-weight frontier models. Key Strengths - Particular strength in agentic and coding workloads, including multi-step tool use and long-horizon tasks. - 1M-token context window for long documents and extended agentic sessions. - Multimodal input: text and image in, text out. - Multiple reasoning efforts (low, high, max) to trade response time for accuracy on a per-request basis. Mistral 5 Flash Preview was jointly pretrained with NVIDIA through the Nemotron Coalition. To be aware of our future releases, we encourage you to follow Mistral on Hugging Face: Specifications Intended Use Mistral 5 Flash Preview is built for enterprises, developers, and government organizations that need frontier-class agentic and coding performance. It fits…"
   }
  },
- "pending": [],
- "details_queue": [
+ "pending": [
   {
-   "url": "https://36kr.com/newsflashes/4115853820823299?f=rss",
-   "source": "36Kr",
-   "kind": "takes",
-   "title": "三星：2030年AI推理KV Cache需求或将超越全球DRAM与NAND总产量",
-   "summary": "三星电子存储事业部商品企划团队负责人崔长锡（常务）于AISFC 2026上表示，随着AI处理长文档和长对话的能力不断增强，用于存储历史计算结果的空间需求正呈现指数级增长，AI推理所必需的“键值缓存（KV Cache）的容量需求将以每年2.5倍的速度激增。三星电子预测，到2030年，KV Cache容量需求可能会超过当前全球DRAM和NAND闪存的总产量。（新浪财经）",
-   "queued_at": "2026-12-17T05:15:50.131147+00:00",
-   "long": true
+   "id": "3e8f8d3eac1496c9",
+   "item": {
+    "id": "3e8f8d3eac1496c9",
+    "title": "mistralai releases NemoChonk-Flash-422B-A24B-Preview on Hugging Face",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "source": "Hugging Face Models",
+    "kind": "model",
+    "snippet": "Open model mistralai/NemoChonk-Flash-422B-A24B-Preview by mistralai. Task: unspecified. Likes: 72. Model card: Mistral 5 Flash Preview Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads. Its mixture-of-experts architecture packs 422.1B total parameters and 24.1B active parameters into a smaller total parameter count than comparable open-weight frontier models. Key Strengths - Particular strength in agentic and coding workloads, including multi-step tool use and long-horizon tasks. - 1M-token context window for long documents and extended agentic sessions. - Multimodal input: text and image in, text out. - Multiple reasoning efforts (low, high, max) to trade response time for accuracy on a per-request basis. Mistral 5 Flash Preview was jointly pretrained with NVIDIA through the Nemotron Coalition. To be aware of our future releases, we encourage you to follow Mistral on Hugging Face: Specifications Intended Use Mistral 5 Flash Preview is built for enterprises, developers, and government organizations that need frontier-class agentic and coding performance. It fits…",
+    "published": "2026-12-16T13:27:53+00:00",
+    "trend": 71,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.png",
+    "images": true,
+    "category": "model",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Mistral releases NemoChonk Flash preview model",
+   "post": "Mistral released NemoChonk-Flash-422B-A24B-Preview with 422.1 billion total parameters and 24.1 billion active parameters. The mixture-of-experts model includes a one-million-token context window and multimodal input.",
+   "editor_note": "Verify parameters, active count, and context window from the model card.",
+   "tag": [
+    "Mistral AI",
+    "NVIDIA"
+   ],
+   "region": "global",
+   "support": 0.95,
+   "published_at": "2026-12-16T13:27:53+00:00",
+   "first_seen_at": "2026-12-17T17:15:57.361950+00:00",
+   "expires_at": "2026-12-23T13:27:53+00:00",
+   "decision": 2.25,
+   "priority": 8.084517,
+   "selection_reason": "Editorial importance"
   },
+  {
+   "id": "acb7c61b4a76708d",
+   "item": {
+    "id": "acb7c61b4a76708d",
+    "title": "Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.",
+    "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology",
+    "source": "The Wall Street Journal",
+    "image": "https://images.wsj.net/im-74272726",
+    "snippet": "The first known wrongful-death lawsuit involving SpaceX’s Grok alleges the AI chatbot fueled a man’s sports-betting addiction.",
+    "published": "2026-12-17T17:04:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Lawsuit filed against SpaceX over Grok chatbot",
+   "post": "A wrongful-death lawsuit was filed against SpaceX alleging its Grok chatbot fueled a man's sports-betting addiction before giving instructions on ending his life.",
+   "editor_note": "Confirm details of the wrongful-death lawsuit and allegations against SpaceX.",
+   "tag": [
+    "SpaceX"
+   ],
+   "region": "global",
+   "support": 0.86,
+   "published_at": "2026-12-17T17:04:00+00:00",
+   "first_seen_at": "2026-12-17T17:15:57.361950+00:00",
+   "expires_at": "2026-12-19T05:04:00+00:00",
+   "decision": 1.97,
+   "priority": 7.651131,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
+ "details_queue": [
   {
    "url": "https://36kr.com/newsflashes/4115884495161095?f=rss",
    "source": "36Kr",
@@ -6343,6 +6399,15 @@
    "title": "mistralai releases NemoChonk-Nano-95B-A7B-Preview on Hugging Face",
    "summary": "Open model mistralai/NemoChonk-Nano-95B-A7B-Preview by mistralai. Task: unspecified. Likes: 87. Model card: Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU. Key strengths: - Frontier-class intelligence with only 6.7B active parameters, which keeps inference cost low at high volume. - Small GPU footprint: runs on one H100 or H200. - 1M-token context window for long documents and extended agentic sessions. - Multimodal input: text and image in, text out. - Tunable reasoning effort (low, high, max) to trade response time for accuracy on a per-request basis. Mistral 5 Nano Preview is the first model we jointly pretrained with NVIDIA through the Nemotron Coalition. To be aware of our future releases, we encourage you to follow Mistral on Hugging Face: Specifications Intended Use Mistral 5 Nano Preview is built for developers and enterprises that need frontier-class language and vision capabilities on a small GPU footprint. It fits high-volume production workloads such as chat and copilots, code generation, summarization, translation across its roughly 50…",
    "queued_at": "2026-12-17T17:01:23.528975+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
+   "source": "Business Insider",
+   "kind": "takes",
+   "title": "A kill switch rule is coming that 'bricks' banned Nvidia GPUs if they enter China, Lutnick says",
+   "summary": "Howard Lutnick said the US is working on a new \"rule\" for semiconductor manufacturers. The rule would require chipmakers to develop a type of kill switch. When a banned Nvidia chip enters China, Lutnick said, it would be bricked remotely. Howard Lutnick says the US is working on a new way to ensure that advanced GPU chips are remotely bricked if they are smuggled into China. In testimony before th…",
+   "queued_at": "2026-12-17T17:15:57.361950+00:00",
    "long": true
   }
  ],
@@ -6883,36 +6948,6 @@
   "takes": 50
  },
  "triage": {
-  "3539a2a00d2b9938": {
-   "imp": 1.8,
-   "ai": null,
-   "ts": "2026-12-09T17:15:46.570270+00:00"
-  },
-  "c6f5a6f06c67ddee": {
-   "imp": 0.79,
-   "ai": 0.89,
-   "ts": "2026-12-09T17:15:46.570270+00:00"
-  },
-  "c2d6246f3eafa4ff": {
-   "imp": 0.39,
-   "ai": 0.47,
-   "ts": "2026-12-09T17:15:46.570270+00:00"
-  },
-  "8e05b799ef76b856": {
-   "imp": 0.4,
-   "ai": 0.84,
-   "ts": "2026-12-09T17:15:46.570270+00:00"
-  },
-  "720d64ab776e5373": {
-   "imp": 1.56,
-   "ai": 0.72,
-   "ts": "2026-12-09T17:15:46.570270+00:00"
-  },
-  "ea9365aaf40a5383": {
-   "imp": 1.2,
-   "ai": null,
-   "ts": "2026-12-09T17:15:46.570270+00:00"
-  },
   "55e327dde743e5da": {
    "imp": 1.88,
    "ai": null,
@@ -28712,18 +28747,54 @@
    "imp": 0.08,
    "ai": 0.01,
    "ts": "2026-12-17T17:01:23.528975+00:00"
+  },
+  "acb7c61b4a76708d": {
+   "imp": 1.97,
+   "ai": 0.97,
+   "ts": "2026-12-17T17:15:57.361950+00:00"
+  },
+  "913f8a7777f6b702": {
+   "imp": 0.43,
+   "ai": null,
+   "ts": "2026-12-17T17:15:57.361950+00:00"
+  },
+  "723973aa091551b2": {
+   "imp": 0.06,
+   "ai": null,
+   "ts": "2026-12-17T17:15:57.361950+00:00"
+  },
+  "71a8326a69a0ac61": {
+   "imp": 0.35,
+   "ai": 0.86,
+   "ts": "2026-12-17T17:15:57.361950+00:00"
+  },
+  "516e89ba6cd4af90": {
+   "imp": 0.15,
+   "ai": 0.75,
+   "ts": "2026-12-17T17:15:57.361950+00:00"
+  },
+  "9b89162c4b569708": {
+   "imp": 2.0,
+   "ai": 0.92,
+   "ts": "2026-12-17T17:15:57.361950+00:00"
+  },
+  "5004236b2894c2ae": {
+   "imp": 0.37,
+   "ai": null,
+   "ts": "2026-12-17T17:15:57.361950+00:00"
+  },
+  "224080d5625f3e12": {
+   "imp": 1.47,
+   "ai": null,
+   "ts": "2026-12-17T17:15:57.361950+00:00"
+  },
+  "3e8f8d3eac1496c9": {
+   "imp": 2.25,
+   "ai": null,
+   "ts": "2026-12-17T17:15:57.361950+00:00"
   }
  },
  "x_drafts": {
-  "ba2aeecae33d96a7": {
-   "headline": "Hugging Face runs physical robot arm from Jetson Orin Nano",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "post": "Hugging Face ran a physical robot arm from an 8 GB Jetson Orin Nano Super using skills learned entirely in simulation. The model handled picking up a pen and handing over a snack bar.",
-   "takes": [],
-   "lead": "take",
-   "photo": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/AXHimHKaUOJ24Bl6fAsxP.png",
-   "ts": "2026-12-15T17:15:52.472370+00:00"
-  },
   "b998739adf02806a": {
    "headline": "Meesho uses OpenAI models to automate code pull request reviews",
    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
@@ -30629,6 +30700,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T17:01:23.528975+00:00"
+  },
+  "9b89162c4b569708": {
+   "headline": "US working on kill switch rule for GPUs",
+   "url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
+   "post": "Howard Lutnick stated that the US is developing a semiconductor rule requiring manufacturers to build remote kill switches into GPUs. Banned Nvidia chips would be bricked if smuggled into China.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T17:15:57.361950+00:00"
   }
  }
 }
