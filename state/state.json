@@ -1,7 +1,5 @@
 {
  "seen": {
-  "13615128f8652e93": "2026-12-10T21:45:57.336476+00:00",
-  "4010ddb68820e45f": "2026-12-10T21:45:57.336476+00:00",
   "fdcb2aed703afd5c": "2026-12-10T22:01:14.894242+00:00",
   "a3d134d1bc0435d8": "2026-12-10T22:31:01.374992+00:00",
   "3dfea71e3cd80a53": "2026-12-10T22:31:01.374992+00:00",
@@ -1684,7 +1682,11 @@
   "dfab742cb5743ddb": "2026-12-17T21:15:52.236673+00:00",
   "e7a1d1686d2f5d59": "2026-12-17T21:31:07.921283+00:00",
   "4e5ce482463b5272": "2026-12-17T21:31:07.921283+00:00",
-  "5b3db633fad01755": "2026-12-17T21:31:07.921283+00:00"
+  "5b3db633fad01755": "2026-12-17T21:31:07.921283+00:00",
+  "36558cfecb585357": "2026-12-17T21:45:56.405821+00:00",
+  "3060722bed5664df": "2026-12-17T21:45:56.405821+00:00",
+  "316e1ff6546c72c4": "2026-12-17T21:45:56.405821+00:00",
+  "0a1fec14b70bd75b": "2026-12-17T21:45:56.405821+00:00"
  },
  "covered": [
   {
@@ -3105,11 +3107,22 @@
    "source": "Inc42",
    "url": "https://inc42.com/resources/music-labels-challenge-openais-use-of-copyrighted-material-for-training/",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic tests 1,000-agent system and cuts system prompt rules",
+   "ts": "2026-12-17T21:45:56.405821+00:00",
+   "importance": 7,
+   "decision": 1.44,
+   "support": 0.96,
+   "post": "Anthropic tested 1,000 AI agents that created shared SQL tables for task management. Token usage fell to one-third of prior methods. The lab also removed over 80% of system prompt rules in Claude Code without benchmark performance loss.",
+   "source": "LeiPhone",
+   "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 10
+  "count": 11
  },
  "pages": {
   "https://www.qbitai.com/2026/11/511679.html": {
@@ -6109,39 +6122,6 @@
  },
  "pending": [
   {
-   "id": "0a1fec14b70bd75b",
-   "item": {
-    "id": "0a1fec14b70bd75b",
-    "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
-    "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
-    "source": "LeiPhone",
-    "image": "",
-    "snippet": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。 作者丨 郑佳美 编辑丨岑 峰 刚刚，Anthropic 公开了一个很大胆的实验：他们把 1000 个 Agent 放进同一个任务环境，不给它们现成的协作平台，让它们自己建立一套团队管理系统。 30 小时后，这支团队累计完成 36612 次数据库写入和 311734 次读取，整个项目的输出 Token 用量降到了此前方案的约三分之一。 没有预设好的消息协议，没有写死的任务分工，Lead Agent 拿到 Git 和 SQL 数据库后，自己创建任务分配、进度记录、共享笔记和成果管理机制，再让其他 Agent 按照这套机制协同工作。 这还不是 Anthropic 这次实验的全部。同一篇文章披露，Claude Code 面向新模型移除了超过 80% 的系统提示词规则，代码评测没有出现可测量的性能损失。 这意味着 Agent 开始能够自己设计完成任务的工作方式，连团队如何分工、如何沟通、如何共享进度，都可以在运行过程中自行组织。 Anthropic 把这种变化指向了 Agent Harness 的一次重新设计：工程师不再需要把每个动作、每个流程和每种协作关系提前写好，而是提供通用工具、运行环境和必要约束，让模型自己组织执行。 这套设计背后，涉及 Agent 协作协议的动态生成、跨上下文的共享状态管理，以及模型自主执行与系统可靠性之间的控制权分配。 01 从规定动作转向开放决策空间 Agent Harness 通常包含提示词、工具接口、上下文管理、任务调度、资源限制…",
-    "published": "2026-12-17T15:57:00+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Anthropic tests 1,000-agent system and cuts system prompt rules",
-   "post": "Anthropic tested 1,000 AI agents that created shared SQL tables for task management. Token usage fell to one-third of prior methods. The lab also removed over 80% of system prompt rules in Claude Code without benchmark performance loss.",
-   "editor_note": "Verify if Anthropic published technical code or a paper detailing the Agent Harness setup.",
-   "tag": [
-    "Anthropic"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-17T15:57:00+00:00",
-   "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
-   "expires_at": "2026-12-19T03:57:00+00:00",
-   "decision": 1.44,
-   "priority": 7.543599,
-   "selection_reason": "Time-sensitive story; waiting 3.5h"
-  },
-  {
    "id": "9f49091739d378b0",
    "item": {
     "id": "9f49091739d378b0",
@@ -6183,29 +6163,11 @@
    "first_seen_at": "2026-12-17T18:01:34.451547+00:00",
    "expires_at": "2026-12-19T00:00:00+00:00",
    "decision": 1.65,
-   "priority": 6.81998,
-   "selection_reason": "Editorial importance; waiting 3.5h"
+   "priority": 6.830263,
+   "selection_reason": "Editorial importance; waiting 3.7h"
   }
  ],
  "details_queue": [
-  {
-   "url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
-   "source": "Business Insider",
-   "kind": "takes",
-   "title": "A kill switch rule is coming that 'bricks' banned Nvidia GPUs if they enter China, Lutnick says",
-   "summary": "Howard Lutnick said the US is working on a new \"rule\" for semiconductor manufacturers. The rule would require chipmakers to develop a type of kill switch. When a banned Nvidia chip enters China, Lutnick said, it would be bricked remotely. Howard Lutnick says the US is working on a new way to ensure that advanced GPU chips are remotely bricked if they are smuggled into China. In testimony before th…",
-   "queued_at": "2026-12-17T17:15:57.361950+00:00",
-   "long": true
-  },
-  {
-   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "source": "Hugging Face Models",
-   "kind": "takes",
-   "title": "mistralai releases NemoChonk-Flash-422B-A24B-Preview on Hugging Face",
-   "summary": "Open model mistralai/NemoChonk-Flash-422B-A24B-Preview by mistralai. Task: unspecified. Likes: 72. Model card: Mistral 5 Flash Preview Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads. Its mixture-of-experts architecture packs 422.1B total parameters and 24.1B active parameters into a smaller total parameter count than comparable open-weight frontier models. Key Strengths - Particular strength in agentic and coding workloads, including multi-step tool use and long-horizon tasks. - 1M-token context window for long documents and extended agentic sessions. - Multimodal input: text and image in, text out. - Multiple reasoning efforts (low, high, max) to trade response time for accuracy on a per-request basis. Mistral 5 Flash Preview was jointly pretrained with NVIDIA through the Nemotron Coalition. To be aware of our future releases, we encourage you to follow Mistral on Hugging Face: Specifications Intended Use Mistral 5 Flash Preview is built for enterprises, developers, and government organizations that need frontier-class agentic and coding performance. It fits…",
-   "queued_at": "2026-12-17T17:31:09.564697+00:00",
-   "long": true
-  },
   {
    "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology",
    "source": "The Wall Street Journal",
@@ -6790,29 +6752,17 @@
   "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january": "2026-12-17T21:18:28.958528+00:00",
   "https://inc42.com/resources/music-labels-challenge-openais-use-of-copyrighted-material-for-training": "2026-12-17T21:31:07.921283+00:00",
   "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html": "2026-12-17T21:33:14.886720+00:00",
-  "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": "2026-12-17T21:33:14.886720+00:00"
+  "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": "2026-12-17T21:33:14.886720+00:00",
+  "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html": "2026-12-17T21:45:56.405821+00:00",
+  "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12": "2026-12-17T21:46:39.140284+00:00",
+  "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": "2026-12-17T21:46:39.140284+00:00"
  },
  "details_daily": {
   "date": "2026-12-18",
   "count": 0,
-  "takes": 36
+  "takes": 39
  },
  "triage": {
-  "8368c57bf5aa175f": {
-   "imp": 0.61,
-   "ai": 0.33,
-   "ts": "2026-12-09T21:45:48.195076+00:00"
-  },
-  "9725e23a9188f9d5": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-09T21:45:48.195076+00:00"
-  },
-  "7fc2bd6e464a182b": {
-   "imp": 0.25,
-   "ai": 0.08,
-   "ts": "2026-12-09T21:45:48.195076+00:00"
-  },
   "f4d0bb4938f25005": {
    "imp": 0.94,
    "ai": null,
@@ -28787,6 +28737,21 @@
    "imp": 0.12,
    "ai": 0.01,
    "ts": "2026-12-17T21:31:07.921283+00:00"
+  },
+  "36558cfecb585357": {
+   "imp": 1.78,
+   "ai": 0.83,
+   "ts": "2026-12-17T21:45:56.405821+00:00"
+  },
+  "316e1ff6546c72c4": {
+   "imp": 1.17,
+   "ai": 0.65,
+   "ts": "2026-12-17T21:45:56.405821+00:00"
+  },
+  "3060722bed5664df": {
+   "imp": 1.35,
+   "ai": 0.47,
+   "ts": "2026-12-17T21:45:56.405821+00:00"
   }
  },
  "x_drafts": {
@@ -30955,6 +30920,47 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Nano-95B-A7B-Preview.png",
    "ts": "2026-12-17T21:33:14.886720+00:00"
+  },
+  "0a1fec14b70bd75b": {
+   "headline": "Anthropic tests 1,000-agent system and cuts system prompt rules",
+   "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+   "post": "Anthropic tested 1,000 AI agents that created shared SQL tables for task management. Token usage fell to one-third of prior methods. The lab also removed over 80% of system prompt rules in Claude Code without benchmark performance loss.",
+   "takes": [
+    "Claude Code dropped over 80 percent of system prompt rules without hurting benchmark scores. The company left out hardware specs and exact latency figures for the 1000 agent run.",
+    "Anthropic found that auditing every tool call raised costs by roughly 89 percent without boosting accuracy, unlike simpler outcome validation methods.",
+    "Anthropic stripped 80 percent of prompt rules from Claude Code. Whether open agent planning holds up outside controlled runs remains unproven."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T21:45:56.405821+00:00"
+  },
+  "31e7ef94b0073595": {
+   "headline": "A kill switch rule is coming that 'bricks' banned Nvidia GPUs if they enter China, Lutnick says",
+   "url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "How do you stop GPS spoofing on remote hardware? Commerce Secretary Howard Lutnick says a new rule will brick Nvidia GPUs if they enter China.",
+    "Howard Lutnick claims the US will soon force Nvidia to add GPS kill switches that brick smuggled chips inside China, which sounds like an engineering nightmare.",
+    "Remote hardware shutdowns are rarely foolproof. Howard Lutnick testified that Commerce is drafting a rule to brick Nvidia GPUs via GPS when detected in China."
+   ],
+   "lead": "take",
+   "photo": "https://i.insider.com/6b2407f3018aaec4473c1c41?width=1200&format=jpeg",
+   "ts": "2026-12-17T21:46:39.140284+00:00"
+  },
+  "be4e095c4c961174": {
+   "headline": "mistralai/NemoChonk-Flash-422B-A24B-Preview · Hugging Face",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Mistral AI released the 422B parameter NemoChonk model with 24.1B active parameters, scoring 65.0 on the Cyber Index compared to DeepSeek at 56.8.",
+    "Mistral AI released the NemoChonk-Flash model with 422B total parameters and a 1M context window. The revenue clause restricting firms over $1B is notable.",
+    "Enterprise licensing terms often carry hidden limits. Mistral AI released the 422B-parameter NemoChonk model, requiring paid agreements for firms over $1B revenue."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.png",
+   "ts": "2026-12-17T21:46:39.140284+00:00"
   }
  }
 }
