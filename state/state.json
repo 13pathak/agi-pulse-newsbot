@@ -1,8 +1,5 @@
 {
  "seen": {
-  "c7df3bf8e190c2a9": "2026-12-10T05:15:46.823679+00:00",
-  "9b1ad0114b9b9a47": "2026-12-10T05:15:46.823679+00:00",
-  "674297dc38dc9c48": "2026-12-10T05:15:46.823679+00:00",
   "4b228fd2a4865e55": "2026-12-10T05:31:04.252876+00:00",
   "30832d4ad8095ec7": "2026-12-10T05:31:04.252876+00:00",
   "a9689b1c6b30a893": "2026-12-10T05:31:04.252876+00:00",
@@ -1677,20 +1674,11 @@
   "a4682927abb0c542": "2026-12-17T04:45:53.328530+00:00",
   "f379e54da7f31955": "2026-12-17T04:45:53.328530+00:00",
   "05d1211086e2e6b6": "2026-12-17T05:01:25.171707+00:00",
-  "7705c69a08cce81f": "2026-12-17T05:01:25.171707+00:00"
+  "7705c69a08cce81f": "2026-12-17T05:01:25.171707+00:00",
+  "29a2384604cb2902": "2026-12-17T05:15:50.131147+00:00",
+  "c7e266af2ff9ffa1": "2026-12-17T05:15:50.131147+00:00"
  },
  "covered": [
-  {
-   "headline": "Simplexity Robotics releases iX mobile manipulation platform",
-   "ts": "2026-12-15T05:16:02.510038+00:00",
-   "importance": 7,
-   "decision": 1.57,
-   "support": 0.95,
-   "post": "Simplexity Robotics released the iX flagship embodied wheel-arm universal platform. The system features a 24-degree-of-freedom full-body architecture and modular force-controlled arms.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4113021293987335?f=rss",
-   "category": "news"
-  },
   {
    "headline": "AIsphere releases PixVerse V7 video model",
    "ts": "2026-12-15T05:31:08.325236+00:00",
@@ -3032,11 +3020,22 @@
    "source": "The Economic Times",
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms",
    "category": "news"
+  },
+  {
+   "headline": "Samsung projects massive AI memory demand growth by 2030",
+   "ts": "2026-12-17T05:15:50.131147+00:00",
+   "importance": 7,
+   "decision": 1.21,
+   "support": 0.64,
+   "post": "Samsung expects AI inference key-value cache demand to grow 2.5 times annually. The company states memory requirements could surpass total global DRAM and NAND production by 2030.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4115853820823299?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 28
+  "count": 29
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510916.html": {
@@ -6054,10 +6053,18 @@
    "summary": "Physical Intelligence has raised over $1.5 billion in funding led by Avenir and Lux Capital at a $20.6 billion valuation, a source familiar with the matter said, as the robotics startup unveiled a new AI model on Wednesday that improves robot",
    "queued_at": "2026-12-17T05:01:25.171707+00:00",
    "long": true
+  },
+  {
+   "url": "https://36kr.com/newsflashes/4115853820823299?f=rss",
+   "source": "36Kr",
+   "kind": "takes",
+   "title": "三星：2030年AI推理KV Cache需求或将超越全球DRAM与NAND总产量",
+   "summary": "三星电子存储事业部商品企划团队负责人崔长锡（常务）于AISFC 2026上表示，随着AI处理长文档和长对话的能力不断增强，用于存储历史计算结果的空间需求正呈现指数级增长，AI推理所必需的“键值缓存（KV Cache）的容量需求将以每年2.5倍的速度激增。三星电子预测，到2030年，KV Cache容量需求可能会超过当前全球DRAM和NAND闪存的总产量。（新浪财经）",
+   "queued_at": "2026-12-17T05:15:50.131147+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://36kr.com/newsflashes/4096022148727303?f=rss": "2026-12-03T05:08:25.219328+00:00",
   "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs": "2026-12-03T05:38:17.463826+00:00",
   "https://analyticsindiamag.com/ai-news/azim-premjis-investment-firm-announces-15-bn-fund-to-back-ai-semiconductors-and-robotics-startups": "2026-12-03T06:07:51.753475+00:00",
   "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption": "2026-12-03T06:38:08.144533+00:00",
@@ -6615,66 +6622,6 @@
   "takes": 50
  },
  "triage": {
-  "037939f226919376": {
-   "imp": 2.08,
-   "ai": 0.96,
-   "ts": "2026-12-09T05:15:47.200068+00:00"
-  },
-  "18fadc0f5b2f3cc4": {
-   "imp": 0.21,
-   "ai": 0.09,
-   "ts": "2026-12-09T05:15:47.200068+00:00"
-  },
-  "db870b2f8f676e61": {
-   "imp": 1.77,
-   "ai": 0.98,
-   "ts": "2026-12-09T05:15:47.200068+00:00"
-  },
-  "802ca2a86f4feafd": {
-   "imp": 2.05,
-   "ai": 0.92,
-   "ts": "2026-12-09T05:15:47.200068+00:00"
-  },
-  "aba10a116ebb6965": {
-   "imp": 0.23,
-   "ai": 0.77,
-   "ts": "2026-12-09T05:15:47.200068+00:00"
-  },
-  "1a990444298c3ab4": {
-   "imp": 0.41,
-   "ai": 0.07,
-   "ts": "2026-12-09T05:15:47.200068+00:00"
-  },
-  "376ac123c9381791": {
-   "imp": 0.22,
-   "ai": 0.07,
-   "ts": "2026-12-09T05:15:47.200068+00:00"
-  },
-  "0c3f92285cf8640d": {
-   "imp": 0.77,
-   "ai": 0.14,
-   "ts": "2026-12-09T05:15:47.200068+00:00"
-  },
-  "28526e3211d4253c": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-09T05:15:47.200068+00:00"
-  },
-  "03c0016c0dc8b436": {
-   "imp": 0.24,
-   "ai": 0.03,
-   "ts": "2026-12-09T05:15:47.200068+00:00"
-  },
-  "9aa497f326fee5a7": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-09T05:15:47.200068+00:00"
-  },
-  "0370e465696c6ae5": {
-   "imp": 0.08,
-   "ai": 0.03,
-   "ts": "2026-12-09T05:15:47.200068+00:00"
-  },
   "d7a64dfa449f7dae": {
    "imp": 1.13,
    "ai": 0.16,
@@ -28324,22 +28271,34 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-17T05:01:25.171707+00:00"
+  },
+  "c7e266af2ff9ffa1": {
+   "imp": 1.21,
+   "ai": 0.94,
+   "ts": "2026-12-17T05:15:50.131147+00:00"
+  },
+  "29a2384604cb2902": {
+   "imp": 1.33,
+   "ai": 0.97,
+   "ts": "2026-12-17T05:15:50.131147+00:00"
+  },
+  "cbf943a591a60506": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T05:15:50.131147+00:00"
+  },
+  "8fe391385a5d212c": {
+   "imp": 0.21,
+   "ai": 0.04,
+   "ts": "2026-12-17T05:15:50.131147+00:00"
+  },
+  "e49b9bf6ea01345f": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T05:15:50.131147+00:00"
   }
  },
  "x_drafts": {
-  "d65bdddb7eb53cf2": {
-   "headline": "Simplexity Robotics releases iX mobile manipulation platform",
-   "url": "https://36kr.com/newsflashes/4113021293987335?f=rss",
-   "post": "Simplexity Robotics released the iX flagship embodied wheel-arm universal platform. The system features a 24-degree-of-freedom full-body architecture and modular force-controlled arms.",
-   "takes": [
-    "Simplexity Robotics launched the iX platform with edge AI brains. Local compute on wheels usually drains batteries fast.",
-    "Modular robot arms rarely stay modular under heavy payloads. Simplexity Robotics released the iX platform with seven modular force-controlled joints.",
-    "How do edge AI brains handle power draw on wheels? Simplexity Robotics launched the iX platform with edge intelligence and twenty four joints."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T05:16:02.510038+00:00"
-  },
   "c337611fbd571bcf": {
    "headline": "AIsphere releases PixVerse V7 video model",
    "url": "https://www.leiphone.com/category/industrynews/goQtpZFHRVAwdb7j.html",
@@ -30281,6 +30240,15 @@
    "lead": "take",
    "photo": "https://img.etimg.com/photo/msid-136809369,imgsize-716672.cms",
    "ts": "2026-12-17T05:01:25.171707+00:00"
+  },
+  "c7e266af2ff9ffa1": {
+   "headline": "Samsung projects massive AI memory demand growth by 2030",
+   "url": "https://36kr.com/newsflashes/4115853820823299?f=rss",
+   "post": "Samsung expects AI inference key-value cache demand to grow 2.5 times annually. The company states memory requirements could surpass total global DRAM and NAND production by 2030.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://images.siliconangle.com/blogs.dir/1/files/2026/10/Screenshot-from-2026-01-08-09-07-08-1-1.png",
+   "ts": "2026-12-17T05:15:50.131147+00:00"
   }
  }
 }
