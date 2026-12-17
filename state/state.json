@@ -1,10 +1,5 @@
 {
  "seen": {
-  "f213d469e56914e6": "2026-12-10T16:31:09.166670+00:00",
-  "5cbc00e188e1a09b": "2026-12-10T16:31:09.166670+00:00",
-  "9bc9f09ce2990f71": "2026-12-10T16:31:09.166670+00:00",
-  "9cbc28a35926bdd0": "2026-12-10T16:31:09.166670+00:00",
-  "c34ad2fa91aa687a": "2026-12-10T16:31:09.166670+00:00",
   "fd74f962158c4efe": "2026-12-10T16:46:01.297722+00:00",
   "d4e5ffe13d45ba2c": "2026-12-10T16:46:01.297722+00:00",
   "6ea6e0d3bff110e2": "2026-12-10T16:46:01.297722+00:00",
@@ -1673,20 +1668,11 @@
   "69b5b5f942b03065": "2026-12-17T16:15:54.545662+00:00",
   "ad1c79490784b311": "2026-12-17T16:15:54.545662+00:00",
   "70f1cf3275ea037a": "2026-12-17T16:15:54.545662+00:00",
-  "a768d0126acb2897": "2026-12-17T16:15:54.545662+00:00"
+  "a768d0126acb2897": "2026-12-17T16:15:54.545662+00:00",
+  "2521eacaea280db2": "2026-12-17T16:31:17.562032+00:00",
+  "f95b81bca7fdcdb2": "2026-12-17T16:31:17.562032+00:00"
  },
  "covered": [
-  {
-   "headline": "The New York Times signs expanded AI content deal with Google",
-   "ts": "2026-12-15T16:31:14.288101+00:00",
-   "importance": 8,
-   "decision": 1.93,
-   "support": 0.9,
-   "post": "The New York Times has signed an expanded licensing agreement allowing Google to use its published content across AI products and services.",
-   "source": "The Economic Times",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/new-york-times-signs-expanded-ai-content-deal-with-google/articleshow/136764069.cms",
-   "category": "news"
-  },
   {
    "headline": "Hugging Face runs physical robot arm from Jetson Orin Nano",
    "ts": "2026-12-15T17:15:52.472370+00:00",
@@ -3061,20 +3047,24 @@
    "source": "YourStory",
    "url": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january",
    "category": "news"
+  },
+  {
+   "headline": "US Commerce Secretary says DOJ will indict figures in Nvidia scandal",
+   "ts": "2026-12-17T16:31:17.562032+00:00",
+   "importance": 7,
+   "decision": 1.69,
+   "support": 0.43,
+   "post": "US Commerce Secretary Howard Lutnick told a Senate hearing that the Department of Justice will soon indict Alice Huang and Kang Wei. The move follows an ongoing scandal involving Nvidia.",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 56
+  "count": 57
  },
  "pages": {
-  "https://huggingface.co/blog/rumble-2-flash": {
-   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "image": "https://huggingface.co/blog/assets/rumble-2-flash/thumbnail.png",
-   "published": "2026-11-18T00:00:00.772000+00:00",
-   "excerpt": "Today we're open sourcing Rumble-2-Flash under the Apache 2.0 license. It's a 0.5B-parameter speech recognition model for 40+ languages that competes with models 3-60x its size. audio accepts a local path, a URL, a NumPy array, or a list of these. Rumble-2-Flash uses the Qwen3-ASR architecture for day-0 support. If your stack runs Transformers or vLLM, it runs Rumble-2-Flash, with no forked runtime or trust_remote_code. To find out how small a model could get before accuracy dropped off, we distilled Rumble-2, our larger production model, into it with on-policy distillation. The student doesn't train on transcripts the teacher wrote. It transcribes the audio itself, and the teacher grades that transcript token by token: at every position, it gives its own probability for what should come n…"
-  },
   "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse": {
    "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
    "desc": "A Blog post by IBM Research on Hugging Face",
@@ -6063,19 +6053,17 @@
    "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
    "published": "2026-12-17T00:00:00.794000+00:00",
    "excerpt": "We show how a simple training recipe can turn open models into effective teammates, matching the performance of larger swarms with a fraction of the tokens. In an agent swarm, multiple agents work towards a common goal in parallel, exploring different approaches and building on each other's findings. While this allows swarms to tackle complex problems faster, the number of tokens consumed can quickly add up. For example, it took 1,000 agents nearly half a trillion tokens to build PyBot, a pure Python chatbot that rivaled SmolLM-360M on everyday conversations. That's a lot of tokens! At this scale, token efficiency becomes a critical question. How much of what we achieve by scaling the number of agents could we achieve by training them to collaborate more effectively? To investigate this qu…"
+  },
+  "https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+   "published": "2026-12-17T00:00:00.795000+00:00",
+   "excerpt": "Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation tools has enabled a broader community of researchers to assess model capabilities, investigate potential harms and develop safeguards tailored to different deployment contexts. Drawing on our work with the EvalEval Coalition, an open community of evaluation researchers and practitioners, and discussions at recent evaluator convenings, we examine how access to frontier models is distributed across the evaluation ecosystem, the range of risks assessed and the role of open evaluation infrastructure in broadening participation and facilitating p…"
   }
  },
  "pending": [],
  "details_queue": [
-  {
-   "url": "https://economictimes.indiatimes.com/tech/technology/tsmc-confirms-new-22-6-billion-factory-in-texas/articleshow/136807491.cms",
-   "source": "The Economic Times",
-   "kind": "takes",
-   "title": "TSMC confirms new $22.6 billion factory in Texas",
-   "summary": "TSMC, the world's largest contract chipmaker, is the main producer of the advanced chips powering the AI trend, and its major customers include Nvidia and Apple.",
-   "queued_at": "2026-12-17T04:31:08.453721+00:00",
-   "long": true
-  },
   {
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms",
    "source": "The Economic Times",
@@ -6347,6 +6335,15 @@
    "title": "Dream11 to relaunch as AI-powered sports platform in January",
    "summary": "Dream11 will launch a revamped version of its platform in mid-January 2027, moving away from gaming to become an artificial intelligence-powered platform for sports fans and content creators, Co-founder Harsh Jain said on Thursday. “We @Dream11 have always been only about Sports. Super excited for the new D11, which will pivot away from gaming, as an AI Platform for sports fans & creators!!!” Jain…",
    "queued_at": "2026-12-17T16:15:54.545662+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
+   "source": "The New York Times",
+   "kind": "takes",
+   "title": "Lutnick Says Indictments Coming for Alice Huang and Kang Wei",
+   "summary": "During a Senate hearing, the commerce department secretary said that the Department of Justice would soon indict the woman at the center of a scandal embroiling Nvidia.",
+   "queued_at": "2026-12-17T16:31:17.562032+00:00",
    "long": true
   }
  ],
@@ -6888,36 +6885,6 @@
   "takes": 50
  },
  "triage": {
-  "8a5f572a5a59ac27": {
-   "imp": 1.25,
-   "ai": 0.89,
-   "ts": "2026-12-09T16:31:20.545664+00:00"
-  },
-  "34ed60b88cffdae9": {
-   "imp": 1.87,
-   "ai": 0.95,
-   "ts": "2026-12-09T16:31:20.545664+00:00"
-  },
-  "f75a335d16e5eee3": {
-   "imp": 0.2,
-   "ai": 0.06,
-   "ts": "2026-12-09T16:31:20.545664+00:00"
-  },
-  "3c46f7677c92b81c": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-09T16:31:20.545664+00:00"
-  },
-  "25e9d51fef96a5c9": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-09T16:31:20.545664+00:00"
-  },
-  "049b12ae717fe7ad": {
-   "imp": 0.19,
-   "ai": 0.05,
-   "ts": "2026-12-09T16:31:20.545664+00:00"
-  },
   "839ab3447bb19a15": {
    "imp": 1.35,
    "ai": null,
@@ -28712,18 +28679,39 @@
    "imp": 0.08,
    "ai": 0.01,
    "ts": "2026-12-17T16:15:54.545662+00:00"
+  },
+  "f95b81bca7fdcdb2": {
+   "imp": 1.69,
+   "ai": 0.82,
+   "ts": "2026-12-17T16:31:17.562032+00:00"
+  },
+  "2521eacaea280db2": {
+   "imp": 1.03,
+   "ai": null,
+   "ts": "2026-12-17T16:31:17.562032+00:00"
+  },
+  "abe583889b70cd57": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-17T16:31:17.562032+00:00"
+  },
+  "4ab16029320ff188": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-17T16:31:17.562032+00:00"
+  },
+  "a4e882ab10dc3e03": {
+   "imp": 0.28,
+   "ai": 0.12,
+   "ts": "2026-12-17T16:31:17.562032+00:00"
+  },
+  "8abe91f171b8de7e": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-17T16:31:17.562032+00:00"
   }
  },
  "x_drafts": {
-  "9659e5e6769e7d85": {
-   "headline": "The New York Times signs expanded AI content deal with Google",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/new-york-times-signs-expanded-ai-content-deal-with-google/articleshow/136764069.cms",
-   "post": "The New York Times has signed an expanded licensing agreement allowing Google to use its published content across AI products and services.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T16:31:14.288101+00:00"
-  },
   "ba2aeecae33d96a7": {
    "headline": "Hugging Face runs physical robot arm from Jetson Orin Nano",
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
@@ -30620,6 +30608,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T16:15:54.545662+00:00"
+  },
+  "f95b81bca7fdcdb2": {
+   "headline": "US Commerce Secretary says DOJ will indict figures in Nvidia scandal",
+   "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
+   "post": "US Commerce Secretary Howard Lutnick told a Senate hearing that the Department of Justice will soon indict Alice Huang and Kang Wei. The move follows an ongoing scandal involving Nvidia.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg",
+   "ts": "2026-12-17T16:31:17.562032+00:00"
   }
  }
 }
