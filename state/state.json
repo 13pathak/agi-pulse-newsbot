@@ -1,9 +1,5 @@
 {
  "seen": {
-  "3b23d713aa8336c4": "2026-12-10T17:31:07.038477+00:00",
-  "5ea61a7951f519f1": "2026-12-10T17:31:07.038477+00:00",
-  "067f31b1170303f1": "2026-12-10T17:31:07.038477+00:00",
-  "a53e8e7f73d08fa6": "2026-12-10T17:31:07.038477+00:00",
   "7cd8982bbcc4092d": "2026-12-10T17:45:48.430493+00:00",
   "59b6da046898756c": "2026-12-10T17:45:48.430493+00:00",
   "a89af57cf2dda5b6": "2026-12-10T17:45:48.430493+00:00",
@@ -1663,20 +1659,12 @@
   "71a8326a69a0ac61": "2026-12-17T17:15:57.361950+00:00",
   "516e89ba6cd4af90": "2026-12-17T17:15:57.361950+00:00",
   "723973aa091551b2": "2026-12-17T17:15:57.361950+00:00",
-  "9b89162c4b569708": "2026-12-17T17:15:57.361950+00:00"
+  "9b89162c4b569708": "2026-12-17T17:15:57.361950+00:00",
+  "1112027d5901b6f1": "2026-12-17T17:31:09.564697+00:00",
+  "b978988e1119b56d": "2026-12-17T17:31:09.564697+00:00",
+  "3e8f8d3eac1496c9": "2026-12-17T17:31:09.564697+00:00"
  },
  "covered": [
-  {
-   "headline": "Meesho uses OpenAI models to automate code pull request reviews",
-   "ts": "2026-12-15T17:31:09.854819+00:00",
-   "importance": 7,
-   "decision": 1.87,
-   "support": 0.74,
-   "post": "Indian e-commerce company Meesho built an automated code review tool using OpenAI's GPT-6.1 Sol and Codex SDK. The system approves low-risk pull requests and routes higher-risk changes to human developers for review.",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "category": "primary"
-  },
   {
    "headline": "Anthropic disrupts Russian operation misusing Claude for military recruitment",
    "ts": "2026-12-15T17:45:54.487433+00:00",
@@ -3062,11 +3050,22 @@
    "source": "Business Insider",
    "url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
    "category": "news"
+  },
+  {
+   "headline": "Mistral releases NemoChonk Flash preview model",
+   "ts": "2026-12-17T17:31:09.564697+00:00",
+   "importance": 8,
+   "decision": 2.25,
+   "support": 0.95,
+   "post": "Mistral released NemoChonk-Flash-422B-A24B-Preview with 422.1 billion total parameters and 24.1 billion active parameters. The mixture-of-experts model includes a one-million-token context window and multimodal input.",
+   "source": "Hugging Face Models",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "category": "model"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 59
+  "count": 60
  },
  "pages": {
   "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
@@ -6060,41 +6059,6 @@
  },
  "pending": [
   {
-   "id": "3e8f8d3eac1496c9",
-   "item": {
-    "id": "3e8f8d3eac1496c9",
-    "title": "mistralai releases NemoChonk-Flash-422B-A24B-Preview on Hugging Face",
-    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-    "source": "Hugging Face Models",
-    "kind": "model",
-    "snippet": "Open model mistralai/NemoChonk-Flash-422B-A24B-Preview by mistralai. Task: unspecified. Likes: 72. Model card: Mistral 5 Flash Preview Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads. Its mixture-of-experts architecture packs 422.1B total parameters and 24.1B active parameters into a smaller total parameter count than comparable open-weight frontier models. Key Strengths - Particular strength in agentic and coding workloads, including multi-step tool use and long-horizon tasks. - 1M-token context window for long documents and extended agentic sessions. - Multimodal input: text and image in, text out. - Multiple reasoning efforts (low, high, max) to trade response time for accuracy on a per-request basis. Mistral 5 Flash Preview was jointly pretrained with NVIDIA through the Nemotron Coalition. To be aware of our future releases, we encourage you to follow Mistral on Hugging Face: Specifications Intended Use Mistral 5 Flash Preview is built for enterprises, developers, and government organizations that need frontier-class agentic and coding performance. It fits…",
-    "published": "2026-12-16T13:27:53+00:00",
-    "trend": 71,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.png",
-    "images": true,
-    "category": "model",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Mistral releases NemoChonk Flash preview model",
-   "post": "Mistral released NemoChonk-Flash-422B-A24B-Preview with 422.1 billion total parameters and 24.1 billion active parameters. The mixture-of-experts model includes a one-million-token context window and multimodal input.",
-   "editor_note": "Verify parameters, active count, and context window from the model card.",
-   "tag": [
-    "Mistral AI",
-    "NVIDIA"
-   ],
-   "region": "global",
-   "support": 0.95,
-   "published_at": "2026-12-16T13:27:53+00:00",
-   "first_seen_at": "2026-12-17T17:15:57.361950+00:00",
-   "expires_at": "2026-12-23T13:27:53+00:00",
-   "decision": 2.25,
-   "priority": 8.084517,
-   "selection_reason": "Editorial importance"
-  },
-  {
    "id": "acb7c61b4a76708d",
    "item": {
     "id": "acb7c61b4a76708d",
@@ -6123,7 +6087,72 @@
    "first_seen_at": "2026-12-17T17:15:57.361950+00:00",
    "expires_at": "2026-12-19T05:04:00+00:00",
    "decision": 1.97,
-   "priority": 7.651131,
+   "priority": 7.65993,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "0c735583f4357a38",
+   "item": {
+    "id": "0c735583f4357a38",
+    "title": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply",
+    "url": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
+    "source": "The Information",
+    "image": "",
+    "snippet": "Microsoft ended September with about 38 million paid seats for Microsoft 365 Copilot, a number the company didn’t disclose because it showed sharply slowing growth in its flagship AI product for businesses, according to two people with direct knowledge of the figure. Microsoft had disclosed the paid seat figure in each of its three previous quarterly reports, but didn’t include it in its report in…",
+    "published": "2026-12-17T17:19:39+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Microsoft withheld Copilot seat figures as growth slowed",
+   "post": "Microsoft reached around 38 million paid Microsoft 365 Copilot seats by the end of September, The Information reported. The company did not disclose the number in its latest quarterly report after sharing it in the prior three.",
+   "editor_note": "The Information based the 38 million figure on two unnamed sources with direct knowledge.",
+   "tag": [
+    "Microsoft"
+   ],
+   "region": "global",
+   "support": 0.9,
+   "published_at": "2026-12-17T17:19:39+00:00",
+   "first_seen_at": "2026-12-17T17:31:09.564697+00:00",
+   "expires_at": "2026-12-19T05:19:39+00:00",
+   "decision": 1.92,
+   "priority": 7.634672,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "49a39313f4689185",
+   "item": {
+    "id": "49a39313f4689185",
+    "title": "Nvidia Board, Top Attorney Summoned by US Senators to Testify",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "Several Nvidia Corp. board members and the chipmaker’s general counsel Tim Teter were summoned by US lawmakers to appear within the next six weeks at a public hearing as part of an ongoing investigation into the smuggling of advanced chips into China.",
+    "published": "2026-12-17T17:11:42+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "US lawmakers summon Nvidia board over China chip smuggling",
+   "post": "US lawmakers ordered Nvidia general counsel Tim Teter and multiple board members to testify publicly within six weeks, Bloomberg reported. The hearing forms part of a probe into the illicit flow of advanced AI chips to China.",
+   "editor_note": "Bloomberg did not name the specific board members summoned to testify.",
+   "tag": [
+    "Nvidia",
+    "Tim Teter"
+   ],
+   "region": "global",
+   "support": 0.51,
+   "published_at": "2026-12-17T17:11:42+00:00",
+   "first_seen_at": "2026-12-17T17:31:09.564697+00:00",
+   "expires_at": "2026-12-19T05:11:42+00:00",
+   "decision": 1.92,
+   "priority": 7.630991,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -6408,6 +6437,15 @@
    "title": "A kill switch rule is coming that 'bricks' banned Nvidia GPUs if they enter China, Lutnick says",
    "summary": "Howard Lutnick said the US is working on a new \"rule\" for semiconductor manufacturers. The rule would require chipmakers to develop a type of kill switch. When a banned Nvidia chip enters China, Lutnick said, it would be bricked remotely. Howard Lutnick says the US is working on a new way to ensure that advanced GPU chips are remotely bricked if they are smuggled into China. In testimony before th…",
    "queued_at": "2026-12-17T17:15:57.361950+00:00",
+   "long": true
+  },
+  {
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "source": "Hugging Face Models",
+   "kind": "takes",
+   "title": "mistralai releases NemoChonk-Flash-422B-A24B-Preview on Hugging Face",
+   "summary": "Open model mistralai/NemoChonk-Flash-422B-A24B-Preview by mistralai. Task: unspecified. Likes: 72. Model card: Mistral 5 Flash Preview Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads. Its mixture-of-experts architecture packs 422.1B total parameters and 24.1B active parameters into a smaller total parameter count than comparable open-weight frontier models. Key Strengths - Particular strength in agentic and coding workloads, including multi-step tool use and long-horizon tasks. - 1M-token context window for long documents and extended agentic sessions. - Multimodal input: text and image in, text out. - Multiple reasoning efforts (low, high, max) to trade response time for accuracy on a per-request basis. Mistral 5 Flash Preview was jointly pretrained with NVIDIA through the Nemotron Coalition. To be aware of our future releases, we encourage you to follow Mistral on Hugging Face: Specifications Intended Use Mistral 5 Flash Preview is built for enterprises, developers, and government organizations that need frontier-class agentic and coding performance. It fits…",
+   "queued_at": "2026-12-17T17:31:09.564697+00:00",
    "long": true
   }
  ],
@@ -6948,31 +6986,6 @@
   "takes": 50
  },
  "triage": {
-  "55e327dde743e5da": {
-   "imp": 1.88,
-   "ai": null,
-   "ts": "2026-12-09T17:31:05.353690+00:00"
-  },
-  "8fdd9cb3ad6ba9d4": {
-   "imp": 0.82,
-   "ai": 0.72,
-   "ts": "2026-12-09T17:31:05.353690+00:00"
-  },
-  "8f018ed47028f949": {
-   "imp": 0.53,
-   "ai": 0.88,
-   "ts": "2026-12-09T17:31:05.353690+00:00"
-  },
-  "7745e1d94ac89d8d": {
-   "imp": 1.52,
-   "ai": 0.85,
-   "ts": "2026-12-09T17:31:05.353690+00:00"
-  },
-  "f2672bdea6ff669d": {
-   "imp": 0.03,
-   "ai": 0.02,
-   "ts": "2026-12-09T17:31:05.353690+00:00"
-  },
   "3db4b79d8fba5f60": {
    "imp": 0.4,
    "ai": null,
@@ -28792,18 +28805,39 @@
    "imp": 2.25,
    "ai": null,
    "ts": "2026-12-17T17:15:57.361950+00:00"
+  },
+  "49a39313f4689185": {
+   "imp": 1.92,
+   "ai": 0.87,
+   "ts": "2026-12-17T17:31:09.564697+00:00"
+  },
+  "b12a3df8b6a3efc3": {
+   "imp": 0.34,
+   "ai": 0.12,
+   "ts": "2026-12-17T17:31:09.564697+00:00"
+  },
+  "0c735583f4357a38": {
+   "imp": 1.92,
+   "ai": 0.99,
+   "ts": "2026-12-17T17:31:09.564697+00:00"
+  },
+  "b978988e1119b56d": {
+   "imp": 1.4,
+   "ai": 0.82,
+   "ts": "2026-12-17T17:31:09.564697+00:00"
+  },
+  "9d8a2de7b4ff44c2": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-17T17:31:09.564697+00:00"
+  },
+  "782e04366f848cfe": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-17T17:31:09.564697+00:00"
   }
  },
  "x_drafts": {
-  "b998739adf02806a": {
-   "headline": "Meesho uses OpenAI models to automate code pull request reviews",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "post": "Indian e-commerce company Meesho built an automated code review tool using OpenAI's GPT-6.1 Sol and Codex SDK. The system approves low-risk pull requests and routes higher-risk changes to human developers for review.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T17:31:09.854819+00:00"
-  },
   "12a1b36de72cf296": {
    "headline": "Anthropic disrupts Russian operation misusing Claude for military recruitment",
    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
@@ -30709,6 +30743,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T17:15:57.361950+00:00"
+  },
+  "3e8f8d3eac1496c9": {
+   "headline": "Mistral releases NemoChonk Flash preview model",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "post": "Mistral released NemoChonk-Flash-422B-A24B-Preview with 422.1 billion total parameters and 24.1 billion active parameters. The mixture-of-experts model includes a one-million-token context window and multimodal input.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T17:31:09.564697+00:00"
   }
  }
 }
