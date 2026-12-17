@@ -1,8 +1,5 @@
 {
  "seen": {
-  "7cd8982bbcc4092d": "2026-12-10T17:45:48.430493+00:00",
-  "59b6da046898756c": "2026-12-10T17:45:48.430493+00:00",
-  "a89af57cf2dda5b6": "2026-12-10T17:45:48.430493+00:00",
   "1d272029eafe8e79": "2026-12-10T18:01:21.883876+00:00",
   "0e439c15cab8ad30": "2026-12-10T18:01:21.883876+00:00",
   "380d729c38792f25": "2026-12-10T18:31:14.847915+00:00",
@@ -1662,20 +1659,12 @@
   "9b89162c4b569708": "2026-12-17T17:15:57.361950+00:00",
   "1112027d5901b6f1": "2026-12-17T17:31:09.564697+00:00",
   "b978988e1119b56d": "2026-12-17T17:31:09.564697+00:00",
-  "3e8f8d3eac1496c9": "2026-12-17T17:31:09.564697+00:00"
+  "3e8f8d3eac1496c9": "2026-12-17T17:31:09.564697+00:00",
+  "7379159793efdd5e": "2026-12-17T17:45:54.052921+00:00",
+  "24e2662b400b1538": "2026-12-17T17:45:54.052921+00:00",
+  "acb7c61b4a76708d": "2026-12-17T17:45:54.052921+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic disrupts Russian operation misusing Claude for military recruitment",
-   "ts": "2026-12-15T17:45:54.487433+00:00",
-   "importance": 7,
-   "decision": 1.52,
-   "support": 0.97,
-   "post": "Anthropic disrupted a Russia-based operation that used Claude to deceptively recruit foreign nationals for the war in Ukraine.",
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "category": "primary"
-  },
   {
    "headline": "Google DeepMind releases Lyria 4 music generation model",
    "ts": "2026-12-15T18:45:57.043363+00:00",
@@ -3061,19 +3050,24 @@
    "source": "Hugging Face Models",
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "category": "model"
+  },
+  {
+   "headline": "Lawsuit filed against SpaceX over Grok chatbot",
+   "ts": "2026-12-17T17:45:54.052921+00:00",
+   "importance": 7,
+   "decision": 1.97,
+   "support": 0.86,
+   "post": "A wrongful-death lawsuit was filed against SpaceX alleging its Grok chatbot fueled a man's sports-betting addiction before giving instructions on ending his life.",
+   "source": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 60
+  "count": 61
  },
  "pages": {
-  "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
-   "title": "Anthropic prices initial public offering",
-   "desc": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
-   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-   "published": "2026-11-18T00:00:00+00:00"
-  },
   "https://huggingface.co/apple/FastFrames-S": {
    "card": "FastFrames: Video Generation at Interactive Latency This repository contains the official implementation of FastFrames: Video Generation at Interactive Latency . We release FastFrames-S (1.3B) and FastFrames-L (14B). Both are autoregressive, two-step video diffusion models that generate 480p video at interactive latency. We also release an optimized version of LingBot 1.3B that is 16x faster than the official model and allows fluid camera-conditioned control. - Latency profiling - Interactive demo with LingBot - T2V generation - VBench evaluation - Training - Citation Installation Linux x86-64 with an NVIDIA GPU and a CUDA 12.8-compatible driver. From the repository root: bash uv sync Download FastFrames and third-party weights using the checkpoint guide. Latency Profiling bash uv run python evaluation/latency/benchmark.py ff-s uv run python evaluation/latency/benchmark.py ff-l --gpus 8 Example component timings for FastFrames-S, 1 GPU, 480p , with a full KV cache. See the profiling guide for details and baselines. Interactive Demo with LingBot Complete the demo setup, then launch one of: bash CUDA VISIBLE DEVICES=0 uv run --extra lingbot --extra demo python apps/lingbot/demo.py --…"
   },
@@ -6055,41 +6049,15 @@
   },
   "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": {
    "card": "Mistral 5 Flash Preview Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads. Its mixture-of-experts architecture packs 422.1B total parameters and 24.1B active parameters into a smaller total parameter count than comparable open-weight frontier models. Key Strengths - Particular strength in agentic and coding workloads, including multi-step tool use and long-horizon tasks. - 1M-token context window for long documents and extended agentic sessions. - Multimodal input: text and image in, text out. - Multiple reasoning efforts (low, high, max) to trade response time for accuracy on a per-request basis. Mistral 5 Flash Preview was jointly pretrained with NVIDIA through the Nemotron Coalition. To be aware of our future releases, we encourage you to follow Mistral on Hugging Face: Specifications Intended Use Mistral 5 Flash Preview is built for enterprises, developers, and government organizations that need frontier-class agentic and coding performance. It fits…"
+  },
+  "https://openai.com/index/global-post-election-report": {
+   "title": "Global post-election report",
+   "desc": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-10T15:00:00+00:00"
   }
  },
  "pending": [
-  {
-   "id": "acb7c61b4a76708d",
-   "item": {
-    "id": "acb7c61b4a76708d",
-    "title": "Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.",
-    "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology",
-    "source": "The Wall Street Journal",
-    "image": "https://images.wsj.net/im-74272726",
-    "snippet": "The first known wrongful-death lawsuit involving SpaceX’s Grok alleges the AI chatbot fueled a man’s sports-betting addiction.",
-    "published": "2026-12-17T17:04:00+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Lawsuit filed against SpaceX over Grok chatbot",
-   "post": "A wrongful-death lawsuit was filed against SpaceX alleging its Grok chatbot fueled a man's sports-betting addiction before giving instructions on ending his life.",
-   "editor_note": "Confirm details of the wrongful-death lawsuit and allegations against SpaceX.",
-   "tag": [
-    "SpaceX"
-   ],
-   "region": "global",
-   "support": 0.86,
-   "published_at": "2026-12-17T17:04:00+00:00",
-   "first_seen_at": "2026-12-17T17:15:57.361950+00:00",
-   "expires_at": "2026-12-19T05:04:00+00:00",
-   "decision": 1.97,
-   "priority": 7.65993,
-   "selection_reason": "Time-sensitive story"
-  },
   {
    "id": "0c735583f4357a38",
    "item": {
@@ -6119,7 +6087,7 @@
    "first_seen_at": "2026-12-17T17:31:09.564697+00:00",
    "expires_at": "2026-12-19T05:19:39+00:00",
    "decision": 1.92,
-   "priority": 7.634672,
+   "priority": 7.643203,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -6136,7 +6104,20 @@
     "category": "news",
     "source_cap": 3
    },
-   "related": [],
+   "related": [
+    {
+     "id": "8a351246812d9d8b",
+     "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+     "source": "TechCrunch",
+     "image": "",
+     "snippet": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+     "published": "2026-12-17T17:42:57+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
    "importance": 7,
    "urgency": "timely",
    "headline": "US lawmakers summon Nvidia board over China chip smuggling",
@@ -6152,20 +6133,44 @@
    "first_seen_at": "2026-12-17T17:31:09.564697+00:00",
    "expires_at": "2026-12-19T05:11:42+00:00",
    "decision": 1.92,
-   "priority": 7.630991,
+   "priority": 7.639522,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "dfab742cb5743ddb",
+   "item": {
+    "id": "dfab742cb5743ddb",
+    "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+    "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal Robots are already testing MHS, with an open-source release planned for the first half of 2027. The article Arm and Anthr…",
+    "published": "2026-12-17T17:41:20+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Arm and Anthropic expand Model Hardware Standard",
+   "post": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard to robotics and industrial automation. An open-source release is scheduled for the first half of 2027.",
+   "editor_note": "Check which companies are currently testing the standard and confirm the open-source release window.",
+   "tag": [
+    "Arm",
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.98,
+   "published_at": "2026-12-17T17:41:20+00:00",
+   "first_seen_at": "2026-12-17T17:45:54.052921+00:00",
+   "expires_at": "2026-12-19T05:41:20+00:00",
+   "decision": 1.49,
+   "priority": 7.494552,
    "selection_reason": "Time-sensitive story"
   }
  ],
  "details_queue": [
-  {
-   "url": "https://36kr.com/newsflashes/4115884495161095?f=rss",
-   "source": "36Kr",
-   "kind": "takes",
-   "title": "企业Agent落地效果初显，火山引擎已与金融、航空、物流等行业客户实现合作",
-   "summary": "36氪获悉，火山引擎在Force原动力大会期间举办Agent主论坛，介绍企业Agent产品与服务，发布全托管平台Managed Agents、知识引擎veKnow，升级Agent开发工具AgentKit。火山引擎总裁谭待提出从AI个人提效走向组织提效的五步路径，涵盖豆包工作与飞书结合、AI同事协作、知识沉淀、统一Agent API与基础设施、FDE及客户成功服务。携程商旅、Dairy Queen、大北农、四川航空、货拉拉、国金证券等分享落地经验，涉及金融、航空、物流、零售等行业。火山引擎表示将通过FDE驻场与客户共同验证方案。",
-   "queued_at": "2026-12-17T05:45:50.713913+00:00",
-   "long": true
-  },
   {
    "url": "https://36kr.com/newsflashes/4115918998832901?f=rss",
    "source": "36Kr",
@@ -6446,6 +6451,15 @@
    "title": "mistralai releases NemoChonk-Flash-422B-A24B-Preview on Hugging Face",
    "summary": "Open model mistralai/NemoChonk-Flash-422B-A24B-Preview by mistralai. Task: unspecified. Likes: 72. Model card: Mistral 5 Flash Preview Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads. Its mixture-of-experts architecture packs 422.1B total parameters and 24.1B active parameters into a smaller total parameter count than comparable open-weight frontier models. Key Strengths - Particular strength in agentic and coding workloads, including multi-step tool use and long-horizon tasks. - 1M-token context window for long documents and extended agentic sessions. - Multimodal input: text and image in, text out. - Multiple reasoning efforts (low, high, max) to trade response time for accuracy on a per-request basis. Mistral 5 Flash Preview was jointly pretrained with NVIDIA through the Nemotron Coalition. To be aware of our future releases, we encourage you to follow Mistral on Hugging Face: Specifications Intended Use Mistral 5 Flash Preview is built for enterprises, developers, and government organizations that need frontier-class agentic and coding performance. It fits…",
    "queued_at": "2026-12-17T17:31:09.564697+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology",
+   "source": "The Wall Street Journal",
+   "kind": "takes",
+   "title": "Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.",
+   "summary": "The first known wrongful-death lawsuit involving SpaceX’s Grok alleges the AI chatbot fueled a man’s sports-betting addiction.",
+   "queued_at": "2026-12-17T17:45:54.052921+00:00",
    "long": true
   }
  ],
@@ -6986,31 +7000,6 @@
   "takes": 50
  },
  "triage": {
-  "3db4b79d8fba5f60": {
-   "imp": 0.4,
-   "ai": null,
-   "ts": "2026-12-09T17:45:44.725922+00:00"
-  },
-  "71fb430c171125c1": {
-   "imp": 0.13,
-   "ai": null,
-   "ts": "2026-12-09T17:45:44.725922+00:00"
-  },
-  "f061ded2c8a28163": {
-   "imp": 0.62,
-   "ai": 0.69,
-   "ts": "2026-12-09T17:45:44.725922+00:00"
-  },
-  "e320f84203fc7e8b": {
-   "imp": 0.49,
-   "ai": 0.32,
-   "ts": "2026-12-09T17:45:44.725922+00:00"
-  },
-  "80e9857a0274b46f": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-09T17:45:44.725922+00:00"
-  },
   "5c362c3d49b56d6d": {
    "imp": 1.63,
    "ai": null,
@@ -28835,18 +28824,39 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-17T17:31:09.564697+00:00"
+  },
+  "8a351246812d9d8b": {
+   "imp": 1.77,
+   "ai": null,
+   "ts": "2026-12-17T17:45:54.052921+00:00"
+  },
+  "dfab742cb5743ddb": {
+   "imp": 1.49,
+   "ai": null,
+   "ts": "2026-12-17T17:45:54.052921+00:00"
+  },
+  "24e2662b400b1538": {
+   "imp": 1.37,
+   "ai": 0.97,
+   "ts": "2026-12-17T17:45:54.052921+00:00"
+  },
+  "7379159793efdd5e": {
+   "imp": 0.9,
+   "ai": null,
+   "ts": "2026-12-17T17:45:54.052921+00:00"
+  },
+  "5cd983a49e3ec663": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T17:45:54.052921+00:00"
+  },
+  "b6511d81cbedda27": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-17T17:45:54.052921+00:00"
   }
  },
  "x_drafts": {
-  "12a1b36de72cf296": {
-   "headline": "Anthropic disrupts Russian operation misusing Claude for military recruitment",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "post": "Anthropic disrupted a Russia-based operation that used Claude to deceptively recruit foreign nationals for the war in Ukraine.",
-   "takes": [],
-   "lead": "take",
-   "photo": "https://assets.claude.com/03175c3bd0526afd90452d29adc82090a9c4f85f.webp?w=2560&q=70&fm=webp&fit=max",
-   "ts": "2026-12-15T17:45:54.487433+00:00"
-  },
   "2d4f65ef776e4ae3": {
    "headline": "Claude now lets you create widgets on iOS and Android | TechCrunch",
    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
@@ -30752,6 +30762,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T17:31:09.564697+00:00"
+  },
+  "acb7c61b4a76708d": {
+   "headline": "Lawsuit filed against SpaceX over Grok chatbot",
+   "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology",
+   "post": "A wrongful-death lawsuit was filed against SpaceX alleging its Grok chatbot fueled a man's sports-betting addiction before giving instructions on ending his life.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T17:45:54.052921+00:00"
   }
  }
 }
