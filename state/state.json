@@ -1,18 +1,5 @@
 {
  "seen": {
-  "fd74f962158c4efe": "2026-12-10T16:46:01.297722+00:00",
-  "d4e5ffe13d45ba2c": "2026-12-10T16:46:01.297722+00:00",
-  "6ea6e0d3bff110e2": "2026-12-10T16:46:01.297722+00:00",
-  "bc2b2ab52ee4e5b1": "2026-12-10T16:46:01.297722+00:00",
-  "50b013b72fbd7caa": "2026-12-10T16:46:01.297722+00:00",
-  "d044094bf5722d0b": "2026-12-10T16:46:01.297722+00:00",
-  "9535a7031b89abc7": "2026-12-10T16:46:01.297722+00:00",
-  "f3e7586f88e1a808": "2026-12-10T16:46:01.297722+00:00",
-  "b080b2e5393598bf": "2026-12-10T17:01:26.464685+00:00",
-  "98966dee4be8b84e": "2026-12-10T17:01:26.464685+00:00",
-  "3c0c45935a42a268": "2026-12-10T17:01:26.464685+00:00",
-  "f39868e457af4792": "2026-12-10T17:01:26.464685+00:00",
-  "d1ff52a4f4d8acc2": "2026-12-10T17:01:26.464685+00:00",
   "1112027d5901b6f1": "2026-12-10T17:15:54.862049+00:00",
   "617c5fe853431a59": "2026-12-10T17:15:54.862049+00:00",
   "bc75fa07105947cc": "2026-12-10T17:15:54.862049+00:00",
@@ -1670,7 +1657,12 @@
   "70f1cf3275ea037a": "2026-12-17T16:15:54.545662+00:00",
   "a768d0126acb2897": "2026-12-17T16:15:54.545662+00:00",
   "2521eacaea280db2": "2026-12-17T16:31:17.562032+00:00",
-  "f95b81bca7fdcdb2": "2026-12-17T16:31:17.562032+00:00"
+  "f95b81bca7fdcdb2": "2026-12-17T16:31:17.562032+00:00",
+  "2fd7c44a922f7b9d": "2026-12-17T17:01:23.528975+00:00",
+  "852dcf6fd3ce3b55": "2026-12-17T17:01:23.528975+00:00",
+  "c2e6e3b30e96f35c": "2026-12-17T17:01:23.528975+00:00",
+  "e074f42bd8b9d97c": "2026-12-17T17:01:23.528975+00:00",
+  "5133a256bb64f199": "2026-12-17T17:01:23.528975+00:00"
  },
  "covered": [
   {
@@ -3058,20 +3050,24 @@
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
    "category": "news"
+  },
+  {
+   "headline": "Mistral releases NemoChonk Nano preview model with 95B parameters",
+   "ts": "2026-12-17T17:01:23.528975+00:00",
+   "importance": 8,
+   "decision": 1.79,
+   "support": 0.98,
+   "post": "Mistral AI released the NemoChonk-Nano-95B-A7B-Preview model featuring 95.2 billion total parameters and 6.7 billion active parameters. The mixture-of-experts model includes a one million token context window and runs on a single H100 or H200 GPU.",
+   "source": "Hugging Face Models",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "category": "model"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 57
+  "count": 58
  },
  "pages": {
-  "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse": {
-   "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-   "desc": "A Blog post by IBM Research on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/64e8143f6de557454220921e/yf6E9vJHIkGHG_toGSasb.gif",
-   "published": "2026-11-18T15:00:23.479000+00:00",
-   "excerpt": "Real-time forecasting, anomaly detection, and optimization, powered by IBM time-series models with more than 50 million downloads. Now available natively on Confluent, in the cloud and on premises, running on CPUs. Every business generates a continuous record of change: a machine reading, a payment, a sale, an order, or a change in inventory. These observations form time series, and they carry signals that can help teams anticipate what happens next. The challenge is turning those signals into decisions while they still matter. A forecast delivered after a production run, a stockout, or a payment authorization may be accurate, but too late to influence the outcome. IBM and Confluent are bringing time-series foundation models closer to the data as it flows. With Apache Flink, teams can appl…"
-  },
   "https://huggingface.co/blog/moe-expert-streaming": {
    "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
    "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
@@ -6060,19 +6056,13 @@
    "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
    "published": "2026-12-17T00:00:00.795000+00:00",
    "excerpt": "Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation tools has enabled a broader community of researchers to assess model capabilities, investigate potential harms and develop safeguards tailored to different deployment contexts. Drawing on our work with the EvalEval Coalition, an open community of evaluation researchers and practitioners, and discussions at recent evaluator convenings, we examine how access to frontier models is distributed across the evaluation ecosystem, the range of risks assessed and the role of open evaluation infrastructure in broadening participation and facilitating p…"
+  },
+  "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": {
+   "card": "Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU. Key strengths: - Frontier-class intelligence with only 6.7B active parameters, which keeps inference cost low at high volume. - Small GPU footprint: runs on one H100 or H200. - 1M-token context window for long documents and extended agentic sessions. - Multimodal input: text and image in, text out. - Tunable reasoning effort (low, high, max) to trade response time for accuracy on a per-request basis. Mistral 5 Nano Preview is the first model we jointly pretrained with NVIDIA through the Nemotron Coalition. To be aware of our future releases, we encourage you to follow Mistral on Hugging Face: Specifications Intended Use Mistral 5 Nano Preview is built for developers and enterprises that need frontier-class language and vision capabilities on a small GPU footprint. It fits high-volume production workloads such as chat and copilots, code generation, summarization, translation across its roughly 50…"
   }
  },
  "pending": [],
  "details_queue": [
-  {
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms",
-   "source": "The Economic Times",
-   "kind": "takes",
-   "title": "Physical Intelligence launches new model after raising $1.5 billion in new round",
-   "summary": "Physical Intelligence has raised over $1.5 billion in funding led by Avenir and Lux Capital at a $20.6 billion valuation, a source familiar with the matter said, as the robotics startup unveiled a new AI model on Wednesday that improves robot",
-   "queued_at": "2026-12-17T05:01:25.171707+00:00",
-   "long": true
-  },
   {
    "url": "https://36kr.com/newsflashes/4115853820823299?f=rss",
    "source": "36Kr",
@@ -6344,6 +6334,15 @@
    "title": "Lutnick Says Indictments Coming for Alice Huang and Kang Wei",
    "summary": "During a Senate hearing, the commerce department secretary said that the Department of Justice would soon indict the woman at the center of a scandal embroiling Nvidia.",
    "queued_at": "2026-12-17T16:31:17.562032+00:00",
+   "long": true
+  },
+  {
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "Hugging Face Models",
+   "kind": "takes",
+   "title": "mistralai releases NemoChonk-Nano-95B-A7B-Preview on Hugging Face",
+   "summary": "Open model mistralai/NemoChonk-Nano-95B-A7B-Preview by mistralai. Task: unspecified. Likes: 87. Model card: Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU. Key strengths: - Frontier-class intelligence with only 6.7B active parameters, which keeps inference cost low at high volume. - Small GPU footprint: runs on one H100 or H200. - 1M-token context window for long documents and extended agentic sessions. - Multimodal input: text and image in, text out. - Tunable reasoning effort (low, high, max) to trade response time for accuracy on a per-request basis. Mistral 5 Nano Preview is the first model we jointly pretrained with NVIDIA through the Nemotron Coalition. To be aware of our future releases, we encourage you to follow Mistral on Hugging Face: Specifications Intended Use Mistral 5 Nano Preview is built for developers and enterprises that need frontier-class language and vision capabilities on a small GPU footprint. It fits high-volume production workloads such as chat and copilots, code generation, summarization, translation across its roughly 50…",
+   "queued_at": "2026-12-17T17:01:23.528975+00:00",
    "long": true
   }
  ],
@@ -6884,36 +6883,6 @@
   "takes": 50
  },
  "triage": {
-  "084f1fec46e874dd": {
-   "imp": 0.23,
-   "ai": 0.18,
-   "ts": "2026-12-09T17:01:24.998885+00:00"
-  },
-  "225819438e512611": {
-   "imp": 1.34,
-   "ai": 0.93,
-   "ts": "2026-12-09T17:01:24.998885+00:00"
-  },
-  "40e5b3b576d11483": {
-   "imp": 1.5,
-   "ai": 0.97,
-   "ts": "2026-12-09T17:01:24.998885+00:00"
-  },
-  "01a988fef634332a": {
-   "imp": 1.62,
-   "ai": null,
-   "ts": "2026-12-09T17:01:24.998885+00:00"
-  },
-  "ad2356f0b3b10892": {
-   "imp": 0.55,
-   "ai": null,
-   "ts": "2026-12-09T17:01:24.998885+00:00"
-  },
-  "b0bad0a84fb4004e": {
-   "imp": 1.03,
-   "ai": 0.32,
-   "ts": "2026-12-09T17:01:24.998885+00:00"
-  },
   "3539a2a00d2b9938": {
    "imp": 1.8,
    "ai": null,
@@ -28708,6 +28677,41 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2026-12-17T16:45:50.405489+00:00"
+  },
+  "c2e6e3b30e96f35c": {
+   "imp": 1.44,
+   "ai": null,
+   "ts": "2026-12-17T17:01:23.528975+00:00"
+  },
+  "2fd7c44a922f7b9d": {
+   "imp": 1.58,
+   "ai": null,
+   "ts": "2026-12-17T17:01:23.528975+00:00"
+  },
+  "852dcf6fd3ce3b55": {
+   "imp": 1.54,
+   "ai": null,
+   "ts": "2026-12-17T17:01:23.528975+00:00"
+  },
+  "e074f42bd8b9d97c": {
+   "imp": 0.34,
+   "ai": 0.29,
+   "ts": "2026-12-17T17:01:23.528975+00:00"
+  },
+  "5133a256bb64f199": {
+   "imp": 1.79,
+   "ai": null,
+   "ts": "2026-12-17T17:01:23.528975+00:00"
+  },
+  "3b5f5c38c43861d9": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-17T17:01:23.528975+00:00"
+  },
+  "710dd61215ff74bf": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-17T17:01:23.528975+00:00"
   }
  },
  "x_drafts": {
@@ -30616,6 +30620,15 @@
    "lead": "take",
    "photo": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg",
    "ts": "2026-12-17T16:31:17.562032+00:00"
+  },
+  "5133a256bb64f199": {
+   "headline": "Mistral releases NemoChonk Nano preview model with 95B parameters",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "post": "Mistral AI released the NemoChonk-Nano-95B-A7B-Preview model featuring 95.2 billion total parameters and 6.7 billion active parameters. The mixture-of-experts model includes a one million token context window and runs on a single H100 or H200 GPU.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T17:01:23.528975+00:00"
   }
  }
 }
