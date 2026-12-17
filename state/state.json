@@ -1,8 +1,5 @@
 {
  "seen": {
-  "efc5802334472840": "2026-12-10T10:01:14.961857+00:00",
-  "b78118e4d1de48e6": "2026-12-10T10:01:14.961857+00:00",
-  "7ffe907a61717f44": "2026-12-10T10:01:14.961857+00:00",
   "b675302088bbf498": "2026-12-10T10:15:46.020757+00:00",
   "2bc8bb8ed24013c0": "2026-12-10T10:15:46.020757+00:00",
   "ba34dec0158ed7b3": "2026-12-10T10:15:46.020757+00:00",
@@ -1664,20 +1661,14 @@
   "9c6d5531bb7739dd": "2026-12-17T09:45:53.933311+00:00",
   "668e4f8226077628": "2026-12-17T09:45:53.933311+00:00",
   "b3408a984e024dac": "2026-12-17T09:45:53.933311+00:00",
-  "096b2f09ac69176f": "2026-12-17T09:45:53.933311+00:00"
+  "096b2f09ac69176f": "2026-12-17T09:45:53.933311+00:00",
+  "ff2eced468f63a6d": "2026-12-17T10:01:42.154156+00:00",
+  "7cd4eaa9f5b97930": "2026-12-17T10:01:42.154156+00:00",
+  "d249883cb5a3ac12": "2026-12-17T10:01:42.154156+00:00",
+  "e5ac85daed42a3b6": "2026-12-17T10:01:42.154156+00:00",
+  "f9a290abddb3b75d": "2026-12-17T10:01:42.154156+00:00"
  },
  "covered": [
-  {
-   "headline": "Alibaba releases AI video creation and global distribution solution",
-   "ts": "2026-12-15T10:01:35.788948+00:00",
-   "importance": 7,
-   "decision": 1.44,
-   "support": 0.93,
-   "post": "Alibaba Cloud introduced an AI video production and global distribution solution combining its Qwen and HappyWan models. The platform covers scriptwriting, storyboarding, asset creation, editing, and localization.",
-   "source": "LeiPhone",
-   "url": "https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html",
-   "category": "news"
-  },
   {
    "headline": "Nvidia pauses shipments of four AI chips to China",
    "ts": "2026-12-15T11:01:27.683802+00:00",
@@ -2986,11 +2977,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4116129011517184?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Peking University researchers detail PixVerse-Omni video generation model",
+   "ts": "2026-12-17T10:01:42.154156+00:00",
+   "importance": 7,
+   "decision": 1.62,
+   "support": 0.98,
+   "post": "A DAGroup-PKU paper details PixVerse-Omni, an omni-modal video model designed to generate 90-second videos at 2K resolution. The architecture reduces serving compute costs by about 60% compared to a full-precision baseline.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.25958",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 40
+  "count": 41
  },
  "pages": {
   "https://www.qbitai.com/2026/11/510922.html": {
@@ -5988,38 +5990,39 @@
  },
  "pending": [
   {
-   "id": "f9a290abddb3b75d",
+   "id": "d22cb278d05bbe09",
    "item": {
-    "id": "f9a290abddb3b75d",
-    "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-    "url": "https://arxiv.org/abs/2612.25958",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: DAGroup-PKU. Authors: Lionel Deng, Muyuan Lin, Jason Chen. Upvotes: 44. Abstract: We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality. PixVerse-Omni supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. These controls combine detailed instruction following, character and product consistency, text rendering, and joint audiovisual generation with multilingual speech for cinematic and commercial creation. On the December 15, 2026 Artificial Analysis leaderboards,…",
-    "published": "2026-12-17T00:00:00+00:00",
-    "upvotes": 44,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25958.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
+    "id": "d22cb278d05bbe09",
+    "title": "韩国明年将在5至6座城市投入3000辆汽车开展自动驾驶测试",
+    "url": "https://36kr.com/newsflashes/4116136944764674?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "韩国国土交通部12月17日发布“自动驾驶人工智能技术测试及商用化路线图”，计划明年将自动驾驶测试城市扩至5至6座，并投入约3000辆汽车开展测试。韩国国土部当天同韩国交通安全公团、现代汽车·起亚、三星火灾保险公司等参与测试的企业，以及当地出租车行业劳资双方代表等共14家机构签署合作协议，以推动测试工作顺利进行。韩国国土部计划通过此次测试于明年开发出本土L4级自动驾驶技术，从2028年起逐步将测试车辆转为无人驾驶出租车，实现商用化运营。（界面）",
+    "published": "2026-12-17T09:51:01+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
    },
    "related": [],
    "importance": 7,
    "urgency": "routine",
-   "headline": "Peking University researchers detail PixVerse-Omni video generation model",
-   "post": "A DAGroup-PKU paper details PixVerse-Omni, an omni-modal video model designed to generate 90-second videos at 2K resolution. The architecture reduces serving compute costs by about 60% compared to a full-precision baseline.",
-   "editor_note": "Paper abstract claims 90-second 2K output and 60% compute savings; check for independent benchmark verification.",
+   "headline": "South Korea plans 3,000-vehicle autonomous driving trial across cities",
+   "post": "South Korea's transport ministry plans to deploy 3,000 vehicles across five to six cities next year for autonomous driving tests. The project aims to develop domestic Level 4 technology and begin commercial robotaxi services by 2028.",
+   "editor_note": "Verify agreement terms among the 14 participating organizations, including Hyundai Motor, Kia, and taxi industry labor representatives.",
    "tag": [
-    "Peking University"
+    "Ministry of Land, Infrastructure and Transport",
+    "Hyundai Motor",
+    "Kia"
    ],
-   "region": "china",
-   "support": 0.98,
-   "published_at": "2026-12-17T00:00:00+00:00",
-   "first_seen_at": "2026-12-17T09:16:01.993287+00:00",
-   "expires_at": "2026-12-21T00:00:00+00:00",
-   "decision": 1.62,
-   "priority": 7.469392,
-   "selection_reason": "Editorial importance; China story, few accounts cover it"
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-17T09:51:01+00:00",
+   "first_seen_at": "2026-12-17T10:01:42.154156+00:00",
+   "expires_at": "2026-12-18T21:51:01+00:00",
+   "decision": 1.3,
+   "priority": 6.928386,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [
@@ -6147,6 +6150,15 @@
    "title": "现代汽车AI项目获13亿美元贷款，用于采购芯片",
    "summary": "韩国开发银行称，现代汽车人工智能项目获得由该行牵头安排的1.76万亿韩元（折合13亿美元）贷款，用于采购图形处理器，这也是韩国首笔完成落地的同类融资。该行声明表示，这笔银团贷款于周四签署，韩国开发银行是独家财务顾问及牵头行，其他金融机构共同参与。整套融资方案含股权资金合计2.2万亿韩元。韩国开发银行表示，该交易为项目融资结构，是韩国首笔此类成交案例，还款来源主要为GPU使用合同带来的现金流。韩国国家级战略产业基金也为该项目出资。（新浪财经）",
    "queued_at": "2026-12-17T09:45:53.933311+00:00",
+   "long": true
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.25958",
+   "source": "Hugging Face Papers",
+   "kind": "takes",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "summary": "Lab: DAGroup-PKU. Authors: Lionel Deng, Muyuan Lin, Jason Chen. Upvotes: 44. Abstract: We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality. PixVerse-Omni supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. These controls combine detailed instruction following, character and product consistency, text rendering, and joint audiovisual generation with multilingual speech for cinema…",
+   "queued_at": "2026-12-17T10:01:42.154156+00:00",
    "long": true
   }
  ],
@@ -6699,51 +6711,6 @@
   "takes": 50
  },
  "triage": {
-  "07cd4c93325a584d": {
-   "imp": 1.23,
-   "ai": null,
-   "ts": "2026-12-09T10:01:16.648119+00:00"
-  },
-  "e3b2acd81bcb06d5": {
-   "imp": 1.24,
-   "ai": 0.96,
-   "ts": "2026-12-09T10:01:16.648119+00:00"
-  },
-  "48fc2c34b419b8a7": {
-   "imp": 1.25,
-   "ai": 0.97,
-   "ts": "2026-12-09T10:01:16.648119+00:00"
-  },
-  "be5b1495ce6a0b82": {
-   "imp": 1.5,
-   "ai": 0.96,
-   "ts": "2026-12-09T10:01:16.648119+00:00"
-  },
-  "012802fa1a5c798a": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-12-09T10:01:16.648119+00:00"
-  },
-  "56647cf18353bdf2": {
-   "imp": 0.74,
-   "ai": 0.57,
-   "ts": "2026-12-09T10:01:16.648119+00:00"
-  },
-  "a933ce058440ed08": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-09T10:01:16.648119+00:00"
-  },
-  "bf7b3e20eb4242e7": {
-   "imp": 0.15,
-   "ai": 0.04,
-   "ts": "2026-12-09T10:01:16.648119+00:00"
-  },
-  "aa9e9883619a8d59": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-12-09T10:01:16.648119+00:00"
-  },
   "5b43e6fa4ea05979": {
    "imp": 1.03,
    "ai": 0.73,
@@ -28383,22 +28350,69 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-17T09:45:53.933311+00:00"
+  },
+  "7cd4eaa9f5b97930": {
+   "imp": 0.57,
+   "ai": null,
+   "ts": "2026-12-17T10:01:42.154156+00:00"
+  },
+  "d249883cb5a3ac12": {
+   "imp": 0.37,
+   "ai": null,
+   "ts": "2026-12-17T10:01:42.154156+00:00"
+  },
+  "ff2eced468f63a6d": {
+   "imp": 2.0,
+   "ai": 0.98,
+   "ts": "2026-12-17T10:01:42.154156+00:00"
+  },
+  "b3548b68e5de4480": {
+   "imp": 0.16,
+   "ai": 0.04,
+   "ts": "2026-12-17T10:01:42.154156+00:00"
+  },
+  "d22cb278d05bbe09": {
+   "imp": 1.3,
+   "ai": 0.88,
+   "ts": "2026-12-17T10:01:42.154156+00:00"
+  },
+  "e5ac85daed42a3b6": {
+   "imp": 0.16,
+   "ai": 0.71,
+   "ts": "2026-12-17T10:01:42.154156+00:00"
+  },
+  "669675c33f4fb89e": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T10:01:42.154156+00:00"
+  },
+  "88c835c6aecaeac9": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T10:01:42.154156+00:00"
+  },
+  "fe472c96cc5ccc08": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-17T10:01:42.154156+00:00"
+  },
+  "19a3f94e3c3928a9": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-17T10:01:42.154156+00:00"
+  },
+  "137a907b80aaea55": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-17T10:01:42.154156+00:00"
+  },
+  "8778f61b92f5717d": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-17T10:01:42.154156+00:00"
   }
  },
  "x_drafts": {
-  "06d9819b220c8732": {
-   "headline": "Alibaba releases AI video creation and global distribution solution",
-   "url": "https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html",
-   "post": "Alibaba Cloud introduced an AI video production and global distribution solution combining its Qwen and HappyWan models. The platform covers scriptwriting, storyboarding, asset creation, editing, and localization.",
-   "takes": [
-    "阿里云发布AI视频解决方案，用Qwen-Omni对照脚本定位画面误差省去重刷整段的麻烦。真实复杂项目的返工率还得看一线团队实测。",
-    "阿里云发布AI视频解决方案，支持全流程制作与全球分发。相比只生成单独片段的旧工具，这次把Qwen模型和Blender三维场景打通，直接管到镜头衔接。",
-    "阿里云发布AI视频解决方案，用Qwen4-Max和HappyWan帮独立创作者跨镜头复用角色。这意味着小团队能省下大量重复建模的开销。"
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-15T10:01:35.788948+00:00"
-  },
   "1efa9c3108c0a071": {
    "headline": "Nvidia pauses shipments of four AI chips to China",
    "url": "https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips",
@@ -30253,6 +30267,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T09:45:53.933311+00:00"
+  },
+  "f9a290abddb3b75d": {
+   "headline": "Peking University researchers detail PixVerse-Omni video generation model",
+   "url": "https://arxiv.org/abs/2612.25958",
+   "post": "A DAGroup-PKU paper details PixVerse-Omni, an omni-modal video model designed to generate 90-second videos at 2K resolution. The architecture reduces serving compute costs by about 60% compared to a full-precision baseline.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.25958.png",
+   "ts": "2026-12-17T10:01:42.154156+00:00"
   }
  }
 }
