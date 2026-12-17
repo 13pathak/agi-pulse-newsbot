@@ -1,8 +1,5 @@
 {
  "seen": {
-  "57393245b4320d49": "2026-12-10T14:45:50.581180+00:00",
-  "8bd4382f2eacf149": "2026-12-10T14:45:50.581180+00:00",
-  "3cd25a953ea79895": "2026-12-10T14:45:50.581180+00:00",
   "7cb169b3f69ba96c": "2026-12-10T15:01:19.700854+00:00",
   "77e51cc4a09ceccd": "2026-12-10T15:01:19.700854+00:00",
   "7b28f439dea54246": "2026-12-10T15:01:19.700854+00:00",
@@ -1670,7 +1667,9 @@
   "a5f388ecfdb3701b": "2026-12-17T14:31:12.624802+00:00",
   "b74a95a8350935a1": "2026-12-17T14:31:12.624802+00:00",
   "c0476f1df4d2bd58": "2026-12-17T14:31:12.624802+00:00",
-  "fd799736359e72eb": "2026-12-17T14:31:12.624802+00:00"
+  "fd799736359e72eb": "2026-12-17T14:31:12.624802+00:00",
+  "4dbb277e6989c634": "2026-12-17T14:45:52.541584+00:00",
+  "d920a088ff9c2d04": "2026-12-17T14:45:52.541584+00:00"
  },
  "covered": [
   {
@@ -3036,19 +3035,24 @@
    "source": "ElevenLabs",
    "url": "https://elevenlabs.io/blog/eleven-lipsync",
    "category": "primary"
+  },
+  {
+   "headline": "OpenAI delays first hardware device launch",
+   "ts": "2026-12-17T14:45:52.541584+00:00",
+   "importance": 7,
+   "decision": 1.72,
+   "support": 0.92,
+   "post": "OpenAI has delayed the launch of its upcoming hardware device from February to March or April. The AI-powered speaker is expected to retail above 300 dollars.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 52
+  "count": 53
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/510922.html": {
-   "title": "Gemini新模型Neon箭在弦上，网友：遍历元素周期表？",
-   "desc": "氖人寻味！",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft": {
    "card": "Model Overview Description: The NVIDIA Qwen3.5-4B-Qwen3.8-27B-Draft model is an external draft model for Qwen’s Qwen3.8-27B – a complete language model rather than a draft head, sharing the target's tokenizer and vocabulary. It proposes blocks of candidate tokens which Qwen3.8-27B verifies by rejection sampling, reducing decode latency without changing the target's output distribution. Trained with NVIDIA Model Optimizer in external speculative decoding mode. This model is ready for commercial or non-commercial use. License/Terms of Use: GOVERNING DOWNLOAD TERMS: Use of this model is governed by the NVIDIA Open Model Agreement. ADDITIONAL INFORMATION : The Qwen3.5-4B draft base is governed by the Apache 2.0 License. Qwen3.5-4B . The Qwen3.8-27B target model is governed by the Apache 2.0 License. Qwen3.8-27B . Deployment Geography: Global Use Case: Developers and inference providers serving Qwen3.8-27B who want lower decode latency through speculative decoding. Recommended for this target. Release Date: Huggingface 11/17/2026 via https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft References NVIDIA Model Optimizer: https://github.com/NVIDIA/Model-Optimizer Model Architecture:…"
   },
@@ -6034,44 +6038,15 @@
    "desc": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
    "published": "2025-11-12T11:00:00+00:00"
+  },
+  "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview": {
+   "title": "Salesforce's Koa Decisions (Preview) debuts at #1 on the Decision Index",
+   "desc": "Salesforce has debuted at #1 on the Artificial Analysis Decision Index v2.1, with Koa Decisions (Preview) scoring 81",
+   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/ec2188ec5570fb9e33119db904740ffc86c07b44-1200x1200.png?w=1200&auto=format",
+   "published": "2026-12-17T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "d920a088ff9c2d04",
-   "item": {
-    "id": "d920a088ff9c2d04",
-    "title": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
-    "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
-    "source": "The Information",
-    "image": "",
-    "snippet": "OpenAI leaders Sam Altman and Greg Brockman are trying to stem delays for the company’s long-awaited first hardware device. They also need to figure out how it fits into the ChatGPT maker’s shifting business strategy. The timing for launching the device—expected to be a donut-shaped, AI-powered speaker that will retail for more than $300—has slipped from February of next year to March or April at …",
-    "published": "2026-12-17T14:01:03+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "OpenAI delays first hardware device launch",
-   "post": "OpenAI has delayed the launch of its upcoming hardware device from February to March or April. The AI-powered speaker is expected to retail above 300 dollars.",
-   "editor_note": "Check if OpenAI has officially confirmed the retail price or new release window.",
-   "tag": [
-    "OpenAI",
-    "Sam Altman",
-    "Greg Brockman"
-   ],
-   "region": "global",
-   "support": 0.92,
-   "published_at": "2026-12-17T14:01:03+00:00",
-   "first_seen_at": "2026-12-17T14:15:50.986818+00:00",
-   "expires_at": "2026-12-19T02:01:03+00:00",
-   "decision": 1.72,
-   "priority": 7.075371,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [
   {
    "url": "https://economictimes.indiatimes.com/tech/technology/tsmc-confirms-new-22-6-billion-factory-in-texas/articleshow/136807491.cms",
@@ -6318,10 +6293,18 @@
    "summary": "Add lip sync to dubbed video with one API call. Eleven Lipsync matches every speaker's lips to any audio track.",
    "queued_at": "2026-12-17T14:31:12.624802+00:00",
    "long": true
+  },
+  {
+   "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
+   "source": "The Information",
+   "kind": "takes",
+   "title": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
+   "summary": "OpenAI leaders Sam Altman and Greg Brockman are trying to stem delays for the company’s long-awaited first hardware device. They also need to figure out how it fits into the ChatGPT maker’s shifting business strategy. The timing for launching the device—expected to be a donut-shaped, AI-powered speaker that will retail for more than $300—has slipped from February of next year to March or April at …",
+   "queued_at": "2026-12-17T14:45:52.541584+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://analyticsindiamag.com/ai-news/celonis-builds-teams-in-mumbai-and-delhi-looks-to-hire-applied-ai-engineers-in-india": "2026-12-03T14:38:00.727067+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai": "2026-12-03T15:08:07.729160+00:00",
   "https://36kr.com/newsflashes/4096388782031620?f=rss": "2026-12-03T16:08:02.796101+00:00",
   "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1": "2026-12-03T16:37:57.495636+00:00",
@@ -6861,26 +6844,6 @@
   "takes": 50
  },
  "triage": {
-  "c3184c86bff881ea": {
-   "imp": 1.13,
-   "ai": null,
-   "ts": "2026-12-09T14:45:46.015956+00:00"
-  },
-  "b9c9d1a89af85a3c": {
-   "imp": 0.73,
-   "ai": 0.87,
-   "ts": "2026-12-09T14:45:46.015956+00:00"
-  },
-  "84183a937ddc205d": {
-   "imp": 2.1,
-   "ai": 0.97,
-   "ts": "2026-12-09T14:45:46.015956+00:00"
-  },
-  "29412dac5732af3f": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-12-09T14:45:46.015956+00:00"
-  },
   "5b075026662e04dc": {
    "imp": 1.54,
    "ai": 0.89,
@@ -28675,6 +28638,16 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-17T14:31:12.624802+00:00"
+  },
+  "4dbb277e6989c634": {
+   "imp": 1.31,
+   "ai": null,
+   "ts": "2026-12-17T14:45:52.541584+00:00"
+  },
+  "85afad47f5677e2f": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T14:45:52.541584+00:00"
   }
  },
  "x_drafts": {
@@ -30565,6 +30538,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T14:31:12.624802+00:00"
+  },
+  "d920a088ff9c2d04": {
+   "headline": "OpenAI delays first hardware device launch",
+   "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
+   "post": "OpenAI has delayed the launch of its upcoming hardware device from February to March or April. The AI-powered speaker is expected to retail above 300 dollars.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T14:45:52.541584+00:00"
   }
  }
 }
