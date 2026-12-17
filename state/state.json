@@ -1,9 +1,5 @@
 {
  "seen": {
-  "1261a06a3051d6b9": "2026-12-10T01:45:46.745156+00:00",
-  "57fe3b1f7d8df018": "2026-12-10T02:01:22.747599+00:00",
-  "fe06a59ad70165f3": "2026-12-10T02:01:22.747599+00:00",
-  "0ecba7bc17e68bd0": "2026-12-10T02:01:22.747599+00:00",
   "cbc6a7c4c60fd33a": "2026-12-10T02:15:44.455296+00:00",
   "2a3d3c47751ff042": "2026-12-10T02:15:44.455296+00:00",
   "df95dec2b2197337": "2026-12-10T02:31:12.351487+00:00",
@@ -1693,7 +1689,9 @@
   "37682e343cbcfb60": "2026-12-17T01:15:46.758740+00:00",
   "ee560780b87761e2": "2026-12-17T01:31:04.611079+00:00",
   "d1e93e7d48f77cdb": "2026-12-17T01:31:04.611079+00:00",
-  "bec5c94977f65ad7": "2026-12-17T01:45:46.302850+00:00"
+  "bec5c94977f65ad7": "2026-12-17T01:45:46.302850+00:00",
+  "941421d0ed5a24c9": "2026-12-17T02:01:21.671731+00:00",
+  "24e390ea4421bb9e": "2026-12-17T02:01:21.671731+00:00"
  },
  "covered": [
   {
@@ -3015,11 +3013,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4115597154928385?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic data center partner issues 5.25 billion dollar bonds",
+   "ts": "2026-12-17T02:01:21.671731+00:00",
+   "importance": 8,
+   "decision": 1.73,
+   "support": 0.98,
+   "post": "TeraWulf issued 5.25 billion dollars in project bonds with a yield near 11 percent to fund a Kentucky data center facility for Anthropic.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4115606775351041?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-17",
-  "count": 18
+  "count": 19
  },
  "pages": {
   "https://huggingface.co/tencent/Hy4-flash": {
@@ -6015,11 +6024,43 @@
    "published": "2026-11-09T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "4f1457e28784a0b5",
+   "item": {
+    "id": "4f1457e28784a0b5",
+    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+    "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+    "source": "CNBC",
+    "image": "",
+    "snippet": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+    "published": "2026-12-17T01:22:57+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Microsoft and Amazon join White House AI safety pact",
+   "post": "Microsoft and Amazon joined six other companies in a White House agreement committing to internal safety teams, independent audits and board oversight.",
+   "editor_note": "Confirm the names of the other participating companies in the pact.",
+   "tag": [
+    "Microsoft",
+    "Amazon"
+   ],
+   "region": "global",
+   "support": 0.9,
+   "published_at": "2026-12-17T01:22:57+00:00",
+   "first_seen_at": "2026-12-17T02:01:21.671731+00:00",
+   "expires_at": "2026-12-18T13:22:57+00:00",
+   "decision": 1.69,
+   "priority": 7.54555,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
-  "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate": "2026-12-03T01:08:14.244839+00:00",
-  "https://www.livemint.com/technology/indiaai-mission-invites-proposals-for-ai-based-cancer-care-solutions-offers-pilot-grants-of-up-to-rs-50-lakh-11796225894328.html": "2026-12-03T01:37:51.889311+00:00",
   "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training": "2026-12-03T02:09:56.108734+00:00",
   "https://36kr.com/newsflashes/4095769201689349?f=rss": "2026-12-03T02:38:09.183223+00:00",
   "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack": "2026-12-03T03:08:12.411301+00:00",
@@ -6568,29 +6609,15 @@
   "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-strikes-combative-tone-ahead-of-hearing-video": "2026-12-17T01:01:19.480094+00:00",
   "https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing": "2026-12-17T01:15:46.758740+00:00",
   "https://36kr.com/newsflashes/4115580074952200?f=rss": "2026-12-17T01:31:04.611079+00:00",
-  "https://36kr.com/newsflashes/4115597154928385?f=rss": "2026-12-17T01:45:46.302850+00:00"
+  "https://36kr.com/newsflashes/4115597154928385?f=rss": "2026-12-17T01:45:46.302850+00:00",
+  "https://36kr.com/newsflashes/4115606775351041?f=rss": "2026-12-17T02:03:38.310132+00:00"
  },
  "details_daily": {
   "date": "2026-12-17",
   "count": 0,
-  "takes": 42
+  "takes": 43
  },
  "triage": {
-  "d59d5055420dfe8a": {
-   "imp": 1.76,
-   "ai": 0.97,
-   "ts": "2026-12-09T02:01:27.431766+00:00"
-  },
-  "7fd27d8edb3f1ff3": {
-   "imp": 0.89,
-   "ai": 0.9,
-   "ts": "2026-12-09T02:01:27.431766+00:00"
-  },
-  "dd71044304a9d56c": {
-   "imp": 0.04,
-   "ai": 0.03,
-   "ts": "2026-12-09T02:01:27.431766+00:00"
-  },
   "81b3f4d9993f0f8f": {
    "imp": 2.66,
    "ai": 0.99,
@@ -28310,6 +28337,41 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-17T01:45:46.302850+00:00"
+  },
+  "4f1457e28784a0b5": {
+   "imp": 1.69,
+   "ai": 0.99,
+   "ts": "2026-12-17T02:01:21.671731+00:00"
+  },
+  "24e390ea4421bb9e": {
+   "imp": 1.73,
+   "ai": 0.94,
+   "ts": "2026-12-17T02:01:21.671731+00:00"
+  },
+  "941421d0ed5a24c9": {
+   "imp": 0.75,
+   "ai": null,
+   "ts": "2026-12-17T02:01:21.671731+00:00"
+  },
+  "1d53bf785e0f92fd": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-17T02:01:21.671731+00:00"
+  },
+  "0756cf77ce86455b": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-17T02:01:21.671731+00:00"
+  },
+  "a9b65ba3325f081b": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-17T02:01:21.671731+00:00"
+  },
+  "98451117e5d29d1a": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-17T02:01:21.671731+00:00"
   }
  },
  "x_drafts": {
@@ -30228,6 +30290,27 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-17T01:45:46.302850+00:00"
+  },
+  "24e390ea4421bb9e": {
+   "headline": "Anthropic data center partner issues 5.25 billion dollar bonds",
+   "url": "https://36kr.com/newsflashes/4115606775351041?f=rss",
+   "post": "TeraWulf issued 5.25 billion dollars in project bonds with a yield near 11 percent to fund a Kentucky data center facility for Anthropic.",
+   "takes": [],
+   "lead": "take",
+   "photo": "http://www.bing.com/th?id=ONUT.mYk_cd6a-4aninzj7POqcg&pid=News&w=1200&h=628&c=7",
+   "ts": "2026-12-17T02:01:21.671731+00:00"
+  },
+  "78dadb84fc1fb0ba": {
+   "headline": "Anthropic数据中心合作伙伴发债52.5亿美元，收益率近11%",
+   "url": "https://36kr.com/newsflashes/4115606775351041?f=rss",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Google backs the lease for TeraWulf and the Kentucky data center facility, and Anthropic partners rely on that setup. Yet investors still fear cost overruns with bonds yielding close to 11 percent."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-17T02:03:38.310132+00:00"
   }
  }
 }
