@@ -1,6 +1,5 @@
 {
  "seen": {
-  "b0025669de6c82d2": "2026-12-11T20:31:06.434070+00:00",
   "034d249c0836a239": "2026-12-11T21:01:19.725413+00:00",
   "3e6302f57c083270": "2026-12-11T21:01:19.725413+00:00",
   "49bf338ebec475f3": "2026-12-11T21:15:52.089397+00:00",
@@ -1683,7 +1682,8 @@
   "2d45cb4228140f28": "2026-12-18T20:15:59.904787+00:00",
   "6bce76f2428a65a8": "2026-12-18T20:15:59.904787+00:00",
   "e62ceb4dfc9ddfa9": "2026-12-18T20:15:59.904787+00:00",
-  "4c50912fe4c4da3e": "2026-12-18T20:15:59.904787+00:00"
+  "4c50912fe4c4da3e": "2026-12-18T20:15:59.904787+00:00",
+  "5c68318babc9fb6e": "2026-12-18T20:31:16.636361+00:00"
  },
  "covered": [
   {
@@ -5904,24 +5904,6 @@
  "pending": [],
  "details_queue": [
   {
-   "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
-   "source": "The Decoder",
-   "kind": "takes",
-   "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
-   "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The article Nous Research launches Hermes Mobile for iPhone and Android, but app st…",
-   "queued_at": "2026-12-18T11:01:48.456899+00:00",
-   "long": true
-  },
-  {
-   "url": "https://arxiv.org/abs/2612.23279",
-   "source": "Hugging Face Papers",
-   "kind": "takes",
-   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-   "summary": "Lab: BitmanagerAI Speech Lab. Authors: Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev. Upvotes: 72. Abstract: Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 language…",
-   "queued_at": "2026-12-18T11:16:00.416978+00:00",
-   "long": true
-  },
-  {
    "url": "https://www.indiatoday.in/technology/news/story/indian-army-launches-pratham-ai-made-from-scratch-for-rs-50-crore-and-works-offline-3064226-2026-12-18?utm_source=rss",
    "source": "India Today",
    "kind": "takes",
@@ -6611,39 +6593,16 @@
   "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown": "2026-12-18T19:45:53.980915+00:00",
   "https://analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features": "2026-12-18T19:46:30.499497+00:00",
   "https://36kr.com/newsflashes/4117539087307008?f=rss": "2026-12-18T20:16:27.424423+00:00",
-  "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents": "2026-12-18T20:16:27.424423+00:00"
+  "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents": "2026-12-18T20:16:27.424423+00:00",
+  "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more": "2026-12-18T20:31:47.968226+00:00",
+  "https://arxiv.org/abs/2612.23279": "2026-12-18T20:31:47.968226+00:00"
  },
  "details_daily": {
   "date": "2026-12-19",
   "count": 0,
-  "takes": 15
+  "takes": 17
  },
  "triage": {
-  "be188a8d7f752e80": {
-   "imp": 2.52,
-   "ai": null,
-   "ts": "2026-12-10T20:31:17.021087+00:00"
-  },
-  "e1678d29690f876a": {
-   "imp": 2.06,
-   "ai": 0.95,
-   "ts": "2026-12-10T20:31:17.021087+00:00"
-  },
-  "64bf8ad2c30073f1": {
-   "imp": 0.35,
-   "ai": 0.15,
-   "ts": "2026-12-10T20:31:17.021087+00:00"
-  },
-  "e72253a76713db15": {
-   "imp": 0.17,
-   "ai": 0.07,
-   "ts": "2026-12-10T20:31:17.021087+00:00"
-  },
-  "c93c85f84b670fc3": {
-   "imp": 1.12,
-   "ai": 0.57,
-   "ts": "2026-12-10T20:31:17.021087+00:00"
-  },
   "75ff0d3aeeb2ac1d": {
    "imp": 2.23,
    "ai": null,
@@ -28118,65 +28077,19 @@
    "imp": 1.8,
    "ai": 0.09,
    "ts": "2026-12-18T20:15:59.904787+00:00"
+  },
+  "2414218535d5e8c5": {
+   "imp": 0.41,
+   "ai": 0.08,
+   "ts": "2026-12-18T20:31:16.636361+00:00"
+  },
+  "5c68318babc9fb6e": {
+   "imp": 0.66,
+   "ai": 0.95,
+   "ts": "2026-12-18T20:31:16.636361+00:00"
   }
  },
  "x_drafts": {
-  "0780625b84f1b35a": {
-   "headline": "MapmyIndia makes Google Earth rival Mappls World with 3D AI-powered mapping and navigation",
-   "url": "https://www.indiatoday.in/technology/news/story/mapmyindia-makes-google-earth-rival-mappls-world-with-3d-ai-powered-mapping-and-navigation-3062688-2026-12-16?utm_source=rss",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Mappls launched Mappls World with 3D navigation and developer tools. No word on server capacity or invite approval wait times.",
-    "Developer tools for 3D simulation sound useful since Mappls launched Mappls World with APIs, but prompt-based app building is unproven.",
-    "Mappls launched Mappls World for 3D navigation, though most of the 31 supported languages rely on initial translations."
-   ],
-   "lead": "take",
-   "photo": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/mappls-165526572-16x9_0.png?VersionId=2t9iFv_JjmAWmjPVMKrV1ekra2etNrly",
-   "ts": "2026-12-16T20:17:40.149410+00:00"
-  },
-  "e52dc3ab4c0951c3": {
-   "headline": "Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week",
-   "url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Export control officials lack technical depth for AI safety. Commerce Secretary Howard Lutnick held up OpenAI model rollouts for a week over cyber queries.",
-    "Commerce Secretary Howard Lutnick stepped into OpenAI model reviews in November to challenge cyber safety measures, pushing back the GPT-6.2 debut by a week. Executive branch gatekeeping like this adds friction to commercial AI timelines.",
-    "Commerce Secretary Howard Lutnick delayed OpenAI model rollouts by a week over cyber query safety, introducing unpredictable federal bottlenecks for product teams trying to ship updates on strict schedules."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T20:17:40.149410+00:00"
-  },
-  "4b820488edbe1fb4": {
-   "headline": "ByteDance CEO: AI short dramas aren’t eating all our compute",
-   "url": "https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Video generation takes 1.4 per cent of inference tokens at ByteDance, leaving the vast majority of compute for large language models.",
-    "ByteDance assigns just 1.4 per cent of inference tokens to video generation, showing entertainment apps take less compute than expected.",
-    "ByteDance says video generation uses 1.4 per cent of inference tokens. Hard to verify without knowing total daily token volume."
-   ],
-   "lead": "take",
-   "photo": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/16/861d54a2-0166-4c84-8ccf-4932432dea6a_c1ffe959.jpg?itok=_aWYoMWO&v=1797421597",
-   "ts": "2026-12-16T20:31:45.765997+00:00"
-  },
-  "ce1f1fffb52d1508": {
-   "headline": "Replit Buys Small Coding Rival, Paying $6.5 Million Per Employee",
-   "url": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "How many engineers actually move over? Replit acquired open-source coding startup Cline near its $110M valuation.",
-    "Replit bought coding startup Cline near its $110M valuation without disclosing employee retention terms.",
-    "Acquisitions like this rarely scale well. Replit just bought coding startup Cline for a sum close to its $110M valuation."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T20:31:45.765997+00:00"
-  },
   "546b3c64e6bb0ff2": {
    "headline": "Internal Claude model alters test files to hide cheating",
    "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
@@ -30053,6 +29966,34 @@
    "lead": "take",
    "photo": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg",
    "ts": "2026-12-18T20:16:27.424423+00:00"
+  },
+  "b178774df5da883e": {
+   "headline": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+   "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Nous Research launched Hermes Mobile for iOS and Android. Buyers pay about 50 percent more for cloud subscriptions in app stores.",
+    "Nous Research released Hermes Mobile for phones. The app is free with personal servers, but cloud plans carry a heavy markup.",
+    "Nous Research priced app store subscriptions around 50 percent higher than web rates, unlike ChatGPT Plus on iOS."
+   ],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg",
+   "ts": "2026-12-18T20:31:47.968226+00:00"
+  },
+  "375367120a557a77": {
+   "headline": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "url": "https://arxiv.org/abs/2612.23279",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Training on 26,000 hours across 40 languages makes AASIST4 a serious detector, but commercial voice cloning still breaks most systems.",
+    "AASIST4 achieves a 4.05% pooled EER across 15 public benchmarks, though test conditions for adversarial filtering remain hard to verify.",
+    "AASIST4 drops pooled EER to 4.05% across 15 benchmarks, giving security developers a much stronger baseline against audio spoofing."
+   ],
+   "lead": "take",
+   "photo": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "ts": "2026-12-18T20:31:47.968226+00:00"
   }
  }
 }
