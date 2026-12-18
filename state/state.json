@@ -1,8 +1,5 @@
 {
  "seen": {
-  "e28ee22a039366e6": "2026-12-11T12:01:20.349154+00:00",
-  "dcdad7fd888659bd": "2026-12-11T12:01:20.349154+00:00",
-  "c9d045da766ff6f1": "2026-12-11T12:01:20.349154+00:00",
   "084028270f0e0b16": "2026-12-11T12:15:51.165564+00:00",
   "89aeeb56ee5ef173": "2026-12-11T12:15:51.165564+00:00",
   "716e5c513e038ca6": "2026-12-11T12:31:06.458617+00:00",
@@ -1676,20 +1673,10 @@
   "5f568ae2faef9b43": "2026-12-18T11:31:12.514956+00:00",
   "f5409b0822fd1165": "2026-12-18T11:31:12.514956+00:00",
   "bb10910275f462e4": "2026-12-18T11:31:12.514956+00:00",
-  "bf384030100a156d": "2026-12-18T11:46:16.412628+00:00"
+  "bf384030100a156d": "2026-12-18T11:46:16.412628+00:00",
+  "95a386806aecb990": "2026-12-18T12:01:47.643622+00:00"
  },
  "covered": [
-  {
-   "headline": "Mecka AI raises 126 million dollars for robotics data",
-   "ts": "2026-12-16T12:01:28.208441+00:00",
-   "importance": 8,
-   "decision": 1.82,
-   "support": 0.97,
-   "post": "Mecka AI completed a 126 million dollar C series financing round at a 1.4 billion dollar valuation. Lightspeed Venture Partners led the round with participation from Intel Capital, Sequoia Capital, SBVA, and CapitalG.",
-   "source": "LeiPhone",
-   "url": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html",
-   "category": "news"
-  },
   {
    "headline": "Anthropic tests find safety risks in robot control",
    "ts": "2026-12-16T12:15:53.737958+00:00",
@@ -5989,7 +5976,80 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "2f4047abff77e85b",
+   "item": {
+    "id": "2f4047abff77e85b",
+    "title": "E2E Networks Adds Over 1,000 NVIDIA Blackwell GPUs",
+    "url": "https://analyticsindiamag.com/ai-news/e2e-networks-shares-rise-by-5-after-adding-over-1000-nvidia-blackwell-gpus",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768889296245-1ecea5a8-e149-4c28-996c-1344e047d9f8-0jk4n.webp",
+    "snippet": "Indian AI cloud provider E2E Networks’ shares rose 5% on December 17 at ₹449.85 after the company announced that it has deployed a second NVIDIA B200 cluster, adding more than 1,000 Blackwell GPUs to its sovereign artificial intelligence (AI) cloud infrastructure. In an exchange filing dated December 17, the cloud provider said the new cluster is now live across its three platforms—TIR, Jarvislabs…",
+    "published": "2026-12-18T11:59:14+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "E2E Networks deploys over 1,000 Nvidia Blackwell GPUs",
+   "post": "Indian cloud provider E2E Networks deployed a second Nvidia B200 cluster adding over 1,000 Blackwell GPUs to its sovereign AI infrastructure. The new cluster is live across its TIR, Jarvislabs and other platforms.",
+   "editor_note": "Verify the exchange filing date of December 17 and share price movement details if mentioning financial figures.",
+   "tag": [
+    "E2E Networks",
+    "Nvidia"
+   ],
+   "region": "india",
+   "support": 0.94,
+   "published_at": "2026-12-18T11:59:14+00:00",
+   "first_seen_at": "2026-12-18T12:01:47.643622+00:00",
+   "expires_at": "2026-12-19T23:59:14+00:00",
+   "decision": 2.45,
+   "priority": 9.315481,
+   "selection_reason": "Time-sensitive story; India story, few accounts cover it",
+   "picture_checks": {
+    "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768889296245-1ecea5a8-e149-4c28-996c-1344e047d9f8-0jk4n.webp": 0.04,
+    "http://www.bing.com/th?id=ONUT.F0d3Ba1wLPfPQXWmuqmZZw&pid=News&w=1200&h=628&c=7": 0.06
+   },
+   "photo": "",
+   "photo_from": "",
+   "delivery_attempts": 1
+  },
+  {
+   "id": "dc02f8c9c1fd1f29",
+   "item": {
+    "id": "dc02f8c9c1fd1f29",
+    "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+    "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, an…",
+    "published": "2026-12-18T11:49:29+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Mistral releases Mistral 5 Flash and Nano open models",
+   "post": "Mistral released two open-weight models named Mistral 5 Flash and Nano. Flash scored 40 points on the Artificial Analysis Intelligence Index.",
+   "editor_note": "Check the exact benchmark comparisons and claims regarding open models built outside China.",
+   "tag": [
+    "Mistral AI"
+   ],
+   "region": "global",
+   "support": 0.98,
+   "published_at": "2026-12-18T11:49:29+00:00",
+   "first_seen_at": "2026-12-18T12:01:47.643622+00:00",
+   "expires_at": "2026-12-19T23:49:29+00:00",
+   "decision": 2.56,
+   "priority": 8.847634,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [
   {
    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
@@ -6731,26 +6791,6 @@
   "takes": 50
  },
  "triage": {
-  "82e43c9ad703c06c": {
-   "imp": 2.14,
-   "ai": 0.95,
-   "ts": "2026-12-10T12:01:17.845439+00:00"
-  },
-  "db74f0f54262da2d": {
-   "imp": 0.15,
-   "ai": 0.02,
-   "ts": "2026-12-10T12:01:17.845439+00:00"
-  },
-  "1444af4265b52e1d": {
-   "imp": 0.4,
-   "ai": 0.11,
-   "ts": "2026-12-10T12:01:17.845439+00:00"
-  },
-  "a0680679146e1a2d": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-10T12:01:17.845439+00:00"
-  },
   "7a89a71d7a02c0bb": {
    "imp": 2.15,
    "ai": null,
@@ -28415,18 +28455,74 @@
    "imp": 0.08,
    "ai": 0.01,
    "ts": "2026-12-18T11:46:16.412628+00:00"
+  },
+  "95a386806aecb990": {
+   "imp": 0.41,
+   "ai": null,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "dc02f8c9c1fd1f29": {
+   "imp": 2.56,
+   "ai": null,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "2f4047abff77e85b": {
+   "imp": 2.45,
+   "ai": 0.99,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "afbcac7e98365641": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "69b685e90b1f5837": {
+   "imp": 0.3,
+   "ai": 0.12,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "01b2761de74eb6c1": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "05343d171fdb784d": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "d4817842c8050c9a": {
+   "imp": 0.39,
+   "ai": 0.08,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "44cfedbe85e1a116": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "014601e91041fdca": {
+   "imp": 0.04,
+   "ai": 0.0,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "b1ad6ccb2cb1432b": {
+   "imp": 0.2,
+   "ai": 0.02,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "620821b1f3927215": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "8d0879597970c3ab": {
+   "imp": 0.14,
+   "ai": 0.02,
+   "ts": "2026-12-18T12:01:47.643622+00:00"
   }
  },
  "x_drafts": {
-  "5500f52ec2791f9c": {
-   "headline": "Mecka AI raises 126 million dollars for robotics data",
-   "url": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html",
-   "post": "Mecka AI completed a 126 million dollar C series financing round at a 1.4 billion dollar valuation. Lightspeed Venture Partners led the round with participation from Intel Capital, Sequoia Capital, SBVA, and CapitalG.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T12:01:28.208441+00:00"
-  },
   "2ed28f703548b2b5": {
    "headline": "Anthropic tests find safety risks in robot control",
    "url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html",
