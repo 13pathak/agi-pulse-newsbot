@@ -1681,7 +1681,8 @@
   "1d8802d1273589c2": "2026-12-18T22:16:03.368287+00:00",
   "7df8069ab82b9fd1": "2026-12-18T22:31:15.656500+00:00",
   "e0dbc7cf91dd2cc7": "2026-12-18T22:46:09.513274+00:00",
-  "d2f963af8d6bf8f7": "2026-12-18T22:46:09.513274+00:00"
+  "d2f963af8d6bf8f7": "2026-12-18T22:46:09.513274+00:00",
+  "d89c0cd582d77935": "2026-12-18T23:01:26.244568+00:00"
  },
  "covered": [
   {
@@ -2849,11 +2850,22 @@
    "source": "The Verge",
    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI tests model inference on Etched chips",
+   "ts": "2026-12-18T23:01:26.244568+00:00",
+   "importance": 8,
+   "decision": 1.45,
+   "support": 0.7,
+   "post": "OpenAI ran inference on Etched chips, building a Kimi-K3 kernel in 28 hours that reached 97 percent of its estimated performance ceiling.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 3
+  "count": 4
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512004.html": {
@@ -5857,39 +5869,6 @@
  },
  "pending": [
   {
-   "id": "d89c0cd582d77935",
-   "item": {
-    "id": "d89c0cd582d77935",
-    "title": "From better models to faster inference with Etched",
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "source": "OpenAI",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
-    "snippet": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-    "published": "2026-12-18T00:00:00+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "OpenAI tests model inference on Etched chips",
-   "post": "OpenAI ran inference on Etched chips, building a Kimi-K3 kernel in 28 hours that reached 97 percent of its estimated performance ceiling.",
-   "editor_note": "Check if the optimization involved production models or specialized test workloads.",
-   "tag": [
-    "OpenAI",
-    "Etched"
-   ],
-   "region": "global",
-   "support": 0.7,
-   "published_at": "2026-12-18T00:00:00+00:00",
-   "first_seen_at": "2026-12-18T22:46:09.513274+00:00",
-   "expires_at": "2026-12-20T00:00:00+00:00",
-   "decision": 1.45,
-   "priority": 7.508973,
-   "selection_reason": "Editorial importance"
-  },
-  {
    "id": "7f91c28983bb4472",
    "item": {
     "id": "7f91c28983bb4472",
@@ -5918,7 +5897,7 @@
    "first_seen_at": "2026-12-18T22:46:09.513274+00:00",
    "expires_at": "2026-12-22T00:00:00+00:00",
    "decision": 1.5,
-   "priority": 6.76282,
+   "priority": 6.776083,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -6505,19 +6484,15 @@
   "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-18T22:02:19.757858+00:00",
   "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html": "2026-12-18T22:02:19.757858+00:00",
   "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help": "2026-12-18T22:16:33.643327+00:00",
-  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": "2026-12-18T22:46:09.513274+00:00"
+  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": "2026-12-18T22:46:09.513274+00:00",
+  "https://openai.com/index/faster-inference-with-etched": "2026-12-18T23:01:26.244568+00:00"
  },
  "details_daily": {
   "date": "2026-12-19",
   "count": 0,
-  "takes": 31
+  "takes": 32
  },
  "triage": {
-  "c2abdbf6599d1a24": {
-   "imp": 0.26,
-   "ai": 0.09,
-   "ts": "2026-12-10T23:01:19.115119+00:00"
-  },
   "d2d8e47135068486": {
    "imp": 0.1,
    "ai": 0.02,
@@ -29832,6 +29807,19 @@
    "lead": "take",
    "photo": "https://d2qu5xmcgmzxnb.cloudfront.net/ewogICAgICAgICAgICAgICAgICAgICAgICAiYnVja2V0IjogImZpbGVzLmxici5jbG91ZCIsCiAgICAgICAgICAgICAgICAgICAgICAgICJrZXkiOiAicHVibGljLzIwMjUtMDYvRE9KLmpwZyIsCiAgICAgICAgICAgICAgICAgICAgICAgICJlZGl0cyI6IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAicmVzaXplIjogewogICAgICAgICAgICAgICAgICAgICAgICAgICAgIndpZHRoIjogOTQ1LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgImhlaWdodCI6IDUyNiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJmaXQiOiAiY292ZXIiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgInBvc2l0aW9uIjogImNlbnRlciIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiYmFja2dyb3VuZCI6IHsgInIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMSB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQ==",
    "ts": "2026-12-18T22:46:09.513274+00:00"
+  },
+  "d89c0cd582d77935": {
+   "headline": "OpenAI tests model inference on Etched chips",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "post": "OpenAI ran inference on Etched chips, building a Kimi-K3 kernel in 28 hours that reached 97 percent of its estimated performance ceiling.",
+   "takes": [
+    "Good luck verifying those benchmark claims independently. OpenAI used its models to help Etched optimize a Kimi-K3 Gated MLA kernel to 97% of roofline in 28 hours from scratch.",
+    "OpenAI and Etched show that writing silicon kernels from scratch using documentation alone is possible in 28 hours, though we need independent tests to confirm if the output holds up under production loads.",
+    "OpenAI and Etched optimized a Kimi-K3 kernel to 97% of roofline in 28 hours, saving hardware teams months of manual work."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T23:01:26.244568+00:00"
   }
  }
 }
