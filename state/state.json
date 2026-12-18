@@ -1,7 +1,5 @@
 {
  "seen": {
-  "c5732a93a8de8dd0": "2026-12-11T09:31:03.497295+00:00",
-  "5d41e17fd5c1f76b": "2026-12-11T09:31:03.497295+00:00",
   "abc28a89986a1bdf": "2026-12-11T09:45:47.619292+00:00",
   "544531798fd9b7e9": "2026-12-11T10:01:17.142212+00:00",
   "19f38bcc6e4d4b65": "2026-12-11T10:15:49.240991+00:00",
@@ -1662,20 +1660,13 @@
   "b53bed4f06448b29": "2026-12-18T08:45:58.688916+00:00",
   "73558217ed27f0f2": "2026-12-18T09:01:45.627585+00:00",
   "e390ab9a344c7029": "2026-12-18T09:01:45.627585+00:00",
-  "fe22e679365927ac": "2026-12-18T09:15:52.878888+00:00"
+  "fe22e679365927ac": "2026-12-18T09:15:52.878888+00:00",
+  "2892489ba2431023": "2026-12-18T09:31:17.810080+00:00",
+  "97abf931487845fe": "2026-12-18T09:31:17.810080+00:00",
+  "a60cbb6ef3dc2eae": "2026-12-18T09:31:17.810080+00:00",
+  "b403c59cd698f164": "2026-12-18T09:31:17.810080+00:00"
  },
  "covered": [
-  {
-   "headline": "CBRE report ranks India first in AI talent",
-   "ts": "2026-12-16T09:31:13.482697+00:00",
-   "importance": 7,
-   "decision": 2.05,
-   "support": 0.95,
-   "post": "A report by CBRE found that India is the top global hub for AI development talent, counting around 729,000 professionals. That total places the country ahead of both the US and mainland China.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/technology/india-leads-global-ai-talent-pool-with-7-29-lakh-professionals-ahead-of-us-and-china-report-11797412061774.html",
-   "category": "news"
-  },
   {
    "headline": "Wipro survey reports enterprise AI spending increases for 2027",
    "ts": "2026-12-16T09:46:02.467898+00:00",
@@ -2929,11 +2920,22 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.27404",
    "category": "paper"
+  },
+  {
+   "headline": "Indian Army launches PRATHAM sovereign military AI model",
+   "ts": "2026-12-18T09:31:17.810080+00:00",
+   "importance": 8,
+   "decision": 2.74,
+   "support": 0.98,
+   "post": "The Indian Army has launched PRATHAM, a 10-billion-parameter sovereign language model. Trained on military-specific data, it is built to assist personnel with intelligence analysis, operational tasks and strategic planning.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 31
+  "count": 32
  },
  "pages": {
   "https://openai.com/index/introducing-medchembench": {
@@ -6023,6 +6025,15 @@
    "summary": "Lab: maum-ai. Authors: Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee. Upvotes: 41. Abstract: Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insuf…",
    "queued_at": "2026-12-18T08:45:58.688916+00:00",
    "long": true
+  },
+  {
+   "url": "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/",
+   "source": "Inc42",
+   "kind": "takes",
+   "title": "PRATHAM: Inside The Indian Army’s First Sovereign AI Model",
+   "summary": "The Indian Army has launched PRATHAM, its first sovereign military artificial intelligence (AI) model, as it looks to integrate indigenous AI capabilities into military operations, intelligence analysis and strategic planning. Developed specifically for the Army, PRATHAM is a 10 Bn parameter large language model (LLM) trained on military-specific data. The model is designed to help personnel proce…",
+   "queued_at": "2026-12-18T09:31:17.810080+00:00",
+   "long": true
   }
  ],
  "details_done": {
@@ -6597,66 +6608,6 @@
   "takes": 50
  },
  "triage": {
-  "47fafe520a3c4cf3": {
-   "imp": 2.11,
-   "ai": null,
-   "ts": "2026-12-10T09:31:08.244380+00:00"
-  },
-  "9163f1253b242533": {
-   "imp": 1.2,
-   "ai": 0.92,
-   "ts": "2026-12-10T09:31:08.244380+00:00"
-  },
-  "bf27f309c176f8d2": {
-   "imp": 1.19,
-   "ai": 0.93,
-   "ts": "2026-12-10T09:31:08.244380+00:00"
-  },
-  "8f4b9fb85c47a2e4": {
-   "imp": 2.0,
-   "ai": 0.75,
-   "ts": "2026-12-10T09:31:08.244380+00:00"
-  },
-  "2a964702e794a8be": {
-   "imp": 0.95,
-   "ai": null,
-   "ts": "2026-12-10T09:31:08.244380+00:00"
-  },
-  "6c01a49d76a267cd": {
-   "imp": 0.27,
-   "ai": 0.09,
-   "ts": "2026-12-10T09:31:08.244380+00:00"
-  },
-  "ca98c0c07b693f64": {
-   "imp": 0.21,
-   "ai": 0.04,
-   "ts": "2026-12-10T09:31:08.244380+00:00"
-  },
-  "4210db40b885cc61": {
-   "imp": 0.74,
-   "ai": 0.08,
-   "ts": "2026-12-10T09:31:08.244380+00:00"
-  },
-  "d561fc54b3728740": {
-   "imp": 1.04,
-   "ai": 0.44,
-   "ts": "2026-12-10T09:31:08.244380+00:00"
-  },
-  "b07cf530e6c6f7f4": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-12-10T09:31:08.244380+00:00"
-  },
-  "2f551d02f4f997ff": {
-   "imp": 0.16,
-   "ai": 0.03,
-   "ts": "2026-12-10T09:31:08.244380+00:00"
-  },
-  "f758cb8eb4c5c43c": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-10T09:31:08.244380+00:00"
-  },
   "85bdace82f479c25": {
    "imp": 0.55,
    "ai": 0.37,
@@ -28306,18 +28257,59 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-18T09:15:52.878888+00:00"
+  },
+  "a60cbb6ef3dc2eae": {
+   "imp": 1.0,
+   "ai": 0.95,
+   "ts": "2026-12-18T09:31:17.810080+00:00"
+  },
+  "b403c59cd698f164": {
+   "imp": 2.74,
+   "ai": 0.99,
+   "ts": "2026-12-18T09:31:17.810080+00:00"
+  },
+  "2892489ba2431023": {
+   "imp": 2.06,
+   "ai": 0.55,
+   "ts": "2026-12-18T09:31:17.810080+00:00"
+  },
+  "97abf931487845fe": {
+   "imp": 1.75,
+   "ai": 0.73,
+   "ts": "2026-12-18T09:31:17.810080+00:00"
+  },
+  "483234f7fda99bc1": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T09:31:17.810080+00:00"
+  },
+  "7e97417503fb32bd": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T09:31:17.810080+00:00"
+  },
+  "15978329ff8f7edb": {
+   "imp": 0.17,
+   "ai": 0.04,
+   "ts": "2026-12-18T09:31:17.810080+00:00"
+  },
+  "b42e441bb7cc235c": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-18T09:31:17.810080+00:00"
+  },
+  "f3a4716a87bc2632": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T09:31:17.810080+00:00"
+  },
+  "91c40a163425f79d": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-18T09:31:17.810080+00:00"
   }
  },
  "x_drafts": {
-  "eaf0f186235cf9e2": {
-   "headline": "CBRE report ranks India first in AI talent",
-   "url": "https://www.livemint.com/technology/india-leads-global-ai-talent-pool-with-7-29-lakh-professionals-ahead-of-us-and-china-report-11797412061774.html",
-   "post": "A report by CBRE found that India is the top global hub for AI development talent, counting around 729,000 professionals. That total places the country ahead of both the US and mainland China.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T09:31:13.482697+00:00"
-  },
   "bf84052377870b24": {
    "headline": "Wipro survey reports enterprise AI spending increases for 2027",
    "url": "https://analyticsindiamag.com/ai-news/96-of-enterprises-plan-to-increase-ai-spending-in-2027-wipro-survey",
@@ -30297,6 +30289,15 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27404.png",
    "ts": "2026-12-18T08:45:58.688916+00:00"
+  },
+  "b403c59cd698f164": {
+   "headline": "Indian Army launches PRATHAM sovereign military AI model",
+   "url": "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/",
+   "post": "The Indian Army has launched PRATHAM, a 10-billion-parameter sovereign language model. Trained on military-specific data, it is built to assist personnel with intelligence analysis, operational tasks and strategic planning.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/President-Launch-Pratham-Feature-760x570.png",
+   "ts": "2026-12-18T09:31:17.810080+00:00"
   }
  }
 }
