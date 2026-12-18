@@ -1,7 +1,5 @@
 {
  "seen": {
-  "e8957aa0db619eca": "2026-12-11T01:15:45.233096+00:00",
-  "c2b86f248f1702f8": "2026-12-11T01:15:45.233096+00:00",
   "63a1ded77b76b31d": "2026-12-11T01:31:01.914063+00:00",
   "daf7ac6b6eb9c91b": "2026-12-11T01:31:01.914063+00:00",
   "4a0ba37067ebebd5": "2026-12-11T01:45:42.891482+00:00",
@@ -1672,20 +1670,13 @@
   "1087c4e27fae8f93": "2026-12-18T00:31:30.672641+00:00",
   "3f4f5202785e0f06": "2026-12-18T00:31:30.672641+00:00",
   "fe6080d4389e5f8c": "2026-12-18T00:45:50.127296+00:00",
-  "73c5f611fb74ed65": "2026-12-18T00:45:50.127296+00:00"
+  "73c5f611fb74ed65": "2026-12-18T00:45:50.127296+00:00",
+  "c58dc2e61b8f4a01": "2026-12-18T01:16:15.880820+00:00",
+  "02534278235c48b7": "2026-12-18T01:16:15.880820+00:00",
+  "c09a8f1d694c6ce7": "2026-12-18T01:16:15.880820+00:00",
+  "e1bebac76b4506c5": "2026-12-18T01:16:15.880820+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic adds voice conversation feature to Claude Code",
-   "ts": "2026-12-16T01:15:56.863604+00:00",
-   "importance": 7,
-   "decision": 1.46,
-   "support": 0.99,
-   "post": "Anthropic added a voice conversation feature to the web and desktop versions of Claude Code. The feature is available in beta for Claude Pro, Max, Ultra, and Team subscribers.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4114176078759683?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Physical AI startup Meridian raises over 100 million yuan",
    "ts": "2026-12-16T01:31:03.278668+00:00",
@@ -6634,46 +6625,6 @@
   "takes": 44
  },
  "triage": {
-  "7d44736304e45f7a": {
-   "imp": 2.2,
-   "ai": 0.98,
-   "ts": "2026-12-10T01:15:45.202288+00:00"
-  },
-  "593d8a24712f0cde": {
-   "imp": 1.7,
-   "ai": 0.95,
-   "ts": "2026-12-10T01:15:45.202288+00:00"
-  },
-  "eb05ed311a74e114": {
-   "imp": 0.76,
-   "ai": 0.72,
-   "ts": "2026-12-10T01:15:45.202288+00:00"
-  },
-  "24dfa296ca639314": {
-   "imp": 0.85,
-   "ai": 0.83,
-   "ts": "2026-12-10T01:15:45.202288+00:00"
-  },
-  "813be58678504632": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-10T01:15:45.202288+00:00"
-  },
-  "7b8ad09ce13ca0bd": {
-   "imp": 1.36,
-   "ai": 0.47,
-   "ts": "2026-12-10T01:15:45.202288+00:00"
-  },
-  "0f7093aee50b3e5d": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-12-10T01:15:45.202288+00:00"
-  },
-  "dd3f21c121e310cc": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-10T01:15:45.202288+00:00"
-  },
   "1ff9b6733d900b63": {
    "imp": 0.04,
    "ai": 0.01,
@@ -28558,22 +28509,39 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-18T01:01:21.134487+00:00"
+  },
+  "c58dc2e61b8f4a01": {
+   "imp": 1.68,
+   "ai": null,
+   "ts": "2026-12-18T01:16:15.880820+00:00"
+  },
+  "a10c605689e62f2c": {
+   "imp": 0.32,
+   "ai": 0.08,
+   "ts": "2026-12-18T01:16:15.880820+00:00"
+  },
+  "06c7da3cb0580ba6": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-18T01:16:15.880820+00:00"
+  },
+  "02534278235c48b7": {
+   "imp": 1.15,
+   "ai": 0.24,
+   "ts": "2026-12-18T01:16:15.880820+00:00"
+  },
+  "b9aaa1e4aa9d4078": {
+   "imp": 0.95,
+   "ai": 0.66,
+   "ts": "2026-12-18T01:16:15.880820+00:00"
+  },
+  "e4bd1590835449fe": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-18T01:16:15.880820+00:00"
   }
  },
  "x_drafts": {
-  "75865cba96a374b7": {
-   "headline": "Anthropic adds voice conversation feature to Claude Code",
-   "url": "https://36kr.com/newsflashes/4114176078759683?f=rss",
-   "post": "Anthropic added a voice conversation feature to the web and desktop versions of Claude Code. The feature is available in beta for Claude Pro, Max, Ultra, and Team subscribers.",
-   "takes": [
-    "Anthropic added voice chat to Claude Code. Hard to see devs debugging via speech instead of text.",
-    "Anthropic added beta voice chat to Claude Code for paid tiers. Audio tools rarely handle syntax well.",
-    "Anthropic rolled out a beta voice chat function inside Claude Code for web and desktop users on higher tiers, though typing remains the default."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T01:15:56.863604+00:00"
-  },
   "278b954b4955dc54": {
    "headline": "Physical AI startup Meridian raises over 100 million yuan",
    "url": "https://36kr.com/p/4113246622615299?f=rss",
