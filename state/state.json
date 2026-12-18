@@ -1,10 +1,5 @@
 {
  "seen": {
-  "19f38bcc6e4d4b65": "2026-12-11T10:15:49.240991+00:00",
-  "fac3151dc41dcd0a": "2026-12-11T10:15:49.240991+00:00",
-  "3a31ce2577175f37": "2026-12-11T10:15:49.240991+00:00",
-  "7910f78ef47103d8": "2026-12-11T10:15:49.240991+00:00",
-  "74953dd4e8d8ff0e": "2026-12-11T10:15:49.240991+00:00",
   "90fe38dc1ffa8e5b": "2026-12-11T10:31:07.675136+00:00",
   "c041a2d2846e75bd": "2026-12-11T10:31:07.675136+00:00",
   "47899fa1043288e9": "2026-12-11T10:45:52.138713+00:00",
@@ -1666,20 +1661,13 @@
   "d36e6119115bce19": "2026-12-18T09:46:03.617832+00:00",
   "c213c757ad2b3ef6": "2026-12-18T09:46:03.617832+00:00",
   "9ee377046d7d2261": "2026-12-18T09:46:03.617832+00:00",
-  "66677bd0ee184ad9": "2026-12-18T10:01:28.492496+00:00"
+  "66677bd0ee184ad9": "2026-12-18T10:01:28.492496+00:00",
+  "ac5e3681e0e59e29": "2026-12-18T10:15:56.005373+00:00",
+  "88dfba6177646321": "2026-12-18T10:15:56.005373+00:00",
+  "271ce647d6c032f0": "2026-12-18T10:15:56.005373+00:00",
+  "745e268f98ea21d8": "2026-12-18T10:15:56.005373+00:00"
  },
  "covered": [
-  {
-   "headline": "Bajaj Finance invests 1 million dollars in Vaani AI",
-   "ts": "2026-12-16T10:15:50.021131+00:00",
-   "importance": 8,
-   "decision": 2.23,
-   "support": 0.96,
-   "post": "Bajaj Finance has provided 1 million dollars in funding to Bengaluru startup Vaani AI Research. The company develops foundation speech models and real-time voice tools for multiple languages and dialects.",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models",
-   "category": "news"
-  },
   {
    "headline": "China AI investment reaches 34.6 billion dollars in 2026",
    "ts": "2026-12-16T10:31:08.657724+00:00",
@@ -2944,11 +2932,22 @@
    "source": "Mint",
    "url": "https://www.livemint.com/technology/anthropics-claude-adds-voice-support-in-tamil-telugu-marathi-kannada-and-urdu-11797587307620.html",
    "category": "news"
+  },
+  {
+   "headline": "Maharashtra selects TCS to build rental portal with AI assistance",
+   "ts": "2026-12-18T10:15:56.005373+00:00",
+   "importance": 8,
+   "decision": 1.03,
+   "support": 0.99,
+   "post": "The Maharashtra Housing and Area Development Authority has selected Tata Consultancy Services to build the state rental housing portal. Future phases will include AI-enabled citizen assistance and analytics.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 34
+  "count": 35
  },
  "pages": {
   "https://openai.com/index/introducing-medchembench": {
@@ -5978,8 +5977,75 @@
    "first_seen_at": "2026-12-18T09:46:03.617832+00:00",
    "expires_at": "2026-12-19T21:45:15+00:00",
    "decision": 2.15,
-   "priority": 7.725212,
+   "priority": 7.733579,
    "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "6b4f288273e690a9",
+   "item": {
+    "id": "6b4f288273e690a9",
+    "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+    "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The article Nous Research launches Hermes Mobile for iPhone and Android, but app st…",
+    "published": "2026-12-18T10:03:32+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Nous Research releases Hermes Mobile app for iOS and Android",
+   "post": "Nous Research has released Hermes Mobile for iPhone, iPad, and Android. The app supports routines, voice conversations, and multi-agent group chats.",
+   "editor_note": "App store subscriptions cost about 50 percent more than web subscriptions.",
+   "tag": [
+    "Nous Research"
+   ],
+   "region": "global",
+   "support": 0.99,
+   "published_at": "2026-12-18T10:03:32+00:00",
+   "first_seen_at": "2026-12-18T10:15:56.005373+00:00",
+   "expires_at": "2026-12-19T22:03:32+00:00",
+   "decision": 1.54,
+   "priority": 7.507593,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "74508508946e8788",
+   "item": {
+    "id": "74508508946e8788",
+    "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+    "url": "https://arxiv.org/abs/2612.23279",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: BitmanagerAI Speech Lab. Authors: Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev. Upvotes: 72. Abstract: Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code…",
+    "published": "2026-12-18T00:00:00+00:00",
+    "upvotes": 72,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.23279.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "BitmanagerAI Speech Lab releases AASIST4 speech deepfake detector",
+   "post": "A new paper from BitmanagerAI Speech Lab introduces AASIST4, a speech deepfake detector trained on 26,000 hours across more than 40 languages. It reached a pooled equal error rate of 4.05 percent across 15 public test benchmarks.",
+   "editor_note": "Verify the 4.05 percent equal error rate across the 15 benchmark sets.",
+   "tag": [
+    "BitmanagerAI Speech Lab",
+    "Kirill Borodin"
+   ],
+   "region": "global",
+   "support": 0.98,
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "first_seen_at": "2026-12-18T10:15:56.005373+00:00",
+   "expires_at": "2026-12-22T00:00:00+00:00",
+   "decision": 1.17,
+   "priority": 6.783067,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [
@@ -6099,10 +6165,18 @@
    "summary": "Anthropic's Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu",
    "queued_at": "2026-12-18T10:01:28.492496+00:00",
    "long": true
+  },
+  {
+   "url": "https://analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features",
+   "source": "Analytics India Magazine",
+   "kind": "takes",
+   "title": "TCS to Build Maharashtra's Rental Portal With DigiBOLT AI Platform",
+   "summary": "The Maharashtra Housing and Area Development Authority (MHADA) has selected Tata Consultancy Services (TCS) to build the state's State Rental Housing Portal, with AI-enabled citizen assistance and advanced analytics planned for future phases. The web- and mobile-based portal will cover property discovery, verification, documentation, payment records, compliance, and grievance support. TCS will bui…",
+   "queued_at": "2026-12-18T10:15:56.005373+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai": "2026-12-04T10:11:07.281399+00:00",
   "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_": "2026-12-04T10:39:36.163968+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram": "2026-12-04T11:10:36.193100+00:00",
   "https://36kr.com/newsflashes/4096311269278215?f=rss": "2026-12-04T11:39:41.539611+00:00",
@@ -6673,101 +6747,6 @@
   "takes": 50
  },
  "triage": {
-  "ef3e377e16d8e856": {
-   "imp": 1.82,
-   "ai": 0.86,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "b675302088bbf498": {
-   "imp": 1.88,
-   "ai": 0.77,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "e23553743346fd55": {
-   "imp": 0.82,
-   "ai": 0.88,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "d195f899d915e28e": {
-   "imp": 1.08,
-   "ai": 0.55,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "ba34dec0158ed7b3": {
-   "imp": 1.52,
-   "ai": 0.93,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "2bc8bb8ed24013c0": {
-   "imp": 1.72,
-   "ai": 0.87,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "d02239a9548f3f9a": {
-   "imp": 1.63,
-   "ai": 0.29,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "6a410e816e06482e": {
-   "imp": 0.49,
-   "ai": 0.04,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "d0394cd9b866a175": {
-   "imp": 0.15,
-   "ai": 0.02,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "d3b281711449cb9f": {
-   "imp": 0.5,
-   "ai": 0.04,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "e79497c7136ece91": {
-   "imp": 0.26,
-   "ai": 0.03,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "ccf227afe922accb": {
-   "imp": 0.88,
-   "ai": 0.19,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "8511aa4128e27397": {
-   "imp": 0.29,
-   "ai": 0.05,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "fb5e9e726eea3021": {
-   "imp": 0.24,
-   "ai": 0.03,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "73d74a994c861d9a": {
-   "imp": 0.16,
-   "ai": 0.03,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "aa8cbc7edbe1081f": {
-   "imp": 0.19,
-   "ai": 0.05,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "92304580a2535b90": {
-   "imp": 0.16,
-   "ai": 0.02,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "bf208f7722b0fab7": {
-   "imp": 0.1,
-   "ai": 0.04,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
-  "cb93ee3861af75be": {
-   "imp": 0.18,
-   "ai": 0.03,
-   "ts": "2026-12-10T10:15:46.020757+00:00"
-  },
   "b18780d4839f6dd2": {
    "imp": 1.63,
    "ai": 0.92,
@@ -28357,18 +28336,84 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-18T10:01:28.492496+00:00"
+  },
+  "6b4f288273e690a9": {
+   "imp": 1.54,
+   "ai": null,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "88dfba6177646321": {
+   "imp": 0.77,
+   "ai": 0.31,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "271ce647d6c032f0": {
+   "imp": 0.21,
+   "ai": 0.94,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "f53f289f9761e602": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "00feadfe8b112b95": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "745e268f98ea21d8": {
+   "imp": 1.03,
+   "ai": 0.27,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "ac5e3681e0e59e29": {
+   "imp": 2.6,
+   "ai": 0.99,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "74508508946e8788": {
+   "imp": 1.17,
+   "ai": null,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "17089501fe300f43": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "1e2bfd3d6efd8c1c": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "23d7bebcb6a43d7d": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "60b4a752987aba55": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "ab61988556b81c10": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "6628a5e20df7755d": {
+   "imp": 0.38,
+   "ai": 0.04,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
+  },
+  "f9b3eed56875e76b": {
+   "imp": 0.1,
+   "ai": 0.01,
+   "ts": "2026-12-18T10:15:56.005373+00:00"
   }
  },
  "x_drafts": {
-  "6cab301d6c697aea": {
-   "headline": "Bajaj Finance invests 1 million dollars in Vaani AI",
-   "url": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models",
-   "post": "Bajaj Finance has provided 1 million dollars in funding to Bengaluru startup Vaani AI Research. The company develops foundation speech models and real-time voice tools for multiple languages and dialects.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T10:15:50.021131+00:00"
-  },
   "35af1a8604b2c7e7": {
    "headline": "China AI investment reaches 34.6 billion dollars in 2026",
    "url": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
@@ -30357,6 +30402,15 @@
    "lead": "take",
    "photo": "http://www.bing.com/th?id=ONUT.0AqiqlbbYE-s8TaB3ZNdTg&pid=News&w=1200&h=628&c=7",
    "ts": "2026-12-18T10:01:28.492496+00:00"
+  },
+  "745e268f98ea21d8": {
+   "headline": "Maharashtra selects TCS to build rental portal with AI assistance",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features",
+   "post": "The Maharashtra Housing and Area Development Authority has selected Tata Consultancy Services to build the state rental housing portal. Future phases will include AI-enabled citizen assistance and analytics.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T10:15:56.005373+00:00"
   }
  }
 }
