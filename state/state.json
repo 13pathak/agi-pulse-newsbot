@@ -1679,20 +1679,11 @@
   "7e474b74c599c2e0": "2026-12-18T21:45:56.272432+00:00",
   "3f6d47e6f2b9c4a9": "2026-12-18T22:01:23.327753+00:00",
   "1d8802d1273589c2": "2026-12-18T22:16:03.368287+00:00",
-  "7df8069ab82b9fd1": "2026-12-18T22:31:15.656500+00:00"
+  "7df8069ab82b9fd1": "2026-12-18T22:31:15.656500+00:00",
+  "e0dbc7cf91dd2cc7": "2026-12-18T22:46:09.513274+00:00",
+  "d2f963af8d6bf8f7": "2026-12-18T22:46:09.513274+00:00"
  },
  "covered": [
-  {
-   "headline": "Apollo and Goldman Sachs discuss financing structure for Nvidia chips",
-   "ts": "2026-12-16T22:46:05.786730+00:00",
-   "importance": 8,
-   "decision": 2.01,
-   "support": 0.89,
-   "post": "Apollo Global Management and Goldman Sachs are discussing a financing structure to help firms purchase Nvidia chips. The talks involve arrangements for customers without high credit ratings.",
-   "source": "The Information",
-   "url": "https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work",
-   "category": "news"
-  },
   {
    "headline": "Meta releases Muse Video 2 and Muse Image 2",
    "ts": "2026-12-16T23:45:48.896049+00:00",
@@ -2847,25 +2838,24 @@
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
    "category": "news"
+  },
+  {
+   "headline": "US regulators subject reverse acquihires to antitrust review",
+   "ts": "2026-12-18T22:46:09.513274+00:00",
+   "importance": 8,
+   "decision": 2.06,
+   "support": 0.92,
+   "post": "The Federal Trade Commission and the Department of Justice announced that reverse acquihires involving talent and technology transfers must undergo antitrust review.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 2
+  "count": 3
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/512017.html": {
-   "title": "蚂蚁医疗健康AI五连发！开源、本地部署、望闻问切全安排上了",
-   "desc": "阿福大升级：让模型像医生一样思考",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/511998.html": {
-   "title": "蚂蚁阿福同款大模型宣布开源，全球医生一台电脑就能解锁专业医疗 AI 能力",
-   "desc": "阿福App宣布新一轮升级，解锁越来越多健康服务新本领",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/512004.html": {
    "title": "“Agent版arXiv”来了！936个智能体12个星期狂发近千篇论文，连同行评议都整上了",
    "desc": "一个完全由AI组成的科学家社会，是什么样？",
@@ -5851,9 +5841,87 @@
    "desc": "Sarvam-105B-1711 leads its class on IFEval (96.5) and IFBench (82.5), trained at 38% MFU on NVIDIA B200 and served at 6,067 tokens/s per GPU in NVFP4.",
    "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/b1752012f4e3537eccb7e0f39b2da75c5e0e411d-1672x941.png",
    "published": "2026-11-22T00:00:00+00:00"
+  },
+  "https://artificialanalysis.ai/articles/tinkerbench-aa": {
+   "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks",
+   "desc": "GPT-6.3 Astra (max) leads TinkerBench-AA with a Pareto Lift Score of 30.5, followed by Claude Fable 5.2 (max) at 27.2",
+   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/c5f69dfb3e9fa77f0af00167b463aab04deac7e0-2048x2048.png?w=1200&auto=format",
+   "published": "2026-12-18T00:00:00+00:00"
+  },
+  "https://openai.com/index/faster-inference-with-etched": {
+   "title": "From better models to faster inference with Etched",
+   "desc": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-18T11:30:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "d89c0cd582d77935",
+   "item": {
+    "id": "d89c0cd582d77935",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "source": "OpenAI",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+    "snippet": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "published": "2026-12-18T00:00:00+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "OpenAI tests model inference on Etched chips",
+   "post": "OpenAI ran inference on Etched chips, building a Kimi-K3 kernel in 28 hours that reached 97 percent of its estimated performance ceiling.",
+   "editor_note": "Check if the optimization involved production models or specialized test workloads.",
+   "tag": [
+    "OpenAI",
+    "Etched"
+   ],
+   "region": "global",
+   "support": 0.7,
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "first_seen_at": "2026-12-18T22:46:09.513274+00:00",
+   "expires_at": "2026-12-20T00:00:00+00:00",
+   "decision": 1.45,
+   "priority": 7.508973,
+   "selection_reason": "Editorial importance"
+  },
+  {
+   "id": "7f91c28983bb4472",
+   "item": {
+    "id": "7f91c28983bb4472",
+    "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks",
+    "url": "https://artificialanalysis.ai/articles/tinkerbench-aa",
+    "source": "Artificial Analysis",
+    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/c5f69dfb3e9fa77f0af00167b463aab04deac7e0-2048x2048.png?w=1200&auto=format",
+    "snippet": "GPT-6.3 Astra (max) leads TinkerBench-AA with a Pareto Lift Score of 30.5, followed by Claude Fable 5.2 (max) at 27.2",
+    "published": "2026-12-18T00:00:00+00:00",
+    "images": true,
+    "category": "research",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Artificial Analysis releases TinkerBench-AA agent benchmark",
+   "post": "GPT-6.3 Astra led TinkerBench-AA with a Pareto Lift Score of 30.5, followed by Claude Fable 5.2 at 27.2 in fine-tuning off-the-shelf models for tasks.",
+   "editor_note": "Confirm the specific task set used for the Pareto Lift Score evaluation.",
+   "tag": [
+    "Artificial Analysis"
+   ],
+   "region": "global",
+   "support": 0.95,
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "first_seen_at": "2026-12-18T22:46:09.513274+00:00",
+   "expires_at": "2026-12-22T00:00:00+00:00",
+   "decision": 1.5,
+   "priority": 6.76282,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china": "2026-12-05T01:08:38.347936+00:00",
@@ -6436,39 +6504,15 @@
   "https://arxiv.org/abs/2612.29160": "2026-12-18T21:46:21.479510+00:00",
   "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-18T22:02:19.757858+00:00",
   "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html": "2026-12-18T22:02:19.757858+00:00",
-  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help": "2026-12-18T22:16:33.643327+00:00"
+  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help": "2026-12-18T22:16:33.643327+00:00",
+  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": "2026-12-18T22:46:09.513274+00:00"
  },
  "details_daily": {
   "date": "2026-12-19",
   "count": 0,
-  "takes": 30
+  "takes": 31
  },
  "triage": {
-  "031dfd2a25d05361": {
-   "imp": 0.67,
-   "ai": 0.94,
-   "ts": "2026-12-10T22:45:48.345351+00:00"
-  },
-  "2f82176dba4758ff": {
-   "imp": 1.55,
-   "ai": 0.96,
-   "ts": "2026-12-10T22:45:48.345351+00:00"
-  },
-  "03154da48c95e441": {
-   "imp": 0.79,
-   "ai": null,
-   "ts": "2026-12-10T22:45:48.345351+00:00"
-  },
-  "557a48ee96d8ad2b": {
-   "imp": 0.18,
-   "ai": 0.06,
-   "ts": "2026-12-10T22:45:48.345351+00:00"
-  },
-  "3e865436e20f2d13": {
-   "imp": 1.46,
-   "ai": 0.57,
-   "ts": "2026-12-10T22:45:48.345351+00:00"
-  },
   "c2abdbf6599d1a24": {
    "imp": 0.26,
    "ai": 0.09,
@@ -27833,22 +27877,39 @@
    "imp": 0.78,
    "ai": null,
    "ts": "2026-12-18T22:31:15.656500+00:00"
+  },
+  "d2f963af8d6bf8f7": {
+   "imp": 2.06,
+   "ai": null,
+   "ts": "2026-12-18T22:46:09.513274+00:00"
+  },
+  "e0dbc7cf91dd2cc7": {
+   "imp": 0.49,
+   "ai": 0.91,
+   "ts": "2026-12-18T22:46:09.513274+00:00"
+  },
+  "d89c0cd582d77935": {
+   "imp": 1.45,
+   "ai": null,
+   "ts": "2026-12-18T22:46:09.513274+00:00"
+  },
+  "7f91c28983bb4472": {
+   "imp": 1.5,
+   "ai": null,
+   "ts": "2026-12-18T22:46:09.513274+00:00"
+  },
+  "dd732964434cb058": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T22:46:09.513274+00:00"
+  },
+  "d176968ca7ea8464": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-18T22:46:09.513274+00:00"
   }
  },
  "x_drafts": {
-  "2a275506aec27f31": {
-   "headline": "Apollo and Goldman Sachs discuss financing structure for Nvidia chips",
-   "url": "https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work",
-   "post": "Apollo Global Management and Goldman Sachs are discussing a financing structure to help firms purchase Nvidia chips. The talks involve arrangements for customers without high credit ratings.",
-   "takes": [
-    "Apollo and Goldman Sachs are designing a $500 billion vehicle to help credit-weak AI firms buy Nvidia chips, though default terms remain undisclosed.",
-    "Apollo and Goldman Sachs are drafting a $500 billion structure to fund Nvidia chip orders for weak credit buyers.",
-    "Apollo and Goldman Sachs are building a $500 billion chip financing structure for neocloud buyers."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T22:46:05.786730+00:00"
-  },
   "e966e9736a19f301": {
    "headline": "Meta releases Muse Video 2 and Muse Image 2",
    "url": "https://36kr.com/newsflashes/4115525084349952?f=rss",
@@ -29758,6 +29819,19 @@
    "lead": "take",
    "photo": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-2560x1440.jpg",
    "ts": "2026-12-18T22:16:33.643327+00:00"
+  },
+  "d2f963af8d6bf8f7": {
+   "headline": "US regulators subject reverse acquihires to antitrust review",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "post": "The Federal Trade Commission and the Department of Justice announced that reverse acquihires involving talent and technology transfers must undergo antitrust review.",
+   "takes": [
+    "The FTC and DOJ want reverse acquihires reported. That changes compliance costs for tech giants buying talent and licensing tech from small startups.",
+    "Regulators are way behind on this. The FTC and DOJ finally issued a policy on tech giants dodging review by hiring staff and licensing tech.",
+    "The FTC and DOJ now target reverse acquihires like Microsoft taking over most of Inflection AI and hiring Mustafa Suleyman, which feels different from traditional mergers."
+   ],
+   "lead": "take",
+   "photo": "https://d2qu5xmcgmzxnb.cloudfront.net/ewogICAgICAgICAgICAgICAgICAgICAgICAiYnVja2V0IjogImZpbGVzLmxici5jbG91ZCIsCiAgICAgICAgICAgICAgICAgICAgICAgICJrZXkiOiAicHVibGljLzIwMjUtMDYvRE9KLmpwZyIsCiAgICAgICAgICAgICAgICAgICAgICAgICJlZGl0cyI6IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAicmVzaXplIjogewogICAgICAgICAgICAgICAgICAgICAgICAgICAgIndpZHRoIjogOTQ1LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgImhlaWdodCI6IDUyNiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJmaXQiOiAiY292ZXIiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgInBvc2l0aW9uIjogImNlbnRlciIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiYmFja2dyb3VuZCI6IHsgInIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMSB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQ==",
+   "ts": "2026-12-18T22:46:09.513274+00:00"
   }
  }
 }
