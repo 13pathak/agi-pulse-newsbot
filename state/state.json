@@ -1,6 +1,5 @@
 {
  "seen": {
-  "47899fa1043288e9": "2026-12-11T10:45:52.138713+00:00",
   "3a021338c46cfb21": "2026-12-11T11:01:16.957010+00:00",
   "86a4a1b6f10477e8": "2026-12-11T11:01:16.957010+00:00",
   "43cc46385e1857f0": "2026-12-11T11:01:16.957010+00:00",
@@ -1666,7 +1665,11 @@
   "745e268f98ea21d8": "2026-12-18T10:15:56.005373+00:00",
   "e6299f833d3db938": "2026-12-18T10:31:13.169273+00:00",
   "9e68e4bb20ebcb78": "2026-12-18T10:31:13.169273+00:00",
-  "7f597d43f7b8713f": "2026-12-18T10:31:13.169273+00:00"
+  "7f597d43f7b8713f": "2026-12-18T10:31:13.169273+00:00",
+  "486a1af6665025c9": "2026-12-18T10:45:57.579289+00:00",
+  "f7f62df808cd374b": "2026-12-18T10:45:57.579289+00:00",
+  "8de3cb6e49ccbd4a": "2026-12-18T10:45:57.579289+00:00",
+  "cb63705f5c9dfe1a": "2026-12-18T10:45:57.579289+00:00"
  },
  "covered": [
   {
@@ -2944,11 +2947,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4117539087307008?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Perplexity launches model-agnostic coding agents suite",
+   "ts": "2026-12-18T10:45:57.579289+00:00",
+   "importance": 7,
+   "decision": 1.9,
+   "support": 0.88,
+   "post": "Perplexity has launched Perplexity for Engineering, a set of model-agnostic AI coding agents. The launch positions the product against tools including Claude Code and OpenAI Codex.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 36
+  "count": 37
  },
  "pages": {
   "https://openai.com/index/introducing-medchembench": {
@@ -5977,8 +5991,8 @@
    "first_seen_at": "2026-12-18T10:15:56.005373+00:00",
    "expires_at": "2026-12-19T22:03:32+00:00",
    "decision": 1.54,
-   "priority": 7.516439,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.524969,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "74508508946e8788",
@@ -6012,8 +6026,8 @@
    "first_seen_at": "2026-12-18T10:15:56.005373+00:00",
    "expires_at": "2026-12-22T00:00:00+00:00",
    "decision": 1.17,
-   "priority": 6.796336,
-   "selection_reason": "Editorial importance"
+   "priority": 6.809132,
+   "selection_reason": "Editorial importance; waiting 0.5h"
   }
  ],
  "details_queue": [
@@ -6151,10 +6165,18 @@
    "summary": "现代汽车集团与韩国新万金开发厅、全罗北道政府、群山市等机构签署投资协议，将在新万金推进AI数据中心和太阳能发电项目。其中，AI数据中心及GPU算力服务项目总投资规模扩大至10万亿韩元，计划于2027年3月开工，2029年建成并正式投入服务。（界面）",
    "queued_at": "2026-12-18T10:31:13.169273+00:00",
    "long": true
+  },
+  {
+   "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+   "source": "The Decoder",
+   "kind": "takes",
+   "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+   "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .",
+   "queued_at": "2026-12-18T10:45:57.579289+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_": "2026-12-04T10:39:36.163968+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram": "2026-12-04T11:10:36.193100+00:00",
   "https://36kr.com/newsflashes/4096311269278215?f=rss": "2026-12-04T11:39:41.539611+00:00",
   "https://36kr.com/newsflashes/4097320081785857?f=rss": "2026-12-04T12:07:59.642989+00:00",
@@ -6724,51 +6746,6 @@
   "takes": 50
  },
  "triage": {
-  "2138b7e7ec5c3c7e": {
-   "imp": 0.66,
-   "ai": 0.75,
-   "ts": "2026-12-10T10:45:46.218578+00:00"
-  },
-  "4f176104469fea75": {
-   "imp": 2.68,
-   "ai": 0.97,
-   "ts": "2026-12-10T10:45:46.218578+00:00"
-  },
-  "0f104d9c783f7d22": {
-   "imp": 0.96,
-   "ai": 0.25,
-   "ts": "2026-12-10T10:45:46.218578+00:00"
-  },
-  "f9d62706aec730bd": {
-   "imp": 1.77,
-   "ai": 0.85,
-   "ts": "2026-12-10T10:45:46.218578+00:00"
-  },
-  "2c43c0bf00ecb53c": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-10T10:45:46.218578+00:00"
-  },
-  "b360bb087d794702": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-10T10:45:46.218578+00:00"
-  },
-  "ca33a26b188f4730": {
-   "imp": 0.13,
-   "ai": 0.04,
-   "ts": "2026-12-10T10:45:46.218578+00:00"
-  },
-  "ba10efe91c7fbb88": {
-   "imp": 0.15,
-   "ai": 0.06,
-   "ts": "2026-12-10T10:45:46.218578+00:00"
-  },
-  "c262a2540235f63f": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-10T10:45:46.218578+00:00"
-  },
   "3eb7065592397ad8": {
    "imp": 1.28,
    "ai": 0.77,
@@ -28388,6 +28365,81 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-18T10:31:13.169273+00:00"
+  },
+  "8de3cb6e49ccbd4a": {
+   "imp": 0.14,
+   "ai": null,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "cb63705f5c9dfe1a": {
+   "imp": 1.9,
+   "ai": null,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "486a1af6665025c9": {
+   "imp": 2.04,
+   "ai": 0.99,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "b237477b3f9ee43e": {
+   "imp": 0.47,
+   "ai": 0.04,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "5e42b368e7ba3e86": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "f7f62df808cd374b": {
+   "imp": 0.69,
+   "ai": 0.83,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "a3f561b1be842cd3": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "6b79ff1cb8629051": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "c4d9ce1b497c8aef": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "5b740465a93a2888": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "a18962da9081f3b9": {
+   "imp": 0.32,
+   "ai": 0.12,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "3338677d8387ae48": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "ab6ff57961f1c48e": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "fe2067b448149a4d": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
+  },
+  "70cc76cb8b72cfa9": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T10:45:57.579289+00:00"
   }
  },
  "x_drafts": {
@@ -30388,6 +30440,15 @@
    "lead": "take",
    "photo": "http://www.bing.com/th?id=ONUT.GS0n-8V0tQ7B9b84e8f2KA&pid=News&w=1200&h=628&c=7",
    "ts": "2026-12-18T10:31:13.169273+00:00"
+  },
+  "cb63705f5c9dfe1a": {
+   "headline": "Perplexity launches model-agnostic coding agents suite",
+   "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+   "post": "Perplexity has launched Perplexity for Engineering, a set of model-agnostic AI coding agents. The launch positions the product against tools including Claude Code and OpenAI Codex.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T10:45:57.579289+00:00"
   }
  }
 }
