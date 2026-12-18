@@ -1,7 +1,5 @@
 {
  "seen": {
-  "f5ce24b64a3def1e": "2026-12-11T06:45:44.514845+00:00",
-  "992ab9890df08100": "2026-12-11T06:45:44.514845+00:00",
   "be7d9d3901579d58": "2026-12-11T07:01:20.778210+00:00",
   "59fe0e359d7b1d8b": "2026-12-11T07:01:20.778210+00:00",
   "b94e227b2f65d16b": "2026-12-11T07:15:44.912964+00:00",
@@ -1666,7 +1664,11 @@
   "9e24cc8425ed7000": "2026-12-18T06:01:26.105987+00:00",
   "2c2b8e19decec26f": "2026-12-18T06:01:26.105987+00:00",
   "a5c326d22ced972c": "2026-12-18T06:01:26.105987+00:00",
-  "193d738102a5832d": "2026-12-18T06:16:16.878260+00:00"
+  "193d738102a5832d": "2026-12-18T06:16:16.878260+00:00",
+  "8496c1dd4de3a40f": "2026-12-18T06:45:55.119508+00:00",
+  "b698910a24eddc5c": "2026-12-18T06:45:55.119508+00:00",
+  "0c63c8a8a937dfdd": "2026-12-18T06:45:55.119508+00:00",
+  "60f9d80fd51132f8": "2026-12-18T06:45:55.119508+00:00"
  },
  "covered": [
   {
@@ -2966,11 +2968,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4117204060653832?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI users criticize combined usage limits across tabs",
+   "ts": "2026-12-18T06:45:55.119508+00:00",
+   "importance": 7,
+   "decision": 1.24,
+   "support": 0.91,
+   "post": "OpenAI subscribers reported reduced access to advanced models after the company combined usage allowances for ChatGPT, Work, and Codex tabs. The changes rolled out starting on December 14.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 24
+  "count": 25
  },
  "pages": {
   "https://openai.com/index/introducing-medchembench": {
@@ -5969,40 +5982,7 @@
    "excerpt": "If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement. On one Arabic recording, the English prompt produced text in Tamil script. The Arabic prompt produced a transcript that matched the reference after normalization. A separate comparison across all six Open Universal Arabic ASR Leaderboard test sets also showed lower error rates with the Arabic instruction, although the English and Arabic runs used different hardware. Nemotron 3.5 Transcribe is an in…"
   }
  },
- "pending": [
-  {
-   "id": "60f9d80fd51132f8",
-   "item": {
-    "id": "60f9d80fd51132f8",
-    "title": "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger",
-    "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
-    "source": "Analytics India Magazine",
-    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769086622175-3b058676-8d88-48e3-a760-8c0be725c362-u6x7ux.webp",
-    "snippet": "OpenAI is facing criticism from paying subscribers after combining the usage allowances for ChatGPT, Work, and Codex, with users complaining that the change reduces access to advanced models and forces them to ration usage across tasks. The change, which began rolling out on December 14, is part of OpenAI's decision to merge its Chat and Work tabs into a single experience. However, the consolidati…",
-    "published": "2026-12-18T05:51:05+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "OpenAI users criticize combined usage limits across tabs",
-   "post": "OpenAI subscribers reported reduced access to advanced models after the company combined usage allowances for ChatGPT, Work, and Codex tabs. The changes rolled out starting on December 14.",
-   "editor_note": "Check if OpenAI has issued an official response or policy modification regarding the combined limits.",
-   "tag": [
-    "OpenAI"
-   ],
-   "region": "global",
-   "support": 0.91,
-   "published_at": "2026-12-18T05:51:05+00:00",
-   "first_seen_at": "2026-12-18T06:01:26.105987+00:00",
-   "expires_at": "2026-12-19T17:51:05+00:00",
-   "decision": 1.24,
-   "priority": 7.425793,
-   "selection_reason": "Time-sensitive story"
-  }
- ],
+ "pending": [],
  "details_queue": [
   {
    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
@@ -6029,6 +6009,15 @@
    "title": "韩国批准向美国德州AI供电项目再汇76亿美元",
    "summary": "12月18日，韩国财政经济部发布声明表示，负责监督3500亿美元对美投资计划的韩美战略投资指导委员会已批准向美国追加汇款76亿美元，用于在德克萨斯州建设一座面向人工智能（AI）数据中心供电的大型燃气发电厂。该项汇款系应美国商务部于10月15日提出的出资要求（capital call）作出，计划于12月22日前完成划拨。（新浪财经）",
    "queued_at": "2026-12-18T06:16:16.878260+00:00",
+   "long": true
+  },
+  {
+   "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
+   "source": "Analytics India Magazine",
+   "kind": "takes",
+   "title": "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger",
+   "summary": "OpenAI is facing criticism from paying subscribers after combining the usage allowances for ChatGPT, Work, and Codex, with users complaining that the change reduces access to advanced models and forces them to ration usage across tasks. The change, which began rolling out on December 14, is part of OpenAI's decision to merge its Chat and Work tabs into a single experience. However, the consolidati…",
+   "queued_at": "2026-12-18T06:45:55.119508+00:00",
    "long": true
   }
  ],
@@ -6608,41 +6597,6 @@
   "takes": 50
  },
  "triage": {
-  "8cb83346c372dd87": {
-   "imp": 0.31,
-   "ai": 0.04,
-   "ts": "2026-12-10T06:45:47.045123+00:00"
-  },
-  "cf9ca9ce9d75f4dd": {
-   "imp": 1.19,
-   "ai": 0.89,
-   "ts": "2026-12-10T06:45:47.045123+00:00"
-  },
-  "80abaeeb345d9b0b": {
-   "imp": 0.64,
-   "ai": 0.15,
-   "ts": "2026-12-10T06:45:47.045123+00:00"
-  },
-  "a566fab48abb471e": {
-   "imp": 1.46,
-   "ai": 0.86,
-   "ts": "2026-12-10T06:45:47.045123+00:00"
-  },
-  "50bfcf8452fdad01": {
-   "imp": 1.88,
-   "ai": 0.95,
-   "ts": "2026-12-10T06:45:47.045123+00:00"
-  },
-  "ff015694129bc795": {
-   "imp": 1.62,
-   "ai": 0.93,
-   "ts": "2026-12-10T06:45:47.045123+00:00"
-  },
-  "4e7bfe653941e5e2": {
-   "imp": 0.17,
-   "ai": 0.05,
-   "ts": "2026-12-10T06:45:47.045123+00:00"
-  },
   "ba501cb566605854": {
    "imp": 1.46,
    "ai": 0.86,
@@ -28387,6 +28341,36 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-18T06:31:14.796672+00:00"
+  },
+  "8496c1dd4de3a40f": {
+   "imp": 1.05,
+   "ai": 0.96,
+   "ts": "2026-12-18T06:45:55.119508+00:00"
+  },
+  "484421698f26e9f6": {
+   "imp": 0.13,
+   "ai": 0.01,
+   "ts": "2026-12-18T06:45:55.119508+00:00"
+  },
+  "c5fa81ba3185211e": {
+   "imp": 0.87,
+   "ai": 0.19,
+   "ts": "2026-12-18T06:45:55.119508+00:00"
+  },
+  "c631d7ed25795c0c": {
+   "imp": 0.24,
+   "ai": 0.13,
+   "ts": "2026-12-18T06:45:55.119508+00:00"
+  },
+  "b7b1bcd4456a9c84": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T06:45:55.119508+00:00"
+  },
+  "61bc19518fa36e62": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-18T06:45:55.119508+00:00"
   }
  },
  "x_drafts": {
@@ -30437,6 +30421,15 @@
    "lead": "take",
    "photo": "https://media.thenextweb.com/2026/12/stargate-abilene-data-center-aerial.jpg",
    "ts": "2026-12-18T06:16:16.878260+00:00"
+  },
+  "60f9d80fd51132f8": {
+   "headline": "OpenAI users criticize combined usage limits across tabs",
+   "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
+   "post": "OpenAI subscribers reported reduced access to advanced models after the company combined usage allowances for ChatGPT, Work, and Codex tabs. The changes rolled out starting on December 14.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T06:45:55.119508+00:00"
   }
  }
 }
