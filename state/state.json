@@ -1,8 +1,5 @@
 {
  "seen": {
-  "a0b4d3ff5e94cee5": "2026-12-11T16:15:47.676323+00:00",
-  "fd1350157aecac81": "2026-12-11T16:15:47.676323+00:00",
-  "4763bfe7d1fae129": "2026-12-11T16:15:47.676323+00:00",
   "11e80a6fa8c5d758": "2026-12-11T16:31:05.681534+00:00",
   "09d2a4a625f9a0f7": "2026-12-11T16:45:49.648038+00:00",
   "b7e864da934bfd7d": "2026-12-11T16:45:49.648038+00:00",
@@ -1686,20 +1683,14 @@
   "455f762b88f4aa58": "2026-12-18T15:31:23.716182+00:00",
   "527d6f2f9de9501c": "2026-12-18T15:45:58.596516+00:00",
   "d714817ae2f94085": "2026-12-18T16:01:32.841562+00:00",
-  "5eae20293bc65401": "2026-12-18T16:01:32.841562+00:00"
+  "5eae20293bc65401": "2026-12-18T16:01:32.841562+00:00",
+  "97af5022e83e3ef9": "2026-12-18T16:16:01.535725+00:00",
+  "d0dae09765d6dea1": "2026-12-18T16:16:01.535725+00:00",
+  "d38a54fd2180d31c": "2026-12-18T16:16:01.535725+00:00",
+  "c7c662320dbe6c6e": "2026-12-18T16:16:01.535725+00:00",
+  "3aeade938fbaf241": "2026-12-18T16:16:01.535725+00:00"
  },
  "covered": [
-  {
-   "headline": "Google unveils Gemini Titanium cybersecurity model",
-   "ts": "2026-12-16T16:16:23.181738+00:00",
-   "importance": 9,
-   "decision": 2.44,
-   "support": 0.98,
-   "post": "Google has introduced Gemini Titanium as part of its Gemini 4 series. The cybersecurity model powers an agent integrated within its Wiz security unit.",
-   "source": "The Information",
-   "url": "https://www.theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium",
-   "category": "news"
-  },
   {
    "headline": "Ramp raises 3 billion dollars at 78 billion valuation",
    "ts": "2026-12-16T16:45:55.896445+00:00",
@@ -2975,19 +2966,24 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.29160",
    "category": "paper"
+  },
+  {
+   "headline": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
+   "ts": "2026-12-18T16:16:01.535725+00:00",
+   "importance": 9,
+   "decision": 2.57,
+   "support": 0.91,
+   "post": "OpenAI released GPT-Live-1.2 with support for full-duplex video. The model processes shared visual input while listening and responding in real time.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 49
+  "count": 50
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/511727.html": {
-   "title": "黎曼猜想被证明？！Claude加持，34岁数学家放出Lean证明",
-   "desc": "",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/511740.html": {
    "title": "米哈游发了个VLA论文",
    "desc": "8B参数，50小时自主运行",
@@ -5976,6 +5972,12 @@
    "desc": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
    "image": "https://claude.com/resources/articles/morgan-stanley-works-with-claude/opengraph-image/og",
    "published": "2026-12-18T00:00:00+00:00"
+  },
+  "https://openai.com/index/introducing-gpt-live-1-2": {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "desc": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-14T18:00:00+00:00"
   }
  },
  "pending": [],
@@ -6236,6 +6238,15 @@
    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
    "summary": "Lab: DAGroup-PKU. Authors: Zhixuan Liu, Ziyue Xu, Yixing Zhang. Upvotes: 53. Abstract: Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on …",
    "queued_at": "2026-12-18T14:15:56.315307+00:00",
+   "long": true
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI",
+   "kind": "takes",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "queued_at": "2026-12-18T16:16:01.535725+00:00",
    "long": true
   }
  ],
@@ -6799,41 +6810,6 @@
   "takes": 50
  },
  "triage": {
-  "1db7d8237c51fcc5": {
-   "imp": 0.39,
-   "ai": null,
-   "ts": "2026-12-10T16:15:49.918635+00:00"
-  },
-  "e8d250d19fc386a6": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-10T16:15:49.918635+00:00"
-  },
-  "fe32f09a5a5938fe": {
-   "imp": 0.17,
-   "ai": 0.04,
-   "ts": "2026-12-10T16:15:49.918635+00:00"
-  },
-  "8f0bd7e451aaf76f": {
-   "imp": 0.24,
-   "ai": 0.04,
-   "ts": "2026-12-10T16:15:49.918635+00:00"
-  },
-  "7fae0feb8986d7a0": {
-   "imp": 0.16,
-   "ai": 0.03,
-   "ts": "2026-12-10T16:15:49.918635+00:00"
-  },
-  "1f0ecdebc8f187c1": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-10T16:15:49.918635+00:00"
-  },
-  "95a73aed7df09f0b": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-10T16:15:49.918635+00:00"
-  },
   "9cbc28a35926bdd0": {
    "imp": 1.8,
    "ai": 0.89,
@@ -28448,18 +28424,39 @@
    "imp": 0.08,
    "ai": 0.02,
    "ts": "2026-12-18T16:01:32.841562+00:00"
+  },
+  "d38a54fd2180d31c": {
+   "imp": 1.64,
+   "ai": null,
+   "ts": "2026-12-18T16:16:01.535725+00:00"
+  },
+  "c7c662320dbe6c6e": {
+   "imp": 1.09,
+   "ai": 0.74,
+   "ts": "2026-12-18T16:16:01.535725+00:00"
+  },
+  "3aeade938fbaf241": {
+   "imp": 2.57,
+   "ai": null,
+   "ts": "2026-12-18T16:16:01.535725+00:00"
+  },
+  "97af5022e83e3ef9": {
+   "imp": 1.22,
+   "ai": null,
+   "ts": "2026-12-18T16:16:01.535725+00:00"
+  },
+  "d0dae09765d6dea1": {
+   "imp": 1.21,
+   "ai": null,
+   "ts": "2026-12-18T16:16:01.535725+00:00"
+  },
+  "9cd90d0df1564c98": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T16:16:01.535725+00:00"
   }
  },
  "x_drafts": {
-  "c5fc3d19ee437b40": {
-   "headline": "Google unveils Gemini Titanium cybersecurity model",
-   "url": "https://www.theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium",
-   "post": "Google has introduced Gemini Titanium as part of its Gemini 4 series. The cybersecurity model powers an agent integrated within its Wiz security unit.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T16:16:23.181738+00:00"
-  },
   "07a97e6e0ca072f7": {
    "headline": "Ramp raises 3 billion dollars at 78 billion valuation",
    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
@@ -30457,6 +30454,15 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29160.png",
    "ts": "2026-12-18T14:15:56.315307+00:00"
+  },
+  "3aeade938fbaf241": {
+   "headline": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "post": "OpenAI released GPT-Live-1.2 with support for full-duplex video. The model processes shared visual input while listening and responding in real time.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+   "ts": "2026-12-18T16:16:01.535725+00:00"
   }
  }
 }
