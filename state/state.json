@@ -1,8 +1,5 @@
 {
  "seen": {
-  "f19773733e9cddd7": "2026-12-11T14:15:49.693428+00:00",
-  "4b1da40b8c8fd64a": "2026-12-11T14:15:49.693428+00:00",
-  "8b88a11704c5805f": "2026-12-11T14:15:49.693428+00:00",
   "4bf3469a495c9a0d": "2026-12-11T14:31:06.242407+00:00",
   "aa25b10bdd880e15": "2026-12-11T14:31:06.242407+00:00",
   "571a30e1c859e5e5": "2026-12-11T14:31:06.242407+00:00",
@@ -1687,20 +1684,12 @@
   "48611e40b36b1d39": "2026-12-18T14:01:32.940201+00:00",
   "8b0f41d012e29188": "2026-12-18T14:01:32.940201+00:00",
   "5a70edea08c4afb3": "2026-12-18T14:01:32.940201+00:00",
-  "431a60e0fc4a17f1": "2026-12-18T14:01:32.940201+00:00"
+  "431a60e0fc4a17f1": "2026-12-18T14:01:32.940201+00:00",
+  "9d4b1648c82d3b34": "2026-12-18T14:15:56.315307+00:00",
+  "833aa7caca964758": "2026-12-18T14:15:56.315307+00:00",
+  "9a3a7634c66588b6": "2026-12-18T14:15:56.315307+00:00"
  },
  "covered": [
-  {
-   "headline": "Commerce Secretary Lutnick delayed GPT-6.2 release over safety concerns",
-   "ts": "2026-12-16T14:15:49.198426+00:00",
-   "importance": 8,
-   "decision": 2.14,
-   "support": 0.97,
-   "post": "Commerce Secretary Howard Lutnick delayed the release of OpenAI's GPT-6.2 model family by about a week in November over concerns regarding safeguards and cyber-related queries.",
-   "source": "The Information",
-   "url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
-   "category": "news"
-  },
   {
    "headline": "ByteDance runs video AI models on five-year-old chips",
    "ts": "2026-12-16T14:31:24.407136+00:00",
@@ -3009,19 +2998,24 @@
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
    "category": "news"
+  },
+  {
+   "headline": "DAGroup-PKU details running 1.6T model on laptop GPU",
+   "ts": "2026-12-18T14:15:56.315307+00:00",
+   "importance": 7,
+   "decision": 1.29,
+   "support": 0.96,
+   "post": "A DAGroup-PKU research paper introduces ESPA, an architecture designed to run large models locally. The system ran a 1.6-trillion-parameter model on a laptop with a 24 GB GPU and a 748-billion-parameter model on a 12 GB phone.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.29160",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 48
+  "count": 49
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/511779.html": {
-   "title": "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍",
-   "desc": "还实现可变形物体操控全球首通",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/511570.html": {
    "title": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
    "desc": "专为本地部署而生",
@@ -6010,44 +6004,15 @@
    "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
    "published": "2026-12-18T00:00:00.796000+00:00",
    "excerpt": "Think like high, spend like low. On SWE-bench Pro Hard, our Qwen4-35B-A3B harness adapter at high reasoning effort uses 21% fewer output tokens per solved attempt than the base model at low. At high, both models achieve a solve rate of 69.3% (avg@3, the mean solve rate over three attempts per task). Figure 1 shows how accuracy and token use change as you switch between low, high and xhigh. The model card compares the adapter with the base model. The chart uses a different set of tasks for token counts because it includes only those solved by every model shown. Figure 1. Each line connects the three reasoning levels for one model. Switch benchmarks to compare the runs. Harness adapters are small sets of weights trained with reinforcement learning (RL) inside an agent harness, the software t…"
+  },
+  "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1": {
+   "title": "Announcing Artificial Analysis Intelligence Index v5.1",
+   "desc": "FrontierPhysics joins the Index, AutomationBench-AA and GDP.pdf are upgraded, and Claude Fable 5.2 (max) narrowly leads GPT-6.3 Astra (max). Scores across models are ~3 points lower on average, but the top three models keep their order.",
+   "image": "https://artificialanalysiscdn.com/article-assets/2026/artificial-analysis-intelligence-index-v5-1-cover.jpg",
+   "published": "2026-12-19T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "9a3a7634c66588b6",
-   "item": {
-    "id": "9a3a7634c66588b6",
-    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-    "url": "https://arxiv.org/abs/2612.29160",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: DAGroup-PKU. Authors: Zhixuan Liu, Ziyue Xu, Yixing Zhang. Upvotes: 53. Abstract: Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, s…",
-    "published": "2026-12-18T00:00:00+00:00",
-    "upvotes": 53,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29160.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "DAGroup-PKU details running 1.6T model on laptop GPU",
-   "post": "A DAGroup-PKU research paper introduces ESPA, an architecture designed to run large models locally. The system ran a 1.6-trillion-parameter model on a laptop with a 24 GB GPU and a 748-billion-parameter model on a 12 GB phone.",
-   "editor_note": "Verify if the paper specifies model quantization levels or inference latency during the tests.",
-   "tag": [
-    "Peking University"
-   ],
-   "region": "china",
-   "support": 0.96,
-   "published_at": "2026-12-18T00:00:00+00:00",
-   "first_seen_at": "2026-12-18T13:01:25.151418+00:00",
-   "expires_at": "2026-12-22T00:00:00+00:00",
-   "decision": 1.29,
-   "priority": 7.346533,
-   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 1.0h"
-  }
- ],
+ "pending": [],
  "details_queue": [
   {
    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
@@ -6297,10 +6262,18 @@
     }
    ],
    "long": true
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.29160",
+   "source": "Hugging Face Papers",
+   "kind": "takes",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "summary": "Lab: DAGroup-PKU. Authors: Zhixuan Liu, Ziyue Xu, Yixing Zhang. Upvotes: 53. Abstract: Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on …",
+   "queued_at": "2026-12-18T14:15:56.315307+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1": "2026-12-04T14:09:34.500225+00:00",
   "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru": "2026-12-04T14:38:23.404554+00:00",
   "https://36kr.com/newsflashes/4097692415706371?f=rss": "2026-12-04T15:07:51.518112+00:00",
   "https://36kr.com/newsflashes/4097649637098756?f=rss": "2026-12-04T15:38:08.460410+00:00",
@@ -6863,31 +6836,6 @@
   "takes": 50
  },
  "triage": {
-  "85003d960b91438f": {
-   "imp": 1.41,
-   "ai": null,
-   "ts": "2026-12-10T14:15:50.218108+00:00"
-  },
-  "97e01896076c0e46": {
-   "imp": 1.37,
-   "ai": null,
-   "ts": "2026-12-10T14:15:50.218108+00:00"
-  },
-  "78181df5b45874d8": {
-   "imp": 1.59,
-   "ai": 0.92,
-   "ts": "2026-12-10T14:15:50.218108+00:00"
-  },
-  "d9ef7440d60a4b2d": {
-   "imp": 0.48,
-   "ai": 0.07,
-   "ts": "2026-12-10T14:15:50.218108+00:00"
-  },
-  "a9121e00c81fdbe5": {
-   "imp": 0.43,
-   "ai": 0.07,
-   "ts": "2026-12-10T14:15:50.218108+00:00"
-  },
   "8d9c12953d357707": {
    "imp": 1.34,
    "ai": 0.75,
@@ -28617,18 +28565,19 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-18T14:01:32.940201+00:00"
+  },
+  "833aa7caca964758": {
+   "imp": 0.61,
+   "ai": 0.95,
+   "ts": "2026-12-18T14:15:56.315307+00:00"
+  },
+  "9d4b1648c82d3b34": {
+   "imp": 1.32,
+   "ai": null,
+   "ts": "2026-12-18T14:15:56.315307+00:00"
   }
  },
  "x_drafts": {
-  "d8656303d20ba4f0": {
-   "headline": "Commerce Secretary Lutnick delayed GPT-6.2 release over safety concerns",
-   "url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
-   "post": "Commerce Secretary Howard Lutnick delayed the release of OpenAI's GPT-6.2 model family by about a week in November over concerns regarding safeguards and cyber-related queries.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T14:15:49.198426+00:00"
-  },
   "8e2be7aaf4d03d7f": {
    "headline": "ByteDance runs video AI models on five-year-old chips",
    "url": "https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity",
@@ -30653,6 +30602,15 @@
    "lead": "take",
    "photo": "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-1920-80.jpg",
    "ts": "2026-12-18T14:01:32.940201+00:00"
+  },
+  "9a3a7634c66588b6": {
+   "headline": "DAGroup-PKU details running 1.6T model on laptop GPU",
+   "url": "https://arxiv.org/abs/2612.29160",
+   "post": "A DAGroup-PKU research paper introduces ESPA, an architecture designed to run large models locally. The system ran a 1.6-trillion-parameter model on a laptop with a 24 GB GPU and a 748-billion-parameter model on a 12 GB phone.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29160.png",
+   "ts": "2026-12-18T14:15:56.315307+00:00"
   }
  }
 }
