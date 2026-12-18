@@ -1,9 +1,5 @@
 {
  "seen": {
-  "347d71f1c41d10e8": "2026-12-11T11:31:05.561743+00:00",
-  "c9ace9449824fa1b": "2026-12-11T11:31:05.561743+00:00",
-  "b1c86dffe2d2f35f": "2026-12-11T11:31:05.561743+00:00",
-  "bce554433f75c734": "2026-12-11T11:31:05.561743+00:00",
   "f54cd07537f04ad8": "2026-12-11T11:45:47.516705+00:00",
   "1f97ca621d1fcdcd": "2026-12-11T11:45:47.516705+00:00",
   "e28ee22a039366e6": "2026-12-11T12:01:20.349154+00:00",
@@ -1676,7 +1672,12 @@
   "db3aa1a0537c5910": "2026-12-18T11:16:00.416978+00:00",
   "568fe487d6c9f635": "2026-12-18T11:16:00.416978+00:00",
   "0cbc4e1a1c8c59e3": "2026-12-18T11:16:00.416978+00:00",
-  "74508508946e8788": "2026-12-18T11:16:00.416978+00:00"
+  "74508508946e8788": "2026-12-18T11:16:00.416978+00:00",
+  "b32a4a9e1c154a0c": "2026-12-18T11:31:12.514956+00:00",
+  "96a4044806a6d95c": "2026-12-18T11:31:12.514956+00:00",
+  "5f568ae2faef9b43": "2026-12-18T11:31:12.514956+00:00",
+  "f5409b0822fd1165": "2026-12-18T11:31:12.514956+00:00",
+  "bb10910275f462e4": "2026-12-18T11:31:12.514956+00:00"
  },
  "covered": [
   {
@@ -2976,11 +2977,22 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.23279",
    "category": "paper"
+  },
+  {
+   "headline": "Indian Army launches Pratham AI for offline use",
+   "ts": "2026-12-18T11:31:12.514956+00:00",
+   "importance": 8,
+   "decision": 2.59,
+   "support": 0.96,
+   "post": "The Indian Army has launched Pratham AI, an offline model built from scratch for 50 crore rupees.",
+   "source": "India Today",
+   "url": "https://www.indiatoday.in/technology/news/story/indian-army-launches-pratham-ai-made-from-scratch-for-rs-50-crore-and-works-offline-3064226-2026-12-18?utm_source=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 39
+  "count": 40
  },
  "pages": {
   "https://openai.com/business/customer-stories/hebbia": {
@@ -6141,6 +6153,15 @@
    "summary": "Lab: BitmanagerAI Speech Lab. Authors: Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev. Upvotes: 72. Abstract: Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 language…",
    "queued_at": "2026-12-18T11:16:00.416978+00:00",
    "long": true
+  },
+  {
+   "url": "https://www.indiatoday.in/technology/news/story/indian-army-launches-pratham-ai-made-from-scratch-for-rs-50-crore-and-works-offline-3064226-2026-12-18?utm_source=rss",
+   "source": "India Today",
+   "kind": "takes",
+   "title": "Indian Army launches Pratham AI, made from scratch for Rs 50 crore and works offline",
+   "summary": "Indian Army launches Pratham AI, made from scratch for Rs 50 crore and works offline",
+   "queued_at": "2026-12-18T11:31:12.514956+00:00",
+   "long": true
   }
  ],
  "details_done": {
@@ -6712,71 +6733,6 @@
   "takes": 50
  },
  "triage": {
-  "ad75a658c4f35aec": {
-   "imp": 1.2,
-   "ai": 0.84,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
-  "349e48dea65c8a50": {
-   "imp": 1.68,
-   "ai": 0.98,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
-  "99eeb9edee6def08": {
-   "imp": 1.84,
-   "ai": 0.97,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
-  "38e1f758a14dcd5e": {
-   "imp": 1.59,
-   "ai": 0.71,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
-  "2cb91616aa460e8e": {
-   "imp": 2.63,
-   "ai": 0.95,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
-  "fdca8353272683ac": {
-   "imp": 1.24,
-   "ai": 0.57,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
-  "edc1c3f2f21a389c": {
-   "imp": 2.06,
-   "ai": 0.95,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
-  "ca4ac6555bd66139": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
-  "6669ad2260329b50": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
-  "7d4d146db9df7da1": {
-   "imp": 0.36,
-   "ai": 0.13,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
-  "b426085988551d1f": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
-  "c30c098b9fd5a4cf": {
-   "imp": 0.34,
-   "ai": 0.21,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
-  "56ebe3444035c6e9": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-10T11:31:13.289127+00:00"
-  },
   "c5d52433bd18af36": {
    "imp": 1.46,
    "ai": 0.87,
@@ -28401,6 +28357,61 @@
    "imp": 0.67,
    "ai": 0.16,
    "ts": "2026-12-18T11:16:00.416978+00:00"
+  },
+  "f5409b0822fd1165": {
+   "imp": 0.18,
+   "ai": 0.39,
+   "ts": "2026-12-18T11:31:12.514956+00:00"
+  },
+  "5f568ae2faef9b43": {
+   "imp": 0.48,
+   "ai": 0.51,
+   "ts": "2026-12-18T11:31:12.514956+00:00"
+  },
+  "4559a2bcb754da7b": {
+   "imp": 0.43,
+   "ai": 0.13,
+   "ts": "2026-12-18T11:31:12.514956+00:00"
+  },
+  "96a4044806a6d95c": {
+   "imp": 0.7,
+   "ai": 0.85,
+   "ts": "2026-12-18T11:31:12.514956+00:00"
+  },
+  "b32a4a9e1c154a0c": {
+   "imp": 1.14,
+   "ai": 0.98,
+   "ts": "2026-12-18T11:31:12.514956+00:00"
+  },
+  "bb10910275f462e4": {
+   "imp": 2.59,
+   "ai": 0.99,
+   "ts": "2026-12-18T11:31:12.514956+00:00"
+  },
+  "b47474df4183010a": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-18T11:31:12.514956+00:00"
+  },
+  "67306377293084b6": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-18T11:31:12.514956+00:00"
+  },
+  "b00792c76d1ebf77": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-18T11:31:12.514956+00:00"
+  },
+  "390b627148e5a392": {
+   "imp": 0.16,
+   "ai": 0.04,
+   "ts": "2026-12-18T11:31:12.514956+00:00"
+  },
+  "ca27af5aebdfe2a6": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-18T11:31:12.514956+00:00"
   }
  },
  "x_drafts": {
@@ -30419,6 +30430,15 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.23279.png",
    "ts": "2026-12-18T11:16:00.416978+00:00"
+  },
+  "bb10910275f462e4": {
+   "headline": "Indian Army launches Pratham AI for offline use",
+   "url": "https://www.indiatoday.in/technology/news/story/indian-army-launches-pratham-ai-made-from-scratch-for-rs-50-crore-and-works-offline-3064226-2026-12-18?utm_source=rss",
+   "post": "The Indian Army has launched Pratham AI, an offline model built from scratch for 50 crore rupees.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T11:31:12.514956+00:00"
   }
  }
 }
