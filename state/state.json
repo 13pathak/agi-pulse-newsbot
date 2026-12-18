@@ -1683,20 +1683,12 @@
   "d89c0cd582d77935": "2026-12-18T23:01:26.244568+00:00",
   "2fe628f83eba969f": "2026-12-18T23:16:02.171680+00:00",
   "f30e4cddadc054c5": "2026-12-18T23:31:11.080312+00:00",
-  "c0b053190118d037": "2026-12-18T23:31:11.080312+00:00"
+  "c0b053190118d037": "2026-12-18T23:31:11.080312+00:00",
+  "442d7fb53a54a69b": "2026-12-18T23:45:53.794281+00:00",
+  "5d21ce2fab08b703": "2026-12-18T23:45:53.794281+00:00",
+  "7f91c28983bb4472": "2026-12-18T23:45:53.794281+00:00"
  },
  "covered": [
-  {
-   "headline": "Meta releases Muse Video 2 and Muse Image 2",
-   "ts": "2026-12-16T23:45:48.896049+00:00",
-   "importance": 8,
-   "decision": 2.1,
-   "support": 0.98,
-   "post": "Meta has introduced the Muse Video 2 and Muse Image 2 models. Muse Video 2 can generate video clips lasting up to 30 seconds.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4115525084349952?f=rss",
-   "category": "news"
-  },
   {
    "headline": "US government launches plan tracking AI employment impact",
    "ts": "2026-12-17T00:01:30.091096+00:00",
@@ -2884,11 +2876,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
    "category": "news"
+  },
+  {
+   "headline": "Artificial Analysis releases TinkerBench-AA agent benchmark",
+   "ts": "2026-12-18T23:45:53.794281+00:00",
+   "importance": 7,
+   "decision": 1.5,
+   "support": 0.95,
+   "post": "GPT-6.3 Astra led TinkerBench-AA with a Pareto Lift Score of 30.5, followed by Claude Fable 5.2 at 27.2 in fine-tuning off-the-shelf models for tasks.",
+   "source": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/tinkerbench-aa",
+   "category": "research"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512004.html": {
@@ -5890,40 +5893,7 @@
    "published": "2026-12-18T11:30:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "7f91c28983bb4472",
-   "item": {
-    "id": "7f91c28983bb4472",
-    "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks",
-    "url": "https://artificialanalysis.ai/articles/tinkerbench-aa",
-    "source": "Artificial Analysis",
-    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/c5f69dfb3e9fa77f0af00167b463aab04deac7e0-2048x2048.png?w=1200&auto=format",
-    "snippet": "GPT-6.3 Astra (max) leads TinkerBench-AA with a Pareto Lift Score of 30.5, followed by Claude Fable 5.2 (max) at 27.2",
-    "published": "2026-12-18T00:00:00+00:00",
-    "images": true,
-    "category": "research",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Artificial Analysis releases TinkerBench-AA agent benchmark",
-   "post": "GPT-6.3 Astra led TinkerBench-AA with a Pareto Lift Score of 30.5, followed by Claude Fable 5.2 at 27.2 in fine-tuning off-the-shelf models for tasks.",
-   "editor_note": "Confirm the specific task set used for the Pareto Lift Score evaluation.",
-   "tag": [
-    "Artificial Analysis"
-   ],
-   "region": "global",
-   "support": 0.95,
-   "published_at": "2026-12-18T00:00:00+00:00",
-   "first_seen_at": "2026-12-18T22:46:09.513274+00:00",
-   "expires_at": "2026-12-22T00:00:00+00:00",
-   "decision": 1.5,
-   "priority": 6.801905,
-   "selection_reason": "Editorial importance; waiting 0.8h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china": "2026-12-05T01:08:38.347936+00:00",
@@ -6510,12 +6480,13 @@
   "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": "2026-12-18T22:46:09.513274+00:00",
   "https://openai.com/index/faster-inference-with-etched": "2026-12-18T23:01:26.244568+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": "2026-12-18T23:16:02.171680+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months": "2026-12-18T23:31:11.080312+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months": "2026-12-18T23:31:11.080312+00:00",
+  "https://artificialanalysis.ai/articles/tinkerbench-aa": "2026-12-18T23:45:53.794281+00:00"
  },
  "details_daily": {
   "date": "2026-12-19",
   "count": 0,
-  "takes": 34
+  "takes": 35
  },
  "triage": {
   "86192e74445aeaa3": {
@@ -27812,22 +27783,29 @@
    "imp": 1.19,
    "ai": 0.48,
    "ts": "2026-12-18T23:31:11.080312+00:00"
+  },
+  "5d21ce2fab08b703": {
+   "imp": 0.22,
+   "ai": null,
+   "ts": "2026-12-18T23:45:53.794281+00:00"
+  },
+  "442d7fb53a54a69b": {
+   "imp": 0.4,
+   "ai": 0.63,
+   "ts": "2026-12-18T23:45:53.794281+00:00"
+  },
+  "2865f0bf5356cdd1": {
+   "imp": 0.14,
+   "ai": 0.02,
+   "ts": "2026-12-18T23:45:53.794281+00:00"
+  },
+  "e8be404c71f0a63a": {
+   "imp": 0.16,
+   "ai": 0.03,
+   "ts": "2026-12-18T23:45:53.794281+00:00"
   }
  },
  "x_drafts": {
-  "e966e9736a19f301": {
-   "headline": "Meta releases Muse Video 2 and Muse Image 2",
-   "url": "https://36kr.com/newsflashes/4115525084349952?f=rss",
-   "post": "Meta has introduced the Muse Video 2 and Muse Image 2 models. Muse Video 2 can generate video clips lasting up to 30 seconds.",
-   "takes": [
-    "How much compute does thirty seconds take? Meta launched Muse Video 2 and Muse Image 2 without sharing hardware requirements.",
-    "Meta launched Muse Video 2 and Muse Image 2 with thirty second generation limits, but inference speed is completely unproven.",
-    "Meta just dropped Muse Video 2 and Muse Image 2 with thirty second generation limits, though we still lack any real world tests."
-   ],
-   "lead": "take",
-   "photo": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
-   "ts": "2026-12-16T23:45:48.896049+00:00"
-  },
   "138c9bd704cef846": {
    "headline": "US government launches plan tracking AI employment impact",
    "url": "https://36kr.com/newsflashes/4115546340476679?f=rss",
@@ -29776,6 +29754,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-18T23:31:11.080312+00:00"
+  },
+  "7f91c28983bb4472": {
+   "headline": "Artificial Analysis releases TinkerBench-AA agent benchmark",
+   "url": "https://artificialanalysis.ai/articles/tinkerbench-aa",
+   "post": "GPT-6.3 Astra led TinkerBench-AA with a Pareto Lift Score of 30.5, followed by Claude Fable 5.2 at 27.2 in fine-tuning off-the-shelf models for tasks.",
+   "takes": [
+    "GPT-6.3 Astra reached 30.5 on TinkerBench-AA, beating Claude Fable 5.2 at 27.2.",
+    "Gemini 4 Neon used 92% of its $250 Tinker budget per task on average while GPT-6.3 Astra spent far less, yet Astra still finished seven points higher on the Pareto Lift Score, showing raw compute spend does not dictate agent tuning success here.",
+    "Open weights models shipped checkpoints that scored lower on quality than the base model in 40% of runs, though many still earned positive scores for cost. How those cheaper checkpoints hold up in real production remains unproven."
+   ],
+   "lead": "take",
+   "photo": "https://cdn.sanity.io/images/6vfeftx9/articles/056ff73a0d3e24acba657c85afc20a4c1736a781-2464x2063.png?w=1600&auto=format",
+   "ts": "2026-12-18T23:45:53.794281+00:00"
   }
  }
 }
