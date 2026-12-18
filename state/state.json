@@ -1,7 +1,5 @@
 {
  "seen": {
-  "51f2b3cffcab07e4": "2026-12-11T13:15:47.743811+00:00",
-  "704abe9d6f54f3ee": "2026-12-11T13:15:47.743811+00:00",
   "8e2f97024fd7585a": "2026-12-11T13:45:51.106661+00:00",
   "7464dd584dd9750c": "2026-12-11T13:45:51.106661+00:00",
   "0df3540f6cdd1847": "2026-12-11T13:45:51.106661+00:00",
@@ -1678,20 +1676,11 @@
   "6fcaad83a4bba18b": "2026-12-18T13:01:25.151418+00:00",
   "3eb0041e1c6bc2e7": "2026-12-18T13:01:25.151418+00:00",
   "5356a1d59f6d5e8f": "2026-12-18T13:01:25.151418+00:00",
-  "dc02f8c9c1fd1f29": "2026-12-18T13:01:25.151418+00:00"
+  "dc02f8c9c1fd1f29": "2026-12-18T13:01:25.151418+00:00",
+  "0edaa25375527ef3": "2026-12-18T13:15:56.300146+00:00",
+  "de1b36601c1b166d": "2026-12-18T13:15:56.300146+00:00"
  },
  "covered": [
-  {
-   "headline": "Databricks raises $4 billion at $236 billion valuation",
-   "ts": "2026-12-16T13:15:54.611869+00:00",
-   "importance": 8,
-   "decision": 2.69,
-   "support": 0.93,
-   "post": "Databricks is raising $4 billion in new funding at a $236 billion valuation, The Wall Street Journal reported. The software firm reached an annual revenue run rate of $8 billion.",
-   "source": "The Wall Street Journal",
-   "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology",
-   "category": "news"
-  },
   {
    "headline": "Four US states sue AI developers over safety concerns",
    "ts": "2026-12-16T13:31:10.653727+00:00",
@@ -3000,11 +2989,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
    "category": "news"
+  },
+  {
+   "headline": "E2E Networks launches BlazeBox for AI agents",
+   "ts": "2026-12-18T13:15:56.300146+00:00",
+   "importance": 7,
+   "decision": 2.62,
+   "support": 0.98,
+   "post": "E2E Networks has launched BlazeBox, a cloud service providing separate micro virtual machines for AI agents to write code, install packages and host applications.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 44
+  "count": 45
  },
  "pages": {
   "https://openai.com/business/customer-stories/hebbia": {
@@ -6004,38 +6004,6 @@
  },
  "pending": [
   {
-   "id": "de1b36601c1b166d",
-   "item": {
-    "id": "de1b36601c1b166d",
-    "title": "E2E Networks Enters AI Agent Compute Market with BlazeBox Launch",
-    "url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
-    "source": "Analytics India Magazine",
-    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1790766660209-ayx2cc.webp",
-    "snippet": "Indian AI cloud provider E2E Networks launched a cloud service on December 16 that provides AI agents with isolated computing environments to write and execute code, install software packages and host applications—essentially your AI agent's very own virtual machine. Called BlazeBox, the platform provides a separate micro virtual machine (microVM) for each AI agent to execute code, install softwar…",
-    "published": "2026-12-18T12:45:06+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "E2E Networks launches BlazeBox for AI agents",
-   "post": "E2E Networks has launched BlazeBox, a cloud service providing separate micro virtual machines for AI agents to write code, install packages and host applications.",
-   "editor_note": "Check pricing structure and compute resource allocation per microVM.",
-   "tag": [
-    "E2E Networks"
-   ],
-   "region": "india",
-   "support": 0.98,
-   "published_at": "2026-12-18T12:45:06+00:00",
-   "first_seen_at": "2026-12-18T12:45:58.379810+00:00",
-   "expires_at": "2026-12-20T00:45:06+00:00",
-   "decision": 2.62,
-   "priority": 8.381868,
-   "selection_reason": "Time-sensitive story; India story, few accounts cover it"
-  },
-  {
    "id": "ec2f624a572d3ae6",
    "item": {
     "id": "ec2f624a572d3ae6",
@@ -6064,7 +6032,7 @@
    "first_seen_at": "2026-12-18T12:45:58.379810+00:00",
    "expires_at": "2026-12-20T00:42:43+00:00",
    "decision": 2.14,
-   "priority": 7.720765,
+   "priority": 7.729167,
    "selection_reason": "Editorial importance; India story, few accounts cover it"
   },
   {
@@ -6098,7 +6066,7 @@
    "first_seen_at": "2026-12-18T13:01:25.151418+00:00",
    "expires_at": "2026-12-22T00:00:00+00:00",
    "decision": 1.29,
-   "priority": 7.294337,
+   "priority": 7.30694,
    "selection_reason": "Editorial importance; China story, few accounts cover it"
   }
  ],
@@ -6309,10 +6277,18 @@
    "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, an…",
    "queued_at": "2026-12-18T13:01:25.151418+00:00",
    "long": true
+  },
+  {
+   "url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
+   "source": "Analytics India Magazine",
+   "kind": "takes",
+   "title": "E2E Networks Enters AI Agent Compute Market with BlazeBox Launch",
+   "summary": "Indian AI cloud provider E2E Networks launched a cloud service on December 16 that provides AI agents with isolated computing environments to write and execute code, install software packages and host applications—essentially your AI agent's very own virtual machine. Called BlazeBox, the platform provides a separate micro virtual machine (microVM) for each AI agent to execute code, install softwar…",
+   "queued_at": "2026-12-18T13:15:56.300146+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://36kr.com/p/4097308810003457?f=rss": "2026-12-04T13:08:46.875838+00:00",
   "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption": "2026-12-04T13:40:06.943643+00:00",
   "https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1": "2026-12-04T14:09:34.500225+00:00",
   "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru": "2026-12-04T14:38:23.404554+00:00",
@@ -6877,81 +6853,6 @@
   "takes": 50
  },
  "triage": {
-  "1b7a2228715d105c": {
-   "imp": 2.01,
-   "ai": 0.9,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "32b1e52d52302432": {
-   "imp": 0.9,
-   "ai": 0.13,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "47521cbe5dd6ab46": {
-   "imp": 1.96,
-   "ai": 0.97,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "02ff199e0d5a540e": {
-   "imp": 0.34,
-   "ai": 0.83,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "048204ad36a637ef": {
-   "imp": 1.31,
-   "ai": 0.9,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "ab544aeae57bc468": {
-   "imp": 0.55,
-   "ai": 0.22,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "13c290d9176fac6b": {
-   "imp": 0.28,
-   "ai": 0.67,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "f0d8e9715fec446f": {
-   "imp": 0.27,
-   "ai": 0.81,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "cadf1601c1d06ac7": {
-   "imp": 0.18,
-   "ai": 0.03,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "673090b33383d9ad": {
-   "imp": 0.1,
-   "ai": 0.01,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "373b3b68cc1eac96": {
-   "imp": 0.14,
-   "ai": 0.03,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "dfdc60aad1dac3e1": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "2da4aa339d671eea": {
-   "imp": 0.12,
-   "ai": 0.01,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "43de57487a81e526": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
-  "b5f73ab5d81c26bb": {
-   "imp": 0.19,
-   "ai": 0.04,
-   "ts": "2026-12-10T13:15:47.891011+00:00"
-  },
   "1c040220d535f58a": {
    "imp": 0.2,
    "ai": 0.04,
@@ -28681,18 +28582,14 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-18T13:01:25.151418+00:00"
+  },
+  "0edaa25375527ef3": {
+   "imp": 1.51,
+   "ai": 0.97,
+   "ts": "2026-12-18T13:15:56.300146+00:00"
   }
  },
  "x_drafts": {
-  "210f267c7d2b838a": {
-   "headline": "Databricks raises $4 billion at $236 billion valuation",
-   "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology",
-   "post": "Databricks is raising $4 billion in new funding at a $236 billion valuation, The Wall Street Journal reported. The software firm reached an annual revenue run rate of $8 billion.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T13:15:54.611869+00:00"
-  },
   "74a6c81d7e855b89": {
    "headline": "Four US states sue AI developers over safety concerns",
    "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
@@ -30717,6 +30614,15 @@
    "lead": "take",
    "photo": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-02-monorepo-benchmark.jpg",
    "ts": "2026-12-18T13:01:25.151418+00:00"
+  },
+  "de1b36601c1b166d": {
+   "headline": "E2E Networks launches BlazeBox for AI agents",
+   "url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
+   "post": "E2E Networks has launched BlazeBox, a cloud service providing separate micro virtual machines for AI agents to write code, install packages and host applications.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T13:15:56.300146+00:00"
   }
  }
 }
