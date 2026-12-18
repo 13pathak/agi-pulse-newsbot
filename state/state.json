@@ -1,7 +1,5 @@
 {
  "seen": {
-  "bbe29a8150e727b2": "2026-12-11T03:45:45.109136+00:00",
-  "82aa377b475f6e8e": "2026-12-11T03:45:45.109136+00:00",
   "cb94d8d3cbe8d906": "2026-12-11T04:01:22.434508+00:00",
   "67d2ede56f7b6dc3": "2026-12-11T04:15:48.878629+00:00",
   "05b251d2d31965cb": "2026-12-11T04:15:48.878629+00:00",
@@ -1667,20 +1665,11 @@
   "a4f537148d6c3531": "2026-12-18T03:01:22.889623+00:00",
   "f7e114b58ed401a7": "2026-12-18T03:15:49.629815+00:00",
   "bc768f9bc84615ea": "2026-12-18T03:15:49.629815+00:00",
-  "e2c22fe8201c5d69": "2026-12-18T03:31:11.445560+00:00"
+  "e2c22fe8201c5d69": "2026-12-18T03:31:11.445560+00:00",
+  "fc580bd67d34a4db": "2026-12-18T03:45:49.663887+00:00",
+  "f0ff52430fa38b21": "2026-12-18T03:45:49.663887+00:00"
  },
  "covered": [
-  {
-   "headline": "Inspur-linked firms shipped servers to ByteDance",
-   "ts": "2026-12-16T03:45:49.426755+00:00",
-   "importance": 8,
-   "decision": 1.7,
-   "support": 0.87,
-   "post": "Companies linked to Inspur Group shipped at least 4 billion dollars in servers to ByteDance after US export restrictions took effect. Shipment records show the deliveries followed Washington blacklisting Inspur and tightening advanced chip controls.",
-   "source": "The Economic Times",
-   "url": "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136776676.cms",
-   "category": "news"
-  },
   {
    "headline": "Fireworks AI discusses funding at 32 billion dollar valuation",
    "ts": "2026-12-16T04:15:52.109177+00:00",
@@ -3022,11 +3011,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4117142279718916?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Indian firms develop digital twins for AI data centres",
+   "ts": "2026-12-18T03:45:49.663887+00:00",
+   "importance": 7,
+   "decision": 2.09,
+   "support": 0.97,
+   "post": "Deloitte India, HCLTech and Ola Electric are building virtual models to simulate data centre infrastructure for power and cooling management.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 20
+  "count": 21
  },
  "pages": {
   "https://artificialanalysis.ai/articles/inkling-2-mini": {
@@ -6024,42 +6024,7 @@
    "published": "2026-12-17T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "f0ff52430fa38b21",
-   "item": {
-    "id": "f0ff52430fa38b21",
-    "title": "Artificial Intelligence data centres are getting digital twins before they are built",
-    "url": "https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece",
-    "source": "The Hindu",
-    "image": "https://th-i.thgim.com/public/news/international/k5j4kk/article71826340.ece/alternates/LANDSCAPE_1200/AIdatacentre.jpg",
-    "snippet": "Deloitte India, HCLTech and Ola Electric are developing virtual models to simulate data centre infrastructure, as companies seek to tackle the growing complexity of powering and cooling AI systems",
-    "published": "2026-12-17T09:23:43+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Indian firms develop digital twins for AI data centres",
-   "post": "Deloitte India, HCLTech and Ola Electric are building virtual models to simulate data centre infrastructure for power and cooling management.",
-   "editor_note": "Confirm the specific deployment timelines for these data centre virtual models.",
-   "tag": [
-    "Deloitte India",
-    "HCLTech",
-    "Ola Electric"
-   ],
-   "region": "india",
-   "support": 0.97,
-   "published_at": "2026-12-17T09:23:43+00:00",
-   "first_seen_at": "2026-12-18T02:45:51.966202+00:00",
-   "expires_at": "2026-12-18T21:23:43+00:00",
-   "decision": 2.09,
-   "priority": 7.24042,
-   "selection_reason": "Editorial importance; India story, few accounts cover it; waiting 0.8h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation": "2026-12-04T01:10:23.054273+00:00",
@@ -6639,44 +6604,15 @@
   "https://36kr.com/newsflashes/4117121111722247?f=rss": "2026-12-18T02:45:51.966202+00:00",
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/articleshow/136837596.cms": "2026-12-18T03:01:22.889623+00:00",
   "https://36kr.com/newsflashes/4117153101760516?f=rss": "2026-12-18T03:15:49.629815+00:00",
-  "https://36kr.com/newsflashes/4117142279718916?f=rss": "2026-12-18T03:31:11.445560+00:00"
+  "https://36kr.com/newsflashes/4117142279718916?f=rss": "2026-12-18T03:31:11.445560+00:00",
+  "https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece": "2026-12-18T03:45:49.663887+00:00"
  },
  "details_daily": {
   "date": "2026-12-18",
   "count": 0,
-  "takes": 49
+  "takes": 50
  },
  "triage": {
-  "d33e35430197af93": {
-   "imp": 0.13,
-   "ai": 0.04,
-   "ts": "2026-12-10T03:45:49.366017+00:00"
-  },
-  "32c8cb4dcae7d4aa": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-10T03:45:49.366017+00:00"
-  },
-  "796a5fc5ae6462fe": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-10T03:45:49.366017+00:00"
-  },
-  "0984f9edfe687250": {
-   "imp": 0.18,
-   "ai": 0.04,
-   "ts": "2026-12-10T03:45:49.366017+00:00"
-  },
-  "7f9df5eea3aec055": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-10T03:45:49.366017+00:00"
-  },
-  "becdc596dc08e791": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-10T03:45:49.366017+00:00"
-  },
   "7939287c01c9bc99": {
    "imp": 0.75,
    "ai": 0.76,
@@ -28496,21 +28432,29 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2026-12-18T03:31:11.445560+00:00"
+  },
+  "18b69ebb80b38503": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-18T03:45:49.663887+00:00"
+  },
+  "fc580bd67d34a4db": {
+   "imp": 1.59,
+   "ai": 0.99,
+   "ts": "2026-12-18T03:45:49.663887+00:00"
+  },
+  "8e1430fdc0d7a4e0": {
+   "imp": 0.1,
+   "ai": 0.01,
+   "ts": "2026-12-18T03:45:49.663887+00:00"
+  },
+  "c56507ae197cb2ae": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-18T03:45:49.663887+00:00"
   }
  },
  "x_drafts": {
-  "f2406b05b3e315d8": {
-   "headline": "Inspur-linked firms shipped servers to ByteDance",
-   "url": "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136776676.cms",
-   "post": "Companies linked to Inspur Group shipped at least 4 billion dollars in servers to ByteDance after US export restrictions took effect. Shipment records show the deliveries followed Washington blacklisting Inspur and tightening advanced chip controls.",
-   "takes": [
-    "ByteDance received billions in servers from Inspur-linked firms after the blacklist, though the exact hardware specs remain unclear.",
-    "How did Inspur-linked firms ship $4 billion in servers to ByteDance past US trade rules? The records do not say."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T03:45:49.426755+00:00"
-  },
   "22bfc4854f50b446": {
    "headline": "Fireworks AI discusses funding at 32 billion dollar valuation",
    "url": "https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor",
@@ -30632,6 +30576,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-18T03:31:11.445560+00:00"
+  },
+  "f0ff52430fa38b21": {
+   "headline": "Indian firms develop digital twins for AI data centres",
+   "url": "https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece",
+   "post": "Deloitte India, HCLTech and Ola Electric are building virtual models to simulate data centre infrastructure for power and cooling management.",
+   "takes": [
+    "Deloitte India wants to spend over ₹100 crore on AI infrastructure engineering. They just launched a digital twin tool built on NVIDIA Omniverse DSX Blueprint.",
+    "Cadence ran a simulation on a 10-megawatt AI factory showing lower GPU power yields 17% more tokens per watt. Operators get a new way to test thermal limits.",
+    "Ola Electric built a virtual platform using NVIDIA Omniverse and Krutrim AI for liquid-cooling thermal sims, matching the move by Deloitte India."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T03:45:49.663887+00:00"
   }
  }
 }
