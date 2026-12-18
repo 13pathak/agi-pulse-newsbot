@@ -1,12 +1,5 @@
 {
  "seen": {
-  "33a5d8c152bbcea6": "2026-12-11T08:01:21.372744+00:00",
-  "cd39ef3551e239c4": "2026-12-11T08:01:21.372744+00:00",
-  "6167d11b8c2ef505": "2026-12-11T08:01:21.372744+00:00",
-  "f5ce7f711bc089bb": "2026-12-11T08:01:21.372744+00:00",
-  "9de257e976f43ef3": "2026-12-11T08:01:21.372744+00:00",
-  "20009b701b92c8da": "2026-12-11T08:01:21.372744+00:00",
-  "bedac1a197fd7f39": "2026-12-11T08:01:21.372744+00:00",
   "f0de3ab1a9c138dd": "2026-12-11T08:31:02.404320+00:00",
   "25e51b5d54907954": "2026-12-11T08:31:02.404320+00:00",
   "78bfdeabf7b179fc": "2026-12-11T08:31:02.404320+00:00",
@@ -1670,20 +1663,10 @@
   "a510a179621e0276": "2026-12-18T07:31:15.814757+00:00",
   "24ad0c2004e3b6f1": "2026-12-18T07:45:57.393537+00:00",
   "230a3c758d0b74e0": "2026-12-18T07:45:57.393537+00:00",
-  "384e05911815e984": "2026-12-18T07:45:57.393537+00:00"
+  "384e05911815e984": "2026-12-18T07:45:57.393537+00:00",
+  "db48fee58791a680": "2026-12-18T08:01:29.518604+00:00"
  },
  "covered": [
-  {
-   "headline": "Nvidia shares fall 50 percent from peak",
-   "ts": "2026-12-16T08:01:22.056626+00:00",
-   "importance": 9,
-   "decision": 2.25,
-   "support": 0.96,
-   "post": "Nvidia shares dropped 3.6 percent to 119.22 dollars, marking a 50 percent decline from their record high. The drop erased about 2.9 trillion dollars in market value amid export barriers and congressional scrutiny.",
-   "source": "South China Morning Post",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high",
-   "category": "news"
-  },
   {
    "headline": "TCS study finds AI gains in manufacturing margins",
    "ts": "2026-12-16T08:15:54.180385+00:00",
@@ -2959,11 +2942,22 @@
    "source": "MediaNama",
    "url": "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders/",
    "category": "news"
+  },
+  {
+   "headline": "Huawei targets two million AI chips for 2027",
+   "ts": "2026-12-18T08:01:29.518604+00:00",
+   "importance": 8,
+   "decision": 1.86,
+   "support": 0.7,
+   "post": "Huawei has set an internal target to produce over two million AI chips in 2027. Memory shortages threaten the goal according to industry sources.",
+   "source": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 27
+  "count": 28
  },
  "pages": {
   "https://openai.com/index/introducing-medchembench": {
@@ -5964,39 +5958,6 @@
  },
  "pending": [
   {
-   "id": "db48fee58791a680",
-   "item": {
-    "id": "db48fee58791a680",
-    "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-    "url": "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms",
-    "source": "The Economic Times",
-    "image": "https://img.etimg.com/photo/msid-136842918,imgsize-65220.cms",
-    "snippet": "The previously unreported target shows the ambition of one of China's leading technology companies to challenge Nvidia, whose processors have long underpinned the global AI boom, although Huawei cannot yet replace the US firm's top-range AI chips.",
-    "published": "2026-12-18T07:08:30+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Huawei targets two million AI chips for 2027",
-   "post": "Huawei has set an internal target to produce over two million AI chips in 2027. Memory shortages threaten the goal according to industry sources.",
-   "editor_note": "Verify memory constraint details and whether the target refers specifically to Ascend processors.",
-   "tag": [
-    "Huawei",
-    "Nvidia"
-   ],
-   "region": "china",
-   "support": 0.7,
-   "published_at": "2026-12-18T07:08:30+00:00",
-   "first_seen_at": "2026-12-18T07:45:57.393537+00:00",
-   "expires_at": "2026-12-19T19:08:30+00:00",
-   "decision": 1.86,
-   "priority": 9.102659,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
-  },
-  {
    "id": "850f0b8acaead479",
    "item": {
     "id": "850f0b8acaead479",
@@ -6025,8 +5986,43 @@
    "first_seen_at": "2026-12-18T07:31:15.814757+00:00",
    "expires_at": "2026-12-19T18:54:18+00:00",
    "decision": 2.17,
-   "priority": 7.714723,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.723714,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
+  },
+  {
+   "id": "b53bed4f06448b29",
+   "item": {
+    "id": "b53bed4f06448b29",
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "url": "https://arxiv.org/abs/2612.27404",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: maum-ai. Authors: Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee. Upvotes: 41. Abstract: Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspa…",
+    "published": "2026-12-18T00:00:00+00:00",
+    "upvotes": 41,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27404.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Benchmark finds human-robot teams perform worse than solo humans",
+   "post": "A new paper evaluates human-robot collaboration across five long-horizon kitchen tasks. Tests of generalist AI agents showed that human-robot teams performed worse on average than humans working alone.",
+   "editor_note": "Paper benchmark evaluated GPT-6 Astra, Gemini 4 Argon, and Claude models in simulation and real-world setups.",
+   "tag": [
+    "maum-ai",
+    "Jin Hyeon Kim"
+   ],
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "first_seen_at": "2026-12-18T08:01:29.518604+00:00",
+   "expires_at": "2026-12-22T00:00:00+00:00",
+   "decision": 1.05,
+   "priority": 6.766408,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [
@@ -6082,6 +6078,15 @@
    "title": "AI can help draft, not decide: Telangana HC sets aside nearly 30 Collector orders over alleged AI use",
    "summary": "The Jangaon District Collector denied using AI to generate the orders, but the High Court remained unconvinced. The post AI can help draft, not decide: Telangana HC sets aside nearly 30 Collector orders over alleged AI use appeared first on MEDIANAMA .",
    "queued_at": "2026-12-18T07:45:57.393537+00:00",
+   "long": true
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms",
+   "source": "The Economic Times",
+   "kind": "takes",
+   "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "summary": "The previously unreported target shows the ambition of one of China's leading technology companies to challenge Nvidia, whose processors have long underpinned the global AI boom, although Huawei cannot yet replace the US firm's top-range AI chips.",
+   "queued_at": "2026-12-18T08:01:29.518604+00:00",
    "long": true
   }
  ],
@@ -6660,56 +6665,6 @@
   "takes": 50
  },
  "triage": {
-  "06af2235326e7a29": {
-   "imp": 0.67,
-   "ai": 0.37,
-   "ts": "2026-12-10T08:01:15.734515+00:00"
-  },
-  "ad9219a9b969e4c1": {
-   "imp": 1.77,
-   "ai": 0.88,
-   "ts": "2026-12-10T08:01:15.734515+00:00"
-  },
-  "705f2b90a286a344": {
-   "imp": 2.5,
-   "ai": 0.97,
-   "ts": "2026-12-10T08:01:15.734515+00:00"
-  },
-  "6ac48aa0d546de81": {
-   "imp": 1.36,
-   "ai": 0.33,
-   "ts": "2026-12-10T08:01:15.734515+00:00"
-  },
-  "a4c297ad1e6d502c": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-10T08:01:15.734515+00:00"
-  },
-  "5048106b573ef7c5": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-10T08:01:15.734515+00:00"
-  },
-  "7833f2acbe425e52": {
-   "imp": 0.1,
-   "ai": 0.05,
-   "ts": "2026-12-10T08:01:15.734515+00:00"
-  },
-  "1083faa3543d8cda": {
-   "imp": 1.58,
-   "ai": 0.68,
-   "ts": "2026-12-10T08:01:15.734515+00:00"
-  },
-  "5c7f079b071a8ae8": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-10T08:01:15.734515+00:00"
-  },
-  "c5d5fb87c78ca879": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-10T08:01:15.734515+00:00"
-  },
   "25ff7ba56a3ce7f0": {
    "imp": 1.65,
    "ai": null,
@@ -28404,22 +28359,49 @@
    "imp": 0.14,
    "ai": 0.02,
    "ts": "2026-12-18T07:45:57.393537+00:00"
+  },
+  "21919e26e77609f5": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-18T08:01:29.518604+00:00"
+  },
+  "e29dd10905e4b4d3": {
+   "imp": 0.07,
+   "ai": 0.04,
+   "ts": "2026-12-18T08:01:29.518604+00:00"
+  },
+  "b53bed4f06448b29": {
+   "imp": 1.05,
+   "ai": null,
+   "ts": "2026-12-18T08:01:29.518604+00:00"
+  },
+  "ec3e854ac3087a2d": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T08:01:29.518604+00:00"
+  },
+  "d70cc13c22982277": {
+   "imp": 0.43,
+   "ai": 0.1,
+   "ts": "2026-12-18T08:01:29.518604+00:00"
+  },
+  "622584cc9cec0731": {
+   "imp": 0.17,
+   "ai": 0.28,
+   "ts": "2026-12-18T08:01:29.518604+00:00"
+  },
+  "88bb5253959cbb0f": {
+   "imp": 0.7,
+   "ai": 0.18,
+   "ts": "2026-12-18T08:01:29.518604+00:00"
+  },
+  "7454d4049d9c7e06": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T08:01:29.518604+00:00"
   }
  },
  "x_drafts": {
-  "a91eb7b9c5497f6e": {
-   "headline": "Nvidia shares fall 50 percent from peak",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high",
-   "post": "Nvidia shares dropped 3.6 percent to 119.22 dollars, marking a 50 percent decline from their record high. The drop erased about 2.9 trillion dollars in market value amid export barriers and congressional scrutiny.",
-   "takes": [
-    "Nvidia shares dropped 50.2 per cent from an all-time high to hit US$119.22. Hard to tell if lower price-to-earnings multiples alone justify buying back in now.",
-    "Nvidia lost US$2.9 trillion in market value as the stock fell to US$119.22. No detail given on which export curbs caused the drop.",
-    "Nvidia shares sliding 50.2 per cent from an all-time high to US$119.22 shows how fast market sentiment shifts when export barriers and congressional scrutiny pile up at the same time."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T08:01:22.056626+00:00"
-  },
   "0850dfe76cacf571": {
    "headline": "TCS study finds AI gains in manufacturing margins",
    "url": "https://analyticsindiamag.com/ai-news/86-of-manufacturers-using-ai-report-margin-gains-tcs-study",
@@ -30429,6 +30411,15 @@
    "lead": "take",
    "photo": "http://www.bing.com/th?id=ONUT.IEcyR8JZntlqq8JpKlxKbQ&pid=News&w=1200&h=628&c=7",
    "ts": "2026-12-18T07:45:57.393537+00:00"
+  },
+  "db48fee58791a680": {
+   "headline": "Huawei targets two million AI chips for 2027",
+   "url": "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms",
+   "post": "Huawei has set an internal target to produce over two million AI chips in 2027. Memory shortages threaten the goal according to industry sources.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://www.thenews.com.pk/assets/uploads/2026-12-18/1428121_114240_updates.jpg",
+   "ts": "2026-12-18T08:01:29.518604+00:00"
   }
  }
 }
