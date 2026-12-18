@@ -1,8 +1,5 @@
 {
  "seen": {
-  "0687be9d1c54f2ab": "2026-12-11T03:15:45.467206+00:00",
-  "1525237425d33ddd": "2026-12-11T03:15:45.467206+00:00",
-  "6f77582057b4ab87": "2026-12-11T03:15:45.467206+00:00",
   "876258c0e166a114": "2026-12-11T03:30:59.835310+00:00",
   "8be15983b0c60987": "2026-12-11T03:30:59.835310+00:00",
   "bbe29a8150e727b2": "2026-12-11T03:45:45.109136+00:00",
@@ -1669,20 +1666,11 @@
   "4966dd55d8f35398": "2026-12-18T02:31:12.360861+00:00",
   "39a20ee152ba1185": "2026-12-18T02:31:12.360861+00:00",
   "f0232ad453a8ff31": "2026-12-18T02:45:51.966202+00:00",
-  "a4f537148d6c3531": "2026-12-18T03:01:22.889623+00:00"
+  "a4f537148d6c3531": "2026-12-18T03:01:22.889623+00:00",
+  "f7e114b58ed401a7": "2026-12-18T03:15:49.629815+00:00",
+  "bc768f9bc84615ea": "2026-12-18T03:15:49.629815+00:00"
  },
  "covered": [
-  {
-   "headline": "ByteDance reports high usage and revenue for AI workplace tools",
-   "ts": "2026-12-16T03:15:48.234713+00:00",
-   "importance": 8,
-   "decision": 1.56,
-   "support": 0.59,
-   "post": "ByteDance CEO Liang Rubo stated at a company conference that Doubao Work reached 12 million daily active users after four months. Combined enterprise customer annual recurring revenue for Doubao Work and Feishu exceeded 6.5 billion yuan.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4114327120054018?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Inspur-linked firms shipped servers to ByteDance",
    "ts": "2026-12-16T03:45:49.426755+00:00",
@@ -3013,11 +3001,22 @@
    "source": "The Economic Times",
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/articleshow/136837596.cms",
    "category": "news"
+  },
+  {
+   "headline": "Horizon Robotics introduces Journey 7P driving processor",
+   "ts": "2026-12-18T03:15:49.629815+00:00",
+   "importance": 8,
+   "decision": 1.3,
+   "support": 0.94,
+   "post": "Horizon Robotics launched the Journey 7P computing platform for autonomous driving, featuring native BPU Riemann architecture. The chip supports edge models up to 600 billion parameters and reaches the market in 2027.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4117153101760516?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 18
+  "count": 19
  },
  "pages": {
   "https://artificialanalysis.ai/articles/inkling-2-mini": {
@@ -6017,6 +6016,39 @@
  },
  "pending": [
   {
+   "id": "e2c22fe8201c5d69",
+   "item": {
+    "id": "e2c22fe8201c5d69",
+    "title": "Meta拟明年上半年推出企业版Muse AI助手",
+    "url": "https://36kr.com/newsflashes/4117142279718916?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "据报道，内部备忘录显示，Meta计划明年上半年推出面向大型企业的Muse AI助手。备忘录列出的计划包括拓展WhatsApp的产品和服务、推出新的AI设备，以及发布一款性能足以比肩行业领先竞争对手旗下任何一款模型的AI模型报道称，备忘录并未具体说明企业版Muse计划具备哪些功能，也未说明公司将如何销售这一产品。（界面）",
+    "published": "2026-12-18T03:01:36+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Meta plans enterprise Muse AI assistant launch",
+   "post": "Meta plans to release an enterprise version of its Muse AI assistant in the first half of next year, according to an internal memo. The document outlines expansions for WhatsApp and new hardware devices.",
+   "editor_note": "Check if pricing or specific enterprise features were detailed outside the internal memo.",
+   "tag": [
+    "Meta"
+   ],
+   "region": "global",
+   "support": 0.83,
+   "published_at": "2026-12-18T03:01:36+00:00",
+   "first_seen_at": "2026-12-18T03:15:49.629815+00:00",
+   "expires_at": "2026-12-19T15:01:36+00:00",
+   "decision": 1.66,
+   "priority": 7.546747,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
    "id": "f0ff52430fa38b21",
    "item": {
     "id": "f0ff52430fa38b21",
@@ -6047,7 +6079,7 @@
    "first_seen_at": "2026-12-18T02:45:51.966202+00:00",
    "expires_at": "2026-12-18T21:23:43+00:00",
    "decision": 2.09,
-   "priority": 7.223169,
+   "priority": 7.231529,
    "selection_reason": "Editorial importance; India story, few accounts cover it"
   }
  ],
@@ -6628,12 +6660,13 @@
   "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "2026-12-17T23:01:50.047260+00:00",
   "https://36kr.com/newsflashes/4117105371875332?f=rss": "2026-12-18T02:31:12.360861+00:00",
   "https://36kr.com/newsflashes/4117121111722247?f=rss": "2026-12-18T02:45:51.966202+00:00",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/articleshow/136837596.cms": "2026-12-18T03:01:22.889623+00:00"
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/articleshow/136837596.cms": "2026-12-18T03:01:22.889623+00:00",
+  "https://36kr.com/newsflashes/4117153101760516?f=rss": "2026-12-18T03:15:49.629815+00:00"
  },
  "details_daily": {
   "date": "2026-12-18",
   "count": 0,
-  "takes": 47
+  "takes": 48
  },
  "triage": {
   "1359b9a1931d2451": {
@@ -28520,18 +28553,54 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-18T03:01:22.889623+00:00"
+  },
+  "bc768f9bc84615ea": {
+   "imp": 1.3,
+   "ai": 0.81,
+   "ts": "2026-12-18T03:15:49.629815+00:00"
+  },
+  "e2c22fe8201c5d69": {
+   "imp": 1.66,
+   "ai": 0.98,
+   "ts": "2026-12-18T03:15:49.629815+00:00"
+  },
+  "f4eb6fef617e7ea3": {
+   "imp": 0.56,
+   "ai": 0.15,
+   "ts": "2026-12-18T03:15:49.629815+00:00"
+  },
+  "f7e114b58ed401a7": {
+   "imp": 1.26,
+   "ai": 0.95,
+   "ts": "2026-12-18T03:15:49.629815+00:00"
+  },
+  "4fb47b31ff4b75d6": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-18T03:15:49.629815+00:00"
+  },
+  "7860341a17d22ecd": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T03:15:49.629815+00:00"
+  },
+  "b55043c20b41bae5": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-18T03:15:49.629815+00:00"
+  },
+  "5b6c4b399802d7b5": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-18T03:15:49.629815+00:00"
+  },
+  "eb128aa0ed7a1c07": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-18T03:15:49.629815+00:00"
   }
  },
  "x_drafts": {
-  "6c87996be3db3e36": {
-   "headline": "ByteDance reports high usage and revenue for AI workplace tools",
-   "url": "https://36kr.com/newsflashes/4114327120054018?f=rss",
-   "post": "ByteDance CEO Liang Rubo stated at a company conference that Doubao Work reached 12 million daily active users after four months. Combined enterprise customer annual recurring revenue for Doubao Work and Feishu exceeded 6.5 billion yuan.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T03:15:48.234713+00:00"
-  },
   "f2406b05b3e315d8": {
    "headline": "Inspur-linked firms shipped servers to ByteDance",
    "url": "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136776676.cms",
@@ -30639,6 +30708,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-18T03:01:22.889623+00:00"
+  },
+  "bc768f9bc84615ea": {
+   "headline": "Horizon Robotics introduces Journey 7P driving processor",
+   "url": "https://36kr.com/newsflashes/4117153101760516?f=rss",
+   "post": "Horizon Robotics launched the Journey 7P computing platform for autonomous driving, featuring native BPU Riemann architecture. The chip supports edge models up to 600 billion parameters and reaches the market in 2027.",
+   "takes": [
+    "地平线发布了征程7P自动驾驶计算平台。没看到功耗数据。",
+    "三年太久了。地平线现在发布征程7P要在二七年才上市。",
+    "地平线发布征程7P进军L4计算。芯片要到二七年才推向市场。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T03:15:49.629815+00:00"
   }
  }
 }
