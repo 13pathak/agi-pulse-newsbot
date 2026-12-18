@@ -1,8 +1,5 @@
 {
  "seen": {
-  "807546ecab268261": "2026-12-11T14:01:14.732345+00:00",
-  "f6d8b41042ac06f2": "2026-12-11T14:01:14.732345+00:00",
-  "1e005b8b3f875355": "2026-12-11T14:01:14.732345+00:00",
   "f19773733e9cddd7": "2026-12-11T14:15:49.693428+00:00",
   "4b1da40b8c8fd64a": "2026-12-11T14:15:49.693428+00:00",
   "8b88a11704c5805f": "2026-12-11T14:15:49.693428+00:00",
@@ -1686,20 +1683,13 @@
   "6f2eac5203ff75a6": "2026-12-18T13:45:52.577400+00:00",
   "c0a31fc197da93a4": "2026-12-18T13:45:52.577400+00:00",
   "c6dacd8825f07aea": "2026-12-18T13:45:52.577400+00:00",
-  "ec2f624a572d3ae6": "2026-12-18T13:45:52.577400+00:00"
+  "ec2f624a572d3ae6": "2026-12-18T13:45:52.577400+00:00",
+  "48611e40b36b1d39": "2026-12-18T14:01:32.940201+00:00",
+  "8b0f41d012e29188": "2026-12-18T14:01:32.940201+00:00",
+  "5a70edea08c4afb3": "2026-12-18T14:01:32.940201+00:00",
+  "431a60e0fc4a17f1": "2026-12-18T14:01:32.940201+00:00"
  },
  "covered": [
-  {
-   "headline": "MapmyIndia launches AI 3D mapping platform Mappls World",
-   "ts": "2026-12-16T14:01:26.234224+00:00",
-   "importance": 8,
-   "decision": 2.4,
-   "support": 0.75,
-   "post": "MapmyIndia launched Mappls World, a 3D mapping and navigation platform powered by AI. The service is positioned to compete with Google Earth.",
-   "source": "India Today",
-   "url": "https://www.indiatoday.in/technology/news/story/mapmyindia-makes-google-earth-rival-mappls-world-with-3d-ai-powered-mapping-and-navigation-3062688-2026-12-16?utm_source=rss",
-   "category": "news"
-  },
   {
    "headline": "Commerce Secretary Lutnick delayed GPT-6.2 release over safety concerns",
    "ts": "2026-12-16T14:15:49.198426+00:00",
@@ -3008,11 +2998,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia plans server rental model to curb China smuggling",
+   "ts": "2026-12-18T14:01:32.940201+00:00",
+   "importance": 7,
+   "decision": 1.84,
+   "support": 0.83,
+   "post": "Nvidia plans to rent AI servers to data center providers at $5 per GPU-hour instead of selling them outright. Tom's Hardware reported the change aims to reduce hardware smuggling to China.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 47
+  "count": 48
  },
  "pages": {
   "https://www.qbitai.com/2026/11/511779.html": {
@@ -6043,8 +6044,8 @@
    "first_seen_at": "2026-12-18T13:01:25.151418+00:00",
    "expires_at": "2026-12-22T00:00:00+00:00",
    "decision": 1.29,
-   "priority": 7.332928,
-   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 0.7h"
+   "priority": 7.346533,
+   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 1.0h"
   }
  ],
  "details_queue": [
@@ -6280,6 +6281,21 @@
    "title": "Teradyne Robotics Sets up Bengaluru Hub as Electronics Automation Demand Grows",
    "summary": "The company has opened a Bengaluru facility combining robotics research, physical AI development, application testing, training and technical support for Indian",
    "queued_at": "2026-12-18T13:45:52.577400+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+   "source": "Tom's Hardware",
+   "kind": "takes",
+   "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
+   "summary": "Nvidia is seeking to lend servers to data center providers instead of selling them to adopt a new business model and lower the risk of hardware smuggling to China.",
+   "queued_at": "2026-12-18T14:01:32.940201+00:00",
+   "alternates": [
+    {
+     "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+     "source": "CNBC"
+    }
+   ],
    "long": true
   }
  ],
@@ -6847,46 +6863,6 @@
   "takes": 50
  },
  "triage": {
-  "9b739c3f41c91b26": {
-   "imp": 2.35,
-   "ai": 0.96,
-   "ts": "2026-12-10T14:01:18.998432+00:00"
-  },
-  "a59a7e0cdefb4761": {
-   "imp": 2.44,
-   "ai": 0.98,
-   "ts": "2026-12-10T14:01:18.998432+00:00"
-  },
-  "7b28f439dea54246": {
-   "imp": 2.08,
-   "ai": 0.88,
-   "ts": "2026-12-10T14:01:18.998432+00:00"
-  },
-  "309d0c9ecfc1484b": {
-   "imp": 1.94,
-   "ai": null,
-   "ts": "2026-12-10T14:01:18.998432+00:00"
-  },
-  "bf9a3e51bbb98c02": {
-   "imp": 1.65,
-   "ai": null,
-   "ts": "2026-12-10T14:01:18.998432+00:00"
-  },
-  "e2e5be52a0f7e51e": {
-   "imp": 1.11,
-   "ai": 0.45,
-   "ts": "2026-12-10T14:01:18.998432+00:00"
-  },
-  "9ad2c41d7253de5a": {
-   "imp": 0.44,
-   "ai": 0.12,
-   "ts": "2026-12-10T14:01:18.998432+00:00"
-  },
-  "355e9c572a3aa362": {
-   "imp": 0.22,
-   "ai": 0.04,
-   "ts": "2026-12-10T14:01:18.998432+00:00"
-  },
   "85003d960b91438f": {
    "imp": 1.41,
    "ai": null,
@@ -28606,18 +28582,44 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-18T13:45:52.577400+00:00"
+  },
+  "8b0f41d012e29188": {
+   "imp": 0.08,
+   "ai": null,
+   "ts": "2026-12-18T14:01:32.940201+00:00"
+  },
+  "431a60e0fc4a17f1": {
+   "imp": 1.82,
+   "ai": 0.97,
+   "ts": "2026-12-18T14:01:32.940201+00:00"
+  },
+  "48611e40b36b1d39": {
+   "imp": 1.56,
+   "ai": 0.94,
+   "ts": "2026-12-18T14:01:32.940201+00:00"
+  },
+  "5a70edea08c4afb3": {
+   "imp": 1.84,
+   "ai": 0.97,
+   "ts": "2026-12-18T14:01:32.940201+00:00"
+  },
+  "bc84886e18362ead": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T14:01:32.940201+00:00"
+  },
+  "645ff1f5bc34b2ad": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T14:01:32.940201+00:00"
+  },
+  "e4b3ac34d8863137": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-18T14:01:32.940201+00:00"
   }
  },
  "x_drafts": {
-  "ff3a2840eb734602": {
-   "headline": "MapmyIndia launches AI 3D mapping platform Mappls World",
-   "url": "https://www.indiatoday.in/technology/news/story/mapmyindia-makes-google-earth-rival-mappls-world-with-3d-ai-powered-mapping-and-navigation-3062688-2026-12-16?utm_source=rss",
-   "post": "MapmyIndia launched Mappls World, a 3D mapping and navigation platform powered by AI. The service is positioned to compete with Google Earth.",
-   "takes": [],
-   "lead": "take",
-   "photo": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/mappls-165526572-16x9_0.png?VersionId=2t9iFv_JjmAWmjPVMKrV1ekra2etNrly",
-   "ts": "2026-12-16T14:01:26.234224+00:00"
-  },
   "d8656303d20ba4f0": {
    "headline": "Commerce Secretary Lutnick delayed GPT-6.2 release over safety concerns",
    "url": "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
@@ -30642,6 +30644,15 @@
    "lead": "take",
    "photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797596235447-h48bh.webp",
    "ts": "2026-12-18T13:45:52.577400+00:00"
+  },
+  "5a70edea08c4afb3": {
+   "headline": "Nvidia plans server rental model to curb China smuggling",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+   "post": "Nvidia plans to rent AI servers to data center providers at $5 per GPU-hour instead of selling them outright. Tom's Hardware reported the change aims to reduce hardware smuggling to China.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-1920-80.jpg",
+   "ts": "2026-12-18T14:01:32.940201+00:00"
   }
  }
 }
