@@ -1,10 +1,5 @@
 {
  "seen": {
-  "ca798edf05f11747": "2026-12-11T12:45:58.296133+00:00",
-  "d038cc176f8497fe": "2026-12-11T12:45:58.296133+00:00",
-  "35415999aeb14cd1": "2026-12-11T12:45:58.296133+00:00",
-  "37f0a60aa2806819": "2026-12-11T12:45:58.296133+00:00",
-  "4510210686a8cea1": "2026-12-11T12:45:58.296133+00:00",
   "54204154201bc888": "2026-12-11T13:01:22.539153+00:00",
   "58e7d0e2ec50a7bc": "2026-12-11T13:01:22.539153+00:00",
   "827247404994f81d": "2026-12-11T13:01:22.539153+00:00",
@@ -1677,20 +1672,13 @@
   "576200c67811dad9": "2026-12-18T12:31:12.923362+00:00",
   "0351a447dec76855": "2026-12-18T12:31:12.923362+00:00",
   "6a3d77d44711b686": "2026-12-18T12:31:12.923362+00:00",
-  "2f4047abff77e85b": "2026-12-18T12:31:12.923362+00:00"
+  "2f4047abff77e85b": "2026-12-18T12:31:12.923362+00:00",
+  "f3296b24e4607de3": "2026-12-18T12:45:58.379810+00:00",
+  "cebf5dbf2822f4c5": "2026-12-18T12:45:58.379810+00:00",
+  "53db5fe5e4d0c3b1": "2026-12-18T12:45:58.379810+00:00",
+  "92fe7ab704c49c9a": "2026-12-18T12:45:58.379810+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI tests first custom inference chip",
-   "ts": "2026-12-16T12:46:00.182023+00:00",
-   "importance": 9,
-   "decision": 2.23,
-   "support": 0.97,
-   "post": "OpenAI has submitted its first custom inference chip codenamed Jalapeño to the AgentX benchmark. SemiAnalysis reported the chip delivered higher performance per watt than Nvidia hardware on Meta model workloads.",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency",
-   "category": "news"
-  },
   {
    "headline": "Databricks raises $4 billion at $236 billion valuation",
    "ts": "2026-12-16T13:15:54.611869+00:00",
@@ -2988,11 +2976,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/e2e-networks-shares-rise-by-5-after-adding-over-1000-nvidia-blackwell-gpus",
    "category": "news"
+  },
+  {
+   "headline": "BharatGen launches Param 2 Embedding model",
+   "ts": "2026-12-18T12:45:58.379810+00:00",
+   "importance": 8,
+   "decision": 2.72,
+   "support": 0.97,
+   "post": "IIT Bombay-anchored BharatGen has launched Param 2 Embedding, a 1.42 billion-parameter model for meaning-based search across English and 22 scheduled Indian languages.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-142b-parameter-embedding-model-for-search-across-23-languages",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 42
+  "count": 43
  },
  "pages": {
   "https://openai.com/business/customer-stories/hebbia": {
@@ -6020,8 +6019,72 @@
    "first_seen_at": "2026-12-18T12:01:47.643622+00:00",
    "expires_at": "2026-12-19T23:49:29+00:00",
    "decision": 2.56,
-   "priority": 8.86466,
-   "selection_reason": "Time-sensitive story"
+   "priority": 8.8732,
+   "selection_reason": "Time-sensitive story; waiting 0.7h"
+  },
+  {
+   "id": "de1b36601c1b166d",
+   "item": {
+    "id": "de1b36601c1b166d",
+    "title": "E2E Networks Enters AI Agent Compute Market with BlazeBox Launch",
+    "url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1790766660209-ayx2cc.webp",
+    "snippet": "Indian AI cloud provider E2E Networks launched a cloud service on December 16 that provides AI agents with isolated computing environments to write and execute code, install software packages and host applications—essentially your AI agent's very own virtual machine. Called BlazeBox, the platform provides a separate micro virtual machine (microVM) for each AI agent to execute code, install softwar…",
+    "published": "2026-12-18T12:45:06+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "E2E Networks launches BlazeBox for AI agents",
+   "post": "E2E Networks has launched BlazeBox, a cloud service providing separate micro virtual machines for AI agents to write code, install packages and host applications.",
+   "editor_note": "Check pricing structure and compute resource allocation per microVM.",
+   "tag": [
+    "E2E Networks"
+   ],
+   "region": "india",
+   "support": 0.98,
+   "published_at": "2026-12-18T12:45:06+00:00",
+   "first_seen_at": "2026-12-18T12:45:58.379810+00:00",
+   "expires_at": "2026-12-20T00:45:06+00:00",
+   "decision": 2.62,
+   "priority": 8.372929,
+   "selection_reason": "Time-sensitive story; India story, few accounts cover it"
+  },
+  {
+   "id": "ec2f624a572d3ae6",
+   "item": {
+    "id": "ec2f624a572d3ae6",
+    "title": "Teradyne Robotics Sets up Bengaluru Hub as Electronics Automation Demand Grows",
+    "url": "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1797596235447-h48bh.webp",
+    "snippet": "The company has opened a Bengaluru facility combining robotics research, physical AI development, application testing, training and technical support for Indian",
+    "published": "2026-12-18T12:42:43+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Teradyne Robotics opens Bengaluru facility",
+   "post": "Teradyne Robotics has opened a physical AI and robotics research facility in Bengaluru to support electronics automation demand in India.",
+   "editor_note": "Confirm the workforce headcount and specific hardware testing capabilities at the hub.",
+   "tag": [
+    "Teradyne Robotics"
+   ],
+   "region": "india",
+   "support": 0.96,
+   "published_at": "2026-12-18T12:42:43+00:00",
+   "first_seen_at": "2026-12-18T12:45:58.379810+00:00",
+   "expires_at": "2026-12-20T00:42:43+00:00",
+   "decision": 2.14,
+   "priority": 7.711826,
+   "selection_reason": "Editorial importance; India story, few accounts cover it"
   }
  ],
  "details_queue": [
@@ -6213,10 +6276,18 @@
    "summary": "Indian AI cloud provider E2E Networks’ shares rose 5% on December 17 at ₹449.85 after the company announced that it has deployed a second NVIDIA B200 cluster, adding more than 1,000 Blackwell GPUs to its sovereign artificial intelligence (AI) cloud infrastructure. In an exchange filing dated December 17, the cloud provider said the new cluster is now live across its three platforms—TIR, Jarvislabs…",
    "queued_at": "2026-12-18T12:31:12.923362+00:00",
    "long": true
+  },
+  {
+   "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-142b-parameter-embedding-model-for-search-across-23-languages",
+   "source": "Analytics India Magazine",
+   "kind": "takes",
+   "title": "BharatGen Launches 1.42B-Parameter Embedding Model for Search Across 23 Languages",
+   "summary": "BharatGen, an AI company anchored at IIT Bombay, launched Param 2 Embedding, a model designed to enable meaning-based search across English and all 22 scheduled Indian languages. The model was unveiled at Techfest, IIT Bombay. It allows developers to build search systems that can retrieve relevant information even when a question and the source document are in different languages. For instance, a …",
+   "queued_at": "2026-12-18T12:45:58.379810+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://www.medianama.com/2026/12/223-bhashini-dialect-data-collection-consent": "2026-12-04T12:38:06.132210+00:00",
   "https://36kr.com/p/4097308810003457?f=rss": "2026-12-04T13:08:46.875838+00:00",
   "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption": "2026-12-04T13:40:06.943643+00:00",
   "https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1": "2026-12-04T14:09:34.500225+00:00",
@@ -6782,41 +6853,6 @@
   "takes": 50
  },
  "triage": {
-  "71776bc688c01b22": {
-   "imp": 1.64,
-   "ai": 0.65,
-   "ts": "2026-12-10T12:45:57.504232+00:00"
-  },
-  "55682abc1445fe99": {
-   "imp": 1.44,
-   "ai": 0.93,
-   "ts": "2026-12-10T12:45:57.504232+00:00"
-  },
-  "156ca4ac4d7e907f": {
-   "imp": 2.3,
-   "ai": 0.93,
-   "ts": "2026-12-10T12:45:57.504232+00:00"
-  },
-  "69c60b33e40d49a5": {
-   "imp": 0.16,
-   "ai": 0.08,
-   "ts": "2026-12-10T12:45:57.504232+00:00"
-  },
-  "d2df390252849949": {
-   "imp": 0.24,
-   "ai": 0.03,
-   "ts": "2026-12-10T12:45:57.504232+00:00"
-  },
-  "74bf94cbe4a0c76f": {
-   "imp": 0.14,
-   "ai": 0.03,
-   "ts": "2026-12-10T12:45:57.504232+00:00"
-  },
-  "f931bc0fb5d54ad4": {
-   "imp": 1.16,
-   "ai": 0.53,
-   "ts": "2026-12-10T12:45:57.504232+00:00"
-  },
   "5581819638234f24": {
    "imp": 1.9,
    "ai": null,
@@ -28521,18 +28557,84 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-18T12:31:12.923362+00:00"
+  },
+  "f306deecf596785b": {
+   "imp": 0.2,
+   "ai": 0.12,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "f3296b24e4607de3": {
+   "imp": 1.06,
+   "ai": 0.58,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "cebf5dbf2822f4c5": {
+   "imp": 0.72,
+   "ai": 0.74,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "de1b36601c1b166d": {
+   "imp": 2.62,
+   "ai": 0.99,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "ec2f624a572d3ae6": {
+   "imp": 2.14,
+   "ai": 0.49,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "53db5fe5e4d0c3b1": {
+   "imp": 0.25,
+   "ai": 0.97,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "92fe7ab704c49c9a": {
+   "imp": 2.72,
+   "ai": 1.0,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "67924a20ba53d002": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "ac6cdbdc0c2fd110": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "8c44a76e6dd6e7d4": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "ec043a5199b8fc85": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "da7d88d229656409": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "32acc8f893dcd43c": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "5ebc7a7d45abc3e0": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
+  },
+  "25b19c84f1c26a35": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T12:45:58.379810+00:00"
   }
  },
  "x_drafts": {
-  "da4425c12bb38824": {
-   "headline": "OpenAI tests first custom inference chip",
-   "url": "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency",
-   "post": "OpenAI has submitted its first custom inference chip codenamed Jalapeño to the AgentX benchmark. SemiAnalysis reported the chip delivered higher performance per watt than Nvidia hardware on Meta model workloads.",
-   "takes": [],
-   "lead": "take",
-   "photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1782320410364-14fckr.webp",
-   "ts": "2026-12-16T12:46:00.182023+00:00"
-  },
   "210f267c7d2b838a": {
    "headline": "Databricks raises $4 billion at $236 billion valuation",
    "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology",
@@ -30548,6 +30650,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-18T12:31:12.923362+00:00"
+  },
+  "92fe7ab704c49c9a": {
+   "headline": "BharatGen launches Param 2 Embedding model",
+   "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-142b-parameter-embedding-model-for-search-across-23-languages",
+   "post": "IIT Bombay-anchored BharatGen has launched Param 2 Embedding, a 1.42 billion-parameter model for meaning-based search across English and 22 scheduled Indian languages.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T12:45:58.379810+00:00"
   }
  }
 }
