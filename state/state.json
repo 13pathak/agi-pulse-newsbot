@@ -1,6 +1,5 @@
 {
  "seen": {
-  "abc28a89986a1bdf": "2026-12-11T09:45:47.619292+00:00",
   "544531798fd9b7e9": "2026-12-11T10:01:17.142212+00:00",
   "19f38bcc6e4d4b65": "2026-12-11T10:15:49.240991+00:00",
   "fac3151dc41dcd0a": "2026-12-11T10:15:49.240991+00:00",
@@ -1664,20 +1663,12 @@
   "2892489ba2431023": "2026-12-18T09:31:17.810080+00:00",
   "97abf931487845fe": "2026-12-18T09:31:17.810080+00:00",
   "a60cbb6ef3dc2eae": "2026-12-18T09:31:17.810080+00:00",
-  "b403c59cd698f164": "2026-12-18T09:31:17.810080+00:00"
+  "b403c59cd698f164": "2026-12-18T09:31:17.810080+00:00",
+  "d36e6119115bce19": "2026-12-18T09:46:03.617832+00:00",
+  "c213c757ad2b3ef6": "2026-12-18T09:46:03.617832+00:00",
+  "9ee377046d7d2261": "2026-12-18T09:46:03.617832+00:00"
  },
  "covered": [
-  {
-   "headline": "Wipro survey reports enterprise AI spending increases for 2027",
-   "ts": "2026-12-16T09:46:02.467898+00:00",
-   "importance": 7,
-   "decision": 0.74,
-   "support": 0.99,
-   "post": "A Wipro survey of 1,241 enterprise leaders across nine markets found that 96 percent of organisations plan to increase AI spending in 2027. Only 25 percent have achieved end-to-end transformation.",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/96-of-enterprises-plan-to-increase-ai-spending-in-2027-wipro-survey",
-   "category": "news"
-  },
   {
    "headline": "Bajaj Finance invests 1 million dollars in Vaani AI",
    "ts": "2026-12-16T10:15:50.021131+00:00",
@@ -2931,11 +2922,22 @@
    "source": "Inc42",
    "url": "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/",
    "category": "news"
+  },
+  {
+   "headline": "Andhra Pradesh court halts evictions for Reliance AI data center",
+   "ts": "2026-12-18T09:46:03.617832+00:00",
+   "importance": 7,
+   "decision": 2.23,
+   "support": 0.88,
+   "post": "The Andhra Pradesh High Court barred the state from evicting farmers for Reliance's AI data center. The court declined to stay the land acquisition process covering nearly 855 acres.",
+   "source": "MediaNama",
+   "url": "https://www.medianama.com/2026/12/223-reliances-ai-data-centre-andhra-pradesh-high-court/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 32
+  "count": 33
  },
  "pages": {
   "https://openai.com/index/introducing-medchembench": {
@@ -5934,7 +5936,41 @@
    "excerpt": "If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement. On one Arabic recording, the English prompt produced text in Tamil script. The Arabic prompt produced a transcript that matched the reference after normalization. A separate comparison across all six Open Universal Arabic ASR Leaderboard test sets also showed lower error rates with the Arabic instruction, although the English and Arabic runs used different hardware. Nemotron 3.5 Transcribe is an in…"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "7f597d43f7b8713f",
+   "item": {
+    "id": "7f597d43f7b8713f",
+    "title": "现代汽车集团拟在韩国新万金投资10万亿韩元建设AI数据中心",
+    "url": "https://36kr.com/newsflashes/4117539087307008?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "现代汽车集团与韩国新万金开发厅、全罗北道政府、群山市等机构签署投资协议，将在新万金推进AI数据中心和太阳能发电项目。其中，AI数据中心及GPU算力服务项目总投资规模扩大至10万亿韩元，计划于2027年3月开工，2029年建成并正式投入服务。（界面）",
+    "published": "2026-12-18T09:45:15+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Hyundai Motor Group plans 10 trillion won AI data center",
+   "post": "Hyundai Motor Group signed an agreement to invest 10 trillion won in an AI data center and solar power project in Saemangeum, South Korea. Construction is scheduled for March 2027.",
+   "editor_note": "Verify whether 10 trillion won investment figure includes solar power infrastructure.",
+   "tag": [
+    "Hyundai Motor Group"
+   ],
+   "region": "global",
+   "support": 0.94,
+   "published_at": "2026-12-18T09:45:15+00:00",
+   "first_seen_at": "2026-12-18T09:46:03.617832+00:00",
+   "expires_at": "2026-12-19T21:45:15+00:00",
+   "decision": 2.15,
+   "priority": 7.716292,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [
   {
    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
@@ -6033,6 +6069,15 @@
    "title": "PRATHAM: Inside The Indian Army’s First Sovereign AI Model",
    "summary": "The Indian Army has launched PRATHAM, its first sovereign military artificial intelligence (AI) model, as it looks to integrate indigenous AI capabilities into military operations, intelligence analysis and strategic planning. Developed specifically for the Army, PRATHAM is a 10 Bn parameter large language model (LLM) trained on military-specific data. The model is designed to help personnel proce…",
    "queued_at": "2026-12-18T09:31:17.810080+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.medianama.com/2026/12/223-reliances-ai-data-centre-andhra-pradesh-high-court/",
+   "source": "MediaNama",
+   "kind": "takes",
+   "title": "Reliance’s AI data centre: Andhra Pradesh HC bars farmers’ eviction, declines to stay land acquisition",
+   "summary": "The Andhra Pradesh HC barred the state from evicting farmers for Reliance’s AI data centre. Farmers allege the government allotted nearly 855 acres before initiating land acquisition. The post Reliance’s AI data centre: Andhra Pradesh HC bars farmers’ eviction, declines to stay land acquisition appeared first on MEDIANAMA .",
+   "queued_at": "2026-12-18T09:46:03.617832+00:00",
    "long": true
   }
  ],
@@ -6608,81 +6653,6 @@
   "takes": 50
  },
  "triage": {
-  "85bdace82f479c25": {
-   "imp": 0.55,
-   "ai": 0.37,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "1b22e50984b66684": {
-   "imp": 2.69,
-   "ai": 0.95,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "349d8a932b676866": {
-   "imp": 2.06,
-   "ai": 0.95,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "0e30ff7f7ff5e392": {
-   "imp": 1.76,
-   "ai": 0.92,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "0df2ed0908fe5aff": {
-   "imp": 2.65,
-   "ai": 0.95,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "a93426091e6115f2": {
-   "imp": 1.96,
-   "ai": 0.95,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "f4453ffa66784af2": {
-   "imp": 0.68,
-   "ai": 0.64,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "4002c754e0a08f67": {
-   "imp": 1.23,
-   "ai": 0.93,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "59c0a9d2ad0580ef": {
-   "imp": 1.5,
-   "ai": 0.5,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "e07bde930a16ac42": {
-   "imp": 0.67,
-   "ai": 0.2,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "81c905e699df9975": {
-   "imp": 1.48,
-   "ai": 0.47,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "d8bd90ba90ceca82": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "11f473178bcafac3": {
-   "imp": 0.66,
-   "ai": 0.17,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "15f4b2b1c74fbb58": {
-   "imp": 0.21,
-   "ai": 0.11,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
-  "d652b0d5487575df": {
-   "imp": 1.21,
-   "ai": 0.13,
-   "ts": "2026-12-10T09:45:47.384893+00:00"
-  },
   "7ffe907a61717f44": {
    "imp": 1.85,
    "ai": 0.98,
@@ -28307,18 +28277,64 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-18T09:31:17.810080+00:00"
+  },
+  "c213c757ad2b3ef6": {
+   "imp": 0.84,
+   "ai": 0.74,
+   "ts": "2026-12-18T09:46:03.617832+00:00"
+  },
+  "0dcdbed78a50bf4a": {
+   "imp": 0.18,
+   "ai": 0.09,
+   "ts": "2026-12-18T09:46:03.617832+00:00"
+  },
+  "18670a9275a097a7": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-18T09:46:03.617832+00:00"
+  },
+  "7f597d43f7b8713f": {
+   "imp": 2.15,
+   "ai": 0.96,
+   "ts": "2026-12-18T09:46:03.617832+00:00"
+  },
+  "d36e6119115bce19": {
+   "imp": 0.99,
+   "ai": 0.98,
+   "ts": "2026-12-18T09:46:03.617832+00:00"
+  },
+  "a534dad53789f5c6": {
+   "imp": 1.0,
+   "ai": 0.08,
+   "ts": "2026-12-18T09:46:03.617832+00:00"
+  },
+  "9ee377046d7d2261": {
+   "imp": 2.23,
+   "ai": 0.68,
+   "ts": "2026-12-18T09:46:03.617832+00:00"
+  },
+  "ff814f6e877ae92d": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-18T09:46:03.617832+00:00"
+  },
+  "3d8e0dd39601711e": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T09:46:03.617832+00:00"
+  },
+  "821618ab6603af64": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T09:46:03.617832+00:00"
+  },
+  "dce8de86a6f87ef1": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T09:46:03.617832+00:00"
   }
  },
  "x_drafts": {
-  "bf84052377870b24": {
-   "headline": "Wipro survey reports enterprise AI spending increases for 2027",
-   "url": "https://analyticsindiamag.com/ai-news/96-of-enterprises-plan-to-increase-ai-spending-in-2027-wipro-survey",
-   "post": "A Wipro survey of 1,241 enterprise leaders across nine markets found that 96 percent of organisations plan to increase AI spending in 2027. Only 25 percent have achieved end-to-end transformation.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T09:46:02.467898+00:00"
-  },
   "6cab301d6c697aea": {
    "headline": "Bajaj Finance invests 1 million dollars in Vaani AI",
    "url": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models",
@@ -30298,6 +30314,15 @@
    "lead": "take",
    "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/President-Launch-Pratham-Feature-760x570.png",
    "ts": "2026-12-18T09:31:17.810080+00:00"
+  },
+  "9ee377046d7d2261": {
+   "headline": "Andhra Pradesh court halts evictions for Reliance AI data center",
+   "url": "https://www.medianama.com/2026/12/223-reliances-ai-data-centre-andhra-pradesh-high-court/",
+   "post": "The Andhra Pradesh High Court barred the state from evicting farmers for Reliance's AI data center. The court declined to stay the land acquisition process covering nearly 855 acres.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T09:46:03.617832+00:00"
   }
  }
 }
