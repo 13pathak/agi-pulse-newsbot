@@ -1,10 +1,5 @@
 {
  "seen": {
-  "0957b24b9c1b8fb5": "2026-12-11T08:45:47.606371+00:00",
-  "ce6a52bc21584580": "2026-12-11T08:45:47.606371+00:00",
-  "3b65e2dfdfb84677": "2026-12-11T08:45:47.606371+00:00",
-  "bb2c07d1a295d186": "2026-12-11T08:45:47.606371+00:00",
-  "f944c1219845005d": "2026-12-11T08:45:47.606371+00:00",
   "a5258d696e635937": "2026-12-11T09:01:23.199254+00:00",
   "866a4f224341a557": "2026-12-11T09:01:23.199254+00:00",
   "8af967f48c0529c0": "2026-12-11T09:15:47.912476+00:00",
@@ -1667,20 +1662,11 @@
   "dfc7c9f2db7f36dd": "2026-12-18T08:16:00.123674+00:00",
   "85d8e04deaade0f4": "2026-12-18T08:16:00.123674+00:00",
   "850f0b8acaead479": "2026-12-18T08:16:00.123674+00:00",
-  "0f1b4930a854c88a": "2026-12-18T08:31:32.259282+00:00"
+  "0f1b4930a854c88a": "2026-12-18T08:31:32.259282+00:00",
+  "c011eb4b9f7ba93c": "2026-12-18T08:45:58.688916+00:00",
+  "b53bed4f06448b29": "2026-12-18T08:45:58.688916+00:00"
  },
  "covered": [
-  {
-   "headline": "STMicroelectronics and AWS sign multi-billion-dollar optical deal",
-   "ts": "2026-12-16T08:46:03.938772+00:00",
-   "importance": 7,
-   "decision": 1.71,
-   "support": 0.97,
-   "post": "STMicroelectronics and AWS signed a multi-year, multi-billion-dollar agreement for optical interconnects in AI data centers. STMicroelectronics will supply indium phosphide continuous-wave laser products for AWS's technology platform.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4114656325191172?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Anthropic report on AI task automation capabilities",
    "ts": "2026-12-16T09:01:35.950326+00:00",
@@ -2956,11 +2942,22 @@
    "source": "Entrackr",
    "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
    "category": "news"
+  },
+  {
+   "headline": "Benchmark finds human-robot teams perform worse than solo humans",
+   "ts": "2026-12-18T08:45:58.688916+00:00",
+   "importance": 7,
+   "decision": 1.05,
+   "support": 0.97,
+   "post": "A new paper evaluates human-robot collaboration across five long-horizon kitchen tasks. Tests of generalist AI agents showed that human-robot teams performed worse on average than humans working alone.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.27404",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 30
+  "count": 31
  },
  "pages": {
   "https://openai.com/index/introducing-medchembench": {
@@ -5959,43 +5956,7 @@
    "excerpt": "If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement. On one Arabic recording, the English prompt produced text in Tamil script. The Arabic prompt produced a transcript that matched the reference after normalization. A separate comparison across all six Open Universal Arabic ASR Leaderboard test sets also showed lower error rates with the Arabic instruction, although the English and Arabic runs used different hardware. Nemotron 3.5 Transcribe is an in…"
   }
  },
- "pending": [
-  {
-   "id": "b53bed4f06448b29",
-   "item": {
-    "id": "b53bed4f06448b29",
-    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-    "url": "https://arxiv.org/abs/2612.27404",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: maum-ai. Authors: Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee. Upvotes: 41. Abstract: Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspa…",
-    "published": "2026-12-18T00:00:00+00:00",
-    "upvotes": 41,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27404.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Benchmark finds human-robot teams perform worse than solo humans",
-   "post": "A new paper evaluates human-robot collaboration across five long-horizon kitchen tasks. Tests of generalist AI agents showed that human-robot teams performed worse on average than humans working alone.",
-   "editor_note": "Paper benchmark evaluated GPT-6 Astra, Gemini 4 Argon, and Claude models in simulation and real-world setups.",
-   "tag": [
-    "maum-ai",
-    "Jin Hyeon Kim"
-   ],
-   "region": "global",
-   "support": 0.97,
-   "published_at": "2026-12-18T00:00:00+00:00",
-   "first_seen_at": "2026-12-18T08:01:29.518604+00:00",
-   "expires_at": "2026-12-22T00:00:00+00:00",
-   "decision": 1.05,
-   "priority": 6.792489,
-   "selection_reason": "Editorial importance; waiting 0.5h"
-  }
- ],
+ "pending": [],
  "details_queue": [
   {
    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
@@ -6077,10 +6038,18 @@
    "summary": "Truecaller has entered into an agreement to acquire 100% of the shares in TaskGenie, an India-based AI startup that develops the AI-powered call assistant application hiRobin. The proposed acquisition will expand Truecaller’s capabilities in agentic voice AI and enable its platform to handle routine communications and everyday tasks on behalf of users. TaskGenie has developed hiRobin, an agentic A…",
    "queued_at": "2026-12-18T08:31:32.259282+00:00",
    "long": true
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.27404",
+   "source": "Hugging Face Papers",
+   "kind": "takes",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "summary": "Lab: maum-ai. Authors: Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee. Upvotes: 41. Abstract: Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insuf…",
+   "queued_at": "2026-12-18T08:45:58.688916+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://allenai.org/blog/molmo3": "2026-12-04T08:38:56.656466+00:00",
   "https://economictimes.indiatimes.com/tech/information-tech/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29-hsbc/articleshow/136404560.cms": "2026-12-04T09:08:47.627502+00:00",
   "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai": "2026-12-04T10:11:07.281399+00:00",
   "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_": "2026-12-04T10:39:36.163968+00:00",
@@ -6653,56 +6622,6 @@
   "takes": 50
  },
  "triage": {
-  "cf2104577f432ae6": {
-   "imp": 1.87,
-   "ai": null,
-   "ts": "2026-12-10T08:45:53.607522+00:00"
-  },
-  "0dad00f150b6701a": {
-   "imp": 2.15,
-   "ai": 0.93,
-   "ts": "2026-12-10T08:45:53.607522+00:00"
-  },
-  "edfc37743da1cc8b": {
-   "imp": 1.29,
-   "ai": 0.92,
-   "ts": "2026-12-10T08:45:53.607522+00:00"
-  },
-  "3403b840f58613d6": {
-   "imp": 0.39,
-   "ai": 0.28,
-   "ts": "2026-12-10T08:45:53.607522+00:00"
-  },
-  "6e500fe74bb7390f": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-10T08:45:53.607522+00:00"
-  },
-  "c7b1bd5dc4540074": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-12-10T08:45:53.607522+00:00"
-  },
-  "69839eb6c9d5426f": {
-   "imp": 0.82,
-   "ai": 0.82,
-   "ts": "2026-12-10T08:45:53.607522+00:00"
-  },
-  "d87d54b1894fabea": {
-   "imp": 2.09,
-   "ai": 0.87,
-   "ts": "2026-12-10T08:45:53.607522+00:00"
-  },
-  "42334b1ea704be6d": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-10T08:45:53.607522+00:00"
-  },
-  "16a3e29d3a8297d4": {
-   "imp": 1.08,
-   "ai": 0.19,
-   "ts": "2026-12-10T08:45:53.607522+00:00"
-  },
   "0eef1c8b10ef0a4d": {
    "imp": 0.84,
    "ai": 0.14,
@@ -28402,22 +28321,39 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-18T08:31:32.259282+00:00"
+  },
+  "c011eb4b9f7ba93c": {
+   "imp": 1.72,
+   "ai": 0.98,
+   "ts": "2026-12-18T08:45:58.688916+00:00"
+  },
+  "0ff53c7d5f6a1afd": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-18T08:45:58.688916+00:00"
+  },
+  "a2bf92573893512c": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-18T08:45:58.688916+00:00"
+  },
+  "720e2e77788e040c": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T08:45:58.688916+00:00"
+  },
+  "00a7389f1583afa1": {
+   "imp": 0.22,
+   "ai": 0.15,
+   "ts": "2026-12-18T08:45:58.688916+00:00"
+  },
+  "4290961f47a7d89d": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-18T08:45:58.688916+00:00"
   }
  },
  "x_drafts": {
-  "502136f9737d5f62": {
-   "headline": "STMicroelectronics and AWS sign multi-billion-dollar optical deal",
-   "url": "https://36kr.com/newsflashes/4114656325191172?f=rss",
-   "post": "STMicroelectronics and AWS signed a multi-year, multi-billion-dollar agreement for optical interconnects in AI data centers. STMicroelectronics will supply indium phosphide continuous-wave laser products for AWS's technology platform.",
-   "takes": [
-    "AWS committed billions to STMicroelectronics for InP continuous wave lasers. That shifts pressure onto hardware engineers designing cluster networking, because optical interconnects introduce new thermal and packaging limits that standard copper setups never faced.",
-    "STMicroelectronics landing a multi-billion-dollar supply deal with AWS proves optical links are real. Still, integrating InP continuous wave lasers into existing AI clusters requires packaging precision that has tripped up optical suppliers before.",
-    "Can continuous wave lasers fix data center bottlenecks? AWS signed a multi-billion-dollar deal with STMicroelectronics for InP chips, but keeping yields steady at scale is another matter."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T08:46:03.938772+00:00"
-  },
   "f09f30b755e1fa9b": {
    "headline": "Anthropic report on AI task automation capabilities",
    "url": "https://analyticsindiamag.com/ai-news/ai-can-handle-44-of-work-tasks-but-hasnt-cut-jobs-yet-says-anthropic",
@@ -30415,6 +30351,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-18T08:31:32.259282+00:00"
+  },
+  "b53bed4f06448b29": {
+   "headline": "Benchmark finds human-robot teams perform worse than solo humans",
+   "url": "https://arxiv.org/abs/2612.27404",
+   "post": "A new paper evaluates human-robot collaboration across five long-horizon kitchen tasks. Tests of generalist AI agents showed that human-robot teams performed worse on average than humans working alone.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27404.png",
+   "ts": "2026-12-18T08:45:58.688916+00:00"
   }
  }
 }
