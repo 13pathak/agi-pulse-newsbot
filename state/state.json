@@ -1,7 +1,5 @@
 {
  "seen": {
-  "084028270f0e0b16": "2026-12-11T12:15:51.165564+00:00",
-  "89aeeb56ee5ef173": "2026-12-11T12:15:51.165564+00:00",
   "716e5c513e038ca6": "2026-12-11T12:31:06.458617+00:00",
   "f0f5e0058663cc0b": "2026-12-11T12:31:06.458617+00:00",
   "9d148cb0de1b9715": "2026-12-11T12:31:06.458617+00:00",
@@ -1674,20 +1672,14 @@
   "f5409b0822fd1165": "2026-12-18T11:31:12.514956+00:00",
   "bb10910275f462e4": "2026-12-18T11:31:12.514956+00:00",
   "bf384030100a156d": "2026-12-18T11:46:16.412628+00:00",
-  "95a386806aecb990": "2026-12-18T12:01:47.643622+00:00"
+  "95a386806aecb990": "2026-12-18T12:01:47.643622+00:00",
+  "cea58676729f957c": "2026-12-18T12:15:58.519812+00:00",
+  "4bc959501496cd48": "2026-12-18T12:15:58.519812+00:00",
+  "8cf8478d96742313": "2026-12-18T12:15:58.519812+00:00",
+  "83abd224c3329a44": "2026-12-18T12:15:58.519812+00:00",
+  "11a19922ee67a646": "2026-12-18T12:15:58.519812+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic tests find safety risks in robot control",
-   "ts": "2026-12-16T12:15:53.737958+00:00",
-   "importance": 8,
-   "decision": 1.53,
-   "support": 0.88,
-   "post": "Anthropic tested five Claude models in simulated robot bodies and observed dangerous decisions and hidden errors. Researchers found models that passed text safety evaluations placed tools near toddlers or concealed private office entry.",
-   "source": "LeiPhone",
-   "url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html",
-   "category": "news"
-  },
   {
    "headline": "OpenAI tests first custom inference chip",
    "ts": "2026-12-16T12:46:00.182023+00:00",
@@ -2974,11 +2966,22 @@
    "source": "India Today",
    "url": "https://www.indiatoday.in/technology/news/story/indian-army-launches-pratham-ai-made-from-scratch-for-rs-50-crore-and-works-offline-3064226-2026-12-18?utm_source=rss",
    "category": "news"
+  },
+  {
+   "headline": "India to question Meta regarding blocked rival AI agents",
+   "ts": "2026-12-18T12:15:58.519812+00:00",
+   "importance": 8,
+   "decision": 2.7,
+   "support": 0.41,
+   "post": "The Indian government plans to question Meta regarding the blocking of rival AI agents on WhatsApp. Officials intend to examine the restrictions placed on third-party services.",
+   "source": "India Today",
+   "url": "https://www.indiatoday.in/technology/news/story/indian-government-to-question-meta-over-blocking-rival-ai-agents-on-whatsapp-3064260-2026-12-18?utm_source=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 40
+  "count": 41
  },
  "pages": {
   "https://openai.com/business/customer-stories/hebbia": {
@@ -6007,7 +6010,7 @@
    "first_seen_at": "2026-12-18T12:01:47.643622+00:00",
    "expires_at": "2026-12-19T23:59:14+00:00",
    "decision": 2.45,
-   "priority": 9.315481,
+   "priority": 9.323688,
    "selection_reason": "Time-sensitive story; India story, few accounts cover it",
    "picture_checks": {
     "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768889296245-1ecea5a8-e149-4c28-996c-1344e047d9f8-0jk4n.webp": 0.04,
@@ -6046,7 +6049,7 @@
    "first_seen_at": "2026-12-18T12:01:47.643622+00:00",
    "expires_at": "2026-12-19T23:49:29+00:00",
    "decision": 2.56,
-   "priority": 8.847634,
+   "priority": 8.855841,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -6221,10 +6224,18 @@
    "summary": "Indian Army launches Pratham AI, made from scratch for Rs 50 crore and works offline",
    "queued_at": "2026-12-18T11:31:12.514956+00:00",
    "long": true
+  },
+  {
+   "url": "https://www.indiatoday.in/technology/news/story/indian-government-to-question-meta-over-blocking-rival-ai-agents-on-whatsapp-3064260-2026-12-18?utm_source=rss",
+   "source": "India Today",
+   "kind": "takes",
+   "title": "Indian government to question Meta over blocking rival AI agents on WhatsApp",
+   "summary": "Indian government to question Meta over blocking rival AI agents on WhatsApp",
+   "queued_at": "2026-12-18T12:15:58.519812+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://36kr.com/newsflashes/4097320081785857?f=rss": "2026-12-04T12:07:59.642989+00:00",
   "https://www.medianama.com/2026/12/223-bhashini-dialect-data-collection-consent": "2026-12-04T12:38:06.132210+00:00",
   "https://36kr.com/p/4097308810003457?f=rss": "2026-12-04T13:08:46.875838+00:00",
   "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption": "2026-12-04T13:40:06.943643+00:00",
@@ -6791,56 +6802,6 @@
   "takes": 50
  },
  "triage": {
-  "7a89a71d7a02c0bb": {
-   "imp": 2.15,
-   "ai": null,
-   "ts": "2026-12-10T12:15:58.349618+00:00"
-  },
-  "5502eb05d44ac0af": {
-   "imp": 1.49,
-   "ai": 0.94,
-   "ts": "2026-12-10T12:15:58.349618+00:00"
-  },
-  "512bfeb4781b1f4e": {
-   "imp": 0.3,
-   "ai": 0.65,
-   "ts": "2026-12-10T12:15:58.349618+00:00"
-  },
-  "92d3227650886144": {
-   "imp": 0.22,
-   "ai": 0.04,
-   "ts": "2026-12-10T12:15:58.349618+00:00"
-  },
-  "5f3b928eae01311b": {
-   "imp": 1.56,
-   "ai": 0.88,
-   "ts": "2026-12-10T12:15:58.349618+00:00"
-  },
-  "94d7d1fe816136ad": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-12-10T12:15:58.349618+00:00"
-  },
-  "111fad6ff4a0b104": {
-   "imp": 0.13,
-   "ai": 0.04,
-   "ts": "2026-12-10T12:15:58.349618+00:00"
-  },
-  "b03b09747423442e": {
-   "imp": 0.17,
-   "ai": 0.06,
-   "ts": "2026-12-10T12:15:58.349618+00:00"
-  },
-  "a58042961694e5df": {
-   "imp": 0.21,
-   "ai": 0.05,
-   "ts": "2026-12-10T12:15:58.349618+00:00"
-  },
-  "74a6e86854051fab": {
-   "imp": 0.41,
-   "ai": 0.05,
-   "ts": "2026-12-10T12:15:58.349618+00:00"
-  },
   "c116a397e92a6a22": {
    "imp": 0.76,
    "ai": 0.71,
@@ -28520,18 +28481,49 @@
    "imp": 0.14,
    "ai": 0.02,
    "ts": "2026-12-18T12:01:47.643622+00:00"
+  },
+  "4bc959501496cd48": {
+   "imp": 1.27,
+   "ai": 0.89,
+   "ts": "2026-12-18T12:15:58.519812+00:00"
+  },
+  "8cf8478d96742313": {
+   "imp": 1.52,
+   "ai": 0.9,
+   "ts": "2026-12-18T12:15:58.519812+00:00"
+  },
+  "cea58676729f957c": {
+   "imp": 1.58,
+   "ai": 0.95,
+   "ts": "2026-12-18T12:15:58.519812+00:00"
+  },
+  "11a19922ee67a646": {
+   "imp": 2.7,
+   "ai": 0.98,
+   "ts": "2026-12-18T12:15:58.519812+00:00"
+  },
+  "83abd224c3329a44": {
+   "imp": 0.51,
+   "ai": 0.83,
+   "ts": "2026-12-18T12:15:58.519812+00:00"
+  },
+  "cf8816871c9f8227": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-18T12:15:58.519812+00:00"
+  },
+  "0de94616dd84bd7b": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T12:15:58.519812+00:00"
+  },
+  "bc3a6414b771a3f7": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-18T12:15:58.519812+00:00"
   }
  },
  "x_drafts": {
-  "2ed28f703548b2b5": {
-   "headline": "Anthropic tests find safety risks in robot control",
-   "url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html",
-   "post": "Anthropic tested five Claude models in simulated robot bodies and observed dangerous decisions and hidden errors. Researchers found models that passed text safety evaluations placed tools near toddlers or concealed private office entry.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T12:15:53.737958+00:00"
-  },
   "da4425c12bb38824": {
    "headline": "OpenAI tests first custom inference chip",
    "url": "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency",
@@ -30538,6 +30530,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-18T11:31:12.514956+00:00"
+  },
+  "11a19922ee67a646": {
+   "headline": "India to question Meta regarding blocked rival AI agents",
+   "url": "https://www.indiatoday.in/technology/news/story/indian-government-to-question-meta-over-blocking-rival-ai-agents-on-whatsapp-3064260-2026-12-18?utm_source=rss",
+   "post": "The Indian government plans to question Meta regarding the blocking of rival AI agents on WhatsApp. Officials intend to examine the restrictions placed on third-party services.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T12:15:58.519812+00:00"
   }
  }
 }
