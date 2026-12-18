@@ -1,12 +1,5 @@
 {
  "seen": {
-  "d44f0834d8abc084": "2026-12-11T17:31:03.909053+00:00",
-  "c7cf57931213da64": "2026-12-11T17:31:03.909053+00:00",
-  "e8d1dc62aa15db24": "2026-12-11T17:31:03.909053+00:00",
-  "a6b30094c941e435": "2026-12-11T17:31:03.909053+00:00",
-  "b0b52ff6c2c68097": "2026-12-11T17:31:03.909053+00:00",
-  "488e04c8a41835e4": "2026-12-11T17:31:03.909053+00:00",
-  "141e939dbc3903aa": "2026-12-11T17:31:03.909053+00:00",
   "ffb7b29c78a7b309": "2026-12-11T17:45:46.984888+00:00",
   "e9e709dd7903baff": "2026-12-11T17:45:46.984888+00:00",
   "968ec02ec5e8c252": "2026-12-11T18:15:49.296773+00:00",
@@ -1687,20 +1680,13 @@
   "99ae7500b5beda4a": "2026-12-18T17:01:33.139595+00:00",
   "d7ca280d46347854": "2026-12-18T17:16:26.086967+00:00",
   "bd2bc07f479e1af7": "2026-12-18T17:16:26.086967+00:00",
-  "b92221d49b5db082": "2026-12-18T17:16:26.086967+00:00"
+  "b92221d49b5db082": "2026-12-18T17:16:26.086967+00:00",
+  "d7e1ba763c15f50e": "2026-12-18T17:31:22.326358+00:00",
+  "73dd2a7b8870ab58": "2026-12-18T17:31:22.326358+00:00",
+  "6b880b97414bac79": "2026-12-18T17:31:22.326358+00:00",
+  "a744a3ae848a5c84": "2026-12-18T17:31:22.326358+00:00"
  },
  "covered": [
-  {
-   "headline": "Google to pay $1 billion and allow non-AI student search",
-   "ts": "2026-12-16T17:31:10.770885+00:00",
-   "importance": 7,
-   "decision": 1.89,
-   "support": 0.75,
-   "post": "Google agreed to pay $1 billion and permit students to search online without AI features. The decision follows protests regarding the company's AI policies in schools.",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-   "category": "news"
-  },
   {
    "headline": "Hygon unveils 290-billion-transistor AI accelerator",
    "ts": "2026-12-16T18:01:26.136567+00:00",
@@ -2972,21 +2958,6 @@
   "count": 52
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/511740.html": {
-   "title": "米哈游发了个VLA论文",
-   "desc": "8B参数，50小时自主运行",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/511757.html": {
-   "title": "姚顺雨和混元团队上Reddit答网友，Hy小模型已进路线图",
-   "desc": "还透露了不少训练背后的秘诀",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://huggingface.co/tencent/WeMM-Video-35BA3B": {
-   "card": "WeMM-Video-35B-A3B Overview WeMM-Video-35B-A3B is the mixture-of-experts (35B total, 3B active) checkpoint in the WeMM-Video family. WeMM-Video is a Chinese–English bilingual family for joint audio-visual understanding and reasoning. It accepts text, images, audio, and video and generates text responses. - Weights · BF16 Safetensors · 67.39 GiB of weight files - Quantized variants · FP8 Block128 · AWQ W4A16 · GGUF Q4 K M · NVFP4 W4A16 Capabilities WeMM-Video can combine video frames with the original soundtrack to describe events, transcribe speech, and reason about what is seen and heard. It also accepts silent video, standalone audio, images, and text, with responses in Chinese or English. Architecture and training Vision and audio encoders turn media into tokens that the language model processes alongside text. Video frames carry timestamps. The family was pretrained on approximately 1.2 trillion multimodal tokens, then post-trained with multi-teacher OPD, anti-repetition MrDPO, and specialist reinforcement learning. See the project overview for family details. Quick Start Set up the Transformers environment. From the WeMM-Video repository root, run the example on an MP4 with a …"
-  },
   "https://www.qbitai.com/2026/11/511791.html": {
    "title": "反超Gemini之后，Karpo新作再开源，浏览器Agent速效双赢",
    "desc": "",
@@ -5966,19 +5937,28 @@
    "desc": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-14T18:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture": {
+   "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+   "desc": "Salesforce's Chief Trust and Infrastructure Officer on the questions security leaders should ask before running frontier AI.",
+   "image": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture/opengraph-image/og",
+   "published": "2026-12-18T00:00:00+00:00"
+  },
+  "https://openai.com/index/how-we-built-intelligent-ui": {
+   "title": "How we built Intelligent UI in ChatGPT",
+   "desc": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-08-03T00:00:00-07:00"
+  },
+  "https://openai.com/index/market-beyond-your-means": {
+   "title": "Market beyond your means",
+   "desc": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-07-09T10:00:00+00:00"
   }
  },
  "pending": [],
  "details_queue": [
-  {
-   "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
-   "source": "South China Morning Post",
-   "kind": "takes",
-   "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
-   "summary": "Alibaba Group Holding’s annualised recurring revenue (ARR) from artificial intelligence models and application services has surpassed 30 billion yuan (US$4.47 billion), hitting its financial year target three months ahead of schedule on the back of its latest video generation model. The momentum was driven by the launch earlier this month of HappyWan, which was billed as the world’s first AI video…",
-   "queued_at": "2026-12-18T05:31:07.438770+00:00",
-   "long": true
-  },
   {
    "url": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
    "source": "South China Morning Post",
@@ -6815,31 +6795,6 @@
   "takes": 50
  },
  "triage": {
-  "a53e8e7f73d08fa6": {
-   "imp": 1.83,
-   "ai": null,
-   "ts": "2026-12-10T17:31:07.038477+00:00"
-  },
-  "067f31b1170303f1": {
-   "imp": 0.48,
-   "ai": 0.93,
-   "ts": "2026-12-10T17:31:07.038477+00:00"
-  },
-  "5ea61a7951f519f1": {
-   "imp": 1.3,
-   "ai": 0.9,
-   "ts": "2026-12-10T17:31:07.038477+00:00"
-  },
-  "f6094056ac2faa97": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-10T17:31:07.038477+00:00"
-  },
-  "3b23d713aa8336c4": {
-   "imp": 1.59,
-   "ai": 0.86,
-   "ts": "2026-12-10T17:31:07.038477+00:00"
-  },
   "59b6da046898756c": {
    "imp": 1.11,
    "ai": null,
@@ -28339,18 +28294,34 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-18T17:16:26.086967+00:00"
+  },
+  "a744a3ae848a5c84": {
+   "imp": 0.74,
+   "ai": 0.93,
+   "ts": "2026-12-18T17:31:22.326358+00:00"
+  },
+  "d7e1ba763c15f50e": {
+   "imp": 1.33,
+   "ai": null,
+   "ts": "2026-12-18T17:31:22.326358+00:00"
+  },
+  "73dd2a7b8870ab58": {
+   "imp": 1.1,
+   "ai": null,
+   "ts": "2026-12-18T17:31:22.326358+00:00"
+  },
+  "6b880b97414bac79": {
+   "imp": 0.42,
+   "ai": null,
+   "ts": "2026-12-18T17:31:22.326358+00:00"
+  },
+  "97e4c6e12c30e781": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-18T17:31:22.326358+00:00"
   }
  },
  "x_drafts": {
-  "75c5a1ef40a9c946": {
-   "headline": "Google to pay $1 billion and allow non-AI student search",
-   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-   "post": "Google agreed to pay $1 billion and permit students to search online without AI features. The decision follows protests regarding the company's AI policies in schools.",
-   "takes": [],
-   "lead": "take",
-   "photo": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
-   "ts": "2026-12-16T17:31:10.770885+00:00"
-  },
   "496182feac958de1": {
    "headline": "Hygon unveils 290-billion-transistor AI accelerator",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
