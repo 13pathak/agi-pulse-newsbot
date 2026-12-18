@@ -1,12 +1,5 @@
 {
  "seen": {
-  "244c657c368d8a61": "2026-12-11T06:01:15.549870+00:00",
-  "ac77fb58ff2eeb16": "2026-12-11T06:01:15.549870+00:00",
-  "1bbb0027d51b3827": "2026-12-11T06:01:15.549870+00:00",
-  "084b5c5f93c9b2f6": "2026-12-11T06:01:15.549870+00:00",
-  "f3ae7c171160c5af": "2026-12-11T06:01:15.549870+00:00",
-  "0fa256d1f8ecdb8c": "2026-12-11T06:01:15.549870+00:00",
-  "047f996513286119": "2026-12-11T06:01:15.549870+00:00",
   "b3fb5cf66445738c": "2026-12-11T06:15:46.278049+00:00",
   "63431ce0d090b854": "2026-12-11T06:15:46.278049+00:00",
   "89dbe05988722eb6": "2026-12-11T06:15:46.278049+00:00",
@@ -1672,20 +1665,12 @@
   "8d01ee5012494468": "2026-12-18T05:46:03.562391+00:00",
   "34c7d68e910904b1": "2026-12-18T05:46:03.562391+00:00",
   "2f3e5b4e2d83268c": "2026-12-18T05:46:03.562391+00:00",
-  "b911524ccb41ef1a": "2026-12-18T05:46:03.562391+00:00"
+  "b911524ccb41ef1a": "2026-12-18T05:46:03.562391+00:00",
+  "9e24cc8425ed7000": "2026-12-18T06:01:26.105987+00:00",
+  "2c2b8e19decec26f": "2026-12-18T06:01:26.105987+00:00",
+  "a5c326d22ced972c": "2026-12-18T06:01:26.105987+00:00"
  },
  "covered": [
-  {
-   "headline": "HiDream introduces HiDream-O1-Video and HiDream-A1 video models",
-   "ts": "2026-12-16T06:01:32.503704+00:00",
-   "importance": 8,
-   "decision": 1.38,
-   "support": 0.98,
-   "post": "HiDream.ai released a paper introducing HiDream-O1-Video and HiDream-A1 models. HiDream-O1-Video supports 5 to 20-second generation at 1080p and ranks first on the VBench leaderboard with a total score of 89.74.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.22396",
-   "category": "paper"
-  },
   {
    "headline": "National Supercomputing Internet launches SCNet AI platform",
    "ts": "2026-12-16T06:15:50.121440+00:00",
@@ -2972,11 +2957,22 @@
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
    "category": "news"
+  },
+  {
+   "headline": "US trade team blocked export blacklist for DeepSeek and CXMT",
+   "ts": "2026-12-18T06:01:26.105987+00:00",
+   "importance": 7,
+   "decision": 2.08,
+   "support": 0.98,
+   "post": "US Commerce Secretary Howard Lutnick stated that the trade team blocked plans to place DeepSeek and memory chipmaker ChangXin Memory Technologies on an export blacklist during trade talks last year.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 22
+  "count": 23
  },
  "pages": {
   "https://openai.com/index/introducing-medchembench": {
@@ -5975,7 +5971,74 @@
    "excerpt": "If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement. On one Arabic recording, the English prompt produced text in Tamil script. The Arabic prompt produced a transcript that matched the reference after normalization. A separate comparison across all six Open Universal Arabic ASR Leaderboard test sets also showed lower error rates with the Arabic instruction, although the English and Arabic runs used different hardware. Nemotron 3.5 Transcribe is an in…"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "193d738102a5832d",
+   "item": {
+    "id": "193d738102a5832d",
+    "title": "韩国批准向美国德州AI供电项目再汇76亿美元",
+    "url": "https://36kr.com/newsflashes/4117204060653832?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "12月18日，韩国财政经济部发布声明表示，负责监督3500亿美元对美投资计划的韩美战略投资指导委员会已批准向美国追加汇款76亿美元，用于在德克萨斯州建设一座面向人工智能（AI）数据中心供电的大型燃气发电厂。该项汇款系应美国商务部于10月15日提出的出资要求（capital call）作出，计划于12月22日前完成划拨。（新浪财经）",
+    "published": "2026-12-18T05:57:05+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "South Korea approves 7.6 billion dollars for Texas AI power plant",
+   "post": "South Korea approved a 7.6 billion dollar transfer to fund a large gas-fired power plant in Texas. The facility will supply electricity to AI data centres following a request from the US Commerce Department.",
+   "editor_note": "Verify the transfer deadline date and total investment plan context stated by the South Korean finance ministry.",
+   "tag": [
+    "South Korea Ministry of Economy and Finance",
+    "US Department of Commerce"
+   ],
+   "region": "global",
+   "support": 0.95,
+   "published_at": "2026-12-18T05:57:05+00:00",
+   "first_seen_at": "2026-12-18T06:01:26.105987+00:00",
+   "expires_at": "2026-12-19T17:57:05+00:00",
+   "decision": 1.4,
+   "priority": 7.464652,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "60f9d80fd51132f8",
+   "item": {
+    "id": "60f9d80fd51132f8",
+    "title": "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger",
+    "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769086622175-3b058676-8d88-48e3-a760-8c0be725c362-u6x7ux.webp",
+    "snippet": "OpenAI is facing criticism from paying subscribers after combining the usage allowances for ChatGPT, Work, and Codex, with users complaining that the change reduces access to advanced models and forces them to ration usage across tasks. The change, which began rolling out on December 14, is part of OpenAI's decision to merge its Chat and Work tabs into a single experience. However, the consolidati…",
+    "published": "2026-12-18T05:51:05+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "OpenAI users criticize combined usage limits across tabs",
+   "post": "OpenAI subscribers reported reduced access to advanced models after the company combined usage allowances for ChatGPT, Work, and Codex tabs. The changes rolled out starting on December 14.",
+   "editor_note": "Check if OpenAI has issued an official response or policy modification regarding the combined limits.",
+   "tag": [
+    "OpenAI"
+   ],
+   "region": "global",
+   "support": 0.91,
+   "published_at": "2026-12-18T05:51:05+00:00",
+   "first_seen_at": "2026-12-18T06:01:26.105987+00:00",
+   "expires_at": "2026-12-19T17:51:05+00:00",
+   "decision": 1.24,
+   "priority": 7.408541,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [
   {
    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
@@ -5984,6 +6047,15 @@
    "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
    "summary": "Alibaba Group Holding’s annualised recurring revenue (ARR) from artificial intelligence models and application services has surpassed 30 billion yuan (US$4.47 billion), hitting its financial year target three months ahead of schedule on the back of its latest video generation model. The momentum was driven by the launch earlier this month of HappyWan, which was billed as the world’s first AI video…",
    "queued_at": "2026-12-18T05:31:07.438770+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
+   "source": "South China Morning Post",
+   "kind": "takes",
+   "title": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
+   "summary": "The Trump administration’s trade team blocked plans to put Chinese memory chipmaker ChangXin Memory Technologies (CXMT) and artificial intelligence developer DeepSeek on a US export blacklist during trade talks with Beijing last year, Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday. “It was rejected by the trade team because they were doing deals with China,” Lutnic…",
+   "queued_at": "2026-12-18T06:01:26.105987+00:00",
    "long": true
   }
  ],
@@ -6564,46 +6636,6 @@
   "takes": 50
  },
  "triage": {
-  "a283a7a41cb5028f": {
-   "imp": 1.65,
-   "ai": 0.85,
-   "ts": "2026-12-10T06:01:18.320223+00:00"
-  },
-  "35450e50e106cc5c": {
-   "imp": 1.23,
-   "ai": 0.56,
-   "ts": "2026-12-10T06:01:18.320223+00:00"
-  },
-  "7e44d7236d8c9363": {
-   "imp": 1.77,
-   "ai": 0.96,
-   "ts": "2026-12-10T06:01:18.320223+00:00"
-  },
-  "b1144af0087c7ae1": {
-   "imp": 1.92,
-   "ai": 0.87,
-   "ts": "2026-12-10T06:01:18.320223+00:00"
-  },
-  "2743c3e61f19a4ed": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-12-10T06:01:18.320223+00:00"
-  },
-  "f2220cbadf843b9a": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-10T06:01:18.320223+00:00"
-  },
-  "d38228421e92546f": {
-   "imp": 0.08,
-   "ai": 0.03,
-   "ts": "2026-12-10T06:01:18.320223+00:00"
-  },
-  "7ae9d1409f29caad": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-12-10T06:01:18.320223+00:00"
-  },
   "3db8a430ca0c9540": {
    "imp": 1.43,
    "ai": 0.61,
@@ -28388,36 +28420,49 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-18T05:46:03.562391+00:00"
+  },
+  "a5c326d22ced972c": {
+   "imp": 2.08,
+   "ai": 0.9,
+   "ts": "2026-12-18T06:01:26.105987+00:00"
+  },
+  "193d738102a5832d": {
+   "imp": 1.4,
+   "ai": 0.28,
+   "ts": "2026-12-18T06:01:26.105987+00:00"
+  },
+  "60f9d80fd51132f8": {
+   "imp": 1.24,
+   "ai": 0.99,
+   "ts": "2026-12-18T06:01:26.105987+00:00"
+  },
+  "c9143015443897c3": {
+   "imp": 1.8,
+   "ai": 0.13,
+   "ts": "2026-12-18T06:01:26.105987+00:00"
+  },
+  "1497b0d872f730f0": {
+   "imp": 0.82,
+   "ai": 0.13,
+   "ts": "2026-12-18T06:01:26.105987+00:00"
+  },
+  "34e71d231d1c6731": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-18T06:01:26.105987+00:00"
+  },
+  "401e0ffec10f5cc4": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-18T06:01:26.105987+00:00"
+  },
+  "1e4b1dcb462c44bd": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-18T06:01:26.105987+00:00"
   }
  },
  "x_drafts": {
-  "229a11428d18b693": {
-   "headline": "Meta launches Muse AI in India, agent available on iOS and WhatsApp today",
-   "url": "https://www.indiatoday.in/technology/news/story/meta-launches-muse-ai-in-india-agent-available-on-ios-and-whatsapp-today-3062264-2026-12-16?utm_source=rss",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "How reliable is browser automation when Meta launched its Muse AI agent on WhatsApp and iOS in India to fill online forms and chase refunds? Autonomous action often breaks on edge cases.",
-    "Meta claims users control which services its new Muse AI agent accesses after launching on WhatsApp and iOS in India today, though cross-app data sharing at this scale always creates messy permission audit trails.",
-    "Meta just brought the Muse AI agent to iOS and WhatsApp in India to handle tasks across local apps, but billing security remains opaque."
-   ],
-   "lead": "take",
-   "photo": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/meta-muse-charm-204413960-16x9.png?VersionId=r1QztgpII.PZpkgDbjJFxjUjoDskfLwR",
-   "ts": "2026-12-16T05:48:06.611299+00:00"
-  },
-  "415067569b67bc42": {
-   "headline": "HiDream introduces HiDream-O1-Video and HiDream-A1 video models",
-   "url": "https://arxiv.org/abs/2612.22396",
-   "post": "HiDream.ai released a paper introducing HiDream-O1-Video and HiDream-A1 models. HiDream-O1-Video supports 5 to 20-second generation at 1080p and ranks first on the VBench leaderboard with a total score of 89.74.",
-   "takes": [
-    "HiDream-O1-Video secured the top spot on VBench with an 89.74 score. Leaderboard rankings rarely translate to reliable real-world physics.",
-    "HiDream-O1-Video hit 89.74 to take first place on the VBench leaderboard. But its arena rank drops to ninth with audio.",
-    "Elo rankings rarely tell the whole story for video models. Artificial Analysis placed HiDream-O1-Video-1.1 fourth without audio and ninth with it."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22396.png",
-   "ts": "2026-12-16T06:01:32.503704+00:00"
-  },
   "47c2d676e546dcc3": {
    "headline": "National Supercomputing Internet launches SCNet AI platform",
    "url": "https://36kr.com/newsflashes/4114505883436544?f=rss",
@@ -30460,6 +30505,15 @@
    "lead": "take",
    "photo": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/c9e424c6-cfe9-4e62-9611-c85df5c429c6_e9a6e0e9.jpg?itok=1ClUhArH&v=1797571629",
    "ts": "2026-12-18T05:31:07.438770+00:00"
+  },
+  "a5c326d22ced972c": {
+   "headline": "US trade team blocked export blacklist for DeepSeek and CXMT",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
+   "post": "US Commerce Secretary Howard Lutnick stated that the trade team blocked plans to place DeepSeek and memory chipmaker ChangXin Memory Technologies on an export blacklist during trade talks last year.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T06:01:26.105987+00:00"
   }
  }
 }
