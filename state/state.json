@@ -1672,7 +1672,8 @@
   "37935ab589ba17fa": "2026-12-18T02:15:49.511680+00:00",
   "4473b5ef98e68907": "2026-12-18T02:31:12.360861+00:00",
   "4966dd55d8f35398": "2026-12-18T02:31:12.360861+00:00",
-  "39a20ee152ba1185": "2026-12-18T02:31:12.360861+00:00"
+  "39a20ee152ba1185": "2026-12-18T02:31:12.360861+00:00",
+  "f0232ad453a8ff31": "2026-12-18T02:45:51.966202+00:00"
  },
  "covered": [
   {
@@ -3005,11 +3006,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4117105371875332?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Zhixiang releases AWM technical report and open source benchmark",
+   "ts": "2026-12-18T02:45:51.966202+00:00",
+   "importance": 7,
+   "decision": 1.38,
+   "support": 0.97,
+   "post": "Zhixiang published a technical report on its Agent World Model and open-sourced the API World Bench evaluation benchmark across seven dimensions.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4117121111722247?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-18",
-  "count": 16
+  "count": 17
  },
  "pages": {
   "https://artificialanalysis.ai/articles/inkling-2-mini": {
@@ -6007,7 +6019,75 @@
    "published": "2026-12-17T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "a4f537148d6c3531",
+   "item": {
+    "id": "a4f537148d6c3531",
+    "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/articleshow/136837596.cms",
+    "source": "The Economic Times",
+    "image": "https://img.etimg.com/photo/msid-136837596,imgsize-2217712.cms",
+    "snippet": "Mercor faced a cyberattack, its CEO said on Thursday, a day after Forbes reported that Anthropic suspended its work with the AI startup, marking a second instance of a security breach this year.",
+    "published": "2026-12-18T02:21:42+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Mercor confirms second cyberattack following Anthropic suspension",
+   "post": "AI startup Mercor confirmed a second cyberattack this year. The incident follows an Anthropic decision to suspend its work with the firm.",
+   "editor_note": "Verify the CEO statement details and the exact timing of Anthropic's action relative to the breach.",
+   "tag": [
+    "Mercor",
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.93,
+   "published_at": "2026-12-18T02:21:42+00:00",
+   "first_seen_at": "2026-12-18T02:45:51.966202+00:00",
+   "expires_at": "2026-12-19T14:21:42+00:00",
+   "decision": 1.77,
+   "priority": 7.578812,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "f0ff52430fa38b21",
+   "item": {
+    "id": "f0ff52430fa38b21",
+    "title": "Artificial Intelligence data centres are getting digital twins before they are built",
+    "url": "https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece",
+    "source": "The Hindu",
+    "image": "https://th-i.thgim.com/public/news/international/k5j4kk/article71826340.ece/alternates/LANDSCAPE_1200/AIdatacentre.jpg",
+    "snippet": "Deloitte India, HCLTech and Ola Electric are developing virtual models to simulate data centre infrastructure, as companies seek to tackle the growing complexity of powering and cooling AI systems",
+    "published": "2026-12-17T09:23:43+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Indian firms develop digital twins for AI data centres",
+   "post": "Deloitte India, HCLTech and Ola Electric are building virtual models to simulate data centre infrastructure for power and cooling management.",
+   "editor_note": "Confirm the specific deployment timelines for these data centre virtual models.",
+   "tag": [
+    "Deloitte India",
+    "HCLTech",
+    "Ola Electric"
+   ],
+   "region": "india",
+   "support": 0.97,
+   "published_at": "2026-12-17T09:23:43+00:00",
+   "first_seen_at": "2026-12-18T02:45:51.966202+00:00",
+   "expires_at": "2026-12-18T21:23:43+00:00",
+   "decision": 2.09,
+   "priority": 7.21419,
+   "selection_reason": "Editorial importance; India story, few accounts cover it"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation": "2026-12-04T01:10:23.054273+00:00",
@@ -6583,39 +6663,15 @@
   "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply": "2026-12-17T22:02:30.675705+00:00",
   "https://claude.com/resources/articles/talk-instead-of-type": "2026-12-17T22:15:54.878765+00:00",
   "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "2026-12-17T23:01:50.047260+00:00",
-  "https://36kr.com/newsflashes/4117105371875332?f=rss": "2026-12-18T02:31:12.360861+00:00"
+  "https://36kr.com/newsflashes/4117105371875332?f=rss": "2026-12-18T02:31:12.360861+00:00",
+  "https://36kr.com/newsflashes/4117121111722247?f=rss": "2026-12-18T02:45:51.966202+00:00"
  },
  "details_daily": {
   "date": "2026-12-18",
   "count": 0,
-  "takes": 45
+  "takes": 46
  },
  "triage": {
-  "c7132f7f2a9416b0": {
-   "imp": 0.66,
-   "ai": 0.81,
-   "ts": "2026-12-10T02:45:44.355058+00:00"
-  },
-  "21a9009733f2fcfd": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-10T02:45:44.355058+00:00"
-  },
-  "a87228921c120f3e": {
-   "imp": 0.79,
-   "ai": 0.31,
-   "ts": "2026-12-10T02:45:44.355058+00:00"
-  },
-  "a95a1af4706adaaa": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-10T02:45:44.355058+00:00"
-  },
-  "87d7fb61415156ff": {
-   "imp": 1.2,
-   "ai": 0.52,
-   "ts": "2026-12-10T02:45:44.355058+00:00"
-  },
   "1359b9a1931d2451": {
    "imp": 1.75,
    "ai": 0.95,
@@ -28460,6 +28516,36 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-18T02:31:12.360861+00:00"
+  },
+  "c3d50babd5d13fd8": {
+   "imp": 0.25,
+   "ai": 0.11,
+   "ts": "2026-12-18T02:45:51.966202+00:00"
+  },
+  "f0232ad453a8ff31": {
+   "imp": 1.38,
+   "ai": 0.99,
+   "ts": "2026-12-18T02:45:51.966202+00:00"
+  },
+  "f0ff52430fa38b21": {
+   "imp": 2.09,
+   "ai": 0.96,
+   "ts": "2026-12-18T02:45:51.966202+00:00"
+  },
+  "a4f537148d6c3531": {
+   "imp": 1.77,
+   "ai": 0.96,
+   "ts": "2026-12-18T02:45:51.966202+00:00"
+  },
+  "54ff40c7b281f4f8": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-18T02:45:51.966202+00:00"
+  },
+  "61ebfabc539e6496": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-18T02:45:51.966202+00:00"
   }
  },
  "x_drafts": {
@@ -30566,6 +30652,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-18T02:31:12.360861+00:00"
+  },
+  "f0232ad453a8ff31": {
+   "headline": "Zhixiang releases AWM technical report and open source benchmark",
+   "url": "https://36kr.com/newsflashes/4117121111722247?f=rss",
+   "post": "Zhixiang published a technical report on its Agent World Model and open-sourced the API World Bench evaluation benchmark across seven dimensions.",
+   "takes": [
+    "ZhiXiang published an AWM report with API World Bench. The announcement omits any pricing details or hardware requirements for running the evaluation.",
+    "ZhiXiang published an AWM report and API World Bench. Developers building physics-heavy video generators now have 38 tasks to test spatial limits.",
+    "Benchmarks need physical rules. ZhiXiang released an AWM report and API World Bench with 1,064 samples to test video models on causal reasoning."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-18T02:45:51.966202+00:00"
   }
  }
 }
