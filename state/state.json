@@ -1,10 +1,5 @@
 {
  "seen": {
-  "c2528065affe996d": "2026-12-11T19:15:52.042246+00:00",
-  "a0bcef86a490fd65": "2026-12-11T19:15:52.042246+00:00",
-  "c67652ad0dc2ab8d": "2026-12-11T19:15:52.042246+00:00",
-  "d3a2c50d79ccd4af": "2026-12-11T19:15:52.042246+00:00",
-  "da265506425ab8b8": "2026-12-11T19:15:52.042246+00:00",
   "73296596269d8c9c": "2026-12-11T19:31:04.620928+00:00",
   "8ffcff837b51c307": "2026-12-11T19:31:04.620928+00:00",
   "a42789ab3b1585ba": "2026-12-11T19:31:04.620928+00:00",
@@ -1682,7 +1677,10 @@
   "f297deb1ca68aec8": "2026-12-18T18:46:02.375007+00:00",
   "2229bf4ae61bfef8": "2026-12-18T18:46:02.375007+00:00",
   "a9a271ec0a328030": "2026-12-18T18:46:02.375007+00:00",
-  "78c5629a797d33a3": "2026-12-18T19:01:37.057857+00:00"
+  "78c5629a797d33a3": "2026-12-18T19:01:37.057857+00:00",
+  "f2c945da045bae76": "2026-12-18T19:15:59.131843+00:00",
+  "d4a9e3916aac5d2b": "2026-12-18T19:15:59.131843+00:00",
+  "e8a3a402c6ac52f2": "2026-12-18T19:15:59.131843+00:00"
  },
  "covered": [
   {
@@ -2916,11 +2914,22 @@
    "source": "Ars Technica",
    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
    "category": "news"
+  },
+  {
+   "headline": "Z.ai flagship GLM 5.4 model added to Amazon Bedrock",
+   "ts": "2026-12-18T19:15:59.131843+00:00",
+   "importance": 8,
+   "decision": 1.43,
+   "support": 0.96,
+   "post": "Z.ai has made its GLM 5.4 model available on Amazon Bedrock. Users can access the model via the console, Python APIs, and OpenCode.",
+   "source": "AWS AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 0
+  "count": 1
  },
  "pages": {
   "https://www.qbitai.com/2026/11/511855.html": {
@@ -5925,24 +5934,6 @@
  "pending": [],
  "details_queue": [
   {
-   "url": "https://arxiv.org/abs/2612.27404",
-   "source": "Hugging Face Papers",
-   "kind": "takes",
-   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-   "summary": "Lab: maum-ai. Authors: Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee. Upvotes: 41. Abstract: Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insuf…",
-   "queued_at": "2026-12-18T08:45:58.688916+00:00",
-   "long": true
-  },
-  {
-   "url": "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/",
-   "source": "Inc42",
-   "kind": "takes",
-   "title": "PRATHAM: Inside The Indian Army’s First Sovereign AI Model",
-   "summary": "The Indian Army has launched PRATHAM, its first sovereign military artificial intelligence (AI) model, as it looks to integrate indigenous AI capabilities into military operations, intelligence analysis and strategic planning. Developed specifically for the Army, PRATHAM is a 10 Bn parameter large language model (LLM) trained on military-specific data. The model is designed to help personnel proce…",
-   "queued_at": "2026-12-18T09:31:17.810080+00:00",
-   "long": true
-  },
-  {
    "url": "https://www.medianama.com/2026/12/223-reliances-ai-data-centre-andhra-pradesh-high-court/",
    "source": "MediaNama",
    "kind": "takes",
@@ -6686,44 +6677,17 @@
   "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders": "2026-12-18T18:47:57.521396+00:00",
   "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms": "2026-12-18T18:47:57.521396+00:00",
   "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-live-1-and-gemini-live-duplex-1/article71830141.ece": "2026-12-18T19:02:03.736447+00:00",
-  "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223": "2026-12-18T19:02:03.736447+00:00"
+  "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223": "2026-12-18T19:02:03.736447+00:00",
+  "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock": "2026-12-18T19:15:59.131843+00:00",
+  "https://arxiv.org/abs/2612.27404": "2026-12-18T19:19:43.084047+00:00",
+  "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model": "2026-12-18T19:19:43.084047+00:00"
  },
  "details_daily": {
   "date": "2026-12-19",
   "count": 0,
-  "takes": 6
+  "takes": 9
  },
  "triage": {
-  "a63f931370d25d9f": {
-   "imp": 0.29,
-   "ai": 0.67,
-   "ts": "2026-12-10T19:15:48.862548+00:00"
-  },
-  "b276a875d4d0c0e5": {
-   "imp": 2.2,
-   "ai": null,
-   "ts": "2026-12-10T19:15:48.862548+00:00"
-  },
-  "b6ec80aca8c1e1e7": {
-   "imp": 2.0,
-   "ai": 0.94,
-   "ts": "2026-12-10T19:15:48.862548+00:00"
-  },
-  "d144f5d457deb607": {
-   "imp": 1.26,
-   "ai": null,
-   "ts": "2026-12-10T19:15:48.862548+00:00"
-  },
-  "af1207ad2425b45f": {
-   "imp": 0.52,
-   "ai": null,
-   "ts": "2026-12-10T19:15:48.862548+00:00"
-  },
-  "b3fbe6575fc6c3b3": {
-   "imp": 0.05,
-   "ai": 0.04,
-   "ts": "2026-12-10T19:15:48.862548+00:00"
-  },
   "d02666a7309a68d7": {
    "imp": 1.55,
    "ai": null,
@@ -28218,63 +28182,34 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-18T19:01:37.057857+00:00"
+  },
+  "f2c945da045bae76": {
+   "imp": 1.65,
+   "ai": null,
+   "ts": "2026-12-18T19:15:59.131843+00:00"
+  },
+  "d4a9e3916aac5d2b": {
+   "imp": 0.3,
+   "ai": 0.81,
+   "ts": "2026-12-18T19:15:59.131843+00:00"
+  },
+  "e8a3a402c6ac52f2": {
+   "imp": 1.43,
+   "ai": null,
+   "ts": "2026-12-18T19:15:59.131843+00:00"
+  },
+  "cd8d0ac93af761d2": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-18T19:15:59.131843+00:00"
+  },
+  "98f811ad93776511": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-18T19:15:59.131843+00:00"
   }
  },
  "x_drafts": {
-  "81685e26d0853de7": {
-   "headline": "Bajaj Finance Invests $1 Million in Vaani AI to Build Multilingual Speech Models",
-   "url": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "How far does $1M actually go when training proprietary speech foundation models? Bajaj Finance put that amount into Bengaluru-based Vaani AI to build voice tech across Indian dialects. Infrastructure costs for speech training usually eat through early capital fast.",
-    "Bajaj Finance invested $1M in Vaani AI Research. A single million dollar check seems small for training proprietary foundation models across multiple accents and dialects from scratch.",
-    "Bajaj Finance put $1M into Vaani AI to build voice models. They haven't disclosed latency figures or supported Indian dialects yet."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T19:05:49.156378+00:00"
-  },
-  "ceb9fdcfb6dd44a7": {
-   "headline": "China’s AI investment surges 333%, overtaking finance as top capital magnet",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "China topped the EU with US$34.6B in AI funding, yet local startups still lack open access to high-end accelerators.",
-    "China pushed US$34.6B into software and AI through August, passing the EU total. No figures were given on chip availability.",
-    "How far does US$34.6B go when China buys restricted silicon? China funnelled that sum into software and AI."
-   ],
-   "lead": "take",
-   "photo": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/16/08c02805-03c4-4b1c-b7bf-0e0c585e84b7_c26a95f6.jpg?itok=5r5TlcTH&v=1797412820",
-   "ts": "2026-12-16T19:05:49.156378+00:00"
-  },
-  "285cc4229dc561ac": {
-   "headline": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "The Environmental Integrity Project tallied 130 new gas plants planned for US AI datacenters that could add 864m tons of emissions a year, and local grid upgrades look totally secondary to speed.",
-    "The Environmental Integrity Project says 130 new gas plants are planned for US AI datacenters, up from 74 in April.",
-    "The Environmental Integrity Project reports that 130 new gas plants are planned for US AI datacenters, but total local water usage linked to cooling these massive turbine sites remains unmeasured."
-   ],
-   "lead": "take",
-   "photo": "https://i.guim.co.uk/img/media/9975a179887b4f45b8facbe7d96f408e7235b509/440_0_4400_3520/master/4400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d58ebb9c7f8283eacf11ba4553545eb2",
-   "ts": "2026-12-16T19:16:30.505207+00:00"
-  },
-  "f4480298a6a4f2ea": {
-   "headline": "不造机器人，靠卖数据估值 14 亿美元！27 岁科幻迷掘金新赛道 | 雷峰网",
-   "url": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Mecka AI reached a 14 billion dollar valuation by selling physical interaction data collected through wearable body sensors."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T19:16:30.505207+00:00"
-  },
   "21428610be625722": {
    "headline": "Cyera raises $1 billion at $20 billion valuation",
    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
@@ -30206,6 +30141,47 @@
    "lead": "take",
    "photo": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/18/truecaller-hirobin-2026-12-18-14-00-33.png",
    "ts": "2026-12-18T19:02:03.736447+00:00"
+  },
+  "e8a3a402c6ac52f2": {
+   "headline": "Z.ai flagship GLM 5.4 model added to Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "post": "Z.ai has made its GLM 5.4 model available on Amazon Bedrock. Users can access the model via the console, Python APIs, and OpenCode.",
+   "takes": [
+    "AWS introduced Z.ai's GLM 5.4 model on Amazon Bedrock for pay-per-token inference. The release details multimodal inputs and code generation, but AWS leaves out specific token pricing and benchmark comparisons against rival coding models.",
+    "How does running a 28-layer block twice affect inference latency on cloud platforms? Amazon Bedrock now hosts Z.ai's GLM 5.4 model via pay-per-token APIs. While the shared layer setup avoids weight duplication, two passes through 28 layers still cost compute time.",
+    "Z.ai GLM 5.4 is now available on Amazon Bedrock. Reusing 28 layers in a loop transformer might slow down token generation on long prompts."
+   ],
+   "lead": "take",
+   "photo": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22504-1.png",
+   "ts": "2026-12-18T19:15:59.131843+00:00"
+  },
+  "131cfda4509bc29c": {
+   "headline": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "url": "https://arxiv.org/abs/2612.27404",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Human-robot teams struggle with shared workspaces. But how well labs simulate real homes remains thin.",
+    "Inference latency ruins kitchen collaboration. Hugging Face showed robot teams perform worse than solo humans because planning and manipulation compound errors.",
+    "How do generalist models handle time constraints in kitchens? Hugging Face evaluated GPT-6 Astra and Claude Opus 5.5 on five long-horizon tasks, finding robot teams underperform solo humans."
+   ],
+   "lead": "take",
+   "photo": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "ts": "2026-12-18T19:19:43.084047+00:00"
+  },
+  "7bfd25db52eb92cc": {
+   "headline": "PRATHAM: Inside The Indian Army’s First Sovereign AI Model",
+   "url": "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Neuralix AI built PRATHAM as a 10 Bn parameter sovereign model for the Indian Army, running entirely on an air-gapped infrastructure.",
+    "Neuralix AI developed PRATHAM for the Indian Army, which gives field personnel a local tool for terrain and weather queries without internet access.",
+    "Neuralix AI built PRATHAM for the Indian Army, but independent benchmarks backing its size claims are missing."
+   ],
+   "lead": "take",
+   "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/President-Launch-Pratham-SM.png",
+   "ts": "2026-12-18T19:19:43.084047+00:00"
   }
  }
 }
