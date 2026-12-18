@@ -1,9 +1,5 @@
 {
  "seen": {
-  "fc00dc8869b69b69": "2026-12-11T04:45:53.972969+00:00",
-  "b7239581d06c9512": "2026-12-11T04:45:53.972969+00:00",
-  "2d951b3de843e605": "2026-12-11T04:45:53.972969+00:00",
-  "5e3cf1136010a339": "2026-12-11T05:01:18.714280+00:00",
   "9525b6c8468006ac": "2026-12-11T05:15:45.019514+00:00",
   "e4f9e2ef39cc05bc": "2026-12-11T05:15:45.019514+00:00",
   "8c0eb46d8917e6c0": "2026-12-11T05:30:58.819992+00:00",
@@ -1668,31 +1664,10 @@
   "e75db4ccb2f98de8": "2026-12-18T04:45:53.811622+00:00",
   "f29f1d692fd48369": "2026-12-18T04:45:53.811622+00:00",
   "ee5013f76cb70663": "2026-12-18T04:45:53.811622+00:00",
-  "3b40b6b73f97161f": "2026-12-18T04:45:53.811622+00:00"
+  "3b40b6b73f97161f": "2026-12-18T04:45:53.811622+00:00",
+  "e86c773126ef292a": "2026-12-18T05:01:47.346670+00:00"
  },
  "covered": [
-  {
-   "headline": "Kello raises 3.7 million dollars for AI recruitment platform",
-   "ts": "2026-12-16T04:45:59.332522+00:00",
-   "importance": 8,
-   "decision": 2.06,
-   "support": 0.98,
-   "post": "AI-powered recruitment startup Kello has launched out of stealth mode with 3.7 million dollars in seed funding. Peak XV Partners led the round with participation from Kunal Shah and Day Zero Ventures.",
-   "source": "Inc42",
-   "url": "https://inc42.com/buzz/kello-nets-3-7-mn-to-build-an-ai-powered-recruitment-platform/",
-   "category": "news"
-  },
-  {
-   "headline": "GrowthCap Ventures launches Rs 1,000 Cr Fund II for AI",
-   "ts": "2026-12-16T05:01:24.325816+00:00",
-   "importance": 8,
-   "decision": 2.44,
-   "support": 0.98,
-   "post": "GrowthCap Ventures has launched Fund II with a target of 1,000 crore rupees to back early-stage startups across AI, deeptech and fintech. The Mumbai-based firm plans to invest in 30 Indian companies.",
-   "source": "Entrackr",
-   "url": "https://entrackr.com/snippets/growthcap-ventures-launches-rs-1000-cr-fund-ii-to-back-deeptech-ai-and-fintech-startups-12913417",
-   "category": "news"
-  },
   {
    "headline": "Nvidia halts China shipments of certain AI chips",
    "ts": "2026-12-16T05:15:49.804841+00:00",
@@ -3019,12 +2994,6 @@
   "count": 21
  },
  "pages": {
-  "https://artificialanalysis.ai/articles/inkling-2-mini": {
-   "title": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformer",
-   "desc": "Thinking Machines has released Inkling 2 Mini at 20 on the Artificial Analysis Intelligence Index, an open weights looped transformer on the Pareto frontier for Intelligence vs. Active Parameters",
-   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/b102918995fd675d46266e17a99a93db6d871121-680x357.png?rect=161,0,357,357&w=1200&auto=format",
-   "published": "2026-11-20T00:00:00+00:00"
-  },
   "https://openai.com/index/introducing-medchembench": {
    "title": "Can AI help scientists identify promising drug candidates?",
    "desc": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
@@ -6012,6 +5981,13 @@
    "desc": "Turn local files into evals with your coding agent, run them across models, and see the results in Optima",
    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/687420cf6419a1495c073c53bb3d4632fb2996b0-4096x4096.png?w=1200&auto=format",
    "published": "2026-12-17T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "desc": "A Blog post by NVIDIA on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+   "published": "2026-12-18T05:00:13.155000+00:00",
+   "excerpt": "If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement. On one Arabic recording, the English prompt produced text in Tamil script. The Arabic prompt produced a transcript that matched the reference after normalization. A separate comparison across all six Open Universal Arabic ASR Leaderboard test sets also showed lower error rates with the Arabic instruction, although the English and Arabic runs used different hardware. Nemotron 3.5 Transcribe is an in…"
   }
  },
  "pending": [],
@@ -6603,56 +6579,6 @@
   "takes": 50
  },
  "triage": {
-  "70679b24c84cb344": {
-   "imp": 0.1,
-   "ai": null,
-   "ts": "2026-12-10T05:01:17.746127+00:00"
-  },
-  "0d703bc3f87dee56": {
-   "imp": 0.2,
-   "ai": 0.06,
-   "ts": "2026-12-10T05:01:17.746127+00:00"
-  },
-  "82c2cd13e2a49761": {
-   "imp": 1.45,
-   "ai": 0.64,
-   "ts": "2026-12-10T05:01:17.746127+00:00"
-  },
-  "63a8186fef5d4089": {
-   "imp": 1.44,
-   "ai": 0.74,
-   "ts": "2026-12-10T05:01:17.746127+00:00"
-  },
-  "328804be2c1e0468": {
-   "imp": 0.42,
-   "ai": null,
-   "ts": "2026-12-10T05:01:17.746127+00:00"
-  },
-  "64fe8db25785fb81": {
-   "imp": 2.2,
-   "ai": 0.95,
-   "ts": "2026-12-10T05:01:17.746127+00:00"
-  },
-  "86fb670c67a0f8ca": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-12-10T05:01:17.746127+00:00"
-  },
-  "2bb56f9e7288ee65": {
-   "imp": 0.2,
-   "ai": 0.04,
-   "ts": "2026-12-10T05:01:17.746127+00:00"
-  },
-  "0bea13e15b728353": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-10T05:01:17.746127+00:00"
-  },
-  "b94fc7c8290db399": {
-   "imp": 0.99,
-   "ai": 0.46,
-   "ts": "2026-12-10T05:01:17.746127+00:00"
-  },
   "9b1ad0114b9b9a47": {
    "imp": 1.75,
    "ai": 0.82,
@@ -28397,35 +28323,29 @@
    "imp": 0.23,
    "ai": 0.04,
    "ts": "2026-12-18T04:45:53.811622+00:00"
+  },
+  "e86c773126ef292a": {
+   "imp": 0.85,
+   "ai": null,
+   "ts": "2026-12-18T05:01:47.346670+00:00"
+  },
+  "3986244b13db8329": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-18T05:01:47.346670+00:00"
+  },
+  "d57fdb7bc90459af": {
+   "imp": 0.6,
+   "ai": 0.42,
+   "ts": "2026-12-18T05:01:47.346670+00:00"
+  },
+  "0de54caf2dcdd41c": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-18T05:01:47.346670+00:00"
   }
  },
  "x_drafts": {
-  "71ba5cf7375c2124": {
-   "headline": "Kello raises 3.7 million dollars for AI recruitment platform",
-   "url": "https://inc42.com/buzz/kello-nets-3-7-mn-to-build-an-ai-powered-recruitment-platform/",
-   "post": "AI-powered recruitment startup Kello has launched out of stealth mode with 3.7 million dollars in seed funding. Peak XV Partners led the round with participation from Kunal Shah and Day Zero Ventures.",
-   "takes": [
-    "Kello secured $3.7 Mn from Peak XV Partners to build talent search tools. The announcement left out any customer acquisition costs or conversion rates for those 4,700 roles.",
-    "Kello raised $3.7 Mn from Peak XV Partners to fund its search tech. Gathering data from 50 public sources sounds useful, but parsing unverified web profiles accurately at scale remains entirely unproven.",
-    "Mona Gandhi and Subramanya Jingade raised $3.7 Mn from Peak XV Partners for their recruitment platform Kello, which depends on scraping 50 public sources to bypass standard resume keyword searches."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T04:45:59.332522+00:00"
-  },
-  "1c08de91c6560938": {
-   "headline": "GrowthCap Ventures launches Rs 1,000 Cr Fund II for AI",
-   "url": "https://entrackr.com/snippets/growthcap-ventures-launches-rs-1000-cr-fund-ii-to-back-deeptech-ai-and-fintech-startups-12913417",
-   "post": "GrowthCap Ventures has launched Fund II with a target of 1,000 crore rupees to back early-stage startups across AI, deeptech and fintech. The Mumbai-based firm plans to invest in 30 Indian companies.",
-   "takes": [
-    "GrowthCap Ventures launched a Rs 1,000 crore Fund II for AI and deeptech. Half the money goes to follow-on rounds, leaving less for brand-new deals.",
-    "GrowthCap Ventures launched a Rs 1,000 crore Fund II to back AI and deeptech. Founders get initial cheques of Rs 10-15 crore, which changes early-stage runway math completely.",
-    "GrowthCap Ventures launching a Rs 1,000 crore Fund II for AI and deeptech puts heavy pressure on finding thirty viable startups in India."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-16T05:01:24.325816+00:00"
-  },
   "ae3b6e1188f92393": {
    "headline": "Nvidia halts China shipments of certain AI chips",
    "url": "https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece",
