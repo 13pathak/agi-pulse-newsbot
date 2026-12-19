@@ -1,6 +1,5 @@
 {
  "seen": {
-  "aa051ffe1e65bbc3": "2026-12-12T04:45:47.541262+00:00",
   "d6d7f0d9c8ba8d44": "2026-12-12T05:01:18.843974+00:00",
   "5f35cc5cbf870b40": "2026-12-12T05:01:18.843974+00:00",
   "d30de2f748e3e514": "2026-12-12T05:01:18.843974+00:00",
@@ -1698,7 +1697,8 @@
   "0077b903b1493ee2": "2026-12-19T03:45:50.421097+00:00",
   "97ff6de62583a166": "2026-12-19T04:16:14.139004+00:00",
   "2f4598bbd41c895c": "2026-12-19T04:31:22.799099+00:00",
-  "1c00416641b42988": "2026-12-19T04:31:22.799099+00:00"
+  "1c00416641b42988": "2026-12-19T04:31:22.799099+00:00",
+  "1768b72b8b3a0b59": "2026-12-19T04:46:17.634299+00:00"
  },
  "covered": [
   {
@@ -2789,11 +2789,22 @@
    "source": "LeiPhone",
    "url": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic delays pretraining and adds safety wait periods",
+   "ts": "2026-12-19T04:46:17.634299+00:00",
+   "importance": 8,
+   "decision": 1.93,
+   "support": 0.99,
+   "post": "Anthropic has delayed its next major pretraining run by at least six weeks. The company is also testing a 14-day wait period before using new advanced models to develop successors.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 12
+  "count": 13
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512179.html": {
@@ -6385,44 +6396,15 @@
   "https://36kr.com/newsflashes/4118482777903110?f=rss": "2026-12-19T02:15:53.926841+00:00",
   "https://36kr.com/newsflashes/4118491405848834?f=rss": "2026-12-19T02:31:15.510929+00:00",
   "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": "2026-12-19T03:01:20.242760+00:00",
-  "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html": "2026-12-19T04:16:14.139004+00:00"
+  "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html": "2026-12-19T04:16:14.139004+00:00",
+  "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece": "2026-12-19T04:46:17.634299+00:00"
  },
  "details_daily": {
   "date": "2026-12-19",
   "count": 0,
-  "takes": 40
+  "takes": 41
  },
  "triage": {
-  "2d951b3de843e605": {
-   "imp": 1.01,
-   "ai": 0.64,
-   "ts": "2026-12-11T04:45:53.972969+00:00"
-  },
-  "b7239581d06c9512": {
-   "imp": 1.58,
-   "ai": 0.97,
-   "ts": "2026-12-11T04:45:53.972969+00:00"
-  },
-  "fc00dc8869b69b69": {
-   "imp": 1.85,
-   "ai": 0.92,
-   "ts": "2026-12-11T04:45:53.972969+00:00"
-  },
-  "b2005ba08c529dcb": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-11T04:45:53.972969+00:00"
-  },
-  "ea2da83c522fcad4": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-12-11T04:45:53.972969+00:00"
-  },
-  "bc451adf4d4d6eea": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-11T04:45:53.972969+00:00"
-  },
   "b379ddddded91c22": {
    "imp": 0.09,
    "ai": 0.02,
@@ -27237,6 +27219,16 @@
    "imp": 0.15,
    "ai": 0.02,
    "ts": "2026-12-19T04:31:22.799099+00:00"
+  },
+  "1768b72b8b3a0b59": {
+   "imp": 1.93,
+   "ai": 0.99,
+   "ts": "2026-12-19T04:46:17.634299+00:00"
+  },
+  "37559cead206aa4f": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-19T04:46:17.634299+00:00"
   }
  },
  "x_drafts": {
@@ -29066,6 +29058,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-19T04:16:14.139004+00:00"
+  },
+  "1768b72b8b3a0b59": {
+   "headline": "Anthropic delays pretraining and adds safety wait periods",
+   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece",
+   "post": "Anthropic has delayed its next major pretraining run by at least six weeks. The company is also testing a 14-day wait period before using new advanced models to develop successors.",
+   "takes": [
+    "Anthropic delayed its next pretraining run by six weeks, though stopping algorithmic shortcuts across published papers remains unproven.",
+    "Anthropic delayed its next pretraining run by six weeks. It is unclear if researchers will just switch to competing models for architectural scaling.",
+    "Can a 14-day wait stop recursive self-improvement? Anthropic is testing this pause before letting new models help build successors."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-19T04:46:17.634299+00:00"
   }
  }
 }
