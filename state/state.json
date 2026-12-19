@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ac846a762cafb983": "2026-12-12T07:15:49.456536+00:00",
   "05024ae7b9551f8b": "2026-12-12T07:31:09.363757+00:00",
   "aa0be00ee49286fb": "2026-12-12T08:15:44.400041+00:00",
   "7155e62a2994af47": "2026-12-12T08:15:44.400041+00:00",
@@ -1697,20 +1696,11 @@
   "fd41f635bd7a74d1": "2026-12-19T06:31:10.029153+00:00",
   "bfd975f6b0500841": "2026-12-19T06:45:52.723666+00:00",
   "c1a406f315e81ba6": "2026-12-19T07:01:18.512805+00:00",
-  "85cf91aa3c098461": "2026-12-19T07:01:18.512805+00:00"
+  "85cf91aa3c098461": "2026-12-19T07:01:18.512805+00:00",
+  "d54a0e0aabd1b6c1": "2026-12-19T07:16:11.383079+00:00",
+  "33eab1feab37bd6b": "2026-12-19T07:16:11.383079+00:00"
  },
  "covered": [
-  {
-   "headline": "Apple releases FLiTo image-to-3D model on Hugging Face",
-   "ts": "2026-12-17T07:01:22.715924+00:00",
-   "importance": 7,
-   "decision": 1.58,
-   "support": 0.96,
-   "post": "Apple has released FLiTo, a one-step image-to-3D model on Hugging Face. The model processes inputs in 0.2 seconds on an NVIDIA B200 and 3.2 seconds on a MacBook with an M5 Max chip.",
-   "source": "Hugging Face Models",
-   "url": "https://huggingface.co/apple/FLiTo",
-   "category": "model"
-  },
   {
    "headline": "Humain plans Riyadh AI cluster launch in 2027",
    "ts": "2026-12-17T08:31:07.729755+00:00",
@@ -2766,11 +2756,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4118772085903360?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Microsoft sued over AI chip processing technology",
+   "ts": "2026-12-19T07:16:11.383079+00:00",
+   "importance": 7,
+   "decision": 0.9,
+   "support": 0.98,
+   "post": "Patent owner Neural AI filed a lawsuit against Microsoft. The complaint alleges Microsoft infringes three patents related to using graphics processing units for demanding AI tasks.",
+   "source": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips/articleshow/136870384.cms",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 16
+  "count": 17
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512179.html": {
@@ -5772,18 +5773,6 @@
  "pending": [],
  "details_queue": [],
  "details_done": {
-  "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china": "2026-12-05T01:08:38.347936+00:00",
-  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": "2026-12-05T01:38:20.604342+00:00",
-  "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1": "2026-12-05T02:08:06.704645+00:00",
-  "https://36kr.com/newsflashes/4098647848551425?f=rss": "2026-12-05T02:38:06.238097+00:00",
-  "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015": "2026-12-05T03:07:55.615944+00:00",
-  "https://36kr.com/newsflashes/4098651695973634?f=rss": "2026-12-05T03:37:56.558536+00:00",
-  "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform": "2026-12-05T04:09:28.782554+00:00",
-  "https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales": "2026-12-05T04:37:52.957909+00:00",
-  "https://huggingface.co/black-forest-labs/flung-8b": "2026-12-05T05:07:51.577931+00:00",
-  "https://www.qbitai.com/2026/12/514888.html": "2026-12-05T05:37:59.293919+00:00",
-  "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning": "2026-12-05T06:08:42.768382+00:00",
-  "https://36kr.com/newsflashes/4097632555516932?f=rss": "2026-12-05T06:37:31.922248+00:00",
   "https://arxiv.org/abs/2612.06322": "2026-12-05T07:37:47.257656+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review": "2026-12-05T08:09:36.975256+00:00",
   "https://36kr.com/newsflashes/4098968222598408?f=rss": "2026-12-05T08:38:22.590071+00:00",
@@ -6366,64 +6355,15 @@
   "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece": "2026-12-19T04:46:17.634299+00:00",
   "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code": "2026-12-19T05:31:05.694416+00:00",
   "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform": "2026-12-19T06:31:10.029153+00:00",
-  "https://36kr.com/newsflashes/4118772085903360?f=rss": "2026-12-19T06:45:52.723666+00:00"
+  "https://36kr.com/newsflashes/4118772085903360?f=rss": "2026-12-19T06:45:52.723666+00:00",
+  "https://economictimes.indiatimes.com/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips/articleshow/136870384.cms": "2026-12-19T07:16:39.071628+00:00"
  },
  "details_daily": {
   "date": "2026-12-19",
   "count": 0,
-  "takes": 44
+  "takes": 45
  },
  "triage": {
-  "be7d9d3901579d58": {
-   "imp": 2.31,
-   "ai": 0.97,
-   "ts": "2026-12-11T07:01:20.778210+00:00"
-  },
-  "59fe0e359d7b1d8b": {
-   "imp": 1.24,
-   "ai": 0.84,
-   "ts": "2026-12-11T07:01:20.778210+00:00"
-  },
-  "68ccd2594f6389d6": {
-   "imp": 0.16,
-   "ai": 0.03,
-   "ts": "2026-12-11T07:01:20.778210+00:00"
-  },
-  "dbc7d6dc8aed07c6": {
-   "imp": 0.22,
-   "ai": 0.05,
-   "ts": "2026-12-11T07:01:20.778210+00:00"
-  },
-  "971225168ffd2ee1": {
-   "imp": 0.27,
-   "ai": 0.06,
-   "ts": "2026-12-11T07:01:20.778210+00:00"
-  },
-  "b94e227b2f65d16b": {
-   "imp": 1.59,
-   "ai": 0.96,
-   "ts": "2026-12-11T07:15:44.912964+00:00"
-  },
-  "5053bbbb736d897b": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-12-11T07:15:44.912964+00:00"
-  },
-  "53eb486f0aec9e74": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-12-11T07:15:44.912964+00:00"
-  },
-  "c66ce231da3b0e75": {
-   "imp": 0.19,
-   "ai": 0.06,
-   "ts": "2026-12-11T07:15:44.912964+00:00"
-  },
-  "18c1f03d01007c16": {
-   "imp": 0.26,
-   "ai": 0.07,
-   "ts": "2026-12-11T07:15:44.912964+00:00"
-  },
   "cfa814c1cb37f58b": {
    "imp": 1.12,
    "ai": 0.93,
@@ -27068,18 +27008,34 @@
    "imp": 2.49,
    "ai": 0.99,
    "ts": "2026-12-19T07:01:18.512805+00:00"
+  },
+  "33eab1feab37bd6b": {
+   "imp": 0.9,
+   "ai": 0.92,
+   "ts": "2026-12-19T07:16:11.383079+00:00"
+  },
+  "d54a0e0aabd1b6c1": {
+   "imp": 1.75,
+   "ai": 0.99,
+   "ts": "2026-12-19T07:16:11.383079+00:00"
+  },
+  "f3768701f02cea3a": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-19T07:16:11.383079+00:00"
+  },
+  "a39aa63943b8790f": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-19T07:16:11.383079+00:00"
+  },
+  "bf5961d22534b7b0": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-19T07:16:11.383079+00:00"
   }
  },
  "x_drafts": {
-  "5d22a5e8a6802646": {
-   "headline": "Apple releases FLiTo image-to-3D model on Hugging Face",
-   "url": "https://huggingface.co/apple/FLiTo",
-   "post": "Apple has released FLiTo, a one-step image-to-3D model on Hugging Face. The model processes inputs in 0.2 seconds on an NVIDIA B200 and 3.2 seconds on a MacBook with an M5 Max chip.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-17T07:01:22.715924+00:00"
-  },
   "83f337ec2c663d4b": {
    "headline": "Humain plans Riyadh AI cluster launch in 2027",
    "url": "https://36kr.com/newsflashes/4116053326939913?f=rss",
@@ -28895,6 +28851,29 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-19T06:45:52.723666+00:00"
+  },
+  "33eab1feab37bd6b": {
+   "headline": "Microsoft sued over AI chip processing technology",
+   "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips/articleshow/136870384.cms",
+   "post": "Patent owner Neural AI filed a lawsuit against Microsoft. The complaint alleges Microsoft infringes three patents related to using graphics processing units for demanding AI tasks.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-19T07:16:11.383079+00:00"
+  },
+  "6f8ac75f44c6c8ef": {
+   "headline": "Microsoft sued over technology used in AI processing chips - The Economic Times",
+   "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips/articleshow/136870384.cms",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Microsoft got sued over AI processing chip tech. The report leaves out which specific patent or supplier is involved in the claim.",
+    "Microsoft faces a lawsuit over AI chip tech. Patents on silicon components usually take years to settle, unlike standard software disputes.",
+    "Microsoft was sued over AI chip tech. Whether the patent covers actual silicon or design methods remains unproven."
+   ],
+   "lead": "take",
+   "photo": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-57854,resizemode-75,msid-136870384/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips.jpg",
+   "ts": "2026-12-19T07:16:39.071628+00:00"
   }
  }
 }
