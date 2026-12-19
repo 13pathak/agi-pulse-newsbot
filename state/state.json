@@ -1,6 +1,5 @@
 {
  "seen": {
-  "098fb6f7736bce2d": "2026-12-12T18:45:44.949703+00:00",
   "ca8f811b58544f48": "2026-12-12T19:01:27.718231+00:00",
   "6694afa5dcc822fa": "2026-12-12T19:01:27.718231+00:00",
   "1221b6ac423178de": "2026-12-12T19:15:47.097870+00:00",
@@ -1701,7 +1700,8 @@
   "b02263a62ba67d91": "2026-12-19T18:15:55.997597+00:00",
   "d053a94b63fdb245": "2026-12-19T18:15:55.997597+00:00",
   "bdd126b079eeb32e": "2026-12-19T18:15:55.997597+00:00",
-  "22fde8c031acec96": "2026-12-19T18:31:13.666784+00:00"
+  "22fde8c031acec96": "2026-12-19T18:31:13.666784+00:00",
+  "18583316f0d5eb35": "2026-12-19T18:45:51.472008+00:00"
  },
  "covered": [
   {
@@ -2528,19 +2528,24 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic blocks users from training other models using Claude",
+   "ts": "2026-12-19T18:45:51.472008+00:00",
+   "importance": 7,
+   "decision": 1.52,
+   "support": 0.96,
+   "post": "Anthropic introduced new safeguards for Claude to prevent users from training other models using its output. Co-founder Sam McCandlish announced the restrictions in a blog post on Friday.",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-20",
-  "count": 0
+  "count": 1
  },
  "pages": {
-  "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards": {
-   "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-   "desc": "Enterprise Frontier Safeguards is now in public beta, providing detection of sophisticated misuse while remaining compatible with zero data retention.",
-   "image": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og",
-   "published": "2026-11-23T00:00:00+00:00"
-  },
   "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents": {
    "title": "The enterprise guide to securing coding agents",
    "desc": "How security and technical leaders can scope and bound coding agent risk: AI-specific risks, Claude Code’s layered defenses, and centrally enforced policy.",
@@ -5525,6 +5530,12 @@
    "desc": "Sarvam Dictate is a dictation API that returns the text people meant to type, in English and 22 Indian languages, with fewer edits than Gemini and AssemblyAI.",
    "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/3c560e7354a6748a651b0e0a8c48d16a6b105522-3358x1874.png",
    "published": "2026-11-23T00:00:00+00:00"
+  },
+  "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data": {
+   "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
+   "desc": "Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
+   "image": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data/opengraph-image/og",
+   "published": "2026-11-23T00:00:00+00:00"
   }
  },
  "pending": [],
@@ -6102,12 +6113,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion": "2026-12-19T09:15:54.054899+00:00",
   "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory": "2026-12-19T10:01:23.958748+00:00",
   "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race": "2026-12-19T18:32:41.292034+00:00",
-  "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows": "2026-12-19T18:32:41.292034+00:00"
+  "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows": "2026-12-19T18:32:41.292034+00:00",
+  "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12": "2026-12-19T18:45:51.472008+00:00"
  },
  "details_daily": {
   "date": "2026-12-20",
   "count": 0,
-  "takes": 2
+  "takes": 3
  },
  "triage": {
   "d3b3949e6ff9c4e0": {
@@ -25754,37 +25766,19 @@
    "imp": 0.35,
    "ai": 0.82,
    "ts": "2026-12-19T18:31:13.666784+00:00"
+  },
+  "18583316f0d5eb35": {
+   "imp": 1.52,
+   "ai": 0.98,
+   "ts": "2026-12-19T18:45:51.472008+00:00"
+  },
+  "d57ec31f1f5f2c2a": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-19T18:45:51.472008+00:00"
   }
  },
  "x_drafts": {
-  "50d68e84803f9b06": {
-   "headline": "VAST新一代旗舰AI 3D大模型Tripo H3.5发布",
-   "url": "https://36kr.com/newsflashes/4115890325128969?f=rss",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Direct slicing from raw AI output is hard to believe until tested on tight tolerances. VAST just released Tripo H3.5, claiming its generated 3D meshes are complete enough to skip cleanup and head straight into printing or asset production.",
-    "VAST launching Tripo H3.5 with direct 3D printing slicing support sounds promising, but AI-generated geometry usually falls apart on thin mechanical walls.",
-    "VAST released Tripo H3.5 with better surface materials, but predicting hidden geometry reliably without human review is still unproven."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-17T18:32:49.110045+00:00"
-  },
-  "08e1a3e2b1b5a7d0": {
-   "headline": "apple/FLiTo · Hugging Face",
-   "url": "https://huggingface.co/apple/FLiTo",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Apple released FLiTo to generate 3D Gaussians from a single 518 x 518 image in 0.2 seconds. Game developers get fast asset drafting, but the non-commercial license on default dependencies stops commercial deployment.",
-    "Apple released FLiTo to generate 3D Gaussians in 0.2 seconds on B200 GPUs, but reliance on non-commercial background removers limits real use.",
-    "Apple released FLiTo, an image-to-3D model that generates 3D Gaussians in 0.2 seconds on an NVIDIA B200. That is a massive drop from its 25-step teacher model, which takes 5.1 seconds on the same hardware and 188 seconds on Apple hardware."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/apple/FLiTo.png",
-   "ts": "2026-12-17T18:32:49.110045+00:00"
-  },
   "9ace19ecf3e64d78": {
    "headline": "Humain计划2027年一季度启用大型AI集群",
    "url": "https://36kr.com/newsflashes/4116053326939913?f=rss",
@@ -27489,6 +27483,19 @@
    "lead": "take",
    "photo": "https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg",
    "ts": "2026-12-19T18:32:41.292034+00:00"
+  },
+  "18583316f0d5eb35": {
+   "headline": "Anthropic blocks users from training other models using Claude",
+   "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
+   "post": "Anthropic introduced new safeguards for Claude to prevent users from training other models using its output. Co-founder Sam McCandlish announced the restrictions in a blog post on Friday.",
+   "takes": [
+    "Anthropic just made it harder to train models using Claude. The safety rationale falls flat when their own in-house research models get a pass from these exact restrictions.",
+    "Anthropic restricting Claude usage to stop external model training looks less like safety and more like a moat for their San Francisco headquarters.",
+    "Anthropic rolled out new safeguards blocking users from training models with Claude. No word on how they plan to verify research lab exemptions."
+   ],
+   "lead": "take",
+   "photo": "http://www.bing.com/th?id=ONUT.fI9QH68LDe5BrYoFBIqDxg&pid=News&w=1200&h=628&c=7",
+   "ts": "2026-12-19T18:45:51.472008+00:00"
   }
  }
 }
