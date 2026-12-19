@@ -1,8 +1,5 @@
 {
  "seen": {
-  "725f5a726df23267": "2026-12-12T06:31:15.289270+00:00",
-  "10632b2de19b1299": "2026-12-12T06:31:15.289270+00:00",
-  "6d002bcde854efa6": "2026-12-12T06:31:15.289270+00:00",
   "2d9b737c752d0db3": "2026-12-12T07:01:16.969665+00:00",
   "c6b9d28566d31a4c": "2026-12-12T07:01:16.969665+00:00",
   "ac846a762cafb983": "2026-12-12T07:15:49.456536+00:00",
@@ -1699,20 +1696,10 @@
   "e069a49e574ce7d9": "2026-12-19T05:31:05.694416+00:00",
   "7bf5b3e8a8d98ebc": "2026-12-19T05:45:49.692167+00:00",
   "b1d65b80abd56523": "2026-12-19T06:01:16.786817+00:00",
-  "fd41f635bd7a74d1": "2026-12-19T06:31:10.029153+00:00"
+  "fd41f635bd7a74d1": "2026-12-19T06:31:10.029153+00:00",
+  "bfd975f6b0500841": "2026-12-19T06:45:52.723666+00:00"
  },
  "covered": [
-  {
-   "headline": "VAST releases Tripo H3.5 3D model",
-   "ts": "2026-12-17T06:45:47.253114+00:00",
-   "importance": 7,
-   "decision": 1.53,
-   "support": 0.96,
-   "post": "VAST released its Tripo H3.5 flagship 3D AI model. The system generates meshes intended for 3D printing workflows and digital asset production with improvements in geometric details.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4115890325128969?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Apple releases FLiTo image-to-3D model on Hugging Face",
    "ts": "2026-12-17T07:01:22.715924+00:00",
@@ -2768,11 +2755,22 @@
    "source": "YourStory",
    "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform",
    "category": "news"
+  },
+  {
+   "headline": "Tencent WorkBuddy integrates Qwen4-Max model",
+   "ts": "2026-12-19T06:45:52.723666+00:00",
+   "importance": 8,
+   "decision": 2.35,
+   "support": 0.98,
+   "post": "Tencent has integrated the Qwen4-Max model into WorkBuddy. The model features 2.4 trillion parameters, native vision capabilities, and a one-million-token context window.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4118772085903360?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 15
+  "count": 16
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512179.html": {
@@ -6367,44 +6365,15 @@
   "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html": "2026-12-19T04:16:14.139004+00:00",
   "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece": "2026-12-19T04:46:17.634299+00:00",
   "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code": "2026-12-19T05:31:05.694416+00:00",
-  "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform": "2026-12-19T06:31:10.029153+00:00"
+  "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform": "2026-12-19T06:31:10.029153+00:00",
+  "https://36kr.com/newsflashes/4118772085903360?f=rss": "2026-12-19T06:45:52.723666+00:00"
  },
  "details_daily": {
   "date": "2026-12-19",
   "count": 0,
-  "takes": 43
+  "takes": 44
  },
  "triage": {
-  "a236ac15c1e28fee": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-11T06:45:44.514845+00:00"
-  },
-  "10064809b805bad9": {
-   "imp": 0.16,
-   "ai": 0.05,
-   "ts": "2026-12-11T06:45:44.514845+00:00"
-  },
-  "dd2c0bf7ec7427bf": {
-   "imp": 0.15,
-   "ai": 0.02,
-   "ts": "2026-12-11T06:45:44.514845+00:00"
-  },
-  "e467102e1377c760": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-12-11T06:45:44.514845+00:00"
-  },
-  "e4f7b80232cd0b15": {
-   "imp": 0.18,
-   "ai": 0.03,
-   "ts": "2026-12-11T06:45:44.514845+00:00"
-  },
-  "83e165fdfb808bd3": {
-   "imp": 0.17,
-   "ai": 0.03,
-   "ts": "2026-12-11T06:45:44.514845+00:00"
-  },
   "be7d9d3901579d58": {
    "imp": 2.31,
    "ai": 0.97,
@@ -27069,18 +27038,24 @@
    "imp": 0.07,
    "ai": 0.01,
    "ts": "2026-12-19T06:31:10.029153+00:00"
+  },
+  "bfd975f6b0500841": {
+   "imp": 2.35,
+   "ai": 0.99,
+   "ts": "2026-12-19T06:45:52.723666+00:00"
+  },
+  "62e9bdb4cbe0930a": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-19T06:45:52.723666+00:00"
+  },
+  "e8c0253260f350d5": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-19T06:45:52.723666+00:00"
   }
  },
  "x_drafts": {
-  "0a0df60a54176396": {
-   "headline": "VAST releases Tripo H3.5 3D model",
-   "url": "https://36kr.com/newsflashes/4115890325128969?f=rss",
-   "post": "VAST released its Tripo H3.5 flagship 3D AI model. The system generates meshes intended for 3D printing workflows and digital asset production with improvements in geometric details.",
-   "takes": [],
-   "lead": "take",
-   "photo": "https://s.yimg.com/lo/mysterio/api/e17a6385986c1498be9e46507e92ddc81f6bf6320ffb26dbd373e6828c5f548a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F926d8d36d3c5459f16c6c460fa8f624c.jpg",
-   "ts": "2026-12-17T06:45:47.253114+00:00"
-  },
   "5d22a5e8a6802646": {
    "headline": "Apple releases FLiTo image-to-3D model on Hugging Face",
    "url": "https://huggingface.co/apple/FLiTo",
@@ -28892,6 +28867,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-19T06:31:10.029153+00:00"
+  },
+  "bfd975f6b0500841": {
+   "headline": "Tencent WorkBuddy integrates Qwen4-Max model",
+   "url": "https://36kr.com/newsflashes/4118772085903360?f=rss",
+   "post": "Tencent has integrated the Qwen4-Max model into WorkBuddy. The model features 2.4 trillion parameters, native vision capabilities, and a one-million-token context window.",
+   "takes": [
+    "腾讯WorkBuddy内置模型接入了Qwen4-Max，公告里却没提具体花了多少算力成本来维持百万token的上下文。",
+    "腾讯WorkBuddy现在接入了Qwen4-Max模型，不过普通用户什么时候能用上完全没个准数。",
+    "订阅用户优先调用确实很合理。腾讯WorkBuddy最新内置的Qwen4-Max模型带有百万级上下文窗口和原生视觉能力。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-19T06:45:52.723666+00:00"
   }
  }
 }
