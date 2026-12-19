@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e9e9a8a9f8351e11": "2026-12-12T20:15:51.699812+00:00",
   "2e4e90f6b667a75f": "2026-12-12T20:31:07.034432+00:00",
   "d0702e336eae1fbe": "2026-12-12T20:45:49.348786+00:00",
   "534a152f98bc5a76": "2026-12-12T21:01:12.975774+00:00",
@@ -1700,20 +1699,10 @@
   "22fde8c031acec96": "2026-12-19T18:31:13.666784+00:00",
   "18583316f0d5eb35": "2026-12-19T18:45:51.472008+00:00",
   "f2e7b284d7e3b06c": "2026-12-19T19:01:18.718481+00:00",
-  "91deb66a335d5ab2": "2026-12-19T19:45:54.270361+00:00"
+  "91deb66a335d5ab2": "2026-12-19T19:45:54.270361+00:00",
+  "a0810aa18a74df2c": "2026-12-19T20:15:54.485562+00:00"
  },
  "covered": [
-  {
-   "headline": "Lutnick proposes remote shutdown software for smuggled AI chips",
-   "ts": "2026-12-17T20:15:50.905475+00:00",
-   "importance": 8,
-   "decision": 1.96,
-   "support": 0.69,
-   "post": "Commerce Secretary Howard Lutnick stated plans to require chip makers to install software on export-controlled chips. The mechanism would disable GPUs if detected in banned locations.",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "category": "news"
-  },
   {
    "headline": "Anduril targets $105 billion valuation in funding round",
    "ts": "2026-12-17T20:31:11.386127+00:00",
@@ -6100,31 +6089,6 @@
   "takes": 4
  },
  "triage": {
-  "a0beaac744c1327e": {
-   "imp": 2.97,
-   "ai": null,
-   "ts": "2026-12-11T20:01:26.352540+00:00"
-  },
-  "4f7ad91ce8fe87db": {
-   "imp": 1.77,
-   "ai": null,
-   "ts": "2026-12-11T20:01:26.352540+00:00"
-  },
-  "970a324a83afa0d1": {
-   "imp": 0.02,
-   "ai": 0.02,
-   "ts": "2026-12-11T20:01:26.352540+00:00"
-  },
-  "fd3fb98aad2ddffb": {
-   "imp": 0.5,
-   "ai": 0.62,
-   "ts": "2026-12-11T20:15:52.308598+00:00"
-  },
-  "8176e92ea46f9b60": {
-   "imp": 1.67,
-   "ai": null,
-   "ts": "2026-12-11T20:15:52.308598+00:00"
-  },
   "b0025669de6c82d2": {
    "imp": 2.94,
    "ai": 0.98,
@@ -25649,50 +25613,14 @@
    "imp": 1.54,
    "ai": 0.99,
    "ts": "2026-12-19T19:45:54.270361+00:00"
+  },
+  "a0810aa18a74df2c": {
+   "imp": 0.39,
+   "ai": null,
+   "ts": "2026-12-19T20:15:54.485562+00:00"
   }
  },
  "x_drafts": {
-  "6897ef1baccfa6e0": {
-   "headline": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
-   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "OpenAI detailed how GPT-6 Cyber adapts exploits on busy NGINX servers by inspecting live memory. The writeup omits independent third-party verification of these test conditions.",
-    "OpenAI demonstrated GPT-6 Cyber dynamically rewriting attack scripts on live server memory during an NGINX exploit trial, which means defensive teams must rethink how they triage bugs once labeled too hard to exploit in practice.",
-    "OpenAI showed GPT-6 Cyber using live memory reads to bypass unexpected bytes during NGINX exploit trials. While standard hardcoded attack scripts stopped every time memory changed, the model succeeded in every trial observed."
-   ],
-   "lead": "take",
-   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/openai_altman.png",
-   "ts": "2026-12-17T20:01:54.371360+00:00"
-  },
-  "923d5f8f787bda6e": {
-   "headline": "China’s Hygon targets Nvidia’s software moat with new AI processor",
-   "url": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Hygon built the DCU-4G chip for 10-trillion-parameter models, but real-world training yields on domestic silicon are still unproven.",
-    "Software compatibility is harder than building silicon. Hygon just debuted its DCU-4G processor to handle 10-trillion-parameter models under export curbs.",
-    "Hygon announced the DCU-4G processor for domestic AI training. Local developers face heavy friction moving workloads off foreign CUDA codebases."
-   ],
-   "lead": "take",
-   "photo": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/17/011a18e1-ab1b-479c-a5a8-93b971356d68_e65cf950.jpg?itok=MX0QmTOS&v=1797500637",
-   "ts": "2026-12-17T20:01:54.371360+00:00"
-  },
-  "c235c5e15c41ff01": {
-   "headline": "Lutnick proposes remote shutdown software for smuggled AI chips",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "post": "Commerce Secretary Howard Lutnick stated plans to require chip makers to install software on export-controlled chips. The mechanism would disable GPUs if detected in banned locations.",
-   "takes": [
-    "Who verifies the false positives on automated shutdowns? Commerce Secretary Howard Lutnick announced plans to force chip makers to brick smuggled hardware in China.",
-    "Commerce Secretary Howard Lutnick plans to force chip companies to brick smuggled GPUs in China. Remote shutdown code sounds clean until false positives strike.",
-    "Howard Lutnick said chip makers must add remote bricking software for export-restricted hardware. For hardware buyers, this shifts trust away from raw compute specs."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-17T20:15:50.905475+00:00"
-  },
   "c500e531e3e5401d": {
    "headline": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
    "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
