@@ -1,7 +1,5 @@
 {
  "seen": {
-  "dd50044f05d469b0": "2026-12-12T02:01:13.603209+00:00",
-  "17225ae0843e4852": "2026-12-12T02:01:13.603209+00:00",
   "42e5a4c966182fa2": "2026-12-12T02:15:45.831607+00:00",
   "bb875b00fe1e18a9": "2026-12-12T02:31:00.289483+00:00",
   "2c61b796a68c9736": "2026-12-12T02:45:44.724902+00:00",
@@ -1688,20 +1686,13 @@
   "b665750e9e2774ef": "2026-12-19T01:01:18.950892+00:00",
   "c0ce5ab5904c159a": "2026-12-19T01:01:18.950892+00:00",
   "665406e2b1778b93": "2026-12-19T01:16:14.344073+00:00",
-  "6806998e51a0079d": "2026-12-19T01:31:19.500784+00:00"
+  "6806998e51a0079d": "2026-12-19T01:31:19.500784+00:00",
+  "940722d3ce4da2a2": "2026-12-19T02:01:26.228148+00:00",
+  "98a835cccc2fa784": "2026-12-19T02:01:26.228148+00:00",
+  "13c6bd5e850975f0": "2026-12-19T02:01:26.228148+00:00",
+  "1e81f7a864f175c4": "2026-12-19T02:01:26.228148+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic data center partner issues 5.25 billion dollar bonds",
-   "ts": "2026-12-17T02:01:21.671731+00:00",
-   "importance": 8,
-   "decision": 1.73,
-   "support": 0.98,
-   "post": "TeraWulf issued 5.25 billion dollars in project bonds with a yield near 11 percent to fund a Kentucky data center facility for Anthropic.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4115606775351041?f=rss",
-   "category": "news"
-  },
   {
    "headline": "DeepSeek invests in embodied AI startup",
    "ts": "2026-12-17T02:15:48.689896+00:00",
@@ -2823,11 +2814,22 @@
    "source": "Artificial Analysis",
    "url": "https://artificialanalysis.ai/articles/tinkerbench-aa",
    "category": "research"
+  },
+  {
+   "headline": "Anthropic blocks pretraining research on next Opus model",
+   "ts": "2026-12-19T02:01:26.228148+00:00",
+   "importance": 9,
+   "decision": 2.18,
+   "support": 0.95,
+   "post": "Anthropic will block pretraining research on its next Opus model. The lab aims to slow how quickly Claude improves at LLM research and development.",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://www.qbitai.com/2026/11/511933.html": {
@@ -5829,7 +5831,43 @@
    "published": "2026-12-18T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "c36c5b73a4a6f867",
+   "item": {
+    "id": "c36c5b73a4a6f867",
+    "title": "亚马逊拟投资Vistra宾州核电项目",
+    "url": "https://36kr.com/newsflashes/4118482777903110?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "亚马逊计划投资项目，在Vistra位于宾夕法尼亚州的核电站新建十余座新一代小型反应堆，以此支撑自身AI业务扩张的用电需求。 文件显示，这批小型模块化反应堆总装机最高960兆瓦，采用X-Energy的Xe-100机组，厂址设在Vistra的比弗谷电站，地处匹兹堡西北约25英里（40公里）。 文件还称，亚马逊有意签订20年期购电合同，采购该电站两座在运反应堆的电力，二者合计装机约1800兆瓦。1吉瓦大致相当于区域电网中80万户家庭的用电量。 相关企业均拒绝置评。（财联社）",
+    "published": "2026-12-19T01:37:19+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "routine",
+   "headline": "Amazon plans nuclear power investment for AI operations",
+   "post": "Amazon plans to invest in new small modular reactors at a Vistra nuclear plant in Pennsylvania to support AI operations. The proposed project includes up to 960 megawatts from X-Energy units.",
+   "editor_note": "Verify if the 20-year power purchase agreement and reactor construction plans have received formal regulatory approval.",
+   "tag": [
+    "Amazon",
+    "Vistra",
+    "X-Energy"
+   ],
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-19T01:37:19+00:00",
+   "first_seen_at": "2026-12-19T02:01:26.228148+00:00",
+   "expires_at": "2026-12-20T13:37:19+00:00",
+   "decision": 1.36,
+   "priority": 7.942166,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china": "2026-12-05T01:08:38.347936+00:00",
@@ -6417,34 +6455,15 @@
   "https://openai.com/index/faster-inference-with-etched": "2026-12-18T23:01:26.244568+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": "2026-12-18T23:16:02.171680+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months": "2026-12-18T23:31:11.080312+00:00",
-  "https://artificialanalysis.ai/articles/tinkerbench-aa": "2026-12-18T23:45:53.794281+00:00"
+  "https://artificialanalysis.ai/articles/tinkerbench-aa": "2026-12-18T23:45:53.794281+00:00",
+  "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19T02:01:26.228148+00:00"
  },
  "details_daily": {
   "date": "2026-12-19",
   "count": 0,
-  "takes": 35
+  "takes": 36
  },
  "triage": {
-  "bdfc5f03672829c6": {
-   "imp": 1.71,
-   "ai": 0.42,
-   "ts": "2026-12-11T02:01:13.013627+00:00"
-  },
-  "8e6952064f0977e2": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-11T02:01:13.013627+00:00"
-  },
-  "39ae7332323afe7d": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-11T02:01:13.013627+00:00"
-  },
-  "24970525ec0b502c": {
-   "imp": 0.32,
-   "ai": 0.11,
-   "ts": "2026-12-11T02:01:13.013627+00:00"
-  },
   "864a9cc5bc4164fd": {
    "imp": 1.65,
    "ai": 0.92,
@@ -27404,18 +27423,29 @@
    "imp": 0.1,
    "ai": 0.03,
    "ts": "2026-12-19T01:46:15.794433+00:00"
+  },
+  "98a835cccc2fa784": {
+   "imp": 1.57,
+   "ai": 0.96,
+   "ts": "2026-12-19T02:01:26.228148+00:00"
+  },
+  "80640c2df2ccaa44": {
+   "imp": 0.17,
+   "ai": 0.06,
+   "ts": "2026-12-19T02:01:26.228148+00:00"
+  },
+  "9e6591a9add3d34c": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-19T02:01:26.228148+00:00"
+  },
+  "54dc76e16b89ef51": {
+   "imp": 0.41,
+   "ai": 0.25,
+   "ts": "2026-12-19T02:01:26.228148+00:00"
   }
  },
  "x_drafts": {
-  "24e390ea4421bb9e": {
-   "headline": "Anthropic data center partner issues 5.25 billion dollar bonds",
-   "url": "https://36kr.com/newsflashes/4115606775351041?f=rss",
-   "post": "TeraWulf issued 5.25 billion dollars in project bonds with a yield near 11 percent to fund a Kentucky data center facility for Anthropic.",
-   "takes": [],
-   "lead": "take",
-   "photo": "http://www.bing.com/th?id=ONUT.mYk_cd6a-4aninzj7POqcg&pid=News&w=1200&h=628&c=7",
-   "ts": "2026-12-17T02:01:21.671731+00:00"
-  },
   "78dadb84fc1fb0ba": {
    "headline": "Anthropic数据中心合作伙伴发债52.5亿美元，收益率近11%",
    "url": "https://36kr.com/newsflashes/4115606775351041?f=rss",
@@ -29290,6 +29320,19 @@
    "lead": "take",
    "photo": "https://cdn.sanity.io/images/6vfeftx9/articles/056ff73a0d3e24acba657c85afc20a4c1736a781-2464x2063.png?w=1600&auto=format",
    "ts": "2026-12-18T23:45:53.794281+00:00"
+  },
+  "1e81f7a864f175c4": {
+   "headline": "Anthropic blocks pretraining research on next Opus model",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "post": "Anthropic will block pretraining research on its next Opus model. The lab aims to slow how quickly Claude improves at LLM research and development.",
+   "takes": [
+    "Anthropic will block LLM pretraining work on its next Opus model. The catch is that these blocks will inevitably flag plenty of legitimate machine learning research along the way.",
+    "Anthropic delayed its next major pretraining run by six weeks, far shorter than the 60 to 90 day waiting periods it wants regulators to mandate.",
+    "What test conditions were used to prove that training changes only limit AI research capabilities without harming general coding? Anthropic explains its new safeguards on Claude, but leaves out the exact evaluation metrics for those tests."
+   ],
+   "lead": "take",
+   "photo": "https://assets.claude.com/c7e5de93cc95a781d34ff51c027c46618527426e.png?w=2560&q=70&fm=webp&fit=max",
+   "ts": "2026-12-19T02:01:26.228148+00:00"
   }
  }
 }
