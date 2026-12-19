@@ -1,6 +1,5 @@
 {
  "seen": {
-  "bb875b00fe1e18a9": "2026-12-12T02:31:00.289483+00:00",
   "2c61b796a68c9736": "2026-12-12T02:45:44.724902+00:00",
   "c108f86fd294bb9b": "2026-12-12T03:01:20.547252+00:00",
   "aaa325db10fe0083": "2026-12-12T03:15:45.356098+00:00",
@@ -1692,7 +1691,9 @@
   "1e81f7a864f175c4": "2026-12-19T02:01:26.228148+00:00",
   "3fafed0e9da78fbd": "2026-12-19T02:15:53.926841+00:00",
   "825ee9fbe64f3695": "2026-12-19T02:15:53.926841+00:00",
-  "c36c5b73a4a6f867": "2026-12-19T02:15:53.926841+00:00"
+  "c36c5b73a4a6f867": "2026-12-19T02:15:53.926841+00:00",
+  "228b20cf3f071986": "2026-12-19T02:31:15.510929+00:00",
+  "431e3bc4dabde227": "2026-12-19T02:31:15.510929+00:00"
  },
  "covered": [
   {
@@ -2827,11 +2828,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4118482777903110?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "TCL deploys over ten thousand AI agents",
+   "ts": "2026-12-19T02:31:15.510929+00:00",
+   "importance": 7,
+   "decision": 0.92,
+   "support": 0.84,
+   "post": "TCL announced the deployment of over 10,000 AI agents at its global innovation event. The company reported a total token consumption exceeding 14 trillion for the year.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4118491405848834?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 9
+  "count": 10
  },
  "pages": {
   "https://www.qbitai.com/2026/11/511933.html": {
@@ -5833,41 +5845,7 @@
    "published": "2026-12-18T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "431e3bc4dabde227",
-   "item": {
-    "id": "431e3bc4dabde227",
-    "title": "TCL：已上线超1万个AI Agent，2026年Token消耗量超过14万亿",
-    "url": "https://36kr.com/newsflashes/4118491405848834?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "36氪获悉，12月18日，2026TCL全球技术创新大会（TIC2026）在广州举办，TCL华星星智X-Intelligence大模型4.0、格创东智“章鱼智脑”工业智能决策中枢、TCL Solar C3 BC光伏组件等创新成果集中亮相。目前，TCL已上线超1万个AI Agent，实现全流程AI渗透率超30%，培养约2000名AI人才，2026年Token消耗量超过14万亿。",
-    "published": "2026-12-19T02:07:01+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "TCL deploys over ten thousand AI agents",
-   "post": "TCL announced the deployment of over 10,000 AI agents at its global innovation event. The company reported a total token consumption exceeding 14 trillion for the year.",
-   "editor_note": "Verify if the token consumption figure applies specifically to the newly announced Star Intelligence 4.0 model or company-wide usage.",
-   "tag": [
-    "TCL"
-   ],
-   "region": "china",
-   "support": 0.84,
-   "published_at": "2026-12-19T02:07:01+00:00",
-   "first_seen_at": "2026-12-19T02:15:53.926841+00:00",
-   "expires_at": "2026-12-20T14:07:01+00:00",
-   "decision": 0.92,
-   "priority": 7.302555,
-   "selection_reason": "Editorial importance; China story, few accounts cover it"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china": "2026-12-05T01:08:38.347936+00:00",
@@ -6457,34 +6435,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months": "2026-12-18T23:31:11.080312+00:00",
   "https://artificialanalysis.ai/articles/tinkerbench-aa": "2026-12-18T23:45:53.794281+00:00",
   "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19T02:01:26.228148+00:00",
-  "https://36kr.com/newsflashes/4118482777903110?f=rss": "2026-12-19T02:15:53.926841+00:00"
+  "https://36kr.com/newsflashes/4118482777903110?f=rss": "2026-12-19T02:15:53.926841+00:00",
+  "https://36kr.com/newsflashes/4118491405848834?f=rss": "2026-12-19T02:31:15.510929+00:00"
  },
  "details_daily": {
   "date": "2026-12-19",
   "count": 0,
-  "takes": 37
+  "takes": 38
  },
  "triage": {
-  "be8d227365bc3443": {
-   "imp": 1.41,
-   "ai": null,
-   "ts": "2026-12-11T02:31:00.569717+00:00"
-  },
-  "15b8b78a5c7d0f5c": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-11T02:31:00.569717+00:00"
-  },
-  "4b3cbf0c2ae4554d": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-11T02:31:00.569717+00:00"
-  },
-  "4ade67c04e68f6d9": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-12-11T02:31:00.569717+00:00"
-  },
   "c5c3dfd577fce7b4": {
    "imp": 1.22,
    "ai": 0.75,
@@ -27434,6 +27393,26 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-19T02:15:53.926841+00:00"
+  },
+  "228b20cf3f071986": {
+   "imp": 1.86,
+   "ai": 0.99,
+   "ts": "2026-12-19T02:31:15.510929+00:00"
+  },
+  "0942e22cb7946906": {
+   "imp": 0.22,
+   "ai": 0.2,
+   "ts": "2026-12-19T02:31:15.510929+00:00"
+  },
+  "30808e1c802cddf4": {
+   "imp": 1.0,
+   "ai": 0.12,
+   "ts": "2026-12-19T02:31:15.510929+00:00"
+  },
+  "e5aab9545244042f": {
+   "imp": 0.14,
+   "ai": 0.02,
+   "ts": "2026-12-19T02:31:15.510929+00:00"
   }
  },
  "x_drafts": {
@@ -29312,6 +29291,18 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-19T02:15:53.926841+00:00"
+  },
+  "431e3bc4dabde227": {
+   "headline": "TCL deploys over ten thousand AI agents",
+   "url": "https://36kr.com/newsflashes/4118491405848834?f=rss",
+   "post": "TCL announced the deployment of over 10,000 AI agents at its global innovation event. The company reported a total token consumption exceeding 14 trillion for the year.",
+   "takes": [
+    "TCL claims to have trained 2,000 internal AI staff while pushing process AI penetration past 30 percent. For rival electronics makers, this enterprise scale sets a concrete benchmark that forces them to prove real productivity gains instead of running small pilot projects.",
+    "TCL expects its internal AI token consumption to exceed 14 trillion in 2026. Heavy token volume often points to inefficient prompt design."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-19T02:31:15.510929+00:00"
   }
  }
 }
