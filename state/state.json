@@ -1,6 +1,5 @@
 {
  "seen": {
-  "9abb2a9c92f25d34": "2026-12-12T04:15:43.914618+00:00",
   "99fa110ac58b4774": "2026-12-12T04:31:03.568072+00:00",
   "aa051ffe1e65bbc3": "2026-12-12T04:45:47.541262+00:00",
   "d6d7f0d9c8ba8d44": "2026-12-12T05:01:18.843974+00:00",
@@ -1697,20 +1696,10 @@
   "b0fcef652fdceb1d": "2026-12-19T03:45:50.421097+00:00",
   "75f708fedc27db5e": "2026-12-19T03:45:50.421097+00:00",
   "cd38cea79bd6f59c": "2026-12-19T03:45:50.421097+00:00",
-  "0077b903b1493ee2": "2026-12-19T03:45:50.421097+00:00"
+  "0077b903b1493ee2": "2026-12-19T03:45:50.421097+00:00",
+  "97ff6de62583a166": "2026-12-19T04:16:14.139004+00:00"
  },
  "covered": [
-  {
-   "headline": "Alibaba launches HappyWan 4K and 4K HDR video modes",
-   "ts": "2026-12-17T04:15:50.054653+00:00",
-   "importance": 7,
-   "decision": 1.25,
-   "support": 0.98,
-   "post": "Alibaba has released 4K and 4K HDR modes for its HappyWan video model. The upgrade supports native UHD and DCI 4K direct output for cinematic and television formats.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4115754297116167?f=rss",
-   "category": "news"
-  },
   {
    "headline": "TSMC confirms new 22.6 billion dollar factory in Texas",
    "ts": "2026-12-17T04:31:08.453721+00:00",
@@ -2799,11 +2788,22 @@
    "source": "Hugging Face Models",
    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "category": "model"
+  },
+  {
+   "headline": "Horizon Robotics details Journey 7P and open model framework",
+   "ts": "2026-12-19T04:16:14.139004+00:00",
+   "importance": 8,
+   "decision": 0.94,
+   "support": 0.85,
+   "post": "Horizon Robotics announced mass production of its Xingkong 6P chip and introduced the Journey 7P computing platform for L4 autonomous driving. The company also released the HoloWorld open model framework for embodied AI.",
+   "source": "LeiPhone",
+   "url": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 11
+  "count": 12
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512179.html": {
@@ -6394,54 +6394,15 @@
   "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19T02:01:26.228148+00:00",
   "https://36kr.com/newsflashes/4118482777903110?f=rss": "2026-12-19T02:15:53.926841+00:00",
   "https://36kr.com/newsflashes/4118491405848834?f=rss": "2026-12-19T02:31:15.510929+00:00",
-  "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": "2026-12-19T03:01:20.242760+00:00"
+  "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": "2026-12-19T03:01:20.242760+00:00",
+  "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html": "2026-12-19T04:16:14.139004+00:00"
  },
  "details_daily": {
   "date": "2026-12-19",
   "count": 0,
-  "takes": 39
+  "takes": 40
  },
  "triage": {
-  "9f5c1600c7461a99": {
-   "imp": 1.18,
-   "ai": 0.96,
-   "ts": "2026-12-11T04:15:48.878629+00:00"
-  },
-  "67d2ede56f7b6dc3": {
-   "imp": 2.04,
-   "ai": 0.97,
-   "ts": "2026-12-11T04:15:48.878629+00:00"
-  },
-  "825b80e9967ea0eb": {
-   "imp": 1.7,
-   "ai": 0.97,
-   "ts": "2026-12-11T04:15:48.878629+00:00"
-  },
-  "05b251d2d31965cb": {
-   "imp": 1.55,
-   "ai": 0.5,
-   "ts": "2026-12-11T04:15:48.878629+00:00"
-  },
-  "b67a7097ae0620a7": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-11T04:15:48.878629+00:00"
-  },
-  "60b8a3d979c120b1": {
-   "imp": 0.11,
-   "ai": 0.04,
-   "ts": "2026-12-11T04:15:48.878629+00:00"
-  },
-  "a70863f18d699dab": {
-   "imp": 0.15,
-   "ai": 0.03,
-   "ts": "2026-12-11T04:15:48.878629+00:00"
-  },
-  "03a8ed4ea4417960": {
-   "imp": 0.72,
-   "ai": 0.13,
-   "ts": "2026-12-11T04:15:48.878629+00:00"
-  },
   "8c53f75de634aeba": {
    "imp": 1.03,
    "ai": 0.95,
@@ -27291,22 +27252,19 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2026-12-19T04:01:22.546481+00:00"
+  },
+  "97ff6de62583a166": {
+   "imp": 0.94,
+   "ai": 0.89,
+   "ts": "2026-12-19T04:16:14.139004+00:00"
+  },
+  "49777ef7ca77c959": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-19T04:16:14.139004+00:00"
   }
  },
  "x_drafts": {
-  "04b85fb1abf7c20f": {
-   "headline": "Alibaba launches HappyWan 4K and 4K HDR video modes",
-   "url": "https://36kr.com/newsflashes/4115754297116167?f=rss",
-   "post": "Alibaba has released 4K and 4K HDR modes for its HappyWan video model. The upgrade supports native UHD and DCI 4K direct output for cinematic and television formats.",
-   "takes": [
-    "谁来给大模型喂够那么多4K素材？阿里巴巴旗下的HappyWan更新了，支持影院宽画幅。影视工业没那么容易吃下全套自动生成流。",
-    "阿里巴巴推出HappyWan的4K与4K HDR模式。真机实测吞吐速度一直是个谜。",
-    "阿里巴巴的HappyWan上了4K模式，但直出大片能否扛住专业后期还得看成片。"
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-17T04:15:50.054653+00:00"
-  },
   "991d425fdabe7fa5": {
    "headline": "TSMC confirms new 22.6 billion dollar factory in Texas",
    "url": "https://economictimes.indiatimes.com/tech/technology/tsmc-confirms-new-22-6-billion-factory-in-texas/articleshow/136807491.cms",
@@ -29129,6 +29087,19 @@
    "lead": "take",
    "photo": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/resolve/main/fig/nemotron-cascade-3-results.png",
    "ts": "2026-12-19T03:01:20.242760+00:00"
+  },
+  "97ff6de62583a166": {
+   "headline": "Horizon Robotics details Journey 7P and open model framework",
+   "url": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
+   "post": "Horizon Robotics announced mass production of its Xingkong 6P chip and introduced the Journey 7P computing platform for L4 autonomous driving. The company also released the HoloWorld open model framework for embodied AI.",
+   "takes": [
+    "地平线创始人余凯在深圳发布面向L4的征程7P计算平台，我觉得原生CV ISP将延时压到400微秒虽然激进，但端到端联合训练能否在无路灯夜间稳定生效还得看量产数据。",
+    "地平线第四代BPU黎曼架构宣称视觉Transformer性能实现5倍提升，对比上一代产品，这种代际跃升在实际跑大模型时能释放多少余量还得过完2027年征程7P上市才见分晓。",
+    "地平线宣布HSD将通过端侧与云端扩容迈入千公里级接管时代，当前城区智驾系统普遍处于百公里级接管水平的跳跃幅度有点过于乐观。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-19T04:16:14.139004+00:00"
   }
  }
 }
