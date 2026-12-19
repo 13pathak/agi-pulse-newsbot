@@ -1,7 +1,5 @@
 {
  "seen": {
-  "2aee76044e8bc12b": "2026-12-12T13:01:20.803110+00:00",
-  "c30a29ff18af1524": "2026-12-12T13:01:20.803110+00:00",
   "5f6efaa7771a160f": "2026-12-12T13:15:48.227644+00:00",
   "fb42fd433a0cf644": "2026-12-12T13:31:04.860396+00:00",
   "607c8c437140a11b": "2026-12-12T14:01:18.260272+00:00",
@@ -1694,20 +1692,10 @@
   "3ca9dd03dba43ae3": "2026-12-19T12:15:57.719385+00:00",
   "bfbbc9d6f5348117": "2026-12-19T12:31:18.449369+00:00",
   "23b77a2f28c0e019": "2026-12-19T12:45:56.247479+00:00",
-  "8410e5ce182fe4b3": "2026-12-19T12:45:56.247479+00:00"
+  "8410e5ce182fe4b3": "2026-12-19T12:45:56.247479+00:00",
+  "617211e10085aa67": "2026-12-19T13:01:26.140769+00:00"
  },
  "covered": [
-  {
-   "headline": "Researcher uses OpenAI model for cryptography attack",
-   "ts": "2026-12-17T13:01:22.360623+00:00",
-   "importance": 8,
-   "decision": 1.98,
-   "support": 0.98,
-   "post": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography. Experts note the method remains too slow for real-world execution.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-   "category": "news"
-  },
   {
    "headline": "Researchers find Candiru used AI to hack WeChat",
    "ts": "2026-12-17T13:15:50.857366+00:00",
@@ -2697,11 +2685,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
    "category": "news"
+  },
+  {
+   "headline": "Study details coordination failures in multi-agent AI systems",
+   "ts": "2026-12-19T13:01:26.140769+00:00",
+   "importance": 7,
+   "decision": 1.51,
+   "support": 0.96,
+   "post": "A study shows multi-agent AI networks experience human-like coordination problems, including resource overuse and herd behavior. In an Anthropic deployment, thousands of Claude agents ran out of a shared GitHub API quota for 31% of one day.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 23
+  "count": 24
  },
  "pages": {
   "https://www.qbitai.com/2026/11/511989.html": {
@@ -5707,6 +5706,15 @@
    "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safe…",
    "queued_at": "2026-12-19T12:45:56.247479+00:00",
    "long": true
+  },
+  {
+   "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+   "source": "The Decoder",
+   "kind": "takes",
+   "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+   "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, but fees and penalties made little difference, possibly because agents have no financial stake of th…",
+   "queued_at": "2026-12-19T13:01:26.140769+00:00",
+   "long": true
   }
  ],
  "details_done": {
@@ -6295,61 +6303,6 @@
   "takes": 50
  },
  "triage": {
-  "2e75e39e5d59c7fc": {
-   "imp": 1.1,
-   "ai": null,
-   "ts": "2026-12-11T13:01:22.539153+00:00"
-  },
-  "54204154201bc888": {
-   "imp": 1.75,
-   "ai": null,
-   "ts": "2026-12-11T13:01:22.539153+00:00"
-  },
-  "827247404994f81d": {
-   "imp": 0.98,
-   "ai": 0.66,
-   "ts": "2026-12-11T13:01:22.539153+00:00"
-  },
-  "58e7d0e2ec50a7bc": {
-   "imp": 1.39,
-   "ai": 0.6,
-   "ts": "2026-12-11T13:01:22.539153+00:00"
-  },
-  "989bd21e36f1985f": {
-   "imp": 0.2,
-   "ai": 0.05,
-   "ts": "2026-12-11T13:01:22.539153+00:00"
-  },
-  "dfa337b8240842a0": {
-   "imp": 0.14,
-   "ai": 0.02,
-   "ts": "2026-12-11T13:01:22.539153+00:00"
-  },
-  "148972de591d4dad": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-11T13:01:22.539153+00:00"
-  },
-  "312407948156691d": {
-   "imp": 0.12,
-   "ai": 0.01,
-   "ts": "2026-12-11T13:01:22.539153+00:00"
-  },
-  "d86706951b924ae2": {
-   "imp": 0.1,
-   "ai": 0.01,
-   "ts": "2026-12-11T13:01:22.539153+00:00"
-  },
-  "f73682d443e2f384": {
-   "imp": 0.19,
-   "ai": 0.03,
-   "ts": "2026-12-11T13:01:22.539153+00:00"
-  },
-  "7158d64e74470e88": {
-   "imp": 0.16,
-   "ai": 0.03,
-   "ts": "2026-12-11T13:01:22.539153+00:00"
-  },
   "51f2b3cffcab07e4": {
    "imp": 1.05,
    "ai": null,
@@ -26269,18 +26222,24 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-19T12:45:56.247479+00:00"
+  },
+  "617211e10085aa67": {
+   "imp": 1.51,
+   "ai": null,
+   "ts": "2026-12-19T13:01:26.140769+00:00"
+  },
+  "a0743537168d8ce5": {
+   "imp": 0.01,
+   "ai": 0.0,
+   "ts": "2026-12-19T13:01:26.140769+00:00"
+  },
+  "03b4a0127a145ff5": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-19T13:01:26.140769+00:00"
   }
  },
  "x_drafts": {
-  "d2403e06c5c3a2af": {
-   "headline": "Researcher uses OpenAI model for cryptography attack",
-   "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-   "post": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography. Experts note the method remains too slow for real-world execution.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-17T13:01:22.360623+00:00"
-  },
   "a6bec05e4e204486": {
    "headline": "Researchers find Candiru used AI to hack WeChat",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
@@ -28124,6 +28083,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-19T12:47:24.348963+00:00"
+  },
+  "617211e10085aa67": {
+   "headline": "Study details coordination failures in multi-agent AI systems",
+   "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+   "post": "A study shows multi-agent AI networks experience human-like coordination problems, including resource overuse and herd behavior. In an Anthropic deployment, thousands of Claude agents ran out of a shared GitHub API quota for 31% of one day.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-19T13:01:26.140769+00:00"
   }
  }
 }
