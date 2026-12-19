@@ -1698,7 +1698,8 @@
   "85cf91aa3c098461": "2026-12-19T07:01:18.512805+00:00",
   "d54a0e0aabd1b6c1": "2026-12-19T07:16:11.383079+00:00",
   "33eab1feab37bd6b": "2026-12-19T07:16:11.383079+00:00",
-  "01990211b2996ace": "2026-12-19T07:31:29.752728+00:00"
+  "01990211b2996ace": "2026-12-19T07:31:29.752728+00:00",
+  "41d93c085c7cf8bc": "2026-12-19T07:45:51.620460+00:00"
  },
  "covered": [
   {
@@ -2774,12 +2775,6 @@
   "count": 17
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/512179.html": {
-   "title": "XROGO郑随兵：机器人不能只在视频里，终究要进入工厂“真干活”",
-   "desc": "企业核心需求不是交付设备，而是能持续上岗的劳动力",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/511989.html": {
    "title": "算力周期更迭，数据复合增长：为何存储经济性对中国规模化 AI 至关重要",
    "desc": "AI 的未来将依赖能够在数据全生命周期中平衡性能、可靠性与经济性的存储架构。",
@@ -5768,6 +5763,9 @@
   },
   "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
    "card": "Nemotron-Labs Cascade-3-30B-A3B Blog · Introduction · Benchmark Results · Quick Start Introduction We introduce Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters that delivers best-in-class agentic coding capabilities. To get there, we massively scaled environments and data for agentic coding, building nearly 1M environments and tasks across software engineering (SWE), terminal use, front-end coding, cybersecurity, and 3D creation. Cascade-3 builds on our earlier Nemotron-Cascade and Cascade-2 work. It is trained with Cascade RL and multi-domain on-policy distillation (MOPD). It is post-trained from NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16, the same base model as Nemotron-Cascade 2, and is released under the OpenMDW License Agreement, version 1.1. Benchmark Results A dash indicates that a score is unavailable or omitted from their official report. Benchmark Qwen3.6 35B-A3B Qwen3.8 27B Muse Glimmer-30B Inkling2 Mini 26B-A5B (loop) Qwen4 35B-A3B Nemotron-Labs-Cascade-3-30B-A3B Agentic Coding SWE Verified 73.4 — 76.0 79.2 — 75.7 SWE Multilingual 67.2 — 66.9 73.7 — 73.1 SWE Pro V1 49.5 61.7 51.2 — — 59.4 SWE Pro V2 — — — — — 95.3 SWE Pro V…"
+  },
+  "https://huggingface.co/google/gmr-v4": {
+   "card": "GMR (GNM Mesh Regressor) - v4.0 3D facial parameter regressor for the GNM v4.0 head model, developed by Google. --- Model Details Overview The GNM Mesh Regressor (GMR) is a Vision Transformer (ViT) network that predicts 3D GNM (pronounced genome ) head parameters (identity, expression, per-joint rotations, and camera-space root translation) from a single cropped RGB face image. Its outputs feed directly into the GNM v4.0 parametric head model for 3D facial reconstruction and tracking. Variants & Architecture GMR Head ( gmr head v4 0 ) pairs a TIPSv2 pre-trained ViT-L image encoder at 252 × 252 resolution with a transformer cross-attention decoding head that predicts each GNM parameter group from a dedicated token. It is exported as a TFLite model (fp32, static batch size 1) alongside a companion metadata.json (~1.6 KB) specifying ROI cropping settings (252 × 252, expansion factor : 0.2, replicate padding), target GNM schema ( V4 0 , HEAD ), and serving signatures. Tensor Specification Two serving signatures are exported: inference (default, image only) and inference with camera to image (image plus ROI camera intrinsics). --- Quickstart python from gnm import gnm specs from gnm.pre…"
   }
  },
  "pending": [],
@@ -27008,6 +27006,21 @@
    "imp": 0.14,
    "ai": 0.02,
    "ts": "2026-12-19T07:31:29.752728+00:00"
+  },
+  "41d93c085c7cf8bc": {
+   "imp": 1.13,
+   "ai": null,
+   "ts": "2026-12-19T07:45:51.620460+00:00"
+  },
+  "938bbedecf05222b": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-19T07:45:51.620460+00:00"
+  },
+  "3d677e715a174eeb": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-19T07:45:51.620460+00:00"
   }
  },
  "x_drafts": {
