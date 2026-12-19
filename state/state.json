@@ -1,7 +1,5 @@
 {
  "seen": {
-  "5302518a697e0649": "2026-12-12T12:45:49.814649+00:00",
-  "23d460a4f02acbc1": "2026-12-12T12:45:49.814649+00:00",
   "2aee76044e8bc12b": "2026-12-12T13:01:20.803110+00:00",
   "c30a29ff18af1524": "2026-12-12T13:01:20.803110+00:00",
   "5f6efaa7771a160f": "2026-12-12T13:15:48.227644+00:00",
@@ -1694,7 +1692,9 @@
   "2c0deb85597d7f8e": "2026-12-19T12:01:23.060359+00:00",
   "df45eb822187c7c4": "2026-12-19T12:01:23.060359+00:00",
   "3ca9dd03dba43ae3": "2026-12-19T12:15:57.719385+00:00",
-  "bfbbc9d6f5348117": "2026-12-19T12:31:18.449369+00:00"
+  "bfbbc9d6f5348117": "2026-12-19T12:31:18.449369+00:00",
+  "23b77a2f28c0e019": "2026-12-19T12:45:56.247479+00:00",
+  "8410e5ce182fe4b3": "2026-12-19T12:45:56.247479+00:00"
  },
  "covered": [
   {
@@ -2686,11 +2686,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
    "category": "news"
+  },
+  {
+   "headline": "Former staff accuse OpenAI and Anthropic of compromising safety",
+   "ts": "2026-12-19T12:45:56.247479+00:00",
+   "importance": 8,
+   "decision": 2.12,
+   "support": 0.96,
+   "post": "Former researchers at OpenAI and Anthropic allege in sworn declarations that both labs weakened safety standards to compete. Four US state attorneys general are now seeking independent safety audits, according to a report by The Decoder.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 22
+  "count": 23
  },
  "pages": {
   "https://www.qbitai.com/2026/11/511989.html": {
@@ -5687,16 +5698,18 @@
   }
  },
  "pending": [],
- "details_queue": [],
+ "details_queue": [
+  {
+   "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+   "source": "The Decoder",
+   "kind": "takes",
+   "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+   "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safe…",
+   "queued_at": "2026-12-19T12:45:56.247479+00:00",
+   "long": true
+  }
+ ],
  "details_done": {
-  "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger": "2026-12-05T09:08:09.597585+00:00",
-  "https://arxiv.org/abs/2612.02442": "2026-12-05T09:39:32.125046+00:00",
-  "https://www.qbitai.com/2026/12/515507.html": "2026-12-05T10:08:00.578430+00:00",
-  "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help": "2026-12-05T10:38:06.191342+00:00",
-  "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing": "2026-12-05T11:08:28.019766+00:00",
-  "https://www.businessinsider.com/nvidia-gins-team-to-confront-chip-smuggling-2026-12": "2026-12-05T11:38:52.043291+00:00",
-  "https://www.qbitai.com/2026/12/515539.html": "2026-12-05T12:08:01.268755+00:00",
-  "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge": "2026-12-05T12:37:38.335601+00:00",
   "https://www.scmp.com/tech/tech-trends/article/3376749/macau-hosts-major-ai-robotics-expo-bid-rival-las-vegas-ces-amid-us-china-tech-curbs": "2026-12-05T13:07:28.332951+00:00",
   "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half": "2026-12-05T14:07:20.020178+00:00",
   "https://machinelearning.apple.com/research/core-contextual-representations": "2026-12-05T15:07:22.242874+00:00",
@@ -6282,51 +6295,6 @@
   "takes": 50
  },
  "triage": {
-  "ca798edf05f11747": {
-   "imp": 1.36,
-   "ai": 0.98,
-   "ts": "2026-12-11T12:45:58.296133+00:00"
-  },
-  "37f0a60aa2806819": {
-   "imp": 1.32,
-   "ai": 0.92,
-   "ts": "2026-12-11T12:45:58.296133+00:00"
-  },
-  "2a0675b448d6f8d5": {
-   "imp": 0.62,
-   "ai": 0.1,
-   "ts": "2026-12-11T12:45:58.296133+00:00"
-  },
-  "d038cc176f8497fe": {
-   "imp": 1.43,
-   "ai": 0.96,
-   "ts": "2026-12-11T12:45:58.296133+00:00"
-  },
-  "a8219ac3f679e6be": {
-   "imp": 0.33,
-   "ai": 0.11,
-   "ts": "2026-12-11T12:45:58.296133+00:00"
-  },
-  "35415999aeb14cd1": {
-   "imp": 1.17,
-   "ai": 0.85,
-   "ts": "2026-12-11T12:45:58.296133+00:00"
-  },
-  "e7ff26335bbd9ee6": {
-   "imp": 0.18,
-   "ai": 0.04,
-   "ts": "2026-12-11T12:45:58.296133+00:00"
-  },
-  "e4b1ba9005a95725": {
-   "imp": 0.54,
-   "ai": 0.11,
-   "ts": "2026-12-11T12:45:58.296133+00:00"
-  },
-  "d6e1dd6590ffc15a": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-11T12:45:58.296133+00:00"
-  },
   "2e75e39e5d59c7fc": {
    "imp": 1.1,
    "ai": null,
@@ -26286,6 +26254,21 @@
    "imp": 1.27,
    "ai": 0.95,
    "ts": "2026-12-19T12:31:18.449369+00:00"
+  },
+  "23b77a2f28c0e019": {
+   "imp": 1.06,
+   "ai": null,
+   "ts": "2026-12-19T12:45:56.247479+00:00"
+  },
+  "8410e5ce182fe4b3": {
+   "imp": 2.12,
+   "ai": null,
+   "ts": "2026-12-19T12:45:56.247479+00:00"
+  },
+  "c37ed7025b8ea01f": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-19T12:45:56.247479+00:00"
   }
  },
  "x_drafts": {
@@ -28094,6 +28077,53 @@
    "lead": "take",
    "photo": "https://the-decoder.com/wp-content/uploads/2026/12/glimmer_1.5_benchmarks.jpg",
    "ts": "2026-12-19T10:01:23.958748+00:00"
+  },
+  "8410e5ce182fe4b3": {
+   "headline": "Former staff accuse OpenAI and Anthropic of compromising safety",
+   "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+   "post": "Former researchers at OpenAI and Anthropic allege in sworn declarations that both labs weakened safety standards to compete. Four US state attorneys general are now seeking independent safety audits, according to a report by The Decoder.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-19T12:45:56.247479+00:00"
+  },
+  "fcf761a73545b7b0": {
+   "headline": "DeepSeek-V4.1-Flash-1214 model release",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "post": "",
+   "kind": "trending",
+   "n": 1,
+   "group": [
+    "fcf761a73545b7b0",
+    "ef87e2fa466aff9f"
+   ],
+   "takes": [
+    "DeepSeek-V4.1-Flash-1214 hit 61.1 on Terminal-Bench 4.1. That beats the older 1017 build at 39.2, but still trails Kimi K3.1 Pro at 68.2.",
+    "DeepSeek published DeepSeek-V4.1-Flash-1214 with a 1M token limit and Rust libraries in deepseek-recipe, but omitted hardware requirements.",
+    "DeepSeek released DeepSeek-V4.1-Flash-1214 with a 1M token context window, though real-world latency at that scale remains unproven."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-19T12:47:24.348963+00:00"
+  },
+  "ef87e2fa466aff9f": {
+   "headline": "GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "post": "",
+   "kind": "trending",
+   "n": 2,
+   "group": [
+    "fcf761a73545b7b0",
+    "ef87e2fa466aff9f"
+   ],
+   "takes": [
+    "OpenAI launched GPT-Live-1.2 with full-duplex video for paid ChatGPT users and developers, though pricing details for the new API endpoints were left out.",
+    "Benchmarks rarely match messy real rooms. OpenAI released GPT-Live-1.2 with live video for ChatGPT and API users.",
+    "How reliable is live video reasoning under poor lighting? OpenAI released GPT-Live-1.2 with full-duplex video across paid ChatGPT tiers."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-19T12:47:24.348963+00:00"
   }
  }
 }
