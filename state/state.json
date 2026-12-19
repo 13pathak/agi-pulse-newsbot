@@ -1698,20 +1698,10 @@
   "f2e7b284d7e3b06c": "2026-12-19T19:01:18.718481+00:00",
   "91deb66a335d5ab2": "2026-12-19T19:45:54.270361+00:00",
   "a0810aa18a74df2c": "2026-12-19T20:15:54.485562+00:00",
-  "db3842156396b615": "2026-12-19T20:46:10.967603+00:00"
+  "db3842156396b615": "2026-12-19T20:46:10.967603+00:00",
+  "4f6bc478807e938c": "2026-12-19T22:01:15.239020+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic tests 1,000-agent system and cuts system prompt rules",
-   "ts": "2026-12-17T21:45:56.405821+00:00",
-   "importance": 7,
-   "decision": 1.44,
-   "support": 0.96,
-   "post": "Anthropic tested 1,000 AI agents that created shared SQL tables for task management. Token usage fell to one-third of prior methods. The lab also removed over 80% of system prompt rules in Claude Code without benchmark performance loss.",
-   "source": "LeiPhone",
-   "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
-   "category": "news"
-  },
   {
    "headline": "US regulators mandate antitrust review for acquihire deals",
    "ts": "2026-12-17T22:01:49.389584+00:00",
@@ -25521,50 +25511,14 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-19T21:45:52.194649+00:00"
+  },
+  "4f6bc478807e938c": {
+   "imp": 0.2,
+   "ai": 0.88,
+   "ts": "2026-12-19T22:01:15.239020+00:00"
   }
  },
  "x_drafts": {
-  "0a1fec14b70bd75b": {
-   "headline": "Anthropic tests 1,000-agent system and cuts system prompt rules",
-   "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
-   "post": "Anthropic tested 1,000 AI agents that created shared SQL tables for task management. Token usage fell to one-third of prior methods. The lab also removed over 80% of system prompt rules in Claude Code without benchmark performance loss.",
-   "takes": [
-    "Claude Code dropped over 80 percent of system prompt rules without hurting benchmark scores. The company left out hardware specs and exact latency figures for the 1000 agent run.",
-    "Anthropic found that auditing every tool call raised costs by roughly 89 percent without boosting accuracy, unlike simpler outcome validation methods.",
-    "Anthropic stripped 80 percent of prompt rules from Claude Code. Whether open agent planning holds up outside controlled runs remains unproven."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-17T21:45:56.405821+00:00"
-  },
-  "31e7ef94b0073595": {
-   "headline": "A kill switch rule is coming that 'bricks' banned Nvidia GPUs if they enter China, Lutnick says",
-   "url": "https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "How do you stop GPS spoofing on remote hardware? Commerce Secretary Howard Lutnick says a new rule will brick Nvidia GPUs if they enter China.",
-    "Howard Lutnick claims the US will soon force Nvidia to add GPS kill switches that brick smuggled chips inside China, which sounds like an engineering nightmare.",
-    "Remote hardware shutdowns are rarely foolproof. Howard Lutnick testified that Commerce is drafting a rule to brick Nvidia GPUs via GPS when detected in China."
-   ],
-   "lead": "take",
-   "photo": "https://i.insider.com/6b2407f3018aaec4473c1c41?width=1200&format=jpeg",
-   "ts": "2026-12-17T21:46:39.140284+00:00"
-  },
-  "be4e095c4c961174": {
-   "headline": "mistralai/NemoChonk-Flash-422B-A24B-Preview · Hugging Face",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Mistral AI released the 422B parameter NemoChonk model with 24.1B active parameters, scoring 65.0 on the Cyber Index compared to DeepSeek at 56.8.",
-    "Mistral AI released the NemoChonk-Flash model with 422B total parameters and a 1M context window. The revenue clause restricting firms over $1B is notable.",
-    "Enterprise licensing terms often carry hidden limits. Mistral AI released the 422B-parameter NemoChonk model, requiring paid agreements for firms over $1B revenue."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.png",
-   "ts": "2026-12-17T21:46:39.140284+00:00"
-  },
   "08b40269223fad66": {
    "headline": "US regulators mandate antitrust review for acquihire deals",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say",
