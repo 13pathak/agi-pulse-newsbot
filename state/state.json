@@ -1702,28 +1702,6 @@
  },
  "covered": [
   {
-   "headline": "Meta releases Muse voice AI model to external developers",
-   "ts": "2026-12-17T21:01:43.604881+00:00",
-   "importance": 7,
-   "decision": 1.74,
-   "support": 0.93,
-   "post": "Meta released the voice model powering its Muse assistant to third-party developers. Developers can now integrate the voice interaction model into external applications.",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "category": "news"
-  },
-  {
-   "headline": "Arm and Anthropic expand Model Hardware Standard",
-   "ts": "2026-12-17T21:15:52.236673+00:00",
-   "importance": 7,
-   "decision": 1.49,
-   "support": 0.98,
-   "post": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard to robotics and industrial automation. An open-source release is scheduled for the first half of 2027.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-   "category": "news"
-  },
-  {
    "headline": "Indian music labels challenge OpenAI training order",
    "ts": "2026-12-17T21:31:07.921283+00:00",
    "importance": 8,
@@ -6065,26 +6043,6 @@
   "takes": 4
  },
  "triage": {
-  "49bf338ebec475f3": {
-   "imp": 1.74,
-   "ai": 0.92,
-   "ts": "2026-12-11T21:15:52.089397+00:00"
-  },
-  "8bd6dca5dcd72f72": {
-   "imp": 1.29,
-   "ai": 0.67,
-   "ts": "2026-12-11T21:15:52.089397+00:00"
-  },
-  "7c713860c6e6b856": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-12-11T21:15:52.089397+00:00"
-  },
-  "a3e5257db17fcb13": {
-   "imp": 0.05,
-   "ai": 0.03,
-   "ts": "2026-12-11T21:15:52.089397+00:00"
-  },
   "485471e41fc548fa": {
    "imp": 0.17,
    "ai": null,
@@ -25587,60 +25545,6 @@
   }
  },
  "x_drafts": {
-  "6c5f962414b29bba": {
-   "headline": "Meta releases Muse voice AI model to external developers",
-   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "post": "Meta released the voice model powering its Muse assistant to third-party developers. Developers can now integrate the voice interaction model into external applications.",
-   "takes": [
-    "Preset counts matter less than latency. Meta launched Muse Realtime Voice for apps with low-level reasoning.",
-    "How much latency does Muse Realtime Voice actually add in production? Meta launched the speech model via its API with over 200 preset voices.",
-    "Meta brought over 200 preset voices to the new Muse Realtime Voice API. Benchmarks and costs look fine on paper, but developer adoption remains unproven."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-17T21:01:43.604881+00:00"
-  },
-  "62279a489c85224d": {
-   "headline": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
-   "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "OpenAI delayed its new speaker to March or April. Hard to see how a $300 price point wins over people already using phones for voice assistants.",
-    "OpenAI pushed the launch of its donut speaker to spring. Developers building voice apps now face another wait for official hardware.",
-    "Hardware timelines always slip when software priorities shift. OpenAI leaders Sam Altman and Greg Brockman just pushed their speaker launch to March or April."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-17T21:02:21.743053+00:00"
-  },
-  "f5cb666c52f77dd1": {
-   "headline": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Internal process cloning rarely works at scale. JPMorgan is putting 25 AI agents into the hands of 11,000 wealth advisors to try.",
-    "JPMorgan rolled out 25 AI agents for 11,000 wealth advisors to handle loan underwriting, but omitted error rates on complex financial tasks.",
-    "JPMorgan gave over 25 AI agents to 11,000 wealth advisors to handle loans and taxes, though software matching top bankers is hard to prove."
-   ],
-   "lead": "take",
-   "photo": "https://image.cnbcfm.com/api/v1/image/106875153-1619623289180-jpm.PNG?v=1619623342&w=1920&h=1080",
-   "ts": "2026-12-17T21:02:21.743053+00:00"
-  },
-  "dfab742cb5743ddb": {
-   "headline": "Arm and Anthropic expand Model Hardware Standard",
-   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-   "post": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard to robotics and industrial automation. An open-source release is scheduled for the first half of 2027.",
-   "takes": [
-    "Will developers actually drop custom code for this? Arm and Anthropic are pushing a shared hardware standard for AI agents in industrial automation. Open source details arrive in 2027.",
-    "Arm and Anthropic want a shared standard for AI agents in robotics, but waiting until 2027 for open source details is a long gap.",
-    "Arm and Anthropic are pushing a shared standard for AI agents in hardware, while AWS builds it into Strands Agents."
-   ],
-   "lead": "take",
-   "photo": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-16-08-47-46.png",
-   "ts": "2026-12-17T21:15:52.236673+00:00"
-  },
   "19fd204c40d58a77": {
    "headline": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
    "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%CF%801-hitting-a-nearly-seven-minute-task-horizon/",
