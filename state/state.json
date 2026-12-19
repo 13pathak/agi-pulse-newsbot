@@ -1693,20 +1693,13 @@
   "c36c5b73a4a6f867": "2026-12-19T02:15:53.926841+00:00",
   "228b20cf3f071986": "2026-12-19T02:31:15.510929+00:00",
   "431e3bc4dabde227": "2026-12-19T02:31:15.510929+00:00",
-  "7f29ae8947414395": "2026-12-19T02:46:15.276974+00:00"
+  "7f29ae8947414395": "2026-12-19T02:46:15.276974+00:00",
+  "18426b3e4a6c0725": "2026-12-19T03:01:20.242760+00:00",
+  "688ea3ac6729f4e6": "2026-12-19T03:01:20.242760+00:00",
+  "d14ed05f660ed2fc": "2026-12-19T03:01:20.242760+00:00",
+  "034013e7bb1d1d1a": "2026-12-19T03:01:20.242760+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic pauses partnership with Mercor following cyberattack",
-   "ts": "2026-12-17T03:01:19.325028+00:00",
-   "importance": 8,
-   "decision": 1.84,
-   "support": 0.78,
-   "post": "Anthropic suspended its partnership with AI data startup Mercor following a major cyberattack. Google and OpenAI were also affected by the security incident.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4115728314812161?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Musk denies SpaceX custom AI chip report",
    "ts": "2026-12-17T03:16:00.590649+00:00",
@@ -2828,19 +2821,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4118491405848834?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia releases Nemotron-Labs-Cascade-3-30B-A3B open model",
+   "ts": "2026-12-19T03:01:20.242760+00:00",
+   "importance": 8,
+   "decision": 1.89,
+   "support": 0.99,
+   "post": "Nvidia has released Nemotron-Labs-Cascade-3-30B-A3B, a 30 billion parameter Mixture-of-Experts open model with three billion activated parameters. It uses the OpenMDW License Agreement version 1.1.",
+   "source": "Hugging Face Models",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "category": "model"
   }
  ],
  "daily": {
   "date": "2026-12-19",
-  "count": 10
+  "count": 11
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/511933.html": {
-   "title": "豆姐威武！豆包工作上新21个专业工作台，AI直接替你上班",
-   "desc": "豆包工作是目前字节优先级最高的产品",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/512179.html": {
    "title": "XROGO郑随兵：机器人不能只在视频里，终究要进入工厂“真干活”",
    "desc": "企业核心需求不是交付设备，而是能持续上岗的劳动力",
@@ -5832,6 +5830,9 @@
    "desc": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "published": "2026-12-18T00:00:00+00:00"
+  },
+  "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
+   "card": "Nemotron-Labs Cascade-3-30B-A3B Blog · Introduction · Benchmark Results · Quick Start Introduction We introduce Nemotron-Labs Cascade-3, an open 30B Mixture-of-Experts (MoE) model with 3B activated parameters that delivers best-in-class agentic coding capabilities. To get there, we massively scaled environments and data for agentic coding, building nearly 1M environments and tasks across software engineering (SWE), terminal use, front-end coding, cybersecurity, and 3D creation. Cascade-3 builds on our earlier Nemotron-Cascade and Cascade-2 work. It is trained with Cascade RL and multi-domain on-policy distillation (MOPD). It is post-trained from NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16, the same base model as Nemotron-Cascade 2, and is released under the OpenMDW License Agreement, version 1.1. Benchmark Results A dash indicates that a score is unavailable or omitted from their official report. Benchmark Qwen3.6 35B-A3B Qwen3.8 27B Muse Glimmer-30B Inkling2 Mini 26B-A5B (loop) Qwen4 35B-A3B Nemotron-Labs-Cascade-3-30B-A3B Agentic Coding SWE Verified 73.4 — 76.0 79.2 — 75.7 SWE Multilingual 67.2 — 66.9 73.7 — 73.1 SWE Pro V1 49.5 61.7 51.2 — — 59.4 SWE Pro V2 — — — — — 95.3 SWE Pro V…"
   }
  },
  "pending": [],
@@ -6425,34 +6426,15 @@
   "https://artificialanalysis.ai/articles/tinkerbench-aa": "2026-12-18T23:45:53.794281+00:00",
   "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19T02:01:26.228148+00:00",
   "https://36kr.com/newsflashes/4118482777903110?f=rss": "2026-12-19T02:15:53.926841+00:00",
-  "https://36kr.com/newsflashes/4118491405848834?f=rss": "2026-12-19T02:31:15.510929+00:00"
+  "https://36kr.com/newsflashes/4118491405848834?f=rss": "2026-12-19T02:31:15.510929+00:00",
+  "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": "2026-12-19T03:01:20.242760+00:00"
  },
  "details_daily": {
   "date": "2026-12-19",
   "count": 0,
-  "takes": 38
+  "takes": 39
  },
  "triage": {
-  "513c11545d094394": {
-   "imp": 2.36,
-   "ai": 0.97,
-   "ts": "2026-12-11T03:01:13.862646+00:00"
-  },
-  "537c546c3cd9ea0d": {
-   "imp": 0.22,
-   "ai": 0.03,
-   "ts": "2026-12-11T03:01:13.862646+00:00"
-  },
-  "2d0d885a4678890b": {
-   "imp": 0.14,
-   "ai": 0.03,
-   "ts": "2026-12-11T03:01:13.862646+00:00"
-  },
-  "43dff3ebf3f6dc46": {
-   "imp": 0.77,
-   "ai": 0.88,
-   "ts": "2026-12-11T03:01:13.862646+00:00"
-  },
   "0687be9d1c54f2ab": {
    "imp": 1.85,
    "ai": 0.87,
@@ -27382,22 +27364,39 @@
    "imp": 1.69,
    "ai": 0.98,
    "ts": "2026-12-19T02:46:15.276974+00:00"
+  },
+  "688ea3ac6729f4e6": {
+   "imp": 1.0,
+   "ai": 0.6,
+   "ts": "2026-12-19T03:01:20.242760+00:00"
+  },
+  "d14ed05f660ed2fc": {
+   "imp": 0.56,
+   "ai": 0.27,
+   "ts": "2026-12-19T03:01:20.242760+00:00"
+  },
+  "18426b3e4a6c0725": {
+   "imp": 1.52,
+   "ai": 0.97,
+   "ts": "2026-12-19T03:01:20.242760+00:00"
+  },
+  "034013e7bb1d1d1a": {
+   "imp": 1.89,
+   "ai": null,
+   "ts": "2026-12-19T03:01:20.242760+00:00"
+  },
+  "e0df5b59a45808e4": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-19T03:01:20.242760+00:00"
+  },
+  "3f81f0d925c67d7a": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-19T03:01:20.242760+00:00"
   }
  },
  "x_drafts": {
-  "f235a7608dfe676b": {
-   "headline": "Anthropic pauses partnership with Mercor following cyberattack",
-   "url": "https://36kr.com/newsflashes/4115728314812161?f=rss",
-   "post": "Anthropic suspended its partnership with AI data startup Mercor following a major cyberattack. Google and OpenAI were also affected by the security incident.",
-   "takes": [
-    "Anthropic suspended its partnership with Mercor following a cyber attack, showing how brittle external data pipelines can be when vendors face security breaches.",
-    "Anthropic halted its Mercor partnership after a cyber attack, but the reports leave out what specific systems were compromised.",
-    "Anthropic paused its work with Mercor after a cyber attack, which is a sensible precaution. Yet we still do not know if actual data leaked from their systems."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-17T03:01:19.325028+00:00"
-  },
   "ca4cbe8d796cb0e8": {
    "headline": "Musk denies SpaceX custom AI chip report",
    "url": "https://36kr.com/newsflashes/4115713474791169?f=rss",
@@ -29259,6 +29258,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-19T02:31:15.510929+00:00"
+  },
+  "034013e7bb1d1d1a": {
+   "headline": "Nvidia releases Nemotron-Labs-Cascade-3-30B-A3B open model",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "post": "Nvidia has released Nemotron-Labs-Cascade-3-30B-A3B, a 30 billion parameter Mixture-of-Experts open model with three billion activated parameters. It uses the OpenMDW License Agreement version 1.1.",
+   "takes": [
+    "Synthetic data scaling is hitting diminishing returns for complex reasoning tasks. NVIDIA claims nearly 1M environments helped train Nemotron-Labs Cascade-3, yet it manages only 15.4 on HLE without tools.",
+    "NVIDIA released Nemotron-Labs Cascade-3 with 3B activated parameters and a 1M token context limit. No word on inference latency at full context.",
+    "NVIDIA released Nemotron-Labs Cascade-3 under the OpenMDW License Agreement version 1.1. Open weights do not guarantee simple enterprise compliance."
+   ],
+   "lead": "take",
+   "photo": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/resolve/main/fig/nemotron-cascade-3-results.png",
+   "ts": "2026-12-19T03:01:20.242760+00:00"
   }
  }
 }
