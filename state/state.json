@@ -1695,7 +1695,12 @@
   "b677bf2bd3829a11": "2026-12-19T15:16:03.312570+00:00",
   "982a1746f256cead": "2026-12-19T15:31:10.696962+00:00",
   "572ac9e291bf7222": "2026-12-19T16:01:22.498308+00:00",
-  "0a5d666f9e613012": "2026-12-19T17:01:19.142401+00:00"
+  "0a5d666f9e613012": "2026-12-19T17:01:19.142401+00:00",
+  "1759a95e5e6bc13c": "2026-12-19T18:15:55.997597+00:00",
+  "6266b9df85f20433": "2026-12-19T18:15:55.997597+00:00",
+  "b02263a62ba67d91": "2026-12-19T18:15:55.997597+00:00",
+  "d053a94b63fdb245": "2026-12-19T18:15:55.997597+00:00",
+  "bdd126b079eeb32e": "2026-12-19T18:15:55.997597+00:00"
  },
  "covered": [
   {
@@ -2540,37 +2545,6 @@
   "count": 24
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/511989.html": {
-   "title": "算力周期更迭，数据复合增长：为何存储经济性对中国规模化 AI 至关重要",
-   "desc": "AI 的未来将依赖能够在数据全生命周期中平衡性能、可靠性与经济性的存储架构。",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/512195.html": {
-   "title": "实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了",
-   "desc": "零Token成本，断网也能自由Vibe Coding",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://huggingface.co/blog/agentic-evals": {
-   "title": "How to build and maintain an agentic evaluation",
-   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "image": "https://huggingface.co/blog/assets/agentic-evals/thumbnail.png",
-   "published": "2026-11-23T00:00:00.776000+00:00",
-   "excerpt": "AI evaluations help shape which systems people build, adopt, and trust. An evaluation gives a system tasks, checks its answers or actions, and produces a score. Building and maintaining a useful evaluation therefore takes real work: defining tasks that reflect domain expertise, scoring them reliably, and checking that the results support the claims made. When methods, code, and data stay private, that work is harder for others to scrutinize or build on. Open source offers a means to build stronger, more frequently updated, and more comparable evaluations and the infrastructure around them. Existing tasks, environments, and tools give builders a starting point, so their effort can go to domain expertise and validation. Sharing how an evaluation was built, including what went wrong, lets oth…"
-  },
-  "https://www.sarvam.ai/blogs/sarvam-dictate": {
-   "title": "Sarvam Dictate: fast, accurate dictation | Sarvam AI",
-   "desc": "Sarvam Dictate is a dictation API that returns the text people meant to type, in English and 22 Indian languages, with fewer edits than Gemini and AssemblyAI.",
-   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/3c560e7354a6748a651b0e0a8c48d16a6b105522-3358x1874.png",
-   "published": "2026-11-23T00:00:00+00:00"
-  },
-  "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/": {
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "desc": "How using agent teams and formal verification can improve quantum algorithms for modelling fusion energy, chemistry and enzymes.",
-   "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w1200-h630-n-nu-rw",
-   "published": "2026-11-23T17:00:00+00:00"
-  },
   "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data": {
    "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
    "desc": "Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
@@ -5531,6 +5505,36 @@
   },
   "https://huggingface.co/google/gmr-v4": {
    "card": "GMR (GNM Mesh Regressor) - v4.0 3D facial parameter regressor for the GNM v4.0 head model, developed by Google. --- Model Details Overview The GNM Mesh Regressor (GMR) is a Vision Transformer (ViT) network that predicts 3D GNM (pronounced genome ) head parameters (identity, expression, per-joint rotations, and camera-space root translation) from a single cropped RGB face image. Its outputs feed directly into the GNM v4.0 parametric head model for 3D facial reconstruction and tracking. Variants & Architecture GMR Head ( gmr head v4 0 ) pairs a TIPSv2 pre-trained ViT-L image encoder at 252 × 252 resolution with a transformer cross-attention decoding head that predicts each GNM parameter group from a dedicated token. It is exported as a TFLite model (fp32, static batch size 1) alongside a companion metadata.json (~1.6 KB) specifying ROI cropping settings (252 × 252, expansion factor : 0.2, replicate padding), target GNM schema ( V4 0 , HEAD ), and serving signatures. Tensor Specification Two serving signatures are exported: inference (default, image only) and inference with camera to image (image plus ROI camera intrinsics). --- Quickstart python from gnm import gnm specs from gnm.pre…"
+  },
+  "https://www.qbitai.com/2026/12/517989.html": {
+   "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+   "desc": "编程成本暴降30%",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/517995.html": {
+   "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+   "desc": "未来数学论文的价值更多体现在叙事上",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518009.html": {
+   "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+   "desc": "没拍到的东西，也能被AI猜出来了！",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/517993.html": {
+   "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+   "desc": "从预测结构到设计功能，生命科学迎来关键跃迁",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/517999.html": {
+   "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+   "desc": "",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -6133,26 +6137,6 @@
   "takes": 50
  },
  "triage": {
-  "6e7924f86ea099fb": {
-   "imp": 0.42,
-   "ai": 0.64,
-   "ts": "2026-12-11T18:15:49.296773+00:00"
-  },
-  "034cc105ba2d69ea": {
-   "imp": 0.89,
-   "ai": 0.84,
-   "ts": "2026-12-11T18:15:49.296773+00:00"
-  },
-  "968ec02ec5e8c252": {
-   "imp": 0.68,
-   "ai": null,
-   "ts": "2026-12-11T18:15:49.296773+00:00"
-  },
-  "4887a68a416daadc": {
-   "imp": 0.07,
-   "ai": 0.04,
-   "ts": "2026-12-11T18:15:49.296773+00:00"
-  },
   "00d0c78fbcc05fc3": {
    "imp": 0.55,
    "ai": 0.21,
@@ -25772,6 +25756,41 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-19T18:01:27.569174+00:00"
+  },
+  "b02263a62ba67d91": {
+   "imp": 1.22,
+   "ai": 0.96,
+   "ts": "2026-12-19T18:15:55.997597+00:00"
+  },
+  "bdd126b079eeb32e": {
+   "imp": 0.29,
+   "ai": 0.9,
+   "ts": "2026-12-19T18:15:55.997597+00:00"
+  },
+  "d053a94b63fdb245": {
+   "imp": 0.59,
+   "ai": 0.93,
+   "ts": "2026-12-19T18:15:55.997597+00:00"
+  },
+  "6266b9df85f20433": {
+   "imp": 1.36,
+   "ai": 0.94,
+   "ts": "2026-12-19T18:15:55.997597+00:00"
+  },
+  "1759a95e5e6bc13c": {
+   "imp": 2.61,
+   "ai": 0.99,
+   "ts": "2026-12-19T18:15:55.997597+00:00"
+  },
+  "fe3ad712cc52e3d6": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-19T18:15:55.997597+00:00"
+  },
+  "97ebb147f2c47e86": {
+   "imp": 0.1,
+   "ai": 0.04,
+   "ts": "2026-12-19T18:15:55.997597+00:00"
   }
  },
  "x_drafts": {
