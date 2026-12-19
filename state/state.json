@@ -1704,28 +1704,6 @@
  },
  "covered": [
   {
-   "headline": "Hugging Face fine-tunes Nemotron 3.5 for agent handoff",
-   "ts": "2026-12-17T23:01:50.047260+00:00",
-   "importance": 7,
-   "decision": 0.9,
-   "support": 0.91,
-   "post": "Hugging Face fine-tuned Nvidia Nemotron 3.5 Decision to manage model handoffs in coding agents. The method cut API costs by 44.2 percent on Terminal-Bench 2.1 with a similar solve rate.",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-   "category": "primary"
-  },
-  {
-   "headline": "Anthropic negotiates purchase of 17 billion dollars in Nvidia chips",
-   "ts": "2026-12-17T23:15:47.215425+00:00",
-   "importance": 9,
-   "decision": 2.49,
-   "support": 0.98,
-   "post": "Anthropic is in talks to buy 17 billion dollars worth of Nvidia chips. The lab is working with financial firms to raise the capital for the purchase.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4116472961386754?f=rss",
-   "category": "news"
-  },
-  {
    "headline": "Elon Musk announces Grok 4.8 release timeline",
    "ts": "2026-12-18T02:31:12.360861+00:00",
    "importance": 8,
@@ -6001,21 +5979,6 @@
   "takes": 4
  },
  "triage": {
-  "e55af5d7507d6fef": {
-   "imp": 0.99,
-   "ai": 0.51,
-   "ts": "2026-12-11T23:01:45.899868+00:00"
-  },
-  "1c8aad50fffc5ec1": {
-   "imp": 1.64,
-   "ai": null,
-   "ts": "2026-12-11T23:15:46.641391+00:00"
-  },
-  "9f283130bba9a864": {
-   "imp": 1.09,
-   "ai": 0.15,
-   "ts": "2026-12-11T23:15:46.641391+00:00"
-  },
   "0bef08f9628d3e8d": {
    "imp": 0.26,
    "ai": 0.07,
@@ -25463,28 +25426,6 @@
   }
  },
  "x_drafts": {
-  "59f1bf3e6f68d026": {
-   "headline": "Hugging Face fine-tunes Nemotron 3.5 for agent handoff",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-   "post": "Hugging Face fine-tuned Nvidia Nemotron 3.5 Decision to manage model handoffs in coding agents. The method cut API costs by 44.2 percent on Terminal-Bench 2.1 with a similar solve rate.",
-   "takes": [
-    "Handoffs guided by Nemotron 3.5 Decision cut DeepSWE 1.1 API costs by 39.0%, though average input token counts per run nearly tripled to 733,000 at a 0.9 threshold.",
-    "NVIDIA fine-tuned Nemotron 3.5 Decision to manage agent handoffs, cutting Terminal-Bench 2.1 API spend by 44.2%. But the readiness score is just a threshold to tune manually, not a calibrated probability.",
-    "How many tasks did the teacher mislabel? NVIDIA fine-tuned Nemotron 3.5 Decision on historical trajectories where a larger model marked the first suitable handoff point. The teacher only estimated smaller model success."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/mpChOAPrnLQXq9iTUJ2eu.png",
-   "ts": "2026-12-17T23:01:50.047260+00:00"
-  },
-  "7e0e76f24f47af35": {
-   "headline": "Anthropic negotiates purchase of 17 billion dollars in Nvidia chips",
-   "url": "https://36kr.com/newsflashes/4116472961386754?f=rss",
-   "post": "Anthropic is in talks to buy 17 billion dollars worth of Nvidia chips. The lab is working with financial firms to raise the capital for the purchase.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-17T23:15:47.215425+00:00"
-  },
   "39a20ee152ba1185": {
    "headline": "Elon Musk announces Grok 4.8 release timeline",
    "url": "https://36kr.com/newsflashes/4117105371875332?f=rss",
