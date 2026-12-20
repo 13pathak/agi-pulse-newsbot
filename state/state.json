@@ -1,7 +1,5 @@
 {
  "seen": {
-  "d3ad1759c88c0fc5": "2026-12-13T22:01:24.225010+00:00",
-  "e92df6d024851bca": "2026-12-13T22:01:24.225010+00:00",
   "ee9a46c1cdcaac1c": "2026-12-13T22:31:08.760678+00:00",
   "b7297753e79ffcdd": "2026-12-13T23:01:22.518791+00:00",
   "58b053561318c498": "2026-12-13T23:01:22.518791+00:00",
@@ -1716,7 +1714,8 @@
   "73c90c7e7fe94aaa": "2026-12-20T18:45:53.813756+00:00",
   "47b58e0c3f21188b": "2026-12-20T18:45:53.813756+00:00",
   "b6d470066d24c23a": "2026-12-20T19:45:59.346900+00:00",
-  "bf6839663c61665b": "2026-12-20T21:15:50.818531+00:00"
+  "bf6839663c61665b": "2026-12-20T21:15:50.818531+00:00",
+  "bb3ff95e9434d639": "2026-12-20T22:01:28.531393+00:00"
  },
  "covered": [
   {
@@ -5799,11 +5798,6 @@
   "takes": 2
  },
  "triage": {
-  "76e2dc3849048043": {
-   "imp": 0.35,
-   "ai": 0.06,
-   "ts": "2026-12-12T21:45:44.076640+00:00"
-  },
   "f83ba20fb020d4c6": {
    "imp": 0.27,
    "ai": 0.21,
@@ -25033,65 +25027,14 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-20T21:31:20.420490+00:00"
+  },
+  "bb3ff95e9434d639": {
+   "imp": 0.11,
+   "ai": null,
+   "ts": "2026-12-20T22:01:28.531393+00:00"
   }
  },
  "x_drafts": {
-  "be86f187c5016227": {
-   "headline": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments — targets 2 million AI chip deliveries, but China's homegrown HBM3E production only enough for 800,000",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "How do buyers source restricted memory when US rules block imports? Huawei tells customers to bring their own HBM for 2 million planned AI chips.",
-    "Huawei is asking clients to supply their own HBM for AI chips. That shifts the burden of sourcing restricted memory directly onto data centers.",
-    "Huawei asks clients to bring their own HBM memory. No word on how buyers bypass US export controls without smuggled parts."
-   ],
-   "lead": "take",
-   "photo": "https://cdn.mos.cms.futurecdn.net/GgPdYEHgr4MXhF4VFT3HtR-2560-80.png",
-   "ts": "2026-12-18T21:31:26.996169+00:00"
-  },
-  "1fb53b2ba96f9e0b": {
-   "headline": "Teradyne Robotics Sets up Bengaluru Hub as Electronics Automation Demand Grows",
-   "url": "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Teradyne Robotics set up a Bengaluru hub for physical AI development and training. Hard to tell if local factories will adopt these robotics tools fast enough to justify the space.",
-    "How many engineers work at Teradyne Robotics in Bengaluru? The company just opened a local hub for physical AI and testing without sharing team size.",
-    "Teradyne Robotics opened a Bengaluru facility for physical AI. Local teams get application testing and training, but no headcount numbers came with the announcement."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-18T21:31:26.996169+00:00"
-  },
-  "c40e99aa0183d01b": {
-   "headline": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China — cloud providers will get a cut of $3 per hour and profit sharing above $8, b…",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "How do cloud providers compete when their supplier also rents out idle capacity? Nvidia will charge $5 per GPU-hour for Vera Rubin servers and take a cut of partner revenues.",
-    "Capital intensity will hurt. Nvidia wants to charge $5 per GPU-hour for Vera Rubin servers instead of selling hardware directly to cloud partners.",
-    "Nvidia will charge $5 per GPU-hour for Vera Rubin rentals, leaving $3 for cloud providers up to the $8 mark, compared to traditional upfront hardware sales."
-   ],
-   "lead": "take",
-   "photo": "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-2560-80.jpg",
-   "ts": "2026-12-18T21:46:21.479510+00:00"
-  },
-  "88feb383231effc2": {
-   "headline": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-   "url": "https://arxiv.org/abs/2612.29160",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Local model memory tricks sound good until thermal throttling kicks in during long runs. ESPA claims to run a 1.6T model on a 24 GB GPU laptop.",
-    "ESPA reduces retrieved text returned to the model by 6.3x. Memory hierarchy tricks rarely hold up under heavy multi-app usage.",
-    "ESPA achieves up to 15x faster decoding than oMLX. That speed gap is wider than the jump seen in most recent local inference framework updates."
-   ],
-   "lead": "take",
-   "photo": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "ts": "2026-12-18T21:46:21.479510+00:00"
-  },
   "e0585c5b1b547f65": {
    "headline": "Introducing GPT-Live-1.2 with full-duplex video",
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
