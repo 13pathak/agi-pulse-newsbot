@@ -1,6 +1,5 @@
 {
  "seen": {
-  "31f1bdfca8129909": "2026-12-13T13:45:45.509153+00:00",
   "4105b0640d052863": "2026-12-13T14:31:06.941363+00:00",
   "78c63887b0d646b7": "2026-12-13T14:45:52.479147+00:00",
   "c47aaf8789a7f648": "2026-12-13T15:01:17.850217+00:00",
@@ -1715,7 +1714,9 @@
   "ff3c4a5fccbe29f1": "2026-12-20T13:01:30.966730+00:00",
   "09b9481402e6d226": "2026-12-20T13:01:30.966730+00:00",
   "756b8473d0de608e": "2026-12-20T13:15:53.702317+00:00",
-  "d08b2d9f08695abf": "2026-12-20T13:31:07.876278+00:00"
+  "d08b2d9f08695abf": "2026-12-20T13:31:07.876278+00:00",
+  "d898daa695b78d01": "2026-12-20T13:45:50.157497+00:00",
+  "a3f8acc598e5fc94": "2026-12-20T13:45:50.157497+00:00"
  },
  "covered": [
   {
@@ -2201,11 +2202,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
    "category": "news"
+  },
+  {
+   "headline": "Meta connects Muse AI chat preferences to ad targeting",
+   "ts": "2026-12-20T13:45:50.157497+00:00",
+   "importance": 7,
+   "decision": 1.58,
+   "support": 0.98,
+   "post": "Meta is connecting its Muse AI agent to Instagram and Facebook ad targeting. Its new Interests feature uses chat preferences to target ads. Data sharing is on by default for new users, and personalized ads begin March 31 at the earliest.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-20",
-  "count": 14
+  "count": 15
  },
  "pages": {
   "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
@@ -5779,12 +5791,13 @@
   "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1": "2026-12-20T12:45:59.306513+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter": "2026-12-20T13:01:30.966730+00:00",
   "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html": "2026-12-20T13:15:53.702317+00:00",
-  "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all": "2026-12-20T13:33:17.074144+00:00"
+  "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all": "2026-12-20T13:33:17.074144+00:00",
+  "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads": "2026-12-20T13:45:50.157497+00:00"
  },
  "details_daily": {
   "date": "2026-12-20",
   "count": 0,
-  "takes": 16
+  "takes": 17
  },
  "triage": {
   "5f8dd380741bb535": {
@@ -25016,6 +25029,21 @@
    "imp": 1.56,
    "ai": null,
    "ts": "2026-12-20T13:31:07.876278+00:00"
+  },
+  "a3f8acc598e5fc94": {
+   "imp": 1.58,
+   "ai": null,
+   "ts": "2026-12-20T13:45:50.157497+00:00"
+  },
+  "d898daa695b78d01": {
+   "imp": 0.29,
+   "ai": 0.88,
+   "ts": "2026-12-20T13:45:50.157497+00:00"
+  },
+  "9a35a4e897ceaac4": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-20T13:45:50.157497+00:00"
   }
  },
  "x_drafts": {
@@ -26081,6 +26109,19 @@
    "lead": "take",
    "photo": "https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png",
    "ts": "2026-12-20T13:33:17.074144+00:00"
+  },
+  "a3f8acc598e5fc94": {
+   "headline": "Meta connects Muse AI chat preferences to ad targeting",
+   "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+   "post": "Meta is connecting its Muse AI agent to Instagram and Facebook ad targeting. Its new Interests feature uses chat preferences to target ads. Data sharing is on by default for new users, and personalized ads begin March 31 at the earliest.",
+   "takes": [
+    "Meta will use Muse AI chat summaries for Instagram ads starting March 31. Promises to exclude highly personal data are unproven.",
+    "Meta plans to show Instagram ads based on Muse AI chat summaries starting March 31. The company claims it won't share highly personal data, but never defined what fits that category.",
+    "Why is Meta setting AI chat ad targeting to on by default? Meta will use Muse chat summaries for Instagram ads starting March 31."
+   ],
+   "lead": "take",
+   "photo": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg",
+   "ts": "2026-12-20T13:45:50.157497+00:00"
   }
  }
 }
