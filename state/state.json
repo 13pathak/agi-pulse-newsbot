@@ -1,6 +1,5 @@
 {
  "seen": {
-  "560b7ce49ff46592": "2026-12-13T13:01:15.546821+00:00",
   "7ebd93d45adc37ee": "2026-12-13T13:15:46.540503+00:00",
   "e312fcc5c2ec2d03": "2026-12-13T13:31:04.183644+00:00",
   "31f1bdfca8129909": "2026-12-13T13:45:45.509153+00:00",
@@ -1714,20 +1713,11 @@
   "da86a67d4c643a83": "2026-12-20T12:31:08.812237+00:00",
   "725d67044b60d3af": "2026-12-20T12:31:08.812237+00:00",
   "8ad645996c64366b": "2026-12-20T12:45:59.306513+00:00",
-  "d5361e4f9fa13c84": "2026-12-20T12:45:59.306513+00:00"
+  "d5361e4f9fa13c84": "2026-12-20T12:45:59.306513+00:00",
+  "ff3c4a5fccbe29f1": "2026-12-20T13:01:30.966730+00:00",
+  "09b9481402e6d226": "2026-12-20T13:01:30.966730+00:00"
  },
  "covered": [
-  {
-   "headline": "Mistral releases Mistral 5 Flash and Nano open models",
-   "ts": "2026-12-18T13:01:25.151418+00:00",
-   "importance": 8,
-   "decision": 2.56,
-   "support": 0.98,
-   "post": "Mistral released two open-weight models named Mistral 5 Flash and Nano. Flash scored 40 points on the Artificial Analysis Intelligence Index.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-   "category": "news"
-  },
   {
    "headline": "E2E Networks launches BlazeBox for AI agents",
    "ts": "2026-12-18T13:15:56.300146+00:00",
@@ -2200,11 +2190,22 @@
    "source": "Financial Times",
    "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
    "category": "news"
+  },
+  {
+   "headline": "AMD runs DeepSeek 763B model on single Ryzen processor",
+   "ts": "2026-12-20T13:01:30.966730+00:00",
+   "importance": 7,
+   "decision": 1.42,
+   "support": 0.95,
+   "post": "AMD ran DeepSeek's V4.1 Flash model on an individual 192GB Ryzen processor, Tom's Hardware reported. The AI model has 763 billion parameters.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-20",
-  "count": 11
+  "count": 12
  },
  "pages": {
   "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
@@ -5784,34 +5785,15 @@
   "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs": "2026-12-20T10:15:48.922114+00:00",
   "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai": "2026-12-20T10:45:51.359789+00:00",
   "https://www.qbitai.com/2026/12/518015.html": "2026-12-20T12:31:08.812237+00:00",
-  "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1": "2026-12-20T12:45:59.306513+00:00"
+  "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1": "2026-12-20T12:45:59.306513+00:00",
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter": "2026-12-20T13:01:30.966730+00:00"
  },
  "details_daily": {
   "date": "2026-12-20",
   "count": 0,
-  "takes": 13
+  "takes": 14
  },
  "triage": {
-  "97aaa4ad46da0672": {
-   "imp": 0.43,
-   "ai": 0.04,
-   "ts": "2026-12-12T13:01:20.803110+00:00"
-  },
-  "c30a29ff18af1524": {
-   "imp": 1.2,
-   "ai": null,
-   "ts": "2026-12-12T13:01:20.803110+00:00"
-  },
-  "2aee76044e8bc12b": {
-   "imp": 1.2,
-   "ai": null,
-   "ts": "2026-12-12T13:01:20.803110+00:00"
-  },
-  "d66be4c0038e973a": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-12T13:01:20.803110+00:00"
-  },
   "5f6efaa7771a160f": {
    "imp": 1.6,
    "ai": 0.96,
@@ -25051,18 +25033,24 @@
    "imp": 0.36,
    "ai": 0.11,
    "ts": "2026-12-20T12:45:59.306513+00:00"
+  },
+  "ff3c4a5fccbe29f1": {
+   "imp": 0.08,
+   "ai": null,
+   "ts": "2026-12-20T13:01:30.966730+00:00"
+  },
+  "09b9481402e6d226": {
+   "imp": 1.42,
+   "ai": 0.92,
+   "ts": "2026-12-20T13:01:30.966730+00:00"
+  },
+  "72a8992a6af50c3d": {
+   "imp": 0.19,
+   "ai": 0.14,
+   "ts": "2026-12-20T13:01:30.966730+00:00"
   }
  },
  "x_drafts": {
-  "dc02f8c9c1fd1f29": {
-   "headline": "Mistral releases Mistral 5 Flash and Nano open models",
-   "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-   "post": "Mistral released two open-weight models named Mistral 5 Flash and Nano. Flash scored 40 points on the Artificial Analysis Intelligence Index.",
-   "takes": [],
-   "lead": "take",
-   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-02-monorepo-benchmark.jpg",
-   "ts": "2026-12-18T13:01:25.151418+00:00"
-  },
   "de1b36601c1b166d": {
    "headline": "E2E Networks launches BlazeBox for AI agents",
    "url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
@@ -26094,6 +26082,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-20T12:48:13.346739+00:00"
+  },
+  "09b9481402e6d226": {
+   "headline": "AMD runs DeepSeek 763B model on single Ryzen processor",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+   "post": "AMD ran DeepSeek's V4.1 Flash model on an individual 192GB Ryzen processor, Tom's Hardware reported. The AI model has 763 billion parameters.",
+   "takes": [
+    "AMD ran DeepSeek V4.1 Flash at 32 tokens per second on a Ryzen AI Max+ PRO 495 by storing a 135GB table on an SSD. For local developers, offloading to flash memory opens up massive MoE models without spending tens of thousands on workstation GPUs.",
+    "AMD ran DeepSeek V4.1 Flash at 32 tokens per second on a 192GB Ryzen AI Max+ PRO 495. The system consumed 171 GiB out of 184 GiB available memory, leaving almost no headroom for any other tasks.",
+    "AMD reported reaching 32 tokens per second on a Ryzen AI Max+ PRO 495 running DeepSeek V4.1 Flash. The test results averaged just three runs on a single short SQL prompt, leaving out broader real-world benchmarks."
+   ],
+   "lead": "take",
+   "photo": "https://cdn.mos.cms.futurecdn.net/wGarSfhqHHUNv7LtUyi2pH-1920-80.avif",
+   "ts": "2026-12-20T13:01:30.966730+00:00"
   }
  }
 }
