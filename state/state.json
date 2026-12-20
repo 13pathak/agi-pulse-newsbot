@@ -1703,7 +1703,9 @@
   "d909fed9bfdbda11": "2026-12-20T03:01:19.666048+00:00",
   "92e45c53925ee5ae": "2026-12-20T03:46:03.606981+00:00",
   "17140bc15f8f2656": "2026-12-20T04:31:10.098639+00:00",
-  "e39f0bc396a04430": "2026-12-20T04:31:10.098639+00:00"
+  "e39f0bc396a04430": "2026-12-20T04:31:10.098639+00:00",
+  "097f044e6a8182e4": "2026-12-20T05:01:19.177229+00:00",
+  "c273f12f6146be3c": "2026-12-20T05:01:19.177229+00:00"
  },
  "covered": [
   {
@@ -2365,11 +2367,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI adds revised paper on BSD conjecture to repository",
+   "ts": "2026-12-20T05:01:19.177229+00:00",
+   "importance": 8,
+   "decision": 1.96,
+   "support": 0.94,
+   "post": "OpenAI added a revised 896-page paper to its code repository addressing the Birch and Swinnerton-Dyer conjecture. The text states the work proves the core rank equality for all ranks, pending independent mathematical review.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4120096536006918?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-20",
-  "count": 5
+  "count": 6
  },
  "pages": {
   "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents": {
@@ -5944,29 +5957,15 @@
   "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track": "2026-12-19T19:01:18.718481+00:00",
   "https://36kr.com/newsflashes/4119830466810118?f=rss": "2026-12-20T00:31:05.977892+00:00",
   "https://36kr.com/newsflashes/4119873021071363?f=rss": "2026-12-20T01:15:46.453483+00:00",
-  "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled": "2026-12-20T04:31:10.098639+00:00"
+  "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled": "2026-12-20T04:31:10.098639+00:00",
+  "https://36kr.com/newsflashes/4120096536006918?f=rss": "2026-12-20T05:01:19.177229+00:00"
  },
  "details_daily": {
   "date": "2026-12-20",
   "count": 0,
-  "takes": 7
+  "takes": 8
  },
  "triage": {
-  "d6d7f0d9c8ba8d44": {
-   "imp": 0.93,
-   "ai": 0.59,
-   "ts": "2026-12-12T05:01:18.843974+00:00"
-  },
-  "5f35cc5cbf870b40": {
-   "imp": 1.41,
-   "ai": 0.59,
-   "ts": "2026-12-12T05:01:18.843974+00:00"
-  },
-  "d30de2f748e3e514": {
-   "imp": 2.19,
-   "ai": 0.95,
-   "ts": "2026-12-12T05:01:18.843974+00:00"
-  },
   "4acef7c481429a39": {
    "imp": 2.01,
    "ai": 0.96,
@@ -25286,6 +25285,21 @@
    "imp": 0.33,
    "ai": 0.32,
    "ts": "2026-12-20T04:31:10.098639+00:00"
+  },
+  "c273f12f6146be3c": {
+   "imp": 1.96,
+   "ai": 0.86,
+   "ts": "2026-12-20T05:01:19.177229+00:00"
+  },
+  "097f044e6a8182e4": {
+   "imp": 0.16,
+   "ai": 0.81,
+   "ts": "2026-12-20T05:01:19.177229+00:00"
+  },
+  "fc980a03765a42b6": {
+   "imp": 0.14,
+   "ai": 0.06,
+   "ts": "2026-12-20T05:01:19.177229+00:00"
   }
  },
  "x_drafts": {
@@ -26412,6 +26426,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-20T04:31:10.098639+00:00"
+  },
+  "c273f12f6146be3c": {
+   "headline": "OpenAI adds revised paper on BSD conjecture to repository",
+   "url": "https://36kr.com/newsflashes/4120096536006918?f=rss",
+   "post": "OpenAI added a revised 896-page paper to its code repository addressing the Birch and Swinnerton-Dyer conjecture. The text states the work proves the core rank equality for all ranks, pending independent mathematical review.",
+   "takes": [
+    "OpenAI claims to prove the BSD conjecture in an 896-page paper added to its codebase. Whether human experts can parse the code-generated proofs remains doubtful.",
+    "OpenAI expanded its repository with an 896-page paper claiming a complete proof for the BSD conjecture. That dwarfs typical math preprints by hundreds of pages.",
+    "OpenAI added an 896-page paper to its main codebase claiming to prove the BSD conjecture. No independent mathematicians have verified it yet."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-20T05:01:19.177229+00:00"
   }
  }
 }
