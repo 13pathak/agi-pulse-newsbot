@@ -1,6 +1,5 @@
 {
  "seen": {
-  "4105b0640d052863": "2026-12-13T14:31:06.941363+00:00",
   "78c63887b0d646b7": "2026-12-13T14:45:52.479147+00:00",
   "c47aaf8789a7f648": "2026-12-13T15:01:17.850217+00:00",
   "cb95e8069a8e0209": "2026-12-13T15:15:47.397177+00:00",
@@ -1718,31 +1717,10 @@
   "d898daa695b78d01": "2026-12-20T13:45:50.157497+00:00",
   "a3f8acc598e5fc94": "2026-12-20T13:45:50.157497+00:00",
   "58dc13e8be4e789a": "2026-12-20T14:01:16.913241+00:00",
-  "09001d9677189f6e": "2026-12-20T14:01:16.913241+00:00"
+  "09001d9677189f6e": "2026-12-20T14:01:16.913241+00:00",
+  "2fcbef4e7a51b625": "2026-12-20T14:31:07.129004+00:00"
  },
  "covered": [
-  {
-   "headline": "Nvidia plans server rental model to curb China smuggling",
-   "ts": "2026-12-18T14:01:32.940201+00:00",
-   "importance": 7,
-   "decision": 1.84,
-   "support": 0.83,
-   "post": "Nvidia plans to rent AI servers to data center providers at $5 per GPU-hour instead of selling them outright. Tom's Hardware reported the change aims to reduce hardware smuggling to China.",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
-   "category": "news"
-  },
-  {
-   "headline": "DAGroup-PKU details running 1.6T model on laptop GPU",
-   "ts": "2026-12-18T14:15:56.315307+00:00",
-   "importance": 7,
-   "decision": 1.29,
-   "support": 0.96,
-   "post": "A DAGroup-PKU research paper introduces ESPA, an architecture designed to run large models locally. The system ran a 1.6-trillion-parameter model on a laptop with a 24 GB GPU and a 748-billion-parameter model on a 12 GB phone.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.29160",
-   "category": "paper"
-  },
   {
    "headline": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
    "ts": "2026-12-18T16:16:01.535725+00:00",
@@ -5803,31 +5781,6 @@
   "takes": 18
  },
  "triage": {
-  "607c8c437140a11b": {
-   "imp": 1.45,
-   "ai": null,
-   "ts": "2026-12-12T14:01:18.260272+00:00"
-  },
-  "beadb12e9b1e8ab0": {
-   "imp": 0.17,
-   "ai": 0.05,
-   "ts": "2026-12-12T14:01:18.260272+00:00"
-  },
-  "6a5eb22eb84ee76f": {
-   "imp": 0.67,
-   "ai": 0.49,
-   "ts": "2026-12-12T14:15:53.366703+00:00"
-  },
-  "8dd4d1728180339a": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-12T14:15:53.366703+00:00"
-  },
-  "5a00a31c2e3049b2": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-12-12T14:15:53.366703+00:00"
-  },
   "31e671025d398d71": {
    "imp": 0.39,
    "ai": 0.13,
@@ -25047,27 +25000,19 @@
    "imp": 0.52,
    "ai": null,
    "ts": "2026-12-20T14:01:16.913241+00:00"
+  },
+  "2fcbef4e7a51b625": {
+   "imp": 0.38,
+   "ai": 0.24,
+   "ts": "2026-12-20T14:31:07.129004+00:00"
+  },
+  "dc135c1fcdd62da9": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-20T14:31:07.129004+00:00"
   }
  },
  "x_drafts": {
-  "5a70edea08c4afb3": {
-   "headline": "Nvidia plans server rental model to curb China smuggling",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
-   "post": "Nvidia plans to rent AI servers to data center providers at $5 per GPU-hour instead of selling them outright. Tom's Hardware reported the change aims to reduce hardware smuggling to China.",
-   "takes": [],
-   "lead": "take",
-   "photo": "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-1920-80.jpg",
-   "ts": "2026-12-18T14:01:32.940201+00:00"
-  },
-  "9a3a7634c66588b6": {
-   "headline": "DAGroup-PKU details running 1.6T model on laptop GPU",
-   "url": "https://arxiv.org/abs/2612.29160",
-   "post": "A DAGroup-PKU research paper introduces ESPA, an architecture designed to run large models locally. The system ran a 1.6-trillion-parameter model on a laptop with a 24 GB GPU and a 748-billion-parameter model on a 12 GB phone.",
-   "takes": [],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29160.png",
-   "ts": "2026-12-18T14:15:56.315307+00:00"
-  },
   "3aeade938fbaf241": {
    "headline": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
    "url": "https://openai.com/index/introducing-gpt-live-1-2",
