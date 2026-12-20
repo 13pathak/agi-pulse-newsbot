@@ -1,6 +1,5 @@
 {
  "seen": {
-  "564005f230ad7667": "2026-12-13T04:31:03.288853+00:00",
   "4c26120c5f5966de": "2026-12-13T04:45:45.861700+00:00",
   "0c4ee0a0049af043": "2026-12-13T05:15:42.852943+00:00",
   "10f494f37ac009f9": "2026-12-13T05:15:42.852943+00:00",
@@ -1703,7 +1702,9 @@
   "fbc8e286590745c4": "2026-12-20T01:15:46.453483+00:00",
   "282956d092089d24": "2026-12-20T02:31:22.523361+00:00",
   "d909fed9bfdbda11": "2026-12-20T03:01:19.666048+00:00",
-  "92e45c53925ee5ae": "2026-12-20T03:46:03.606981+00:00"
+  "92e45c53925ee5ae": "2026-12-20T03:46:03.606981+00:00",
+  "17140bc15f8f2656": "2026-12-20T04:31:10.098639+00:00",
+  "e39f0bc396a04430": "2026-12-20T04:31:10.098639+00:00"
  },
  "covered": [
   {
@@ -2354,11 +2355,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4119873021071363?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "IndiaAI Mission foundation models deployment progress report",
+   "ts": "2026-12-20T04:31:10.098639+00:00",
+   "importance": 8,
+   "decision": 2.49,
+   "support": 0.72,
+   "post": "The IndiaAI Mission selected twelve organisations to build foundation models. Eleven months later, only one model has reached real scale with accessible weights or an API.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-20",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents": {
@@ -5932,24 +5944,15 @@
   "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12": "2026-12-19T18:45:51.472008+00:00",
   "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track": "2026-12-19T19:01:18.718481+00:00",
   "https://36kr.com/newsflashes/4119830466810118?f=rss": "2026-12-20T00:31:05.977892+00:00",
-  "https://36kr.com/newsflashes/4119873021071363?f=rss": "2026-12-20T01:15:46.453483+00:00"
+  "https://36kr.com/newsflashes/4119873021071363?f=rss": "2026-12-20T01:15:46.453483+00:00",
+  "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled": "2026-12-20T04:31:10.098639+00:00"
  },
  "details_daily": {
   "date": "2026-12-20",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "99fa110ac58b4774": {
-   "imp": 1.64,
-   "ai": 0.97,
-   "ts": "2026-12-12T04:31:03.568072+00:00"
-  },
-  "9f2aefe209e6f2cf": {
-   "imp": 0.59,
-   "ai": 0.13,
-   "ts": "2026-12-12T04:31:03.568072+00:00"
-  },
   "aa051ffe1e65bbc3": {
    "imp": 1.56,
    "ai": 0.74,
@@ -25279,6 +25282,21 @@
    "imp": 0.17,
    "ai": 0.2,
    "ts": "2026-12-20T04:01:21.596839+00:00"
+  },
+  "e39f0bc396a04430": {
+   "imp": 2.49,
+   "ai": 0.99,
+   "ts": "2026-12-20T04:31:10.098639+00:00"
+  },
+  "7796d6cc92dab4dc": {
+   "imp": 1.04,
+   "ai": 0.12,
+   "ts": "2026-12-20T04:31:10.098639+00:00"
+  },
+  "17140bc15f8f2656": {
+   "imp": 0.33,
+   "ai": 0.32,
+   "ts": "2026-12-20T04:31:10.098639+00:00"
   }
  },
  "x_drafts": {
@@ -26392,6 +26410,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-20T01:15:46.453483+00:00"
+  },
+  "e39f0bc396a04430": {
+   "headline": "IndiaAI Mission foundation models deployment progress report",
+   "url": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
+   "post": "The IndiaAI Mission selected twelve organisations to build foundation models. Eleven months later, only one model has reached real scale with accessible weights or an API.",
+   "takes": [
+    "IndiaAI Mission funded twelve groups for LLMs and only one reached real scale by December.",
+    "State backing does not guarantee deployment. IndiaAI Mission picked twelve teams to build models, leaving eleven behind the single scale winner.",
+    "IndiaAI Mission backed twelve foundation model builders with subsidised hardware. Local developers still wait for APIs that actually work in production."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-20T04:31:10.098639+00:00"
   }
  }
 }
