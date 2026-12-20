@@ -1,6 +1,5 @@
 {
  "seen": {
-  "7157eb73c62e52f5": "2026-12-13T18:31:06.349705+00:00",
   "27d20f09973ea047": "2026-12-13T18:45:46.249444+00:00",
   "a95a144f2693813c": "2026-12-13T18:45:46.249444+00:00",
   "0f2029e1d3de34c5": "2026-12-13T19:31:15.552791+00:00",
@@ -1714,7 +1713,8 @@
   "3fed773784ebff9a": "2026-12-20T16:45:53.658369+00:00",
   "ca4e49265755abc0": "2026-12-20T17:31:12.477173+00:00",
   "3d29bd7a551d9d38": "2026-12-20T17:45:50.303018+00:00",
-  "4c2dbfcacf0b45b9": "2026-12-20T18:01:21.983678+00:00"
+  "4c2dbfcacf0b45b9": "2026-12-20T18:01:21.983678+00:00",
+  "ad6ba608b0b9b325": "2026-12-20T18:31:08.268891+00:00"
  },
  "covered": [
   {
@@ -2200,11 +2200,22 @@
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI claims AI model solved another Millennium math problem",
+   "ts": "2026-12-20T18:31:08.268891+00:00",
+   "importance": 8,
+   "decision": 2.22,
+   "support": 0.83,
+   "post": "OpenAI said its model has solved an additional Millennium Prize math problem. The research paper lists only the company as the author, with three of the seven Millennium problems now left unsolved.",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/openai-math-millennium-problem-2026-12",
+   "category": "news"
   }
  ],
  "daily": {
-  "date": "2026-12-20",
-  "count": 20
+  "date": "2026-12-21",
+  "count": 1
  },
  "pages": {
   "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
@@ -5784,12 +5795,13 @@
   "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests": "2026-12-20T16:01:15.897724+00:00",
   "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool": "2026-12-20T16:16:12.131662+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results": "2026-12-20T16:31:08.587360+00:00",
-  "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling": "2026-12-20T16:45:53.658369+00:00"
+  "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling": "2026-12-20T16:45:53.658369+00:00",
+  "https://www.businessinsider.com/openai-math-millennium-problem-2026-12": "2026-12-20T18:31:08.268891+00:00"
  },
  "details_daily": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "count": 0,
-  "takes": 22
+  "takes": 1
  },
  "triage": {
   "098fb6f7736bce2d": {
@@ -25026,6 +25038,11 @@
    "imp": 2.07,
    "ai": 0.89,
    "ts": "2026-12-20T18:01:21.983678+00:00"
+  },
+  "ad6ba608b0b9b325": {
+   "imp": 2.22,
+   "ai": 0.98,
+   "ts": "2026-12-20T18:31:08.268891+00:00"
   }
  },
  "x_drafts": {
@@ -26115,6 +26132,19 @@
    "lead": "take",
    "photo": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/19120537/library-us-adds-nvidia-backed-ubitus-to-entity-list-clouding-jap.jpg",
    "ts": "2026-12-20T16:45:53.658369+00:00"
+  },
+  "ad6ba608b0b9b325": {
+   "headline": "OpenAI claims AI model solved another Millennium math problem",
+   "url": "https://www.businessinsider.com/openai-math-millennium-problem-2026-12",
+   "post": "OpenAI said its model has solved an additional Millennium Prize math problem. The research paper lists only the company as the author, with three of the seven Millennium problems now left unsolved.",
+   "takes": [
+    "OpenAI claims to have solved the Birch and Swinnerton-Dyer math problem. Machine verification in Lean helps, but top mathematicians still need to audit the formalization setup. The Clay Mathematics Institute hasn't even updated its site to review it yet.",
+    "OpenAI published a paper claiming to solve the Birch and Swinnerton-Dyer math conjecture. What is missing is independent human verification. The Clay Mathematics Institute hasn't even updated its registry to reflect an active review of the proof yet.",
+    "Will journals accept a corporate signature? OpenAI published a proof for the Birch and Swinnerton-Dyer conjecture with no named authors."
+   ],
+   "lead": "take",
+   "photo": "http://www.bing.com/th?id=ONUT.-ECWBcHpAm77eJymrgxZZw&pid=News&w=1200&h=628&c=7",
+   "ts": "2026-12-20T18:31:08.268891+00:00"
   }
  }
 }
