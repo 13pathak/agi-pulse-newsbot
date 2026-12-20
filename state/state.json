@@ -1,7 +1,5 @@
 {
  "seen": {
-  "27d20f09973ea047": "2026-12-13T18:45:46.249444+00:00",
-  "a95a144f2693813c": "2026-12-13T18:45:46.249444+00:00",
   "0f2029e1d3de34c5": "2026-12-13T19:31:15.552791+00:00",
   "3e65dc8e5205f8ea": "2026-12-13T19:31:15.552791+00:00",
   "18b27fa2dc3a33f2": "2026-12-13T19:45:55.590566+00:00",
@@ -1714,7 +1712,14 @@
   "ca4e49265755abc0": "2026-12-20T17:31:12.477173+00:00",
   "3d29bd7a551d9d38": "2026-12-20T17:45:50.303018+00:00",
   "4c2dbfcacf0b45b9": "2026-12-20T18:01:21.983678+00:00",
-  "ad6ba608b0b9b325": "2026-12-20T18:31:08.268891+00:00"
+  "ad6ba608b0b9b325": "2026-12-20T18:31:08.268891+00:00",
+  "eeec5d9c85561149": "2026-12-20T18:45:53.813756+00:00",
+  "87e341c2266160ac": "2026-12-20T18:45:53.813756+00:00",
+  "4c58e7cfdac9c8ea": "2026-12-20T18:45:53.813756+00:00",
+  "38db1f99771389ed": "2026-12-20T18:45:53.813756+00:00",
+  "7308d39b64270492": "2026-12-20T18:45:53.813756+00:00",
+  "73c90c7e7fe94aaa": "2026-12-20T18:45:53.813756+00:00",
+  "47b58e0c3f21188b": "2026-12-20T18:45:53.813756+00:00"
  },
  "covered": [
   {
@@ -2211,34 +2216,24 @@
    "source": "Business Insider",
    "url": "https://www.businessinsider.com/openai-math-millennium-problem-2026-12",
    "category": "news"
+  },
+  {
+   "headline": "Huawei open-sources three Pangu operators for Ascend chips",
+   "ts": "2026-12-20T18:45:53.813756+00:00",
+   "importance": 7,
+   "decision": 1.3,
+   "support": 0.96,
+   "post": "Huawei open-sourced three core model operators from its Pangu series. The updates deliver speedups of up to 3.5 times on Ascend AI hardware.",
+   "source": "QbitAI",
+   "url": "https://www.qbitai.com/2026/12/518186.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 1
+  "count": 2
  },
  "pages": {
-  "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
-   "title": "Richpanel helps companies automate 50% of support in 30 days",
-   "desc": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4aVhQ1EicxWg7i6lIkBrLQ/cdabc180f7e5f780dbb43c302e7163d8/richpanel-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-12T12:00:00+00:00"
-  },
-  "https://www.qbitai.com/2026/11/512252.html": {
-   "title": "老黄回归现场盛况空前！员工人山人海夹道欢迎，“哪里领入职电脑”",
-   "desc": "离职员工：我可能走早了",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview": {
-   "card": "ERNIE 5.5 Flash Preview Introduction ERNIE 5.5 Flash Preview is the first post-trained model built on ERNIE 5.5 Flash Base, which we released earlier. It is a Mixture-of-Experts (MoE) language model with 280B total parameters, 14B of them active per token , and a 1M-token context window . It does well at coding, 3D modeling, knowledge work and content creation, scores competitively on major benchmarks, and still decodes quickly. The Preview shares its architecture and tokenizer with ERNIE 5.5 Flash Base. Its new capabilities come from mid-training and post-training, and mid-training also extends the training context length from 128K to 1M tokens. Our blog post shows work the model completed end to end in an agent harness. ERNIE 5.5 Flash Preview is an intermediate checkpoint from post-training. It already performs competitively among models of its size, but some capabilities may still fall short because training is not finished. Post-training is ongoing and ERNIE 5.5 Flash is improving quickly. We will watch how the Preview performs in real use, listen to user feedback, and address what we learn in the official release. Highlights The Preview is trained for the following kinds of w…"
-  },
-  "https://www.qbitai.com/2026/11/512330.html": {
-   "title": "蚂蚁OceanBase发布湖库一体AI数据平台OceanLake，核心引擎向全球开源",
-   "desc": "中国AI数据平台加速崛起",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/512297.html": {
    "title": "“得Agent开发者，得天下”，70+技术大咖共探AI技术演进与生态变革，2026奇点智能技术大会圆满收官！",
    "desc": "「2026 奇点智能技术大会」与「2026 C++ 及系统软件技术大会」在北京万达文华酒店成功举办。",
@@ -5207,6 +5202,30 @@
    "desc": "",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518186.html": {
+   "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+   "desc": "从算得更少转向硬件代价最小",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518072.html": {
+   "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+   "desc": "俄罗斯方块专治顶级AI",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518200.html": {
+   "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+   "desc": "模型与硬件的协同边界，正在被重新定义",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518024.html": {
+   "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+   "desc": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -5796,24 +5815,15 @@
   "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool": "2026-12-20T16:16:12.131662+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results": "2026-12-20T16:31:08.587360+00:00",
   "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling": "2026-12-20T16:45:53.658369+00:00",
-  "https://www.businessinsider.com/openai-math-millennium-problem-2026-12": "2026-12-20T18:31:08.268891+00:00"
+  "https://www.businessinsider.com/openai-math-millennium-problem-2026-12": "2026-12-20T18:31:08.268891+00:00",
+  "https://www.qbitai.com/2026/12/518186.html": "2026-12-20T18:45:53.813756+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 1
+  "takes": 2
  },
  "triage": {
-  "098fb6f7736bce2d": {
-   "imp": 2.22,
-   "ai": null,
-   "ts": "2026-12-12T18:45:44.949703+00:00"
-  },
-  "69aad1456592c791": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-12-12T18:45:44.949703+00:00"
-  },
   "ca8f811b58544f48": {
    "imp": 0.32,
    "ai": null,
@@ -25043,37 +25053,44 @@
    "imp": 2.22,
    "ai": 0.98,
    "ts": "2026-12-20T18:31:08.268891+00:00"
+  },
+  "87e341c2266160ac": {
+   "imp": 0.85,
+   "ai": 0.97,
+   "ts": "2026-12-20T18:45:53.813756+00:00"
+  },
+  "eeec5d9c85561149": {
+   "imp": 1.76,
+   "ai": 0.99,
+   "ts": "2026-12-20T18:45:53.813756+00:00"
+  },
+  "38db1f99771389ed": {
+   "imp": 0.28,
+   "ai": 0.88,
+   "ts": "2026-12-20T18:45:53.813756+00:00"
+  },
+  "7308d39b64270492": {
+   "imp": 0.4,
+   "ai": 0.94,
+   "ts": "2026-12-20T18:45:53.813756+00:00"
+  },
+  "4c58e7cfdac9c8ea": {
+   "imp": 0.58,
+   "ai": 0.95,
+   "ts": "2026-12-20T18:45:53.813756+00:00"
+  },
+  "73c90c7e7fe94aaa": {
+   "imp": 0.32,
+   "ai": 0.86,
+   "ts": "2026-12-20T18:45:53.813756+00:00"
+  },
+  "47b58e0c3f21188b": {
+   "imp": 1.3,
+   "ai": 0.97,
+   "ts": "2026-12-20T18:45:53.813756+00:00"
   }
  },
  "x_drafts": {
-  "0cb9d415af30ad6c": {
-   "headline": "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger",
-   "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Why would OpenAI merge Codex and ChatGPT limits for $20 Plus users? Heavy coding sessions now exhaust the allowance for basic study chats, making the whole subscription feel far more restrictive.",
-    "OpenAI combined the usage limits for ChatGPT and Codex on December 14. Forcing power users to ration basic research prompts against heavy coding sessions will likely push subscribers toward alternative tools rather than simplify their daily workflow.",
-    "OpenAI merged ChatGPT and Codex limits for $20 subscribers, pushing developers toward local models as a Reddit post got 240 upvotes."
-   ],
-   "lead": "take",
-   "photo": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1769086622175-3b058676-8d88-48e3-a760-8c0be725c362-u6x7ux.webp&v=2",
-   "ts": "2026-12-18T18:33:32.168751+00:00"
-  },
-  "7cc321319cee7bb3": {
-   "headline": "Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups",
-   "url": "https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%E2%82%B92400-cr-to-back-deeptech-ai-startups/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Blume Ventures backing AI startups through a ₹2,400 Cr Fund V relies heavily on upcoming portfolio IPOs for returns.",
-    "How long does a VC firm take to close a fund when waiting on institutional approvals? Blume Ventures extended its final close for Fund V to ₹2,400 Cr after waiting on an allocation decision from the RDI Fund.",
-    "Blume Ventures set its fifth fund at ₹2,400 Cr to back local AI startups, but left out details on how many total startups will receive cheques."
-   ],
-   "lead": "take",
-   "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2024/12/fund-launch-social.png",
-   "ts": "2026-12-18T18:33:32.168751+00:00"
-  },
   "1dd2a022d5fa5583": {
    "headline": "Telangana HC sets aside collector's 30 orders over alleged AI use - MEDIANAMA",
    "url": "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders/",
@@ -26145,6 +26162,19 @@
    "lead": "take",
    "photo": "http://www.bing.com/th?id=ONUT.-ECWBcHpAm77eJymrgxZZw&pid=News&w=1200&h=628&c=7",
    "ts": "2026-12-20T18:31:08.268891+00:00"
+  },
+  "47b58e0c3f21188b": {
+   "headline": "Huawei open-sources three Pangu operators for Ascend chips",
+   "url": "https://www.qbitai.com/2026/12/518186.html",
+   "post": "Huawei open-sourced three core model operators from its Pangu series. The updates deliver speedups of up to 3.5 times on Ascend AI hardware.",
+   "takes": [
+    "Huawei rewrote three core operators for Ascend hardware, showing up to 3.5x gains. It is unclear if external teams can get similar performance without spending months tweaking lower-level NPU kernels.",
+    "Huawei open-sourced rewritten operators showing up to 3.5x speedups on Atlas A3, but real-world gains on non-Pangu models stay unproven.",
+    "Huawei open-sourced rewritten core operators for Ascend hardware, showing up to 3.5x speedups on Atlas A3. What is missing is independent third-party benchmark verification across standard workloads outside Pangu's internal tests."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-20T18:45:53.813756+00:00"
   }
  }
 }
