@@ -1,6 +1,5 @@
 {
  "seen": {
-  "1413fd11f6da87c6": "2026-12-13T12:31:04.130563+00:00",
   "560b7ce49ff46592": "2026-12-13T13:01:15.546821+00:00",
   "7ebd93d45adc37ee": "2026-12-13T13:15:46.540503+00:00",
   "e312fcc5c2ec2d03": "2026-12-13T13:31:04.183644+00:00",
@@ -1709,20 +1708,13 @@
   "75265be231d49ee1": "2026-12-20T11:31:06.785576+00:00",
   "c42d35410246bad7": "2026-12-20T12:01:41.501080+00:00",
   "c22b18277aa4eb62": "2026-12-20T12:01:41.501080+00:00",
-  "53e94d2a8d4b0780": "2026-12-20T12:01:41.501080+00:00"
+  "53e94d2a8d4b0780": "2026-12-20T12:01:41.501080+00:00",
+  "19cf8512cb231d37": "2026-12-20T12:31:08.812237+00:00",
+  "c172c44b4b773691": "2026-12-20T12:31:08.812237+00:00",
+  "da86a67d4c643a83": "2026-12-20T12:31:08.812237+00:00",
+  "725d67044b60d3af": "2026-12-20T12:31:08.812237+00:00"
  },
  "covered": [
-  {
-   "headline": "India to question Meta regarding blocked rival AI agents",
-   "ts": "2026-12-18T12:15:58.519812+00:00",
-   "importance": 8,
-   "decision": 2.7,
-   "support": 0.41,
-   "post": "The Indian government plans to question Meta regarding the blocking of rival AI agents on WhatsApp. Officials intend to examine the restrictions placed on third-party services.",
-   "source": "India Today",
-   "url": "https://www.indiatoday.in/technology/news/story/indian-government-to-question-meta-over-blocking-rival-ai-agents-on-whatsapp-3064260-2026-12-18?utm_source=rss",
-   "category": "news"
-  },
   {
    "headline": "E2E Networks deploys over 1,000 Nvidia Blackwell GPUs",
    "ts": "2026-12-18T12:31:12.923362+00:00",
@@ -2206,38 +2198,24 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
    "category": "news"
+  },
+  {
+   "headline": "Ubtech introduces Thinker-RSI for humanoid robots",
+   "ts": "2026-12-20T12:31:08.812237+00:00",
+   "importance": 7,
+   "decision": 1.36,
+   "support": 0.98,
+   "post": "Ubtech released Thinker-RSI to add recursive self-improvement to humanoid robot whole-body control systems.",
+   "source": "QbitAI",
+   "url": "https://www.qbitai.com/2026/12/518015.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-20",
-  "count": 9
+  "count": 10
  },
  "pages": {
-  "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents": {
-   "title": "The enterprise guide to securing coding agents",
-   "desc": "How security and technical leaders can scope and bound coding agent risk: AI-specific risks, Claude Code’s layered defenses, and centrally enforced policy.",
-   "image": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents/opengraph-image/og",
-   "published": "2026-11-23T00:00:00+00:00"
-  },
-  "https://claude.com/resources/articles/introducing-claude-ship": {
-   "title": "Introducing Claude Ship",
-   "desc": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
-   "image": "https://claude.com/resources/articles/introducing-claude-ship/opengraph-image/og",
-   "published": "2026-11-23T00:00:00+00:00"
-  },
-  "https://openai.com/index/introducing-shirudo": {
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "desc": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-06T00:00:00-08:00"
-  },
-  "https://huggingface.co/blog/allenai/robotrack": {
-   "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-   "desc": "A Blog post by Ai2 on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/0KlbITzhyUGtGPyvi09um.png",
-   "published": "2026-11-23T17:20:37.168000+00:00",
-   "excerpt": "🤖 Models | 📄 Tech Report | 📊 Data | 💻 Code | 🌐 Project Page | 📈 Benchmark Deploying robots in real-world settings requires reliable perception throughout an interaction. To pick something up, a robot needs to follow the positions of its gripper and the object as they move. In a laboratory, a robot handling a pipette must keep track of its tip while aligning it with the opening of a tube. These tasks become harder when nearby objects clutter the view, the gripper obscures the object being handled, or the viewing angle changes. One way to help robots follow these interactions is to track specific locations on the objects they handle. This is the idea behind point tracking. Given a location in one video frame, a tracker estimates where that same point appears in subsequent frames, when it is …"
-  },
   "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
    "title": "Richpanel helps companies automate 50% of support in 30 days",
    "desc": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
@@ -5203,6 +5181,30 @@
    "desc": "Adopting frontier AI and building safeguards at the same time, and what that means for a firm that holds its clients' most sensitive data.",
    "image": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data/opengraph-image/og",
    "published": "2026-11-23T00:00:00+00:00"
+  },
+  "https://www.qbitai.com/2026/12/518018.html": {
+   "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+   "desc": "",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518015.html": {
+   "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+   "desc": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518025.html": {
+   "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+   "desc": "",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518027.html": {
+   "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+   "desc": "",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -5789,44 +5791,15 @@
   "https://36kr.com/newsflashes/4120096536006918?f=rss": "2026-12-20T05:01:19.177229+00:00",
   "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html": "2026-12-20T05:45:52.398315+00:00",
   "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs": "2026-12-20T10:15:48.922114+00:00",
-  "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai": "2026-12-20T10:45:51.359789+00:00"
+  "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai": "2026-12-20T10:45:51.359789+00:00",
+  "https://www.qbitai.com/2026/12/518015.html": "2026-12-20T12:31:08.812237+00:00"
  },
  "details_daily": {
   "date": "2026-12-20",
   "count": 0,
-  "takes": 11
+  "takes": 12
  },
  "triage": {
-  "f8f29f089046b119": {
-   "imp": 1.65,
-   "ai": null,
-   "ts": "2026-12-12T12:31:03.864257+00:00"
-  },
-  "e0836e0c3fee5056": {
-   "imp": 1.17,
-   "ai": 0.91,
-   "ts": "2026-12-12T12:31:03.864257+00:00"
-  },
-  "ec544206a02175e8": {
-   "imp": 0.18,
-   "ai": 0.08,
-   "ts": "2026-12-12T12:31:03.864257+00:00"
-  },
-  "c793c74d6bcc374d": {
-   "imp": 0.04,
-   "ai": 0.03,
-   "ts": "2026-12-12T12:31:03.864257+00:00"
-  },
-  "981da4f8e31665e0": {
-   "imp": 1.02,
-   "ai": 0.18,
-   "ts": "2026-12-12T12:31:03.864257+00:00"
-  },
-  "82e6921f6966f4b3": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-12T12:31:03.864257+00:00"
-  },
   "23d460a4f02acbc1": {
    "imp": 1.99,
    "ai": null,
@@ -25051,18 +25024,39 @@
    "imp": 0.1,
    "ai": 0.01,
    "ts": "2026-12-20T12:15:57.916390+00:00"
+  },
+  "da86a67d4c643a83": {
+   "imp": 0.6,
+   "ai": 0.97,
+   "ts": "2026-12-20T12:31:08.812237+00:00"
+  },
+  "c172c44b4b773691": {
+   "imp": 0.92,
+   "ai": 0.92,
+   "ts": "2026-12-20T12:31:08.812237+00:00"
+  },
+  "725d67044b60d3af": {
+   "imp": 1.36,
+   "ai": 0.98,
+   "ts": "2026-12-20T12:31:08.812237+00:00"
+  },
+  "19cf8512cb231d37": {
+   "imp": 1.56,
+   "ai": 0.99,
+   "ts": "2026-12-20T12:31:08.812237+00:00"
+  },
+  "9bba2466ef25d830": {
+   "imp": 0.11,
+   "ai": 0.01,
+   "ts": "2026-12-20T12:31:08.812237+00:00"
+  },
+  "44d8c45066a30e03": {
+   "imp": 0.3,
+   "ai": 0.11,
+   "ts": "2026-12-20T12:31:08.812237+00:00"
   }
  },
  "x_drafts": {
-  "11a19922ee67a646": {
-   "headline": "India to question Meta regarding blocked rival AI agents",
-   "url": "https://www.indiatoday.in/technology/news/story/indian-government-to-question-meta-over-blocking-rival-ai-agents-on-whatsapp-3064260-2026-12-18?utm_source=rss",
-   "post": "The Indian government plans to question Meta regarding the blocking of rival AI agents on WhatsApp. Officials intend to examine the restrictions placed on third-party services.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-18T12:15:58.519812+00:00"
-  },
   "2f4047abff77e85b": {
    "headline": "E2E Networks deploys over 1,000 Nvidia Blackwell GPUs",
    "url": "https://analyticsindiamag.com/ai-news/e2e-networks-shares-rise-by-5-after-adding-over-1000-nvidia-blackwell-gpus",
@@ -26057,6 +26051,19 @@
    "lead": "take",
    "photo": "http://www.bing.com/th?id=ONUT.bTxRjhsZFwIQIjdTWnMKYA&pid=News&w=1200&h=628&c=7",
    "ts": "2026-12-20T10:45:51.359789+00:00"
+  },
+  "725d67044b60d3af": {
+   "headline": "Ubtech introduces Thinker-RSI for humanoid robots",
+   "url": "https://www.qbitai.com/2026/12/518015.html",
+   "post": "Ubtech released Thinker-RSI to add recursive self-improvement to humanoid robot whole-body control systems.",
+   "takes": [
+    "How much latency does UBTECH add to robot control when Thinker-RSI generates six future frames before every move? Video prediction improves task success, but added processing delay could ruin real-time dynamic balancing on bipedal hardware.",
+    "UBTECH fine-tuned a bowl-stacking model with Policy RSI for 800 steps, cutting action prediction error by 37.8%. Yet Walker C1 pick-and-place success only reached 44% in real-world testing.",
+    "UBTECH's Thinker-RSI raising Walker C1 pick-and-place success from 6% to 44% shows real progress in online error recovery. Still, 44% success is far too low for actual deployment, and the system remains unproven under unpredictable lighting or novel objects."
+   ],
+   "lead": "take",
+   "photo": "http://www.bing.com/th?id=ONUT.0gYCbQzg3iUaD0gwePvFtg&pid=News&w=1200&h=628&c=7",
+   "ts": "2026-12-20T12:31:08.812237+00:00"
   }
  }
 }
