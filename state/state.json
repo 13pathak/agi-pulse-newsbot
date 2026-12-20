@@ -1,6 +1,5 @@
 {
  "seen": {
-  "82a31c464c3d1590": "2026-12-13T10:45:46.608712+00:00",
   "719d57edb44b3d20": "2026-12-13T11:15:47.271278+00:00",
   "697858ac0b67e3aa": "2026-12-13T11:31:04.726637+00:00",
   "d159efe47ae92b1d": "2026-12-13T11:45:47.841605+00:00",
@@ -1708,20 +1707,12 @@
   "a8261c7eda9dc62e": "2026-12-20T09:01:23.396729+00:00",
   "649347a524860b92": "2026-12-20T10:15:48.922114+00:00",
   "24d3c637cf72f353": "2026-12-20T10:31:11.765345+00:00",
-  "d3b7ac8b16acda24": "2026-12-20T10:31:11.765345+00:00"
+  "d3b7ac8b16acda24": "2026-12-20T10:31:11.765345+00:00",
+  "63fd7e0378c1142b": "2026-12-20T10:45:51.359789+00:00",
+  "81392961f87c4141": "2026-12-20T10:45:51.359789+00:00",
+  "0369cc11a31872ab": "2026-12-20T10:45:51.359789+00:00"
  },
  "covered": [
-  {
-   "headline": "Hyundai Motor Group plans 10 trillion won AI data center",
-   "ts": "2026-12-18T10:31:13.169273+00:00",
-   "importance": 7,
-   "decision": 2.15,
-   "support": 0.94,
-   "post": "Hyundai Motor Group signed an agreement to invest 10 trillion won in an AI data center and solar power project in Saemangeum, South Korea. Construction is scheduled for March 2027.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4117539087307008?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Perplexity launches model-agnostic coding agents suite",
    "ts": "2026-12-18T10:45:57.579289+00:00",
@@ -2249,11 +2240,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
    "category": "news"
+  },
+  {
+   "headline": "World AI Cooperation Organization begins operations in Shanghai",
+   "ts": "2026-12-20T10:45:51.359789+00:00",
+   "importance": 7,
+   "decision": 1.71,
+   "support": 0.95,
+   "post": "The World AI Cooperation Organization started operations in Shanghai before roughly 300 delegates. China promised partner states technical assistance to train models, compile local language datasets, and build open-source tools.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-20",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents": {
@@ -5831,39 +5833,15 @@
   "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled": "2026-12-20T04:31:10.098639+00:00",
   "https://36kr.com/newsflashes/4120096536006918?f=rss": "2026-12-20T05:01:19.177229+00:00",
   "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html": "2026-12-20T05:45:52.398315+00:00",
-  "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs": "2026-12-20T10:15:48.922114+00:00"
+  "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs": "2026-12-20T10:15:48.922114+00:00",
+  "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai": "2026-12-20T10:45:51.359789+00:00"
  },
  "details_daily": {
   "date": "2026-12-20",
   "count": 0,
-  "takes": 10
+  "takes": 11
  },
  "triage": {
-  "0ef3f1955d72c7cb": {
-   "imp": 0.58,
-   "ai": 0.18,
-   "ts": "2026-12-12T10:45:50.216419+00:00"
-  },
-  "9caa8b5fa149ac69": {
-   "imp": 1.77,
-   "ai": null,
-   "ts": "2026-12-12T10:45:50.216419+00:00"
-  },
-  "8f224730c4cb40d8": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-12-12T10:45:50.216419+00:00"
-  },
-  "0b29b835568d14aa": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-12T10:45:50.216419+00:00"
-  },
-  "46f507d01d2494db": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-12T10:45:50.216419+00:00"
-  },
   "a52eae059359980a": {
    "imp": 0.76,
    "ai": 0.77,
@@ -25148,18 +25126,29 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-20T10:31:11.765345+00:00"
+  },
+  "81392961f87c4141": {
+   "imp": 0.2,
+   "ai": 0.3,
+   "ts": "2026-12-20T10:45:51.359789+00:00"
+  },
+  "63fd7e0378c1142b": {
+   "imp": 0.9,
+   "ai": null,
+   "ts": "2026-12-20T10:45:51.359789+00:00"
+  },
+  "0369cc11a31872ab": {
+   "imp": 1.71,
+   "ai": null,
+   "ts": "2026-12-20T10:45:51.359789+00:00"
+  },
+  "f15ffac85e222faa": {
+   "imp": 0.45,
+   "ai": 0.11,
+   "ts": "2026-12-20T10:45:51.359789+00:00"
   }
  },
  "x_drafts": {
-  "7f597d43f7b8713f": {
-   "headline": "Hyundai Motor Group plans 10 trillion won AI data center",
-   "url": "https://36kr.com/newsflashes/4117539087307008?f=rss",
-   "post": "Hyundai Motor Group signed an agreement to invest 10 trillion won in an AI data center and solar power project in Saemangeum, South Korea. Construction is scheduled for March 2027.",
-   "takes": [],
-   "lead": "take",
-   "photo": "http://www.bing.com/th?id=ONUT.GS0n-8V0tQ7B9b84e8f2KA&pid=News&w=1200&h=628&c=7",
-   "ts": "2026-12-18T10:31:13.169273+00:00"
-  },
   "cb63705f5c9dfe1a": {
    "headline": "Perplexity launches model-agnostic coding agents suite",
    "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
@@ -26186,6 +26175,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-20T10:15:48.922114+00:00"
+  },
+  "0369cc11a31872ab": {
+   "headline": "World AI Cooperation Organization begins operations in Shanghai",
+   "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+   "post": "The World AI Cooperation Organization started operations in Shanghai before roughly 300 delegates. China promised partner states technical assistance to train models, compile local language datasets, and build open-source tools.",
+   "takes": [
+    "Free training won't fix basic compute deficits. China pledged 5,000 spots in AI programs to the Global South while opening its new cooperation group in Shanghai.",
+    "China launched the 29-member World AI Cooperation Organization in Shanghai, and offering tools like its Mazu weather model gives Beijing a clear route to bind developing markets to its hardware and software standards.",
+    "Can an AI bloc work without US chips? China just started council work for its 29-nation group in Shanghai, betting on local silicon."
+   ],
+   "lead": "take",
+   "photo": "http://www.bing.com/th?id=ONUT.bTxRjhsZFwIQIjdTWnMKYA&pid=News&w=1200&h=628&c=7",
+   "ts": "2026-12-20T10:45:51.359789+00:00"
   }
  }
 }
