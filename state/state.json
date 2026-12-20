@@ -1,7 +1,5 @@
 {
  "seen": {
-  "b7297753e79ffcdd": "2026-12-13T23:01:22.518791+00:00",
-  "58b053561318c498": "2026-12-13T23:01:22.518791+00:00",
   "928c682ba808b645": "2026-12-13T23:15:58.577918+00:00",
   "022c2883e15801fb": "2026-12-13T23:31:07.817997+00:00",
   "6c3dce58e2b5035e": "2026-12-13T23:31:07.817997+00:00",
@@ -1719,28 +1717,6 @@
   "3487de425092d789": "2026-12-20T22:45:50.418715+00:00"
  },
  "covered": [
-  {
-   "headline": "US regulators subject reverse acquihires to antitrust review",
-   "ts": "2026-12-18T22:46:09.513274+00:00",
-   "importance": 8,
-   "decision": 2.06,
-   "support": 0.92,
-   "post": "The Federal Trade Commission and the Department of Justice announced that reverse acquihires involving talent and technology transfers must undergo antitrust review.",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "category": "news"
-  },
-  {
-   "headline": "OpenAI tests model inference on Etched chips",
-   "ts": "2026-12-18T23:01:26.244568+00:00",
-   "importance": 8,
-   "decision": 1.45,
-   "support": 0.7,
-   "post": "OpenAI ran inference on Etched chips, building a Kimi-K3 kernel in 28 hours that reached 97 percent of its estimated performance ceiling.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/faster-inference-with-etched",
-   "category": "primary"
-  },
   {
    "headline": "OpenAI brings ChatGPT Skydive voice control to Windows",
    "ts": "2026-12-18T23:16:02.171680+00:00",
@@ -25043,35 +25019,24 @@
    "imp": 1.07,
    "ai": 0.27,
    "ts": "2026-12-20T22:45:50.418715+00:00"
+  },
+  "e30e80a775869c0d": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-20T23:01:39.516752+00:00"
+  },
+  "d65c771257e008cd": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-20T23:01:39.516752+00:00"
+  },
+  "d1d09a2cb41da4c1": {
+   "imp": 0.13,
+   "ai": 0.02,
+   "ts": "2026-12-20T23:01:39.516752+00:00"
   }
  },
  "x_drafts": {
-  "d2f963af8d6bf8f7": {
-   "headline": "US regulators subject reverse acquihires to antitrust review",
-   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "post": "The Federal Trade Commission and the Department of Justice announced that reverse acquihires involving talent and technology transfers must undergo antitrust review.",
-   "takes": [
-    "The FTC and DOJ want reverse acquihires reported. That changes compliance costs for tech giants buying talent and licensing tech from small startups.",
-    "Regulators are way behind on this. The FTC and DOJ finally issued a policy on tech giants dodging review by hiring staff and licensing tech.",
-    "The FTC and DOJ now target reverse acquihires like Microsoft taking over most of Inflection AI and hiring Mustafa Suleyman, which feels different from traditional mergers."
-   ],
-   "lead": "take",
-   "photo": "https://d2qu5xmcgmzxnb.cloudfront.net/ewogICAgICAgICAgICAgICAgICAgICAgICAiYnVja2V0IjogImZpbGVzLmxici5jbG91ZCIsCiAgICAgICAgICAgICAgICAgICAgICAgICJrZXkiOiAicHVibGljLzIwMjUtMDYvRE9KLmpwZyIsCiAgICAgICAgICAgICAgICAgICAgICAgICJlZGl0cyI6IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAicmVzaXplIjogewogICAgICAgICAgICAgICAgICAgICAgICAgICAgIndpZHRoIjogOTQ1LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgImhlaWdodCI6IDUyNiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJmaXQiOiAiY292ZXIiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgInBvc2l0aW9uIjogImNlbnRlciIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiYmFja2dyb3VuZCI6IHsgInIiOiAyNTUsICJnIjogMjU1LCAiYiI6IDI1NSwgImFscGhhIjogMSB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQ==",
-   "ts": "2026-12-18T22:46:09.513274+00:00"
-  },
-  "d89c0cd582d77935": {
-   "headline": "OpenAI tests model inference on Etched chips",
-   "url": "https://openai.com/index/faster-inference-with-etched",
-   "post": "OpenAI ran inference on Etched chips, building a Kimi-K3 kernel in 28 hours that reached 97 percent of its estimated performance ceiling.",
-   "takes": [
-    "Good luck verifying those benchmark claims independently. OpenAI used its models to help Etched optimize a Kimi-K3 Gated MLA kernel to 97% of roofline in 28 hours from scratch.",
-    "OpenAI and Etched show that writing silicon kernels from scratch using documentation alone is possible in 28 hours, though we need independent tests to confirm if the output holds up under production loads.",
-    "OpenAI and Etched optimized a Kimi-K3 kernel to 97% of roofline in 28 hours, saving hardware teams months of manual work."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-18T23:01:26.244568+00:00"
-  },
   "2fe628f83eba969f": {
    "headline": "OpenAI brings ChatGPT Skydive voice control to Windows",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
