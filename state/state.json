@@ -1,8 +1,5 @@
 {
  "seen": {
-  "acaff5ebd4bb5b10": "2026-12-13T16:01:26.642391+00:00",
-  "7ac286f8006beeba": "2026-12-13T16:01:26.642391+00:00",
-  "d62b67d03757f7a6": "2026-12-13T16:15:49.923052+00:00",
   "20e7485230e4f27f": "2026-12-13T16:31:02.529892+00:00",
   "803c6f4922d21918": "2026-12-13T16:45:47.421180+00:00",
   "9de963ea154aefa8": "2026-12-13T17:01:24.414956+00:00",
@@ -1715,20 +1712,12 @@
   "2fcbef4e7a51b625": "2026-12-20T14:31:07.129004+00:00",
   "c93473d2fd362c59": "2026-12-20T15:15:47.893090+00:00",
   "c5fcf7d670eeb0c7": "2026-12-20T16:01:15.897724+00:00",
-  "12ee28f2ffc3225f": "2026-12-20T16:01:15.897724+00:00"
+  "12ee28f2ffc3225f": "2026-12-20T16:01:15.897724+00:00",
+  "8619b8e1c2e3b97d": "2026-12-20T16:16:12.131662+00:00",
+  "42f62d9a9131ce53": "2026-12-20T16:16:12.131662+00:00",
+  "b520753d3873df82": "2026-12-20T16:16:12.131662+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
-   "ts": "2026-12-18T16:16:01.535725+00:00",
-   "importance": 9,
-   "decision": 2.57,
-   "support": 0.91,
-   "post": "OpenAI released GPT-Live-1.2 with support for full-duplex video. The model processes shared visual input while listening and responding in real time.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "category": "primary"
-  },
   {
    "headline": "Google launches Gemini Helium coding AI model",
    "ts": "2026-12-18T16:31:16.675318+00:00",
@@ -2201,11 +2190,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
    "category": "news"
+  },
+  {
+   "headline": "Grok usage in Cursor fell after peaking at 39 percent",
+   "ts": "2026-12-20T16:16:12.131662+00:00",
+   "importance": 7,
+   "decision": 1.97,
+   "support": 0.77,
+   "post": "Analytics firm Jellyfish found that Grok captured 39% of model usage in Cursor in August after being made the default option. That share later declined as developers moved back to other models.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-20",
-  "count": 17
+  "count": 18
  },
  "pages": {
   "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
@@ -5231,7 +5231,7 @@
    "first_seen_at": "2026-12-20T16:01:15.897724+00:00",
    "expires_at": "2026-12-22T03:45:00+00:00",
    "decision": 0.85,
-   "priority": 7.275803,
+   "priority": 7.284447,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -5817,34 +5817,15 @@
   "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all": "2026-12-20T13:33:17.074144+00:00",
   "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads": "2026-12-20T13:45:50.157497+00:00",
   "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about": "2026-12-20T14:01:16.913241+00:00",
-  "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests": "2026-12-20T16:01:15.897724+00:00"
+  "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests": "2026-12-20T16:01:15.897724+00:00",
+  "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool": "2026-12-20T16:16:12.131662+00:00"
  },
  "details_daily": {
   "date": "2026-12-20",
   "count": 0,
-  "takes": 19
+  "takes": 20
  },
  "triage": {
-  "7acb14806b0dc6e5": {
-   "imp": 1.01,
-   "ai": 0.96,
-   "ts": "2026-12-12T16:01:18.219888+00:00"
-  },
-  "70855f6150e611a8": {
-   "imp": 0.03,
-   "ai": 0.02,
-   "ts": "2026-12-12T16:01:18.219888+00:00"
-  },
-  "704b2808452c8720": {
-   "imp": 0.17,
-   "ai": 0.2,
-   "ts": "2026-12-12T16:15:48.973887+00:00"
-  },
-  "47c10c65e4957c34": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-12-12T16:15:48.973887+00:00"
-  },
   "1c1c2b9e38ab9d21": {
    "imp": 0.09,
    "ai": 0.03,
@@ -25049,18 +25030,34 @@
    "imp": 0.85,
    "ai": 0.79,
    "ts": "2026-12-20T16:01:15.897724+00:00"
+  },
+  "42f62d9a9131ce53": {
+   "imp": 0.27,
+   "ai": null,
+   "ts": "2026-12-20T16:16:12.131662+00:00"
+  },
+  "8619b8e1c2e3b97d": {
+   "imp": 1.85,
+   "ai": null,
+   "ts": "2026-12-20T16:16:12.131662+00:00"
+  },
+  "b520753d3873df82": {
+   "imp": 1.97,
+   "ai": 0.99,
+   "ts": "2026-12-20T16:16:12.131662+00:00"
+  },
+  "fe55d4ed7f761d94": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-20T16:16:12.131662+00:00"
+  },
+  "7beab878a37e119b": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-20T16:16:12.131662+00:00"
   }
  },
  "x_drafts": {
-  "3aeade938fbaf241": {
-   "headline": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "post": "OpenAI released GPT-Live-1.2 with support for full-duplex video. The model processes shared visual input while listening and responding in real time.",
-   "takes": [],
-   "lead": "take",
-   "photo": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-   "ts": "2026-12-18T16:16:01.535725+00:00"
-  },
   "c82034aacc2357c6": {
    "headline": "Google launches Gemini Helium coding AI model",
    "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
@@ -26126,6 +26123,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-20T16:01:15.897724+00:00"
+  },
+  "b520753d3873df82": {
+   "headline": "Grok usage in Cursor fell after peaking at 39 percent",
+   "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
+   "post": "Analytics firm Jellyfish found that Grok captured 39% of model usage in Cursor in August after being made the default option. That share later declined as developers moved back to other models.",
+   "takes": [
+    "Why make Grok the default option if developers just switch away? SpaceX bought Cursor for $60 billion and pushed Grok to 39% usage in August, but forcing defaults does not build developer loyalty.",
+    "SpaceX buying Cursor for $60 billion successfully bumped Grok to 39% usage in August. What remains unproven is whether devs stick with Grok once they pick defaults.",
+    "Default placement only buys short-term attention. SpaceX bought Cursor for $60 billion and pushed Grok usage to 39% in August."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-20T16:16:12.131662+00:00"
   }
  }
 }
