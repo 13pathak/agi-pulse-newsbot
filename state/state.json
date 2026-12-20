@@ -1701,7 +1701,9 @@
   "d0a87a58f20ad44f": "2026-12-19T23:01:23.838689+00:00",
   "52a5f1eff22ad046": "2026-12-20T00:31:05.977892+00:00",
   "a283ee9215e40a0c": "2026-12-20T00:31:05.977892+00:00",
-  "93866be2e57bc5cf": "2026-12-20T00:31:05.977892+00:00"
+  "93866be2e57bc5cf": "2026-12-20T00:31:05.977892+00:00",
+  "87c433de5bbc3291": "2026-12-20T01:15:46.453483+00:00",
+  "fbc8e286590745c4": "2026-12-20T01:15:46.453483+00:00"
  },
  "covered": [
   {
@@ -2407,11 +2409,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4119830466810118?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "CCID forecasts China AI core industry size to reach 2.1 trillion yuan by 2027",
+   "ts": "2026-12-20T01:15:46.453483+00:00",
+   "importance": 7,
+   "decision": 0.67,
+   "support": 0.84,
+   "post": "CCID forecasts China's core AI industry size will reach 2.1 trillion yuan by 2027. Model services, agent applications, and embodied AI hardware will account for nearly half of the structure.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4119873021071363?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-20",
-  "count": 3
+  "count": 4
  },
  "pages": {
   "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents": {
@@ -5984,19 +5997,15 @@
   "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows": "2026-12-19T18:32:41.292034+00:00",
   "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12": "2026-12-19T18:45:51.472008+00:00",
   "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track": "2026-12-19T19:01:18.718481+00:00",
-  "https://36kr.com/newsflashes/4119830466810118?f=rss": "2026-12-20T00:31:05.977892+00:00"
+  "https://36kr.com/newsflashes/4119830466810118?f=rss": "2026-12-20T00:31:05.977892+00:00",
+  "https://36kr.com/newsflashes/4119873021071363?f=rss": "2026-12-20T01:15:46.453483+00:00"
  },
  "details_daily": {
   "date": "2026-12-20",
   "count": 0,
-  "takes": 5
+  "takes": 6
  },
  "triage": {
-  "052d2c72f02eeea6": {
-   "imp": 0.57,
-   "ai": 0.08,
-   "ts": "2026-12-12T01:01:16.836766+00:00"
-  },
   "fd002b59bff4c424": {
    "imp": 1.42,
    "ai": 0.13,
@@ -25446,6 +25455,31 @@
    "imp": 0.13,
    "ai": 0.05,
    "ts": "2026-12-20T01:01:15.065481+00:00"
+  },
+  "87c433de5bbc3291": {
+   "imp": 0.25,
+   "ai": 0.85,
+   "ts": "2026-12-20T01:15:46.453483+00:00"
+  },
+  "fbc8e286590745c4": {
+   "imp": 0.67,
+   "ai": 0.97,
+   "ts": "2026-12-20T01:15:46.453483+00:00"
+  },
+  "a21e74566347f5b0": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-20T01:15:46.453483+00:00"
+  },
+  "fdc9d33bf47e9d08": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-20T01:15:46.453483+00:00"
+  },
+  "fe3835f3aacbc164": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-20T01:15:46.453483+00:00"
   }
  },
  "x_drafts": {
@@ -26624,6 +26658,19 @@
    "lead": "take",
    "photo": "http://www.bing.com/th?id=ONUT.LszqrQfR_smJ027-B2203g&pid=News&w=1200&h=628&c=7",
    "ts": "2026-12-20T00:31:05.977892+00:00"
+  },
+  "fbc8e286590745c4": {
+   "headline": "CCID forecasts China AI core industry size to reach 2.1 trillion yuan by 2027",
+   "url": "https://36kr.com/newsflashes/4119873021071363?f=rss",
+   "post": "CCID forecasts China's core AI industry size will reach 2.1 trillion yuan by 2027. Model services, agent applications, and embodied AI hardware will account for nearly half of the structure.",
+   "takes": [
+    "CCID Consulting figures put China's core AI industry at 2.1 trillion yuan by 2027. Hard to see how agent applications capture 12 percent without clearer enterprise adoption metrics.",
+    "Batch shipments for embodied AI hardware sound premature given current lab constraints. CCID Consulting still estimates that segment plus model services will drive 2.1 trillion yuan by 2027.",
+    "CCID Consulting projects China's core AI industry at 2.1 trillion yuan by 2027 while noting mid-layer model companies will exit or get bought out. The report omits acquisition valuations."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-20T01:15:46.453483+00:00"
   }
  }
 }
