@@ -1,6 +1,5 @@
 {
  "seen": {
-  "fb0064e901a61378": "2026-12-13T10:01:25.104989+00:00",
   "66aff95d77d8ddc6": "2026-12-13T10:15:52.911110+00:00",
   "82a31c464c3d1590": "2026-12-13T10:45:46.608712+00:00",
   "719d57edb44b3d20": "2026-12-13T11:15:47.271278+00:00",
@@ -1707,20 +1706,10 @@
   "a028c0b563b8661f": "2026-12-20T08:45:57.147194+00:00",
   "c97623d84026c2a2": "2026-12-20T09:01:23.396729+00:00",
   "e7eaa77a75be7566": "2026-12-20T09:01:23.396729+00:00",
-  "a8261c7eda9dc62e": "2026-12-20T09:01:23.396729+00:00"
+  "a8261c7eda9dc62e": "2026-12-20T09:01:23.396729+00:00",
+  "649347a524860b92": "2026-12-20T10:15:48.922114+00:00"
  },
  "covered": [
-  {
-   "headline": "Claude adds voice support in five Indian languages",
-   "ts": "2026-12-18T10:01:28.492496+00:00",
-   "importance": 7,
-   "decision": 2.59,
-   "support": 0.78,
-   "post": "Anthropic has added voice support in five Indian languages to Claude. The update covers Tamil, Telugu, Marathi, Kannada, and Urdu.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/technology/anthropics-claude-adds-voice-support-in-tamil-telugu-marathi-kannada-and-urdu-11797587307620.html",
-   "category": "news"
-  },
   {
    "headline": "Maharashtra selects TCS to build rental portal with AI assistance",
    "ts": "2026-12-18T10:15:56.005373+00:00",
@@ -2259,11 +2248,22 @@
    "source": "LeiPhone",
    "url": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic study shows AI agents outperform standard tools in bug detection",
+   "ts": "2026-12-20T10:15:48.922114+00:00",
+   "importance": 7,
+   "decision": 1.76,
+   "support": 0.97,
+   "post": "Anthropic published research showing simple Claude-based agents outperform traditional code analysis tools at detecting software logic flaws. The work uncovered security flaws in macOS, the Linux kernel, the Rust compiler, and Caliptra.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-20",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents": {
@@ -5840,39 +5840,15 @@
   "https://36kr.com/newsflashes/4119873021071363?f=rss": "2026-12-20T01:15:46.453483+00:00",
   "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled": "2026-12-20T04:31:10.098639+00:00",
   "https://36kr.com/newsflashes/4120096536006918?f=rss": "2026-12-20T05:01:19.177229+00:00",
-  "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html": "2026-12-20T05:45:52.398315+00:00"
+  "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html": "2026-12-20T05:45:52.398315+00:00",
+  "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs": "2026-12-20T10:15:48.922114+00:00"
  },
  "details_daily": {
   "date": "2026-12-20",
   "count": 0,
-  "takes": 9
+  "takes": 10
  },
  "triage": {
-  "f1291f0845934a9a": {
-   "imp": 1.29,
-   "ai": 0.83,
-   "ts": "2026-12-12T10:15:46.883459+00:00"
-  },
-  "2ff345e787c15e4d": {
-   "imp": 1.49,
-   "ai": 0.95,
-   "ts": "2026-12-12T10:15:46.883459+00:00"
-  },
-  "77857bf98a317554": {
-   "imp": 0.16,
-   "ai": 0.03,
-   "ts": "2026-12-12T10:15:46.883459+00:00"
-  },
-  "6899362e35bb0334": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-12-12T10:15:46.883459+00:00"
-  },
-  "ab72eba1e86a2b2a": {
-   "imp": 0.85,
-   "ai": 0.64,
-   "ts": "2026-12-12T10:15:46.883459+00:00"
-  },
   "184f8807af6762bf": {
    "imp": 1.47,
    "ai": 0.95,
@@ -25187,18 +25163,34 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-20T09:46:06.591769+00:00"
+  },
+  "649347a524860b92": {
+   "imp": 1.76,
+   "ai": null,
+   "ts": "2026-12-20T10:15:48.922114+00:00"
+  },
+  "021d524331699502": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-20T10:15:48.922114+00:00"
+  },
+  "3a6d3aa927a2038b": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-20T10:15:48.922114+00:00"
+  },
+  "817d02cef213842a": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-20T10:15:48.922114+00:00"
+  },
+  "8d5b67e617784402": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-20T10:15:48.922114+00:00"
   }
  },
  "x_drafts": {
-  "66677bd0ee184ad9": {
-   "headline": "Claude adds voice support in five Indian languages",
-   "url": "https://www.livemint.com/technology/anthropics-claude-adds-voice-support-in-tamil-telugu-marathi-kannada-and-urdu-11797587307620.html",
-   "post": "Anthropic has added voice support in five Indian languages to Claude. The update covers Tamil, Telugu, Marathi, Kannada, and Urdu.",
-   "takes": [],
-   "lead": "take",
-   "photo": "http://www.bing.com/th?id=ONUT.0AqiqlbbYE-s8TaB3ZNdTg&pid=News&w=1200&h=628&c=7",
-   "ts": "2026-12-18T10:01:28.492496+00:00"
-  },
   "745e268f98ea21d8": {
    "headline": "Maharashtra selects TCS to build rental portal with AI assistance",
    "url": "https://analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features",
@@ -26230,6 +26222,19 @@
    "lead": "take",
    "photo": "http://www.bing.com/th?id=ONUT.xMDtRcRuZ-rY99YoqQwG-w&pid=News&w=1200&h=628&c=7",
    "ts": "2026-12-20T05:45:52.398315+00:00"
+  },
+  "649347a524860b92": {
+   "headline": "Anthropic study shows AI agents outperform standard tools in bug detection",
+   "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+   "post": "Anthropic published research showing simple Claude-based agents outperform traditional code analysis tools at detecting software logic flaws. The work uncovered security flaws in macOS, the Linux kernel, the Rust compiler, and Caliptra.",
+   "takes": [
+    "Anthropic researchers found logic bugs in macOS and Caliptra using simple AI agents. Finding non-crashing logic flaws is neat, but triage costs spike if most of them do not matter for security.",
+    "Anthropic using basic AI agents to uncover new bugs in the Rust compiler shows how weak traditional logic checkers still are.",
+    "Anthropic found logic bugs in the Rust compiler using simple agents, which means system maintainers might soon run AI sweeps before PR reviews."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-20T10:15:48.922114+00:00"
   }
  }
 }
