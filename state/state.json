@@ -1,7 +1,5 @@
 {
  "seen": {
-  "0f2029e1d3de34c5": "2026-12-13T19:31:15.552791+00:00",
-  "3e65dc8e5205f8ea": "2026-12-13T19:31:15.552791+00:00",
   "18b27fa2dc3a33f2": "2026-12-13T19:45:55.590566+00:00",
   "009ee34a540fc704": "2026-12-13T19:45:55.590566+00:00",
   "b6ebf4353b3f7958": "2026-12-13T21:01:15.354048+00:00",
@@ -1722,17 +1720,6 @@
   "47b58e0c3f21188b": "2026-12-20T18:45:53.813756+00:00"
  },
  "covered": [
-  {
-   "headline": "Z.ai flagship GLM 5.4 model added to Amazon Bedrock",
-   "ts": "2026-12-18T19:15:59.131843+00:00",
-   "importance": 8,
-   "decision": 1.43,
-   "support": 0.96,
-   "post": "Z.ai has made its GLM 5.4 model available on Amazon Bedrock. Users can access the model via the console, Python APIs, and OpenCode.",
-   "source": "AWS AI",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-   "category": "primary"
-  },
   {
    "headline": "Google DeepMind interpretability lead Neel Nanda resigns",
    "ts": "2026-12-18T19:45:53.980915+00:00",
@@ -5824,11 +5811,6 @@
   "takes": 2
  },
  "triage": {
-  "69e627ebd51d22cd": {
-   "imp": 0.01,
-   "ai": 0.01,
-   "ts": "2026-12-12T19:31:04.013862+00:00"
-  },
   "3991f29fa73997a2": {
    "imp": 0.02,
    "ai": 0.01,
@@ -25071,47 +25053,6 @@
   }
  },
  "x_drafts": {
-  "e8a3a402c6ac52f2": {
-   "headline": "Z.ai flagship GLM 5.4 model added to Amazon Bedrock",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-   "post": "Z.ai has made its GLM 5.4 model available on Amazon Bedrock. Users can access the model via the console, Python APIs, and OpenCode.",
-   "takes": [
-    "AWS introduced Z.ai's GLM 5.4 model on Amazon Bedrock for pay-per-token inference. The release details multimodal inputs and code generation, but AWS leaves out specific token pricing and benchmark comparisons against rival coding models.",
-    "How does running a 28-layer block twice affect inference latency on cloud platforms? Amazon Bedrock now hosts Z.ai's GLM 5.4 model via pay-per-token APIs. While the shared layer setup avoids weight duplication, two passes through 28 layers still cost compute time.",
-    "Z.ai GLM 5.4 is now available on Amazon Bedrock. Reusing 28 layers in a loop transformer might slow down token generation on long prompts."
-   ],
-   "lead": "take",
-   "photo": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22504-1.png",
-   "ts": "2026-12-18T19:15:59.131843+00:00"
-  },
-  "131cfda4509bc29c": {
-   "headline": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-   "url": "https://arxiv.org/abs/2612.27404",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Human-robot teams struggle with shared workspaces. But how well labs simulate real homes remains thin.",
-    "Inference latency ruins kitchen collaboration. Hugging Face showed robot teams perform worse than solo humans because planning and manipulation compound errors.",
-    "How do generalist models handle time constraints in kitchens? Hugging Face evaluated GPT-6 Astra and Claude Opus 5.5 on five long-horizon tasks, finding robot teams underperform solo humans."
-   ],
-   "lead": "take",
-   "photo": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "ts": "2026-12-18T19:19:43.084047+00:00"
-  },
-  "7bfd25db52eb92cc": {
-   "headline": "PRATHAM: Inside The Indian Army’s First Sovereign AI Model",
-   "url": "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Neuralix AI built PRATHAM as a 10 Bn parameter sovereign model for the Indian Army, running entirely on an air-gapped infrastructure.",
-    "Neuralix AI developed PRATHAM for the Indian Army, which gives field personnel a local tool for terrain and weather queries without internet access.",
-    "Neuralix AI built PRATHAM for the Indian Army, but independent benchmarks backing its size claims are missing."
-   ],
-   "lead": "take",
-   "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/President-Launch-Pratham-SM.png",
-   "ts": "2026-12-18T19:19:43.084047+00:00"
-  },
   "4427bf7fde149c63": {
    "headline": "Reliance’s AI data centre: Andhra Pradesh HC bars farmers’ eviction, declines to stay land acquisition - MEDIANAMA",
    "url": "https://www.medianama.com/2026/12/223-reliances-ai-data-centre-andhra-pradesh-high-court/",
