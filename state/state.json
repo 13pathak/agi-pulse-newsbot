@@ -1,13 +1,5 @@
 {
  "seen": {
-  "bb0ef3103d468f21": "2026-12-14T04:31:08.289812+00:00",
-  "9f01afb054f6394b": "2026-12-14T04:31:08.289812+00:00",
-  "221952467fc1bd1b": "2026-12-14T04:31:08.289812+00:00",
-  "fb59fec2098fe027": "2026-12-14T04:31:08.289812+00:00",
-  "ea9f3e0c2aed6173": "2026-12-14T04:45:48.052051+00:00",
-  "889d3d14565a9654": "2026-12-14T04:45:48.052051+00:00",
-  "60ffbf5e6c0d5707": "2026-12-14T04:45:48.052051+00:00",
-  "49ec519c5c351ec3": "2026-12-14T04:45:48.052051+00:00",
   "d1610dbb3b2fd570": "2026-12-14T05:01:24.150338+00:00",
   "648be1bfe24f5d56": "2026-12-14T05:01:24.150338+00:00",
   "30e0c28c816b8c48": "2026-12-14T05:15:53.050924+00:00",
@@ -1722,7 +1714,8 @@
   "da6e701a590f377f": "2026-12-21T04:15:52.761940+00:00",
   "858ffb01e0e43dbb": "2026-12-21T04:31:08.153073+00:00",
   "9b2150e56b301353": "2026-12-21T04:31:08.153073+00:00",
-  "bb69c90ea567c26b": "2026-12-21T04:31:08.153073+00:00"
+  "bb69c90ea567c26b": "2026-12-21T04:31:08.153073+00:00",
+  "9f5eb15940f03b03": "2026-12-21T04:45:48.481154+00:00"
  },
  "covered": [
   {
@@ -2186,11 +2179,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/p/4121476587409673?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Black Box plans 1,000 new hires for AI data centers",
+   "ts": "2026-12-21T04:45:48.481154+00:00",
+   "importance": 8,
+   "decision": 1.76,
+   "support": 0.98,
+   "post": "Black Box plans to add 1,000 employees for AI data center contract deliveries and domestic expansion. The Essar Group subsidiary secured a 500 million dollar order from a hyperscaler.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4121466990022914?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 10
+  "count": 11
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512297.html": {
@@ -5783,19 +5787,15 @@
   "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms": "2026-12-21T02:31:05.451910+00:00",
   "https://36kr.com/newsflashes/4121391843692547?f=rss": "2026-12-21T03:01:33.679489+00:00",
   "https://www.leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html": "2026-12-21T03:45:55.184542+00:00",
-  "https://36kr.com/p/4121476587409673?f=rss": "2026-12-21T04:31:08.153073+00:00"
+  "https://36kr.com/p/4121476587409673?f=rss": "2026-12-21T04:31:08.153073+00:00",
+  "https://36kr.com/newsflashes/4121466990022914?f=rss": "2026-12-21T04:45:48.481154+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 10
+  "takes": 11
  },
  "triage": {
-  "4c26120c5f5966de": {
-   "imp": 0.63,
-   "ai": 0.62,
-   "ts": "2026-12-13T04:45:45.861700+00:00"
-  },
   "e443ab03f8b6a74c": {
    "imp": 0.01,
    "ai": 0.02,
@@ -25560,6 +25560,16 @@
    "imp": 0.04,
    "ai": 0.0,
    "ts": "2026-12-21T04:31:08.153073+00:00"
+  },
+  "2e10768b4df202e8": {
+   "imp": 0.2,
+   "ai": 0.09,
+   "ts": "2026-12-21T04:45:48.481154+00:00"
+  },
+  "9f5eb15940f03b03": {
+   "imp": 1.76,
+   "ai": 0.43,
+   "ts": "2026-12-21T04:45:48.481154+00:00"
   }
  },
  "x_drafts": {
@@ -26233,6 +26243,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T04:31:08.153073+00:00"
+  },
+  "9f5eb15940f03b03": {
+   "headline": "Black Box plans 1,000 new hires for AI data centers",
+   "url": "https://36kr.com/newsflashes/4121466990022914?f=rss",
+   "post": "Black Box plans to add 1,000 employees for AI data center contract deliveries and domestic expansion. The Essar Group subsidiary secured a 500 million dollar order from a hyperscaler.",
+   "takes": [
+    "Black Box plans to add 1,000 employees for AI contracts. Finding that many skilled engineers in Bengaluru will be tough.",
+    "Black Box plans to hire 1,000 workers for AI data centers, but the timeline for filling those roles was left out.",
+    "Black Box announced plans to expand its Bengaluru center with 1,000 new hires, changing how local tech talent gets absorbed into large overseas data center projects."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T04:45:48.481154+00:00"
   }
  }
 }
