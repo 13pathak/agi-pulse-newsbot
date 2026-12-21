@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a08cddacceffcfb1": "2026-12-13T23:45:53.190852+00:00",
   "80f73ce53dec2cd4": "2026-12-14T00:01:25.203115+00:00",
   "3e61c8979a49b9c4": "2026-12-14T00:01:25.203115+00:00",
   "afbba56a3e7b7eef": "2026-12-14T00:15:53.209559+00:00",
@@ -1715,31 +1714,11 @@
   "d4d3eed920e822e2": "2026-12-20T23:15:49.876491+00:00",
   "bbaf085129313b01": "2026-12-20T23:15:49.876491+00:00",
   "8280ee2483848287": "2026-12-20T23:31:10.611262+00:00",
-  "360965035faf2b9d": "2026-12-20T23:31:10.611262+00:00"
+  "360965035faf2b9d": "2026-12-20T23:31:10.611262+00:00",
+  "347abcb879194fe7": "2026-12-21T00:01:21.266134+00:00",
+  "c9dbac01c6b153d7": "2026-12-21T00:01:21.266134+00:00"
  },
  "covered": [
-  {
-   "headline": "Oracle and OpenAI data center pipeline delayed",
-   "ts": "2026-12-18T23:31:11.080312+00:00",
-   "importance": 7,
-   "decision": 1.19,
-   "support": 0.97,
-   "post": "A natural gas pipeline for an Oracle data center built for OpenAI in New Mexico faces a three-month delay.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
-   "category": "news"
-  },
-  {
-   "headline": "Artificial Analysis releases TinkerBench-AA agent benchmark",
-   "ts": "2026-12-18T23:45:53.794281+00:00",
-   "importance": 7,
-   "decision": 1.5,
-   "support": 0.95,
-   "post": "GPT-6.3 Astra led TinkerBench-AA with a Pareto Lift Score of 30.5, followed by Claude Fable 5.2 at 27.2 in fine-tuning off-the-shelf models for tasks.",
-   "source": "Artificial Analysis",
-   "url": "https://artificialanalysis.ai/articles/tinkerbench-aa",
-   "category": "research"
-  },
   {
    "headline": "Anthropic blocks pretraining research on next Opus model",
    "ts": "2026-12-19T02:01:26.228148+00:00",
@@ -25091,35 +25070,74 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-20T23:31:10.611262+00:00"
+  },
+  "347abcb879194fe7": {
+   "imp": 0.36,
+   "ai": 0.95,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
+  },
+  "04c5fb3cc4a91d29": {
+   "imp": 0.48,
+   "ai": 0.05,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
+  },
+  "c9dbac01c6b153d7": {
+   "imp": 0.22,
+   "ai": 0.23,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
+  },
+  "f289b81edf600e93": {
+   "imp": 0.09,
+   "ai": 0.03,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
+  },
+  "063e1beae64d446e": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
+  },
+  "7bfc886c45093156": {
+   "imp": 0.01,
+   "ai": 0.0,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
+  },
+  "8c5b54705396e4ae": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
+  },
+  "592eae3b91930763": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
+  },
+  "cdb4e1dc5e17f5e3": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
+  },
+  "0f45e978ae9b74be": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
+  },
+  "b7b78cbf3fa339b3": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
+  },
+  "797925d127379c9b": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
+  },
+  "51dedd90b8791e43": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-21T00:01:21.266134+00:00"
   }
  },
  "x_drafts": {
-  "c0b053190118d037": {
-   "headline": "Oracle and OpenAI data center pipeline delayed",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
-   "post": "A natural gas pipeline for an Oracle data center built for OpenAI in New Mexico faces a three-month delay.",
-   "takes": [
-    "Oracle delayed the gas pipeline for its OpenAI data center in New Mexico by three months. The report left out backup power plans and total megawatt targets.",
-    "Oracle delayed the gas pipeline for its OpenAI data center by three months. Grid delays change launch timelines for developers waiting on compute.",
-    "Oracle delayed the gas pipeline for an OpenAI data center by three months. The exact reason for the delay remains unclear."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-18T23:31:11.080312+00:00"
-  },
-  "7f91c28983bb4472": {
-   "headline": "Artificial Analysis releases TinkerBench-AA agent benchmark",
-   "url": "https://artificialanalysis.ai/articles/tinkerbench-aa",
-   "post": "GPT-6.3 Astra led TinkerBench-AA with a Pareto Lift Score of 30.5, followed by Claude Fable 5.2 at 27.2 in fine-tuning off-the-shelf models for tasks.",
-   "takes": [
-    "GPT-6.3 Astra reached 30.5 on TinkerBench-AA, beating Claude Fable 5.2 at 27.2.",
-    "Gemini 4 Neon used 92% of its $250 Tinker budget per task on average while GPT-6.3 Astra spent far less, yet Astra still finished seven points higher on the Pareto Lift Score, showing raw compute spend does not dictate agent tuning success here.",
-    "Open weights models shipped checkpoints that scored lower on quality than the base model in 40% of runs, though many still earned positive scores for cost. How those cheaper checkpoints hold up in real production remains unproven."
-   ],
-   "lead": "take",
-   "photo": "https://cdn.sanity.io/images/6vfeftx9/articles/056ff73a0d3e24acba657c85afc20a4c1736a781-2464x2063.png?w=1600&auto=format",
-   "ts": "2026-12-18T23:45:53.794281+00:00"
-  },
   "1e81f7a864f175c4": {
    "headline": "Anthropic blocks pretraining research on next Opus model",
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
