@@ -1,11 +1,5 @@
 {
  "seen": {
-  "f104288d9e870e47": "2026-12-14T02:45:58.457646+00:00",
-  "988c9367ecc481e2": "2026-12-14T02:45:58.457646+00:00",
-  "de743c91d16aa5ec": "2026-12-14T03:01:16.962740+00:00",
-  "6686bca6515b6292": "2026-12-14T03:01:16.962740+00:00",
-  "d58eb75c8e9774b6": "2026-12-14T03:01:16.962740+00:00",
-  "20a2ea2cb5f93468": "2026-12-14T03:01:16.962740+00:00",
   "2c01fc4e838a3af8": "2026-12-14T03:15:45.637868+00:00",
   "3f7d2ae74933b90b": "2026-12-14T03:15:45.637868+00:00",
   "dea14cb04f19b53d": "2026-12-14T03:31:07.491744+00:00",
@@ -1720,20 +1714,12 @@
   "80bfa62f07a1b0d8": "2026-12-21T02:31:05.451910+00:00",
   "e9891db016097fc8": "2026-12-21T02:31:05.451910+00:00",
   "0d4f23a30664cb00": "2026-12-21T02:45:50.085844+00:00",
-  "c505a6816135b314": "2026-12-21T02:45:50.085844+00:00"
+  "c505a6816135b314": "2026-12-21T02:45:50.085844+00:00",
+  "a19ce77ae1811054": "2026-12-21T03:01:33.679489+00:00",
+  "fb4445da20f4a259": "2026-12-21T03:01:33.679489+00:00",
+  "7d70b6624b1dcf9c": "2026-12-21T03:01:33.679489+00:00"
  },
  "covered": [
-  {
-   "headline": "Nvidia releases Nemotron-Labs-Cascade-3-30B-A3B open model",
-   "ts": "2026-12-19T03:01:20.242760+00:00",
-   "importance": 8,
-   "decision": 1.89,
-   "support": 0.99,
-   "post": "Nvidia has released Nemotron-Labs-Cascade-3-30B-A3B, a 30 billion parameter Mixture-of-Experts open model with three billion activated parameters. It uses the OpenMDW License Agreement version 1.1.",
-   "source": "Hugging Face Models",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "category": "model"
-  },
   {
    "headline": "Horizon Robotics details Journey 7P and open model framework",
    "ts": "2026-12-19T04:16:14.139004+00:00",
@@ -2173,11 +2159,22 @@
    "source": "The Economic Times",
    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms",
    "category": "news"
+  },
+  {
+   "headline": "Zhipu and partners release ZDTaichu5.1-4B model",
+   "ts": "2026-12-21T03:01:33.679489+00:00",
+   "importance": 8,
+   "decision": 1.55,
+   "support": 0.77,
+   "post": "ZDTaichu5.1-4B is a new 4-billion parameter open multimodal embodied AI model. It handles spatial reasoning, long-horizon planning, and robotic control with self-correction capabilities.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4121391843692547?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512297.html": {
@@ -5767,24 +5764,15 @@
   "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia": "2026-12-21T00:31:08.697184+00:00",
   "https://36kr.com/newsflashes/4120279236349959?f=rss": "2026-12-21T02:01:27.288108+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "2026-12-21T02:15:50.334367+00:00",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms": "2026-12-21T02:31:05.451910+00:00"
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms": "2026-12-21T02:31:05.451910+00:00",
+  "https://36kr.com/newsflashes/4121391843692547?f=rss": "2026-12-21T03:01:33.679489+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 7
+  "takes": 8
  },
  "triage": {
-  "e3de612b92448773": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-13T03:01:31.295089+00:00"
-  },
-  "ec26caa2127f2a7c": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-12-13T03:01:31.295089+00:00"
-  },
   "9146b99504b18401": {
    "imp": 0.06,
    "ai": 0.02,
@@ -25429,22 +25417,44 @@
    "imp": 0.09,
    "ai": 0.05,
    "ts": "2026-12-21T02:45:50.085844+00:00"
+  },
+  "7d70b6624b1dcf9c": {
+   "imp": 1.55,
+   "ai": 0.99,
+   "ts": "2026-12-21T03:01:33.679489+00:00"
+  },
+  "a19ce77ae1811054": {
+   "imp": 1.41,
+   "ai": 0.97,
+   "ts": "2026-12-21T03:01:33.679489+00:00"
+  },
+  "fb4445da20f4a259": {
+   "imp": 0.78,
+   "ai": 0.96,
+   "ts": "2026-12-21T03:01:33.679489+00:00"
+  },
+  "af71c2ca8b2b5996": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-21T03:01:33.679489+00:00"
+  },
+  "004d74d3cb73b8c3": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-21T03:01:33.679489+00:00"
+  },
+  "89c5c5fd88a240f5": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-21T03:01:33.679489+00:00"
+  },
+  "f2bda723fa105fe3": {
+   "imp": 0.3,
+   "ai": 0.02,
+   "ts": "2026-12-21T03:01:33.679489+00:00"
   }
  },
  "x_drafts": {
-  "034013e7bb1d1d1a": {
-   "headline": "Nvidia releases Nemotron-Labs-Cascade-3-30B-A3B open model",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "post": "Nvidia has released Nemotron-Labs-Cascade-3-30B-A3B, a 30 billion parameter Mixture-of-Experts open model with three billion activated parameters. It uses the OpenMDW License Agreement version 1.1.",
-   "takes": [
-    "Synthetic data scaling is hitting diminishing returns for complex reasoning tasks. NVIDIA claims nearly 1M environments helped train Nemotron-Labs Cascade-3, yet it manages only 15.4 on HLE without tools.",
-    "NVIDIA released Nemotron-Labs Cascade-3 with 3B activated parameters and a 1M token context limit. No word on inference latency at full context.",
-    "NVIDIA released Nemotron-Labs Cascade-3 under the OpenMDW License Agreement version 1.1. Open weights do not guarantee simple enterprise compliance."
-   ],
-   "lead": "take",
-   "photo": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/resolve/main/fig/nemotron-cascade-3-results.png",
-   "ts": "2026-12-19T03:01:20.242760+00:00"
-  },
   "97ff6de62583a166": {
    "headline": "Horizon Robotics details Journey 7P and open model framework",
    "url": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
@@ -26089,6 +26099,19 @@
    "lead": "take",
    "photo": "https://img.etimg.com/photo/msid-136908334,imgsize-.cms",
    "ts": "2026-12-21T02:31:05.451910+00:00"
+  },
+  "7d70b6624b1dcf9c": {
+   "headline": "Zhipu and partners release ZDTaichu5.1-4B model",
+   "url": "https://36kr.com/newsflashes/4121391843692547?f=rss",
+   "post": "ZDTaichu5.1-4B is a new 4-billion parameter open multimodal embodied AI model. It handles spatial reasoning, long-horizon planning, and robotic control with self-correction capabilities.",
+   "takes": [
+    "ZDTaichu5.1-4B just dropped as an open source robotic base. Four billion parameters feels tight for spatial reasoning and long tasks.",
+    "ZDTaichu5.1-4B brings self-evolving robotic control to domestic hardware, though real world latency is still unproven.",
+    "ZDTaichu5.1-4B integrates spatial reasoning and motor control into a 4B open source model for domestic chips. Real world stability remains thin."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T03:01:33.679489+00:00"
   }
  }
 }
