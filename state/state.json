@@ -1738,7 +1738,9 @@
   "8abd6144b6f5f694": "2026-12-21T21:31:08.317594+00:00",
   "0cf9232f9be4558f": "2026-12-21T21:31:08.317594+00:00",
   "41cf5c96213e85c6": "2026-12-21T21:31:08.317594+00:00",
-  "c72e6985df0a93c0": "2026-12-21T21:31:08.317594+00:00"
+  "c72e6985df0a93c0": "2026-12-21T21:31:08.317594+00:00",
+  "6d7f51d51a1dc086": "2026-12-21T21:45:59.132932+00:00",
+  "8e6d2a342075f6c8": "2026-12-21T21:45:59.132932+00:00"
  },
  "covered": [
   {
@@ -2543,11 +2545,22 @@
    "source": "The Economic Times",
    "url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
    "category": "news"
+  },
+  {
+   "headline": "US Congress passes export control package for semiconductor shipments",
+   "ts": "2026-12-21T21:45:59.132932+00:00",
+   "importance": 9,
+   "decision": 2.26,
+   "support": 0.75,
+   "post": "US lawmakers passed chip control measures following investigations into smuggled semiconductors. The package represents a major legislative response to advanced hardware routing.",
+   "source": "The Wall Street Journal",
+   "url": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 11
+  "count": 12
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512454.html": {
@@ -6151,12 +6164,13 @@
   "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models": "2026-12-21T20:31:15.323110+00:00",
   "https://openai.com/index/introducing-gpt-6-2-cyber": "2026-12-21T21:01:29.256690+00:00",
   "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making": "2026-12-21T21:16:11.596961+00:00",
-  "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms": "2026-12-21T21:32:25.446133+00:00"
+  "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms": "2026-12-21T21:32:25.446133+00:00",
+  "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology": "2026-12-21T21:45:59.132932+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 11
+  "takes": 12
  },
  "triage": {
   "e92df6d024851bca": {
@@ -27573,6 +27587,16 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2026-12-21T21:31:08.317594+00:00"
+  },
+  "8e6d2a342075f6c8": {
+   "imp": 2.26,
+   "ai": 0.8,
+   "ts": "2026-12-21T21:45:59.132932+00:00"
+  },
+  "6d7f51d51a1dc086": {
+   "imp": 1.86,
+   "ai": null,
+   "ts": "2026-12-21T21:45:59.132932+00:00"
   }
  },
  "x_drafts": {
@@ -28657,6 +28681,19 @@
    "lead": "take",
    "photo": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-233442,resizemode-75,msid-136932787/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming.jpg",
    "ts": "2026-12-21T21:32:25.446133+00:00"
+  },
+  "8e6d2a342075f6c8": {
+   "headline": "US Congress passes export control package for semiconductor shipments",
+   "url": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology",
+   "post": "US lawmakers passed chip control measures following investigations into smuggled semiconductors. The package represents a major legislative response to advanced hardware routing.",
+   "takes": [
+    "Congress passed new chip export restrictions after Nvidia GPUs were smuggled into China. Passing a bill is easy, but stopping illicit hardware transfers through third countries takes real supply chain tracking that lawmakers haven't explained yet.",
+    "How will auditing work? Congress passed chip restrictions after Nvidia processors reached China, but foreign resellers remain unsupervised.",
+    "New laws won't stop grey market hardware routes. Congress just passed chip controls after advanced Nvidia processors reached China."
+   ],
+   "lead": "take",
+   "photo": "https://images.wsj.net/im-27765982",
+   "ts": "2026-12-21T21:45:59.132932+00:00"
   }
  }
 }
