@@ -1,10 +1,5 @@
 {
  "seen": {
-  "69939fd402dfe365": "2026-12-14T20:15:48.288300+00:00",
-  "51ca8739f8bad0b3": "2026-12-14T20:15:48.288300+00:00",
-  "7c95c58bcfac6737": "2026-12-14T20:15:48.288300+00:00",
-  "3232918479183b8d": "2026-12-14T20:15:48.288300+00:00",
-  "405b08c48f78d1b6": "2026-12-14T20:15:48.288300+00:00",
   "25fac3a80d873142": "2026-12-14T20:31:08.755799+00:00",
   "6800398942f6bdf6": "2026-12-14T20:31:08.755799+00:00",
   "e71d04b4347bc30b": "2026-12-14T20:31:08.755799+00:00",
@@ -1737,7 +1732,9 @@
   "ca72581ccdc929a4": "2026-12-21T20:01:53.575495+00:00",
   "873bc648b0ecd589": "2026-12-21T20:01:53.575495+00:00",
   "bd2eec677e2c21b8": "2026-12-21T20:01:53.575495+00:00",
-  "99f3ac8bfb5cd250": "2026-12-21T20:01:53.575495+00:00"
+  "99f3ac8bfb5cd250": "2026-12-21T20:01:53.575495+00:00",
+  "803ea778c46d940e": "2026-12-21T20:16:19.047431+00:00",
+  "447888a22326f093": "2026-12-21T20:16:19.047431+00:00"
  },
  "covered": [
   {
@@ -2487,11 +2484,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes",
    "category": "news"
+  },
+  {
+   "headline": "PITA raw pixel multimodal model paper",
+   "ts": "2026-12-21T20:16:19.047431+00:00",
+   "importance": 7,
+   "decision": 1.07,
+   "support": 0.98,
+   "post": "A University of Science and Technology of China paper introduces PITA, a multimodal flow model operating directly on raw pixels without external visual codecs. It runs 1.6 times faster on generation.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.30448",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512478.html": {
@@ -5491,6 +5499,39 @@
  },
  "pending": [
   {
+   "id": "34291b687d53b584",
+   "item": {
+    "id": "34291b687d53b584",
+    "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+    "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models appeared first on The De…",
+    "published": "2026-12-21T19:28:37+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "OpenAI and Anthropic discuss nine-figure exclusive deals",
+   "post": "OpenAI and Anthropic are in talks with partners about exclusive access to unreleased frontier AI models. Some potential deals are worth nine figures.",
+   "editor_note": "Verify Axios as the original reporting source regarding the nine-figure deal amounts and partner identities.",
+   "tag": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.99,
+   "published_at": "2026-12-21T19:28:37+00:00",
+   "first_seen_at": "2026-12-21T20:16:19.047431+00:00",
+   "expires_at": "2026-12-23T07:28:37+00:00",
+   "decision": 1.97,
+   "priority": 7.134583,
+   "selection_reason": "Editorial importance"
+  },
+  {
    "id": "fd5314a234c7d942",
    "item": {
     "id": "fd5314a234c7d942",
@@ -5532,8 +5573,8 @@
    "first_seen_at": "2026-12-21T19:16:12.663508+00:00",
    "expires_at": "2026-12-23T19:01:49+00:00",
    "decision": 1.26,
-   "priority": 6.946725,
-   "selection_reason": "Editorial importance; waiting 0.8h"
+   "priority": 6.956743,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   },
   {
    "id": "c72e6985df0a93c0",
@@ -5565,7 +5606,7 @@
    "first_seen_at": "2026-12-21T20:01:53.575495+00:00",
    "expires_at": "2026-12-23T07:28:19+00:00",
    "decision": 1.11,
-   "priority": 6.854455,
+   "priority": 6.862803,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -6170,19 +6211,15 @@
   "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": "2026-12-21T19:01:27.925350+00:00",
   "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years": "2026-12-21T19:16:12.663508+00:00",
   "https://www.qbitai.com/2026/12/518393.html": "2026-12-21T19:34:32.419023+00:00",
-  "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes": "2026-12-21T20:01:53.575495+00:00"
+  "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes": "2026-12-21T20:01:53.575495+00:00",
+  "https://arxiv.org/abs/2612.30448": "2026-12-21T20:16:19.047431+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "ec201bdafe198f05": {
-   "imp": 0.0,
-   "ai": 0.02,
-   "ts": "2026-12-13T20:15:47.318913+00:00"
-  },
   "0978f15924ceea5c": {
    "imp": 0.02,
    "ai": 0.01,
@@ -27512,6 +27549,16 @@
    "imp": 0.48,
    "ai": null,
    "ts": "2026-12-21T20:01:53.575495+00:00"
+  },
+  "803ea778c46d940e": {
+   "imp": 0.56,
+   "ai": null,
+   "ts": "2026-12-21T20:16:19.047431+00:00"
+  },
+  "447888a22326f093": {
+   "imp": 1.07,
+   "ai": null,
+   "ts": "2026-12-21T20:16:19.047431+00:00"
   }
  },
  "x_drafts": {
@@ -28521,6 +28568,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T20:01:53.575495+00:00"
+  },
+  "447888a22326f093": {
+   "headline": "PITA raw pixel multimodal model paper",
+   "url": "https://arxiv.org/abs/2612.30448",
+   "post": "A University of Science and Technology of China paper introduces PITA, a multimodal flow model operating directly on raw pixels without external visual codecs. It runs 1.6 times faster on generation.",
+   "takes": [
+    "PITA removes visual codecs to operate in raw pixel space and hits faster visual question answering speeds, but training stability without pretrained language models remains thin.",
+    "PITA drops external visual encoders to operate on raw pixels while beating latent-flow baselines at half the sampling evaluations.",
+    "How much compute does dual-teacher alignment take? PITA skips pretrained language models to build raw pixel multimodal flows from scratch."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.30448.png",
+   "ts": "2026-12-21T20:16:19.047431+00:00"
   }
  }
 }
