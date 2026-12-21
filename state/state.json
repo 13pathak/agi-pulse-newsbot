@@ -1,7 +1,5 @@
 {
  "seen": {
-  "0d85f8c3f3c7cf9d": "2026-12-14T21:15:53.349433+00:00",
-  "4e634cd0b8d8774f": "2026-12-14T21:15:53.349433+00:00",
   "ff3a12348f645810": "2026-12-14T21:31:04.730052+00:00",
   "d57848ce7262b744": "2026-12-14T21:31:04.730052+00:00",
   "6b47347d51fbf3ad": "2026-12-14T22:01:24.592440+00:00",
@@ -1734,7 +1732,10 @@
   "34291b687d53b584": "2026-12-21T20:31:15.323110+00:00",
   "b2314f97e658b8a5": "2026-12-21T21:01:29.256690+00:00",
   "041cdce2b51ac686": "2026-12-21T21:01:29.256690+00:00",
-  "996a2b0ffaad8494": "2026-12-21T21:01:29.256690+00:00"
+  "996a2b0ffaad8494": "2026-12-21T21:01:29.256690+00:00",
+  "3a7e46b4e59ba0c8": "2026-12-21T21:16:11.596961+00:00",
+  "fd5314a234c7d942": "2026-12-21T21:16:11.596961+00:00",
+  "f3f3be545e9648fe": "2026-12-21T21:16:11.596961+00:00"
  },
  "covered": [
   {
@@ -2517,11 +2518,22 @@
    "source": "OpenAI",
    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "category": "primary"
+  },
+  {
+   "headline": "AWS introduces fifth-generation Elastic Fabric Adapter",
+   "ts": "2026-12-21T21:16:11.596961+00:00",
+   "importance": 7,
+   "decision": 1.26,
+   "support": 0.62,
+   "post": "AWS released the fifth-generation Elastic Fabric Adapter for Amazon EC2 instances. It delivers a ten times message rate improvement and four times higher throughput than the previous version.",
+   "source": "AWS AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 9
+  "count": 10
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512454.html": {
@@ -5521,51 +5533,6 @@
  },
  "pending": [
   {
-   "id": "fd5314a234c7d942",
-   "item": {
-    "id": "fd5314a234c7d942",
-    "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-    "source": "AWS AI",
-    "image": "",
-    "snippet": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
-    "published": "2026-12-21T19:01:49+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 2
-   },
-   "related": [
-    {
-     "id": "f3f3be545e9648fe",
-     "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-     "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-     "source": "AWS AI",
-     "image": "",
-     "snippet": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
-     "published": "2026-12-21T19:48:44+00:00",
-     "images": true,
-     "category": "primary",
-     "source_cap": 2
-    }
-   ],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "AWS introduces fifth-generation Elastic Fabric Adapter",
-   "post": "AWS released the fifth-generation Elastic Fabric Adapter for Amazon EC2 instances. It delivers a ten times message rate improvement and four times higher throughput than the previous version.",
-   "editor_note": "Verify hardware availability on P7n UltraServers, Trn3SR, Trn4, and C9gn instances.",
-   "tag": [
-    "AWS"
-   ],
-   "region": "global",
-   "support": 0.62,
-   "published_at": "2026-12-21T19:01:49+00:00",
-   "first_seen_at": "2026-12-21T19:16:12.663508+00:00",
-   "expires_at": "2026-12-23T19:01:49+00:00",
-   "decision": 1.26,
-   "priority": 6.988111,
-   "selection_reason": "Editorial importance; waiting 1.8h"
-  },
-  {
    "id": "c72e6985df0a93c0",
    "item": {
     "id": "c72e6985df0a93c0",
@@ -5595,8 +5562,8 @@
    "first_seen_at": "2026-12-21T20:01:53.575495+00:00",
    "expires_at": "2026-12-23T07:28:19+00:00",
    "decision": 1.11,
-   "priority": 6.888943,
-   "selection_reason": "Editorial importance; waiting 1.0h"
+   "priority": 6.897453,
+   "selection_reason": "Editorial importance; waiting 1.2h"
   }
  ],
  "details_queue": [],
@@ -6203,12 +6170,13 @@
   "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes": "2026-12-21T20:01:53.575495+00:00",
   "https://arxiv.org/abs/2612.30448": "2026-12-21T20:16:19.047431+00:00",
   "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models": "2026-12-21T20:31:15.323110+00:00",
-  "https://openai.com/index/introducing-gpt-6-2-cyber": "2026-12-21T21:01:29.256690+00:00"
+  "https://openai.com/index/introducing-gpt-6-2-cyber": "2026-12-21T21:01:29.256690+00:00",
+  "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making": "2026-12-21T21:16:11.596961+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 9
+  "takes": 10
  },
  "triage": {
   "e92df6d024851bca": {
@@ -27585,6 +27553,16 @@
    "imp": 0.11,
    "ai": null,
    "ts": "2026-12-21T21:01:29.256690+00:00"
+  },
+  "3a7e46b4e59ba0c8": {
+   "imp": 0.15,
+   "ai": null,
+   "ts": "2026-12-21T21:16:11.596961+00:00"
+  },
+  "7fc6edb85b70db79": {
+   "imp": 0.08,
+   "ai": 0.11,
+   "ts": "2026-12-21T21:16:11.596961+00:00"
   }
  },
  "x_drafts": {
@@ -28633,6 +28611,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T21:01:29.256690+00:00"
+  },
+  "fd5314a234c7d942": {
+   "headline": "AWS introduces fifth-generation Elastic Fabric Adapter",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+   "post": "AWS released the fifth-generation Elastic Fabric Adapter for Amazon EC2 instances. It delivers a ten times message rate improvement and four times higher throughput than the previous version.",
+   "takes": [
+    "Amazon announced EFAv5 on P7n UltraServers with 1.6 Tbps bandwidth per GPU, though I doubt every legacy VPC handles those packet rates cleanly without tuning.",
+    "Amazon rolled out EFAv5 with a 73 percent latency reduction over the baseline, though exact test conditions and cost per gigabit remain unstated.",
+    "How many teams can actually saturate 1.6 Tbps per GPU? Amazon just released EFAv5 on P7n UltraServers with dual 800 Gbps links."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T21:16:11.596961+00:00"
   }
  }
 }
