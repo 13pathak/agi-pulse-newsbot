@@ -1,8 +1,5 @@
 {
  "seen": {
-  "46f3f06781353626": "2026-12-14T17:45:52.651982+00:00",
-  "1c2d2d91c337cea5": "2026-12-14T17:45:52.651982+00:00",
-  "ae77276cff230bae": "2026-12-14T17:45:52.651982+00:00",
   "1ff2d379e968c8c3": "2026-12-14T18:01:20.286598+00:00",
   "60ca94cafdf8b5a6": "2026-12-14T18:15:51.434656+00:00",
   "c33d7a2b67908721": "2026-12-14T18:15:51.434656+00:00",
@@ -1740,7 +1737,10 @@
   "9b3f7dfde53bb8f4": "2026-12-21T17:15:58.511713+00:00",
   "c1286fa9ca2b8ade": "2026-12-21T17:15:58.511713+00:00",
   "0de9f56f3e2b7b1b": "2026-12-21T17:15:58.511713+00:00",
-  "20c8fe844bd16de6": "2026-12-21T17:31:42.297951+00:00"
+  "20c8fe844bd16de6": "2026-12-21T17:31:42.297951+00:00",
+  "5c9f69a453474689": "2026-12-21T17:46:00.104575+00:00",
+  "e08a47024c59ff3c": "2026-12-21T17:46:00.104575+00:00",
+  "4ee7816f9558cebd": "2026-12-21T17:46:00.104575+00:00"
  },
  "covered": [
   {
@@ -2413,11 +2413,22 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
    "category": "news"
+  },
+  {
+   "headline": "European Commission to review Nvidia transaction",
+   "ts": "2026-12-21T17:46:00.104575+00:00",
+   "importance": 8,
+   "decision": 2.69,
+   "support": 0.89,
+   "post": "The European Commission stated that Nvidia requires regulatory approval from the executive arm to close the thirteen billion dollar Hugging Face acquisition.",
+   "source": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c?mod=rss_Technology",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 41
+  "count": 42
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512354.html": {
@@ -5415,7 +5426,40 @@
    "excerpt": "NVIDIA Isaac Sim now supports Microduck’s native APIs, letting you build and test robot applications in simulation. Add scene understanding, navigation, and scene Q&A with a Hermes agent using NVIDIA Cosmos and Nemotron 3.5 Bolt on Jetson Orin Nano, using the same application interface as the physical robot. You can now develop applications for Microduck in NVIDIA Isaac Sim using the robot’s native APIs. Developers can use the same interface to send motion commands and receive camera images, sensor readings, and robot state from either a simulated or physical Microduck. This tutorial uses that integration to build an agent application that interprets text requests and camera observations to control the robot. NVIDIA Jetson Orin Nano runs the agent application and Pollen’s robot controller,…"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "65784780250b6f00",
+   "item": {
+    "id": "65784780250b6f00",
+    "title": "New York requires AI developers to disclose what data they train their models on",
+    "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used specific works. The article New York requires AI developers to disclose what data they train their models on…",
+    "published": "2026-12-21T17:44:41+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "New York passes AI training data disclosure law",
+   "post": "New York Governor Kathy Hochul signed two AI bills into law. One mandates that developers publish training data summaries, while the other requires metadata for AI-generated content.",
+   "editor_note": "Check the implementation timeline and enforcement penalties specified in the signed legislation.",
+   "tag": [
+    "Kathy Hochul"
+   ],
+   "region": "global",
+   "support": 0.98,
+   "published_at": "2026-12-21T17:44:41+00:00",
+   "first_seen_at": "2026-12-21T17:46:00.104575+00:00",
+   "expires_at": "2026-12-23T05:44:41+00:00",
+   "decision": 2.3,
+   "priority": 8.766056,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece": "2026-12-07T15:45:55.246655+00:00",
@@ -6014,24 +6058,15 @@
   "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": "2026-12-21T15:15:57.843124+00:00",
   "https://36kr.com/newsflashes/4122033214361858?f=rss": "2026-12-21T15:16:42.854509+00:00",
   "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12": "2026-12-21T16:45:54.756764+00:00",
-  "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system": "2026-12-21T17:31:42.297951+00:00"
+  "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system": "2026-12-21T17:31:42.297951+00:00",
+  "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c?mod=rss_Technology": "2026-12-21T17:46:00.104575+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 39
+  "takes": 40
  },
  "triage": {
-  "3fed0900bd499278": {
-   "imp": 1.78,
-   "ai": 0.98,
-   "ts": "2026-12-13T17:45:51.397172+00:00"
-  },
-  "51b39d0d6cdb45ef": {
-   "imp": 0.17,
-   "ai": 0.07,
-   "ts": "2026-12-13T17:45:51.397172+00:00"
-  },
   "f8b6790da116c730": {
    "imp": 0.11,
    "ai": null,
@@ -27131,6 +27166,36 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-21T17:31:42.297951+00:00"
+  },
+  "4ee7816f9558cebd": {
+   "imp": 2.69,
+   "ai": 0.99,
+   "ts": "2026-12-21T17:46:00.104575+00:00"
+  },
+  "5c9f69a453474689": {
+   "imp": 1.67,
+   "ai": null,
+   "ts": "2026-12-21T17:46:00.104575+00:00"
+  },
+  "65784780250b6f00": {
+   "imp": 2.3,
+   "ai": null,
+   "ts": "2026-12-21T17:46:00.104575+00:00"
+  },
+  "e08a47024c59ff3c": {
+   "imp": 1.88,
+   "ai": null,
+   "ts": "2026-12-21T17:46:00.104575+00:00"
+  },
+  "4c599c594ce16b09": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-21T17:46:00.104575+00:00"
+  },
+  "e7e0423fe396f545": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-21T17:46:00.104575+00:00"
   }
  },
  "x_drafts": {
@@ -28057,6 +28122,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T17:31:42.297951+00:00"
+  },
+  "4ee7816f9558cebd": {
+   "headline": "European Commission to review Nvidia transaction",
+   "url": "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c?mod=rss_Technology",
+   "post": "The European Commission stated that Nvidia requires regulatory approval from the executive arm to close the thirteen billion dollar Hugging Face acquisition.",
+   "takes": [
+    "Nvidia needs European Commission approval to close the $13 billion Hugging Face transaction, though how regulators measure market power in open source repositories is unclear.",
+    "Nvidia needs European Commission sign-off for the $13 billion Hugging Face deal, and regulators will likely look closely at how it affects open source model distribution.",
+    "Nvidia needs an EU sign-off to close the $13 billion Hugging Face deal. Hard to see how antitrust lawyers let this pass easily."
+   ],
+   "lead": "take",
+   "photo": "https://media.thenextweb.com/2026/12/berlaymont-european-commission-eu-flags-brussels.jpg",
+   "ts": "2026-12-21T17:46:00.104575+00:00"
   }
  }
 }
