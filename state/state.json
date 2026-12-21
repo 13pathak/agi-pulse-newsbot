@@ -1740,7 +1740,10 @@
   "65784780250b6f00": "2026-12-21T18:01:29.917479+00:00",
   "4c66e0b85ebe4730": "2026-12-21T18:15:57.402499+00:00",
   "054103a3449e6684": "2026-12-21T18:15:57.402499+00:00",
-  "a7fd19e4be73dc84": "2026-12-21T18:15:57.402499+00:00"
+  "a7fd19e4be73dc84": "2026-12-21T18:15:57.402499+00:00",
+  "53f6cc0daed8f22c": "2026-12-21T18:31:15.609408+00:00",
+  "adc105042b09b745": "2026-12-21T18:31:15.609408+00:00",
+  "a1a890e0b687450f": "2026-12-21T18:31:15.609408+00:00"
  },
  "covered": [
   {
@@ -2446,11 +2449,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
    "category": "news"
+  },
+  {
+   "headline": "Hugging Face releases LFM3-DFlash2 drafters for edge devices",
+   "ts": "2026-12-21T18:31:15.609408+00:00",
+   "importance": 7,
+   "decision": 1.32,
+   "support": 0.9,
+   "post": "Hugging Face released the LFM3-DFlash2 draft model family for LFM3-1.7B and LFM3-VL-2B. The speculative-decoding models operate on 4-bit versions to increase decoding speed on laptops and phones.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "category": "primary"
   }
  ],
  "daily": {
-  "date": "2026-12-21",
-  "count": 44
+  "date": "2026-12-22",
+  "count": 1
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512423.html": {
@@ -5449,40 +5463,7 @@
    "excerpt": "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B. We tuned them for the 4-bit versions of LFM3, because that is how you most likely run LFM3 on an edge device. We also validated them with the recommended LFM3 sampling settings. As a result, you get much faster decoding on laptops and phones, with the same output as the target model alone. In speculative decoding, a small draft model guesses several upcoming tokens. The large target model then checks all of them in one pass and keeps the guesses up to the first one it disagrees with. DFlash drafts a whole block of tokens in a single pass instead of one at a time. DFlash2 extends this idea, but keeps several candidates for each position…"
   }
  },
- "pending": [
-  {
-   "id": "a1a890e0b687450f",
-   "item": {
-    "id": "a1a890e0b687450f",
-    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "source": "Hugging Face",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
-    "snippet": "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B. We tuned them for the 4-bit versions of LFM3, because that is how you most likely run LFM3 on an edge device. We also validated them with the recommended LFM3 sampling settings. As a result, you get much faster decoding on laptops and phones, with the same output as the target model alone. In speculative decoding, a small draft model guesses several upcoming tokens. The large target model then checks all of them in one pass and keeps the guesses up to the first one it disagrees with. DFlash drafts a whole block of tokens in a single pass instead of one at a time. DFlash2 extends this idea, but keeps several candidates for each position…",
-    "published": "2026-12-21T18:12:39+00:00",
-    "images": true,
-    "category": "primary",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Hugging Face releases LFM3-DFlash2 drafters for edge devices",
-   "post": "Hugging Face released the LFM3-DFlash2 draft model family for LFM3-1.7B and LFM3-VL-2B. The speculative-decoding models operate on 4-bit versions to increase decoding speed on laptops and phones.",
-   "editor_note": "Verify target hardware requirements and benchmark methodology for the claimed 4.5x speed increase on edge devices.",
-   "tag": [
-    "Hugging Face"
-   ],
-   "region": "global",
-   "support": 0.9,
-   "published_at": "2026-12-21T18:12:39+00:00",
-   "first_seen_at": "2026-12-21T18:15:57.402499+00:00",
-   "expires_at": "2026-12-23T18:12:39+00:00",
-   "decision": 1.32,
-   "priority": 7.438852,
-   "selection_reason": "Time-sensitive story"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks": "2026-12-07T19:01:12.572823+00:00",
@@ -6079,19 +6060,15 @@
   "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system": "2026-12-21T17:31:42.297951+00:00",
   "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c?mod=rss_Technology": "2026-12-21T17:46:00.104575+00:00",
   "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on": "2026-12-21T18:04:26.817190+00:00",
-  "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds": "2026-12-21T18:15:57.402499+00:00"
+  "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds": "2026-12-21T18:15:57.402499+00:00",
+  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-21T18:31:15.609408+00:00"
  },
  "details_daily": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "count": 0,
-  "takes": 42
+  "takes": 1
  },
  "triage": {
-  "7157eb73c62e52f5": {
-   "imp": 0.04,
-   "ai": null,
-   "ts": "2026-12-13T18:31:06.349705+00:00"
-  },
   "a95a144f2693813c": {
    "imp": 0.11,
    "ai": 0.59,
@@ -27241,6 +27218,21 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-21T18:15:57.402499+00:00"
+  },
+  "adc105042b09b745": {
+   "imp": 0.14,
+   "ai": null,
+   "ts": "2026-12-21T18:31:15.609408+00:00"
+  },
+  "97722fd83e82b37e": {
+   "imp": 0.12,
+   "ai": 0.2,
+   "ts": "2026-12-21T18:31:15.609408+00:00"
+  },
+  "53f6cc0daed8f22c": {
+   "imp": 1.68,
+   "ai": 0.99,
+   "ts": "2026-12-21T18:31:15.609408+00:00"
   }
  },
  "x_drafts": {
@@ -28216,6 +28208,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T18:15:57.402499+00:00"
+  },
+  "a1a890e0b687450f": {
+   "headline": "Hugging Face releases LFM3-DFlash2 drafters for edge devices",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "post": "Hugging Face released the LFM3-DFlash2 draft model family for LFM3-1.7B and LFM3-VL-2B. The speculative-decoding models operate on 4-bit versions to increase decoding speed on laptops and phones.",
+   "takes": [
+    "Hugging Face released LFM3-DFlash2 drafters for 4-bit edge models, but left out power draw metrics and battery drain rates during those high token generation runs.",
+    "The M5 Max hits 1,353 tokens per second with Hugging Face new LFM3-DFlash2 drafters, though real app integration overhead remains unmeasured.",
+    "Building edge apps on new hardware needs real thermal tests, not just bench numbers. Hugging Face released LFM3-DFlash2 drafters, claiming sustained speeds on warm phones."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/15ny7n7-fKa9GctYrUnug.png",
+   "ts": "2026-12-21T18:31:15.609408+00:00"
   }
  }
 }
