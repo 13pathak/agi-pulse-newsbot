@@ -1,8 +1,5 @@
 {
  "seen": {
-  "186970d9c4b640dd": "2026-12-14T07:15:52.962308+00:00",
-  "56ea16f8b08367ba": "2026-12-14T07:15:52.962308+00:00",
-  "1f706d5ec46fa3e8": "2026-12-14T07:15:52.962308+00:00",
   "c13612adbefdef4c": "2026-12-14T07:31:07.434080+00:00",
   "b77be0d8325091c1": "2026-12-14T07:45:55.925081+00:00",
   "ca3df59090181118": "2026-12-14T08:01:18.436937+00:00",
@@ -1714,7 +1711,9 @@
   "eae3cb3543f8fa26": "2026-12-21T07:01:27.522671+00:00",
   "65b58be099d675bc": "2026-12-21T07:01:27.522671+00:00",
   "dee85004bd7f2727": "2026-12-21T07:01:27.522671+00:00",
-  "099afe30ee0fe0ce": "2026-12-21T07:01:27.522671+00:00"
+  "099afe30ee0fe0ce": "2026-12-21T07:01:27.522671+00:00",
+  "922a650b0eb7fc90": "2026-12-21T07:15:54.800475+00:00",
+  "daaf89ce509ce8d9": "2026-12-21T07:15:54.800475+00:00"
  },
  "covered": [
   {
@@ -2233,11 +2232,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4121614236979207?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Huawei Noah's Ark Lab introduces Recursive Task Evolution",
+   "ts": "2026-12-21T07:15:54.800475+00:00",
+   "importance": 7,
+   "decision": 1.11,
+   "support": 0.99,
+   "post": "A Huawei Noah's Ark Lab paper introduces Recursive Task Evolution to train terminal agents using model attempts. On Terminal-Bench 2.1, Qwen3.5-27B pass@1 rose from 42.70 percent to 62.64 percent.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.10994",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 19
+  "count": 20
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512297.html": {
@@ -5236,40 +5246,6 @@
  },
  "pending": [
   {
-   "id": "daaf89ce509ce8d9",
-   "item": {
-    "id": "daaf89ce509ce8d9",
-    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-    "url": "https://arxiv.org/abs/2612.10994",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: HUAWEI Noah's Ark Lab. Authors: Derek Li, Shaopeng Guo, Chen Zhong. Upvotes: 20. Abstract: Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instructions and the resulting environment. We perform two rounds of evolution and use in total 5.8k reviewed trajectories for supervised fine-tuning. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.",
-    "published": "2026-12-21T00:00:00+00:00",
-    "upvotes": 20,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10994.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Huawei Noah's Ark Lab introduces Recursive Task Evolution",
-   "post": "A Huawei Noah's Ark Lab paper introduces Recursive Task Evolution to train terminal agents using model attempts. On Terminal-Bench 2.1, Qwen3.5-27B pass@1 rose from 42.70 percent to 62.64 percent.",
-   "editor_note": "Check benchmark details and verify Qwen3.5-27B performance figures listed in the abstract.",
-   "tag": [
-    "Huawei Noah's Ark Lab"
-   ],
-   "region": "global",
-   "support": 0.99,
-   "published_at": "2026-12-21T00:00:00+00:00",
-   "first_seen_at": "2026-12-21T06:31:08.600332+00:00",
-   "expires_at": "2026-12-25T00:00:00+00:00",
-   "decision": 1.11,
-   "priority": 6.828409,
-   "selection_reason": "Editorial importance; waiting 0.5h"
-  },
-  {
    "id": "72ccbe884607b381",
    "item": {
     "id": "72ccbe884607b381",
@@ -5300,7 +5276,7 @@
    "first_seen_at": "2026-12-21T07:01:27.522671+00:00",
    "expires_at": "2026-12-25T00:00:00+00:00",
    "decision": 1.19,
-   "priority": 6.823497,
+   "priority": 6.836044,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -5908,24 +5884,15 @@
   "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten": "2026-12-21T06:15:50.498176+00:00",
   "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors": "2026-12-21T06:31:08.600332+00:00",
   "https://entrackr.com/snippets/indigo-ventures-invests-in-nuplay-ai-12932267": "2026-12-21T06:45:55.222457+00:00",
-  "https://36kr.com/newsflashes/4121614236979207?f=rss": "2026-12-21T07:01:27.522671+00:00"
+  "https://36kr.com/newsflashes/4121614236979207?f=rss": "2026-12-21T07:01:27.522671+00:00",
+  "https://arxiv.org/abs/2612.10994": "2026-12-21T07:15:54.800475+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 19
+  "takes": 20
  },
  "triage": {
-  "f4ac7ff57bcea257": {
-   "imp": 1.9,
-   "ai": 0.96,
-   "ts": "2026-12-13T07:15:48.452340+00:00"
-  },
-  "0e467d32b7a4056b": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-13T07:15:48.452340+00:00"
-  },
   "824c7fd2bcd5d090": {
    "imp": 1.49,
    "ai": 0.96,
@@ -25845,6 +25812,21 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-21T07:01:27.522671+00:00"
+  },
+  "922a650b0eb7fc90": {
+   "imp": 1.04,
+   "ai": null,
+   "ts": "2026-12-21T07:15:54.800475+00:00"
+  },
+  "fe700614b22ac944": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-21T07:15:54.800475+00:00"
+  },
+  "6cf2ba17fd258f0d": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-21T07:15:54.800475+00:00"
   }
  },
  "x_drafts": {
@@ -26583,6 +26565,18 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T07:01:27.522671+00:00"
+  },
+  "daaf89ce509ce8d9": {
+   "headline": "Huawei Noah's Ark Lab introduces Recursive Task Evolution",
+   "url": "https://arxiv.org/abs/2612.10994",
+   "post": "A Huawei Noah's Ark Lab paper introduces Recursive Task Evolution to train terminal agents using model attempts. On Terminal-Bench 2.1, Qwen3.5-27B pass@1 rose from 42.70 percent to 62.64 percent.",
+   "takes": [
+    "Recursive Task Evolution uses model attempts to build new tasks. That changes training data pipelines for developers building terminal agents.",
+    "How many bad states does an agent need to hit before task grafting works? Recursive Task Evolution uses 5.8k reviewed trajectories for Qwen3.5-27B fine-tuning."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10994.png",
+   "ts": "2026-12-21T07:15:54.800475+00:00"
   }
  }
 }
