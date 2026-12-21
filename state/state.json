@@ -1,10 +1,5 @@
 {
  "seen": {
-  "5417577db43e780b": "2026-12-14T22:16:05.350553+00:00",
-  "39f1b840cf4de0b6": "2026-12-14T22:31:10.615951+00:00",
-  "2a3f4de272c72228": "2026-12-14T22:31:10.615951+00:00",
-  "b276788f9c7bc372": "2026-12-14T22:31:10.615951+00:00",
-  "a9ec9a04d548efb0": "2026-12-14T22:31:10.615951+00:00",
   "4158fcb384ca9845": "2026-12-14T22:45:51.251842+00:00",
   "159b9c9c724dd41e": "2026-12-14T22:45:51.251842+00:00",
   "f0d19c5249fba569": "2026-12-14T22:45:51.251842+00:00",
@@ -1741,7 +1736,9 @@
   "fd1532bd72bed68c": "2026-12-21T22:01:21.754379+00:00",
   "2f398e094169ed68": "2026-12-21T22:15:53.767913+00:00",
   "9f63b92bdda1d458": "2026-12-21T22:15:53.767913+00:00",
-  "b16adc1cbb0a81f7": "2026-12-21T22:15:53.767913+00:00"
+  "b16adc1cbb0a81f7": "2026-12-21T22:15:53.767913+00:00",
+  "997de84b54c76c99": "2026-12-21T22:31:18.672795+00:00",
+  "50c18b99e2fdf54e": "2026-12-21T22:31:18.672795+00:00"
  },
  "covered": [
   {
@@ -2579,11 +2576,22 @@
    "source": "Financial Times",
    "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
    "category": "news"
+  },
+  {
+   "headline": "Satya Nadella criticizes AI labs over cybersecurity",
+   "ts": "2026-12-21T22:31:18.672795+00:00",
+   "importance": 7,
+   "decision": 1.16,
+   "support": 0.89,
+   "post": "Microsoft CEO Satya Nadella published an essay criticizing AI labs for creating cybersecurity crises and subsequently profiting from solutions to those problems.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 14
+  "count": 15
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512498.html": {
@@ -5581,41 +5589,7 @@
    "published": "2026-12-21T00:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "50c18b99e2fdf54e",
-   "item": {
-    "id": "50c18b99e2fdf54e",
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
-    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "source": "TechCrunch",
-    "image": "",
-    "snippet": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "published": "2026-12-21T21:55:48+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Satya Nadella criticizes AI labs over cybersecurity",
-   "post": "Microsoft CEO Satya Nadella published an essay criticizing AI labs for creating cybersecurity crises and subsequently profiting from solutions to those problems.",
-   "editor_note": "Check Satya Nadella's personal blog post for the full context of his statements on AI labs.",
-   "tag": [
-    "Satya Nadella",
-    "Microsoft"
-   ],
-   "region": "global",
-   "support": 0.89,
-   "published_at": "2026-12-21T21:55:48+00:00",
-   "first_seen_at": "2026-12-21T22:01:21.754379+00:00",
-   "expires_at": "2026-12-23T09:55:48+00:00",
-   "decision": 1.16,
-   "priority": 7.392502,
-   "selection_reason": "Time-sensitive story"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": "2026-12-07T21:45:47.439224+00:00",
@@ -6224,19 +6198,15 @@
   "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms": "2026-12-21T21:32:25.446133+00:00",
   "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology": "2026-12-21T21:45:59.132932+00:00",
   "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": "2026-12-21T22:01:21.754379+00:00",
-  "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1": "2026-12-21T22:15:53.767913+00:00"
+  "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1": "2026-12-21T22:15:53.767913+00:00",
+  "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": "2026-12-21T22:31:18.672795+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 14
+  "takes": 15
  },
  "triage": {
-  "ee9a46c1cdcaac1c": {
-   "imp": 2.53,
-   "ai": 0.97,
-   "ts": "2026-12-13T22:31:08.760678+00:00"
-  },
   "58b053561318c498": {
    "imp": 2.0,
    "ai": 0.94,
@@ -27691,6 +27661,11 @@
    "imp": 2.57,
    "ai": 0.99,
    "ts": "2026-12-21T22:15:53.767913+00:00"
+  },
+  "997de84b54c76c99": {
+   "imp": 1.37,
+   "ai": 0.95,
+   "ts": "2026-12-21T22:31:18.672795+00:00"
   }
  },
  "x_drafts": {
@@ -28814,6 +28789,19 @@
    "lead": "take",
    "photo": "https://img.theepochtimes.com/assets/uploads/2026/12/16/id6137997-EpochImages-8709940836-1080x720.jpg",
    "ts": "2026-12-21T22:15:53.767913+00:00"
+  },
+  "50c18b99e2fdf54e": {
+   "headline": "Satya Nadella criticizes AI labs over cybersecurity",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "post": "Microsoft CEO Satya Nadella published an essay criticizing AI labs for creating cybersecurity crises and subsequently profiting from solutions to those problems.",
+   "takes": [
+    "Microsoft CEO Satya Nadella published an essay calling out AI labs for profiting from security fixes, though he left out how cloud providers will replace lost token margins.",
+    "Microsoft CEO Satya Nadella published an essay criticizing AI labs for creating security threats, which changes little for developers paying high token prices to secure their systems.",
+    "Microsoft CEO Satya Nadella published a blog post arguing that frontier AI labs create cybersecurity crises and profit from fixing them, which is a wild stance for a firm heavily invested in OpenAI."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T22:31:18.672795+00:00"
   }
  }
 }
