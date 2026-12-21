@@ -1,12 +1,5 @@
 {
  "seen": {
-  "3e50e7e1b1fffdd8": "2026-12-14T06:15:47.534681+00:00",
-  "2305f84c23233103": "2026-12-14T06:15:47.534681+00:00",
-  "dc5408e04554ae50": "2026-12-14T06:15:47.534681+00:00",
-  "ff5bd1e3de69b4bd": "2026-12-14T06:15:47.534681+00:00",
-  "8ea238ef455ae2e5": "2026-12-14T06:15:47.534681+00:00",
-  "d561303bd15a2a04": "2026-12-14T06:15:47.534681+00:00",
-  "b5ab52d3151e6ca0": "2026-12-14T06:15:47.534681+00:00",
   "87de1571f48de5d1": "2026-12-14T06:31:06.893399+00:00",
   "e60f8195c78021ad": "2026-12-14T06:45:51.135065+00:00",
   "20bff6d3245c7426": "2026-12-14T06:45:51.135065+00:00",
@@ -1716,7 +1709,9 @@
   "912bbb16c8327f61": "2026-12-21T06:01:24.139940+00:00",
   "c4383b6c3f85f463": "2026-12-21T06:01:24.139940+00:00",
   "ba1f6cd415950cf6": "2026-12-21T06:01:24.139940+00:00",
-  "a6cf2bffd5f8e77c": "2026-12-21T06:01:24.139940+00:00"
+  "a6cf2bffd5f8e77c": "2026-12-21T06:01:24.139940+00:00",
+  "45dfc693182375ef": "2026-12-21T06:15:50.498176+00:00",
+  "443ca793ea85ddba": "2026-12-21T06:15:50.498176+00:00"
  },
  "covered": [
   {
@@ -2213,11 +2208,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment",
    "category": "news"
+  },
+  {
+   "headline": "Chinese AI developers tailor models for domestic chips",
+   "ts": "2026-12-21T06:15:50.498176+00:00",
+   "importance": 7,
+   "decision": 1.59,
+   "support": 0.98,
+   "post": "Chinese AI developers like DeepSeek and MiniMax are tailoring models to local chips. Firms are fine-tuning memory management and processing to squeeze performance out of domestic hardware amid export curbs.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 15
+  "count": 16
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512297.html": {
@@ -5214,41 +5220,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "443ca793ea85ddba",
-   "item": {
-    "id": "443ca793ea85ddba",
-    "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
-    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/eaac7606-feba-4d00-932e-d53b92d1cf9e_5479fbfc.jpg?itok=GG9jK_ci&v=1797829261",
-    "snippet": "Chinese AI developers are increasingly tailoring their models and software to squeeze maximum performance out of home-grown chips, deepening their adaptation to local hardware as the US tightens export curbs on advanced chips amid rising scrutiny of Nvidia. Recent updates from leading developers including DeepSeek and MiniMax show Chinese firms fine-tuning how their AI systems manage memory and pr…",
-    "published": "2026-12-21T06:00:10+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Chinese AI developers tailor models for domestic chips",
-   "post": "Chinese AI developers like DeepSeek and MiniMax are tailoring models to local chips. Firms are fine-tuning memory management and processing to squeeze performance out of domestic hardware amid export curbs.",
-   "editor_note": "Check specific chip architectures and performance metrics mentioned in developer updates.",
-   "tag": [
-    "DeepSeek",
-    "MiniMax"
-   ],
-   "region": "china",
-   "support": 0.98,
-   "published_at": "2026-12-21T06:00:10+00:00",
-   "first_seen_at": "2026-12-21T06:01:24.139940+00:00",
-   "expires_at": "2026-12-22T18:00:10+00:00",
-   "decision": 1.59,
-   "priority": 8.029428,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says": "2026-12-06T20:45:49.252286+00:00",
@@ -5849,29 +5821,15 @@
   "https://36kr.com/newsflashes/4121514389393415?f=rss": "2026-12-21T05:01:24.745599+00:00",
   "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital": "2026-12-21T05:31:10.293899+00:00",
   "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1": "2026-12-21T05:45:51.447121+00:00",
-  "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment": "2026-12-21T06:01:24.139940+00:00"
+  "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment": "2026-12-21T06:01:24.139940+00:00",
+  "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten": "2026-12-21T06:15:50.498176+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 15
+  "takes": 16
  },
  "triage": {
-  "479ed8e748ce0048": {
-   "imp": 1.24,
-   "ai": 0.84,
-   "ts": "2026-12-13T06:15:47.211192+00:00"
-  },
-  "fea88f1726f5a930": {
-   "imp": 0.57,
-   "ai": 0.12,
-   "ts": "2026-12-13T06:15:47.211192+00:00"
-  },
-  "ed39912fa8c35368": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-13T06:15:47.211192+00:00"
-  },
   "dd5f1cc320e3994d": {
    "imp": 2.0,
    "ai": 0.97,
@@ -25721,6 +25679,31 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-21T06:01:24.139940+00:00"
+  },
+  "45dfc693182375ef": {
+   "imp": 0.88,
+   "ai": 0.83,
+   "ts": "2026-12-21T06:15:50.498176+00:00"
+  },
+  "7fcd88597ba9bc33": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-21T06:15:50.498176+00:00"
+  },
+  "48717aa7e45dca5d": {
+   "imp": 0.1,
+   "ai": 0.01,
+   "ts": "2026-12-21T06:15:50.498176+00:00"
+  },
+  "e29917ddca884bdc": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-21T06:15:50.498176+00:00"
+  },
+  "1d4c630ec0c48317": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-21T06:15:50.498176+00:00"
   }
  },
  "x_drafts": {
@@ -26433,6 +26416,19 @@
    "lead": "take",
    "photo": "https://analyticsindiamag.com/cdn-cgi/image/width=1600,quality=60,format=auto,fit=scale-down/https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768994268930-940c1f55-2a93-4e21-8e29-b14bf8a3b0fa-hbz9rb.webp",
    "ts": "2026-12-21T06:01:24.139940+00:00"
+  },
+  "443ca793ea85ddba": {
+   "headline": "Chinese AI developers tailor models for domestic chips",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+   "post": "Chinese AI developers like DeepSeek and MiniMax are tailoring models to local chips. Firms are fine-tuning memory management and processing to squeeze performance out of domestic hardware amid export curbs.",
+   "takes": [
+    "MiniMax adjusted its software for home-grown chips as curbs tighten, but throughput data is missing.",
+    "DeepSeek fine-tuned its system to process data around local semiconductor limits. Real performance gains on domestic silicon remain unverified.",
+    "Can software alone offset hardware bottlenecks? DeepSeek and MiniMax updated their models to squeeze performance out of domestic chips."
+   ],
+   "lead": "take",
+   "photo": "http://img2.chinadaily.com.cn/images/202601/30/697cb910a310d68600f718e0.jpeg",
+   "ts": "2026-12-21T06:15:50.498176+00:00"
   }
  }
 }
