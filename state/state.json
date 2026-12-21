@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c13612adbefdef4c": "2026-12-14T07:31:07.434080+00:00",
   "b77be0d8325091c1": "2026-12-14T07:45:55.925081+00:00",
   "ca3df59090181118": "2026-12-14T08:01:18.436937+00:00",
   "5dbcb94409fd2556": "2026-12-14T08:01:18.436937+00:00",
@@ -1713,20 +1712,17 @@
   "dee85004bd7f2727": "2026-12-21T07:01:27.522671+00:00",
   "099afe30ee0fe0ce": "2026-12-21T07:01:27.522671+00:00",
   "922a650b0eb7fc90": "2026-12-21T07:15:54.800475+00:00",
-  "daaf89ce509ce8d9": "2026-12-21T07:15:54.800475+00:00"
+  "daaf89ce509ce8d9": "2026-12-21T07:15:54.800475+00:00",
+  "c352855b7aba3b3c": "2026-12-21T07:31:14.583811+00:00",
+  "d84d08d88b3adbf4": "2026-12-21T07:31:14.583811+00:00",
+  "9d6a22169898d057": "2026-12-21T07:31:14.583811+00:00",
+  "f0ec0316d5f2d3df": "2026-12-21T07:31:14.583811+00:00",
+  "b397d2e24c31aeb5": "2026-12-21T07:31:14.583811+00:00",
+  "b4c6d915e62fb7ae": "2026-12-21T07:31:14.583811+00:00",
+  "09b023362d74cd0d": "2026-12-21T07:31:14.583811+00:00",
+  "72ccbe884607b381": "2026-12-21T07:31:14.583811+00:00"
  },
  "covered": [
-  {
-   "headline": "Microsoft sued over AI chip processing technology",
-   "ts": "2026-12-19T07:16:11.383079+00:00",
-   "importance": 7,
-   "decision": 0.9,
-   "support": 0.98,
-   "post": "Patent owner Neural AI filed a lawsuit against Microsoft. The complaint alleges Microsoft infringes three patents related to using graphics processing units for demanding AI tasks.",
-   "source": "The Economic Times",
-   "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips/articleshow/136870384.cms",
-   "category": "news"
-  },
   {
    "headline": "Anthropic to join Nasdaq-100 index in annual reconstitution",
    "ts": "2026-12-19T08:15:48.591630+00:00",
@@ -2243,11 +2239,22 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.10994",
    "category": "paper"
+  },
+  {
+   "headline": "Tencent Hunyuan researchers introduce Web2LongTraj paper",
+   "ts": "2026-12-21T07:31:14.583811+00:00",
+   "importance": 7,
+   "decision": 1.19,
+   "support": 0.99,
+   "post": "A Tencent Hunyuan paper presents Web2LongTraj, a pipeline that mines natural web corpora to generate long-horizon agent trajectories. The method expands a 1.90B-token pool into 10.6B tokens.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.29491",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 20
+  "count": 21
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512297.html": {
@@ -5244,42 +5251,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "72ccbe884607b381",
-   "item": {
-    "id": "72ccbe884607b381",
-    "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-    "url": "https://arxiv.org/abs/2612.29491",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: Tencent Hunyuan. Authors: Weize Liu, Yunhao Wang, Zongxia Li. Upvotes: 20. Abstract: Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise and a later step that depends on it, then inserts topically similar audited episodes between them. ArtifactStitch composes multi-task sessions by walking a graph that connects trajectories through shared artifacts and compatible working contexts. By expanding the 1.90B-token audited pool, the two operators generate 10.6B long-horizon trajectory tokens, more than a fivefold expansion without building new task environments. Mid-training Olmo-3-7B and Olmo-3-32B on Web2LongTraj yields consistent gains over equal-budget baselines on tool calling, multi-step interaction, long-horizon memory, and coding benchmarks under both Instruct and Think post-training recipes, while preserving general capab…",
-    "published": "2026-12-21T00:00:00+00:00",
-    "upvotes": 20,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29491.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Tencent Hunyuan researchers introduce Web2LongTraj paper",
-   "post": "A Tencent Hunyuan paper presents Web2LongTraj, a pipeline that mines natural web corpora to generate long-horizon agent trajectories. The method expands a 1.90B-token pool into 10.6B tokens.",
-   "editor_note": "Verify the Ollama-3 base model size details and exact benchmark improvements mentioned in the paper abstract.",
-   "tag": [
-    "Tencent Hunyuan"
-   ],
-   "region": "global",
-   "support": 0.99,
-   "published_at": "2026-12-21T00:00:00+00:00",
-   "first_seen_at": "2026-12-21T07:01:27.522671+00:00",
-   "expires_at": "2026-12-25T00:00:00+00:00",
-   "decision": 1.19,
-   "priority": 6.836044,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says": "2026-12-06T20:45:49.252286+00:00",
@@ -5885,29 +5857,15 @@
   "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors": "2026-12-21T06:31:08.600332+00:00",
   "https://entrackr.com/snippets/indigo-ventures-invests-in-nuplay-ai-12932267": "2026-12-21T06:45:55.222457+00:00",
   "https://36kr.com/newsflashes/4121614236979207?f=rss": "2026-12-21T07:01:27.522671+00:00",
-  "https://arxiv.org/abs/2612.10994": "2026-12-21T07:15:54.800475+00:00"
+  "https://arxiv.org/abs/2612.10994": "2026-12-21T07:15:54.800475+00:00",
+  "https://arxiv.org/abs/2612.29491": "2026-12-21T07:31:14.583811+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 20
+  "takes": 21
  },
  "triage": {
-  "824c7fd2bcd5d090": {
-   "imp": 1.49,
-   "ai": 0.96,
-   "ts": "2026-12-13T07:31:02.706087+00:00"
-  },
-  "3ce43f77b7a86a3e": {
-   "imp": 1.37,
-   "ai": 0.92,
-   "ts": "2026-12-13T07:31:02.706087+00:00"
-  },
-  "dc8b9df505420f4e": {
-   "imp": 0.23,
-   "ai": 0.1,
-   "ts": "2026-12-13T07:31:02.706087+00:00"
-  },
   "997a061d97811f4b": {
    "imp": 0.02,
    "ai": 0.01,
@@ -25827,32 +25785,69 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-21T07:15:54.800475+00:00"
+  },
+  "d84d08d88b3adbf4": {
+   "imp": 1.43,
+   "ai": 0.87,
+   "ts": "2026-12-21T07:31:14.583811+00:00"
+  },
+  "c352855b7aba3b3c": {
+   "imp": 1.55,
+   "ai": 0.73,
+   "ts": "2026-12-21T07:31:14.583811+00:00"
+  },
+  "f0ec0316d5f2d3df": {
+   "imp": 0.9,
+   "ai": 0.58,
+   "ts": "2026-12-21T07:31:14.583811+00:00"
+  },
+  "b4c6d915e62fb7ae": {
+   "imp": 0.59,
+   "ai": 0.76,
+   "ts": "2026-12-21T07:31:14.583811+00:00"
+  },
+  "9d6a22169898d057": {
+   "imp": 1.27,
+   "ai": 0.97,
+   "ts": "2026-12-21T07:31:14.583811+00:00"
+  },
+  "09b023362d74cd0d": {
+   "imp": 0.5,
+   "ai": 0.66,
+   "ts": "2026-12-21T07:31:14.583811+00:00"
+  },
+  "b397d2e24c31aeb5": {
+   "imp": 0.7,
+   "ai": 0.64,
+   "ts": "2026-12-21T07:31:14.583811+00:00"
+  },
+  "553ed3d89d46051a": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T07:31:14.583811+00:00"
+  },
+  "a97323995fe5b91c": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-21T07:31:14.583811+00:00"
+  },
+  "cb974d3b641f0f93": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T07:31:14.583811+00:00"
+  },
+  "7af508ced400b7d9": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T07:31:14.583811+00:00"
+  },
+  "af0a7d9927a9726c": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T07:31:14.583811+00:00"
   }
  },
  "x_drafts": {
-  "33eab1feab37bd6b": {
-   "headline": "Microsoft sued over AI chip processing technology",
-   "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips/articleshow/136870384.cms",
-   "post": "Patent owner Neural AI filed a lawsuit against Microsoft. The complaint alleges Microsoft infringes three patents related to using graphics processing units for demanding AI tasks.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-19T07:16:11.383079+00:00"
-  },
-  "6f8ac75f44c6c8ef": {
-   "headline": "Microsoft sued over technology used in AI processing chips - The Economic Times",
-   "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips/articleshow/136870384.cms",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Microsoft got sued over AI processing chip tech. The report leaves out which specific patent or supplier is involved in the claim.",
-    "Microsoft faces a lawsuit over AI chip tech. Patents on silicon components usually take years to settle, unlike standard software disputes.",
-    "Microsoft was sued over AI chip tech. Whether the patent covers actual silicon or design methods remains unproven."
-   ],
-   "lead": "take",
-   "photo": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-57854,resizemode-75,msid-136870384/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips.jpg",
-   "ts": "2026-12-19T07:16:39.071628+00:00"
-  },
   "04daf4bc531c27af": {
    "headline": "Anthropic to join Nasdaq-100 index in annual reconstitution",
    "url": "https://36kr.com/newsflashes/4118780136542217?f=rss",
@@ -26577,6 +26572,19 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10994.png",
    "ts": "2026-12-21T07:15:54.800475+00:00"
+  },
+  "72ccbe884607b381": {
+   "headline": "Tencent Hunyuan researchers introduce Web2LongTraj paper",
+   "url": "https://arxiv.org/abs/2612.29491",
+   "post": "A Tencent Hunyuan paper presents Web2LongTraj, a pipeline that mines natural web corpora to generate long-horizon agent trajectories. The method expands a 1.90B-token pool into 10.6B tokens.",
+   "takes": [
+    "Web2LongTraj expanded 1.90B tokens into 10.6B long-horizon tokens without new simulators, which changes how mid-training data pipelines scale for model builders.",
+    "Can text corpora replace real executable environments for agent training? Web2LongTraj screens 317 million web records to generate 10.6B tokens for Olmo-3 models.",
+    "Olmo-3-7B gained 9.9 points on benchmarks using Think SFT, though compute costs for the mid-training phase were left out."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29491.png",
+   "ts": "2026-12-21T07:31:14.583811+00:00"
   }
  }
 }
