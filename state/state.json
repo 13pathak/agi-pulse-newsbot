@@ -1,11 +1,5 @@
 {
  "seen": {
-  "d0fd846f3363b84e": "2026-12-14T14:45:54.507428+00:00",
-  "f07c8424be37b803": "2026-12-14T14:45:54.507428+00:00",
-  "cd4d3d7064c9ab7a": "2026-12-14T14:45:54.507428+00:00",
-  "0eb8aa2a1fdf5969": "2026-12-14T14:45:54.507428+00:00",
-  "604efc74468cbedf": "2026-12-14T14:45:54.507428+00:00",
-  "58df29ff2d088b57": "2026-12-14T14:45:54.507428+00:00",
   "133ee9f847e24f5b": "2026-12-14T15:01:25.399474+00:00",
   "5c1f1109f73be6af": "2026-12-14T15:01:25.399474+00:00",
   "764fda784ae2921f": "2026-12-14T15:01:25.399474+00:00",
@@ -1747,7 +1741,10 @@
   "6c6bf9729b708b2e": "2026-12-21T14:31:16.024267+00:00",
   "f8649ed85ce14650": "2026-12-21T14:31:16.024267+00:00",
   "45e8c0d998b4b0b9": "2026-12-21T14:31:16.024267+00:00",
-  "d77bdf12d1409680": "2026-12-21T14:31:16.024267+00:00"
+  "d77bdf12d1409680": "2026-12-21T14:31:16.024267+00:00",
+  "21305a805c680dab": "2026-12-21T14:45:59.867045+00:00",
+  "bc70442d24cc56c0": "2026-12-21T14:45:59.867045+00:00",
+  "c96c63403fe08fcb": "2026-12-21T14:45:59.867045+00:00"
  },
  "covered": [
   {
@@ -2376,11 +2373,22 @@
    "source": "OpenAI",
    "url": "https://openai.com/index/voyager",
    "category": "primary"
+  },
+  {
+   "headline": "AIVA launches MEEVO AI architecture and ME7 SUV preorders",
+   "ts": "2026-12-21T14:45:59.867045+00:00",
+   "importance": 8,
+   "decision": 0.72,
+   "support": 0.96,
+   "post": "AIVA released the MEEVO AI-native architecture featuring separate AI brain and nerve system components. The company opened preorders for its AIVA ME7 embodied AI SUV, priced between 250,000 and 350,000 yuan.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4122033214361858?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 37
+  "count": 38
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512329.html": {
@@ -5379,39 +5387,6 @@
  },
  "pending": [
   {
-   "id": "c96c63403fe08fcb",
-   "item": {
-    "id": "c96c63403fe08fcb",
-    "title": "AIVA发布MEEVO AI原生架构，具身智能SUV AIVA ME7开启预订",
-    "url": "https://36kr.com/newsflashes/4122033214361858?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "12月21日，“AIVA生命进化日”技术发布会在上海举行，具身智能SUV AIVA ME7正式开启预订，预售价格区间25万元至35万元。此前，AIVA ME7在2026火山引擎FORCE原动力大会上完成了AI默契座舱的首秀，并作为豆包座舱助手双擎版首搭车型亮相。同时，AIVA正式发布MEEVO AI原生架构。该架构由AI大脑与AI神经系统协同构成：AI大脑负责理解需求、规划任务，AI神经系统负责协调车上的各项能力，把指令安全、高效地执行到位。",
-    "published": "2026-12-21T13:49:01+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "AIVA launches MEEVO AI architecture and ME7 SUV preorders",
-   "post": "AIVA released the MEEVO AI-native architecture featuring separate AI brain and nerve system components. The company opened preorders for its AIVA ME7 embodied AI SUV, priced between 250,000 and 350,000 yuan.",
-   "editor_note": "Confirm delivery timelines and hardware specifications for the MEEVO AI architecture.",
-   "tag": [
-    "AIVA"
-   ],
-   "region": "china",
-   "support": 0.96,
-   "published_at": "2026-12-21T13:49:01+00:00",
-   "first_seen_at": "2026-12-21T14:31:16.024267+00:00",
-   "expires_at": "2026-12-23T01:49:01+00:00",
-   "decision": 0.72,
-   "priority": 8.72044,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
-  },
-  {
    "id": "130099018c78206b",
    "item": {
     "id": "130099018c78206b",
@@ -5466,7 +5441,7 @@
    "first_seen_at": "2026-12-21T14:31:16.024267+00:00",
    "expires_at": "2026-12-23T02:00:00+00:00",
    "decision": 1.77,
-   "priority": 8.575525,
+   "priority": 8.584049,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -5493,11 +5468,19 @@
     }
    ],
    "long": true,
-   "attempts": 1
+   "attempts": 2
+  },
+  {
+   "url": "https://36kr.com/newsflashes/4122033214361858?f=rss",
+   "source": "36Kr",
+   "kind": "takes",
+   "title": "AIVA发布MEEVO AI原生架构，具身智能SUV AIVA ME7开启预订",
+   "summary": "12月21日，“AIVA生命进化日”技术发布会在上海举行，具身智能SUV AIVA ME7正式开启预订，预售价格区间25万元至35万元。此前，AIVA ME7在2026火山引擎FORCE原动力大会上完成了AI默契座舱的首秀，并作为豆包座舱助手双擎版首搭车型亮相。同时，AIVA正式发布MEEVO AI原生架构。该架构由AI大脑与AI神经系统协同构成：AI大脑负责理解需求、规划任务，AI神经系统负责协调车上的各项能力，把指令安全、高效地执行到位。",
+   "queued_at": "2026-12-21T14:45:59.867045+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html": "2026-12-07T14:46:49.394166+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits": "2026-12-07T15:02:11.193514+00:00",
   "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1": "2026-12-07T15:15:46.444455+00:00",
   "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece": "2026-12-07T15:45:55.246655+00:00",
@@ -6100,31 +6083,6 @@
   "takes": 35
  },
  "triage": {
-  "78c63887b0d646b7": {
-   "imp": 1.58,
-   "ai": null,
-   "ts": "2026-12-13T14:45:52.479147+00:00"
-  },
-  "9c5bd55d34a81383": {
-   "imp": 0.15,
-   "ai": 0.05,
-   "ts": "2026-12-13T14:45:52.479147+00:00"
-  },
-  "3a6d4e2a32c258eb": {
-   "imp": 0.05,
-   "ai": 0.02,
-   "ts": "2026-12-13T14:45:52.479147+00:00"
-  },
-  "04a903096573773b": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-12-13T14:45:52.479147+00:00"
-  },
-  "056942f6548d9ff0": {
-   "imp": 0.49,
-   "ai": 0.08,
-   "ts": "2026-12-13T14:45:52.479147+00:00"
-  },
   "c47aaf8789a7f648": {
    "imp": 1.06,
    "ai": null,
@@ -27144,6 +27102,36 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-21T14:31:16.024267+00:00"
+  },
+  "bc70442d24cc56c0": {
+   "imp": 1.31,
+   "ai": null,
+   "ts": "2026-12-21T14:45:59.867045+00:00"
+  },
+  "21305a805c680dab": {
+   "imp": 1.8,
+   "ai": 0.99,
+   "ts": "2026-12-21T14:45:59.867045+00:00"
+  },
+  "6310088ed6e4218a": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-21T14:45:59.867045+00:00"
+  },
+  "02b670c0f31b37e2": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-21T14:45:59.867045+00:00"
+  },
+  "7618488a0558dd9b": {
+   "imp": 0.2,
+   "ai": 0.07,
+   "ts": "2026-12-21T14:45:59.867045+00:00"
+  },
+  "0750c4ba28870541": {
+   "imp": 0.57,
+   "ai": 0.13,
+   "ts": "2026-12-21T14:45:59.867045+00:00"
   }
  },
  "x_drafts": {
@@ -28009,6 +27997,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T14:31:16.024267+00:00"
+  },
+  "c96c63403fe08fcb": {
+   "headline": "AIVA launches MEEVO AI architecture and ME7 SUV preorders",
+   "url": "https://36kr.com/newsflashes/4122033214361858?f=rss",
+   "post": "AIVA released the MEEVO AI-native architecture featuring separate AI brain and nerve system components. The company opened preorders for its AIVA ME7 embodied AI SUV, priced between 250,000 and 350,000 yuan.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T14:45:59.867045+00:00"
   }
  }
 }
