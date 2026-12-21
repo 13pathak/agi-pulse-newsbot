@@ -1,16 +1,5 @@
 {
  "seen": {
-  "ff45b7b95da31105": "2026-12-14T19:01:36.817042+00:00",
-  "2986c5693b3c18e3": "2026-12-14T19:01:36.817042+00:00",
-  "7f57f22c8261ca89": "2026-12-14T19:01:36.817042+00:00",
-  "cc6c17cf558c3a0e": "2026-12-14T19:01:36.817042+00:00",
-  "a88f38f77d6d1d53": "2026-12-14T19:01:36.817042+00:00",
-  "1223368e181d352c": "2026-12-14T19:15:55.877806+00:00",
-  "ffabeb93fcc96f86": "2026-12-14T19:15:55.877806+00:00",
-  "5c1df6b3684bf9d3": "2026-12-14T19:15:55.877806+00:00",
-  "144f1a719faae9af": "2026-12-14T19:15:55.877806+00:00",
-  "b95970307bb123b6": "2026-12-14T19:15:55.877806+00:00",
-  "0277d29c72ae95e7": "2026-12-14T19:15:55.877806+00:00",
   "250fe17bbcbb989e": "2026-12-14T19:31:11.801180+00:00",
   "a9429760ca2b8e7c": "2026-12-14T19:31:11.801180+00:00",
   "70ae6cbd24b50601": "2026-12-14T19:31:11.801180+00:00",
@@ -1741,7 +1730,8 @@
   "4b502bee879edf96": "2026-12-21T19:01:27.925350+00:00",
   "fa2c2fbdf20bf55d": "2026-12-21T19:01:27.925350+00:00",
   "747618bdad34b5dd": "2026-12-21T19:01:27.925350+00:00",
-  "60c0e7ed2f2474ba": "2026-12-21T19:01:27.925350+00:00"
+  "60c0e7ed2f2474ba": "2026-12-21T19:01:27.925350+00:00",
+  "1f03989558a4d52c": "2026-12-21T19:16:12.663508+00:00"
  },
  "covered": [
   {
@@ -2458,11 +2448,22 @@
    "source": "The Verge",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI GPT-Ada builds poker bot and solves research problem",
+   "ts": "2026-12-21T19:16:12.663508+00:00",
+   "importance": 8,
+   "decision": 2.09,
+   "support": 0.95,
+   "post": "OpenAI reported that its GPT-Ada model autonomously built a poker bot in 48 hours. The model solved an optimization problem from a researcher's previous PhD work.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 3
+  "count": 4
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512423.html": {
@@ -5463,37 +5464,36 @@
  },
  "pending": [
   {
-   "id": "1f03989558a4d52c",
+   "id": "fd5314a234c7d942",
    "item": {
-    "id": "1f03989558a4d52c",
-    "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-    "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-    "source": "The Decoder",
+    "id": "fd5314a234c7d942",
+    "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+    "source": "AWS AI",
     "image": "",
-    "snippet": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning to make rapid strides in research. The article OpenAI's GPT-Ada solves a research…",
-    "published": "2026-12-21T18:55:59+00:00",
+    "snippet": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+    "published": "2026-12-21T19:01:49+00:00",
     "images": true,
-    "category": "news",
-    "source_cap": 3
+    "category": "primary",
+    "source_cap": 2
    },
    "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "OpenAI GPT-Ada builds poker bot and solves research problem",
-   "post": "OpenAI reported that its GPT-Ada model autonomously built a poker bot in 48 hours. The model solved an optimization problem from a researcher's previous PhD work.",
-   "editor_note": "Check the technical details on the optimization problem solved by GPT-Ada.",
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "AWS introduces fifth-generation Elastic Fabric Adapter",
+   "post": "AWS released the fifth-generation Elastic Fabric Adapter for Amazon EC2 instances. It delivers a ten times message rate improvement and four times higher throughput than the previous version.",
+   "editor_note": "Verify hardware availability on P7n UltraServers, Trn3SR, Trn4, and C9gn instances.",
    "tag": [
-    "OpenAI",
-    "Noam Brown"
+    "AWS"
    ],
    "region": "global",
-   "support": 0.95,
-   "published_at": "2026-12-21T18:55:59+00:00",
-   "first_seen_at": "2026-12-21T19:01:27.925350+00:00",
-   "expires_at": "2026-12-23T06:55:59+00:00",
-   "decision": 2.09,
-   "priority": 8.694129,
-   "selection_reason": "Time-sensitive story"
+   "support": 0.62,
+   "published_at": "2026-12-21T19:01:49+00:00",
+   "first_seen_at": "2026-12-21T19:16:12.663508+00:00",
+   "expires_at": "2026-12-23T19:01:49+00:00",
+   "decision": 1.26,
+   "priority": 6.915002,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
@@ -6095,12 +6095,13 @@
   "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds": "2026-12-21T18:15:57.402499+00:00",
   "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-21T18:31:15.609408+00:00",
   "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html": "2026-12-21T18:46:00.604178+00:00",
-  "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": "2026-12-21T19:01:27.925350+00:00"
+  "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": "2026-12-21T19:01:27.925350+00:00",
+  "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years": "2026-12-21T19:16:12.663508+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 3
+  "takes": 4
  },
  "triage": {
   "3e65dc8e5205f8ea": {
@@ -27307,6 +27308,16 @@
    "imp": 0.62,
    "ai": null,
    "ts": "2026-12-21T19:01:27.925350+00:00"
+  },
+  "fd5314a234c7d942": {
+   "imp": 1.26,
+   "ai": null,
+   "ts": "2026-12-21T19:16:12.663508+00:00"
+  },
+  "7a2d0fe5ea887006": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-21T19:16:12.663508+00:00"
   }
  },
  "x_drafts": {
@@ -28267,6 +28278,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T19:01:27.925350+00:00"
+  },
+  "1f03989558a4d52c": {
+   "headline": "OpenAI GPT-Ada builds poker bot and solves research problem",
+   "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+   "post": "OpenAI reported that its GPT-Ada model autonomously built a poker bot in 48 hours. The model solved an optimization problem from a researcher's previous PhD work.",
+   "takes": [
+    "OpenAI says GPT-Ada built a poker bot in 48 hours, which is fast, but we still lack independent verification of the code quality and compute cost.",
+    "OpenAI states GPT-Ada built a poker bot in 48 hours, but left out any mention of the total token count or GPU hours required.",
+    "OpenAI reports that GPT-Ada built a poker bot autonomously in 48 hours, though we have no benchmark data outside their own tests."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T19:16:12.663508+00:00"
   }
  }
 }
