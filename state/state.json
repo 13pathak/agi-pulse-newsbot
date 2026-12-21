@@ -1,9 +1,5 @@
 {
  "seen": {
-  "9c6dcac455d4dd97": "2026-12-14T18:31:18.646484+00:00",
-  "68b2584e374dcb29": "2026-12-14T18:31:18.646484+00:00",
-  "568ba423a4c2f3bd": "2026-12-14T18:31:18.646484+00:00",
-  "a56c2778c533b32e": "2026-12-14T18:31:18.646484+00:00",
   "886889efae632426": "2026-12-14T18:46:09.190220+00:00",
   "a1372bf0f7ebfdbd": "2026-12-14T18:46:09.190220+00:00",
   "d84290cc0bf08ee6": "2026-12-14T18:46:09.190220+00:00",
@@ -1743,20 +1739,11 @@
   "a7fd19e4be73dc84": "2026-12-21T18:15:57.402499+00:00",
   "53f6cc0daed8f22c": "2026-12-21T18:31:15.609408+00:00",
   "adc105042b09b745": "2026-12-21T18:31:15.609408+00:00",
-  "a1a890e0b687450f": "2026-12-21T18:31:15.609408+00:00"
+  "a1a890e0b687450f": "2026-12-21T18:31:15.609408+00:00",
+  "404fb939910ddea6": "2026-12-21T18:46:00.604178+00:00",
+  "6dfb4177e1445a32": "2026-12-21T18:46:00.604178+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic blocks users from training other models using Claude",
-   "ts": "2026-12-19T18:45:51.472008+00:00",
-   "importance": 7,
-   "decision": 1.52,
-   "support": 0.96,
-   "post": "Anthropic introduced new safeguards for Claude to prevent users from training other models using its output. Co-founder Sam McCandlish announced the restrictions in a blog post on Friday.",
-   "source": "Business Insider",
-   "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
-   "category": "news"
-  },
   {
    "headline": "OpenAI Codex research decisions increased while human tracking declined",
    "ts": "2026-12-19T19:01:18.718481+00:00",
@@ -2460,11 +2447,22 @@
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "category": "primary"
+  },
+  {
+   "headline": "Nvidia CEO Jensen Huang sends memo to employees",
+   "ts": "2026-12-21T18:46:00.604178+00:00",
+   "importance": 7,
+   "decision": 1.49,
+   "support": 0.97,
+   "post": "Nvidia chief executive Jensen Huang addressed employees in a note, stating the recent weeks have been difficult and humbling.",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 1
+  "count": 2
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512423.html": {
@@ -6061,24 +6059,15 @@
   "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c?mod=rss_Technology": "2026-12-21T17:46:00.104575+00:00",
   "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on": "2026-12-21T18:04:26.817190+00:00",
   "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds": "2026-12-21T18:15:57.402499+00:00",
-  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-21T18:31:15.609408+00:00"
+  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-21T18:31:15.609408+00:00",
+  "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html": "2026-12-21T18:46:00.604178+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 1
+  "takes": 2
  },
  "triage": {
-  "a95a144f2693813c": {
-   "imp": 0.11,
-   "ai": 0.59,
-   "ts": "2026-12-13T18:45:46.249444+00:00"
-  },
-  "27d20f09973ea047": {
-   "imp": 1.67,
-   "ai": 0.98,
-   "ts": "2026-12-13T18:45:46.249444+00:00"
-  },
   "3e65dc8e5205f8ea": {
    "imp": 1.39,
    "ai": null,
@@ -27233,50 +27222,29 @@
    "imp": 1.68,
    "ai": 0.99,
    "ts": "2026-12-21T18:31:15.609408+00:00"
+  },
+  "6dfb4177e1445a32": {
+   "imp": 1.49,
+   "ai": 0.86,
+   "ts": "2026-12-21T18:46:00.604178+00:00"
+  },
+  "404fb939910ddea6": {
+   "imp": 0.5,
+   "ai": 0.97,
+   "ts": "2026-12-21T18:46:00.604178+00:00"
+  },
+  "f30c21639146cf07": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-21T18:46:00.604178+00:00"
+  },
+  "dd976f92d217b0d5": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-21T18:46:00.604178+00:00"
   }
  },
  "x_drafts": {
-  "e76a64e85caa6e8d": {
-   "headline": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
-   "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Four US state attorneys general filed sworn declarations alleging OpenAI and Anthropic compromised safety standards under commercial pressure.",
-    "Equity packages worth millions created financial incentives for employees to look the other way at Anthropic, though actual compliance data remains unseen.",
-    "Anthropic denies allegations of cutting corners on safety while simultaneously supporting government oversight and external audits."
-   ],
-   "lead": "take",
-   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/ai_safety_allegations.jpg",
-   "ts": "2026-12-19T18:32:41.292034+00:00"
-  },
-  "4241070b79bca73d": {
-   "headline": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-   "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Bureaucracy ruins agent teams. Anthropic found that groups of Claude Code subagents develop herd behavior and waste resources across 50,000 sessions.",
-    "Anthropic tracked 50,000 Claude Code sessions and found subagents suffer from herd mentality.",
-    "Anthropic found that groups of Claude Code subagents fall into bureaucratic traps during 50,000 sessions."
-   ],
-   "lead": "take",
-   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg",
-   "ts": "2026-12-19T18:32:41.292034+00:00"
-  },
-  "18583316f0d5eb35": {
-   "headline": "Anthropic blocks users from training other models using Claude",
-   "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
-   "post": "Anthropic introduced new safeguards for Claude to prevent users from training other models using its output. Co-founder Sam McCandlish announced the restrictions in a blog post on Friday.",
-   "takes": [
-    "Anthropic just made it harder to train models using Claude. The safety rationale falls flat when their own in-house research models get a pass from these exact restrictions.",
-    "Anthropic restricting Claude usage to stop external model training looks less like safety and more like a moat for their San Francisco headquarters.",
-    "Anthropic rolled out new safeguards blocking users from training models with Claude. No word on how they plan to verify research lab exemptions."
-   ],
-   "lead": "take",
-   "photo": "http://www.bing.com/th?id=ONUT.fI9QH68LDe5BrYoFBIqDxg&pid=News&w=1200&h=628&c=7",
-   "ts": "2026-12-19T18:45:51.472008+00:00"
-  },
   "f2e7b284d7e3b06c": {
    "headline": "OpenAI Codex research decisions increased while human tracking declined",
    "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
@@ -28221,6 +28189,19 @@
    "lead": "take",
    "photo": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/15ny7n7-fKa9GctYrUnug.png",
    "ts": "2026-12-21T18:31:15.609408+00:00"
+  },
+  "6dfb4177e1445a32": {
+   "headline": "Nvidia CEO Jensen Huang sends memo to employees",
+   "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+   "post": "Nvidia chief executive Jensen Huang addressed employees in a note, stating the recent weeks have been difficult and humbling.",
+   "takes": [
+    "Nvidia chief executive Jensen Huang admitted to staff that he let them down. No details were given on what caused the difficult weeks.",
+    "A public apology rarely fixes internal panic. Nvidia chief executive Jensen Huang sent a note to staff saying he let them down.",
+    "Nvidia chief executive Jensen Huang told staff he let them down, but left out what triggered the recent difficult weeks."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T18:46:00.604178+00:00"
   }
  }
 }
