@@ -1,12 +1,5 @@
 {
  "seen": {
-  "250fe17bbcbb989e": "2026-12-14T19:31:11.801180+00:00",
-  "a9429760ca2b8e7c": "2026-12-14T19:31:11.801180+00:00",
-  "70ae6cbd24b50601": "2026-12-14T19:31:11.801180+00:00",
-  "e82a4e78467e989f": "2026-12-14T19:31:11.801180+00:00",
-  "7fcf636c711b5a97": "2026-12-14T19:31:11.801180+00:00",
-  "a36a1df967c896db": "2026-12-14T19:31:11.801180+00:00",
-  "c81e0bb9c76d174c": "2026-12-14T19:31:11.801180+00:00",
   "39308ed0ac81c6ea": "2026-12-14T19:45:50.712602+00:00",
   "34a2aa26c8041a24": "2026-12-14T19:45:50.712602+00:00",
   "359b4009f9ec8ec6": "2026-12-14T19:45:50.712602+00:00",
@@ -1731,7 +1724,16 @@
   "fa2c2fbdf20bf55d": "2026-12-21T19:01:27.925350+00:00",
   "747618bdad34b5dd": "2026-12-21T19:01:27.925350+00:00",
   "60c0e7ed2f2474ba": "2026-12-21T19:01:27.925350+00:00",
-  "1f03989558a4d52c": "2026-12-21T19:16:12.663508+00:00"
+  "1f03989558a4d52c": "2026-12-21T19:16:12.663508+00:00",
+  "353ec62059fd87fd": "2026-12-21T19:31:27.602651+00:00",
+  "ce1caf3b02ad5f0c": "2026-12-21T19:31:27.602651+00:00",
+  "e945afd82ca0cb2b": "2026-12-21T19:31:27.602651+00:00",
+  "56789aa3577013db": "2026-12-21T19:31:27.602651+00:00",
+  "4ea0a63fbc76b2c1": "2026-12-21T19:31:27.602651+00:00",
+  "fb685dd0a0f6301a": "2026-12-21T19:31:27.602651+00:00",
+  "6d2fc551ca5eee0b": "2026-12-21T19:31:27.602651+00:00",
+  "fe64f4ab6a82aa53": "2026-12-21T19:31:27.602651+00:00",
+  "b6808cbbb626ff06": "2026-12-21T19:31:27.602651+00:00"
  },
  "covered": [
   {
@@ -2459,50 +2461,24 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
    "category": "news"
+  },
+  {
+   "headline": "Zidong Taichu releases open-source 4B embodied AI model",
+   "ts": "2026-12-21T19:31:27.602651+00:00",
+   "importance": 7,
+   "decision": 1.27,
+   "support": 0.97,
+   "post": "Zidong Taichu released an open-source 4B embodied AI model focused on physical world perception and body control.",
+   "source": "QbitAI",
+   "url": "https://www.qbitai.com/2026/12/518393.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 4
+  "count": 5
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/512423.html": {
-   "title": "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期",
-   "desc": "纯代码手搓了一个MV！",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/512451.html": {
-   "title": "蚂蚁开源医疗健康预测模型，根据睡眠数据可预测未来六年150种疾病风险",
-   "desc": "蚂蚁刚刚发布医疗健康模型全家桶",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/512383.html": {
-   "title": "蚂蚁OceanBase发布湖库一体AI数据平台OceanLake，CTO杨传辉解读三大能力",
-   "desc": "11月24日，蚂蚁OceanBase AI数据大会在北京召开。",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.sarvam.ai/blogs/extract-api": {
-   "title": "Introducing Sarvam Extract | Sarvam AI",
-   "desc": "Sarvam Extract turns documents of up to 500 pages into structured JSON, with a source page, bounding box and confidence score for every value.",
-   "image": "https://assets.sarvam.ai/tr:w-1600,q-90,f-auto,dpr-auto/images/03117ysv/production/e8c9d10082f9dd9f069c80cc23f898e1e46ce4f4-2752x1536.jpg",
-   "published": "2026-11-24T00:00:00+00:00"
-  },
-  "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance": {
-   "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-   "desc": "A Blog post by NVIDIA on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/M70tUMNd7N4KO5QGI37YZ.png",
-   "published": "2026-11-24T16:34:13.127000+00:00",
-   "excerpt": "Add local obstacle avoidance to Microduck while keeping its walking policy fixed. Build varied courses with reusable SimReady assets, model ToF sensing with Newton’s raycaster, and train a controller in Isaac Lab to adjust gamepad velocity commands around obstacles. This tutorial covers simulation training, evaluation, export, and real-robot deployment. A walking policy can keep Microduck balanced, but it does not tell the robot how to steer around an obstacle in its path. In this workflow, we reuse the walking policy from our first Microduck tutorial and keep its weights fixed. This follow-up trains a separate avoidance controller using time-of-flight (ToF) sensing. You choose a direction with a gamepad; the controller adjusts the velocity command before passing it to the walking policy. …"
-  },
-  "https://claude.com/resources/articles/install-as-app": {
-   "title": "Turn artifacts into Mac and Windows apps",
-   "desc": "Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.",
-   "image": "https://claude.com/resources/articles/install-as-app/opengraph-image/og",
-   "published": "2026-11-24T00:00:00+00:00"
-  },
   "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more": {
    "title": "MCP servers can now ship skills, run tasks, and more with Claude",
    "desc": "Skills over MCP is in public beta in Claude, so MCP servers can ship skills alongside their tools. Tasks and Elicitation are now generally available, and File Uploads is rolling out soon.",
@@ -5460,6 +5436,42 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
    "published": "2026-12-21T18:12:39.347000+00:00",
    "excerpt": "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B. We tuned them for the 4-bit versions of LFM3, because that is how you most likely run LFM3 on an edge device. We also validated them with the recommended LFM3 sampling settings. As a result, you get much faster decoding on laptops and phones, with the same output as the target model alone. In speculative decoding, a small draft model guesses several upcoming tokens. The large target model then checks all of them in one pass and keeps the guesses up to the first one it disagrees with. DFlash drafts a whole block of tokens in a single pass instead of one at a time. DFlash2 extends this idea, but keeps several candidates for each position…"
+  },
+  "https://www.qbitai.com/2026/12/518393.html": {
+   "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+   "desc": "聚焦物理世界感知和本体控制",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518311.html": {
+   "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+   "desc": "行业首个RUA实时动态操作评测基准",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518294.html": {
+   "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+   "desc": "五款Agent中仅一款通过率超50%",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518286.html": {
+   "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+   "desc": "",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518369.html": {
+   "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+   "desc": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/518444.html": {
+   "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+   "desc": "“把AI当外挂换不来生产力”",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [
@@ -5492,13 +5504,12 @@
    "first_seen_at": "2026-12-21T19:16:12.663508+00:00",
    "expires_at": "2026-12-23T19:01:49+00:00",
    "decision": 1.26,
-   "priority": 6.915002,
+   "priority": 6.925592,
    "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks": "2026-12-07T19:01:12.572823+00:00",
   "https://epoch.ai/data-insights/ebr-bench-learning-from-practice": "2026-12-07T21:31:02.399939+00:00",
   "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": "2026-12-07T21:45:47.439224+00:00",
   "https://inc42.com/buzz/cortex-to-invest-%e2%82%b960000-cr-to-build-ai-data-centres-in-maharashtra": "2026-12-07T23:15:42.750582+00:00",
@@ -6096,24 +6107,15 @@
   "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-21T18:31:15.609408+00:00",
   "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html": "2026-12-21T18:46:00.604178+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": "2026-12-21T19:01:27.925350+00:00",
-  "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years": "2026-12-21T19:16:12.663508+00:00"
+  "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years": "2026-12-21T19:16:12.663508+00:00",
+  "https://www.qbitai.com/2026/12/518393.html": "2026-12-21T19:34:32.419023+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 4
+  "takes": 5
  },
  "triage": {
-  "3e65dc8e5205f8ea": {
-   "imp": 1.39,
-   "ai": null,
-   "ts": "2026-12-13T19:31:15.552791+00:00"
-  },
-  "0f2029e1d3de34c5": {
-   "imp": 0.94,
-   "ai": 0.59,
-   "ts": "2026-12-13T19:31:15.552791+00:00"
-  },
   "009ee34a540fc704": {
    "imp": 1.17,
    "ai": null,
@@ -27318,6 +27320,76 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-21T19:16:12.663508+00:00"
+  },
+  "353ec62059fd87fd": {
+   "imp": 2.68,
+   "ai": null,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "ce1caf3b02ad5f0c": {
+   "imp": 1.99,
+   "ai": 0.97,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "e945afd82ca0cb2b": {
+   "imp": 1.74,
+   "ai": 0.77,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "fe64f4ab6a82aa53": {
+   "imp": 0.17,
+   "ai": 0.88,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "6d2fc551ca5eee0b": {
+   "imp": 0.44,
+   "ai": 0.92,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "873bc648b0ecd589": {
+   "imp": 0.86,
+   "ai": 0.96,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "56789aa3577013db": {
+   "imp": 1.18,
+   "ai": 0.94,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "4ea0a63fbc76b2c1": {
+   "imp": 1.19,
+   "ai": 0.98,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "bd2eec677e2c21b8": {
+   "imp": 0.88,
+   "ai": 0.97,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "fb685dd0a0f6301a": {
+   "imp": 0.73,
+   "ai": 0.96,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "7bd234e35822138c": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "d2f2c8184fd62c69": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "b6808cbbb626ff06": {
+   "imp": 1.27,
+   "ai": 0.99,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "6c4863a4eb9bcbdd": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-21T19:31:27.602651+00:00"
   }
  },
  "x_drafts": {
@@ -28291,6 +28363,29 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T19:16:12.663508+00:00"
+  },
+  "b6808cbbb626ff06": {
+   "headline": "Zidong Taichu releases open-source 4B embodied AI model",
+   "url": "https://www.qbitai.com/2026/12/518393.html",
+   "post": "Zidong Taichu released an open-source 4B embodied AI model focused on physical world perception and body control.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T19:31:27.602651+00:00"
+  },
+  "6d19a084854757c6": {
+   "headline": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+   "url": "https://www.qbitai.com/2026/12/518393.html",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Zidong Taichu released ZDTaichu5.1-4B for physical control, but code-as-policy loops often fail on noisy hardware input.",
+    "Zidong Taichu released ZDTaichu5.1-4B, yet independent verification of its 34.17% success rate on RoboDojo remains missing.",
+    "Smaller models usually drop general skills, but Zidong Taichu kept its 4B vision-language model scoring 71.06 on 14 tests."
+   ],
+   "lead": "take",
+   "photo": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "ts": "2026-12-21T19:34:32.419023+00:00"
   }
  }
 }
