@@ -1,6 +1,5 @@
 {
  "seen": {
-  "2032d0d2ca61240e": "2026-12-14T15:16:04.585785+00:00",
   "533f6efcb1ee6a54": "2026-12-14T15:31:11.373903+00:00",
   "5ce6b258052af02c": "2026-12-14T15:31:11.373903+00:00",
   "fb102f414a9718d6": "2026-12-14T15:31:11.373903+00:00",
@@ -1741,7 +1740,14 @@
   "d77bdf12d1409680": "2026-12-21T14:31:16.024267+00:00",
   "21305a805c680dab": "2026-12-21T14:45:59.867045+00:00",
   "bc70442d24cc56c0": "2026-12-21T14:45:59.867045+00:00",
-  "c96c63403fe08fcb": "2026-12-21T14:45:59.867045+00:00"
+  "c96c63403fe08fcb": "2026-12-21T14:45:59.867045+00:00",
+  "5dda4e210b35c462": "2026-12-21T15:15:57.843124+00:00",
+  "6f66ab28bc635518": "2026-12-21T15:15:57.843124+00:00",
+  "130099018c78206b": "2026-12-21T15:15:57.843124+00:00",
+  "8f4e9c1f47f1239b": "2026-12-21T15:15:57.843124+00:00",
+  "95d7294dbd196e3e": "2026-12-21T15:15:57.843124+00:00",
+  "dbf4e46564c30ba8": "2026-12-21T15:15:57.843124+00:00",
+  "239a2d3d90de44f3": "2026-12-21T15:15:57.843124+00:00"
  },
  "covered": [
   {
@@ -2381,11 +2387,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4122033214361858?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Amazon partners with Instinct for AI shopping integration",
+   "ts": "2026-12-21T15:15:57.843124+00:00",
+   "importance": 8,
+   "decision": 1.99,
+   "support": 0.99,
+   "post": "Amazon partnered with AI assistant startup Instinct to allow its agent to include Amazon listings in product recommendations and let users shop on the platform. The deal makes Instinct the first approved third-party personal AI assistant on Amazon.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 38
+  "count": 39
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512329.html": {
@@ -5382,79 +5399,9 @@
    "published": "2026-12-18T11:30:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "130099018c78206b",
-   "item": {
-    "id": "130099018c78206b",
-    "title": "Instinct is the first AI agent given access to Amazon listings",
-    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-    "source": "The Verge",
-    "image": "",
-    "snippet": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
-    "published": "2026-12-21T14:00:00+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [
-    {
-     "id": "8f4e9c1f47f1239b",
-     "title": "Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping",
-     "url": "https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping",
-     "source": "The Information",
-     "image": "",
-     "snippet": "Amazon is taking its first step towards working with outside AI agents, unveiling a partnership with buzzy agent startup Instinct to let Instinct users buy things on Amazon. Previously, Amazon blocked Instinct and other burgeoning consumer agent products, including from Meta and OpenAI, from ...",
-     "published": "2026-12-21T14:01:44+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    },
-    {
-     "id": "95d7294dbd196e3e",
-     "title": "Amazon Teams Up With AI Personal Assistant Startup Instinct",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct",
-     "source": "Bloomberg",
-     "image": "",
-     "snippet": "Amazon.com Inc. will allow AI startup Instinct’s assistant to help users shop its online store, a big shift after months of blocking and rejecting bots from other providers.",
-     "published": "2026-12-21T14:00:00+00:00",
-     "images": true,
-     "category": "news",
-     "source_cap": 3
-    }
-   ],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Amazon partners with Instinct for AI shopping integration",
-   "post": "Amazon partnered with AI assistant startup Instinct to allow its agent to include Amazon listings in product recommendations and let users shop on the platform. The deal makes Instinct the first approved third-party personal AI assistant on Amazon.",
-   "editor_note": "Check whether Amazon's integration with Instinct applies globally or is restricted to specific regions at launch.",
-   "tag": [
-    "Amazon",
-    "Instinct"
-   ],
-   "region": "global",
-   "support": 0.99,
-   "published_at": "2026-12-21T14:00:00+00:00",
-   "first_seen_at": "2026-12-21T14:31:16.024267+00:00",
-   "expires_at": "2026-12-23T02:00:00+00:00",
-   "decision": 1.77,
-   "priority": 8.593025,
-   "selection_reason": "Time-sensitive story; waiting 0.5h"
-  }
- ],
- "details_queue": [
-  {
-   "url": "https://36kr.com/newsflashes/4122033214361858?f=rss",
-   "source": "36Kr",
-   "kind": "takes",
-   "title": "AIVA发布MEEVO AI原生架构，具身智能SUV AIVA ME7开启预订",
-   "summary": "12月21日，“AIVA生命进化日”技术发布会在上海举行，具身智能SUV AIVA ME7正式开启预订，预售价格区间25万元至35万元。此前，AIVA ME7在2026火山引擎FORCE原动力大会上完成了AI默契座舱的首秀，并作为豆包座舱助手双擎版首搭车型亮相。同时，AIVA正式发布MEEVO AI原生架构。该架构由AI大脑与AI神经系统协同构成：AI大脑负责理解需求、规划任务，AI神经系统负责协调车上的各项能力，把指令安全、高效地执行到位。",
-   "queued_at": "2026-12-21T14:45:59.867045+00:00",
-   "long": true
-  }
- ],
+ "pending": [],
+ "details_queue": [],
  "details_done": {
-  "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1": "2026-12-07T15:15:46.444455+00:00",
   "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece": "2026-12-07T15:45:55.246655+00:00",
   "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1": "2026-12-07T16:17:13.294128+00:00",
   "https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii": "2026-12-07T16:31:00.874508+00:00",
@@ -6047,29 +5994,16 @@
   "https://36kr.com/newsflashes/4121888783568903?f=rss": "2026-12-21T12:31:30.356095+00:00",
   "https://36kr.com/newsflashes/4121957826973961?f=rss": "2026-12-21T12:51:11.839399+00:00",
   "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=rss_Technology": "2026-12-21T13:01:28.758601+00:00",
-  "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding": "2026-12-21T13:31:17.687853+00:00"
+  "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding": "2026-12-21T13:31:17.687853+00:00",
+  "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": "2026-12-21T15:15:57.843124+00:00",
+  "https://36kr.com/newsflashes/4122033214361858?f=rss": "2026-12-21T15:16:42.854509+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 35
+  "takes": 37
  },
  "triage": {
-  "c2a75195b58c6bc3": {
-   "imp": 1.82,
-   "ai": null,
-   "ts": "2026-12-13T15:15:47.397177+00:00"
-  },
-  "cb95e8069a8e0209": {
-   "imp": 1.47,
-   "ai": 0.98,
-   "ts": "2026-12-13T15:15:47.397177+00:00"
-  },
-  "105985c3d1d40f63": {
-   "imp": 0.49,
-   "ai": 0.14,
-   "ts": "2026-12-13T15:15:47.397177+00:00"
-  },
   "19c6a327d78a4daf": {
    "imp": 1.36,
    "ai": null,
@@ -27104,6 +27038,11 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-21T15:01:30.438383+00:00"
+  },
+  "5dda4e210b35c462": {
+   "imp": 1.32,
+   "ai": 0.98,
+   "ts": "2026-12-21T15:15:57.843124+00:00"
   }
  },
  "x_drafts": {
@@ -27978,6 +27917,32 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T14:45:59.867045+00:00"
+  },
+  "130099018c78206b": {
+   "headline": "Amazon partners with Instinct for AI shopping integration",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "post": "Amazon partnered with AI assistant startup Instinct to allow its agent to include Amazon listings in product recommendations and let users shop on the platform. The deal makes Instinct the first approved third-party personal AI assistant on Amazon.",
+   "takes": [
+    "Amazon blocked Meta's Muse from shopping, but Instinct cleared the barrier by letting users handle their own checkouts.",
+    "Instinct secured the first approved Amazon shopping integration for a third-party AI assistant by stopping short of actual checkout automation.",
+    "Meta's Muse got blocked from shopping on Amazon, while underdog Instinct just launched the first approved third-party integration."
+   ],
+   "lead": "take",
+   "photo": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
+   "ts": "2026-12-21T15:15:57.843124+00:00"
+  },
+  "f664922af7e7eff3": {
+   "headline": "AIVA发布MEEVO AI原生架构，具身智能SUV AIVA ME7开启预订",
+   "url": "https://36kr.com/newsflashes/4122033214361858?f=rss",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "AIVA built an AI nervous system to execute tasks in the ME7 SUV, but hardware latency under heavy load remains unproven.",
+    "AIVA announced the MEEVO architecture with separate brain and nervous system layers for the ME7 SUV. Splitting task planning from hardware execution introduces sync delays that might frustrate drivers."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T15:16:42.854509+00:00"
   }
  }
 }
