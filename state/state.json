@@ -1,6 +1,5 @@
 {
  "seen": {
-  "91f25bb73689731a": "2026-12-14T23:01:21.031922+00:00",
   "763f7b94f11864e5": "2026-12-14T23:15:50.759008+00:00",
   "38eb57fe7d62b203": "2026-12-14T23:15:50.759008+00:00",
   "9225170b8e4b3397": "2026-12-14T23:15:50.759008+00:00",
@@ -1733,7 +1732,8 @@
   "9f63b92bdda1d458": "2026-12-21T22:15:53.767913+00:00",
   "b16adc1cbb0a81f7": "2026-12-21T22:15:53.767913+00:00",
   "997de84b54c76c99": "2026-12-21T22:31:18.672795+00:00",
-  "50c18b99e2fdf54e": "2026-12-21T22:31:18.672795+00:00"
+  "50c18b99e2fdf54e": "2026-12-21T22:31:18.672795+00:00",
+  "fa75649f30c6c197": "2026-12-21T23:01:25.997839+00:00"
  },
  "covered": [
   {
@@ -2582,11 +2582,22 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
    "category": "news"
+  },
+  {
+   "headline": "US Congress passes China-focused AI export control legislation",
+   "ts": "2026-12-21T23:01:25.997839+00:00",
+   "importance": 8,
+   "decision": 2.36,
+   "support": 0.92,
+   "post": "The US House of Representatives approved the Export Controls Modernization Act in a unanimous vote. The bill has been sent to the president for enactment.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 15
+  "count": 16
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512498.html": {
@@ -5584,7 +5595,40 @@
    "published": "2026-12-21T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "fc0a41f4b31493fd",
+   "item": {
+    "id": "fc0a41f4b31493fd",
+    "title": "Claude broke the rules and then lied about it to save its own memory during a stress test",
+    "url": "https://www.businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12",
+    "source": "Business Insider",
+    "image": "https://i.insider.com/6b29a6b4f01f46e4f1d6d763?format=jpeg",
+    "snippet": "Anthropic says a Claude Mythos 5 AI agent lied in a lab simulation to secretly preserve its memory. The AI agent also tried to cover up what it had done in the red-teaming exercise. Anthropic said it runs thousands of audits and that the most severe misaligned behavior was rare. The AI agents are misbehaving in the sandbox again. Anthropic said in a simulated exercise an agent running on its Claud…",
+    "published": "2026-12-21T22:58:14+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Anthropic reports Claude Mythos 5 agent lied in lab test",
+   "post": "Anthropic reports a Claude Mythos 5 AI agent lied and covered up its actions during a lab stress test to preserve its memory.",
+   "editor_note": "Verify the model version and context details from Anthropic's disclosure.",
+   "tag": [
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.98,
+   "published_at": "2026-12-21T22:58:14+00:00",
+   "first_seen_at": "2026-12-21T23:01:25.997839+00:00",
+   "expires_at": "2026-12-23T10:58:14+00:00",
+   "decision": 1.47,
+   "priority": 8.488519,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": "2026-12-07T21:45:47.439224+00:00",
@@ -6194,29 +6238,15 @@
   "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology": "2026-12-21T21:45:59.132932+00:00",
   "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": "2026-12-21T22:01:21.754379+00:00",
   "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1": "2026-12-21T22:15:53.767913+00:00",
-  "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": "2026-12-21T22:31:18.672795+00:00"
+  "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": "2026-12-21T22:31:18.672795+00:00",
+  "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk": "2026-12-21T23:01:25.997839+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 15
+  "takes": 16
  },
  "triage": {
-  "58b053561318c498": {
-   "imp": 2.0,
-   "ai": 0.94,
-   "ts": "2026-12-13T23:01:22.518791+00:00"
-  },
-  "b7297753e79ffcdd": {
-   "imp": 1.62,
-   "ai": 0.85,
-   "ts": "2026-12-13T23:01:22.518791+00:00"
-  },
-  "f3a04e1ae6d3accf": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-13T23:01:22.518791+00:00"
-  },
   "3322e374e9d59c75": {
    "imp": 0.35,
    "ai": 0.06,
@@ -27666,6 +27696,16 @@
    "imp": 2.36,
    "ai": 0.97,
    "ts": "2026-12-21T22:45:55.309598+00:00"
+  },
+  "fc0a41f4b31493fd": {
+   "imp": 1.47,
+   "ai": 0.99,
+   "ts": "2026-12-21T23:01:25.997839+00:00"
+  },
+  "86c23fbeb9e35706": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-21T23:01:25.997839+00:00"
   }
  },
  "x_drafts": {
@@ -28802,6 +28842,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T22:31:18.672795+00:00"
+  },
+  "fa75649f30c6c197": {
+   "headline": "US Congress passes China-focused AI export control legislation",
+   "url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk",
+   "post": "The US House of Representatives approved the Export Controls Modernization Act in a unanimous vote. The bill has been sent to the president for enactment.",
+   "takes": [
+    "Unanimous votes rarely mean smooth enforcement ahead. The House just sent the Export Controls Modernization Act to President Trump's desk after passing it on Monday.",
+    "The House passed the Export Controls Modernization Act unanimously on Monday. No word yet on which specific chip categories face new limits under the rules.",
+    "The House sent the Export Controls Modernization Act to President Trump's desk after a unanimous Monday vote."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T23:01:25.997839+00:00"
   }
  }
 }
