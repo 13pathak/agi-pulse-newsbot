@@ -1,10 +1,5 @@
 {
  "seen": {
-  "886889efae632426": "2026-12-14T18:46:09.190220+00:00",
-  "a1372bf0f7ebfdbd": "2026-12-14T18:46:09.190220+00:00",
-  "d84290cc0bf08ee6": "2026-12-14T18:46:09.190220+00:00",
-  "af241951f5214361": "2026-12-14T18:46:09.190220+00:00",
-  "6766033d8d609575": "2026-12-14T18:46:09.190220+00:00",
   "ff45b7b95da31105": "2026-12-14T19:01:36.817042+00:00",
   "2986c5693b3c18e3": "2026-12-14T19:01:36.817042+00:00",
   "7f57f22c8261ca89": "2026-12-14T19:01:36.817042+00:00",
@@ -1741,20 +1736,14 @@
   "adc105042b09b745": "2026-12-21T18:31:15.609408+00:00",
   "a1a890e0b687450f": "2026-12-21T18:31:15.609408+00:00",
   "404fb939910ddea6": "2026-12-21T18:46:00.604178+00:00",
-  "6dfb4177e1445a32": "2026-12-21T18:46:00.604178+00:00"
+  "6dfb4177e1445a32": "2026-12-21T18:46:00.604178+00:00",
+  "621fffd28b4c0751": "2026-12-21T19:01:27.925350+00:00",
+  "4b502bee879edf96": "2026-12-21T19:01:27.925350+00:00",
+  "fa2c2fbdf20bf55d": "2026-12-21T19:01:27.925350+00:00",
+  "747618bdad34b5dd": "2026-12-21T19:01:27.925350+00:00",
+  "60c0e7ed2f2474ba": "2026-12-21T19:01:27.925350+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI Codex research decisions increased while human tracking declined",
-   "ts": "2026-12-19T19:01:18.718481+00:00",
-   "importance": 7,
-   "decision": 1.56,
-   "support": 0.97,
-   "post": "OpenAI Codex made 16 times more research design decisions in November than in April, disclosing under half of its consequential choices. In tests with 94 researchers, participants answered 51% of questions about key decisions correctly.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
-   "category": "news"
-  },
   {
    "headline": "Robinhood adds agent trading to ChatGPT and Grok",
    "ts": "2026-12-20T00:31:05.977892+00:00",
@@ -2458,11 +2447,22 @@
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6",
+   "ts": "2026-12-21T19:01:27.925350+00:00",
+   "importance": 9,
+   "decision": 2.73,
+   "support": 0.97,
+   "post": "Anthropic introduced Claude Opus 5.6 and Claude Sonnet 5.6 for coding and professional work. The company restricted the new models from assisting with certain forms of AI research.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 2
+  "count": 3
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512423.html": {
@@ -5461,7 +5461,41 @@
    "excerpt": "Today, we release the LFM3-DFlash2 drafter family: LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2, speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B. We tuned them for the 4-bit versions of LFM3, because that is how you most likely run LFM3 on an edge device. We also validated them with the recommended LFM3 sampling settings. As a result, you get much faster decoding on laptops and phones, with the same output as the target model alone. In speculative decoding, a small draft model guesses several upcoming tokens. The large target model then checks all of them in one pass and keeps the guesses up to the first one it disagrees with. DFlash drafts a whole block of tokens in a single pass instead of one at a time. DFlash2 extends this idea, but keeps several candidates for each position…"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "1f03989558a4d52c",
+   "item": {
+    "id": "1f03989558a4d52c",
+    "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+    "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning to make rapid strides in research. The article OpenAI's GPT-Ada solves a research…",
+    "published": "2026-12-21T18:55:59+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "OpenAI GPT-Ada builds poker bot and solves research problem",
+   "post": "OpenAI reported that its GPT-Ada model autonomously built a poker bot in 48 hours. The model solved an optimization problem from a researcher's previous PhD work.",
+   "editor_note": "Check the technical details on the optimization problem solved by GPT-Ada.",
+   "tag": [
+    "OpenAI",
+    "Noam Brown"
+   ],
+   "region": "global",
+   "support": 0.95,
+   "published_at": "2026-12-21T18:55:59+00:00",
+   "first_seen_at": "2026-12-21T19:01:27.925350+00:00",
+   "expires_at": "2026-12-23T06:55:59+00:00",
+   "decision": 2.09,
+   "priority": 8.694129,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks": "2026-12-07T19:01:12.572823+00:00",
@@ -6060,12 +6094,13 @@
   "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on": "2026-12-21T18:04:26.817190+00:00",
   "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds": "2026-12-21T18:15:57.402499+00:00",
   "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-21T18:31:15.609408+00:00",
-  "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html": "2026-12-21T18:46:00.604178+00:00"
+  "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html": "2026-12-21T18:46:00.604178+00:00",
+  "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": "2026-12-21T19:01:27.925350+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 2
+  "takes": 3
  },
  "triage": {
   "3e65dc8e5205f8ea": {
@@ -27242,22 +27277,39 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-21T18:46:00.604178+00:00"
+  },
+  "60c0e7ed2f2474ba": {
+   "imp": 2.73,
+   "ai": null,
+   "ts": "2026-12-21T19:01:27.925350+00:00"
+  },
+  "1f03989558a4d52c": {
+   "imp": 2.09,
+   "ai": null,
+   "ts": "2026-12-21T19:01:27.925350+00:00"
+  },
+  "747618bdad34b5dd": {
+   "imp": 0.85,
+   "ai": 0.75,
+   "ts": "2026-12-21T19:01:27.925350+00:00"
+  },
+  "fa2c2fbdf20bf55d": {
+   "imp": 0.38,
+   "ai": null,
+   "ts": "2026-12-21T19:01:27.925350+00:00"
+  },
+  "621fffd28b4c0751": {
+   "imp": 0.82,
+   "ai": null,
+   "ts": "2026-12-21T19:01:27.925350+00:00"
+  },
+  "4b502bee879edf96": {
+   "imp": 0.62,
+   "ai": null,
+   "ts": "2026-12-21T19:01:27.925350+00:00"
   }
  },
  "x_drafts": {
-  "f2e7b284d7e3b06c": {
-   "headline": "OpenAI Codex research decisions increased while human tracking declined",
-   "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
-   "post": "OpenAI Codex made 16 times more research design decisions in November than in April, disclosing under half of its consequential choices. In tests with 94 researchers, participants answered 51% of questions about key decisions correctly.",
-   "takes": [
-    "OpenAI researchers quizzed on Codex sessions answered important questions correctly just 51 percent of the time. Hard to keep humans in control when they miss most of what the model changes.",
-    "OpenAI says human oversight matters, and Codex did make 16 times as many design choices in November than it did in April. Yet the agents omitted over half of their major design choices from final messages, leaving quite a gap.",
-    "OpenAI found researchers got 51 percent right on key Codex decisions, barely above random guessing."
-   ],
-   "lead": "take",
-   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/researchers_answers_codex_sessions-770x515.png",
-   "ts": "2026-12-19T19:01:18.718481+00:00"
-  },
   "93866be2e57bc5cf": {
    "headline": "Robinhood adds agent trading to ChatGPT and Grok",
    "url": "https://36kr.com/newsflashes/4119830466810118?f=rss",
@@ -28202,6 +28254,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T18:46:00.604178+00:00"
+  },
+  "60c0e7ed2f2474ba": {
+   "headline": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "post": "Anthropic introduced Claude Opus 5.6 and Claude Sonnet 5.6 for coding and professional work. The company restricted the new models from assisting with certain forms of AI research.",
+   "takes": [
+    "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 while blocking those models from pretraining research, a rule that conveniently leaves internal systems entirely exempt.",
+    "Anthropic releasing Claude Opus 5.6 and Claude Sonnet 5.6 with research limits is safety caution, but exempting internal models makes the restriction look like market protection.",
+    "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 alongside curbs on AI research. The announcement left out any third-party audit data to verify if internal models actually follow the same rules."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T19:01:27.925350+00:00"
   }
  }
 }
