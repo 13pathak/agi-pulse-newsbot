@@ -1,11 +1,5 @@
 {
  "seen": {
-  "afbba56a3e7b7eef": "2026-12-14T00:15:53.209559+00:00",
-  "26d30290f16c44c6": "2026-12-14T00:15:53.209559+00:00",
-  "57dab6b79850e629": "2026-12-14T00:15:53.209559+00:00",
-  "2951412f903dbeae": "2026-12-14T00:15:53.209559+00:00",
-  "0cf66518f5d92441": "2026-12-14T00:31:05.902864+00:00",
-  "ff9c61c26fee379e": "2026-12-14T00:31:05.902864+00:00",
   "668714d5134d8c84": "2026-12-14T00:45:49.366594+00:00",
   "6a075f7308f469bb": "2026-12-14T00:45:49.366594+00:00",
   "064e9515f2d56f62": "2026-12-14T01:01:22.010252+00:00",
@@ -1714,7 +1708,11 @@
   "8280ee2483848287": "2026-12-20T23:31:10.611262+00:00",
   "360965035faf2b9d": "2026-12-20T23:31:10.611262+00:00",
   "347abcb879194fe7": "2026-12-21T00:01:21.266134+00:00",
-  "c9dbac01c6b153d7": "2026-12-21T00:01:21.266134+00:00"
+  "c9dbac01c6b153d7": "2026-12-21T00:01:21.266134+00:00",
+  "bfef487fe31521a0": "2026-12-21T00:31:08.697184+00:00",
+  "a2106a426399503e": "2026-12-21T00:31:08.697184+00:00",
+  "408fb09c185f05b1": "2026-12-21T00:31:08.697184+00:00",
+  "fcedd58368ca1f5e": "2026-12-21T00:31:08.697184+00:00"
  },
  "covered": [
   {
@@ -2156,11 +2154,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
    "category": "news"
+  },
+  {
+   "headline": "US Senate passes export-control legislation targeting AI chips",
+   "ts": "2026-12-21T00:31:08.697184+00:00",
+   "importance": 8,
+   "decision": 1.99,
+   "support": 0.98,
+   "post": "The US Senate passed export-control legislation following scrutiny over Chinese access to advanced semiconductor technology. Lawmakers sent the bill to the House.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 3
+  "count": 4
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512297.html": {
@@ -5746,24 +5755,15 @@
   "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling": "2026-12-20T16:45:53.658369+00:00",
   "https://www.businessinsider.com/openai-math-millennium-problem-2026-12": "2026-12-20T18:31:08.268891+00:00",
   "https://www.qbitai.com/2026/12/518186.html": "2026-12-20T18:45:53.813756+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals": "2026-12-20T23:31:10.611262+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals": "2026-12-20T23:31:10.611262+00:00",
+  "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia": "2026-12-21T00:31:08.697184+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 3
+  "takes": 4
  },
  "triage": {
-  "945658d8b671c301": {
-   "imp": 0.18,
-   "ai": 0.03,
-   "ts": "2026-12-13T00:15:58.693307+00:00"
-  },
-  "2051e594d8b56278": {
-   "imp": 0.98,
-   "ai": 0.34,
-   "ts": "2026-12-13T00:31:04.147761+00:00"
-  },
   "40c794d129c76d7c": {
    "imp": 0.16,
    "ai": 0.03,
@@ -25153,6 +25153,61 @@
    "imp": 0.08,
    "ai": 0.01,
    "ts": "2026-12-21T00:15:49.749827+00:00"
+  },
+  "fcedd58368ca1f5e": {
+   "imp": 1.99,
+   "ai": null,
+   "ts": "2026-12-21T00:31:08.697184+00:00"
+  },
+  "a2106a426399503e": {
+   "imp": 0.54,
+   "ai": 0.35,
+   "ts": "2026-12-21T00:31:08.697184+00:00"
+  },
+  "8e98376ac5d6cf28": {
+   "imp": 0.17,
+   "ai": 0.08,
+   "ts": "2026-12-21T00:31:08.697184+00:00"
+  },
+  "8d068e94ff5be971": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-21T00:31:08.697184+00:00"
+  },
+  "bfef487fe31521a0": {
+   "imp": 1.88,
+   "ai": 0.99,
+   "ts": "2026-12-21T00:31:08.697184+00:00"
+  },
+  "408fb09c185f05b1": {
+   "imp": 0.27,
+   "ai": 0.49,
+   "ts": "2026-12-21T00:31:08.697184+00:00"
+  },
+  "5a275bc6dfb661d3": {
+   "imp": 0.24,
+   "ai": 0.13,
+   "ts": "2026-12-21T00:31:08.697184+00:00"
+  },
+  "8a892dcfb3de0144": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T00:31:08.697184+00:00"
+  },
+  "75726c503726d590": {
+   "imp": 0.15,
+   "ai": 0.06,
+   "ts": "2026-12-21T00:31:08.697184+00:00"
+  },
+  "a9133c8211cc7da4": {
+   "imp": 0.69,
+   "ai": 0.37,
+   "ts": "2026-12-21T00:31:08.697184+00:00"
+  },
+  "446d8dd0aea4f6f4": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T00:31:08.697184+00:00"
   }
  },
  "x_drafts": {
@@ -25799,6 +25854,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-20T23:31:10.611262+00:00"
+  },
+  "fcedd58368ca1f5e": {
+   "headline": "US Senate passes export-control legislation targeting AI chips",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "post": "The US Senate passed export-control legislation following scrutiny over Chinese access to advanced semiconductor technology. Lawmakers sent the bill to the House.",
+   "takes": [
+    "The US Senate passed a bill giving Congress power over advanced chip exports. That replaces the usual reliance on the Commerce Department after lawmakers grilled Howard Lutnick over enforcement gaps.",
+    "The US Senate passed export controls that force businesses to track chips and push allies like ASML to restrict sales. That creates compliance costs for hardware buyers and equipment makers.",
+    "The US Senate passed an export-control package targeting Nvidia and chip smuggling. No implementation timeline was given for the new tracking rules."
+   ],
+   "lead": "take",
+   "photo": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=140&quality=85&auto=format&fit=max&s=7102d49f307366955474cc6e67f33602",
+   "ts": "2026-12-21T00:31:08.697184+00:00"
   }
  }
 }
