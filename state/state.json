@@ -1,11 +1,5 @@
 {
  "seen": {
-  "6f680628c63689ab": "2026-12-14T05:45:53.469690+00:00",
-  "49cea4cd3dfb94d2": "2026-12-14T06:01:17.447649+00:00",
-  "48e0d5f4a45553cf": "2026-12-14T06:01:17.447649+00:00",
-  "8cc4257bbba3c89c": "2026-12-14T06:01:17.447649+00:00",
-  "7a0b490271e693c2": "2026-12-14T06:01:17.447649+00:00",
-  "324047be11b18b2e": "2026-12-14T06:01:17.447649+00:00",
   "3e50e7e1b1fffdd8": "2026-12-14T06:15:47.534681+00:00",
   "2305f84c23233103": "2026-12-14T06:15:47.534681+00:00",
   "dc5408e04554ae50": "2026-12-14T06:15:47.534681+00:00",
@@ -1718,7 +1712,11 @@
   "abe97a93e4b2b0b8": "2026-12-21T05:45:51.447121+00:00",
   "b91e3dbbb69310bf": "2026-12-21T05:45:51.447121+00:00",
   "677f283710a8c5b5": "2026-12-21T05:45:51.447121+00:00",
-  "0a8eb1ba9ed6bcd6": "2026-12-21T05:45:51.447121+00:00"
+  "0a8eb1ba9ed6bcd6": "2026-12-21T05:45:51.447121+00:00",
+  "912bbb16c8327f61": "2026-12-21T06:01:24.139940+00:00",
+  "c4383b6c3f85f463": "2026-12-21T06:01:24.139940+00:00",
+  "ba1f6cd415950cf6": "2026-12-21T06:01:24.139940+00:00",
+  "a6cf2bffd5f8e77c": "2026-12-21T06:01:24.139940+00:00"
  },
  "covered": [
   {
@@ -2204,11 +2202,22 @@
    "source": "Financial Times",
    "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
    "category": "news"
+  },
+  {
+   "headline": "Deloitte India launches AI data centre digital twin",
+   "ts": "2026-12-21T06:01:24.139940+00:00",
+   "importance": 8,
+   "decision": 2.28,
+   "support": 0.87,
+   "post": "Deloitte India launched a data centre digital twin solution for AI infrastructure design. The release is part of a plan to invest more than 100 crore rupees over two to three years in Indian AI infrastructure capabilities.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 14
+  "count": 15
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512297.html": {
@@ -5205,7 +5214,41 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "443ca793ea85ddba",
+   "item": {
+    "id": "443ca793ea85ddba",
+    "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+    "source": "South China Morning Post",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/eaac7606-feba-4d00-932e-d53b92d1cf9e_5479fbfc.jpg?itok=GG9jK_ci&v=1797829261",
+    "snippet": "Chinese AI developers are increasingly tailoring their models and software to squeeze maximum performance out of home-grown chips, deepening their adaptation to local hardware as the US tightens export curbs on advanced chips amid rising scrutiny of Nvidia. Recent updates from leading developers including DeepSeek and MiniMax show Chinese firms fine-tuning how their AI systems manage memory and pr…",
+    "published": "2026-12-21T06:00:10+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Chinese AI developers tailor models for domestic chips",
+   "post": "Chinese AI developers like DeepSeek and MiniMax are tailoring models to local chips. Firms are fine-tuning memory management and processing to squeeze performance out of domestic hardware amid export curbs.",
+   "editor_note": "Check specific chip architectures and performance metrics mentioned in developer updates.",
+   "tag": [
+    "DeepSeek",
+    "MiniMax"
+   ],
+   "region": "china",
+   "support": 0.98,
+   "published_at": "2026-12-21T06:00:10+00:00",
+   "first_seen_at": "2026-12-21T06:01:24.139940+00:00",
+   "expires_at": "2026-12-22T18:00:10+00:00",
+   "decision": 1.59,
+   "priority": 8.029428,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says": "2026-12-06T20:45:49.252286+00:00",
@@ -5805,34 +5848,15 @@
   "https://36kr.com/newsflashes/4121466990022914?f=rss": "2026-12-21T04:45:48.481154+00:00",
   "https://36kr.com/newsflashes/4121514389393415?f=rss": "2026-12-21T05:01:24.745599+00:00",
   "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital": "2026-12-21T05:31:10.293899+00:00",
-  "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1": "2026-12-21T05:45:51.447121+00:00"
+  "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1": "2026-12-21T05:45:51.447121+00:00",
+  "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment": "2026-12-21T06:01:24.139940+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 14
+  "takes": 15
  },
  "triage": {
-  "1124a585d2b78261": {
-   "imp": 1.18,
-   "ai": 0.95,
-   "ts": "2026-12-13T05:45:59.180657+00:00"
-  },
-  "89c6f612b5c3c161": {
-   "imp": 1.24,
-   "ai": 0.96,
-   "ts": "2026-12-13T06:01:14.386058+00:00"
-  },
-  "723bda432d093ef2": {
-   "imp": 1.3,
-   "ai": 0.93,
-   "ts": "2026-12-13T06:01:14.386058+00:00"
-  },
-  "b894f4dd20881c0a": {
-   "imp": 0.2,
-   "ai": 0.07,
-   "ts": "2026-12-13T06:01:14.386058+00:00"
-  },
   "479ed8e748ce0048": {
    "imp": 1.24,
    "ai": 0.84,
@@ -25657,6 +25681,46 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-21T05:45:51.447121+00:00"
+  },
+  "443ca793ea85ddba": {
+   "imp": 1.59,
+   "ai": 0.99,
+   "ts": "2026-12-21T06:01:24.139940+00:00"
+  },
+  "c4383b6c3f85f463": {
+   "imp": 0.79,
+   "ai": 0.96,
+   "ts": "2026-12-21T06:01:24.139940+00:00"
+  },
+  "912bbb16c8327f61": {
+   "imp": 1.36,
+   "ai": 0.98,
+   "ts": "2026-12-21T06:01:24.139940+00:00"
+  },
+  "ba1f6cd415950cf6": {
+   "imp": 0.35,
+   "ai": 0.74,
+   "ts": "2026-12-21T06:01:24.139940+00:00"
+  },
+  "a6cf2bffd5f8e77c": {
+   "imp": 2.28,
+   "ai": 0.99,
+   "ts": "2026-12-21T06:01:24.139940+00:00"
+  },
+  "18f258bcecb56a81": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-21T06:01:24.139940+00:00"
+  },
+  "ff3b9d0914db258f": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T06:01:24.139940+00:00"
+  },
+  "5fa51e04b27b62db": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-21T06:01:24.139940+00:00"
   }
  },
  "x_drafts": {
@@ -26356,6 +26420,19 @@
    "lead": "take",
    "photo": "https://s.yimg.com/lo/mysterio/api/5437803adc3f63b4bc77eaa11bff054bbbbb22c3aae924cf9dd72d48859d15c1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fe6e2d015-a1fc-48a6-9187-9351ef659e0c_904b0f533f235a68349eee94a6ac5bb455008f1da2a2536edaea8209212c3ba6.jpg",
    "ts": "2026-12-21T05:45:51.447121+00:00"
+  },
+  "a6cf2bffd5f8e77c": {
+   "headline": "Deloitte India launches AI data centre digital twin",
+   "url": "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment",
+   "post": "Deloitte India launched a data centre digital twin solution for AI infrastructure design. The release is part of a plan to invest more than 100 crore rupees over two to three years in Indian AI infrastructure capabilities.",
+   "takes": [
+    "Deloitte India is putting over ₹100 crore into labs and NVIDIA gear for a new data centre twin, but software models rarely match actual rack power draws under load.",
+    "Deloitte India is pouring over ₹100 crore into NVIDIA clusters and data centre twins, though virtual cooling tests still miss real-world airflow issues.",
+    "Deloitte India is spending over ₹100 crore on labs and NVIDIA hardware for a data centre twin, similar to basic BIM tools scaled for dense AI racks."
+   ],
+   "lead": "take",
+   "photo": "https://analyticsindiamag.com/cdn-cgi/image/width=1600,quality=60,format=auto,fit=scale-down/https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768994268930-940c1f55-2a93-4e21-8e29-b14bf8a3b0fa-hbz9rb.webp",
+   "ts": "2026-12-21T06:01:24.139940+00:00"
   }
  }
 }
