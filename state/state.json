@@ -1740,7 +1740,11 @@
   "41cf5c96213e85c6": "2026-12-21T21:31:08.317594+00:00",
   "c72e6985df0a93c0": "2026-12-21T21:31:08.317594+00:00",
   "6d7f51d51a1dc086": "2026-12-21T21:45:59.132932+00:00",
-  "8e6d2a342075f6c8": "2026-12-21T21:45:59.132932+00:00"
+  "8e6d2a342075f6c8": "2026-12-21T21:45:59.132932+00:00",
+  "054558035ae6661a": "2026-12-21T22:01:21.754379+00:00",
+  "0212fc8afda17c30": "2026-12-21T22:01:21.754379+00:00",
+  "f1e5e454aaecdc81": "2026-12-21T22:01:21.754379+00:00",
+  "fd1532bd72bed68c": "2026-12-21T22:01:21.754379+00:00"
  },
  "covered": [
   {
@@ -2556,19 +2560,24 @@
    "source": "The Wall Street Journal",
    "url": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology",
    "category": "news"
+  },
+  {
+   "headline": "Artificial Analysis indexes Claude Opus 5.6 scores",
+   "ts": "2026-12-21T22:01:21.754379+00:00",
+   "importance": 8,
+   "decision": 2.49,
+   "support": 0.96,
+   "post": "Artificial Analysis reports Claude Opus 5.6 scores 65 on its Intelligence Index. The xhigh version matches Claude Fable 5.2 at about 10 percent of its cost per task.",
+   "source": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "category": "research"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 12
+  "count": 13
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/512454.html": {
-   "title": "高德发布世界模型ABot-World 0.5，支持构建音画同步、可实时重塑的AI物理世界",
-   "desc": "近日，阿里巴巴集团旗下高德正式发布新一代通用交互式世界模型 ABot-World 0.5。",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/512498.html": {
    "title": "华人计算机视觉泰斗二次创业！离开苹果下场，专注下一代空间与物理AI",
    "desc": "复杂场景三维建模成本降至10美元以内",
@@ -5556,9 +5565,49 @@
    "desc": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
    "published": "2026-12-21T14:00:00+00:00"
+  },
+  "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": {
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2",
+   "desc": "Opus 5.6 (max) scores 65, up 10 points from Opus 5.5, and Opus 5.6 (xhigh) matches Claude Fable 5.2 (max) at ~10% of its Cost per Task and Sonnet 5.6 (max) scores 59, up 7 points from Sonnet 5.5",
+   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8b221d9b841918cda4f74bb6df8fa6a1eae530c6-1254x1254.png?w=1200&auto=format",
+   "published": "2026-12-21T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "50c18b99e2fdf54e",
+   "item": {
+    "id": "50c18b99e2fdf54e",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "source": "TechCrunch",
+    "image": "",
+    "snippet": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "published": "2026-12-21T21:55:48+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Satya Nadella criticizes AI labs over cybersecurity",
+   "post": "Microsoft CEO Satya Nadella published an essay criticizing AI labs for creating cybersecurity crises and subsequently profiting from solutions to those problems.",
+   "editor_note": "Check Satya Nadella's personal blog post for the full context of his statements on AI labs.",
+   "tag": [
+    "Satya Nadella",
+    "Microsoft"
+   ],
+   "region": "global",
+   "support": 0.89,
+   "published_at": "2026-12-21T21:55:48+00:00",
+   "first_seen_at": "2026-12-21T22:01:21.754379+00:00",
+   "expires_at": "2026-12-23T09:55:48+00:00",
+   "decision": 1.16,
+   "priority": 7.384091,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": "2026-12-07T21:45:47.439224+00:00",
@@ -6165,12 +6214,13 @@
   "https://openai.com/index/introducing-gpt-6-2-cyber": "2026-12-21T21:01:29.256690+00:00",
   "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making": "2026-12-21T21:16:11.596961+00:00",
   "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms": "2026-12-21T21:32:25.446133+00:00",
-  "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology": "2026-12-21T21:45:59.132932+00:00"
+  "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology": "2026-12-21T21:45:59.132932+00:00",
+  "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": "2026-12-21T22:01:21.754379+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 12
+  "takes": 13
  },
  "triage": {
   "e92df6d024851bca": {
@@ -27597,6 +27647,36 @@
    "imp": 1.86,
    "ai": null,
    "ts": "2026-12-21T21:45:59.132932+00:00"
+  },
+  "50c18b99e2fdf54e": {
+   "imp": 1.16,
+   "ai": null,
+   "ts": "2026-12-21T22:01:21.754379+00:00"
+  },
+  "f1e5e454aaecdc81": {
+   "imp": 0.72,
+   "ai": null,
+   "ts": "2026-12-21T22:01:21.754379+00:00"
+  },
+  "054558035ae6661a": {
+   "imp": 2.32,
+   "ai": null,
+   "ts": "2026-12-21T22:01:21.754379+00:00"
+  },
+  "0212fc8afda17c30": {
+   "imp": 2.1,
+   "ai": null,
+   "ts": "2026-12-21T22:01:21.754379+00:00"
+  },
+  "fd1532bd72bed68c": {
+   "imp": 2.49,
+   "ai": null,
+   "ts": "2026-12-21T22:01:21.754379+00:00"
+  },
+  "0372e102c461a69f": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-21T22:01:21.754379+00:00"
   }
  },
  "x_drafts": {
@@ -28694,6 +28774,19 @@
    "lead": "take",
    "photo": "https://images.wsj.net/im-27765982",
    "ts": "2026-12-21T21:45:59.132932+00:00"
+  },
+  "fd1532bd72bed68c": {
+   "headline": "Artificial Analysis indexes Claude Opus 5.6 scores",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "post": "Artificial Analysis reports Claude Opus 5.6 scores 65 on its Intelligence Index. The xhigh version matches Claude Fable 5.2 at about 10 percent of its cost per task.",
+   "takes": [
+    "Anthropic pushed Claude Opus 5.6 to the top spot with 65 points. That beats Fable 5.2 by 3 points while cutting the cost per task from $32.63 down to $3.35 at comparable intelligence levels.",
+    "Anthropic released Claude Opus 5.6 taking the top index spot. Agentic knowledge work scores dropped below predecessors.",
+    "Anthropic launched Claude Opus 5.6 to take the top index spot. Developers get Fable 5.2 intelligence levels at roughly ten percent of the previous cost per task."
+   ],
+   "lead": "take",
+   "photo": "https://cdn.sanity.io/images/6vfeftx9/articles/037ae4078799bfc6e3265dbbf034e005eafc918a-2510x2187.png?w=1600&auto=format",
+   "ts": "2026-12-21T22:01:21.754379+00:00"
   }
  }
 }
