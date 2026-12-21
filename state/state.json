@@ -1,7 +1,5 @@
 {
  "seen": {
-  "d1610dbb3b2fd570": "2026-12-14T05:01:24.150338+00:00",
-  "648be1bfe24f5d56": "2026-12-14T05:01:24.150338+00:00",
   "30e0c28c816b8c48": "2026-12-14T05:15:53.050924+00:00",
   "5a7e14bd39866287": "2026-12-14T05:15:53.050924+00:00",
   "929a7d96e0a79a66": "2026-12-14T05:15:53.050924+00:00",
@@ -1715,20 +1713,11 @@
   "858ffb01e0e43dbb": "2026-12-21T04:31:08.153073+00:00",
   "9b2150e56b301353": "2026-12-21T04:31:08.153073+00:00",
   "bb69c90ea567c26b": "2026-12-21T04:31:08.153073+00:00",
-  "9f5eb15940f03b03": "2026-12-21T04:45:48.481154+00:00"
+  "9f5eb15940f03b03": "2026-12-21T04:45:48.481154+00:00",
+  "4fbbdc2a0b2b92f4": "2026-12-21T05:01:24.745599+00:00",
+  "db1bc1ebbbe92d70": "2026-12-21T05:01:24.745599+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic delays pretraining and adds safety wait periods",
-   "ts": "2026-12-19T04:46:17.634299+00:00",
-   "importance": 8,
-   "decision": 1.93,
-   "support": 0.99,
-   "post": "Anthropic has delayed its next major pretraining run by at least six weeks. The company is also testing a 14-day wait period before using new advanced models to develop successors.",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece",
-   "category": "news"
-  },
   {
    "headline": "Anthropic releases Rattle programming language for verifying AI code",
    "ts": "2026-12-19T05:31:05.694416+00:00",
@@ -2190,11 +2179,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4121466990022914?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Beijing opens first physical AI entity data store",
+   "ts": "2026-12-21T05:01:24.745599+00:00",
+   "importance": 8,
+   "decision": 1.25,
+   "support": 0.94,
+   "post": "Kaiwang Data launched the first physical AI data store in Beijing. The facility offers on-site trading of real-world scenario data priced between 50 and 200 yuan per hour.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4121514389393415?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 11
+  "count": 12
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512297.html": {
@@ -5788,19 +5788,15 @@
   "https://36kr.com/newsflashes/4121391843692547?f=rss": "2026-12-21T03:01:33.679489+00:00",
   "https://www.leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html": "2026-12-21T03:45:55.184542+00:00",
   "https://36kr.com/p/4121476587409673?f=rss": "2026-12-21T04:31:08.153073+00:00",
-  "https://36kr.com/newsflashes/4121466990022914?f=rss": "2026-12-21T04:45:48.481154+00:00"
+  "https://36kr.com/newsflashes/4121466990022914?f=rss": "2026-12-21T04:45:48.481154+00:00",
+  "https://36kr.com/newsflashes/4121514389393415?f=rss": "2026-12-21T05:01:24.745599+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 11
+  "takes": 12
  },
  "triage": {
-  "e443ab03f8b6a74c": {
-   "imp": 0.01,
-   "ai": 0.02,
-   "ts": "2026-12-13T05:01:17.192381+00:00"
-  },
   "b8f90c705667eedd": {
    "imp": 0.57,
    "ai": 0.27,
@@ -25570,22 +25566,34 @@
    "imp": 1.76,
    "ai": 0.43,
    "ts": "2026-12-21T04:45:48.481154+00:00"
+  },
+  "4fbbdc2a0b2b92f4": {
+   "imp": 1.48,
+   "ai": 0.99,
+   "ts": "2026-12-21T05:01:24.745599+00:00"
+  },
+  "db1bc1ebbbe92d70": {
+   "imp": 1.25,
+   "ai": 0.98,
+   "ts": "2026-12-21T05:01:24.745599+00:00"
+  },
+  "675d0a5e13dd582e": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-21T05:01:24.745599+00:00"
+  },
+  "0da744dff42b2133": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-21T05:01:24.745599+00:00"
+  },
+  "412d90e9658912bd": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T05:01:24.745599+00:00"
   }
  },
  "x_drafts": {
-  "1768b72b8b3a0b59": {
-   "headline": "Anthropic delays pretraining and adds safety wait periods",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece",
-   "post": "Anthropic has delayed its next major pretraining run by at least six weeks. The company is also testing a 14-day wait period before using new advanced models to develop successors.",
-   "takes": [
-    "Anthropic delayed its next pretraining run by six weeks, though stopping algorithmic shortcuts across published papers remains unproven.",
-    "Anthropic delayed its next pretraining run by six weeks. It is unclear if researchers will just switch to competing models for architectural scaling.",
-    "Can a 14-day wait stop recursive self-improvement? Anthropic is testing this pause before letting new models help build successors."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-19T04:46:17.634299+00:00"
-  },
   "e069a49e574ce7d9": {
    "headline": "Anthropic releases Rattle programming language for verifying AI code",
    "url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
@@ -26256,6 +26264,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T04:45:48.481154+00:00"
+  },
+  "db1bc1ebbbe92d70": {
+   "headline": "Beijing opens first physical AI entity data store",
+   "url": "https://36kr.com/newsflashes/4121514389393415?f=rss",
+   "post": "Kaiwang Data launched the first physical AI data store in Beijing. The facility offers on-site trading of real-world scenario data priced between 50 and 200 yuan per hour.",
+   "takes": [
+    "恺望数据在北京亦庄启用了全球首个实体AI数据商店，单价五十到两百元每小时。不过现场交易的数据质量和实际训练效果到底怎样，并没有公开的独立测试报告。",
+    "谁会去线下店买AI训练集？恺望数据在北京亦庄开店卖物理AI数据，单价五十到两百元每小时，现场能查库存。",
+    "买数据去线下店挑还是第一次见。恺望数据在北京亦庄开了实体店，现场能看库存买数据，单价五十到两百元每小时。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T05:01:24.745599+00:00"
   }
  }
 }
