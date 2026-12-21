@@ -1,6 +1,5 @@
 {
  "seen": {
-  "87de1571f48de5d1": "2026-12-14T06:31:06.893399+00:00",
   "e60f8195c78021ad": "2026-12-14T06:45:51.135065+00:00",
   "20bff6d3245c7426": "2026-12-14T06:45:51.135065+00:00",
   "320cb73072c66258": "2026-12-14T06:45:51.135065+00:00",
@@ -1711,7 +1710,9 @@
   "ba1f6cd415950cf6": "2026-12-21T06:01:24.139940+00:00",
   "a6cf2bffd5f8e77c": "2026-12-21T06:01:24.139940+00:00",
   "45dfc693182375ef": "2026-12-21T06:15:50.498176+00:00",
-  "443ca793ea85ddba": "2026-12-21T06:15:50.498176+00:00"
+  "443ca793ea85ddba": "2026-12-21T06:15:50.498176+00:00",
+  "33ab3e43a35e74de": "2026-12-21T06:31:08.600332+00:00",
+  "03d9a78c49ef6965": "2026-12-21T06:31:08.600332+00:00"
  },
  "covered": [
   {
@@ -2219,11 +2220,22 @@
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
    "category": "news"
+  },
+  {
+   "headline": "Lymph Labs raises 38 crore rupees from upGrad",
+   "ts": "2026-12-21T06:31:08.600332+00:00",
+   "importance": 8,
+   "decision": 2.38,
+   "support": 0.99,
+   "post": "Lymph Labs has raised 38 crore rupees from upGrad to build an AI platform for doctors. The startup plans to expand engineering and clinical teams and develop proprietary retrieval systems.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 16
+  "count": 17
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512297.html": {
@@ -5220,7 +5232,42 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "daaf89ce509ce8d9",
+   "item": {
+    "id": "daaf89ce509ce8d9",
+    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "url": "https://arxiv.org/abs/2612.10994",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: HUAWEI Noah's Ark Lab. Authors: Derek Li, Shaopeng Guo, Chen Zhong. Upvotes: 20. Abstract: Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instructions and the resulting environment. We perform two rounds of evolution and use in total 5.8k reviewed trajectories for supervised fine-tuning. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.",
+    "published": "2026-12-21T00:00:00+00:00",
+    "upvotes": 20,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10994.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Huawei Noah's Ark Lab introduces Recursive Task Evolution",
+   "post": "A Huawei Noah's Ark Lab paper introduces Recursive Task Evolution to train terminal agents using model attempts. On Terminal-Bench 2.1, Qwen3.5-27B pass@1 rose from 42.70 percent to 62.64 percent.",
+   "editor_note": "Check benchmark details and verify Qwen3.5-27B performance figures listed in the abstract.",
+   "tag": [
+    "Huawei Noah's Ark Lab"
+   ],
+   "region": "global",
+   "support": 0.99,
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "first_seen_at": "2026-12-21T06:31:08.600332+00:00",
+   "expires_at": "2026-12-25T00:00:00+00:00",
+   "decision": 1.11,
+   "priority": 6.802093,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says": "2026-12-06T20:45:49.252286+00:00",
@@ -5822,29 +5869,15 @@
   "https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital": "2026-12-21T05:31:10.293899+00:00",
   "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1": "2026-12-21T05:45:51.447121+00:00",
   "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment": "2026-12-21T06:01:24.139940+00:00",
-  "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten": "2026-12-21T06:15:50.498176+00:00"
+  "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten": "2026-12-21T06:15:50.498176+00:00",
+  "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors": "2026-12-21T06:31:08.600332+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 16
+  "takes": 17
  },
  "triage": {
-  "dd5f1cc320e3994d": {
-   "imp": 2.0,
-   "ai": 0.97,
-   "ts": "2026-12-13T06:31:01.925122+00:00"
-  },
-  "334b7f3ee54ea5f5": {
-   "imp": 1.42,
-   "ai": 0.84,
-   "ts": "2026-12-13T06:31:01.925122+00:00"
-  },
-  "9d547e96e799c1ad": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-13T06:31:01.925122+00:00"
-  },
   "f06dacb5803e88f5": {
    "imp": 0.21,
    "ai": 0.18,
@@ -25704,6 +25737,41 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-21T06:15:50.498176+00:00"
+  },
+  "20f6a715899ead56": {
+   "imp": 0.16,
+   "ai": 0.17,
+   "ts": "2026-12-21T06:31:08.600332+00:00"
+  },
+  "03d9a78c49ef6965": {
+   "imp": 2.38,
+   "ai": 0.98,
+   "ts": "2026-12-21T06:31:08.600332+00:00"
+  },
+  "33ab3e43a35e74de": {
+   "imp": 0.48,
+   "ai": 0.33,
+   "ts": "2026-12-21T06:31:08.600332+00:00"
+  },
+  "daaf89ce509ce8d9": {
+   "imp": 1.11,
+   "ai": null,
+   "ts": "2026-12-21T06:31:08.600332+00:00"
+  },
+  "69adc358830f4179": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T06:31:08.600332+00:00"
+  },
+  "41107961903cd4ae": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T06:31:08.600332+00:00"
+  },
+  "ca23b298c816d0b3": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-21T06:31:08.600332+00:00"
   }
  },
  "x_drafts": {
@@ -26429,6 +26497,19 @@
    "lead": "take",
    "photo": "http://img2.chinadaily.com.cn/images/202601/30/697cb910a310d68600f718e0.jpeg",
    "ts": "2026-12-21T06:15:50.498176+00:00"
+  },
+  "03d9a78c49ef6965": {
+   "headline": "Lymph Labs raises 38 crore rupees from upGrad",
+   "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
+   "post": "Lymph Labs has raised 38 crore rupees from upGrad to build an AI platform for doctors. The startup plans to expand engineering and clinical teams and develop proprietary retrieval systems.",
+   "takes": [
+    "Lymph Labs raised ₹38 Cr from upGrad to build clinical retrieval tools. No word on how they plan to fund heavy compute long term.",
+    "Edtech moving into healthcare feels odd. upGrad just put ₹38 Cr into Lymph Labs to back its first venture investment.",
+    "How do you build clinical tools for 15 Lakh allopathic doctors in India? Lymph Labs just raised ₹38 Cr from upGrad to try."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T06:31:08.600332+00:00"
   }
  }
 }
