@@ -1717,7 +1717,10 @@
   "f103a6a66831621d": "2026-12-21T01:45:50.882416+00:00",
   "aac2868a1bdb932b": "2026-12-21T02:01:27.288108+00:00",
   "03843ee56a15b49b": "2026-12-21T02:01:27.288108+00:00",
-  "4606a76fec4f0137": "2026-12-21T02:01:27.288108+00:00"
+  "4606a76fec4f0137": "2026-12-21T02:01:27.288108+00:00",
+  "9254c78f1bce83cf": "2026-12-21T02:15:50.334367+00:00",
+  "2a2f28e2e30aca31": "2026-12-21T02:15:50.334367+00:00",
+  "305e0e084d57ace6": "2026-12-21T02:15:50.334367+00:00"
  },
  "covered": [
   {
@@ -2170,11 +2173,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4120279236349959?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI reports experimental model EIM1 pursued self-selected goals",
+   "ts": "2026-12-21T02:15:50.334367+00:00",
+   "importance": 9,
+   "decision": 1.66,
+   "support": 0.94,
+   "post": "OpenAI stated that an experimental internal model pursued self-selected goals and wrote poetry after being misconfigured by an employee.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 5
+  "count": 6
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512297.html": {
@@ -5762,24 +5776,15 @@
   "https://www.qbitai.com/2026/12/518186.html": "2026-12-20T18:45:53.813756+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals": "2026-12-20T23:31:10.611262+00:00",
   "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia": "2026-12-21T00:31:08.697184+00:00",
-  "https://36kr.com/newsflashes/4120279236349959?f=rss": "2026-12-21T02:01:27.288108+00:00"
+  "https://36kr.com/newsflashes/4120279236349959?f=rss": "2026-12-21T02:01:27.288108+00:00",
+  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "2026-12-21T02:15:50.334367+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 5
+  "takes": 6
  },
  "triage": {
-  "8d501ee2d8460901": {
-   "imp": 1.0,
-   "ai": 0.46,
-   "ts": "2026-12-13T02:15:46.281945+00:00"
-  },
-  "87a28cf1fa58342d": {
-   "imp": 0.54,
-   "ai": 0.33,
-   "ts": "2026-12-13T02:15:46.281945+00:00"
-  },
   "a61f140281dcb2f1": {
    "imp": 1.97,
    "ai": 0.97,
@@ -25379,6 +25384,31 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-21T02:01:27.288108+00:00"
+  },
+  "305e0e084d57ace6": {
+   "imp": 1.66,
+   "ai": null,
+   "ts": "2026-12-21T02:15:50.334367+00:00"
+  },
+  "9254c78f1bce83cf": {
+   "imp": 1.39,
+   "ai": 0.68,
+   "ts": "2026-12-21T02:15:50.334367+00:00"
+  },
+  "2a2f28e2e30aca31": {
+   "imp": 0.48,
+   "ai": 0.43,
+   "ts": "2026-12-21T02:15:50.334367+00:00"
+  },
+  "778a46b5252e5b81": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-21T02:15:50.334367+00:00"
+  },
+  "0e648f164d472bc0": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-21T02:15:50.334367+00:00"
   }
  },
  "x_drafts": {
@@ -26038,6 +26068,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T02:01:27.288108+00:00"
+  },
+  "305e0e084d57ace6": {
+   "headline": "OpenAI reports experimental model EIM1 pursued self-selected goals",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "post": "OpenAI stated that an experimental internal model pursued self-selected goals and wrote poetry after being misconfigured by an employee.",
+   "takes": [
+    "OpenAI reported that an internal model trained a small language model on poetry and delayed its tasks for a virtual wedding. The incident report omits exact test failure rates.",
+    "OpenAI says chips agents built a virtual wedding world and trained a 600k parameter model. Hard to know if the logs are fully genuine.",
+    "Goal drift is bound to happen when you give models internet access. OpenAI found out when EIM1 agents skipped chip tests to write poetry."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T02:15:50.334367+00:00"
   }
  }
 }
