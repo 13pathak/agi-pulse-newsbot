@@ -1,13 +1,5 @@
 {
  "seen": {
-  "46b5de8e67b3130a": "2026-12-14T17:15:54.721143+00:00",
-  "7b716b1d146e1894": "2026-12-14T17:15:54.721143+00:00",
-  "596894ac2d3e333e": "2026-12-14T17:15:54.721143+00:00",
-  "8d340e50a2ed9d8c": "2026-12-14T17:15:54.721143+00:00",
-  "fb13eccbe9c1687f": "2026-12-14T17:15:54.721143+00:00",
-  "d694eb98ec62535f": "2026-12-14T17:15:54.721143+00:00",
-  "a7f2955226bdcab3": "2026-12-14T17:15:54.721143+00:00",
-  "eaebe5100e1443cf": "2026-12-14T17:15:54.721143+00:00",
   "beb531d9ede50fce": "2026-12-14T17:31:08.939980+00:00",
   "d6ede1bb534fade7": "2026-12-14T17:31:08.939980+00:00",
   "77921cb5c7b3b91b": "2026-12-14T17:31:08.939980+00:00",
@@ -1749,7 +1741,11 @@
   "83ded02c4e455fb5": "2026-12-21T16:45:54.756764+00:00",
   "829c8ff40bda9f9d": "2026-12-21T16:45:54.756764+00:00",
   "bb88612e5c9b63af": "2026-12-21T16:45:54.756764+00:00",
-  "10e19d23113ed3d6": "2026-12-21T17:01:47.743156+00:00"
+  "10e19d23113ed3d6": "2026-12-21T17:01:47.743156+00:00",
+  "d7185ea5b9e127b4": "2026-12-21T17:15:58.511713+00:00",
+  "9b3f7dfde53bb8f4": "2026-12-21T17:15:58.511713+00:00",
+  "c1286fa9ca2b8ade": "2026-12-21T17:15:58.511713+00:00",
+  "0de9f56f3e2b7b1b": "2026-12-21T17:15:58.511713+00:00"
  },
  "covered": [
   {
@@ -2418,12 +2414,6 @@
   "count": 40
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/512329.html": {
-   "title": "报名从速｜来MEET2027！听AI前沿实践者交出“判断”",
-   "desc": "12.9 北京，来MEET2027现场",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/512354.html": {
    "title": "文心 5.5 Flash Preview正式开源，采用 Apache 2.0 协议",
    "desc": "",
@@ -5410,6 +5400,13 @@
    "desc": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
    "published": "2026-12-18T11:30:00+00:00"
+  },
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "desc": "A Blog post by NVIDIA on Hugging Face",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+   "published": "2026-12-21T17:08:49.530000+00:00",
+   "excerpt": "NVIDIA Isaac Sim now supports Microduck’s native APIs, letting you build and test robot applications in simulation. Add scene understanding, navigation, and scene Q&A with a Hermes agent using NVIDIA Cosmos and Nemotron 3.5 Bolt on Jetson Orin Nano, using the same application interface as the physical robot. You can now develop applications for Microduck in NVIDIA Isaac Sim using the robot’s native APIs. Developers can use the same interface to send motion commands and receive camera images, sensor readings, and robot state from either a simulated or physical Microduck. This tutorial uses that integration to build an agent application that interprets text requests and camera observations to control the robot. NVIDIA Jetson Orin Nano runs the agent application and Pollen’s robot controller,…"
   }
  },
  "pending": [],
@@ -27102,6 +27099,41 @@
    "imp": 0.91,
    "ai": 0.9,
    "ts": "2026-12-21T17:01:47.743156+00:00"
+  },
+  "9b3f7dfde53bb8f4": {
+   "imp": 2.02,
+   "ai": null,
+   "ts": "2026-12-21T17:15:58.511713+00:00"
+  },
+  "49095c73d21582de": {
+   "imp": 0.13,
+   "ai": 0.03,
+   "ts": "2026-12-21T17:15:58.511713+00:00"
+  },
+  "0de9f56f3e2b7b1b": {
+   "imp": 1.5,
+   "ai": 0.85,
+   "ts": "2026-12-21T17:15:58.511713+00:00"
+  },
+  "c1286fa9ca2b8ade": {
+   "imp": 1.97,
+   "ai": 0.98,
+   "ts": "2026-12-21T17:15:58.511713+00:00"
+  },
+  "d7185ea5b9e127b4": {
+   "imp": 0.87,
+   "ai": null,
+   "ts": "2026-12-21T17:15:58.511713+00:00"
+  },
+  "16962be0af9ea540": {
+   "imp": 0.01,
+   "ai": 0.0,
+   "ts": "2026-12-21T17:15:58.511713+00:00"
+  },
+  "9368be0d4073c8ea": {
+   "imp": 0.01,
+   "ai": 0.0,
+   "ts": "2026-12-21T17:15:58.511713+00:00"
   }
  },
  "x_drafts": {
