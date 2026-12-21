@@ -1,8 +1,5 @@
 {
  "seen": {
-  "2fcae5a41308ac75": "2026-12-14T07:01:25.981282+00:00",
-  "cd37440d984a80d6": "2026-12-14T07:01:25.981282+00:00",
-  "904c4878b00a39aa": "2026-12-14T07:01:25.981282+00:00",
   "186970d9c4b640dd": "2026-12-14T07:15:52.962308+00:00",
   "56ea16f8b08367ba": "2026-12-14T07:15:52.962308+00:00",
   "1f706d5ec46fa3e8": "2026-12-14T07:15:52.962308+00:00",
@@ -1713,7 +1710,11 @@
   "39af23d22ed76ba8": "2026-12-21T06:45:55.222457+00:00",
   "eaec6f9d0baf91fc": "2026-12-21T06:45:55.222457+00:00",
   "5f380ffb26fba0bf": "2026-12-21T06:45:55.222457+00:00",
-  "895d361090687317": "2026-12-21T06:45:55.222457+00:00"
+  "895d361090687317": "2026-12-21T06:45:55.222457+00:00",
+  "eae3cb3543f8fa26": "2026-12-21T07:01:27.522671+00:00",
+  "65b58be099d675bc": "2026-12-21T07:01:27.522671+00:00",
+  "dee85004bd7f2727": "2026-12-21T07:01:27.522671+00:00",
+  "099afe30ee0fe0ce": "2026-12-21T07:01:27.522671+00:00"
  },
  "covered": [
   {
@@ -2221,11 +2222,22 @@
    "source": "Entrackr",
    "url": "https://entrackr.com/snippets/indigo-ventures-invests-in-nuplay-ai-12932267",
    "category": "news"
+  },
+  {
+   "headline": "Huashan Zhengyu wins China Mobile AI procurement bid",
+   "ts": "2026-12-21T07:01:27.522671+00:00",
+   "importance": 7,
+   "decision": 1.48,
+   "support": 0.04,
+   "post": "Sichuan Huashan Zhengyu Intelligent Technology is listed as the second candidate for China Mobile's AI supernode equipment procurement. The bid covers an estimated 4.68 billion yuan.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4121614236979207?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 18
+  "count": 19
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512297.html": {
@@ -5254,7 +5266,41 @@
    "first_seen_at": "2026-12-21T06:31:08.600332+00:00",
    "expires_at": "2026-12-25T00:00:00+00:00",
    "decision": 1.11,
-   "priority": 6.81492,
+   "priority": 6.828409,
+   "selection_reason": "Editorial importance; waiting 0.5h"
+  },
+  {
+   "id": "72ccbe884607b381",
+   "item": {
+    "id": "72ccbe884607b381",
+    "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+    "url": "https://arxiv.org/abs/2612.29491",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: Tencent Hunyuan. Authors: Weize Liu, Yunhao Wang, Zongxia Li. Upvotes: 20. Abstract: Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise and a later step that depends on it, then inserts topically similar audited episodes between them. ArtifactStitch composes multi-task sessions by walking a graph that connects trajectories through shared artifacts and compatible working contexts. By expanding the 1.90B-token audited pool, the two operators generate 10.6B long-horizon trajectory tokens, more than a fivefold expansion without building new task environments. Mid-training Olmo-3-7B and Olmo-3-32B on Web2LongTraj yields consistent gains over equal-budget baselines on tool calling, multi-step interaction, long-horizon memory, and coding benchmarks under both Instruct and Think post-training recipes, while preserving general capab…",
+    "published": "2026-12-21T00:00:00+00:00",
+    "upvotes": 20,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29491.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Tencent Hunyuan researchers introduce Web2LongTraj paper",
+   "post": "A Tencent Hunyuan paper presents Web2LongTraj, a pipeline that mines natural web corpora to generate long-horizon agent trajectories. The method expands a 1.90B-token pool into 10.6B tokens.",
+   "editor_note": "Verify the Ollama-3 base model size details and exact benchmark improvements mentioned in the paper abstract.",
+   "tag": [
+    "Tencent Hunyuan"
+   ],
+   "region": "global",
+   "support": 0.99,
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "first_seen_at": "2026-12-21T07:01:27.522671+00:00",
+   "expires_at": "2026-12-25T00:00:00+00:00",
+   "decision": 1.19,
+   "priority": 6.823497,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -5861,19 +5907,15 @@
   "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment": "2026-12-21T06:01:24.139940+00:00",
   "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten": "2026-12-21T06:15:50.498176+00:00",
   "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors": "2026-12-21T06:31:08.600332+00:00",
-  "https://entrackr.com/snippets/indigo-ventures-invests-in-nuplay-ai-12932267": "2026-12-21T06:45:55.222457+00:00"
+  "https://entrackr.com/snippets/indigo-ventures-invests-in-nuplay-ai-12932267": "2026-12-21T06:45:55.222457+00:00",
+  "https://36kr.com/newsflashes/4121614236979207?f=rss": "2026-12-21T07:01:27.522671+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 18
+  "takes": 19
  },
  "triage": {
-  "e921dceefc22f4d2": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-13T07:01:12.285500+00:00"
-  },
   "f4ac7ff57bcea257": {
    "imp": 1.9,
    "ai": 0.96,
@@ -25768,6 +25810,41 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-21T06:45:55.222457+00:00"
+  },
+  "dee85004bd7f2727": {
+   "imp": 0.02,
+   "ai": null,
+   "ts": "2026-12-21T07:01:27.522671+00:00"
+  },
+  "9d88ce4d8cfa8db2": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-21T07:01:27.522671+00:00"
+  },
+  "099afe30ee0fe0ce": {
+   "imp": 1.48,
+   "ai": 0.92,
+   "ts": "2026-12-21T07:01:27.522671+00:00"
+  },
+  "65b58be099d675bc": {
+   "imp": 1.27,
+   "ai": 0.94,
+   "ts": "2026-12-21T07:01:27.522671+00:00"
+  },
+  "72ccbe884607b381": {
+   "imp": 1.19,
+   "ai": null,
+   "ts": "2026-12-21T07:01:27.522671+00:00"
+  },
+  "eae3cb3543f8fa26": {
+   "imp": 2.05,
+   "ai": 0.99,
+   "ts": "2026-12-21T07:01:27.522671+00:00"
+  },
+  "98a11299726b7323": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-21T07:01:27.522671+00:00"
   }
  },
  "x_drafts": {
@@ -26493,6 +26570,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T06:45:55.222457+00:00"
+  },
+  "099afe30ee0fe0ce": {
+   "headline": "Huashan Zhengyu wins China Mobile AI procurement bid",
+   "url": "https://36kr.com/newsflashes/4121614236979207?f=rss",
+   "post": "Sichuan Huashan Zhengyu Intelligent Technology is listed as the second candidate for China Mobile's AI supernode equipment procurement. The bid covers an estimated 4.68 billion yuan.",
+   "takes": [
+    "华鲲振宇中标中国移动约46.76亿元AI超节点集采。第二中标候选人能分到多少实际利润不好说。",
+    "华鲲振宇拿下了中国移动新一代人工智能超节点设备集采第二批约46.76亿元订单。没看到具体每台服务器的配置参数和交付期限。",
+    "中国移动向华鲲振宇送出约46.76亿元AI超节点订单。国内大厂算力硬件采购直接流向特定供应商。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T07:01:27.522671+00:00"
   }
  }
 }
