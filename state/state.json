@@ -1,7 +1,5 @@
 {
  "seen": {
-  "ff3a12348f645810": "2026-12-14T21:31:04.730052+00:00",
-  "d57848ce7262b744": "2026-12-14T21:31:04.730052+00:00",
   "6b47347d51fbf3ad": "2026-12-14T22:01:24.592440+00:00",
   "de0fad6d4fba3e1d": "2026-12-14T22:01:24.592440+00:00",
   "9406a489f7941687": "2026-12-14T22:01:24.592440+00:00",
@@ -1735,7 +1733,12 @@
   "996a2b0ffaad8494": "2026-12-21T21:01:29.256690+00:00",
   "3a7e46b4e59ba0c8": "2026-12-21T21:16:11.596961+00:00",
   "fd5314a234c7d942": "2026-12-21T21:16:11.596961+00:00",
-  "f3f3be545e9648fe": "2026-12-21T21:16:11.596961+00:00"
+  "f3f3be545e9648fe": "2026-12-21T21:16:11.596961+00:00",
+  "83d30b4ca2c003ac": "2026-12-21T21:31:08.317594+00:00",
+  "8abd6144b6f5f694": "2026-12-21T21:31:08.317594+00:00",
+  "0cf9232f9be4558f": "2026-12-21T21:31:08.317594+00:00",
+  "41cf5c96213e85c6": "2026-12-21T21:31:08.317594+00:00",
+  "c72e6985df0a93c0": "2026-12-21T21:31:08.317594+00:00"
  },
  "covered": [
   {
@@ -2529,11 +2532,22 @@
    "source": "AWS AI",
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
    "category": "primary"
+  },
+  {
+   "headline": "Italy regulator probes Google and Microsoft",
+   "ts": "2026-12-21T21:31:08.317594+00:00",
+   "importance": 7,
+   "decision": 1.11,
+   "support": 0.61,
+   "post": "Italy's antitrust regulator opened an investigation into Google regarding consumer information for AI services and subscription plan differences. The agency also examined Microsoft concerning Xbox gaming operations.",
+   "source": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 10
+  "count": 11
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512454.html": {
@@ -5531,44 +5545,9 @@
    "published": "2026-12-21T14:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "c72e6985df0a93c0",
-   "item": {
-    "id": "c72e6985df0a93c0",
-    "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-    "url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
-    "source": "The Economic Times",
-    "image": "https://img.etimg.com/photo/msid-136932787,imgsize-233442.cms",
-    "snippet": "According to the regulator, Google may be giving incomplete and insufficiently clear information to Italian consumers about its artificial intelligence services and the differences between the various subscription plans available.",
-    "published": "2026-12-21T19:28:19+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Italy regulator probes Google and Microsoft",
-   "post": "Italy's antitrust regulator opened an investigation into Google regarding consumer information for AI services and subscription plan differences. The agency also examined Microsoft concerning Xbox gaming operations.",
-   "editor_note": "Confirm the exact legal grounds and specific services cited in the Italian regulator's notice.",
-   "tag": [
-    "Google",
-    "Microsoft"
-   ],
-   "region": "global",
-   "support": 0.61,
-   "published_at": "2026-12-21T19:28:19+00:00",
-   "first_seen_at": "2026-12-21T20:01:53.575495+00:00",
-   "expires_at": "2026-12-23T07:28:19+00:00",
-   "decision": 1.11,
-   "priority": 6.897453,
-   "selection_reason": "Editorial importance; waiting 1.2h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
-  "https://epoch.ai/data-insights/ebr-bench-learning-from-practice": "2026-12-07T21:31:02.399939+00:00",
   "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": "2026-12-07T21:45:47.439224+00:00",
   "https://inc42.com/buzz/cortex-to-invest-%e2%82%b960000-cr-to-build-ai-data-centres-in-maharashtra": "2026-12-07T23:15:42.750582+00:00",
   "https://36kr.com/newsflashes/4102765133907720?f=rss": "2026-12-07T23:31:00.966557+00:00",
@@ -6171,12 +6150,13 @@
   "https://arxiv.org/abs/2612.30448": "2026-12-21T20:16:19.047431+00:00",
   "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models": "2026-12-21T20:31:15.323110+00:00",
   "https://openai.com/index/introducing-gpt-6-2-cyber": "2026-12-21T21:01:29.256690+00:00",
-  "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making": "2026-12-21T21:16:11.596961+00:00"
+  "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making": "2026-12-21T21:16:11.596961+00:00",
+  "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms": "2026-12-21T21:32:25.446133+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 10
+  "takes": 11
  },
  "triage": {
   "e92df6d024851bca": {
@@ -27563,6 +27543,36 @@
    "imp": 0.08,
    "ai": 0.11,
    "ts": "2026-12-21T21:16:11.596961+00:00"
+  },
+  "8abd6144b6f5f694": {
+   "imp": 2.83,
+   "ai": null,
+   "ts": "2026-12-21T21:31:08.317594+00:00"
+  },
+  "0cf9232f9be4558f": {
+   "imp": 1.08,
+   "ai": 0.9,
+   "ts": "2026-12-21T21:31:08.317594+00:00"
+  },
+  "41cf5c96213e85c6": {
+   "imp": 0.33,
+   "ai": 0.67,
+   "ts": "2026-12-21T21:31:08.317594+00:00"
+  },
+  "83d30b4ca2c003ac": {
+   "imp": 0.44,
+   "ai": null,
+   "ts": "2026-12-21T21:31:08.317594+00:00"
+  },
+  "f7cede2b16ee5345": {
+   "imp": 0.04,
+   "ai": 0.0,
+   "ts": "2026-12-21T21:31:08.317594+00:00"
+  },
+  "2c742ea5937a09c7": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-21T21:31:08.317594+00:00"
   }
  },
  "x_drafts": {
@@ -28624,6 +28634,29 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T21:16:11.596961+00:00"
+  },
+  "c72e6985df0a93c0": {
+   "headline": "Italy regulator probes Google and Microsoft",
+   "url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
+   "post": "Italy's antitrust regulator opened an investigation into Google regarding consumer information for AI services and subscription plan differences. The agency also examined Microsoft concerning Xbox gaming operations.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T21:31:08.317594+00:00"
+  },
+  "8eb7b363a7e64a13": {
+   "headline": "Italy regulator probes Google and Microsoft over AI and Xbox gaming - The Economic Times",
+   "url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Regulators are indeed looking into Google and Microsoft regarding AI and Xbox gaming, but the actual scope of potential penalties remains unclear.",
+    "Italy probes Google and Microsoft over AI and Xbox gaming.",
+    "Italy's regulator has started probing Google and Microsoft over AI and Xbox gaming. The specific compliance triggers are still vague."
+   ],
+   "lead": "take",
+   "photo": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-233442,resizemode-75,msid-136932787/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming.jpg",
+   "ts": "2026-12-21T21:32:25.446133+00:00"
   }
  }
 }
