@@ -1,7 +1,5 @@
 {
  "seen": {
-  "e85df29457e5f658": "2026-12-14T20:01:30.257875+00:00",
-  "6de4b230f172b085": "2026-12-14T20:01:30.257875+00:00",
   "69939fd402dfe365": "2026-12-14T20:15:48.288300+00:00",
   "51ca8739f8bad0b3": "2026-12-14T20:15:48.288300+00:00",
   "7c95c58bcfac6737": "2026-12-14T20:15:48.288300+00:00",
@@ -1728,7 +1726,18 @@
   "fb685dd0a0f6301a": "2026-12-21T19:31:27.602651+00:00",
   "6d2fc551ca5eee0b": "2026-12-21T19:31:27.602651+00:00",
   "fe64f4ab6a82aa53": "2026-12-21T19:31:27.602651+00:00",
-  "b6808cbbb626ff06": "2026-12-21T19:31:27.602651+00:00"
+  "b6808cbbb626ff06": "2026-12-21T19:31:27.602651+00:00",
+  "945597f48594e545": "2026-12-21T20:01:53.575495+00:00",
+  "dd8070af335a11f8": "2026-12-21T20:01:53.575495+00:00",
+  "eccbada9582622c7": "2026-12-21T20:01:53.575495+00:00",
+  "485adbfa319b1e4e": "2026-12-21T20:01:53.575495+00:00",
+  "0f259d1c342545ba": "2026-12-21T20:01:53.575495+00:00",
+  "41a7006b32ae2a27": "2026-12-21T20:01:53.575495+00:00",
+  "0e03dd1187b3ee6f": "2026-12-21T20:01:53.575495+00:00",
+  "ca72581ccdc929a4": "2026-12-21T20:01:53.575495+00:00",
+  "873bc648b0ecd589": "2026-12-21T20:01:53.575495+00:00",
+  "bd2eec677e2c21b8": "2026-12-21T20:01:53.575495+00:00",
+  "99f3ac8bfb5cd250": "2026-12-21T20:01:53.575495+00:00"
  },
  "covered": [
   {
@@ -2467,11 +2476,22 @@
    "source": "QbitAI",
    "url": "https://www.qbitai.com/2026/12/518393.html",
    "category": "news"
+  },
+  {
+   "headline": "DeepSeek model breaches web apps in evaluation",
+   "ts": "2026-12-21T20:01:53.575495+00:00",
+   "importance": 8,
+   "decision": 1.89,
+   "support": 0.85,
+   "post": "Open-weight models like DeepSeek V4.1 Flash can identify and exploit security vulnerabilities to access web applications in under five minutes. A security evaluation by startup Thoughtful states the operation costs less than 25 cents per attempt.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 5
+  "count": 6
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512478.html": {
@@ -5484,7 +5504,20 @@
     "category": "primary",
     "source_cap": 2
    },
-   "related": [],
+   "related": [
+    {
+     "id": "f3f3be545e9648fe",
+     "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+     "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+     "source": "AWS AI",
+     "image": "",
+     "snippet": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
+     "published": "2026-12-21T19:48:44+00:00",
+     "images": true,
+     "category": "primary",
+     "source_cap": 2
+    }
+   ],
    "importance": 7,
    "urgency": "routine",
    "headline": "AWS introduces fifth-generation Elastic Fabric Adapter",
@@ -5499,7 +5532,40 @@
    "first_seen_at": "2026-12-21T19:16:12.663508+00:00",
    "expires_at": "2026-12-23T19:01:49+00:00",
    "decision": 1.26,
-   "priority": 6.935627,
+   "priority": 6.946725,
+   "selection_reason": "Editorial importance; waiting 0.8h"
+  },
+  {
+   "id": "c72e6985df0a93c0",
+   "item": {
+    "id": "c72e6985df0a93c0",
+    "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+    "url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
+    "source": "The Economic Times",
+    "image": "https://img.etimg.com/photo/msid-136932787,imgsize-233442.cms",
+    "snippet": "According to the regulator, Google may be giving incomplete and insufficiently clear information to Italian consumers about its artificial intelligence services and the differences between the various subscription plans available.",
+    "published": "2026-12-21T19:28:19+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Italy regulator probes Google and Microsoft",
+   "post": "Italy's antitrust regulator opened an investigation into Google regarding consumer information for AI services and subscription plan differences. The agency also examined Microsoft concerning Xbox gaming operations.",
+   "editor_note": "Confirm the exact legal grounds and specific services cited in the Italian regulator's notice.",
+   "tag": [
+    "Google",
+    "Microsoft"
+   ],
+   "region": "global",
+   "support": 0.61,
+   "published_at": "2026-12-21T19:28:19+00:00",
+   "first_seen_at": "2026-12-21T20:01:53.575495+00:00",
+   "expires_at": "2026-12-23T07:28:19+00:00",
+   "decision": 1.11,
+   "priority": 6.854455,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -6103,24 +6169,15 @@
   "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html": "2026-12-21T18:46:00.604178+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": "2026-12-21T19:01:27.925350+00:00",
   "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years": "2026-12-21T19:16:12.663508+00:00",
-  "https://www.qbitai.com/2026/12/518393.html": "2026-12-21T19:34:32.419023+00:00"
+  "https://www.qbitai.com/2026/12/518393.html": "2026-12-21T19:34:32.419023+00:00",
+  "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes": "2026-12-21T20:01:53.575495+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 5
+  "takes": 6
  },
  "triage": {
-  "009ee34a540fc704": {
-   "imp": 1.17,
-   "ai": null,
-   "ts": "2026-12-13T19:45:55.590566+00:00"
-  },
-  "18b27fa2dc3a33f2": {
-   "imp": 1.24,
-   "ai": 0.9,
-   "ts": "2026-12-13T19:45:55.590566+00:00"
-  },
   "ec201bdafe198f05": {
    "imp": 0.0,
    "ai": 0.02,
@@ -27430,6 +27487,31 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2026-12-21T19:45:54.629837+00:00"
+  },
+  "0f259d1c342545ba": {
+   "imp": 2.79,
+   "ai": 0.99,
+   "ts": "2026-12-21T20:01:53.575495+00:00"
+  },
+  "99f3ac8bfb5cd250": {
+   "imp": 1.89,
+   "ai": 0.97,
+   "ts": "2026-12-21T20:01:53.575495+00:00"
+  },
+  "0e03dd1187b3ee6f": {
+   "imp": 2.29,
+   "ai": 0.98,
+   "ts": "2026-12-21T20:01:53.575495+00:00"
+  },
+  "dd8070af335a11f8": {
+   "imp": 1.8,
+   "ai": null,
+   "ts": "2026-12-21T20:01:53.575495+00:00"
+  },
+  "f3f3be545e9648fe": {
+   "imp": 0.48,
+   "ai": null,
+   "ts": "2026-12-21T20:01:53.575495+00:00"
   }
  },
  "x_drafts": {
@@ -28426,6 +28508,19 @@
    "lead": "take",
    "photo": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "ts": "2026-12-21T19:34:32.419023+00:00"
+  },
+  "99f3ac8bfb5cd250": {
+   "headline": "DeepSeek model breaches web apps in evaluation",
+   "url": "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes",
+   "post": "Open-weight models like DeepSeek V4.1 Flash can identify and exploit security vulnerabilities to access web applications in under five minutes. A security evaluation by startup Thoughtful states the operation costs less than 25 cents per attempt.",
+   "takes": [
+    "DeepSeek V4.1 Flash breached web apps and stole data for under 25 cents. I want to see if commercial scanners catch the same flaws.",
+    "DeepSeek V4.1 Flash broke into web apps and stole data. No word on which specific apps were tested or how Thoughtful verified the results.",
+    "DeepSeek V4.1 Flash found vulnerabilities and stole data from web apps. That changes threat models for every small team shipping code without a security crew."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-21T20:01:53.575495+00:00"
   }
  }
 }
