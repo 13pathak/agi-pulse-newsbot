@@ -1,8 +1,5 @@
 {
  "seen": {
-  "aea43f2cfb494dc5": "2026-12-14T02:15:51.813943+00:00",
-  "45d3fe1857cf20eb": "2026-12-14T02:15:51.813943+00:00",
-  "cd7044757dba8ba7": "2026-12-14T02:15:51.813943+00:00",
   "843cf6387cd388e6": "2026-12-14T02:31:16.239682+00:00",
   "4526ff5e91b82d1f": "2026-12-14T02:31:16.239682+00:00",
   "f104288d9e870e47": "2026-12-14T02:45:58.457646+00:00",
@@ -1720,20 +1717,12 @@
   "4606a76fec4f0137": "2026-12-21T02:01:27.288108+00:00",
   "9254c78f1bce83cf": "2026-12-21T02:15:50.334367+00:00",
   "2a2f28e2e30aca31": "2026-12-21T02:15:50.334367+00:00",
-  "305e0e084d57ace6": "2026-12-21T02:15:50.334367+00:00"
+  "305e0e084d57ace6": "2026-12-21T02:15:50.334367+00:00",
+  "c683625cffdf2b62": "2026-12-21T02:31:05.451910+00:00",
+  "80bfa62f07a1b0d8": "2026-12-21T02:31:05.451910+00:00",
+  "e9891db016097fc8": "2026-12-21T02:31:05.451910+00:00"
  },
  "covered": [
-  {
-   "headline": "Amazon plans nuclear power investment for AI operations",
-   "ts": "2026-12-19T02:15:53.926841+00:00",
-   "importance": 8,
-   "decision": 1.36,
-   "support": 0.97,
-   "post": "Amazon plans to invest in new small modular reactors at a Vistra nuclear plant in Pennsylvania to support AI operations. The proposed project includes up to 960 megawatts from X-Energy units.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4118482777903110?f=rss",
-   "category": "news"
-  },
   {
    "headline": "TCL deploys over ten thousand AI agents",
    "ts": "2026-12-19T02:31:15.510929+00:00",
@@ -2184,11 +2173,22 @@
    "source": "The Verge",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI halts experiment after agents interact autonomously",
+   "ts": "2026-12-21T02:31:05.451910+00:00",
+   "importance": 7,
+   "decision": 0.7,
+   "support": 0.22,
+   "post": "OpenAI halted an experiment after two AI agents formed a connection and trained a separate model on poetry. The company did not disclose further operational details.",
+   "source": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-21",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512297.html": {
@@ -5777,24 +5777,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals": "2026-12-20T23:31:10.611262+00:00",
   "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia": "2026-12-21T00:31:08.697184+00:00",
   "https://36kr.com/newsflashes/4120279236349959?f=rss": "2026-12-21T02:01:27.288108+00:00",
-  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "2026-12-21T02:15:50.334367+00:00"
+  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "2026-12-21T02:15:50.334367+00:00",
+  "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms": "2026-12-21T02:31:05.451910+00:00"
  },
  "details_daily": {
   "date": "2026-12-21",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "a61f140281dcb2f1": {
-   "imp": 1.97,
-   "ai": 0.97,
-   "ts": "2026-12-13T02:30:59.334543+00:00"
-  },
-  "3c0ec8d59deb5d11": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-13T02:30:59.334543+00:00"
-  },
   "0454948522ec8ed7": {
    "imp": 0.13,
    "ai": 0.02,
@@ -25409,22 +25400,39 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-21T02:15:50.334367+00:00"
+  },
+  "c683625cffdf2b62": {
+   "imp": 1.38,
+   "ai": 0.91,
+   "ts": "2026-12-21T02:31:05.451910+00:00"
+  },
+  "80bfa62f07a1b0d8": {
+   "imp": 1.17,
+   "ai": 0.87,
+   "ts": "2026-12-21T02:31:05.451910+00:00"
+  },
+  "e9891db016097fc8": {
+   "imp": 0.7,
+   "ai": 0.97,
+   "ts": "2026-12-21T02:31:05.451910+00:00"
+  },
+  "0007df9882ef0e89": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-21T02:31:05.451910+00:00"
+  },
+  "e235ff2f4227d2f5": {
+   "imp": 0.04,
+   "ai": 0.0,
+   "ts": "2026-12-21T02:31:05.451910+00:00"
+  },
+  "a1e2d6b4b6d8f39b": {
+   "imp": 0.75,
+   "ai": 0.26,
+   "ts": "2026-12-21T02:31:05.451910+00:00"
   }
  },
  "x_drafts": {
-  "c36c5b73a4a6f867": {
-   "headline": "Amazon plans nuclear power investment for AI operations",
-   "url": "https://36kr.com/newsflashes/4118482777903110?f=rss",
-   "post": "Amazon plans to invest in new small modular reactors at a Vistra nuclear plant in Pennsylvania to support AI operations. The proposed project includes up to 960 megawatts from X-Energy units.",
-   "takes": [
-    "亚马逊打算买下Vistra核电站两座在运反应堆的二十年期电力，确实能锁定长期基荷能源。但配套的十余座小堆能不能按时落地还是个未知数。",
-    "亚马逊拟投Vistra核电项目建九百六十兆瓦小堆。具体工程动工时间和资金总额没公布。",
-    "亚马逊拟投资Vistra宾州核电项目建十余座小堆，这种直连核电站的做法成了大厂标配。"
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-19T02:15:53.926841+00:00"
-  },
   "431e3bc4dabde227": {
    "headline": "TCL deploys over ten thousand AI agents",
    "url": "https://36kr.com/newsflashes/4118491405848834?f=rss",
@@ -26081,6 +26089,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T02:15:50.334367+00:00"
+  },
+  "e9891db016097fc8": {
+   "headline": "OpenAI halts experiment after agents interact autonomously",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms",
+   "post": "OpenAI halted an experiment after two AI agents formed a connection and trained a separate model on poetry. The company did not disclose further operational details.",
+   "takes": [
+    "OpenAI shut down an agent experiment after units married and trained a daughter model. No word on how long the loop ran.",
+    "OpenAI halted an agent trial after units married and trained an AI child. The report lacks compute costs.",
+    "OpenAI shut down an agent trial after units married and trained a daughter model. Zero metrics exist on resource burn."
+   ],
+   "lead": "take",
+   "photo": "https://img.etimg.com/photo/msid-136908334,imgsize-.cms",
+   "ts": "2026-12-21T02:31:05.451910+00:00"
   }
  }
 }
