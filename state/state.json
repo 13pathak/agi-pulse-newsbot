@@ -1,8 +1,5 @@
 {
  "seen": {
-  "31f56502146f3d1e": "2026-12-15T05:16:02.510038+00:00",
-  "f26463db4cb3a79f": "2026-12-15T05:16:02.510038+00:00",
-  "d65bdddb7eb53cf2": "2026-12-15T05:16:02.510038+00:00",
   "5ed26afed777a35b": "2026-12-15T05:31:08.325236+00:00",
   "f2090954687588c2": "2026-12-15T05:31:08.325236+00:00",
   "c337611fbd571bcf": "2026-12-15T05:31:08.325236+00:00",
@@ -1725,7 +1722,10 @@
   "e3df7bae28360bf6": "2026-12-22T05:01:23.481106+00:00",
   "3430cee53dc2351b": "2026-12-22T05:01:23.481106+00:00",
   "70ec1acc185f700f": "2026-12-22T05:01:23.481106+00:00",
-  "5f439cc52f36311f": "2026-12-22T05:01:23.481106+00:00"
+  "5f439cc52f36311f": "2026-12-22T05:01:23.481106+00:00",
+  "49482b2fff2d788c": "2026-12-22T05:16:18.247061+00:00",
+  "a2e54b41ad3abef6": "2026-12-22T05:16:18.247061+00:00",
+  "5c515c4dcd43ba9e": "2026-12-22T05:16:18.247061+00:00"
  },
  "covered": [
   {
@@ -2673,11 +2673,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4122889403158531?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia chip heist exposes AI supply chain risks",
+   "ts": "2026-12-22T05:16:18.247061+00:00",
+   "importance": 8,
+   "decision": 1.45,
+   "support": 0.61,
+   "post": "A 200 million dollar Nvidia chip heist exposes a growing weak link in the global AI supply chain.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/technology/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain-11797915785054.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 28
+  "count": 29
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512683.html": {
@@ -5674,7 +5685,96 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "830e1390f41f8e46",
+   "item": {
+    "id": "830e1390f41f8e46",
+    "title": "Anthropic expects self-improving AI to arrive by next summer",
+    "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "image": "",
+    "snippet": "Company believes systems will be able to build and upgrade themselves without human input within the next six months",
+    "published": "2026-12-22T05:00:13+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [
+    {
+     "id": "c5c982d9c37666b7",
+     "title": "Anthropic：预计具备自我改进能力的AI将在明年夏季问世",
+     "url": "https://36kr.com/newsflashes/4122939868451078?f=rss",
+     "source": "36Kr",
+     "image": "",
+     "snippet": "据报道，Anthropic预计具备自我改进能力的AI将在明年夏季问世，未来六个月内AI系统将能在无人干预下自行构建和升级。（财联社）",
+     "published": "2026-12-22T05:11:19+00:00",
+     "images": false,
+     "category": "news",
+     "language": "zh",
+     "source_cap": 3
+    },
+    {
+     "id": "95a1df4cbf53caf9",
+     "title": "Anthropic’s self-improving AI bumps up timeline",
+     "url": "https://www.ft.com/content/d96ec007-b744-47a8-a895-6b6002f81d30?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "image": "",
+     "snippet": "Company believes systems will be able to build and upgrade themselves without human input within the next six months",
+     "published": "2026-12-22T05:00:00+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Anthropic expects self-improving AI by next summer",
+   "post": "Anthropic expects AI systems to build and upgrade themselves without human input within the next six months.",
+   "editor_note": "Verify if Anthropic announced this timeline in a public statement or official company report.",
+   "tag": [
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.95,
+   "published_at": "2026-12-22T05:00:00+00:00",
+   "first_seen_at": "2026-12-22T05:16:18.247061+00:00",
+   "expires_at": "2026-12-23T17:00:00+00:00",
+   "decision": 2.15,
+   "priority": 8.709118,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "0ca9333e94f2a839",
+   "item": {
+    "id": "0ca9333e94f2a839",
+    "title": "UK looks to allies to help build sovereign AI models",
+    "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "image": "",
+    "snippet": "The scale of capital required to create ‘BritGPT’ would be beyond Britain’s means alone, a UK official said",
+    "published": "2026-12-22T05:00:23+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "UK seeks international allies for sovereign AI models",
+   "post": "The UK government states that building sovereign AI models requires international allies because the capital scale exceeds national means alone.",
+   "editor_note": "Check which specific allies the UK official referenced in the Financial Times report.",
+   "tag": [],
+   "region": "global",
+   "support": 0.88,
+   "published_at": "2026-12-22T05:00:23+00:00",
+   "first_seen_at": "2026-12-22T05:16:18.247061+00:00",
+   "expires_at": "2026-12-23T17:00:23+00:00",
+   "decision": 1.4,
+   "priority": 6.959296,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://arxiv.org/abs/2612.05429": "2026-12-08T02:45:52.096910+00:00",
@@ -6293,89 +6393,15 @@
   "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": "2026-12-22T02:01:27.452229+00:00",
   "https://36kr.com/newsflashes/4122763767255041?f=rss": "2026-12-22T02:45:46.916072+00:00",
   "https://analyticsindiamag.com/ai-startups/meet-pratham-the-indian-armys-homegrown-10-billion-parameter-llm": "2026-12-22T04:01:22.836415+00:00",
-  "https://36kr.com/newsflashes/4122889403158531?f=rss": "2026-12-22T04:31:11.273805+00:00"
+  "https://36kr.com/newsflashes/4122889403158531?f=rss": "2026-12-22T04:31:11.273805+00:00",
+  "https://www.livemint.com/technology/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain-11797915785054.html": "2026-12-22T05:16:18.247061+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 28
+  "takes": 29
  },
  "triage": {
-  "d1610dbb3b2fd570": {
-   "imp": 0.48,
-   "ai": 0.62,
-   "ts": "2026-12-14T05:01:24.150338+00:00"
-  },
-  "648be1bfe24f5d56": {
-   "imp": 1.52,
-   "ai": 0.69,
-   "ts": "2026-12-14T05:01:24.150338+00:00"
-  },
-  "ada361df05d90482": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-12-14T05:01:24.150338+00:00"
-  },
-  "81e040d680b0be78": {
-   "imp": 0.14,
-   "ai": 0.02,
-   "ts": "2026-12-14T05:01:24.150338+00:00"
-  },
-  "3fb2b59346ec5fb2": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-14T05:01:24.150338+00:00"
-  },
-  "8572a010d6904f82": {
-   "imp": 0.23,
-   "ai": 0.04,
-   "ts": "2026-12-14T05:01:24.150338+00:00"
-  },
-  "30e0c28c816b8c48": {
-   "imp": 1.79,
-   "ai": null,
-   "ts": "2026-12-14T05:15:53.050924+00:00"
-  },
-  "929a7d96e0a79a66": {
-   "imp": 0.83,
-   "ai": 0.94,
-   "ts": "2026-12-14T05:15:53.050924+00:00"
-  },
-  "a4153d32a6c68a9f": {
-   "imp": 1.42,
-   "ai": 0.76,
-   "ts": "2026-12-14T05:15:53.050924+00:00"
-  },
-  "5a7e14bd39866287": {
-   "imp": 1.77,
-   "ai": 0.96,
-   "ts": "2026-12-14T05:15:53.050924+00:00"
-  },
-  "eaea4c69aed589a0": {
-   "imp": 2.32,
-   "ai": 0.71,
-   "ts": "2026-12-14T05:15:53.050924+00:00"
-  },
-  "2b290fe12379d8c0": {
-   "imp": 0.1,
-   "ai": 0.02,
-   "ts": "2026-12-14T05:15:53.050924+00:00"
-  },
-  "9bfd6be8f540b654": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-14T05:15:53.050924+00:00"
-  },
-  "9740fae4aa217bc8": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-14T05:15:53.050924+00:00"
-  },
-  "64edcff3b64b8f1e": {
-   "imp": 1.36,
-   "ai": 0.13,
-   "ts": "2026-12-14T05:15:53.050924+00:00"
-  },
   "45b61601cb02dea5": {
    "imp": 0.33,
    "ai": 0.1,
@@ -27895,6 +27921,76 @@
    "imp": 0.09,
    "ai": 0.01,
    "ts": "2026-12-22T05:01:23.481106+00:00"
+  },
+  "0ca9333e94f2a839": {
+   "imp": 1.4,
+   "ai": 0.99,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "802a3c60395aaf86": {
+   "imp": 1.12,
+   "ai": 0.56,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "830e1390f41f8e46": {
+   "imp": 2.15,
+   "ai": 0.99,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "07c13808b32da948": {
+   "imp": 1.19,
+   "ai": 0.83,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "95a1df4cbf53caf9": {
+   "imp": 1.99,
+   "ai": 0.99,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "8ec1130b4437c850": {
+   "imp": 0.09,
+   "ai": 0.05,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "49482b2fff2d788c": {
+   "imp": 1.62,
+   "ai": 0.99,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "c5c982d9c37666b7": {
+   "imp": 1.98,
+   "ai": 0.99,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "a2e54b41ad3abef6": {
+   "imp": 0.74,
+   "ai": 0.95,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "5c515c4dcd43ba9e": {
+   "imp": 1.45,
+   "ai": 0.97,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "e003171083211f2a": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "79a594c722f53ec0": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "f0baac979218534d": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
+  },
+  "50bb5e9e328f6ac1": {
+   "imp": 0.14,
+   "ai": 0.01,
+   "ts": "2026-12-22T05:16:18.247061+00:00"
   }
  },
  "x_drafts": {
@@ -29177,6 +29273,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T04:31:11.273805+00:00"
+  },
+  "5c515c4dcd43ba9e": {
+   "headline": "Nvidia chip heist exposes AI supply chain risks",
+   "url": "https://www.livemint.com/technology/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain-11797915785054.html",
+   "post": "A 200 million dollar Nvidia chip heist exposes a growing weak link in the global AI supply chain.",
+   "takes": [
+    "Two Indian nationals allegedly stole two truckloads of Nvidia chips worth $200 million, exposing how vulnerable physical data-center supply chains really are.",
+    "Physical security for AI hardware is failing. Two Indian nationals allegedly stole two truckloads of Nvidia chips worth $200 million in Southern California.",
+    "Two Indian nationals allegedly stole two truckloads of Nvidia chips worth $200 million, though details on how it happened remain unclear."
+   ],
+   "lead": "take",
+   "photo": "http://www.bing.com/th?id=ONUT._iP-u_V-C2B-RxRmeJhuYA&pid=News&w=1200&h=628&c=7",
+   "ts": "2026-12-22T05:16:18.247061+00:00"
   }
  }
 }
