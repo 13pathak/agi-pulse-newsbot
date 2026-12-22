@@ -1681,7 +1681,13 @@
   "8c8a83199f47a46b": "2026-12-22T14:31:13.029843+00:00",
   "e827669bacf91a6f": "2026-12-22T14:31:13.029843+00:00",
   "32d0850393166b95": "2026-12-22T14:45:50.166549+00:00",
-  "4f1781f0ccba0930": "2026-12-22T14:45:50.166549+00:00"
+  "4f1781f0ccba0930": "2026-12-22T14:45:50.166549+00:00",
+  "28d968d7b7b008c0": "2026-12-22T15:01:22.472415+00:00",
+  "2ffdc83c4faac16c": "2026-12-22T15:01:22.472415+00:00",
+  "be9ae078c43e3d95": "2026-12-22T15:01:22.472415+00:00",
+  "520c04e3cccbb486": "2026-12-22T15:01:22.472415+00:00",
+  "c871c8ef2b5a0c56": "2026-12-22T15:01:22.472415+00:00",
+  "85451de35d0b6720": "2026-12-22T15:01:22.472415+00:00"
  },
  "covered": [
   {
@@ -2816,19 +2822,24 @@
    "source": "The Verge",
    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
    "category": "news"
+  },
+  {
+   "headline": "Liqing Intelligence releases Litchi World for robotics",
+   "ts": "2026-12-22T15:01:22.472415+00:00",
+   "importance": 7,
+   "decision": 1.1,
+   "support": 0.9,
+   "post": "Liqing Intelligence has released Litchi World to scale robot training environments alongside task complexity.",
+   "source": "QbitAI",
+   "url": "https://www.qbitai.com/2026/12/518852.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 55
+  "count": 56
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/512897.html": {
-   "title": "任少卿带着世界模型3.0来了！蔚来智驾训练提效5倍，座舱也用上强化学习",
-   "desc": "李斌坦言：不做AI变革可能活不下去",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/512840.html": {
    "title": "沈向洋刚讲了好多AI非共识啊",
    "desc": "“灵巧手是人类最后的尊严”",
@@ -5810,43 +5821,15 @@
    "desc": "Google DeepMind shares an early assessment of its built-in security oversight agent—combining AI reasoning, code-based rules, and Google security tools.",
    "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw",
    "published": "2026-12-21T14:00:00+00:00"
+  },
+  "https://openai.com/index/opening-an-openai-office-in-canada": {
+   "title": "Opening an OpenAI Office in Canada",
+   "desc": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-15T06:00:00+00:00"
   }
  },
- "pending": [
-  {
-   "id": "85451de35d0b6720",
-   "item": {
-    "id": "85451de35d0b6720",
-    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-    "url": "https://www.qbitai.com/2026/12/518852.html",
-    "source": "QbitAI",
-    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-    "snippet": "",
-    "published": "2026-12-22T12:54:47+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Liqing Intelligence releases Litchi World for robotics",
-   "post": "Liqing Intelligence has released Litchi World to scale robot training environments alongside task complexity.",
-   "editor_note": "Check for technical specifications regarding scalability metrics in the release.",
-   "tag": [
-    "Liqing Intelligence"
-   ],
-   "region": "china",
-   "support": 0.9,
-   "published_at": "2026-12-22T12:54:47+00:00",
-   "first_seen_at": "2026-12-22T13:31:10.855318+00:00",
-   "expires_at": "2026-12-24T00:54:47+00:00",
-   "decision": 1.1,
-   "priority": 7.393019,
-   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 1.2h"
-  }
- ],
+ "pending": [],
  "details_queue": [
   {
    "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
@@ -5891,6 +5874,15 @@
    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
    "queued_at": "2026-12-22T14:45:50.166549+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.qbitai.com/2026/12/518852.html",
+   "source": "QbitAI",
+   "kind": "takes",
+   "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+   "summary": "",
+   "queued_at": "2026-12-22T15:01:22.472415+00:00",
    "long": true
   }
  ],
@@ -6513,31 +6505,6 @@
   "takes": 50
  },
  "triage": {
-  "764fda784ae2921f": {
-   "imp": 0.46,
-   "ai": null,
-   "ts": "2026-12-14T15:01:25.399474+00:00"
-  },
-  "133ee9f847e24f5b": {
-   "imp": 1.71,
-   "ai": 0.86,
-   "ts": "2026-12-14T15:01:25.399474+00:00"
-  },
-  "5c1f1109f73be6af": {
-   "imp": 1.62,
-   "ai": 0.96,
-   "ts": "2026-12-14T15:01:25.399474+00:00"
-  },
-  "345ffd7e8d24b23b": {
-   "imp": 0.36,
-   "ai": 0.07,
-   "ts": "2026-12-14T15:01:25.399474+00:00"
-  },
-  "ec0366f6d8568e89": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-14T15:01:25.399474+00:00"
-  },
   "2032d0d2ca61240e": {
    "imp": 2.09,
    "ai": 0.98,
@@ -28132,6 +28099,31 @@
    "imp": 0.08,
    "ai": 0.02,
    "ts": "2026-12-22T14:45:50.166549+00:00"
+  },
+  "c871c8ef2b5a0c56": {
+   "imp": 0.22,
+   "ai": 0.68,
+   "ts": "2026-12-22T15:01:22.472415+00:00"
+  },
+  "520c04e3cccbb486": {
+   "imp": 1.31,
+   "ai": null,
+   "ts": "2026-12-22T15:01:22.472415+00:00"
+  },
+  "be9ae078c43e3d95": {
+   "imp": 1.39,
+   "ai": null,
+   "ts": "2026-12-22T15:01:22.472415+00:00"
+  },
+  "2ffdc83c4faac16c": {
+   "imp": 1.98,
+   "ai": 0.97,
+   "ts": "2026-12-22T15:01:22.472415+00:00"
+  },
+  "28d968d7b7b008c0": {
+   "imp": 0.6,
+   "ai": null,
+   "ts": "2026-12-22T15:01:22.472415+00:00"
   }
  },
  "x_drafts": {
@@ -29588,6 +29580,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T14:45:50.166549+00:00"
+  },
+  "85451de35d0b6720": {
+   "headline": "Liqing Intelligence releases Litchi World for robotics",
+   "url": "https://www.qbitai.com/2026/12/518852.html",
+   "post": "Liqing Intelligence has released Litchi World to scale robot training environments alongside task complexity.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T15:01:22.472415+00:00"
   }
  }
 }
