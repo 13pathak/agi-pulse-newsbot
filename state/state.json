@@ -1726,7 +1726,13 @@
   "14f99779be49de5b": "2026-12-22T01:46:12.024860+00:00",
   "8bd2f458ca12c8f0": "2026-12-22T01:46:12.024860+00:00",
   "5fd0972ca819000a": "2026-12-22T02:01:27.452229+00:00",
-  "1c9692f315920718": "2026-12-22T02:01:27.452229+00:00"
+  "1c9692f315920718": "2026-12-22T02:01:27.452229+00:00",
+  "7238a75466f33de9": "2026-12-22T02:45:46.916072+00:00",
+  "20e5bf59827c78fa": "2026-12-22T02:45:46.916072+00:00",
+  "1a45ab573308d4b8": "2026-12-22T02:45:46.916072+00:00",
+  "35d802b023ad1272": "2026-12-22T02:45:46.916072+00:00",
+  "af228ae024734c79": "2026-12-22T02:45:46.916072+00:00",
+  "b8da3f18164b730c": "2026-12-22T02:45:46.916072+00:00"
  },
  "covered": [
   {
@@ -2663,11 +2669,22 @@
    "source": "OpenAI",
    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "category": "primary"
+  },
+  {
+   "headline": "Moonshot AI releases Kimi K3.2 Flash model",
+   "ts": "2026-12-22T02:45:46.916072+00:00",
+   "importance": 8,
+   "decision": 2.53,
+   "support": 0.96,
+   "post": "Moonshot AI has released its first flash model, Kimi K3.2 Flash, adapted for domestic computing power. It features a one million token context window, native image and video input, and priced at 2 yuan per million input tokens.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4122763767255041?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 25
+  "count": 26
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512565.html": {
@@ -6280,34 +6297,15 @@
   "https://36kr.com/newsflashes/4122651007160329?f=rss": "2026-12-22T01:15:53.308563+00:00",
   "https://36kr.com/newsflashes/4122651858407427?f=rss": "2026-12-22T01:33:16.599144+00:00",
   "https://36kr.com/newsflashes/4122669307351041?f=rss": "2026-12-22T01:46:12.024860+00:00",
-  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": "2026-12-22T02:01:27.452229+00:00"
+  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": "2026-12-22T02:01:27.452229+00:00",
+  "https://36kr.com/newsflashes/4122763767255041?f=rss": "2026-12-22T02:45:46.916072+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 25
+  "takes": 26
  },
  "triage": {
-  "48fca83fdcf6f378": {
-   "imp": 0.2,
-   "ai": 0.05,
-   "ts": "2026-12-14T02:31:16.239682+00:00"
-  },
-  "4526ff5e91b82d1f": {
-   "imp": 1.3,
-   "ai": 0.97,
-   "ts": "2026-12-14T02:31:16.239682+00:00"
-  },
-  "843cf6387cd388e6": {
-   "imp": 1.52,
-   "ai": 0.95,
-   "ts": "2026-12-14T02:31:16.239682+00:00"
-  },
-  "27b479c461b90136": {
-   "imp": 1.27,
-   "ai": 0.31,
-   "ts": "2026-12-14T02:31:16.239682+00:00"
-  },
   "988c9367ecc481e2": {
    "imp": 1.66,
    "ai": 0.97,
@@ -27887,6 +27885,21 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-22T02:31:09.697569+00:00"
+  },
+  "7238a75466f33de9": {
+   "imp": 1.66,
+   "ai": 0.99,
+   "ts": "2026-12-22T02:45:46.916072+00:00"
+  },
+  "322d30a796fd95b3": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-22T02:45:46.916072+00:00"
+  },
+  "47d9cf8b40a3cd90": {
+   "imp": 0.64,
+   "ai": 0.11,
+   "ts": "2026-12-22T02:45:46.916072+00:00"
   }
  },
  "x_drafts": {
@@ -29156,6 +29169,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T02:01:27.452229+00:00"
+  },
+  "af228ae024734c79": {
+   "headline": "Moonshot AI releases Kimi K3.2 Flash model",
+   "url": "https://36kr.com/newsflashes/4122763767255041?f=rss",
+   "post": "Moonshot AI has released its first flash model, Kimi K3.2 Flash, adapted for domestic computing power. It features a one million token context window, native image and video input, and priced at 2 yuan per million input tokens.",
+   "takes": [
+    "Moonshot AI priced Kimi K3.2 Flash at two yuan per million input tokens without sharing benchmark hardware specs.",
+    "Moonshot AI built Kimi K3.2 Flash for daily use with a one million token window, but real world latency under domestic chips is unproven.",
+    "How do domestic chips handle video inputs? Moonshot AI launched Kimi K3.2 Flash with native video support."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T02:45:46.916072+00:00"
   }
  }
 }
