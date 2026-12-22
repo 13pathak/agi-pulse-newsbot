@@ -1684,20 +1684,11 @@
   "6c04f1d75921f796": "2026-12-22T16:01:33.613038+00:00",
   "7dc977f97ae19e15": "2026-12-22T16:01:33.613038+00:00",
   "f6b4cd6634bd208b": "2026-12-22T16:01:33.613038+00:00",
-  "89ef39eb0c8b2861": "2026-12-22T16:01:33.613038+00:00"
+  "89ef39eb0c8b2861": "2026-12-22T16:01:33.613038+00:00",
+  "ac45de002d34a04b": "2026-12-22T16:15:52.735845+00:00",
+  "80af328efe04e8e8": "2026-12-22T16:15:52.735845+00:00"
  },
  "covered": [
-  {
-   "headline": "Grok usage in Cursor fell after peaking at 39 percent",
-   "ts": "2026-12-20T16:16:12.131662+00:00",
-   "importance": 7,
-   "decision": 1.97,
-   "support": 0.77,
-   "post": "Analytics firm Jellyfish found that Grok captured 39% of model usage in Cursor in August after being made the default option. That share later declined as developers moved back to other models.",
-   "source": "The Information",
-   "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
-   "category": "news"
-  },
   {
    "headline": "EFF releases browser extension to block search AI overviews",
    "ts": "2026-12-20T16:31:08.587360+00:00",
@@ -2830,11 +2821,22 @@
    "source": "Mistral",
    "url": "https://mistral.ai/news/mistral-discovery/",
    "category": "primary"
+  },
+  {
+   "headline": "Horizon Robotics and Xiangxing Robot partner on autonomous vehicle platform",
+   "ts": "2026-12-22T16:15:52.735845+00:00",
+   "importance": 7,
+   "decision": 0.58,
+   "support": 0.98,
+   "post": "Horizon Robotics and Xiangxing Robot have partnered to develop an L4 low-speed autonomous vehicle platform. The system uses a single Journey 6M chip to integrate compute and algorithms.",
+   "source": "LeiPhone",
+   "url": "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 57
+  "count": 58
  },
  "pages": {
   "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": {
@@ -5828,40 +5830,6 @@
  },
  "pending": [
   {
-   "id": "80af328efe04e8e8",
-   "item": {
-    "id": "80af328efe04e8e8",
-    "title": "征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
-    "url": "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html",
-    "source": "LeiPhone",
-    "image": "",
-    "snippet": "2026地平线技术生态大会期间，低速自动驾驶技术生态平台象形机器人与地平线正式签署战略合作协议。双方将结合各自在低速自动驾驶与车规级计算领域的长期积累，基于地平线征程®6系列芯片，共同推进L4级低速无人车平台升级，加快低速无人车在多类场景的规模化商业应用。 “算力底座+全栈算法”深度协同，单颗芯片实现高集成突破 当前，低速无人驾驶正从早期示范运营加快迈向多场景规模化落地阶段，行业对于高集成度、高可靠性以及跨车型复用能力的需求愈发迫切。 此次合作，双方以“算力底座+全栈算法”的方式展开深度协同：地平线输出经过大规模量产验证的车规级算力底座与开发工具链，象形机器人充分发挥低速L4全栈算法、域控硬件与整车工程能力，以单颗征程®6M实现更高集成度的智驾方案，共同完成智驾平台算力架构与感知决策能力的全面升级。 在硬件集成与整车效率方面，该方案以单颗征程®6M替代传统的复杂多芯片架构，大幅减少了域控硬件数量、系统功耗与整车空间布置压力，有效提升了整车制造与运维的综合效率。 攻克全天候复杂工况，通用平台赋能多形态运营 面对低速无人车日常运营中常见的人车混行、狭窄道路、明暗交替、雨雾天气以及坡道起伏等复杂工况，征程®6系列所搭载的地平线自研BPU纳什架构，与象形机器人自研的多传感器融合算法及世界模型深度配合，显著提升了车辆对行人、儿童及突发障碍物的识别精度与平稳绕行能力，为全天候安全运行提供了坚实保障。 依托这一通用化、可复制的技术底座，双方联合打造了可适配多种车型形态的通用型低速无人车平台。同一技术平台可根据不同运营需求灵活配置共享接驳、无人配送、作业服务等不同车型，不仅同一套域控硬件可在各…",
-    "published": "2026-12-22T13:35:00+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Horizon Robotics and Xiangxing Robot partner on autonomous vehicle platform",
-   "post": "Horizon Robotics and Xiangxing Robot have partnered to develop an L4 low-speed autonomous vehicle platform. The system uses a single Journey 6M chip to integrate compute and algorithms.",
-   "editor_note": "Check LeiPhone report for deployment timelines and specific scale targets mentioned in the strategic agreement.",
-   "tag": [
-    "Horizon Robotics",
-    "Xiangxing Robot"
-   ],
-   "region": "china",
-   "support": 0.98,
-   "published_at": "2026-12-22T13:35:00+00:00",
-   "first_seen_at": "2026-12-22T16:01:33.613038+00:00",
-   "expires_at": "2026-12-24T01:35:00+00:00",
-   "decision": 0.58,
-   "priority": 7.625481,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
-  },
-  {
    "id": "b2032858a3d4d4ed",
    "item": {
     "id": "b2032858a3d4d4ed",
@@ -5894,7 +5862,7 @@
    "first_seen_at": "2026-12-22T16:01:33.613038+00:00",
    "expires_at": "2026-12-26T00:00:00+00:00",
    "decision": 1.07,
-   "priority": 6.689729,
+   "priority": 6.702159,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -5961,10 +5929,18 @@
    "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
    "queued_at": "2026-12-22T16:01:33.613038+00:00",
    "long": true
+  },
+  {
+   "url": "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html",
+   "source": "LeiPhone",
+   "kind": "takes",
+   "title": "征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
+   "summary": "2026地平线技术生态大会期间，低速自动驾驶技术生态平台象形机器人与地平线正式签署战略合作协议。双方将结合各自在低速自动驾驶与车规级计算领域的长期积累，基于地平线征程®6系列芯片，共同推进L4级低速无人车平台升级，加快低速无人车在多类场景的规模化商业应用。 “算力底座+全栈算法”深度协同，单颗芯片实现高集成突破 当前，低速无人驾驶正从早期示范运营加快迈向多场景规模化落地阶段，行业对于高集成度、高可靠性以及跨车型复用能力的需求愈发迫切。 此次合作，双方以“算力底座+全栈算法”的方式展开深度协同：地平线输出经过大规模量产验证的车规级算力底座与开发工具链，象形机器人充分发挥低速L4全栈算法、域控硬件与整车工程能力，以单颗征程®6M实现更高集成度的智驾方案，共同完成智驾平台算力架构与感知决策能力的全面升级。 在硬件集成与整车效率方面，该方案以单颗征程®6M替代传统的复杂多芯片架构，大幅减少了域控硬件数量、系统功耗与整车空间布置压力，有效提升了整车制造与运维的综合效率。 攻克全天候复杂工况，通用平台赋能多形态运营 面对低速无人车日常运营中常见的人车混行、狭窄道路、明暗交替、雨雾天气以及坡道起伏等复杂工况，征程®6系列所搭载的地平线自研BPU纳什架构，与象形机器人自研的多传感器融合算法及世界模型深度配合，显著提升了车辆对行人、儿童及突发障碍物的识别精度与平稳绕行能力，为全天候安全运行提供了坚实保障。 依托这一通用化、可复制的技术底座，双方联合打造了可适配多种车型形态的通用型低速无人车平台。同一技术平台可根据不同运营需求灵活配置共享接驳、无人配送、作业服务等不同车型，不仅同一套域控硬件可在各…",
+   "queued_at": "2026-12-22T16:15:52.735845+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry": "2026-12-08T16:15:48.564167+00:00",
   "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": "2026-12-08T16:32:53.207357+00:00",
   "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": "2026-12-08T17:16:25.791353+00:00",
   "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals": "2026-12-08T17:45:48.636332+00:00",
@@ -6581,16 +6557,6 @@
   "takes": 50
  },
  "triage": {
-  "2f4a40380fef5974": {
-   "imp": 1.82,
-   "ai": null,
-   "ts": "2026-12-14T16:15:52.904664+00:00"
-  },
-  "3edaede0f5713772": {
-   "imp": 0.02,
-   "ai": 0.02,
-   "ts": "2026-12-14T16:15:52.904664+00:00"
-  },
   "ca5fd51ee8bd2f80": {
    "imp": 2.24,
    "ai": 0.97,
@@ -28205,22 +28171,19 @@
    "imp": 0.86,
    "ai": 0.82,
    "ts": "2026-12-22T16:01:33.613038+00:00"
+  },
+  "ac45de002d34a04b": {
+   "imp": 1.72,
+   "ai": 0.99,
+   "ts": "2026-12-22T16:15:52.735845+00:00"
+  },
+  "54ef8e966773e4c2": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-22T16:15:52.735845+00:00"
   }
  },
  "x_drafts": {
-  "b520753d3873df82": {
-   "headline": "Grok usage in Cursor fell after peaking at 39 percent",
-   "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
-   "post": "Analytics firm Jellyfish found that Grok captured 39% of model usage in Cursor in August after being made the default option. That share later declined as developers moved back to other models.",
-   "takes": [
-    "Why make Grok the default option if developers just switch away? SpaceX bought Cursor for $60 billion and pushed Grok to 39% usage in August, but forcing defaults does not build developer loyalty.",
-    "SpaceX buying Cursor for $60 billion successfully bumped Grok to 39% usage in August. What remains unproven is whether devs stick with Grok once they pick defaults.",
-    "Default placement only buys short-term attention. SpaceX bought Cursor for $60 billion and pushed Grok usage to 39% in August."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-20T16:16:12.131662+00:00"
-  },
   "2763a6accb0b97fd": {
    "headline": "EFF releases browser extension to block search AI overviews",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
@@ -29666,6 +29629,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T16:01:33.613038+00:00"
+  },
+  "80af328efe04e8e8": {
+   "headline": "Horizon Robotics and Xiangxing Robot partner on autonomous vehicle platform",
+   "url": "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html",
+   "post": "Horizon Robotics and Xiangxing Robot have partnered to develop an L4 low-speed autonomous vehicle platform. The system uses a single Journey 6M chip to integrate compute and algorithms.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T16:15:52.735845+00:00"
   }
  }
 }
