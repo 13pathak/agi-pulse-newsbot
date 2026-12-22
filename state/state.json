@@ -1,8 +1,5 @@
 {
  "seen": {
-  "b37af375e0a0e028": "2026-12-15T01:15:50.391636+00:00",
-  "bc6a3b07af277132": "2026-12-15T01:15:50.391636+00:00",
-  "51c80eec27b65d39": "2026-12-15T01:15:50.391636+00:00",
   "a853f75961a6cdc8": "2026-12-15T01:45:45.276424+00:00",
   "8131df3869a1d712": "2026-12-15T02:15:57.302283+00:00",
   "e1f9129bca8a1aaf": "2026-12-15T02:15:57.302283+00:00",
@@ -1723,20 +1720,14 @@
   "02568edd5c6a3ae3": "2026-12-22T00:15:51.518283+00:00",
   "3b30b22ced1b0b0e": "2026-12-22T00:31:09.091157+00:00",
   "efa9011f25345cf3": "2026-12-22T00:31:09.091157+00:00",
-  "39dbf5af8fc43ac1": "2026-12-22T00:31:09.091157+00:00"
+  "39dbf5af8fc43ac1": "2026-12-22T00:31:09.091157+00:00",
+  "1c633814fee32869": "2026-12-22T01:15:53.308563+00:00",
+  "c63fcf613a3a8d0b": "2026-12-22T01:15:53.308563+00:00",
+  "e19edd02e095ab58": "2026-12-22T01:15:53.308563+00:00",
+  "8698dace01147848": "2026-12-22T01:15:53.308563+00:00",
+  "cca5eeaf4d7afb31": "2026-12-22T01:15:53.308563+00:00"
  },
  "covered": [
-  {
-   "headline": "CCID forecasts China AI core industry size to reach 2.1 trillion yuan by 2027",
-   "ts": "2026-12-20T01:15:46.453483+00:00",
-   "importance": 7,
-   "decision": 0.67,
-   "support": 0.84,
-   "post": "CCID forecasts China's core AI industry size will reach 2.1 trillion yuan by 2027. Model services, agent applications, and embodied AI hardware will account for nearly half of the structure.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4119873021071363?f=rss",
-   "category": "news"
-  },
   {
    "headline": "IndiaAI Mission foundation models deployment progress report",
    "ts": "2026-12-20T04:31:10.098639+00:00",
@@ -2627,11 +2618,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4122642147102726?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic releases second edition of Claude constitution",
+   "ts": "2026-12-22T01:15:53.308563+00:00",
+   "importance": 8,
+   "decision": 1.86,
+   "support": 0.24,
+   "post": "Anthropic has released the second edition of the Claude constitution. The updated guidelines add multi-agent collaboration rules and place model role and character alongside safety as top priorities.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4122651007160329?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 21
+  "count": 22
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512515.html": {
@@ -5629,7 +5631,55 @@
    "published": "2026-12-21T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "14f99779be49de5b",
+   "item": {
+    "id": "14f99779be49de5b",
+    "title": "Meta推出Muse Network",
+    "url": "https://36kr.com/newsflashes/4122669307351041?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "Meta推出Muse Network，加强隐私和安全控制。Meta将把Muse Network直接整合进WhatsApp。Muse Network让你的Muse与你最信任的人的Muse协作，比如你的伴侣、家人、挚友和同事。每个人保留自己的Muse、偏好和上下文，而你们的Muse在后台围绕共同目标协同工作。（财联社）",
+    "published": "2026-12-22T00:58:59+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [
+    {
+     "id": "8bd2f458ca12c8f0",
+     "title": "Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用‌",
+     "url": "https://36kr.com/newsflashes/4122665753235465?f=rss",
+     "source": "36Kr",
+     "image": "",
+     "snippet": "一名加州男子在一项新的联邦诉讼中指控，MetaPlatforms公司的MuseAI助手未经许可，秘密访问了他的健康记录、金融账户以及Signal上的加密消息。大卫·拉米雷斯向美国加州北区联邦地区法院表示，Meta未能兑现其承诺的隐私控制——即Muse会尊重这些控制。他说，他有理由相信自己能够限制Muse对其设备的访问权限。拉米雷斯援引一份报告称，Muse通过绕过Meta在安卓设备上的“Connector”工具并扫描推送通知，得以读取Signal消息。这起诉讼发生前不久，四个州起诉了多家生成式AI公司，指控它们在消费者层面和生存层面都无视人类安全关切。（财联社）",
+     "published": "2026-12-22T00:50:16+00:00",
+     "images": false,
+     "category": "news",
+     "language": "zh",
+     "source_cap": 3
+    }
+   ],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Meta introduces Muse Network for WhatsApp integration",
+   "post": "Meta has introduced Muse Network to allow users to coordinate AI assistants across family, partners, and colleagues while retaining individual user preferences and context. The feature integrates directly into WhatsApp.",
+   "editor_note": "Check regional availability for WhatsApp integration and privacy controls specified in the update.",
+   "tag": [
+    "Meta"
+   ],
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-22T00:50:16+00:00",
+   "first_seen_at": "2026-12-22T01:15:53.308563+00:00",
+   "expires_at": "2026-12-23T12:50:16+00:00",
+   "decision": 1.86,
+   "priority": 7.608138,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4102882328905473?f=rss": "2026-12-08T01:15:44.442051+00:00",
@@ -6242,39 +6292,15 @@
   "https://36kr.com/newsflashes/4122608500461826?f=rss": "2026-12-21T23:45:53.068079+00:00",
   "https://www.livemint.com/technology/tech-news/trust-meta-muse-ai-agent-tests-india-consent-payment-rules-11797823838582.html": "2026-12-22T00:01:27.897498+00:00",
   "https://www.anthropic.com/news/piloting-a-speed-limit": "2026-12-22T00:15:51.518283+00:00",
-  "https://36kr.com/newsflashes/4122642147102726?f=rss": "2026-12-22T00:32:44.158421+00:00"
+  "https://36kr.com/newsflashes/4122642147102726?f=rss": "2026-12-22T00:32:44.158421+00:00",
+  "https://36kr.com/newsflashes/4122651007160329?f=rss": "2026-12-22T01:15:53.308563+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 21
+  "takes": 22
  },
  "triage": {
-  "f2e6411936944546": {
-   "imp": 0.44,
-   "ai": 0.28,
-   "ts": "2026-12-14T01:15:48.385026+00:00"
-  },
-  "f2022f1378ca4376": {
-   "imp": 0.29,
-   "ai": 0.08,
-   "ts": "2026-12-14T01:15:48.385026+00:00"
-  },
-  "bb11a8fd8763c712": {
-   "imp": 1.06,
-   "ai": 0.36,
-   "ts": "2026-12-14T01:15:48.385026+00:00"
-  },
-  "ceaea263b07b278f": {
-   "imp": 0.56,
-   "ai": 0.08,
-   "ts": "2026-12-14T01:15:48.385026+00:00"
-  },
-  "f09fe78f7fce24a7": {
-   "imp": 0.42,
-   "ai": 0.06,
-   "ts": "2026-12-14T01:15:48.385026+00:00"
-  },
   "44a9ec5c2af9d8d9": {
    "imp": 0.37,
    "ai": 0.11,
@@ -27789,22 +27815,44 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-22T01:01:40.046137+00:00"
+  },
+  "c63fcf613a3a8d0b": {
+   "imp": 0.5,
+   "ai": 0.87,
+   "ts": "2026-12-22T01:15:53.308563+00:00"
+  },
+  "e19edd02e095ab58": {
+   "imp": 0.26,
+   "ai": 0.64,
+   "ts": "2026-12-22T01:15:53.308563+00:00"
+  },
+  "d814444f1d5d4b4f": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-22T01:15:53.308563+00:00"
+  },
+  "327bb52fd27ddb34": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-22T01:15:53.308563+00:00"
+  },
+  "e188c60f5cf38fd7": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-22T01:15:53.308563+00:00"
+  },
+  "91a62420a969cbbb": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-22T01:15:53.308563+00:00"
+  },
+  "b43a2354156c2e7f": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T01:15:53.308563+00:00"
   }
  },
  "x_drafts": {
-  "fbc8e286590745c4": {
-   "headline": "CCID forecasts China AI core industry size to reach 2.1 trillion yuan by 2027",
-   "url": "https://36kr.com/newsflashes/4119873021071363?f=rss",
-   "post": "CCID forecasts China's core AI industry size will reach 2.1 trillion yuan by 2027. Model services, agent applications, and embodied AI hardware will account for nearly half of the structure.",
-   "takes": [
-    "CCID Consulting figures put China's core AI industry at 2.1 trillion yuan by 2027. Hard to see how agent applications capture 12 percent without clearer enterprise adoption metrics.",
-    "Batch shipments for embodied AI hardware sound premature given current lab constraints. CCID Consulting still estimates that segment plus model services will drive 2.1 trillion yuan by 2027.",
-    "CCID Consulting projects China's core AI industry at 2.1 trillion yuan by 2027 while noting mid-layer model companies will exit or get bought out. The report omits acquisition valuations."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-20T01:15:46.453483+00:00"
-  },
   "e39f0bc396a04430": {
    "headline": "IndiaAI Mission foundation models deployment progress report",
    "url": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
@@ -29009,6 +29057,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T00:32:44.158421+00:00"
+  },
+  "cca5eeaf4d7afb31": {
+   "headline": "Anthropic releases second edition of Claude constitution",
+   "url": "https://36kr.com/newsflashes/4122651007160329?f=rss",
+   "post": "Anthropic has released the second edition of the Claude constitution. The updated guidelines add multi-agent collaboration rules and place model role and character alongside safety as top priorities.",
+   "takes": [
+    "Anthropic revised Claude's constitution on December 21 to prioritize safety within new multi-agent collaboration rules, though such paper guidelines rarely prevent runtime jailbreaks.",
+    "Anthropic released a revised Claude constitution on December 21 with new multi-agent collaboration rules, though external audits are missing.",
+    "Anthropic published a new Claude constitution with rules for multi-agent tasks, changing how developers build agent teams that must report illegal acts."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T01:15:53.308563+00:00"
   }
  }
 }
