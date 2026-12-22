@@ -1,7 +1,5 @@
 {
  "seen": {
-  "fbccf987533168d7": "2026-12-15T17:31:09.854819+00:00",
-  "b998739adf02806a": "2026-12-15T17:31:09.854819+00:00",
   "4a027f04eea33748": "2026-12-15T17:45:54.487433+00:00",
   "8d413df07c824948": "2026-12-15T17:45:54.487433+00:00",
   "c74ec99ec965df38": "2026-12-15T17:45:54.487433+00:00",
@@ -1671,7 +1669,9 @@
   "ef7d4dbb02720c08": "2026-12-22T17:01:43.625810+00:00",
   "f5963c1c4ff5fe7a": "2026-12-22T17:01:43.625810+00:00",
   "7fb5a83a18ae0073": "2026-12-22T17:01:43.625810+00:00",
-  "a09cd57067c4fb2b": "2026-12-22T17:15:55.426747+00:00"
+  "a09cd57067c4fb2b": "2026-12-22T17:15:55.426747+00:00",
+  "b9774de0e7e6f541": "2026-12-22T17:31:13.369325+00:00",
+  "07c7e161527a1462": "2026-12-22T17:31:13.369325+00:00"
  },
  "covered": [
   {
@@ -2806,11 +2806,22 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.33656",
    "category": "paper"
+  },
+  {
+   "headline": "US Congress passes sweeping AI chip export control package",
+   "ts": "2026-12-22T17:31:13.369325+00:00",
+   "importance": 8,
+   "decision": 2.35,
+   "support": 0.86,
+   "post": "The US Congress unanimously passed legislation introducing broad export controls on AI chips. The measure adds new restrictions on technology trade with China.",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 59
+  "count": 60
  },
  "pages": {
   "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": {
@@ -5884,6 +5895,15 @@
    "summary": "Authors: Maria Ivanova, Vitaly Kadulin, Dmitrii Babaev. Upvotes: 35. Abstract: Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-supervised reranker to construct MegaCode, the largest semantically curated dataset for code search to date, with 193M positive (text, code) pairs, roughly an order of magnitude larger than prior curated corpora, and train a family of embedding models on it at four scales (0.5B-7B) with contrastive learning. Under the unified LLM-judged protocol, our fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while the fine-tuned 7B model outperforms the strongest baseline by 4.6 points.",
    "queued_at": "2026-12-22T16:31:11.827830+00:00",
    "long": true
+  },
+  {
+   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "source": "Ars Technica",
+   "kind": "takes",
+   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "summary": "This week, Congress unanimously passed a sweeping package of AI chip export controls that threaten to scramble Donald Trump’s trade truce with China. Since last year, Trump and China's president Xi Jinping have met four times, with Trump claiming a friendship had developed as the truce endured. As Bloomberg summarized the tenuous agreement, the deal stipulated that \"Washington would refrain from i…",
+   "queued_at": "2026-12-22T17:31:13.369325+00:00",
+   "long": true
   }
  ],
  "details_done": {
@@ -6501,11 +6521,6 @@
   "takes": 50
  },
  "triage": {
-  "beb531d9ede50fce": {
-   "imp": 2.07,
-   "ai": null,
-   "ts": "2026-12-14T17:31:08.939980+00:00"
-  },
   "ae77276cff230bae": {
    "imp": 0.78,
    "ai": null,
@@ -28045,6 +28060,26 @@
    "imp": 0.01,
    "ai": 0.0,
    "ts": "2026-12-22T17:15:55.426747+00:00"
+  },
+  "07c7e161527a1462": {
+   "imp": 2.35,
+   "ai": null,
+   "ts": "2026-12-22T17:31:13.369325+00:00"
+  },
+  "ac4c963b39e7c080": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-22T17:31:13.369325+00:00"
+  },
+  "b9774de0e7e6f541": {
+   "imp": 0.26,
+   "ai": 0.88,
+   "ts": "2026-12-22T17:31:13.369325+00:00"
+  },
+  "2782050698c18122": {
+   "imp": 0.2,
+   "ai": 0.03,
+   "ts": "2026-12-22T17:31:13.369325+00:00"
   }
  },
  "x_drafts": {
@@ -29485,6 +29520,15 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.33656.png",
    "ts": "2026-12-22T16:31:11.827830+00:00"
+  },
+  "07c7e161527a1462": {
+   "headline": "US Congress passes sweeping AI chip export control package",
+   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "post": "The US Congress unanimously passed legislation introducing broad export controls on AI chips. The measure adds new restrictions on technology trade with China.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://s.yimg.com/lo/mysterio/api/9b5ae82f7612fcbf806b6978066ae887926d7244a07c4495a1d7acf76fde6ed7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2Fc13ab5a7a50e4d417d3e2c43fdb55fc1.jpg",
+   "ts": "2026-12-22T17:31:13.369325+00:00"
   }
  }
 }
