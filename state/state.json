@@ -1720,7 +1720,11 @@
   "8b240bd178435004": "2026-12-22T09:31:15.412724+00:00",
   "5741326ab81b91b0": "2026-12-22T09:31:15.412724+00:00",
   "ca3ba1c37acbfb26": "2026-12-22T09:31:15.412724+00:00",
-  "26b20ca1855e425c": "2026-12-22T09:31:15.412724+00:00"
+  "26b20ca1855e425c": "2026-12-22T09:31:15.412724+00:00",
+  "5b03c4e6611e580b": "2026-12-22T09:45:53.162280+00:00",
+  "b2ccb8ffd5902b2e": "2026-12-22T09:45:53.162280+00:00",
+  "73102e36239912d9": "2026-12-22T09:45:53.162280+00:00",
+  "24aa129519d3e2f4": "2026-12-22T09:45:53.162280+00:00"
  },
  "covered": [
   {
@@ -2778,19 +2782,24 @@
    "source": "India Today",
    "url": "https://www.indiatoday.in/technology/news/story/whatsapp-under-antitrust-scanner-in-india-over-blocking-rival-ai-chatbots-3066642-2026-12-22?utm_source=rss",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia supplier Ibiden capacity booked through 2035",
+   "ts": "2026-12-22T09:45:53.162280+00:00",
+   "importance": 8,
+   "decision": 0.93,
+   "support": 0.99,
+   "post": "Nvidia supplier Ibiden has nearly fully booked its existing and planned production capacity through 2035, according to its chief executive officer.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 39
+  "count": 40
  },
  "pages": {
-  "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/": {
-   "title": "Identifying Molecules with Mass Spec Skills for Antigravity",
-   "desc": "Mass Spec Skills for Google Antigravity pairs Geminiâs chemical reasoning with established mass spectrometry tools to interpret tandem mass spectra at scale.",
-   "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w1200-h630-n-nu-rw",
-   "published": "2026-11-25T17:00:00+00:00"
-  },
   "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": {
    "title": "Where scientists draw the line on AI agents",
    "desc": "A Blog post by Ai2 on Hugging Face",
@@ -5777,42 +5786,12 @@
    "desc": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://huggingface.co/google/gnm-v4": {
+   "card": "GNM (Generative aNthropometric Model) - v4.0 Official release weights for Google's Generative aNthropometric Model (GNM) . --- Model Overview GNM Body (preview) combines the body, hands, and face in one mesh. To load it, use gnm numpy.GNMVariant.BODY instead of gnm numpy.GNMVariant.HEAD in the examples below. Body uses bone-aligned rotations and a separate identity basis. Head identity coefficients are not interchangeable with Body coefficients. GNM Head GNM (pronounced genome /ˈdʒiː.noʊm/ , in reference to the human genome) is a state-of-the-art parametric 3D statistical model of the human head developed by Google. Learned from a large dataset of high-resolution 3D scans, GNM provides fine-grained, disentangled control over facial identity, expressions, and head pose, complete with controllable internal anatomy (eyeballs, teeth, and tongue). 3D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and generative AI for representing human geometry and appearance. GNM introduces a state-of-the-art parametric representation of the human head accompanied by multi-framework backend support and semantic parameter sampling. The model is released under the Ap…"
   }
  },
  "pending": [
-  {
-   "id": "24aa129519d3e2f4",
-   "item": {
-    "id": "24aa129519d3e2f4",
-    "title": "Nvidia Supplier Ibiden’s Capacity Is Almost Fully Booked to 2035",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "Nvidia Corp. supplier Ibiden Co.’s existing and planned production capacity is nearly fully booked through 2035, according to its chief executive officer, who stressed that AI hardware demand remains strong despite recent market volatility.",
-    "published": "2026-12-22T03:37:16+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "routine",
-   "headline": "Nvidia supplier Ibiden capacity booked through 2035",
-   "post": "Nvidia supplier Ibiden has nearly fully booked its existing and planned production capacity through 2035, according to its chief executive officer.",
-   "editor_note": "Check if specific production expansion plans were disclosed alongside the booking timeline.",
-   "tag": [
-    "Ibiden",
-    "Nvidia"
-   ],
-   "region": "global",
-   "support": 0.99,
-   "published_at": "2026-12-22T03:37:16+00:00",
-   "first_seen_at": "2026-12-22T08:15:56.534644+00:00",
-   "expires_at": "2026-12-23T15:37:16+00:00",
-   "decision": 0.93,
-   "priority": 7.724568,
-   "selection_reason": "Editorial importance; waiting 1.3h"
-  },
   {
    "id": "4fe5b42968931202",
    "item": {
@@ -5842,8 +5821,8 @@
    "first_seen_at": "2026-12-22T08:45:53.281646+00:00",
    "expires_at": "2026-12-23T20:32:23+00:00",
    "decision": 1.76,
-   "priority": 7.60667,
-   "selection_reason": "Time-sensitive story; waiting 0.8h"
+   "priority": 7.615136,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   },
   {
    "id": "d161ff3b4800ed59",
@@ -5876,8 +5855,8 @@
    "first_seen_at": "2026-12-22T07:45:52.823858+00:00",
    "expires_at": "2026-12-23T19:45:41+00:00",
    "decision": 1.49,
-   "priority": 7.557557,
-   "selection_reason": "Time-sensitive story; waiting 1.8h"
+   "priority": 7.566023,
+   "selection_reason": "Time-sensitive story; waiting 2.0h"
   },
   {
    "id": "cb635b6ff473741b",
@@ -5910,8 +5889,8 @@
    "first_seen_at": "2026-12-22T08:45:53.281646+00:00",
    "expires_at": "2026-12-23T20:45:15+00:00",
    "decision": 2.23,
-   "priority": 7.269293,
-   "selection_reason": "Editorial importance; waiting 0.8h"
+   "priority": 7.277759,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   },
   {
    "id": "080c65810699521d",
@@ -5944,8 +5923,8 @@
    "first_seen_at": "2026-12-22T09:01:32.644238+00:00",
    "expires_at": "2026-12-23T20:57:11+00:00",
    "decision": 1.78,
-   "priority": 7.108509,
-   "selection_reason": "Editorial importance"
+   "priority": 7.116975,
+   "selection_reason": "Editorial importance; waiting 0.7h"
   },
   {
    "id": "ec4fb7796c3bf4fb",
@@ -5978,8 +5957,8 @@
    "first_seen_at": "2026-12-22T08:15:56.534644+00:00",
    "expires_at": "2026-12-23T20:10:01+00:00",
    "decision": 1.42,
-   "priority": 7.014175,
-   "selection_reason": "Editorial importance; waiting 1.3h"
+   "priority": 7.022641,
+   "selection_reason": "Editorial importance; waiting 1.5h"
   }
  ],
  "details_queue": [],
@@ -6598,34 +6577,15 @@
   "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents": "2026-12-22T08:50:09.690162+00:00",
   "https://analyticsindiamag.com/ai-news/india-emerges-as-chatgpts-largest-market-with-12-billion-weekly-users-globally": "2026-12-22T09:01:32.644238+00:00",
   "https://arxiv.org/abs/2612.34628": "2026-12-22T09:16:01.865534+00:00",
-  "https://www.indiatoday.in/technology/news/story/whatsapp-under-antitrust-scanner-in-india-over-blocking-rival-ai-chatbots-3066642-2026-12-22": "2026-12-22T09:31:15.412724+00:00"
+  "https://www.indiatoday.in/technology/news/story/whatsapp-under-antitrust-scanner-in-india-over-blocking-rival-ai-chatbots-3066642-2026-12-22": "2026-12-22T09:31:15.412724+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers": "2026-12-22T09:45:53.162280+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 39
+  "takes": 40
  },
  "triage": {
-  "2e1942605f290239": {
-   "imp": 0.41,
-   "ai": 0.8,
-   "ts": "2026-12-14T09:45:51.330217+00:00"
-  },
-  "25adbe9764f145f3": {
-   "imp": 0.69,
-   "ai": 0.09,
-   "ts": "2026-12-14T09:45:51.330217+00:00"
-  },
-  "ff5e574b5721ae6a": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-14T09:45:51.330217+00:00"
-  },
-  "af7a10658097f826": {
-   "imp": 0.23,
-   "ai": 0.08,
-   "ts": "2026-12-14T09:45:51.330217+00:00"
-  },
   "aa5efa9b8ac39dbd": {
    "imp": 0.47,
    "ai": 0.27,
@@ -28165,6 +28125,41 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-22T09:31:15.412724+00:00"
+  },
+  "b2ccb8ffd5902b2e": {
+   "imp": 1.52,
+   "ai": null,
+   "ts": "2026-12-22T09:45:53.162280+00:00"
+  },
+  "dc9af4cc2f1867ac": {
+   "imp": 0.22,
+   "ai": 0.15,
+   "ts": "2026-12-22T09:45:53.162280+00:00"
+  },
+  "73102e36239912d9": {
+   "imp": 0.14,
+   "ai": 0.44,
+   "ts": "2026-12-22T09:45:53.162280+00:00"
+  },
+  "5b03c4e6611e580b": {
+   "imp": 1.27,
+   "ai": null,
+   "ts": "2026-12-22T09:45:53.162280+00:00"
+  },
+  "c8599101a9fcf1a9": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T09:45:53.162280+00:00"
+  },
+  "4a6398d58b1f6e01": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T09:45:53.162280+00:00"
+  },
+  "52888859c401364a": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-22T09:45:53.162280+00:00"
   }
  },
  "x_drafts": {
@@ -29588,6 +29583,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T09:31:15.412724+00:00"
+  },
+  "24aa129519d3e2f4": {
+   "headline": "Nvidia supplier Ibiden capacity booked through 2035",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
+   "post": "Nvidia supplier Ibiden has nearly fully booked its existing and planned production capacity through 2035, according to its chief executive officer.",
+   "takes": [
+    "Ten-year lock-ins mean little if tech shifts. Nvidia supplier Ibiden booked production through 2035.",
+    "Nvidia supplier Ibiden booked its production capacity through 2035. Most chip contracts rarely stretch past a few years.",
+    "Ibiden booked its capacity through 2035 to supply Nvidia, which points to steady orders. Whether those slots stay profitable through market shifts is unproven."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T09:45:53.162280+00:00"
   }
  }
 }
