@@ -1,10 +1,5 @@
 {
  "seen": {
-  "1b76b829a8e6dca1": "2026-12-15T08:01:24.883907+00:00",
-  "3246302667464476": "2026-12-15T08:01:24.883907+00:00",
-  "cc78a85c11657514": "2026-12-15T08:15:54.894701+00:00",
-  "9432656a66c2c798": "2026-12-15T08:15:54.894701+00:00",
-  "8e821ec4c27a7811": "2026-12-15T08:15:54.894701+00:00",
   "ea6d474e48589a03": "2026-12-15T08:31:06.819231+00:00",
   "9bc937985726e204": "2026-12-15T08:31:06.819231+00:00",
   "9e607b2389e3bbc8": "2026-12-15T08:31:06.819231+00:00",
@@ -1724,7 +1719,16 @@
   "3a11543cdd86bb4d": "2026-12-22T07:45:52.823858+00:00",
   "ce126cba915203c7": "2026-12-22T07:45:52.823858+00:00",
   "dd60e0c9ce497169": "2026-12-22T07:45:52.823858+00:00",
-  "a9159418a1058706": "2026-12-22T07:45:52.823858+00:00"
+  "a9159418a1058706": "2026-12-22T07:45:52.823858+00:00",
+  "b3a773d1fb01cb65": "2026-12-22T08:15:56.534644+00:00",
+  "cdf16b51bf20d1fe": "2026-12-22T08:15:56.534644+00:00",
+  "58f181fe6d8961b9": "2026-12-22T08:15:56.534644+00:00",
+  "9e13b62f23f3a8d0": "2026-12-22T08:15:56.534644+00:00",
+  "6fd435539b5cda51": "2026-12-22T08:15:56.534644+00:00",
+  "fecfc38924879b05": "2026-12-22T08:15:56.534644+00:00",
+  "6e4cfe585e613ea7": "2026-12-22T08:15:56.534644+00:00",
+  "90b1227e16f1e528": "2026-12-22T08:15:56.534644+00:00",
+  "b63b4061ba14c87c": "2026-12-22T08:15:56.534644+00:00"
  },
  "covered": [
   {
@@ -2716,11 +2720,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4123085335908360?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "DeepSeek V4.1 Flash scores high on cyber offence benchmark",
+   "ts": "2026-12-22T08:15:56.534644+00:00",
+   "importance": 9,
+   "decision": 2.04,
+   "support": 0.75,
+   "post": "DeepSeek-V4.1-Flash-1214 has scored 33.43 out of 100 on cyber offence in an evaluation by US cybersecurity startup Thought, according to a South China Morning Post report.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 33
+  "count": 34
  },
  "pages": {
   "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/": {
@@ -5719,6 +5734,108 @@
  },
  "pending": [
   {
+   "id": "7e9f4ab21648cfbe",
+   "item": {
+    "id": "7e9f4ab21648cfbe",
+    "title": "20 小时 AI 迭代对标 20 年行业进展，逆矩阵发布自研芯片设计框架 PhysisSilicon",
+    "url": "https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "基于与多家芯片公司的合作，逆矩阵正式发布 PhysisSilicon，一套基于世界模型、面向半导体器件设计与仿真的递归自我改进（RSI）框架。在逆矩阵看来，世界模型的等号右边是物理AI，而非单单只是具身智能。 物理 AI 基座模型能够成为跨越不同物理场景的通用引擎。 从具身智能中的灵巧操作，到半导体器件中精确的电学响应预测，模型从真实世界中学到的物理先验，有望支撑不同尺度、不同精度要求下的物理建模与设计优化。 这项技术瞄准了半导体产业长期面临的研发难题。随着器件性能要求不断提升，设计参数与制造工艺之间的耦合日益复杂，如何在有限的研发周期内，找到兼顾性能、成本与可制造性的设计方案，成为半导体企业提升研发效率与产品竞争力的关键。 12 月 17 日，逆矩阵在汇聚半导体产业链上下游头部企业的芯联资本 2026 投资人年会上首次展示了这一成果。目前，逆矩阵正与多家芯片公司合作，将世界模型引入功率器件研发流程，推动候选设计从仿真验证走向实际制造。 图01-芯联资本2026投资人年会现场 约 20 小时的自主迭代，对标行业 20 年间的性能进展 从客户提出产品规格到首批样品交付，半导体企业能否赶上客户的选型窗口，往往取决于工程师能多快找到符合要求的设计。以屏蔽栅沟槽功率器件（SGT MOSFET）为例，工程师既要降低导通电阻、减少电能损耗，又要保证器件耐压达标，并满足制造工艺的要求。 难点在于，在实际的优化过程中，工程师往往要同时调整 8 到 12 个连续参数。每改一轮设计，都要重复大量的计算和判断。下一组参数怎么选，很大程度上靠工程师的经验和反复试错。 在这次分层掺杂设计中，Physis…",
+    "published": "2026-12-22T05:47:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "routine",
+   "headline": "Inverse Matrix releases PhysisSilicon chip design framework",
+   "post": "Inverse Matrix has released PhysisSilicon, a recursive self-improvement framework based on world models for semiconductor device design and simulation.",
+   "editor_note": "Confirm the specific chip partners collaborating on the rollout of the PhysisSilicon framework.",
+   "tag": [
+    "Inverse Matrix"
+   ],
+   "region": "china",
+   "support": 0.94,
+   "published_at": "2026-12-22T05:47:00+00:00",
+   "first_seen_at": "2026-12-22T08:15:56.534644+00:00",
+   "expires_at": "2026-12-23T17:47:00+00:00",
+   "decision": 1.25,
+   "priority": 8.347712,
+   "selection_reason": "Editorial importance; China story, few accounts cover it"
+  },
+  {
+   "id": "c853afdc782b3265",
+   "item": {
+    "id": "c853afdc782b3265",
+    "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+    "url": "https://arxiv.org/abs/2612.34628",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: Microsoft Research. Authors: Xinglang Zhang, Hang Li, Donglin Bai. Upvotes: 43. Abstract: Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the w…",
+    "published": "2026-12-22T00:00:00+00:00",
+    "upvotes": 43,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34628.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Microsoft Research introduces Self-Managing Agent Teams framework",
+   "post": "Microsoft Research has introduced Self-Managing Agent Teams, where members share equal authority to organize work and update shared context. On ProgramBench, the framework outperformed 32-agent teams by 8.9 points at 43% lower cost.",
+   "editor_note": "Check whether the benchmark code and evaluation datasets for ProgramBench and SWE-sweep are publicly available.",
+   "tag": [
+    "Microsoft Research",
+    "Xinglang Zhang",
+    "Hang Li"
+   ],
+   "region": "global",
+   "support": 0.98,
+   "published_at": "2026-12-22T00:00:00+00:00",
+   "first_seen_at": "2026-12-22T08:15:56.534644+00:00",
+   "expires_at": "2026-12-26T00:00:00+00:00",
+   "decision": 1.23,
+   "priority": 8.323899,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "24aa129519d3e2f4",
+   "item": {
+    "id": "24aa129519d3e2f4",
+    "title": "Nvidia Supplier Ibiden’s Capacity Is Almost Fully Booked to 2035",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "Nvidia Corp. supplier Ibiden Co.’s existing and planned production capacity is nearly fully booked through 2035, according to its chief executive officer, who stressed that AI hardware demand remains strong despite recent market volatility.",
+    "published": "2026-12-22T03:37:16+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "routine",
+   "headline": "Nvidia supplier Ibiden capacity booked through 2035",
+   "post": "Nvidia supplier Ibiden has nearly fully booked its existing and planned production capacity through 2035, according to its chief executive officer.",
+   "editor_note": "Check if specific production expansion plans were disclosed alongside the booking timeline.",
+   "tag": [
+    "Ibiden",
+    "Nvidia"
+   ],
+   "region": "global",
+   "support": 0.99,
+   "published_at": "2026-12-22T03:37:16+00:00",
+   "first_seen_at": "2026-12-22T08:15:56.534644+00:00",
+   "expires_at": "2026-12-23T15:37:16+00:00",
+   "decision": 0.93,
+   "priority": 7.680984,
+   "selection_reason": "Editorial importance"
+  },
+  {
    "id": "d161ff3b4800ed59",
    "item": {
     "id": "d161ff3b4800ed59",
@@ -5749,22 +5866,57 @@
    "first_seen_at": "2026-12-22T07:45:52.823858+00:00",
    "expires_at": "2026-12-23T19:45:41+00:00",
    "decision": 1.49,
-   "priority": 7.505517,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.513972,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
+  },
+  {
+   "id": "ec4fb7796c3bf4fb",
+   "item": {
+    "id": "ec4fb7796c3bf4fb",
+    "title": "Cognizant Launches Oracle Finance Service With OpenAI Models",
+    "url": "https://analyticsindiamag.com/ai-news/cognizant-launches-oracle-finance-service-with-openai-models",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768567391647-85d0b0b8-7ab8-4a6c-a017-4feadda93537-bajpww.webp",
+    "snippet": "Cognizant has launched a service to integrate OpenAI models into Oracle's enterprise finance applications and automate tasks across financial workflows. Called Agentic Finance Transformation for Oracle, the offering is part of Cognizant's Frontier Finance Suite. It combines Oracle Applications, Oracle Cloud Infrastructure (OCI) capabilities and OpenAI models available through Oracle Marketplace. T…",
+    "published": "2026-12-22T08:10:01+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Cognizant launches Oracle finance service with OpenAI models",
+   "post": "Cognizant has launched Agentic Finance Transformation for Oracle to integrate OpenAI models into Oracle enterprise finance applications and automate financial workflows.",
+   "editor_note": "Verify availability details and pricing structure for the new Cognizant finance service.",
+   "tag": [
+    "Cognizant",
+    "OpenAI",
+    "Oracle"
+   ],
+   "region": "global",
+   "support": 0.99,
+   "published_at": "2026-12-22T08:10:01+00:00",
+   "first_seen_at": "2026-12-22T08:15:56.534644+00:00",
+   "expires_at": "2026-12-23T20:10:01+00:00",
+   "decision": 1.42,
+   "priority": 6.97059,
+   "selection_reason": "Editorial importance"
   }
  ],
- "details_queue": [],
+ "details_queue": [
+  {
+   "url": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents",
+   "source": "South China Morning Post",
+   "kind": "takes",
+   "title": "DeepSeek’s new open-weight AI model beats rivals, is able to hack systems for 23 US cents",
+   "summary": "DeepSeek’s latest open-weight artificial intelligence (AI) model has ranked as the most powerful model in the world for its cyber hacking capabilities such as compromising multiple IT systems for as little as 23 US cents, according to a new industry benchmark. DeepSeek-V4.1-Flash-1214, released last week, scored 33.43 out of 100 on cyber offence in the evaluation by US cybersecurity start-up Thoug…",
+   "queued_at": "2026-12-22T08:15:56.534644+00:00",
+   "long": true,
+   "attempts": 1
+  }
+ ],
  "details_done": {
-  "https://arxiv.org/abs/2612.05429": "2026-12-08T02:45:52.096910+00:00",
-  "https://analyticsindiamag.com/ai-news/simaai-says-it-can-cut-physical-ai-development-from-months-to-a-day": "2026-12-08T03:30:58.544196+00:00",
-  "https://36kr.com/newsflashes/4103095220225799?f=rss": "2026-12-08T04:45:47.840484+00:00",
-  "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html": "2026-12-08T05:31:02.243687+00:00",
-  "https://36kr.com/newsflashes/4103159631644420?f=rss": "2026-12-08T06:31:04.888546+00:00",
-  "https://entrackr.com/snippets/mgs-ventures-invests-rs-325-cr-in-industrial-ai-startup-clarc-ai-12876209": "2026-12-08T06:45:58.311657+00:00",
-  "https://36kr.com/newsflashes/4103145364064003?f=rss": "2026-12-08T07:01:15.459882+00:00",
-  "https://36kr.com/newsflashes/4103168819807750?f=rss": "2026-12-08T07:15:43.293911+00:00",
-  "https://www.medianama.com/2026/12/223-madras-hc-ganesan-prabhus-personality-rights-ai": "2026-12-08T07:45:49.144714+00:00",
-  "https://analyticsindiamag.com/ai-news/emergent-launches-ai-agents-to-help-smbs-create-videos-and-manage-social-media": "2026-12-08T08:01:16.407011+00:00",
   "https://36kr.com/newsflashes/4103298711258889?f=rss": "2026-12-08T08:21:42.424646+00:00",
   "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html": "2026-12-08T08:31:01.718692+00:00",
   "https://36kr.com/newsflashes/4103283688130056?f=rss": "2026-12-08T08:45:48.005439+00:00",
@@ -6384,36 +6536,6 @@
   "takes": 33
  },
  "triage": {
-  "15780bf7c202f774": {
-   "imp": 0.25,
-   "ai": 0.04,
-   "ts": "2026-12-14T08:15:48.083052+00:00"
-  },
-  "a0d885162cdf8c9a": {
-   "imp": 2.07,
-   "ai": 0.93,
-   "ts": "2026-12-14T08:15:48.083052+00:00"
-  },
-  "6f7bb9291678b48a": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-14T08:15:48.083052+00:00"
-  },
-  "a752ebc32e94e1b0": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-12-14T08:15:48.083052+00:00"
-  },
-  "d9577fd24e480e0f": {
-   "imp": 0.13,
-   "ai": 0.02,
-   "ts": "2026-12-14T08:15:48.083052+00:00"
-  },
-  "13d90ab07081a526": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-14T08:15:48.083052+00:00"
-  },
   "53fe3ff293850b74": {
    "imp": 0.7,
    "ai": 0.55,
@@ -27963,6 +28085,66 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-22T08:01:19.862164+00:00"
+  },
+  "6e4cfe585e613ea7": {
+   "imp": 0.34,
+   "ai": 0.84,
+   "ts": "2026-12-22T08:15:56.534644+00:00"
+  },
+  "cdf16b51bf20d1fe": {
+   "imp": 1.71,
+   "ai": 0.92,
+   "ts": "2026-12-22T08:15:56.534644+00:00"
+  },
+  "fecfc38924879b05": {
+   "imp": 0.65,
+   "ai": 0.8,
+   "ts": "2026-12-22T08:15:56.534644+00:00"
+  },
+  "ac424a087adeebbf": {
+   "imp": 0.15,
+   "ai": 0.04,
+   "ts": "2026-12-22T08:15:56.534644+00:00"
+  },
+  "9e13b62f23f3a8d0": {
+   "imp": 1.55,
+   "ai": 0.99,
+   "ts": "2026-12-22T08:15:56.534644+00:00"
+  },
+  "90b1227e16f1e528": {
+   "imp": 0.16,
+   "ai": 0.83,
+   "ts": "2026-12-22T08:15:56.534644+00:00"
+  },
+  "ec4fb7796c3bf4fb": {
+   "imp": 1.42,
+   "ai": 0.98,
+   "ts": "2026-12-22T08:15:56.534644+00:00"
+  },
+  "58f181fe6d8961b9": {
+   "imp": 1.57,
+   "ai": 0.99,
+   "ts": "2026-12-22T08:15:56.534644+00:00"
+  },
+  "e594b82d00ee2ecb": {
+   "imp": 0.47,
+   "ai": 0.05,
+   "ts": "2026-12-22T08:15:56.534644+00:00"
+  },
+  "45a8771f6b57ed93": {
+   "imp": 0.21,
+   "ai": 0.01,
+   "ts": "2026-12-22T08:15:56.534644+00:00"
+  },
+  "628fbef27a76c79d": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-22T08:15:56.534644+00:00"
+  },
+  "b3a773d1fb01cb65": {
+   "imp": 1.87,
+   "ai": 0.83,
+   "ts": "2026-12-22T08:15:56.534644+00:00"
   }
  },
  "x_drafts": {
@@ -29298,6 +29480,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T07:45:52.823858+00:00"
+  },
+  "b63b4061ba14c87c": {
+   "headline": "DeepSeek V4.1 Flash scores high on cyber offence benchmark",
+   "url": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents",
+   "post": "DeepSeek-V4.1-Flash-1214 has scored 33.43 out of 100 on cyber offence in an evaluation by US cybersecurity startup Thought, according to a South China Morning Post report.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T08:15:56.534644+00:00"
   }
  }
 }
