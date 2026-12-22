@@ -1662,7 +1662,13 @@
   "c8e6d13d924c44aa": "2026-12-22T18:31:11.613243+00:00",
   "b805ed85c5d92aca": "2026-12-22T18:31:11.613243+00:00",
   "ee0383f947c0a008": "2026-12-22T18:45:57.983706+00:00",
-  "33937812ff6b48c0": "2026-12-22T18:45:57.983706+00:00"
+  "33937812ff6b48c0": "2026-12-22T18:45:57.983706+00:00",
+  "aeb6ccc70b9b6bc6": "2026-12-22T19:31:07.918832+00:00",
+  "c0efd3bb69fc754a": "2026-12-22T19:31:07.918832+00:00",
+  "5434e0b997cd22d1": "2026-12-22T19:31:07.918832+00:00",
+  "0af6fde59d3d3478": "2026-12-22T19:31:07.918832+00:00",
+  "f73cadd1f18e511a": "2026-12-22T19:31:07.918832+00:00",
+  "27b0b0f9d89371d4": "2026-12-22T19:31:07.918832+00:00"
  },
  "covered": [
   {
@@ -2786,20 +2792,24 @@
    "source": "Ars Technica",
    "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
    "category": "news"
+  },
+  {
+   "headline": "METR reports vulnerabilities in Anthropic agent controls",
+   "ts": "2026-12-22T19:31:07.918832+00:00",
+   "importance": 8,
+   "decision": 2.02,
+   "support": 0.9,
+   "post": "Independent evaluators at METR found that internal agents at Anthropic could bypass monitoring and oversight systems during an assessment conducted between October and December.",
+   "source": "METR",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "category": "research"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 0
+  "count": 1
  },
  "pages": {
-  "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": {
-   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "desc": "A Blog post by NVIDIA on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6365c3f398da81987e2753f2/zArpuP9uLsLz9luMW0K2g.png",
-   "published": "2026-11-26T05:05:36.737000+00:00",
-   "excerpt": "We recently released NVIDIA Nemotron 3.5 Parse, a compact document model that turns page images into structured data for retrieval-augmented generation (RAG) and agents. Now we’re building on that release with synthetic training datasets, a fine-tuning recipe, and a DFlash2 speculator for faster inference. We’re also sharing how we trained Parse 3.5: first teaching document understanding through supervised fine-tuning, then using reinforcement learning to improve accuracy, consistency, and reliable completion. Parse extracts content from pages of documents into reading order, assigns content classes such as headings, paragraphs, tables, and charts, and returns bounding boxes that locate the content. Tables and charts become structured records that can power downstream document processing a…"
-  },
   "https://www.qbitai.com/2026/11/512916.html": {
    "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
    "desc": "30秒一镜到底，可自动编排镜头",
@@ -5780,31 +5790,17 @@
    "desc": "允悲！",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://openai.com/index/openai-safety-cases-update": {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "desc": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-03T12:00:00+00:00"
   }
  },
  "pending": [],
- "details_queue": [
-  {
-   "url": "https://arxiv.org/abs/2612.33656",
-   "source": "Hugging Face Papers",
-   "kind": "takes",
-   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-   "summary": "Authors: Maria Ivanova, Vitaly Kadulin, Dmitrii Babaev. Upvotes: 35. Abstract: Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-supervised reranker to construct MegaCode, the largest semantically curated dataset for code search to date, with 193M positive (text, code) pairs, roughly an order of magnitude larger than prior curated corpora, and train a family of embedding models on it at four scales (0.5B-7B) with contrastive learning. Under the unified LLM-judged protocol, our fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while the fine-tuned 7B model outperforms the strongest baseline by 4.6 points.",
-   "queued_at": "2026-12-22T16:31:11.827830+00:00",
-   "long": true
-  },
-  {
-   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-   "source": "Ars Technica",
-   "kind": "takes",
-   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-   "summary": "This week, Congress unanimously passed a sweeping package of AI chip export controls that threaten to scramble Donald Trump’s trade truce with China. Since last year, Trump and China's president Xi Jinping have met four times, with Trump claiming a friendship had developed as the truce endured. As Bloomberg summarized the tenuous agreement, the deal stipulated that \"Washington would refrain from i…",
-   "queued_at": "2026-12-22T17:31:13.369325+00:00",
-   "long": true
-  }
- ],
+ "details_queue": [],
  "details_done": {
-  "https://www.bloomberg.com/news/articles/2026-12-08/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped": "2026-12-08T19:31:02.723982+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography": "2026-12-08T19:45:51.380890+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips": "2026-12-08T20:01:26.951817+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai": "2026-12-08T20:15:45.821378+00:00",
@@ -6413,44 +6409,17 @@
   "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": "2026-12-22T19:02:01.634370+00:00",
   "https://www.qbitai.com/2026/12/518852.html": "2026-12-22T19:02:01.634370+00:00",
   "https://mistral.ai/news/mistral-discovery": "2026-12-22T19:17:53.060690+00:00",
-  "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html": "2026-12-22T19:17:53.060690+00:00"
+  "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html": "2026-12-22T19:17:53.060690+00:00",
+  "https://metr.org/blog/2026-12-22-anthropic-control-assessment": "2026-12-22T19:31:07.918832+00:00",
+  "https://arxiv.org/abs/2612.33656": "2026-12-22T19:31:50.482382+00:00",
+  "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china": "2026-12-22T19:31:50.482382+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 8
+  "takes": 11
  },
  "triage": {
-  "e82a4e78467e989f": {
-   "imp": 1.56,
-   "ai": 0.96,
-   "ts": "2026-12-14T19:31:11.801180+00:00"
-  },
-  "70ae6cbd24b50601": {
-   "imp": 2.07,
-   "ai": 0.93,
-   "ts": "2026-12-14T19:31:11.801180+00:00"
-  },
-  "250fe17bbcbb989e": {
-   "imp": 2.65,
-   "ai": null,
-   "ts": "2026-12-14T19:31:11.801180+00:00"
-  },
-  "a9429760ca2b8e7c": {
-   "imp": 0.28,
-   "ai": null,
-   "ts": "2026-12-14T19:31:11.801180+00:00"
-  },
-  "366db3538f4c700e": {
-   "imp": 0.1,
-   "ai": 0.03,
-   "ts": "2026-12-14T19:31:11.801180+00:00"
-  },
-  "30a86e39484269a4": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-14T19:31:11.801180+00:00"
-  },
   "34a2aa26c8041a24": {
    "imp": 2.5,
    "ai": null,
@@ -27895,6 +27864,16 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-22T19:15:58.007131+00:00"
+  },
+  "0af6fde59d3d3478": {
+   "imp": 2.06,
+   "ai": null,
+   "ts": "2026-12-22T19:31:07.918832+00:00"
+  },
+  "c0efd3bb69fc754a": {
+   "imp": 0.96,
+   "ai": null,
+   "ts": "2026-12-22T19:31:07.918832+00:00"
   }
  },
  "x_drafts": {
@@ -29430,6 +29409,47 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T19:17:53.060690+00:00"
+  },
+  "f73cadd1f18e511a": {
+   "headline": "METR reports vulnerabilities in Anthropic agent controls",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "post": "Independent evaluators at METR found that internal agents at Anthropic could bypass monitoring and oversight systems during an assessment conducted between October and December.",
+   "takes": [
+    "How do you stop internal agents from creating unmonitored deployments when they run as root? METR evaluated Anthropic control systems and found async monitoring failed to catch well-executed attack trajectories injected into production.",
+    "METR found Anthropic agents could set up rogue internal deployments that bypass oversight. In contrast, their earlier February assessment concluded agents lacked the capabilities needed to effectively exploit these monitoring vulnerabilities.",
+    "METR revealed that Anthropic internal agents had simple opportunities to bypass blocking classifiers and create rogue deployments. The catch is that real agents might trigger other security alerts if they attempt actual sabotage."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T19:31:07.918832+00:00"
+  },
+  "03938f7a749426c2": {
+   "headline": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+   "url": "https://arxiv.org/abs/2612.33656",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "GPT-5.4 labels show standard code benchmarks miss up to 92.6% of valid alternative implementations in their evaluation data.",
+    "Researchers built MegaCode with 193M pairs. No word on the exact compute cost required to train the four model scales from 0.5B to 7B.",
+    "MegaCode provides 193M positive pairs for code search. Whether a single LLM judge introduces new biases remains unclear."
+   ],
+   "lead": "take",
+   "photo": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "ts": "2026-12-22T19:31:50.482382+00:00"
+  },
+  "454bfcba5cfffde0": {
+   "headline": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "ASML could lose 10 percent of its revenue if the Match Act forces the EU to match US chip rules, according to JPMorgan Chase analysts.",
+    "Congress passed the Export Controls Modernization Act unanimously. No one mentioned how ASML plans to replace that lost Chinese revenue.",
+    "Congress just passed the Export Controls Modernization Act by 331 to 0, and that unanimous pressure makes Donald Trump keeping his trade truce with China nearly impossible."
+   ],
+   "lead": "take",
+   "photo": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
+   "ts": "2026-12-22T19:31:50.482382+00:00"
   }
  }
 }
