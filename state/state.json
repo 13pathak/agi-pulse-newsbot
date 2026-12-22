@@ -1,9 +1,5 @@
 {
  "seen": {
-  "fac46c37204928dc": "2026-12-15T09:45:55.308510+00:00",
-  "ba94b7dedc8358d3": "2026-12-15T09:45:55.308510+00:00",
-  "d5c5301f55781e8f": "2026-12-15T09:45:55.308510+00:00",
-  "e5acf8b1e2aabb7e": "2026-12-15T09:45:55.308510+00:00",
   "b6f0c9e2b566de8e": "2026-12-15T10:01:35.788948+00:00",
   "d5edb063bcb8a336": "2026-12-15T10:01:35.788948+00:00",
   "a8cb50f28481016c": "2026-12-15T10:01:35.788948+00:00",
@@ -1724,7 +1720,10 @@
   "5b03c4e6611e580b": "2026-12-22T09:45:53.162280+00:00",
   "b2ccb8ffd5902b2e": "2026-12-22T09:45:53.162280+00:00",
   "73102e36239912d9": "2026-12-22T09:45:53.162280+00:00",
-  "24aa129519d3e2f4": "2026-12-22T09:45:53.162280+00:00"
+  "24aa129519d3e2f4": "2026-12-22T09:45:53.162280+00:00",
+  "7ab8b02510350ce0": "2026-12-22T10:01:25.413894+00:00",
+  "fbea4e06250dc344": "2026-12-22T10:01:25.413894+00:00",
+  "4fe5b42968931202": "2026-12-22T10:01:25.413894+00:00"
  },
  "covered": [
   {
@@ -2793,11 +2792,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
    "category": "news"
+  },
+  {
+   "headline": "Malicious skills campaign infects AI agent directory",
+   "ts": "2026-12-22T10:01:25.413894+00:00",
+   "importance": 7,
+   "decision": 1.76,
+   "support": 0.98,
+   "post": "Attackers planted about 9,100 malicious skills in the skills.sh directory for AI agents. Installing one deploys Windows malware that targets browser passwords, cookies and cryptocurrency wallets.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 40
+  "count": 41
  },
  "pages": {
   "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": {
@@ -5793,38 +5803,6 @@
  },
  "pending": [
   {
-   "id": "4fe5b42968931202",
-   "item": {
-    "id": "4fe5b42968931202",
-    "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-    "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-    "source": "The Decoder",
-    "image": "",
-    "snippet": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The ar…",
-    "published": "2026-12-22T08:32:23+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Malicious skills campaign infects AI agent directory",
-   "post": "Attackers planted about 9,100 malicious skills in the skills.sh directory for AI agents. Installing one deploys Windows malware that targets browser passwords, cookies and cryptocurrency wallets.",
-   "editor_note": "Verify JFrog as the source of the finding and check if affected platforms have removed the malicious skills.",
-   "tag": [
-    "JFrog"
-   ],
-   "region": "global",
-   "support": 0.98,
-   "published_at": "2026-12-22T08:32:23+00:00",
-   "first_seen_at": "2026-12-22T08:45:53.281646+00:00",
-   "expires_at": "2026-12-23T20:32:23+00:00",
-   "decision": 1.76,
-   "priority": 7.615136,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
-  },
-  {
    "id": "d161ff3b4800ed59",
    "item": {
     "id": "d161ff3b4800ed59",
@@ -5855,8 +5833,42 @@
    "first_seen_at": "2026-12-22T07:45:52.823858+00:00",
    "expires_at": "2026-12-23T19:45:41+00:00",
    "decision": 1.49,
-   "priority": 7.566023,
-   "selection_reason": "Time-sensitive story; waiting 2.0h"
+   "priority": 7.575015,
+   "selection_reason": "Time-sensitive story; waiting 2.3h"
+  },
+  {
+   "id": "cb1b6cb745e25ba9",
+   "item": {
+    "id": "cb1b6cb745e25ba9",
+    "title": "腾讯首个金融Personal Agent将于12月底推出",
+    "url": "https://36kr.com/newsflashes/4123223877210115?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "据媒体报道，腾讯金融科技Agent策略产品负责人杨春雪透露，腾讯首个金融Personal Agent将于12月底推出，产品名为Rena览财。Rena览财曾以金融AI Agent的定位开放公测，此次正式发布的产品定位将升级为金融Personal Agent，并推出独立App，主要面向个人投资者。（财联社）",
+    "published": "2026-12-22T10:00:13+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Tencent to launch financial AI agent app in late December",
+   "post": "Tencent will launch a standalone financial AI agent app named Rena Lancai by the end of December for retail investors. The product upgrades a tool previously tested in public beta.",
+   "editor_note": "Confirm exact app store rollout date and availability details for Rena Lancai.",
+   "tag": [
+    "Tencent",
+    "Yang Chunxue"
+   ],
+   "region": "china",
+   "support": 0.85,
+   "published_at": "2026-12-22T10:00:13+00:00",
+   "first_seen_at": "2026-12-22T10:01:25.413894+00:00",
+   "expires_at": "2026-12-23T22:00:13+00:00",
+   "decision": 1.44,
+   "priority": 7.479441,
+   "selection_reason": "Editorial importance; China story, few accounts cover it"
   },
   {
    "id": "cb635b6ff473741b",
@@ -5889,8 +5901,8 @@
    "first_seen_at": "2026-12-22T08:45:53.281646+00:00",
    "expires_at": "2026-12-23T20:45:15+00:00",
    "decision": 2.23,
-   "priority": 7.277759,
-   "selection_reason": "Editorial importance; waiting 1.0h"
+   "priority": 7.286751,
+   "selection_reason": "Editorial importance; waiting 1.3h"
   },
   {
    "id": "080c65810699521d",
@@ -5923,8 +5935,8 @@
    "first_seen_at": "2026-12-22T09:01:32.644238+00:00",
    "expires_at": "2026-12-23T20:57:11+00:00",
    "decision": 1.78,
-   "priority": 7.116975,
-   "selection_reason": "Editorial importance; waiting 0.7h"
+   "priority": 7.125967,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   },
   {
    "id": "ec4fb7796c3bf4fb",
@@ -5957,8 +5969,8 @@
    "first_seen_at": "2026-12-22T08:15:56.534644+00:00",
    "expires_at": "2026-12-23T20:10:01+00:00",
    "decision": 1.42,
-   "priority": 7.022641,
-   "selection_reason": "Editorial importance; waiting 1.5h"
+   "priority": 7.031632,
+   "selection_reason": "Editorial importance; waiting 1.8h"
   }
  ],
  "details_queue": [],
@@ -6578,12 +6590,13 @@
   "https://analyticsindiamag.com/ai-news/india-emerges-as-chatgpts-largest-market-with-12-billion-weekly-users-globally": "2026-12-22T09:01:32.644238+00:00",
   "https://arxiv.org/abs/2612.34628": "2026-12-22T09:16:01.865534+00:00",
   "https://www.indiatoday.in/technology/news/story/whatsapp-under-antitrust-scanner-in-india-over-blocking-rival-ai-chatbots-3066642-2026-12-22": "2026-12-22T09:31:15.412724+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers": "2026-12-22T09:45:53.162280+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers": "2026-12-22T09:45:53.162280+00:00",
+  "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware": "2026-12-22T10:01:25.413894+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 40
+  "takes": 41
  },
  "triage": {
   "aa5efa9b8ac39dbd": {
@@ -28160,6 +28173,41 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-22T09:45:53.162280+00:00"
+  },
+  "cb1b6cb745e25ba9": {
+   "imp": 1.44,
+   "ai": 0.98,
+   "ts": "2026-12-22T10:01:25.413894+00:00"
+  },
+  "7ab8b02510350ce0": {
+   "imp": 0.86,
+   "ai": 0.97,
+   "ts": "2026-12-22T10:01:25.413894+00:00"
+  },
+  "fbea4e06250dc344": {
+   "imp": 0.14,
+   "ai": 0.31,
+   "ts": "2026-12-22T10:01:25.413894+00:00"
+  },
+  "c9db6156839687dc": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-22T10:01:25.413894+00:00"
+  },
+  "f8797462e2f46ccf": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-22T10:01:25.413894+00:00"
+  },
+  "289b35790f2992a6": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-22T10:01:25.413894+00:00"
+  },
+  "5f4c5c4f00ab0453": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-22T10:01:25.413894+00:00"
   }
  },
  "x_drafts": {
@@ -29596,6 +29644,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T09:45:53.162280+00:00"
+  },
+  "4fe5b42968931202": {
+   "headline": "Malicious skills campaign infects AI agent directory",
+   "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+   "post": "Attackers planted about 9,100 malicious skills in the skills.sh directory for AI agents. Installing one deploys Windows malware that targets browser passwords, cookies and cryptocurrency wallets.",
+   "takes": [
+    "JFrog discovered 9100 malicious packages on skills.sh stealing credentials, showing agent directories need code review.",
+    "JFrog found 9100 malicious packages on skills.sh. That changes threat models for developers using coding agents that pull dependencies automatically.",
+    "How do you audit directory leaderboards? JFrog says attackers pushed 9100 malicious packages to the top of skills.sh by faking install counts."
+   ],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/jfrog_research.png",
+   "ts": "2026-12-22T10:01:25.413894+00:00"
   }
  }
 }
