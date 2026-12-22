@@ -1,9 +1,5 @@
 {
  "seen": {
-  "601b37f5607ae096": "2026-12-14T23:46:02.034320+00:00",
-  "04162793280caec8": "2026-12-14T23:46:02.034320+00:00",
-  "b5cf15148aea1641": "2026-12-14T23:46:02.034320+00:00",
-  "15469cecd558f79a": "2026-12-14T23:46:02.034320+00:00",
   "8c4ecbf6155de881": "2026-12-15T00:01:28.579756+00:00",
   "613147135303e1a1": "2026-12-15T00:01:28.579756+00:00",
   "9e70abb82b50ceea": "2026-12-15T00:01:28.579756+00:00",
@@ -1736,7 +1732,11 @@
   "fc0a41f4b31493fd": "2026-12-21T23:16:10.956763+00:00",
   "a65f2d513a29476a": "2026-12-21T23:45:53.068079+00:00",
   "3202b04ce118be4f": "2026-12-21T23:45:53.068079+00:00",
-  "a5b3483409095f17": "2026-12-21T23:45:53.068079+00:00"
+  "a5b3483409095f17": "2026-12-21T23:45:53.068079+00:00",
+  "7f261ffd7950021b": "2026-12-22T00:01:27.897498+00:00",
+  "a218a5b239cfa62e": "2026-12-22T00:01:27.897498+00:00",
+  "c01ace4726bc00c9": "2026-12-22T00:01:27.897498+00:00",
+  "3c85a288c9e7f7dc": "2026-12-22T00:01:27.897498+00:00"
  },
  "covered": [
   {
@@ -2618,19 +2618,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4122608500461826?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Meta Muse AI agent faces compliance questions in India",
+   "ts": "2026-12-22T00:01:27.897498+00:00",
+   "importance": 8,
+   "decision": 2.47,
+   "support": 0.98,
+   "post": "Lawyers and policy experts are questioning open-ended data access, two-factor authentication and liability for Meta's WhatsApp assistant in India.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/technology/tech-news/trust-meta-muse-ai-agent-tests-india-consent-payment-rules-11797823838582.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 18
+  "count": 19
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/512498.html": {
-   "title": "华人计算机视觉泰斗二次创业！离开苹果下场，专注下一代空间与物理AI",
-   "desc": "复杂场景三维建模成本降至10美元以内",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/512515.html": {
    "title": "A社Tibo被曝加盟OpenAI！上市前离职三人组异地团圆",
    "desc": "OpenAI这下要有俩Tibo了",
@@ -5618,9 +5623,48 @@
    "desc": "Opus 5.6 (max) scores 65, up 10 points from Opus 5.5, and Opus 5.6 (xhigh) matches Claude Fable 5.2 (max) at ~10% of its Cost per Task and Sonnet 5.6 (max) scores 59, up 7 points from Sonnet 5.5",
    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8b221d9b841918cda4f74bb6df8fa6a1eae530c6-1254x1254.png?w=1200&auto=format",
    "published": "2026-12-21T00:00:00+00:00"
+  },
+  "https://www.anthropic.com/news/piloting-a-speed-limit": {
+   "title": "Piloting a speed limit on AI self-improvement",
+   "desc": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+   "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+   "published": "2026-12-21T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "02568edd5c6a3ae3",
+   "item": {
+    "id": "02568edd5c6a3ae3",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "source": "Anthropic",
+    "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+    "snippet": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+    "published": "2026-12-21T00:00:00+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Anthropic pilots fourteen day speed limit on self improvement",
+   "post": "Anthropic held a new frontier model back from capabilities research for 14 days to test a speed limit on self-improvement.",
+   "editor_note": "Verify the exact duration and purpose of the 14-day holdback from the primary Anthropic source material.",
+   "tag": [
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "first_seen_at": "2026-12-22T00:01:27.897498+00:00",
+   "expires_at": "2026-12-23T00:00:00+00:00",
+   "decision": 1.56,
+   "priority": 7.519491,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4102765133907720?f=rss": "2026-12-07T23:31:00.966557+00:00",
@@ -6231,89 +6275,15 @@
   "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": "2026-12-21T22:31:18.672795+00:00",
   "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk": "2026-12-21T23:01:25.997839+00:00",
   "https://www.businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12": "2026-12-21T23:17:47.206487+00:00",
-  "https://36kr.com/newsflashes/4122608500461826?f=rss": "2026-12-21T23:45:53.068079+00:00"
+  "https://36kr.com/newsflashes/4122608500461826?f=rss": "2026-12-21T23:45:53.068079+00:00",
+  "https://www.livemint.com/technology/tech-news/trust-meta-muse-ai-agent-tests-india-consent-payment-rules-11797823838582.html": "2026-12-22T00:01:27.897498+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 18
+  "takes": 19
  },
  "triage": {
-  "a08cddacceffcfb1": {
-   "imp": 0.38,
-   "ai": 0.21,
-   "ts": "2026-12-13T23:45:53.190852+00:00"
-  },
-  "3a4fe0dadfb03528": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-13T23:45:53.190852+00:00"
-  },
-  "2b87dd9f79b12de6": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-12-13T23:45:53.190852+00:00"
-  },
-  "ac2344210e0b1e49": {
-   "imp": 0.96,
-   "ai": 0.5,
-   "ts": "2026-12-13T23:45:53.190852+00:00"
-  },
-  "78a917523ae5b0a2": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-12-13T23:45:53.190852+00:00"
-  },
-  "3d3f97d87437960f": {
-   "imp": 0.09,
-   "ai": 0.01,
-   "ts": "2026-12-13T23:45:53.190852+00:00"
-  },
-  "520e26547b34ad7a": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-13T23:45:53.190852+00:00"
-  },
-  "a8b8482ce3dcc613": {
-   "imp": 0.27,
-   "ai": 0.06,
-   "ts": "2026-12-14T00:01:25.203115+00:00"
-  },
-  "ae4abe0b302e7943": {
-   "imp": 0.31,
-   "ai": 0.07,
-   "ts": "2026-12-14T00:01:25.203115+00:00"
-  },
-  "3e61c8979a49b9c4": {
-   "imp": 0.9,
-   "ai": 0.47,
-   "ts": "2026-12-14T00:01:25.203115+00:00"
-  },
-  "80f73ce53dec2cd4": {
-   "imp": 0.97,
-   "ai": null,
-   "ts": "2026-12-14T00:01:25.203115+00:00"
-  },
-  "3eafe209d293d6fc": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-14T00:01:25.203115+00:00"
-  },
-  "5cdfcf99f7130939": {
-   "imp": 0.2,
-   "ai": 0.04,
-   "ts": "2026-12-14T00:01:25.203115+00:00"
-  },
-  "b2e5c584658cc001": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-14T00:01:25.203115+00:00"
-  },
-  "49c72a471f19eeef": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-14T00:01:25.203115+00:00"
-  },
   "26d30290f16c44c6": {
    "imp": 1.5,
    "ai": 0.94,
@@ -27768,6 +27738,66 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-21T23:45:53.068079+00:00"
+  },
+  "c01ace4726bc00c9": {
+   "imp": 0.9,
+   "ai": 0.98,
+   "ts": "2026-12-22T00:01:27.897498+00:00"
+  },
+  "a218a5b239cfa62e": {
+   "imp": 2.75,
+   "ai": 0.99,
+   "ts": "2026-12-22T00:01:27.897498+00:00"
+  },
+  "3c85a288c9e7f7dc": {
+   "imp": 2.47,
+   "ai": 0.99,
+   "ts": "2026-12-22T00:01:27.897498+00:00"
+  },
+  "02568edd5c6a3ae3": {
+   "imp": 1.56,
+   "ai": null,
+   "ts": "2026-12-22T00:01:27.897498+00:00"
+  },
+  "7f261ffd7950021b": {
+   "imp": 2.67,
+   "ai": 0.99,
+   "ts": "2026-12-22T00:01:27.897498+00:00"
+  },
+  "c4d478f1f3a465c1": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-22T00:01:27.897498+00:00"
+  },
+  "5c24342650222ab2": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-22T00:01:27.897498+00:00"
+  },
+  "6e837dd15972cc97": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T00:01:27.897498+00:00"
+  },
+  "5744a76f5600a27c": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-22T00:01:27.897498+00:00"
+  },
+  "c2fc125886e3e1fe": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T00:01:27.897498+00:00"
+  },
+  "f39cea132f894eca": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-22T00:01:27.897498+00:00"
+  },
+  "a6718be3f2d74880": {
+   "imp": 0.04,
+   "ai": 0.0,
+   "ts": "2026-12-22T00:01:27.897498+00:00"
   }
  },
  "x_drafts": {
@@ -28953,6 +28983,18 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-21T23:45:53.068079+00:00"
+  },
+  "3c85a288c9e7f7dc": {
+   "headline": "Meta Muse AI agent faces compliance questions in India",
+   "url": "https://www.livemint.com/technology/tech-news/trust-meta-muse-ai-agent-tests-india-consent-payment-rules-11797823838582.html",
+   "post": "Lawyers and policy experts are questioning open-ended data access, two-factor authentication and liability for Meta's WhatsApp assistant in India.",
+   "takes": [
+    "Meta brought its personal AI agent Muse to iPhone users on WhatsApp in India on 16 December, but relying on a company-built safety layer called Sentinel without independent verification leaves major security questions open.",
+    "Meta launched Muse on WhatsApp in India on 16 December, but lawyers argue point-of-transaction approval fails DPDP Act standards."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T00:01:27.897498+00:00"
   }
  }
 }
