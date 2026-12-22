@@ -1,8 +1,5 @@
 {
  "seen": {
-  "f6e88480a5e15f69": "2026-12-15T14:45:59.120175+00:00",
-  "bc9ee935e1919a01": "2026-12-15T14:45:59.120175+00:00",
-  "0f26d434b0599756": "2026-12-15T14:45:59.120175+00:00",
   "d2e5e381a1adf89c": "2026-12-15T15:31:09.375153+00:00",
   "7b1a45eb0a6a905c": "2026-12-15T15:31:09.375153+00:00",
   "619b59dced51a36c": "2026-12-15T15:31:09.375153+00:00",
@@ -1682,7 +1679,9 @@
   "f393b0ca87a3c0de": "2026-12-22T14:31:13.029843+00:00",
   "9165cb53e2179cee": "2026-12-22T14:31:13.029843+00:00",
   "8c8a83199f47a46b": "2026-12-22T14:31:13.029843+00:00",
-  "e827669bacf91a6f": "2026-12-22T14:31:13.029843+00:00"
+  "e827669bacf91a6f": "2026-12-22T14:31:13.029843+00:00",
+  "32d0850393166b95": "2026-12-22T14:45:50.166549+00:00",
+  "4f1781f0ccba0930": "2026-12-22T14:45:50.166549+00:00"
  },
  "covered": [
   {
@@ -2806,11 +2805,22 @@
    "source": "The Economic Times",
    "url": "https://economictimes.indiatimes.com/tech/startups/israel-signs-780-million-deal-with-nebius-for-ai-computing-power/articleshow/136953697.cms",
    "category": "news"
+  },
+  {
+   "headline": "Google acknowledges AI search reduces website traffic",
+   "ts": "2026-12-22T14:45:50.166549+00:00",
+   "importance": 7,
+   "decision": 1.4,
+   "support": 0.97,
+   "post": "Google stated that AI search features are reducing user traffic to publisher websites. Representatives acknowledged the drop in click-through rates in a Google Cloud blog post.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 54
+  "count": 55
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512897.html": {
@@ -5804,38 +5814,6 @@
  },
  "pending": [
   {
-   "id": "4f1781f0ccba0930",
-   "item": {
-    "id": "4f1781f0ccba0930",
-    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-    "source": "The Verge",
-    "image": "",
-    "snippet": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
-    "published": "2026-12-22T13:27:18+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Google acknowledges AI search reduces website traffic",
-   "post": "Google stated that AI search features are reducing user traffic to publisher websites. Representatives acknowledged the drop in click-through rates in a Google Cloud blog post.",
-   "editor_note": "Confirm the original publication details of the deleted blog post before publishing.",
-   "tag": [
-    "Google"
-   ],
-   "region": "global",
-   "support": 0.97,
-   "published_at": "2026-12-22T13:27:18+00:00",
-   "first_seen_at": "2026-12-22T13:31:10.855318+00:00",
-   "expires_at": "2026-12-24T01:27:18+00:00",
-   "decision": 1.4,
-   "priority": 7.499613,
-   "selection_reason": "Time-sensitive story; waiting 1.0h"
-  },
-  {
    "id": "85451de35d0b6720",
    "item": {
     "id": "85451de35d0b6720",
@@ -5865,8 +5843,8 @@
    "first_seen_at": "2026-12-22T13:31:10.855318+00:00",
    "expires_at": "2026-12-24T00:54:47+00:00",
    "decision": 1.1,
-   "priority": 7.384559,
-   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 1.0h"
+   "priority": 7.393019,
+   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 1.2h"
   }
  ],
  "details_queue": [
@@ -5904,6 +5882,15 @@
    "title": "Israel signs $780 million deal with Nebius for AI computing power",
    "summary": "Israel has signed a six-year deal worth 2.6 billion shekels ($780 million) with AI cloud firm Nebius to provide advanced AI infrastructure services and computing power to",
    "queued_at": "2026-12-22T14:31:13.029843+00:00",
+   "long": true
+  },
+  {
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "source": "The Verge",
+   "kind": "takes",
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+   "queued_at": "2026-12-22T14:45:50.166549+00:00",
    "long": true
   }
  ],
@@ -6526,26 +6513,6 @@
   "takes": 50
  },
  "triage": {
-  "d0fd846f3363b84e": {
-   "imp": 2.13,
-   "ai": 0.95,
-   "ts": "2026-12-14T14:45:54.507428+00:00"
-  },
-  "f07c8424be37b803": {
-   "imp": 1.8,
-   "ai": null,
-   "ts": "2026-12-14T14:45:54.507428+00:00"
-  },
-  "604efc74468cbedf": {
-   "imp": 0.68,
-   "ai": null,
-   "ts": "2026-12-14T14:45:54.507428+00:00"
-  },
-  "cd4d3d7064c9ab7a": {
-   "imp": 1.61,
-   "ai": 0.83,
-   "ts": "2026-12-14T14:45:54.507428+00:00"
-  },
   "764fda784ae2921f": {
    "imp": 0.46,
    "ai": null,
@@ -28150,6 +28117,21 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-22T14:31:13.029843+00:00"
+  },
+  "32d0850393166b95": {
+   "imp": 0.29,
+   "ai": null,
+   "ts": "2026-12-22T14:45:50.166549+00:00"
+  },
+  "20967a0722a7a204": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-22T14:45:50.166549+00:00"
+  },
+  "4924c66842c597a7": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-22T14:45:50.166549+00:00"
   }
  },
  "x_drafts": {
@@ -29597,6 +29579,15 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T14:31:13.029843+00:00"
+  },
+  "4f1781f0ccba0930": {
+   "headline": "Google acknowledges AI search reduces website traffic",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "post": "Google stated that AI search features are reducing user traffic to publisher websites. Representatives acknowledged the drop in click-through rates in a Google Cloud blog post.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T14:45:50.166549+00:00"
   }
  }
 }
