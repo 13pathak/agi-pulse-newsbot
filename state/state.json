@@ -1725,7 +1725,9 @@
   "c63fcf613a3a8d0b": "2026-12-22T01:15:53.308563+00:00",
   "e19edd02e095ab58": "2026-12-22T01:15:53.308563+00:00",
   "8698dace01147848": "2026-12-22T01:15:53.308563+00:00",
-  "cca5eeaf4d7afb31": "2026-12-22T01:15:53.308563+00:00"
+  "cca5eeaf4d7afb31": "2026-12-22T01:15:53.308563+00:00",
+  "1fc7a40769aa4529": "2026-12-22T01:31:03.967805+00:00",
+  "5395d6f7165c4c6d": "2026-12-22T01:31:03.967805+00:00"
  },
  "covered": [
   {
@@ -2629,19 +2631,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4122651007160329?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia CEO Jensen Huang issues employee letter and apology",
+   "ts": "2026-12-22T01:31:03.967805+00:00",
+   "importance": 8,
+   "decision": 1.46,
+   "support": 0.9,
+   "post": "Nvidia CEO Jensen Huang issued a year-end letter to employees apologizing for past missteps and pledging increased board oversight. The company plans to restructure its compliance and security teams to protect its technology while maintaining support for open weight AI models.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4122651858407427?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 22
+  "count": 23
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/512515.html": {
-   "title": "A社Tibo被曝加盟OpenAI！上市前离职三人组异地团圆",
-   "desc": "OpenAI这下要有俩Tibo了",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/512538.html": {
    "title": "Anthropic还藏着2个最强模型…",
    "desc": "Fable5.2已经很旧了。",
@@ -5629,6 +5636,12 @@
    "desc": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
    "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
    "published": "2026-12-21T00:00:00+00:00"
+  },
+  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "desc": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-14T00:00:00+00:00"
   }
  },
  "pending": [
@@ -5676,13 +5689,45 @@
    "first_seen_at": "2026-12-22T01:15:53.308563+00:00",
    "expires_at": "2026-12-23T12:50:16+00:00",
    "decision": 1.86,
-   "priority": 7.608138,
+   "priority": 7.616921,
    "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "1c9692f315920718",
+   "item": {
+    "id": "1c9692f315920718",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "source": "OpenAI",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+    "snippet": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "published": "2026-12-21T00:00:00+00:00",
+    "images": true,
+    "category": "primary",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Hebbia integrates GPT-6.3 Astra for deal teams",
+   "post": "Hebbia integrated OpenAI's GPT-6.3 Astra model into its platform to assist financial deal teams with data analysis. According to the announcement, the system completes tasks in forty percent fewer steps.",
+   "editor_note": "Confirm the exact benchmark metrics and whether Hebbia is the exclusive launch partner for this version.",
+   "tag": [
+    "OpenAI",
+    "Hebbia"
+   ],
+   "region": "global",
+   "support": 0.53,
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "first_seen_at": "2026-12-22T01:31:03.967805+00:00",
+   "expires_at": "2026-12-23T00:00:00+00:00",
+   "decision": 1.54,
+   "priority": 6.481713,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://36kr.com/newsflashes/4102882328905473?f=rss": "2026-12-08T01:15:44.442051+00:00",
   "https://arxiv.org/abs/2612.05429": "2026-12-08T02:45:52.096910+00:00",
   "https://analyticsindiamag.com/ai-news/simaai-says-it-can-cut-physical-ai-development-from-months-to-a-day": "2026-12-08T03:30:58.544196+00:00",
   "https://36kr.com/newsflashes/4103095220225799?f=rss": "2026-12-08T04:45:47.840484+00:00",
@@ -6293,39 +6338,15 @@
   "https://www.livemint.com/technology/tech-news/trust-meta-muse-ai-agent-tests-india-consent-payment-rules-11797823838582.html": "2026-12-22T00:01:27.897498+00:00",
   "https://www.anthropic.com/news/piloting-a-speed-limit": "2026-12-22T00:15:51.518283+00:00",
   "https://36kr.com/newsflashes/4122642147102726?f=rss": "2026-12-22T00:32:44.158421+00:00",
-  "https://36kr.com/newsflashes/4122651007160329?f=rss": "2026-12-22T01:15:53.308563+00:00"
+  "https://36kr.com/newsflashes/4122651007160329?f=rss": "2026-12-22T01:15:53.308563+00:00",
+  "https://36kr.com/newsflashes/4122651858407427?f=rss": "2026-12-22T01:33:16.599144+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 22
+  "takes": 23
  },
  "triage": {
-  "44a9ec5c2af9d8d9": {
-   "imp": 0.37,
-   "ai": 0.11,
-   "ts": "2026-12-14T01:31:02.644768+00:00"
-  },
-  "d2ba5b21c09d14a3": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-14T01:31:02.644768+00:00"
-  },
-  "3db10b8f27dfd28a": {
-   "imp": 0.2,
-   "ai": 0.05,
-   "ts": "2026-12-14T01:31:02.644768+00:00"
-  },
-  "5b27478c91f77e84": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-14T01:31:02.644768+00:00"
-  },
-  "5a9de81300630a41": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-14T01:31:02.644768+00:00"
-  },
   "7fa0ddf0a4993f61": {
    "imp": 1.45,
    "ai": 0.97,
@@ -27850,6 +27871,41 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-22T01:15:53.308563+00:00"
+  },
+  "1fc7a40769aa4529": {
+   "imp": 2.49,
+   "ai": 0.97,
+   "ts": "2026-12-22T01:31:03.967805+00:00"
+  },
+  "1c9692f315920718": {
+   "imp": 1.54,
+   "ai": null,
+   "ts": "2026-12-22T01:31:03.967805+00:00"
+  },
+  "6464640d44471927": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T01:31:03.967805+00:00"
+  },
+  "7dc0341f027adde8": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T01:31:03.967805+00:00"
+  },
+  "5462e78df83cb922": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T01:31:03.967805+00:00"
+  },
+  "68f1f6bc287da333": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-22T01:31:03.967805+00:00"
+  },
+  "70227a5e2e2b68a2": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-22T01:31:03.967805+00:00"
   }
  },
  "x_drafts": {
@@ -29070,6 +29126,29 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T01:15:53.308563+00:00"
+  },
+  "5395d6f7165c4c6d": {
+   "headline": "Nvidia CEO Jensen Huang issues employee letter and apology",
+   "url": "https://36kr.com/newsflashes/4122651858407427?f=rss",
+   "post": "Nvidia CEO Jensen Huang issued a year-end letter to employees apologizing for past missteps and pledging increased board oversight. The company plans to restructure its compliance and security teams to protect its technology while maintaining support for open weight AI models.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T01:31:03.967805+00:00"
+  },
+  "8efa5070a02e9762": {
+   "headline": "英伟达CEO黄仁勋致信员工再次道歉，承诺重建信任并加强技术保护",
+   "url": "https://36kr.com/newsflashes/4122651858407427?f=rss",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Jensen Huang wrote an apology letter to Nvidia employees on December 21 and promised tighter security. Whether board oversight changes chip leaks remains unproven.",
+    "Jensen Huang issued another apology to Nvidia employees on December 21, and while promising better security sounds good, board changes rarely stop leaks.",
+    "Can a memo fix internal leaks? Nvidia CEO Jensen Huang sent an apology letter to staff on December 21 promising stricter board oversight."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T01:33:16.599144+00:00"
   }
  }
 }
