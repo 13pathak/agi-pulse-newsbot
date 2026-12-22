@@ -1656,7 +1656,14 @@
   "2439b5d51133b302": "2026-12-22T23:01:23.790033+00:00",
   "ea938a8a6c71a6a1": "2026-12-22T23:15:53.782024+00:00",
   "d1cdf53128d16e17": "2026-12-22T23:15:53.782024+00:00",
-  "21babb00ff7ff72f": "2026-12-22T23:15:53.782024+00:00"
+  "21babb00ff7ff72f": "2026-12-22T23:15:53.782024+00:00",
+  "e47b23cd6b8a629f": "2026-12-22T23:31:04.384654+00:00",
+  "6d50412226698d3b": "2026-12-22T23:31:04.384654+00:00",
+  "fc3b1c05e76daa82": "2026-12-22T23:31:04.384654+00:00",
+  "1f9e50c779ea639e": "2026-12-22T23:31:04.384654+00:00",
+  "c63a19f71acf8b0d": "2026-12-22T23:31:04.384654+00:00",
+  "2c5800b4477a7713": "2026-12-22T23:31:04.384654+00:00",
+  "8426a1b67f6dce7d": "2026-12-22T23:31:04.384654+00:00"
  },
  "covered": [
   {
@@ -2846,11 +2853,22 @@
    "source": "Epoch AI",
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "category": "research"
+  },
+  {
+   "headline": "Zuora shifts incident agent to Qwen3.6-27B",
+   "ts": "2026-12-22T23:31:04.384654+00:00",
+   "importance": 7,
+   "decision": 1.13,
+   "support": 0.98,
+   "post": "Zuora moved its incident-triage agent from Claude Sonnet 4.5 to Qwen3.6-27B. Using Amazon Bedrock AgentCore and SageMaker AI reinforcement learning, incident recall rose from 45.3% to 93.3% on live shadow traffic.",
+   "source": "AWS AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512972.html": {
@@ -6459,12 +6477,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china": "2026-12-22T20:45:56.064268+00:00",
   "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find": "2026-12-22T21:01:52.111764+00:00",
   "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment": "2026-12-22T22:15:56.889615+00:00",
-  "https://epoch.ai/data-insights/nvidia-euv-capacity-share": "2026-12-22T23:01:23.790033+00:00"
+  "https://epoch.ai/data-insights/nvidia-euv-capacity-share": "2026-12-22T23:01:23.790033+00:00",
+  "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": "2026-12-22T23:31:04.384654+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 16
+  "takes": 17
  },
  "triage": {
   "5f75ebb2fb5a4be2": {
@@ -27851,6 +27870,61 @@
    "imp": 0.04,
    "ai": 0.0,
    "ts": "2026-12-22T23:15:53.782024+00:00"
+  },
+  "fc3b1c05e76daa82": {
+   "imp": 0.87,
+   "ai": 0.34,
+   "ts": "2026-12-22T23:31:04.384654+00:00"
+  },
+  "c63a19f71acf8b0d": {
+   "imp": 0.57,
+   "ai": 0.97,
+   "ts": "2026-12-22T23:31:04.384654+00:00"
+  },
+  "1f9e50c779ea639e": {
+   "imp": 0.74,
+   "ai": 0.87,
+   "ts": "2026-12-22T23:31:04.384654+00:00"
+  },
+  "6d50412226698d3b": {
+   "imp": 1.0,
+   "ai": 0.92,
+   "ts": "2026-12-22T23:31:04.384654+00:00"
+  },
+  "2c5800b4477a7713": {
+   "imp": 0.37,
+   "ai": 0.78,
+   "ts": "2026-12-22T23:31:04.384654+00:00"
+  },
+  "47437134cb2dcc23": {
+   "imp": 0.33,
+   "ai": 0.06,
+   "ts": "2026-12-22T23:31:04.384654+00:00"
+  },
+  "e47b23cd6b8a629f": {
+   "imp": 2.09,
+   "ai": 0.98,
+   "ts": "2026-12-22T23:31:04.384654+00:00"
+  },
+  "8426a1b67f6dce7d": {
+   "imp": 1.13,
+   "ai": null,
+   "ts": "2026-12-22T23:31:04.384654+00:00"
+  },
+  "0920b82743ac002d": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-22T23:31:04.384654+00:00"
+  },
+  "d4dedcfec5191816": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T23:31:04.384654+00:00"
+  },
+  "11b90166735faa90": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T23:31:04.384654+00:00"
   }
  },
  "x_drafts": {
@@ -29492,6 +29566,19 @@
    "lead": "take",
    "photo": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
    "ts": "2026-12-22T23:01:23.790033+00:00"
+  },
+  "8426a1b67f6dce7d": {
+   "headline": "Zuora shifts incident agent to Qwen3.6-27B",
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "post": "Zuora moved its incident-triage agent from Claude Sonnet 4.5 to Qwen3.6-27B. Using Amazon Bedrock AgentCore and SageMaker AI reinforcement learning, incident recall rose from 45.3% to 93.3% on live shadow traffic.",
+   "takes": [
+    "Zuora boosted Qwen3.6-27B online P2 recall to 93.3% via Amazon Bedrock AgentCore and Amazon SageMaker AI, but shared no compute cost or GPU hours for the RL training run.",
+    "Prompt tuning and RL clearly work together, as Zuora showed when pushing Qwen3.6-27B from 45.3% to 93.3% online P2 recall with Amazon Bedrock AgentCore. Whether this transfers to code generation agents outside telemetry triage remains unproven.",
+    "How do you optimize an open-weight model for an on-call agent without human labels? Zuora used production traces to fine-tune Qwen3.6-27B on Amazon SageMaker AI and Amazon Bedrock AgentCore, raising online P2 incident recall from 45.3% to 93.3%."
+   ],
+   "lead": "take",
+   "photo": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22462-1.png",
+   "ts": "2026-12-22T23:31:04.384654+00:00"
   }
  }
 }
