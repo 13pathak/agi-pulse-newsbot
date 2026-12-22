@@ -1687,20 +1687,15 @@
   "87a1225ed45e75e2": "2026-12-22T13:15:53.588863+00:00",
   "78663e2482266faf": "2026-12-22T13:31:10.855318+00:00",
   "acec65512da5432f": "2026-12-22T13:31:10.855318+00:00",
-  "722769402cb5b21b": "2026-12-22T13:31:10.855318+00:00"
+  "722769402cb5b21b": "2026-12-22T13:31:10.855318+00:00",
+  "bf6b86a84ef46503": "2026-12-22T14:01:26.384712+00:00",
+  "7ea9dfff3584cf73": "2026-12-22T14:01:26.384712+00:00",
+  "bb7d1ad33bac53c8": "2026-12-22T14:01:26.384712+00:00",
+  "b59bd5503832df28": "2026-12-22T14:01:26.384712+00:00",
+  "aff98a6cfd4f23de": "2026-12-22T14:01:26.384712+00:00",
+  "8623c0de10b7b597": "2026-12-22T14:01:26.384712+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI models write inference code for Etched chips",
-   "ts": "2026-12-20T14:01:16.913241+00:00",
-   "importance": 7,
-   "decision": 1.85,
-   "support": 0.94,
-   "post": "OpenAI models wrote inference code for Etched chips within twenty eight hours. The generated code reached ninety seven percent of estimated performance for a single operation.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-   "category": "news"
-  },
   {
    "headline": "Stanford study finds rising restrictions in terms of service",
    "ts": "2026-12-20T16:01:15.897724+00:00",
@@ -2800,11 +2795,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/hcltech-launches-amd-ai-factory-hub-in-chennai",
    "category": "news"
+  },
+  {
+   "headline": "Indian nonprofit challenges Meta Muse on WhatsApp",
+   "ts": "2026-12-22T14:01:26.384712+00:00",
+   "importance": 8,
+   "decision": 2.56,
+   "support": 0.9,
+   "post": "An Indian nonprofit has asked the competition regulator to block Meta from integrating its Muse AI assistant on WhatsApp unless rival AI tools are permitted.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 52
+  "count": 53
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512828.html": {
@@ -5826,8 +5832,8 @@
    "first_seen_at": "2026-12-22T13:31:10.855318+00:00",
    "expires_at": "2026-12-24T01:27:18+00:00",
    "decision": 1.4,
-   "priority": 7.473414,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.482381,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "85451de35d0b6720",
@@ -5859,8 +5865,8 @@
    "first_seen_at": "2026-12-22T13:31:10.855318+00:00",
    "expires_at": "2026-12-24T00:54:47+00:00",
    "decision": 1.1,
-   "priority": 7.35836,
-   "selection_reason": "Editorial importance; China story, few accounts cover it"
+   "priority": 7.367327,
+   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 0.5h"
   }
  ],
  "details_queue": [
@@ -5881,10 +5887,18 @@
    "summary": "HCLTech has launched an AMD AI Factory Hub in Chennai, where enterprises can test and validate AI infrastructure before deploying workloads at scale. The hub combines HCLTech's AI Factory with AMD Instinct GPUs, AMD Ryzen AI CPUs, AMD EPYC CPUs and the AMD ROCm open software ecosystem. Enterprises can use the facility to evaluate different deployment approaches and optimise their AI workloads. The…",
    "queued_at": "2026-12-22T13:31:10.855318+00:00",
    "long": true
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "source": "TechCrunch",
+   "kind": "takes",
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "queued_at": "2026-12-22T14:01:26.384712+00:00",
+   "long": true
   }
  ],
  "details_done": {
-  "https://arxiv.org/abs/2612.11533": "2026-12-08T14:01:21.844133+00:00",
   "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us": "2026-12-08T16:01:15.987244+00:00",
   "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry": "2026-12-08T16:15:48.564167+00:00",
   "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": "2026-12-08T16:32:53.207357+00:00",
@@ -6503,31 +6517,6 @@
   "takes": 50
  },
  "triage": {
-  "1bf49208bd1b174e": {
-   "imp": 2.57,
-   "ai": 0.98,
-   "ts": "2026-12-14T14:01:26.056835+00:00"
-  },
-  "87cd6977f28de7d7": {
-   "imp": 1.03,
-   "ai": 0.76,
-   "ts": "2026-12-14T14:01:26.056835+00:00"
-  },
-  "ab1eaa3d909437d2": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-12-14T14:01:26.056835+00:00"
-  },
-  "80830e8e0009cdb8": {
-   "imp": 0.37,
-   "ai": 0.08,
-   "ts": "2026-12-14T14:01:26.056835+00:00"
-  },
-  "38f288f65c801e7e": {
-   "imp": 0.2,
-   "ai": 0.04,
-   "ts": "2026-12-14T14:01:26.056835+00:00"
-  },
   "2961f5e6ff689dc3": {
    "imp": 0.84,
    "ai": 0.22,
@@ -28112,22 +28101,44 @@
    "imp": 1.21,
    "ai": 0.94,
    "ts": "2026-12-22T13:45:56.753896+00:00"
+  },
+  "bb7d1ad33bac53c8": {
+   "imp": 0.79,
+   "ai": null,
+   "ts": "2026-12-22T14:01:26.384712+00:00"
+  },
+  "bf6b86a84ef46503": {
+   "imp": 1.18,
+   "ai": null,
+   "ts": "2026-12-22T14:01:26.384712+00:00"
+  },
+  "b59bd5503832df28": {
+   "imp": 0.47,
+   "ai": null,
+   "ts": "2026-12-22T14:01:26.384712+00:00"
+  },
+  "aff98a6cfd4f23de": {
+   "imp": 0.12,
+   "ai": null,
+   "ts": "2026-12-22T14:01:26.384712+00:00"
+  },
+  "ea8b50a0a8c5d306": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-22T14:01:26.384712+00:00"
+  },
+  "96ff2088c1f13596": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-22T14:01:26.384712+00:00"
+  },
+  "92a56d26999c14c8": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-22T14:01:26.384712+00:00"
   }
  },
  "x_drafts": {
-  "09001d9677189f6e": {
-   "headline": "OpenAI models write inference code for Etched chips",
-   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-   "post": "OpenAI models wrote inference code for Etched chips within twenty eight hours. The generated code reached ninety seven percent of estimated performance for a single operation.",
-   "takes": [
-    "OpenAI had models write inference code for Etched hardware they had not seen before, hitting 97 percent of peak speed. No word on the cost.",
-    "OpenAI got models to write chip code for Etched in 28 hours, which changes how hardware teams test new silicon before tapeout.",
-    "OpenAI hit 97 percent of peak speed on Etched chips, but we only have their word for it."
-   ],
-   "lead": "take",
-   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/From-Scratch-Kimi-K3-MLA-Implementation-on-Etched.png",
-   "ts": "2026-12-20T14:01:16.913241+00:00"
-  },
   "12ee28f2ffc3225f": {
    "headline": "Stanford study finds rising restrictions in terms of service",
    "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
@@ -29554,6 +29565,15 @@
    "lead": "take",
    "photo": "https://th-i.thgim.com/public/incoming/7e0e0y/article71844558.ece/alternates/LANDSCAPE_1200/HCLTech-launcheG41GNMV9T.3.jpg.jpg",
    "ts": "2026-12-22T13:31:10.855318+00:00"
+  },
+  "8623c0de10b7b597": {
+   "headline": "Indian nonprofit challenges Meta Muse on WhatsApp",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "post": "An Indian nonprofit has asked the competition regulator to block Meta from integrating its Muse AI assistant on WhatsApp unless rival AI tools are permitted.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T14:01:26.384712+00:00"
   }
  }
 }
