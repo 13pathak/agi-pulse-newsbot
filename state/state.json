@@ -1653,7 +1653,9 @@
   "354acfd57efd3e39": "2026-12-22T22:31:07.526811+00:00",
   "92c60d0fb3d7ff05": "2026-12-22T22:31:07.526811+00:00",
   "8704111e36919191": "2026-12-22T22:45:52.241441+00:00",
-  "c3221af7c48964db": "2026-12-22T22:45:52.241441+00:00"
+  "c3221af7c48964db": "2026-12-22T22:45:52.241441+00:00",
+  "ef059b55ee808069": "2026-12-22T23:01:23.790033+00:00",
+  "2439b5d51133b302": "2026-12-22T23:01:23.790033+00:00"
  },
  "covered": [
   {
@@ -2832,20 +2834,24 @@
    "source": "METR",
    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
    "category": "research"
+  },
+  {
+   "headline": "Nvidia chips consumed six to nine percent of EUV capacity",
+   "ts": "2026-12-22T23:01:23.790033+00:00",
+   "importance": 7,
+   "decision": 1.34,
+   "support": 0.75,
+   "post": "Nvidia chips used an estimated six to nine percent of global extreme ultraviolet lithography capacity in 2026. This figure grew from about one percent in 2023, according to Epoch AI.",
+   "source": "Epoch AI",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "category": "research"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 5
+  "count": 6
  },
  "pages": {
-  "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": {
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "desc": "A Blog post by ggml-org on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png",
-   "published": "2026-11-26T11:37:17.440000+00:00",
-   "excerpt": "The llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen and Radeon hardware. Local inference performance changes as models, kernels, and builds evolve. We want those changes to be easy to inspect for any AMD developer: pick a hardware, a model and a build, compare quantizations, and follow performance over time. The benchmark workflow and underlying results are public, so you can also inspect how we benchmark inference performance. You can choose Hardware, Model, and llama.cpp build in the Configuration sidebar. The current hardware choices are Radeon 8060S (gfx1151) and Radeon AI Pro R9700S (gfx12…"
-  },
   "https://www.qbitai.com/2026/11/512972.html": {
    "title": "90 秒自动换装补能，具微科技“潘多拉”支撑机器人无人化值守",
    "desc": "全栈方案破解工业机器人连续作业难题",
@@ -5825,6 +5831,12 @@
    "desc": "We’re launching VIALS-AA v2 in collaboration with Handshake AI, adding 50 private tasks to our benchmark for visual reasoning in life sciences research.",
    "image": "https://artificialanalysiscdn.com/article-assets/2026/vials-aa-v2.jpg",
    "published": "2026-12-22T00:00:00+00:00"
+  },
+  "https://epoch.ai/data-insights/nvidia-euv-capacity-share": {
+   "title": "Nvidia's AI chips use 6â9% of world EUV capacity, up from 1% in 2023",
+   "desc": "Nvidia's AI chips used an estimated 6â9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.",
+   "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+   "published": "2026-12-22T00:00:00+00:00"
   }
  },
  "pending": [],
@@ -6445,12 +6457,13 @@
   "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html": "2026-12-22T20:15:53.362208+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china": "2026-12-22T20:45:56.064268+00:00",
   "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find": "2026-12-22T21:01:52.111764+00:00",
-  "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment": "2026-12-22T22:15:56.889615+00:00"
+  "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment": "2026-12-22T22:15:56.889615+00:00",
+  "https://epoch.ai/data-insights/nvidia-euv-capacity-share": "2026-12-22T23:01:23.790033+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 15
+  "takes": 16
  },
  "triage": {
   "0b988418179df4de": {
@@ -27847,6 +27860,21 @@
    "imp": 0.85,
    "ai": 0.37,
    "ts": "2026-12-22T22:45:52.241441+00:00"
+  },
+  "18fa519cd7b4002c": {
+   "imp": 0.19,
+   "ai": 0.04,
+   "ts": "2026-12-22T23:01:23.790033+00:00"
+  },
+  "ef059b55ee808069": {
+   "imp": 0.17,
+   "ai": null,
+   "ts": "2026-12-22T23:01:23.790033+00:00"
+  },
+  "2439b5d51133b302": {
+   "imp": 1.34,
+   "ai": null,
+   "ts": "2026-12-22T23:01:23.790033+00:00"
   }
  },
  "x_drafts": {
@@ -29475,6 +29503,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T22:15:56.889615+00:00"
+  },
+  "2439b5d51133b302": {
+   "headline": "Nvidia chips consumed six to nine percent of EUV capacity",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "post": "Nvidia chips used an estimated six to nine percent of global extreme ultraviolet lithography capacity in 2026. This figure grew from about one percent in 2023, according to Epoch AI.",
+   "takes": [
+    "Nvidia used up to 9 percent of global EUV capacity in 2026, compared to just 1 percent back in 2023.",
+    "Nvidia consumed up to 9 percent of the world's EUV lithography capacity in 2026 according to Epoch AI, showing just how much silicon the hardware boom demands.",
+    "Epoch AI says Nvidia took up to 9 percent of global EUV capacity in 2026. No actual supplier yield figures were published."
+   ],
+   "lead": "take",
+   "photo": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+   "ts": "2026-12-22T23:01:23.790033+00:00"
   }
  }
 }
