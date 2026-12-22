@@ -1,9 +1,5 @@
 {
  "seen": {
-  "b68be167f1889800": "2026-12-15T20:01:38.946308+00:00",
-  "319f9605f97eff3e": "2026-12-15T20:01:38.946308+00:00",
-  "8084db0a1cc2ddb9": "2026-12-15T20:01:38.946308+00:00",
-  "c431160b015c0d84": "2026-12-15T20:01:38.946308+00:00",
   "a59124feb1536c76": "2026-12-15T20:16:03.280887+00:00",
   "f815d8508230b9a9": "2026-12-15T20:16:03.280887+00:00",
   "ac90202dc58757f5": "2026-12-15T20:16:03.280887+00:00",
@@ -1660,7 +1656,10 @@
   "ea0a5cfaebe23fe3": "2026-12-22T19:45:53.297181+00:00",
   "2861dbab71dff3fa": "2026-12-22T19:45:53.297181+00:00",
   "17308d4c212a4b00": "2026-12-22T19:45:53.297181+00:00",
-  "651dad77ade887b8": "2026-12-22T19:45:53.297181+00:00"
+  "651dad77ade887b8": "2026-12-22T19:45:53.297181+00:00",
+  "b7ba8f403d588ebe": "2026-12-22T20:15:53.362208+00:00",
+  "faf07277d534c18d": "2026-12-22T20:15:53.362208+00:00",
+  "79fb69fc230bad23": "2026-12-22T20:15:53.362208+00:00"
  },
  "covered": [
   {
@@ -2795,11 +2794,22 @@
    "source": "METR",
    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
    "category": "research"
+  },
+  {
+   "headline": "US Congress passes strict AI chip export curbs",
+   "ts": "2026-12-22T20:15:53.362208+00:00",
+   "importance": 9,
+   "decision": 2.37,
+   "support": 0.74,
+   "post": "The US House and Senate passed legislation to tighten export restrictions on advanced semiconductors destined for China.",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 1
+  "count": 2
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512916.html": {
@@ -5790,7 +5800,41 @@
    "published": "2026-12-03T12:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "6c0749ed5c66ad24",
+   "item": {
+    "id": "6c0749ed5c66ad24",
+    "title": "US Spy Agencies Share Intel With Top AI Firms In Race With China",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "US spy agencies are sharing intelligence with OpenAI, Anthropic PBC and other top AI firms to help give them an edge over Chinese competitors, according to people familiar with the matter, testing longtime restrictions on the government providing trade secrets to the private sector.",
+    "published": "2026-12-22T19:56:08+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "US intelligence agencies share data with AI labs",
+   "post": "US intelligence agencies are sharing classified information with OpenAI, Anthropic and other labs to support domestic AI development.",
+   "editor_note": "Confirm which specific agencies and firms are participating in the intelligence-sharing arrangement.",
+   "tag": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.48,
+   "published_at": "2026-12-22T19:56:08+00:00",
+   "first_seen_at": "2026-12-22T20:15:53.362208+00:00",
+   "expires_at": "2026-12-24T07:56:08+00:00",
+   "decision": 2.12,
+   "priority": 8.69752,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography": "2026-12-08T19:45:51.380890+00:00",
@@ -6404,54 +6448,15 @@
   "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html": "2026-12-22T19:17:53.060690+00:00",
   "https://metr.org/blog/2026-12-22-anthropic-control-assessment": "2026-12-22T19:31:07.918832+00:00",
   "https://arxiv.org/abs/2612.33656": "2026-12-22T19:31:50.482382+00:00",
-  "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china": "2026-12-22T19:31:50.482382+00:00"
+  "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china": "2026-12-22T19:31:50.482382+00:00",
+  "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html": "2026-12-22T20:15:53.362208+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 11
+  "takes": 12
  },
  "triage": {
-  "405b08c48f78d1b6": {
-   "imp": 1.17,
-   "ai": 0.86,
-   "ts": "2026-12-14T20:01:30.257875+00:00"
-  },
-  "6de4b230f172b085": {
-   "imp": 2.38,
-   "ai": 0.98,
-   "ts": "2026-12-14T20:01:30.257875+00:00"
-  },
-  "e85df29457e5f658": {
-   "imp": 0.69,
-   "ai": null,
-   "ts": "2026-12-14T20:01:30.257875+00:00"
-  },
-  "51ca8739f8bad0b3": {
-   "imp": 2.2,
-   "ai": null,
-   "ts": "2026-12-14T20:15:48.288300+00:00"
-  },
-  "7c95c58bcfac6737": {
-   "imp": 1.69,
-   "ai": null,
-   "ts": "2026-12-14T20:15:48.288300+00:00"
-  },
-  "69939fd402dfe365": {
-   "imp": 0.46,
-   "ai": null,
-   "ts": "2026-12-14T20:15:48.288300+00:00"
-  },
-  "78b40b265a483713": {
-   "imp": 0.07,
-   "ai": 0.04,
-   "ts": "2026-12-14T20:15:48.288300+00:00"
-  },
-  "aa3a65869428ddb8": {
-   "imp": 0.12,
-   "ai": 0.06,
-   "ts": "2026-12-14T20:15:48.288300+00:00"
-  },
   "25fac3a80d873142": {
    "imp": 1.84,
    "ai": 0.89,
@@ -27881,6 +27886,26 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2026-12-22T20:01:23.029241+00:00"
+  },
+  "6c0749ed5c66ad24": {
+   "imp": 2.12,
+   "ai": 0.95,
+   "ts": "2026-12-22T20:15:53.362208+00:00"
+  },
+  "b7ba8f403d588ebe": {
+   "imp": 1.09,
+   "ai": null,
+   "ts": "2026-12-22T20:15:53.362208+00:00"
+  },
+  "faf07277d534c18d": {
+   "imp": 2.37,
+   "ai": 0.96,
+   "ts": "2026-12-22T20:15:53.362208+00:00"
+  },
+  "79fb69fc230bad23": {
+   "imp": 2.21,
+   "ai": 0.93,
+   "ts": "2026-12-22T20:15:53.362208+00:00"
   }
  },
  "x_drafts": {
@@ -29457,6 +29482,19 @@
    "lead": "take",
    "photo": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
    "ts": "2026-12-22T19:31:50.482382+00:00"
+  },
+  "faf07277d534c18d": {
+   "headline": "US Congress passes strict AI chip export curbs",
+   "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+   "post": "The US House and Senate passed legislation to tighten export restrictions on advanced semiconductors destined for China.",
+   "takes": [
+    "Congress passed chip export curbs. True that blockades slow them, but supply chains route chips past rules.",
+    "Will allied nations actually block chip shipments? Congress passed restrictions aimed at China.",
+    "Congress passed restrictions to block advanced chips going to China, though allied pushback proves tricky."
+   ],
+   "lead": "take",
+   "photo": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg",
+   "ts": "2026-12-22T20:15:53.362208+00:00"
   }
  }
 }
