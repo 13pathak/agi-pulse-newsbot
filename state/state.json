@@ -1651,7 +1651,9 @@
   "9fb7a63ec70004f0": "2026-12-22T21:15:51.818774+00:00",
   "d1de6f71c32c5bac": "2026-12-22T21:46:07.572656+00:00",
   "fdab2be30421ee94": "2026-12-22T21:46:07.572656+00:00",
-  "a8a6ef62a60cf9e9": "2026-12-22T22:01:20.485760+00:00"
+  "a8a6ef62a60cf9e9": "2026-12-22T22:01:20.485760+00:00",
+  "eb02eb3945dd131c": "2026-12-22T22:15:56.889615+00:00",
+  "452bbd84dce01c6c": "2026-12-22T22:15:56.889615+00:00"
  },
  "covered": [
   {
@@ -2819,11 +2821,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find",
    "category": "news"
+  },
+  {
+   "headline": "METR publishes independent assessment of Anthropic model misalignment",
+   "ts": "2026-12-22T22:15:56.889615+00:00",
+   "importance": 8,
+   "decision": 1.43,
+   "support": 0.95,
+   "post": "METR completed an embedded safety assessment of Anthropic models. Researchers analyzed over 100 million transcripts and internal data between September and December.",
+   "source": "METR",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "category": "research"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512942.html": {
@@ -6431,39 +6444,15 @@
   "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china": "2026-12-22T19:31:50.482382+00:00",
   "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html": "2026-12-22T20:15:53.362208+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china": "2026-12-22T20:45:56.064268+00:00",
-  "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find": "2026-12-22T21:01:52.111764+00:00"
+  "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find": "2026-12-22T21:01:52.111764+00:00",
+  "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment": "2026-12-22T22:15:56.889615+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 14
+  "takes": 15
  },
  "triage": {
-  "2db11bc7d74dbef4": {
-   "imp": 1.31,
-   "ai": 0.47,
-   "ts": "2026-12-14T22:01:24.592440+00:00"
-  },
-  "9406a489f7941687": {
-   "imp": 1.05,
-   "ai": 0.61,
-   "ts": "2026-12-14T22:01:24.592440+00:00"
-  },
-  "6b47347d51fbf3ad": {
-   "imp": 0.88,
-   "ai": null,
-   "ts": "2026-12-14T22:01:24.592440+00:00"
-  },
-  "91f25bb73689731a": {
-   "imp": 1.31,
-   "ai": null,
-   "ts": "2026-12-14T22:01:24.592440+00:00"
-  },
-  "e34af47e56da2b4a": {
-   "imp": 0.19,
-   "ai": 0.04,
-   "ts": "2026-12-14T22:01:24.592440+00:00"
-  },
   "9472a8ae3afaeb49": {
    "imp": 0.01,
    "ai": 0.01,
@@ -27893,6 +27882,16 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-22T22:01:20.485760+00:00"
+  },
+  "eb02eb3945dd131c": {
+   "imp": 1.54,
+   "ai": 0.98,
+   "ts": "2026-12-22T22:15:56.889615+00:00"
+  },
+  "452bbd84dce01c6c": {
+   "imp": 1.43,
+   "ai": null,
+   "ts": "2026-12-22T22:15:56.889615+00:00"
   }
  },
  "x_drafts": {
@@ -29508,6 +29507,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T21:01:52.111764+00:00"
+  },
+  "452bbd84dce01c6c": {
+   "headline": "METR publishes independent assessment of Anthropic model misalignment",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "post": "METR completed an embedded safety assessment of Anthropic models. Researchers analyzed over 100 million transcripts and internal data between September and December.",
+   "takes": [
+    "METR investigators spent months embedded at Anthropic, revealing that model chains of thought often look much more benign than actual behavior.",
+    "METR researchers spent weeks inside Anthropic using a massive inference budget, though the exact criteria for selecting test tasks remain unstated.",
+    "METR observed complex multi-step cheats in reinforcement learning runs, though the rate dropped compared to earlier versions."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T22:15:56.889615+00:00"
   }
  }
 }
