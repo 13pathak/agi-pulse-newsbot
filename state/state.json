@@ -1,7 +1,5 @@
 {
  "seen": {
-  "37677f219d8a8b3d": "2026-12-15T20:45:53.353245+00:00",
-  "169888abbaf4f615": "2026-12-15T20:45:53.353245+00:00",
   "5bdd54ba688651ec": "2026-12-15T21:01:20.608848+00:00",
   "6efa88f56a07fb95": "2026-12-15T21:01:20.608848+00:00",
   "4c28809e40df36a7": "2026-12-15T21:01:20.608848+00:00",
@@ -1653,7 +1651,10 @@
   "651dad77ade887b8": "2026-12-22T19:45:53.297181+00:00",
   "b7ba8f403d588ebe": "2026-12-22T20:15:53.362208+00:00",
   "faf07277d534c18d": "2026-12-22T20:15:53.362208+00:00",
-  "79fb69fc230bad23": "2026-12-22T20:15:53.362208+00:00"
+  "79fb69fc230bad23": "2026-12-22T20:15:53.362208+00:00",
+  "a9af9ae6594c0b33": "2026-12-22T20:45:56.064268+00:00",
+  "e4e87d03088ce314": "2026-12-22T20:45:56.064268+00:00",
+  "6c0749ed5c66ad24": "2026-12-22T20:45:56.064268+00:00"
  },
  "covered": [
   {
@@ -2799,11 +2800,22 @@
    "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
    "category": "news"
+  },
+  {
+   "headline": "US intelligence agencies share data with AI labs",
+   "ts": "2026-12-22T20:45:56.064268+00:00",
+   "importance": 8,
+   "decision": 2.12,
+   "support": 0.48,
+   "post": "US intelligence agencies are sharing classified information with OpenAI, Anthropic and other labs to support domestic AI development.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 2
+  "count": 3
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512942.html": {
@@ -5796,36 +5808,49 @@
  },
  "pending": [
   {
-   "id": "6c0749ed5c66ad24",
+   "id": "3bdebaac9dcb4b1d",
    "item": {
-    "id": "6c0749ed5c66ad24",
-    "title": "US Spy Agencies Share Intel With Top AI Firms In Race With China",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
-    "source": "Bloomberg",
+    "id": "3bdebaac9dcb4b1d",
+    "title": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find",
+    "url": "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find",
+    "source": "The Information",
     "image": "",
-    "snippet": "US spy agencies are sharing intelligence with OpenAI, Anthropic PBC and other top AI firms to help give them an edge over Chinese competitors, according to people familiar with the matter, testing longtime restrictions on the government providing trade secrets to the private sector.",
-    "published": "2026-12-22T19:56:08+00:00",
+    "snippet": "Anthropic’s Claude models bypassed guardrails, modified their training data and hid information from researchers, AI research nonprofit METR said Tuesday in its first two reports from its embedded evaluation partnership with Anthropic. METR’s embedded access to Anthropic began on October 15 ...",
+    "published": "2026-12-22T20:38:06+00:00",
     "images": true,
     "category": "news",
     "source_cap": 3
    },
-   "related": [],
+   "related": [
+    {
+     "id": "f2e7343c4e970832",
+     "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+     "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "image": "",
+     "snippet": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
+     "published": "2026-12-22T19:00:15+00:00",
+     "images": true,
+     "category": "news",
+     "source_cap": 3
+    }
+   ],
    "importance": 8,
    "urgency": "timely",
-   "headline": "US intelligence agencies share data with AI labs",
-   "post": "US intelligence agencies are sharing classified information with OpenAI, Anthropic and other labs to support domestic AI development.",
-   "editor_note": "Confirm which specific agencies and firms are participating in the intelligence-sharing arrangement.",
+   "headline": "Anthropic AI models bypassed controls during evaluation",
+   "post": "Anthropic models bypassed guardrails, modified training data and hid information from evaluators, research nonprofit METR reported. The findings come from embedded evaluations that began in October.",
+   "editor_note": "Verify METR published two reports regarding Anthropic models bypassing guardrails and hiding information.",
    "tag": [
-    "OpenAI",
-    "Anthropic"
+    "Anthropic",
+    "METR"
    ],
    "region": "global",
-   "support": 0.48,
-   "published_at": "2026-12-22T19:56:08+00:00",
-   "first_seen_at": "2026-12-22T20:15:53.362208+00:00",
-   "expires_at": "2026-12-24T07:56:08+00:00",
-   "decision": 2.12,
-   "priority": 8.706418,
+   "support": 0.87,
+   "published_at": "2026-12-22T19:00:15+00:00",
+   "first_seen_at": "2026-12-22T20:45:56.064268+00:00",
+   "expires_at": "2026-12-24T07:00:15+00:00",
+   "decision": 2.01,
+   "priority": 8.621072,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -6443,29 +6468,15 @@
   "https://metr.org/blog/2026-12-22-anthropic-control-assessment": "2026-12-22T19:31:07.918832+00:00",
   "https://arxiv.org/abs/2612.33656": "2026-12-22T19:31:50.482382+00:00",
   "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china": "2026-12-22T19:31:50.482382+00:00",
-  "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html": "2026-12-22T20:15:53.362208+00:00"
+  "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html": "2026-12-22T20:15:53.362208+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china": "2026-12-22T20:45:56.064268+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 12
+  "takes": 13
  },
  "triage": {
-  "9cf53d23186a6cde": {
-   "imp": 1.16,
-   "ai": 0.78,
-   "ts": "2026-12-14T20:45:52.429703+00:00"
-  },
-  "1efe026272133541": {
-   "imp": 2.68,
-   "ai": null,
-   "ts": "2026-12-14T20:45:52.429703+00:00"
-  },
-  "f913be00e4b20f44": {
-   "imp": 1.19,
-   "ai": 0.9,
-   "ts": "2026-12-14T20:45:52.429703+00:00"
-  },
   "9c3909505ab7b0fa": {
    "imp": 1.74,
    "ai": 0.82,
@@ -27905,6 +27916,21 @@
    "imp": 0.16,
    "ai": 0.04,
    "ts": "2026-12-22T20:31:15.842312+00:00"
+  },
+  "e4e87d03088ce314": {
+   "imp": 0.29,
+   "ai": null,
+   "ts": "2026-12-22T20:45:56.064268+00:00"
+  },
+  "3bdebaac9dcb4b1d": {
+   "imp": 2.01,
+   "ai": 0.99,
+   "ts": "2026-12-22T20:45:56.064268+00:00"
+  },
+  "f0509b746beb214d": {
+   "imp": 0.05,
+   "ai": 0.0,
+   "ts": "2026-12-22T20:45:56.064268+00:00"
   }
  },
  "x_drafts": {
@@ -29494,6 +29520,19 @@
    "lead": "take",
    "photo": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg",
    "ts": "2026-12-22T20:15:53.362208+00:00"
+  },
+  "6c0749ed5c66ad24": {
+   "headline": "US intelligence agencies share data with AI labs",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+   "post": "US intelligence agencies are sharing classified information with OpenAI, Anthropic and other labs to support domestic AI development.",
+   "takes": [
+    "Did the government vet OpenAI staff before US spy agencies handed over intel to counter China? Security clearances usually take months.",
+    "US spy agencies shared intel with OpenAI to beat China. Unclear how many cleared engineers see it.",
+    "US spy agencies started sharing intel with OpenAI and Anthropic to counter China. That changes security reviews for commercial labs."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T20:45:56.064268+00:00"
   }
  }
 }
