@@ -1,10 +1,5 @@
 {
  "seen": {
-  "f00a61d1be6053c4": "2026-12-15T06:01:18.353524+00:00",
-  "0f5d5ee102556a9f": "2026-12-15T06:01:18.353524+00:00",
-  "9d42f2d46a1aa05a": "2026-12-15T06:01:18.353524+00:00",
-  "3ab040686050c41b": "2026-12-15T06:01:18.353524+00:00",
-  "0002f16a746996b0": "2026-12-15T06:01:18.353524+00:00",
   "6369f091bc9a536e": "2026-12-15T06:15:52.205186+00:00",
   "7eeea3425cf06530": "2026-12-15T06:15:52.205186+00:00",
   "b417799fc1ccf902": "2026-12-15T06:31:06.763099+00:00",
@@ -1726,20 +1721,15 @@
   "95a1df4cbf53caf9": "2026-12-22T05:31:06.953059+00:00",
   "5f6c9d2d27268557": "2026-12-22T05:45:52.313119+00:00",
   "806ac71e0efe0589": "2026-12-22T05:45:52.313119+00:00",
-  "d9a4fd7067c99e4e": "2026-12-22T05:45:52.313119+00:00"
+  "d9a4fd7067c99e4e": "2026-12-22T05:45:52.313119+00:00",
+  "1c699250e3238959": "2026-12-22T06:01:24.881840+00:00",
+  "a4a57ef1aefe3b70": "2026-12-22T06:01:24.881840+00:00",
+  "071d8846ea6af73b": "2026-12-22T06:01:24.881840+00:00",
+  "df8b9852d0f44a0f": "2026-12-22T06:01:24.881840+00:00",
+  "4fb247a58887fa48": "2026-12-22T06:01:24.881840+00:00",
+  "0ca9333e94f2a839": "2026-12-22T06:01:24.881840+00:00"
  },
  "covered": [
-  {
-   "headline": "Physical Intelligence releases pi-1 robotics foundation model",
-   "ts": "2026-12-20T05:45:52.398315+00:00",
-   "importance": 7,
-   "decision": 2.28,
-   "support": 0.88,
-   "post": "Robotics startup Physical Intelligence announced π₁, a new foundation model for robots. The model performs long-horizon tasks spanning up to seven minutes, representing a ten-fold increase in duration.",
-   "source": "LeiPhone",
-   "url": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
-   "category": "news"
-  },
   {
    "headline": "Anthropic study shows AI agents outperform standard tools in bug detection",
    "ts": "2026-12-20T10:15:48.922114+00:00",
@@ -2707,11 +2697,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4122937865539840?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "UK seeks international allies for sovereign AI models",
+   "ts": "2026-12-22T06:01:24.881840+00:00",
+   "importance": 7,
+   "decision": 1.4,
+   "support": 0.88,
+   "post": "The UK government states that building sovereign AI models requires international allies because the capital scale exceeds national means alone.",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 31
+  "count": 32
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512727.html": {
@@ -5708,38 +5709,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "0ca9333e94f2a839",
-   "item": {
-    "id": "0ca9333e94f2a839",
-    "title": "UK looks to allies to help build sovereign AI models",
-    "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "image": "",
-    "snippet": "The scale of capital required to create ‘BritGPT’ would be beyond Britain’s means alone, a UK official said",
-    "published": "2026-12-22T05:00:23+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "UK seeks international allies for sovereign AI models",
-   "post": "The UK government states that building sovereign AI models requires international allies because the capital scale exceeds national means alone.",
-   "editor_note": "Check which specific allies the UK official referenced in the Financial Times report.",
-   "tag": [],
-   "region": "global",
-   "support": 0.88,
-   "published_at": "2026-12-22T05:00:23+00:00",
-   "first_seen_at": "2026-12-22T05:16:18.247061+00:00",
-   "expires_at": "2026-12-23T17:00:23+00:00",
-   "decision": 1.4,
-   "priority": 6.976407,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://arxiv.org/abs/2612.05429": "2026-12-08T02:45:52.096910+00:00",
@@ -6361,79 +6331,15 @@
   "https://36kr.com/newsflashes/4122889403158531?f=rss": "2026-12-22T04:31:11.273805+00:00",
   "https://www.livemint.com/technology/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain-11797915785054.html": "2026-12-22T05:16:18.247061+00:00",
   "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1": "2026-12-22T05:31:06.953059+00:00",
-  "https://36kr.com/newsflashes/4122937865539840?f=rss": "2026-12-22T05:45:52.313119+00:00"
+  "https://36kr.com/newsflashes/4122937865539840?f=rss": "2026-12-22T05:45:52.313119+00:00",
+  "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1": "2026-12-22T06:01:24.881840+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 31
+  "takes": 32
  },
  "triage": {
-  "66ce17eb41b0a2eb": {
-   "imp": 0.5,
-   "ai": 0.04,
-   "ts": "2026-12-14T05:45:53.469690+00:00"
-  },
-  "6f680628c63689ab": {
-   "imp": 1.38,
-   "ai": 0.96,
-   "ts": "2026-12-14T05:45:53.469690+00:00"
-  },
-  "cab4d981fa042c74": {
-   "imp": 0.3,
-   "ai": 0.04,
-   "ts": "2026-12-14T05:45:53.469690+00:00"
-  },
-  "354f27f8c8dcc05f": {
-   "imp": 0.6,
-   "ai": 0.04,
-   "ts": "2026-12-14T05:45:53.469690+00:00"
-  },
-  "7a0b490271e693c2": {
-   "imp": 1.01,
-   "ai": 0.89,
-   "ts": "2026-12-14T06:01:17.447649+00:00"
-  },
-  "324047be11b18b2e": {
-   "imp": 1.4,
-   "ai": 0.99,
-   "ts": "2026-12-14T06:01:17.447649+00:00"
-  },
-  "8cc4257bbba3c89c": {
-   "imp": 0.98,
-   "ai": null,
-   "ts": "2026-12-14T06:01:17.447649+00:00"
-  },
-  "49cea4cd3dfb94d2": {
-   "imp": 1.22,
-   "ai": null,
-   "ts": "2026-12-14T06:01:17.447649+00:00"
-  },
-  "48e0d5f4a45553cf": {
-   "imp": 1.06,
-   "ai": null,
-   "ts": "2026-12-14T06:01:17.447649+00:00"
-  },
-  "1add5e4f6d80f045": {
-   "imp": 0.37,
-   "ai": 0.14,
-   "ts": "2026-12-14T06:01:17.447649+00:00"
-  },
-  "00b4b7d2bbe90cea": {
-   "imp": 0.18,
-   "ai": 0.07,
-   "ts": "2026-12-14T06:01:17.447649+00:00"
-  },
-  "6804a6e73766132f": {
-   "imp": 0.29,
-   "ai": 0.16,
-   "ts": "2026-12-14T06:01:17.447649+00:00"
-  },
-  "b5588fc0a1707ea3": {
-   "imp": 0.15,
-   "ai": 0.05,
-   "ts": "2026-12-14T06:01:17.447649+00:00"
-  },
   "3e50e7e1b1fffdd8": {
    "imp": 2.67,
    "ai": 0.97,
@@ -27978,21 +27884,49 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-22T05:45:52.313119+00:00"
+  },
+  "1c699250e3238959": {
+   "imp": 1.01,
+   "ai": 0.87,
+   "ts": "2026-12-22T06:01:24.881840+00:00"
+  },
+  "071d8846ea6af73b": {
+   "imp": 0.58,
+   "ai": 0.94,
+   "ts": "2026-12-22T06:01:24.881840+00:00"
+  },
+  "df8b9852d0f44a0f": {
+   "imp": 0.39,
+   "ai": 0.9,
+   "ts": "2026-12-22T06:01:24.881840+00:00"
+  },
+  "4fb247a58887fa48": {
+   "imp": 0.22,
+   "ai": 0.92,
+   "ts": "2026-12-22T06:01:24.881840+00:00"
+  },
+  "a4a57ef1aefe3b70": {
+   "imp": 0.99,
+   "ai": 0.98,
+   "ts": "2026-12-22T06:01:24.881840+00:00"
+  },
+  "c92460021847203b": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-22T06:01:24.881840+00:00"
+  },
+  "5d944e4faedb9ec3": {
+   "imp": 0.07,
+   "ai": 0.03,
+   "ts": "2026-12-22T06:01:24.881840+00:00"
+  },
+  "0ff225a7fe2106cf": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-22T06:01:24.881840+00:00"
   }
  },
  "x_drafts": {
-  "41e4e3b9d6c16487": {
-   "headline": "Physical Intelligence releases pi-1 robotics foundation model",
-   "url": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
-   "post": "Robotics startup Physical Intelligence announced π₁, a new foundation model for robots. The model performs long-horizon tasks spanning up to seven minutes, representing a ten-fold increase in duration.",
-   "takes": [
-    "An unverified route declaration leaves too many questions open. PI released π₁ through an API beta with no open weights, despite claiming a massive leap in physical task horizons over previous architectures.",
-    "PI bumped its physical task horizon up to 6 minutes and 53 seconds with π₁, which is roughly ten times longer than the 39 seconds measured on the older π₀.₇ model."
-   ],
-   "lead": "take",
-   "photo": "http://www.bing.com/th?id=ONUT.xMDtRcRuZ-rY99YoqQwG-w&pid=News&w=1200&h=628&c=7",
-   "ts": "2026-12-20T05:45:52.398315+00:00"
-  },
   "649347a524860b92": {
    "headline": "Anthropic study shows AI agents outperform standard tools in bug detection",
    "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
@@ -29299,6 +29233,19 @@
    "lead": "take",
    "photo": "https://d.techtimes.com/en/full/467203/huawei.jpg",
    "ts": "2026-12-22T05:45:52.313119+00:00"
+  },
+  "0ca9333e94f2a839": {
+   "headline": "UK seeks international allies for sovereign AI models",
+   "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+   "post": "The UK government states that building sovereign AI models requires international allies because the capital scale exceeds national means alone.",
+   "takes": [
+    "The UK is right that sovereign AI models demand capital beyond domestic means alone. But partnering with other governments introduces complex governance issues that have not been addressed yet.",
+    "The UK wants foreign allies to help fund sovereign AI models. Yet reliance on other nations for core national infrastructure rarely ends simply.",
+    "The UK is seeking international help to build sovereign AI models. No specific partner countries or cost figures were mentioned in the announcement."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-22T06:01:24.881840+00:00"
   }
  }
 }
