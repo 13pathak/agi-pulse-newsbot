@@ -1,8 +1,5 @@
 {
  "seen": {
-  "be6e5e501a614d54": "2026-12-15T09:15:56.545692+00:00",
-  "52170e6b80e7a85e": "2026-12-15T09:15:56.545692+00:00",
-  "b1618e9f3a3a1c73": "2026-12-15T09:15:56.545692+00:00",
   "4c61b8d3dea819be": "2026-12-15T09:31:07.658483+00:00",
   "7c3741293b04e964": "2026-12-15T09:31:07.658483+00:00",
   "9cecaf8183cb5a7e": "2026-12-15T09:31:07.658483+00:00",
@@ -1722,7 +1719,9 @@
   "cfa51d3baa946555": "2026-12-22T08:45:53.281646+00:00",
   "7e9f4ab21648cfbe": "2026-12-22T08:45:53.281646+00:00",
   "31d7ff0dd0027e2e": "2026-12-22T09:01:32.644238+00:00",
-  "c0d521ade57bdd08": "2026-12-22T09:01:32.644238+00:00"
+  "c0d521ade57bdd08": "2026-12-22T09:01:32.644238+00:00",
+  "3b4c31829616425f": "2026-12-22T09:16:01.865534+00:00",
+  "c853afdc782b3265": "2026-12-22T09:16:01.865534+00:00"
  },
  "covered": [
   {
@@ -2758,11 +2757,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/india-emerges-as-chatgpts-largest-market-with-12-billion-weekly-users-globally",
    "category": "news"
+  },
+  {
+   "headline": "Microsoft Research introduces Self-Managing Agent Teams framework",
+   "ts": "2026-12-22T09:16:01.865534+00:00",
+   "importance": 8,
+   "decision": 1.23,
+   "support": 0.98,
+   "post": "Microsoft Research has introduced Self-Managing Agent Teams, where members share equal authority to organize work and update shared context. On ProgramBench, the framework outperformed 32-agent teams by 8.9 points at 43% lower cost.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.34628",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-22",
-  "count": 37
+  "count": 38
  },
  "pages": {
   "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/": {
@@ -5761,42 +5771,6 @@
  },
  "pending": [
   {
-   "id": "c853afdc782b3265",
-   "item": {
-    "id": "c853afdc782b3265",
-    "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-    "url": "https://arxiv.org/abs/2612.34628",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: Microsoft Research. Authors: Xinglang Zhang, Hang Li, Donglin Bai. Upvotes: 43. Abstract: Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the w…",
-    "published": "2026-12-22T00:00:00+00:00",
-    "upvotes": 43,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34628.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "Microsoft Research introduces Self-Managing Agent Teams framework",
-   "post": "Microsoft Research has introduced Self-Managing Agent Teams, where members share equal authority to organize work and update shared context. On ProgramBench, the framework outperformed 32-agent teams by 8.9 points at 43% lower cost.",
-   "editor_note": "Check whether the benchmark code and evaluation datasets for ProgramBench and SWE-sweep are publicly available.",
-   "tag": [
-    "Microsoft Research",
-    "Xinglang Zhang",
-    "Hang Li"
-   ],
-   "region": "global",
-   "support": 0.98,
-   "published_at": "2026-12-22T00:00:00+00:00",
-   "first_seen_at": "2026-12-22T08:15:56.534644+00:00",
-   "expires_at": "2026-12-26T00:00:00+00:00",
-   "decision": 1.23,
-   "priority": 8.363484,
-   "selection_reason": "Time-sensitive story; waiting 0.8h"
-  },
-  {
    "id": "24aa129519d3e2f4",
    "item": {
     "id": "24aa129519d3e2f4",
@@ -5826,8 +5800,8 @@
    "first_seen_at": "2026-12-22T08:15:56.534644+00:00",
    "expires_at": "2026-12-23T15:37:16+00:00",
    "decision": 0.93,
-   "priority": 7.707373,
-   "selection_reason": "Editorial importance; waiting 0.8h"
+   "priority": 7.715757,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   },
   {
    "id": "4fe5b42968931202",
@@ -5858,8 +5832,8 @@
    "first_seen_at": "2026-12-22T08:45:53.281646+00:00",
    "expires_at": "2026-12-23T20:32:23+00:00",
    "decision": 1.76,
-   "priority": 7.589475,
-   "selection_reason": "Time-sensitive story"
+   "priority": 7.597858,
+   "selection_reason": "Time-sensitive story; waiting 0.5h"
   },
   {
    "id": "d161ff3b4800ed59",
@@ -5892,8 +5866,8 @@
    "first_seen_at": "2026-12-22T07:45:52.823858+00:00",
    "expires_at": "2026-12-23T19:45:41+00:00",
    "decision": 1.49,
-   "priority": 7.540362,
-   "selection_reason": "Time-sensitive story; waiting 1.3h"
+   "priority": 7.548746,
+   "selection_reason": "Time-sensitive story; waiting 1.5h"
   },
   {
    "id": "cb635b6ff473741b",
@@ -5926,8 +5900,8 @@
    "first_seen_at": "2026-12-22T08:45:53.281646+00:00",
    "expires_at": "2026-12-23T20:45:15+00:00",
    "decision": 2.23,
-   "priority": 7.252098,
-   "selection_reason": "Editorial importance"
+   "priority": 7.260482,
+   "selection_reason": "Editorial importance; waiting 0.5h"
   },
   {
    "id": "080c65810699521d",
@@ -5960,7 +5934,7 @@
    "first_seen_at": "2026-12-22T09:01:32.644238+00:00",
    "expires_at": "2026-12-23T20:57:11+00:00",
    "decision": 1.78,
-   "priority": 7.091314,
+   "priority": 7.099698,
    "selection_reason": "Editorial importance"
   },
   {
@@ -5994,8 +5968,8 @@
    "first_seen_at": "2026-12-22T08:15:56.534644+00:00",
    "expires_at": "2026-12-23T20:10:01+00:00",
    "decision": 1.42,
-   "priority": 6.99698,
-   "selection_reason": "Editorial importance; waiting 0.8h"
+   "priority": 7.005364,
+   "selection_reason": "Editorial importance; waiting 1.0h"
   }
  ],
  "details_queue": [],
@@ -6612,84 +6586,15 @@
   "https://yourstory.com/2026/12/scaler-to-invest-rs-3000-cr-over-30-years-ai-education-research": "2026-12-22T08:31:13.652188+00:00",
   "https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html": "2026-12-22T08:45:53.281646+00:00",
   "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents": "2026-12-22T08:50:09.690162+00:00",
-  "https://analyticsindiamag.com/ai-news/india-emerges-as-chatgpts-largest-market-with-12-billion-weekly-users-globally": "2026-12-22T09:01:32.644238+00:00"
+  "https://analyticsindiamag.com/ai-news/india-emerges-as-chatgpts-largest-market-with-12-billion-weekly-users-globally": "2026-12-22T09:01:32.644238+00:00",
+  "https://arxiv.org/abs/2612.34628": "2026-12-22T09:16:01.865534+00:00"
  },
  "details_daily": {
   "date": "2026-12-22",
   "count": 0,
-  "takes": 37
+  "takes": 38
  },
  "triage": {
-  "fd7582c2c584f245": {
-   "imp": 0.5,
-   "ai": 0.51,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "f3e0aa2d5b484c95": {
-   "imp": 1.11,
-   "ai": null,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "87bf19d83db0a66e": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "b2c8f146ba62fd85": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "187635a84d88320d": {
-   "imp": 0.13,
-   "ai": 0.01,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "a829bd2e09e97cec": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "041e9ddea7439e86": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "15d157164aa4d2db": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "ff068e87350b6b71": {
-   "imp": 0.08,
-   "ai": 0.02,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "49f315afcc74ef79": {
-   "imp": 0.08,
-   "ai": 0.03,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "6abf0fab696e190e": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "4db1afcc27a2589a": {
-   "imp": 1.17,
-   "ai": 0.6,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "b978259acc59f12d": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
-  "b8bcfe8df6aa9061": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-14T09:15:58.896088+00:00"
-  },
   "79d0c7b578dcd777": {
    "imp": 0.61,
    "ai": 0.9,
@@ -28224,6 +28129,41 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-22T09:01:32.644238+00:00"
+  },
+  "3b4c31829616425f": {
+   "imp": 2.08,
+   "ai": 0.81,
+   "ts": "2026-12-22T09:16:01.865534+00:00"
+  },
+  "cd80a1f2b132f911": {
+   "imp": 0.57,
+   "ai": 0.05,
+   "ts": "2026-12-22T09:16:01.865534+00:00"
+  },
+  "9c0825c47b4238cb": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-22T09:16:01.865534+00:00"
+  },
+  "095106d8b77ab83e": {
+   "imp": 0.15,
+   "ai": 0.03,
+   "ts": "2026-12-22T09:16:01.865534+00:00"
+  },
+  "873da47d5fdf6785": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-22T09:16:01.865534+00:00"
+  },
+  "725344b4d0995a30": {
+   "imp": 0.04,
+   "ai": 0.0,
+   "ts": "2026-12-22T09:16:01.865534+00:00"
+  },
+  "eb8f10d77b81d808": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-22T09:16:01.865534+00:00"
   }
  },
  "x_drafts": {
@@ -29621,6 +29561,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-22T09:01:32.644238+00:00"
+  },
+  "c853afdc782b3265": {
+   "headline": "Microsoft Research introduces Self-Managing Agent Teams framework",
+   "url": "https://arxiv.org/abs/2612.34628",
+   "post": "Microsoft Research has introduced Self-Managing Agent Teams, where members share equal authority to organize work and update shared context. On ProgramBench, the framework outperformed 32-agent teams by 8.9 points at 43% lower cost.",
+   "takes": [
+    "Self-Managing Agent Teams built an SMT solver in three hours. Token costs for 147 active agents are unclear.",
+    "Self-Managing Agent Teams built an SMT solver in three hours. No word on compute hardware used.",
+    "Self-Managing Agent Teams beat 32-agent teams by 8.9 points on ProgramBench. Beating fixed setups while cutting costs by 43% makes decentralized agent control worth watching."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34628.png",
+   "ts": "2026-12-22T09:16:01.865534+00:00"
   }
  }
 }
