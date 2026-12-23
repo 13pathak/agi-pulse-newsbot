@@ -1638,20 +1638,15 @@
   "dd092aa4d9dea93d": "2026-12-23T07:01:28.209523+00:00",
   "2ce2cbb5714b882c": "2026-12-23T07:01:28.209523+00:00",
   "c6319e64009b0c14": "2026-12-23T07:15:55.939975+00:00",
-  "3c079a9dd219f6a9": "2026-12-23T07:15:55.939975+00:00"
+  "3c079a9dd219f6a9": "2026-12-23T07:15:55.939975+00:00",
+  "8789f4330dd805ba": "2026-12-23T07:45:54.043413+00:00",
+  "ff73794527501e91": "2026-12-23T07:45:54.043413+00:00",
+  "ebb2337b113870d1": "2026-12-23T07:45:54.043413+00:00",
+  "06683750315779c6": "2026-12-23T07:45:54.043413+00:00",
+  "c77fd401c219e7a1": "2026-12-23T07:45:54.043413+00:00",
+  "6ec22aa9870c536b": "2026-12-23T07:45:54.043413+00:00"
  },
  "covered": [
-  {
-   "headline": "Tencent Hunyuan researchers introduce Web2LongTraj paper",
-   "ts": "2026-12-21T07:31:14.583811+00:00",
-   "importance": 7,
-   "decision": 1.19,
-   "support": 0.99,
-   "post": "A Tencent Hunyuan paper presents Web2LongTraj, a pipeline that mines natural web corpora to generate long-horizon agent trajectories. The method expands a 1.90B-token pool into 10.6B tokens.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.29491",
-   "category": "paper"
-  },
   {
    "headline": "Truecaller acquires AI startup TaskGenie",
    "ts": "2026-12-21T08:16:17.548684+00:00",
@@ -2773,19 +2768,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4124438246051848?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Samsung and Broadcom collaborate on panel-level packaging",
+   "ts": "2026-12-23T07:45:54.043413+00:00",
+   "importance": 8,
+   "decision": 1.26,
+   "support": 0.98,
+   "post": "Samsung Electronics and Broadcom are collaborating on panel-level packaging to increase AI chip manufacturing efficiency. Samsung plans to use its 2.3D Cube-E technology to support Broadcom's 3.5D XDSiP packaging platform.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4124480717689095?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 19
+  "count": 20
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/513053.html": {
-   "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-   "desc": "Quickwit查询总耗时降31%，最高降87%",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/513091.html": {
    "title": "第三批嘉宾来袭！速戳报名MEET2027，驭见AI新共识！",
    "desc": "倒计时两周，报名从速！",
@@ -5764,9 +5764,86 @@
    "desc": "",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519046.html": {
+   "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+   "desc": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "4e1b067f9cc22529",
+   "item": {
+    "id": "4e1b067f9cc22529",
+    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "url": "https://arxiv.org/abs/2612.35514",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: Amazon Frontier AI & Robotics. Authors: Runpei Dong, Xialin He, Saurabh Gupta. Upvotes: 51. Abstract: We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills…",
+    "published": "2026-12-23T00:00:00+00:00",
+    "upvotes": 51,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35514.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "routine",
+   "headline": "Amazon introduces SIMON agent for humanoid robot motion",
+   "post": "Amazon Frontier AI and Robotics researchers introduced SIMON, an agentic system that uses code to synthesize whole-body motion for humanoid robots. In simulation tests without prior walking policies, the system solved 98.4% of tested scenes.",
+   "editor_note": "Check if SIMON has been tested on physical hardware outside of simulation environments.",
+   "tag": [
+    "Amazon Frontier AI & Robotics",
+    "Runpei Dong"
+   ],
+   "region": "global",
+   "support": 0.91,
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "first_seen_at": "2026-12-23T07:45:54.043413+00:00",
+   "expires_at": "2026-12-27T00:00:00+00:00",
+   "decision": 1.27,
+   "priority": 7.842448,
+   "selection_reason": "Editorial importance"
+  },
+  {
+   "id": "af37927c0c7a60f4",
+   "item": {
+    "id": "af37927c0c7a60f4",
+    "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+    "url": "https://arxiv.org/abs/2612.36899",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: alibaba. Authors: DreamX Team, Yong Wang, Xiangxiang Chu. Upvotes: 55. Abstract: As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We compare hybrid and cloud-only inference across nine simulated multi-turn conversations. Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 base…",
+    "published": "2026-12-23T00:00:00+00:00",
+    "upvotes": 55,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36899.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Alibaba details WorkX hybrid local and cloud desktop agent",
+   "post": "Alibaba's DreamX Team introduced WorkX, a desktop AI assistant that combines on-device and cloud inference based on task complexity. In simulated multi-turn tests, hybrid inference reduced cloud token consumption by 42.61%.",
+   "editor_note": "Confirm the specific hardware requirements needed to run the on-device component of WorkX locally.",
+   "tag": [
+    "Alibaba",
+    "Yong Wang"
+   ],
+   "region": "china",
+   "support": 0.99,
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "first_seen_at": "2026-12-23T07:45:54.043413+00:00",
+   "expires_at": "2026-12-27T00:00:00+00:00",
+   "decision": 1.2,
+   "priority": 7.319114,
+   "selection_reason": "Editorial importance; China story, few accounts cover it"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html": "2026-12-09T00:15:56.514400+00:00",
@@ -6391,12 +6468,13 @@
   "https://36kr.com/newsflashes/4124299482501378?f=rss": "2026-12-23T04:45:51.858127+00:00",
   "https://www.livemint.com/technology/tech-news/oppo-rolls-out-coloros-17-december-update-in-india-with-ai-scam-protection-and-manus-integration-11798002511974.html": "2026-12-23T05:15:50.154603+00:00",
   "https://www.qbitai.com/2026/12/518952.html": "2026-12-23T06:15:51.342460+00:00",
-  "https://36kr.com/newsflashes/4124438246051848?f=rss": "2026-12-23T06:45:56.992545+00:00"
+  "https://36kr.com/newsflashes/4124438246051848?f=rss": "2026-12-23T06:45:56.992545+00:00",
+  "https://36kr.com/newsflashes/4124480717689095?f=rss": "2026-12-23T07:45:54.043413+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 29
+  "takes": 30
  },
  "triage": {
   "a37d98de63fe5c6b": {
@@ -27788,22 +27866,29 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-23T07:31:14.244690+00:00"
+  },
+  "06683750315779c6": {
+   "imp": 0.66,
+   "ai": 0.94,
+   "ts": "2026-12-23T07:45:54.043413+00:00"
+  },
+  "4e1b067f9cc22529": {
+   "imp": 1.27,
+   "ai": null,
+   "ts": "2026-12-23T07:45:54.043413+00:00"
+  },
+  "facc910684aedfbc": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-23T07:45:54.043413+00:00"
+  },
+  "82080df67f26df2f": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-23T07:45:54.043413+00:00"
   }
  },
  "x_drafts": {
-  "72ccbe884607b381": {
-   "headline": "Tencent Hunyuan researchers introduce Web2LongTraj paper",
-   "url": "https://arxiv.org/abs/2612.29491",
-   "post": "A Tencent Hunyuan paper presents Web2LongTraj, a pipeline that mines natural web corpora to generate long-horizon agent trajectories. The method expands a 1.90B-token pool into 10.6B tokens.",
-   "takes": [
-    "Web2LongTraj expanded 1.90B tokens into 10.6B long-horizon tokens without new simulators, which changes how mid-training data pipelines scale for model builders.",
-    "Can text corpora replace real executable environments for agent training? Web2LongTraj screens 317 million web records to generate 10.6B tokens for Olmo-3 models.",
-    "Olmo-3-7B gained 9.9 points on benchmarks using Think SFT, though compute costs for the mid-training phase were left out."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29491.png",
-   "ts": "2026-12-21T07:31:14.583811+00:00"
-  },
   "bcb20e0ec37bdb3e": {
    "headline": "Truecaller acquires AI startup TaskGenie",
    "url": "https://www.medianama.com/2026/12/223-truecaller-taskgenie-acquisition/",
@@ -29374,6 +29459,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-23T06:45:56.992545+00:00"
+  },
+  "6ec22aa9870c536b": {
+   "headline": "Samsung and Broadcom collaborate on panel-level packaging",
+   "url": "https://36kr.com/newsflashes/4124480717689095?f=rss",
+   "post": "Samsung Electronics and Broadcom are collaborating on panel-level packaging to increase AI chip manufacturing efficiency. Samsung plans to use its 2.3D Cube-E technology to support Broadcom's 3.5D XDSiP packaging platform.",
+   "takes": [
+    "三星电子要在百毫米面板上塞十二个HBM。对比英特尔当年推EMIB的思路，这种面板级做法省掉大硅中介层。",
+    "三星电子跟博通搞面板级封装互连。没提良率数据和设备改造成本。",
+    "面板级封装良率风险太大。三星电子和博通要在百毫米区域塞进十二个HBM。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-23T07:45:54.043413+00:00"
   }
  }
 }
