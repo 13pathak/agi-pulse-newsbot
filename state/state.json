@@ -1,10 +1,5 @@
 {
  "seen": {
-  "5e2a2455325a2e4c": "2026-12-16T10:45:52.995489+00:00",
-  "9da329fc466d6792": "2026-12-16T10:45:52.995489+00:00",
-  "36c3e34784437cd0": "2026-12-16T10:45:52.995489+00:00",
-  "cb703115971a3da6": "2026-12-16T11:01:26.614494+00:00",
-  "1f4631d4473ac04e": "2026-12-16T11:01:26.614494+00:00",
   "d9443923fe83ab54": "2026-12-16T11:15:59.794466+00:00",
   "c436e345cd6fb563": "2026-12-16T11:15:59.794466+00:00",
   "dd41c905d94d4505": "2026-12-16T11:15:59.794466+00:00",
@@ -1642,7 +1637,10 @@
   "fd75aebfb1cd87af": "2026-12-23T10:45:52.334485+00:00",
   "d1ee6533f6b6d935": "2026-12-23T10:45:52.334485+00:00",
   "d93ed1bbbfcbb45a": "2026-12-23T10:45:52.334485+00:00",
-  "09952d067eac7084": "2026-12-23T10:45:52.334485+00:00"
+  "09952d067eac7084": "2026-12-23T10:45:52.334485+00:00",
+  "d86c91d4910bab0e": "2026-12-23T11:01:27.568583+00:00",
+  "6c0ddd2485f43fe8": "2026-12-23T11:01:27.568583+00:00",
+  "a06b42730dbd592a": "2026-12-23T11:01:27.568583+00:00"
  },
  "covered": [
   {
@@ -2821,11 +2819,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters",
    "category": "news"
+  },
+  {
+   "headline": "ModelBest launches MiniCPM-o 5.5 omni-modal AI agent model",
+   "ts": "2026-12-23T11:01:27.568583+00:00",
+   "importance": 7,
+   "decision": 1.71,
+   "support": 0.59,
+   "post": "Chinese lab ModelBest released MiniCPM-o 5.5, a 35B parameter omni-modal agent model. It uses a mixture-of-experts architecture that activates about 3B parameters per token.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4124640472928258?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 29
+  "count": 30
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513091.html": {
@@ -5814,42 +5823,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "a06b42730dbd592a",
-   "item": {
-    "id": "a06b42730dbd592a",
-    "title": "面壁智能发布原生全双工全模态智能体模型MiniCPM-o 5.5",
-    "url": "https://36kr.com/newsflashes/4124640472928258?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "36氪获悉，12月23日，面壁智能与OpenBMB在北京举办首届技术开放日，发布原生全双工全模态智能体模型MiniCPM-o 5.5，以及软硬件一体化的端侧智能生产系统AgentCPM。MiniCPM-o 5.5采用MoE架构，总参数量为35B，每次激活约3B参数。",
-    "published": "2026-12-23T10:01:15+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "ModelBest launches MiniCPM-o 5.5 omni-modal AI agent model",
-   "post": "Chinese lab ModelBest released MiniCPM-o 5.5, a 35B parameter omni-modal agent model. It uses a mixture-of-experts architecture that activates about 3B parameters per token.",
-   "editor_note": "Confirm weights release availability and licensing terms on Hugging Face or GitHub.",
-   "tag": [
-    "ModelBest",
-    "OpenBMB"
-   ],
-   "region": "china",
-   "support": 0.59,
-   "published_at": "2026-12-23T10:01:15+00:00",
-   "first_seen_at": "2026-12-23T10:01:20.737906+00:00",
-   "expires_at": "2026-12-24T22:01:15+00:00",
-   "decision": 1.71,
-   "priority": 8.095723,
-   "selection_reason": "Time-sensitive story; China story, few accounts cover it; waiting 0.7h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://analyticsindiamag.com/ai-news/bhashini-signs-mou-with-lic-to-bring-indic-language-ai-to-insurance": "2026-12-09T10:31:03.317474+00:00",
@@ -6457,59 +6431,15 @@
   "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools": "2026-12-23T09:45:57.440166+00:00",
   "https://www.medianama.com/2026/12/223-cci-investigates-meta-whatsapp-ai-ban": "2026-12-23T10:01:20.737906+00:00",
   "https://36kr.com/newsflashes/4124652825743620?f=rss": "2026-12-23T10:18:32.242623+00:00",
-  "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters": "2026-12-23T10:45:52.334485+00:00"
+  "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters": "2026-12-23T10:45:52.334485+00:00",
+  "https://36kr.com/newsflashes/4124640472928258?f=rss": "2026-12-23T11:01:27.568583+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 38
+  "takes": 39
  },
  "triage": {
-  "cecef9cfb3290052": {
-   "imp": 1.17,
-   "ai": 0.92,
-   "ts": "2026-12-15T10:45:53.590253+00:00"
-  },
-  "d76219af7ef03b86": {
-   "imp": 1.01,
-   "ai": 0.95,
-   "ts": "2026-12-15T10:45:53.590253+00:00"
-  },
-  "6ceaf6d51a2c14c9": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-12-15T10:45:53.590253+00:00"
-  },
-  "b86f4522b1871557": {
-   "imp": 0.35,
-   "ai": 0.07,
-   "ts": "2026-12-15T10:45:53.590253+00:00"
-  },
-  "0b4ebbd653c02b17": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-12-15T10:45:53.590253+00:00"
-  },
-  "55d8e46f17c82158": {
-   "imp": 0.94,
-   "ai": 0.42,
-   "ts": "2026-12-15T10:45:53.590253+00:00"
-  },
-  "9ea293c68bba93b6": {
-   "imp": 0.14,
-   "ai": 0.04,
-   "ts": "2026-12-15T10:45:53.590253+00:00"
-  },
-  "4e3fa4c6f41d77b0": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-15T10:45:53.590253+00:00"
-  },
-  "2b47806b86f430fa": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-15T10:45:53.590253+00:00"
-  },
   "500493490ab568e2": {
    "imp": 1.55,
    "ai": 0.88,
@@ -27769,6 +27699,41 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-23T10:45:52.334485+00:00"
+  },
+  "6c0ddd2485f43fe8": {
+   "imp": 1.16,
+   "ai": null,
+   "ts": "2026-12-23T11:01:27.568583+00:00"
+  },
+  "d86c91d4910bab0e": {
+   "imp": 1.26,
+   "ai": 0.96,
+   "ts": "2026-12-23T11:01:27.568583+00:00"
+  },
+  "f4f5026bf0ce5a30": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-23T11:01:27.568583+00:00"
+  },
+  "c74a23ecd9cb1b64": {
+   "imp": 0.1,
+   "ai": 0.03,
+   "ts": "2026-12-23T11:01:27.568583+00:00"
+  },
+  "a7c49a424f99ae32": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-23T11:01:27.568583+00:00"
+  },
+  "ea515501dbc7a337": {
+   "imp": 0.2,
+   "ai": 0.08,
+   "ts": "2026-12-23T11:01:27.568583+00:00"
+  },
+  "eeae94e2e49fbc59": {
+   "imp": 0.26,
+   "ai": 0.03,
+   "ts": "2026-12-23T11:01:27.568583+00:00"
   }
  },
  "x_drafts": {
@@ -29407,6 +29372,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-23T10:45:52.334485+00:00"
+  },
+  "a06b42730dbd592a": {
+   "headline": "ModelBest launches MiniCPM-o 5.5 omni-modal AI agent model",
+   "url": "https://36kr.com/newsflashes/4124640472928258?f=rss",
+   "post": "Chinese lab ModelBest released MiniCPM-o 5.5, a 35B parameter omni-modal agent model. It uses a mixture-of-experts architecture that activates about 3B parameters per token.",
+   "takes": [
+    "Mianbi Intelligent launched MiniCPM-o 5.5 with 35B total parameters. Active parameter count tells little about latency on phone chips.",
+    "How much RAM do edge devices need for MoE models? Mianbi Intelligent just shipped MiniCPM-o 5.5 at 35B parameters total.",
+    "Mianbi Intelligent released MiniCPM-o 5.5 with a 35B MoE design, but left out independent benchmark scores for the active parameter count."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-23T11:01:27.568583+00:00"
   }
  }
 }
