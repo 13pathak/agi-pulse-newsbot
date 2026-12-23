@@ -1,11 +1,5 @@
 {
  "seen": {
-  "8d375f90776c6b31": "2026-12-16T00:15:49.643436+00:00",
-  "8dc7a158ecd7397c": "2026-12-16T00:15:49.643436+00:00",
-  "b43f9efcbcab7a8f": "2026-12-16T00:15:49.643436+00:00",
-  "0ac305e9d482c938": "2026-12-16T00:15:49.643436+00:00",
-  "791910efc980a239": "2026-12-16T00:15:49.643436+00:00",
-  "4d82a7a98e1376ad": "2026-12-16T00:15:49.643436+00:00",
   "a9df1536e6680a67": "2026-12-16T00:31:09.197790+00:00",
   "cb153dde2a2b91ac": "2026-12-16T00:31:09.197790+00:00",
   "1087365909f08aa2": "2026-12-16T00:31:09.197790+00:00",
@@ -1657,7 +1651,10 @@
   "6e4dac9b2ae0e7f7": "2026-12-22T23:45:50.424923+00:00",
   "af2bd826aa714ef3": "2026-12-22T23:45:50.424923+00:00",
   "c91c29a186531085": "2026-12-23T00:01:28.682618+00:00",
-  "3f90b9ffd6285478": "2026-12-23T00:01:28.682618+00:00"
+  "3f90b9ffd6285478": "2026-12-23T00:01:28.682618+00:00",
+  "8301f0fa3472cc29": "2026-12-23T00:15:53.820396+00:00",
+  "ea77a7f4efdee8d3": "2026-12-23T00:15:53.820396+00:00",
+  "d588599627cc5f0c": "2026-12-23T00:15:53.820396+00:00"
  },
  "covered": [
   {
@@ -2858,11 +2855,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4124029803303170?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Startup founder discovers restricted Nvidia chips at Alibaba",
+   "ts": "2026-12-23T00:15:53.820396+00:00",
+   "importance": 7,
+   "decision": 1.56,
+   "support": 0.9,
+   "post": "A San Francisco startup founder found files showing Alibaba possesses restricted Nvidia hardware.",
+   "source": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?mod=rss_Technology",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://www.qbitai.com/2026/11/512972.html": {
@@ -5852,7 +5860,43 @@
    "published": "2026-12-22T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "02861f3bbccd6028",
+   "item": {
+    "id": "02861f3bbccd6028",
+    "title": "OpenAI宣布在加拿大多伦多开设办公室，将大幅扩充当地团队",
+    "url": "https://36kr.com/newsflashes/4124043143860226?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "OpenAI宣布在加拿大多伦多开设新办公室，并计划大幅扩充当地团队、创造新的就业岗位。OpenAI表示，加拿大目前已成为其全球API开发者数量排名前十的市场。业务合作方面，加拿大零售商Loblaw已使用OpenAI模型开发零售管理AI助手，毕马威加拿大则已向超过3000名员工部署ChatGPT Enterprise。OpenAI表示，此次扩张旨在进一步深化与加拿大科技及商业社区的合作。（财联社）",
+    "published": "2026-12-23T00:07:26+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "OpenAI opens Toronto office and expands Canadian operations",
+   "post": "OpenAI has opened an office in Toronto and plans to expand its local team. Canada is among the top ten markets for its API developers.",
+   "editor_note": "Check deployment scale mentioned for Loblaw and KPMG Canada.",
+   "tag": [
+    "OpenAI",
+    "Loblaw",
+    "KPMG"
+   ],
+   "region": "global",
+   "support": 0.8,
+   "published_at": "2026-12-23T00:07:26+00:00",
+   "first_seen_at": "2026-12-23T00:15:53.820396+00:00",
+   "expires_at": "2026-12-24T12:07:26+00:00",
+   "decision": 1.17,
+   "priority": 7.386082,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html": "2026-12-09T00:15:56.514400+00:00",
@@ -6466,12 +6510,13 @@
   "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment": "2026-12-22T22:15:56.889615+00:00",
   "https://epoch.ai/data-insights/nvidia-euv-capacity-share": "2026-12-22T23:01:23.790033+00:00",
   "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": "2026-12-22T23:31:04.384654+00:00",
-  "https://36kr.com/newsflashes/4124029803303170?f=rss": "2026-12-23T00:02:20.095917+00:00"
+  "https://36kr.com/newsflashes/4124029803303170?f=rss": "2026-12-23T00:02:20.095917+00:00",
+  "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?mod=rss_Technology": "2026-12-23T00:15:53.820396+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 18
+  "takes": 19
  },
  "triage": {
   "118e0743a3fae44e": {
@@ -27858,6 +27903,51 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-23T00:01:28.682618+00:00"
+  },
+  "d588599627cc5f0c": {
+   "imp": 1.56,
+   "ai": 0.89,
+   "ts": "2026-12-23T00:15:53.820396+00:00"
+  },
+  "2208231b491bf19e": {
+   "imp": 0.08,
+   "ai": 0.03,
+   "ts": "2026-12-23T00:15:53.820396+00:00"
+  },
+  "e52c97cbbd8ae74a": {
+   "imp": 0.43,
+   "ai": 0.08,
+   "ts": "2026-12-23T00:15:53.820396+00:00"
+  },
+  "ea77a7f4efdee8d3": {
+   "imp": 1.46,
+   "ai": 0.95,
+   "ts": "2026-12-23T00:15:53.820396+00:00"
+  },
+  "02861f3bbccd6028": {
+   "imp": 1.17,
+   "ai": 0.98,
+   "ts": "2026-12-23T00:15:53.820396+00:00"
+  },
+  "2b54b79156e88d5c": {
+   "imp": 0.26,
+   "ai": 0.06,
+   "ts": "2026-12-23T00:15:53.820396+00:00"
+  },
+  "8301f0fa3472cc29": {
+   "imp": 1.15,
+   "ai": 0.95,
+   "ts": "2026-12-23T00:15:53.820396+00:00"
+  },
+  "c2cd6a12f160dc27": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-23T00:15:53.820396+00:00"
+  },
+  "0528f9c21a41cf1a": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-23T00:15:53.820396+00:00"
   }
  },
  "x_drafts": {
@@ -29522,6 +29612,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-23T00:02:20.095917+00:00"
+  },
+  "d588599627cc5f0c": {
+   "headline": "Startup founder discovers restricted Nvidia chips at Alibaba",
+   "url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?mod=rss_Technology",
+   "post": "A San Francisco startup founder found files showing Alibaba possesses restricted Nvidia hardware.",
+   "takes": [
+    "Files found by a startup founder show Alibaba has banned Nvidia chips in China, making hardware audits much harder for cloud buyers.",
+    "How did local startups miss this? A founder found files showing Alibaba has banned Nvidia hardware inside China. Export rules look pretty porous now.",
+    "Alibaba holds banned Nvidia chips in China according to startup files. No word on how many units they got."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-23T00:15:53.820396+00:00"
   }
  }
 }
