@@ -1,10 +1,5 @@
 {
  "seen": {
-  "c327f3febeabd71a": "2026-12-16T15:16:04.034994+00:00",
-  "e489e2d3e515117a": "2026-12-16T15:16:04.034994+00:00",
-  "9237f69dab5c582e": "2026-12-16T15:16:04.034994+00:00",
-  "c871c7e258dc7245": "2026-12-16T15:16:04.034994+00:00",
-  "b84c2f2c3e1d78e4": "2026-12-16T15:31:21.486621+00:00",
   "19e31c1d63ba9b9d": "2026-12-16T16:16:23.181738+00:00",
   "f8129b28631e32a2": "2026-12-16T16:16:23.181738+00:00",
   "d3badaaa4a57be56": "2026-12-16T16:16:23.181738+00:00",
@@ -1620,20 +1615,12 @@
   "b56976eab2e53bb4": "2026-12-23T15:01:27.281218+00:00",
   "701dc1a09a8816c7": "2026-12-23T15:01:27.281218+00:00",
   "91975ac7fd65e324": "2026-12-23T15:15:53.767160+00:00",
-  "5998c93a595b856c": "2026-12-23T15:15:53.767160+00:00"
+  "5998c93a595b856c": "2026-12-23T15:15:53.767160+00:00",
+  "bf066db5dfbc711e": "2026-12-23T15:31:11.171617+00:00",
+  "45a453f6bd780585": "2026-12-23T15:31:11.171617+00:00",
+  "f579a3efae9ffe34": "2026-12-23T15:31:11.171617+00:00"
  },
  "covered": [
-  {
-   "headline": "Amazon partners with Instinct for AI shopping integration",
-   "ts": "2026-12-21T15:15:57.843124+00:00",
-   "importance": 8,
-   "decision": 1.99,
-   "support": 0.99,
-   "post": "Amazon partnered with AI assistant startup Instinct to allow its agent to include Amazon listings in product recommendations and let users shop on the platform. The deal makes Instinct the first approved third-party personal AI assistant on Amazon.",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "category": "news"
-  },
   {
    "headline": "Micro1 acquires coding startup OpenHands for over $100 million",
    "ts": "2026-12-21T16:45:54.756764+00:00",
@@ -2755,11 +2742,22 @@
    "source": "The Verge",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
    "category": "news"
+  },
+  {
+   "headline": "Microsoft researchers introduce Boxbox coding agent",
+   "ts": "2026-12-23T15:31:11.171617+00:00",
+   "importance": 7,
+   "decision": 1.61,
+   "support": 0.98,
+   "post": "Microsoft researchers built Boxbox, an AI coding agent that pauses work to rewrite its own execution harness. Tests on software projects showed lower costs and faster code.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 37
+  "count": 38
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513125.html": {
@@ -5745,49 +5743,9 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "f579a3efae9ffe34",
-   "item": {
-    "id": "f579a3efae9ffe34",
-    "title": "Coding agents can pause their own work to rewrite the software that runs them",
-    "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-    "source": "The Decoder",
-    "image": "",
-    "snippet": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents can pause their own work to rewrite the software that runs them appeared first on …",
-    "published": "2026-12-23T15:06:09+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Microsoft researchers introduce Boxbox coding agent",
-   "post": "Microsoft researchers built Boxbox, an AI coding agent that pauses work to rewrite its own execution harness. Tests on software projects showed lower costs and faster code.",
-   "editor_note": "Check production readiness status and remaining safety gaps.",
-   "tag": [
-    "Microsoft"
-   ],
-   "region": "global",
-   "support": 0.98,
-   "published_at": "2026-12-23T15:06:09+00:00",
-   "first_seen_at": "2026-12-23T15:15:53.767160+00:00",
-   "expires_at": "2026-12-25T03:06:09+00:00",
-   "decision": 1.61,
-   "priority": 7.032155,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
-  "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html": "2026-12-09T11:45:47.015142+00:00",
-  "https://36kr.com/newsflashes/4104977242916608?f=rss": "2026-12-09T12:45:47.847537+00:00",
-  "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find": "2026-12-09T13:31:17.769127+00:00",
-  "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute": "2026-12-09T13:45:45.780401+00:00",
-  "https://www.theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents": "2026-12-09T14:18:26.746861+00:00",
-  "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": "2026-12-09T14:31:18.369037+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets": "2026-12-09T14:45:46.015956+00:00",
   "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms": "2026-12-09T15:45:48.269162+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access": "2026-12-09T18:31:31.152482+00:00",
   "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers": "2026-12-09T18:31:31.152482+00:00",
@@ -6389,84 +6347,15 @@
   "https://36kr.com/newsflashes/4124789876216327?f=rss": "2026-12-23T12:45:50.951146+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase": "2026-12-23T13:16:17.672835+00:00",
   "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai": "2026-12-23T13:31:11.937998+00:00",
-  "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "2026-12-23T15:15:53.767160+00:00"
+  "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "2026-12-23T15:15:53.767160+00:00",
+  "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them": "2026-12-23T15:34:18.509805+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 45
+  "takes": 46
  },
  "triage": {
-  "0f14ce5d69155a1c": {
-   "imp": 2.03,
-   "ai": null,
-   "ts": "2026-12-15T15:15:53.775171+00:00"
-  },
-  "69124f23acbe05e8": {
-   "imp": 1.57,
-   "ai": 0.95,
-   "ts": "2026-12-15T15:15:53.775171+00:00"
-  },
-  "43c334001f7e7682": {
-   "imp": 1.0,
-   "ai": 0.37,
-   "ts": "2026-12-15T15:15:53.775171+00:00"
-  },
-  "7b1a45eb0a6a905c": {
-   "imp": 1.19,
-   "ai": null,
-   "ts": "2026-12-15T15:15:53.775171+00:00"
-  },
-  "89748184e06c5908": {
-   "imp": 0.55,
-   "ai": 0.3,
-   "ts": "2026-12-15T15:15:53.775171+00:00"
-  },
-  "9b9e70e12f9c2342": {
-   "imp": 0.55,
-   "ai": 0.26,
-   "ts": "2026-12-15T15:15:53.775171+00:00"
-  },
-  "722415337a3d1e7e": {
-   "imp": 1.59,
-   "ai": 0.97,
-   "ts": "2026-12-15T15:31:09.375153+00:00"
-  },
-  "6b30b654d2673d05": {
-   "imp": 1.99,
-   "ai": 0.96,
-   "ts": "2026-12-15T15:31:09.375153+00:00"
-  },
-  "9659e5e6769e7d85": {
-   "imp": 1.93,
-   "ai": 0.94,
-   "ts": "2026-12-15T15:31:09.375153+00:00"
-  },
-  "49e0dfe6c60ca2ea": {
-   "imp": 1.28,
-   "ai": 0.73,
-   "ts": "2026-12-15T15:31:09.375153+00:00"
-  },
-  "864980158115fbf7": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-15T15:31:09.375153+00:00"
-  },
-  "1bccbc071f5c77d7": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-15T15:31:09.375153+00:00"
-  },
-  "e41139e3fdd0c067": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-15T15:31:09.375153+00:00"
-  },
-  "a988de80e26afc53": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-12-15T15:31:09.375153+00:00"
-  },
   "87a4a9ae55c4f2ec": {
    "imp": 2.21,
    "ai": 0.98,
@@ -27531,35 +27420,29 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-23T15:15:53.767160+00:00"
+  },
+  "45a453f6bd780585": {
+   "imp": 0.64,
+   "ai": 0.67,
+   "ts": "2026-12-23T15:31:11.171617+00:00"
+  },
+  "ff2ba7e553431d36": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-23T15:31:11.171617+00:00"
+  },
+  "ddd4a954253ae5d6": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-23T15:31:11.171617+00:00"
+  },
+  "bf066db5dfbc711e": {
+   "imp": 1.23,
+   "ai": 0.77,
+   "ts": "2026-12-23T15:31:11.171617+00:00"
   }
  },
  "x_drafts": {
-  "130099018c78206b": {
-   "headline": "Amazon partners with Instinct for AI shopping integration",
-   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "post": "Amazon partnered with AI assistant startup Instinct to allow its agent to include Amazon listings in product recommendations and let users shop on the platform. The deal makes Instinct the first approved third-party personal AI assistant on Amazon.",
-   "takes": [
-    "Amazon blocked Meta's Muse from shopping, but Instinct cleared the barrier by letting users handle their own checkouts.",
-    "Instinct secured the first approved Amazon shopping integration for a third-party AI assistant by stopping short of actual checkout automation.",
-    "Meta's Muse got blocked from shopping on Amazon, while underdog Instinct just launched the first approved third-party integration."
-   ],
-   "lead": "take",
-   "photo": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
-   "ts": "2026-12-21T15:15:57.843124+00:00"
-  },
-  "f664922af7e7eff3": {
-   "headline": "AIVA发布MEEVO AI原生架构，具身智能SUV AIVA ME7开启预订",
-   "url": "https://36kr.com/newsflashes/4122033214361858?f=rss",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "AIVA built an AI nervous system to execute tasks in the ME7 SUV, but hardware latency under heavy load remains unproven.",
-    "AIVA announced the MEEVO architecture with separate brain and nervous system layers for the ME7 SUV. Splitting task planning from hardware execution introduces sync delays that might frustrate drivers."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-21T15:16:42.854509+00:00"
-  },
   "bb88612e5c9b63af": {
    "headline": "Micro1 acquires coding startup OpenHands for over $100 million",
    "url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12",
@@ -29075,6 +28958,29 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-23T15:15:53.767160+00:00"
+  },
+  "f579a3efae9ffe34": {
+   "headline": "Microsoft researchers introduce Boxbox coding agent",
+   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+   "post": "Microsoft researchers built Boxbox, an AI coding agent that pauses work to rewrite its own execution harness. Tests on software projects showed lower costs and faster code.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-23T15:31:11.171617+00:00"
+  },
+  "be487b81ba16cae7": {
+   "headline": "Coding agents can pause their own work to rewrite the software that runs them",
+   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Self-modifying code sounds risky. Microsoft and university researchers released Boxbox, which lets coding agents pause their tasks to revise their own instructions and tools during real projects.",
+    "Microsoft researchers built Boxbox to let coding agents pause work and rewrite the software running them, which led to faster code in tests.",
+    "Microsoft tests showed Boxbox helps coding agents rewrite their tools mid-task. Real-world error rates remain unmeasured."
+   ],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
+   "ts": "2026-12-23T15:34:18.509805+00:00"
   }
  }
 }
