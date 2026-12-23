@@ -1634,7 +1634,10 @@
   "b73a79b00b29e514": "2026-12-23T08:31:25.893508+00:00",
   "4e1b067f9cc22529": "2026-12-23T08:31:25.893508+00:00",
   "69d81255c4375a50": "2026-12-23T08:46:16.272273+00:00",
-  "af37927c0c7a60f4": "2026-12-23T08:46:16.272273+00:00"
+  "af37927c0c7a60f4": "2026-12-23T08:46:16.272273+00:00",
+  "d637adcfd462c40b": "2026-12-23T09:01:26.874621+00:00",
+  "bac7b107473b6ab7": "2026-12-23T09:01:26.874621+00:00",
+  "19a9ae81a68070a5": "2026-12-23T09:01:26.874621+00:00"
  },
  "covered": [
   {
@@ -2780,11 +2783,22 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.36899",
    "category": "paper"
+  },
+  {
+   "headline": "Style3D upgrades Newton solver for soft body robotics",
+   "ts": "2026-12-23T09:01:26.874621+00:00",
+   "importance": 7,
+   "decision": 1.14,
+   "support": 0.97,
+   "post": "Style3D has updated its Newton physics engine solver to support two-way coupling between rigid bodies and soft materials for robot training simulations.",
+   "source": "LeiPhone",
+   "url": "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 24
+  "count": 25
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513091.html": {
@@ -5773,41 +5787,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "19a9ae81a68070a5",
-   "item": {
-    "id": "19a9ae81a68070a5",
-    "title": "凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
-    "url": "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html",
-    "source": "LeiPhone",
-    "image": "",
-    "snippet": "12月23日，记者获悉，凌迪科技（Style3D）嵌入Newton的物理仿真引擎SolverStyle3D 迎来了重大升级，全面支持机器人场景的仿真——提供了一套全新的刚体-柔体双向耦合的求解器方案。开发者可以在Newton中搭建机器人训练场景，调用凌迪的引擎，计算机器人接触布料、软体等物品时的运动和形变。 凌迪在开源文档中公布了一段仿真示例，一台机械臂夹住装有5个苹果的布袋提手，把袋子提起来，左右摆动、上下颠动后放回台面。引擎要同时算出机械臂的动作、布袋的变形，以及苹果在袋中的滚动。 机器人要学会叠衣服、铺床、拿取软包装物品，都要先做这类计算。拿起一个杯子，主要考虑杯子的位置、朝向和受力。拿起一件衣服，还要算出布料怎样折叠、下垂，以及布料各部分之间的接触和摩擦。凌迪科技首席科学家王华民认为，“仿真从来不是真机的平替，而是泛化能力的基础大语言模型有互联网，物理AI没有”，机器人操作这类物体的数据很难靠真机大量采集，需要靠仿真生成，前提是算得准。机器人会叠普通衬衫，换成丝绸衣服也照样会叠。 Newton由英伟达、Google DeepMind和迪士尼研究院共同发起。它把多种物理求解器放在同一套场景描述下，开发者可以按任务选用，也可以组合使用。英伟达已在今年发布的机器人仿真平台Isaac Sim 6.0和训练框架Isaac Lab 3.0中加入对Newton的支持，其中Isaac Sim为实验性支持。凌迪是Newton的早期开发者之一，Newton官方列出的求解器中，布料求解器由凌迪开发。 此次升级后，SolverStyle3D在布料解算的基础上加入了刚体解算，两者之间的作用力可以…",
-    "published": "2026-12-23T06:37:00+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Style3D upgrades Newton solver for soft body robotics",
-   "post": "Style3D has updated its Newton physics engine solver to support two-way coupling between rigid bodies and soft materials for robot training simulations.",
-   "editor_note": "Check availability details for the updated SolverStyle3D rigid-soft body solver in Newton.",
-   "tag": [
-    "Style3D"
-   ],
-   "region": "china",
-   "support": 0.97,
-   "published_at": "2026-12-23T06:37:00+00:00",
-   "first_seen_at": "2026-12-23T08:46:16.272273+00:00",
-   "expires_at": "2026-12-24T18:37:00+00:00",
-   "decision": 1.14,
-   "priority": 7.320152,
-   "selection_reason": "Editorial importance; China story, few accounts cover it"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4104700310308615?f=rss": "2026-12-09T08:15:49.320758+00:00",
@@ -6418,59 +6398,15 @@
   "https://36kr.com/newsflashes/4124480717689095?f=rss": "2026-12-23T07:45:54.043413+00:00",
   "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018": "2026-12-23T08:15:51.517190+00:00",
   "https://arxiv.org/abs/2612.35514": "2026-12-23T08:31:25.893508+00:00",
-  "https://arxiv.org/abs/2612.36899": "2026-12-23T08:46:16.272273+00:00"
+  "https://arxiv.org/abs/2612.36899": "2026-12-23T08:46:16.272273+00:00",
+  "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html": "2026-12-23T09:01:26.874621+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 33
+  "takes": 34
  },
  "triage": {
-  "ff3943f5f0cfde57": {
-   "imp": 1.34,
-   "ai": null,
-   "ts": "2026-12-15T09:01:26.115863+00:00"
-  },
-  "a2ac17c78d47a022": {
-   "imp": 1.83,
-   "ai": 0.96,
-   "ts": "2026-12-15T09:01:26.115863+00:00"
-  },
-  "21c944360db6429d": {
-   "imp": 1.57,
-   "ai": 0.84,
-   "ts": "2026-12-15T09:01:26.115863+00:00"
-  },
-  "36078fc36fe5b86c": {
-   "imp": 1.35,
-   "ai": 0.96,
-   "ts": "2026-12-15T09:01:26.115863+00:00"
-  },
-  "29a968244a7249e2": {
-   "imp": 1.08,
-   "ai": 0.88,
-   "ts": "2026-12-15T09:01:26.115863+00:00"
-  },
-  "728fd3f13ea16e1b": {
-   "imp": 2.52,
-   "ai": 0.95,
-   "ts": "2026-12-15T09:01:26.115863+00:00"
-  },
-  "8d47848fd503dd3a": {
-   "imp": 0.58,
-   "ai": null,
-   "ts": "2026-12-15T09:01:26.115863+00:00"
-  },
-  "76bfa34f2a9c9111": {
-   "imp": 0.13,
-   "ai": 0.03,
-   "ts": "2026-12-15T09:01:26.115863+00:00"
-  },
-  "01c180e37358bb44": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-15T09:01:26.115863+00:00"
-  },
   "be6e5e501a614d54": {
    "imp": 1.37,
    "ai": 0.89,
@@ -27785,6 +27721,36 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-23T08:46:16.272273+00:00"
+  },
+  "d637adcfd462c40b": {
+   "imp": 0.63,
+   "ai": 0.97,
+   "ts": "2026-12-23T09:01:26.874621+00:00"
+  },
+  "bac7b107473b6ab7": {
+   "imp": 0.17,
+   "ai": 0.59,
+   "ts": "2026-12-23T09:01:26.874621+00:00"
+  },
+  "5e2d2be1e399f95e": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-23T09:01:26.874621+00:00"
+  },
+  "baa21ee5a0468565": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-23T09:01:26.874621+00:00"
+  },
+  "649d3098cd1b0742": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-23T09:01:26.874621+00:00"
+  },
+  "068f6cb94566e018": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-23T09:01:26.874621+00:00"
   }
  },
  "x_drafts": {
@@ -29384,6 +29350,19 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36899.png",
    "ts": "2026-12-23T08:46:16.272273+00:00"
+  },
+  "19a9ae81a68070a5": {
+   "headline": "Style3D upgrades Newton solver for soft body robotics",
+   "url": "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html",
+   "post": "Style3D has updated its Newton physics engine solver to support two-way coupling between rigid bodies and soft materials for robot training simulations.",
+   "takes": [
+    "Simulations miss the friction dynamics of actual fabrics. 凌迪科技 upgraded its Newton-based SolverStyle3D engine to add rigid-soft two-way coupling for robotic training.",
+    "凌迪科技 updated its Newton simulation solver to handle rigid and soft bodies simultaneously. Simulation accuracy rarely survives contact with reality.",
+    "How reliable are synthetic datasets for messy household tasks? 凌迪科技 updated its Newton physics solver with rigid-soft coupling to simulate robots handling cloth and soft items. Simulation data needs rigorous physical validation."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-23T09:01:26.874621+00:00"
   }
  }
 }
