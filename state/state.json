@@ -1,7 +1,5 @@
 {
  "seen": {
-  "75f1c26c640e77a5": "2026-12-16T21:16:07.693866+00:00",
-  "c5b95d926a8ef2d0": "2026-12-16T21:31:08.693060+00:00",
   "3981d5143fdfa805": "2026-12-16T21:45:55.268937+00:00",
   "67ec718fe894657b": "2026-12-16T21:45:55.268937+00:00",
   "fa3cb8f4cc193f30": "2026-12-16T22:01:40.221521+00:00",
@@ -1558,31 +1556,10 @@
   "d711857f75029208": "2026-12-23T19:16:15.850962+00:00",
   "df208f251aef2f62": "2026-12-23T19:16:15.850962+00:00",
   "ed787b9694994ef7": "2026-12-23T20:31:05.830945+00:00",
-  "2515a258f0882cae": "2026-12-23T20:31:05.830945+00:00"
+  "2515a258f0882cae": "2026-12-23T20:31:05.830945+00:00",
+  "08ea7ecc2f5dbc51": "2026-12-23T21:31:11.432502+00:00"
  },
  "covered": [
-  {
-   "headline": "AWS introduces fifth-generation Elastic Fabric Adapter",
-   "ts": "2026-12-21T21:16:11.596961+00:00",
-   "importance": 7,
-   "decision": 1.26,
-   "support": 0.62,
-   "post": "AWS released the fifth-generation Elastic Fabric Adapter for Amazon EC2 instances. It delivers a ten times message rate improvement and four times higher throughput than the previous version.",
-   "source": "AWS AI",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-   "category": "primary"
-  },
-  {
-   "headline": "Italy regulator probes Google and Microsoft",
-   "ts": "2026-12-21T21:31:08.317594+00:00",
-   "importance": 7,
-   "decision": 1.11,
-   "support": 0.61,
-   "post": "Italy's antitrust regulator opened an investigation into Google regarding consumer information for AI services and subscription plan differences. The agency also examined Microsoft concerning Xbox gaming operations.",
-   "source": "The Economic Times",
-   "url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
-   "category": "news"
-  },
   {
    "headline": "US Congress passes export control package for semiconductor shipments",
    "ts": "2026-12-21T21:45:59.132932+00:00",
@@ -26937,31 +26914,19 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-23T21:16:02.651928+00:00"
+  },
+  "08ea7ecc2f5dbc51": {
+   "imp": 1.53,
+   "ai": 0.51,
+   "ts": "2026-12-23T21:31:11.432502+00:00"
+  },
+  "ea70fd996817ef99": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-23T21:31:11.432502+00:00"
   }
  },
  "x_drafts": {
-  "fd5314a234c7d942": {
-   "headline": "AWS introduces fifth-generation Elastic Fabric Adapter",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-   "post": "AWS released the fifth-generation Elastic Fabric Adapter for Amazon EC2 instances. It delivers a ten times message rate improvement and four times higher throughput than the previous version.",
-   "takes": [
-    "Amazon announced EFAv5 on P7n UltraServers with 1.6 Tbps bandwidth per GPU, though I doubt every legacy VPC handles those packet rates cleanly without tuning.",
-    "Amazon rolled out EFAv5 with a 73 percent latency reduction over the baseline, though exact test conditions and cost per gigabit remain unstated.",
-    "How many teams can actually saturate 1.6 Tbps per GPU? Amazon just released EFAv5 on P7n UltraServers with dual 800 Gbps links."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-21T21:16:11.596961+00:00"
-  },
-  "c72e6985df0a93c0": {
-   "headline": "Italy regulator probes Google and Microsoft",
-   "url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
-   "post": "Italy's antitrust regulator opened an investigation into Google regarding consumer information for AI services and subscription plan differences. The agency also examined Microsoft concerning Xbox gaming operations.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-21T21:31:08.317594+00:00"
-  },
   "8eb7b363a7e64a13": {
    "headline": "Italy regulator probes Google and Microsoft over AI and Xbox gaming - The Economic Times",
    "url": "https://economictimes.indiatimes.com/tech/technology/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming/articleshow/136932787.cms",
