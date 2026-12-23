@@ -1,14 +1,5 @@
 {
  "seen": {
-  "7a386841ab5d9f55": "2026-12-16T18:31:16.557521+00:00",
-  "2d5e1291902f1cd0": "2026-12-16T18:31:16.557521+00:00",
-  "ea7daf6e72e11bfe": "2026-12-16T18:31:16.557521+00:00",
-  "6e8ecde0ac296562": "2026-12-16T18:31:16.557521+00:00",
-  "c8e5bc1811e8896e": "2026-12-16T18:31:16.557521+00:00",
-  "89e5c34f5b2b599d": "2026-12-16T18:45:47.564212+00:00",
-  "e2007604e3c7bbff": "2026-12-16T18:45:47.564212+00:00",
-  "a52b03aaafb3bf3a": "2026-12-16T18:45:47.564212+00:00",
-  "8cad924babfe56cc": "2026-12-16T18:45:47.564212+00:00",
   "f29ed358c1c11654": "2026-12-16T19:01:20.085010+00:00",
   "cb00285e094aec0b": "2026-12-16T19:31:10.213746+00:00",
   "7f98f0741a24ff50": "2026-12-16T19:31:10.213746+00:00",
@@ -1586,20 +1577,12 @@
   "f6ac4f9c568461c8": "2026-12-23T17:31:10.531025+00:00",
   "ae3fe923da00cd44": "2026-12-23T18:01:27.403567+00:00",
   "67479726d62947fb": "2026-12-23T18:01:27.403567+00:00",
-  "7545e17210d4db5e": "2026-12-23T18:16:13.161678+00:00"
+  "7545e17210d4db5e": "2026-12-23T18:16:13.161678+00:00",
+  "87c7c9e5876638d2": "2026-12-23T18:45:53.628165+00:00",
+  "2edd045a5437d6bb": "2026-12-23T18:45:53.628165+00:00",
+  "15e02a7a9121f1cc": "2026-12-23T18:45:53.628165+00:00"
  },
  "covered": [
-  {
-   "headline": "Hugging Face releases LFM3-DFlash2 drafters for edge devices",
-   "ts": "2026-12-21T18:31:15.609408+00:00",
-   "importance": 7,
-   "decision": 1.32,
-   "support": 0.9,
-   "post": "Hugging Face released the LFM3-DFlash2 draft model family for LFM3-1.7B and LFM3-VL-2B. The speculative-decoding models operate on 4-bit versions to increase decoding speed on laptops and phones.",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "category": "primary"
-  },
   {
    "headline": "Nvidia CEO Jensen Huang sends memo to employees",
    "ts": "2026-12-21T18:46:00.604178+00:00",
@@ -27254,22 +27237,24 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-23T18:16:13.161678+00:00"
+  },
+  "15e02a7a9121f1cc": {
+   "imp": 0.73,
+   "ai": null,
+   "ts": "2026-12-23T18:45:53.628165+00:00"
+  },
+  "2edd045a5437d6bb": {
+   "imp": 1.21,
+   "ai": 0.93,
+   "ts": "2026-12-23T18:45:53.628165+00:00"
+  },
+  "87c7c9e5876638d2": {
+   "imp": 0.14,
+   "ai": null,
+   "ts": "2026-12-23T18:45:53.628165+00:00"
   }
  },
  "x_drafts": {
-  "a1a890e0b687450f": {
-   "headline": "Hugging Face releases LFM3-DFlash2 drafters for edge devices",
-   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "post": "Hugging Face released the LFM3-DFlash2 draft model family for LFM3-1.7B and LFM3-VL-2B. The speculative-decoding models operate on 4-bit versions to increase decoding speed on laptops and phones.",
-   "takes": [
-    "Hugging Face released LFM3-DFlash2 drafters for 4-bit edge models, but left out power draw metrics and battery drain rates during those high token generation runs.",
-    "The M5 Max hits 1,353 tokens per second with Hugging Face new LFM3-DFlash2 drafters, though real app integration overhead remains unmeasured.",
-    "Building edge apps on new hardware needs real thermal tests, not just bench numbers. Hugging Face released LFM3-DFlash2 drafters, claiming sustained speeds on warm phones."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/15ny7n7-fKa9GctYrUnug.png",
-   "ts": "2026-12-21T18:31:15.609408+00:00"
-  },
   "6dfb4177e1445a32": {
    "headline": "Nvidia CEO Jensen Huang sends memo to employees",
    "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
