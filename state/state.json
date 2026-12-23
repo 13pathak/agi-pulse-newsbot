@@ -1,6 +1,5 @@
 {
  "seen": {
-  "bf84052377870b24": "2026-12-16T09:46:02.467898+00:00",
   "e9b38d653079fb3e": "2026-12-16T10:15:50.021131+00:00",
   "e750e56e7909d5c6": "2026-12-16T10:15:50.021131+00:00",
   "2f39338130d1e3e0": "2026-12-16T10:15:50.021131+00:00",
@@ -1631,7 +1630,12 @@
   "19a9ae81a68070a5": "2026-12-23T09:01:26.874621+00:00",
   "039643f4570a5263": "2026-12-23T09:15:55.181808+00:00",
   "d63e98231548d275": "2026-12-23T09:15:55.181808+00:00",
-  "7eb0f7e62b8fcf2c": "2026-12-23T09:45:57.440166+00:00"
+  "7eb0f7e62b8fcf2c": "2026-12-23T09:45:57.440166+00:00",
+  "168caa3fa3b1efde": "2026-12-23T10:01:20.737906+00:00",
+  "593ba86900f90019": "2026-12-23T10:01:20.737906+00:00",
+  "12a836652e0630b1": "2026-12-23T10:01:20.737906+00:00",
+  "d7ff0ac08809e6da": "2026-12-23T10:01:20.737906+00:00",
+  "f4b3a6cad7bb1920": "2026-12-23T10:01:20.737906+00:00"
  },
  "covered": [
   {
@@ -2799,11 +2803,22 @@
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
    "category": "news"
+  },
+  {
+   "headline": "India antitrust regulator to examine Meta over WhatsApp AI agent ban",
+   "ts": "2026-12-23T10:01:20.737906+00:00",
+   "importance": 8,
+   "decision": 2.72,
+   "support": 0.93,
+   "post": "India's competition regulator will examine allegations that Meta abused its dominant position by blocking rival AI agents on WhatsApp.",
+   "source": "MediaNama",
+   "url": "https://www.medianama.com/2026/12/223-cci-investigates-meta-whatsapp-ai-ban/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 26
+  "count": 27
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513091.html": {
@@ -5792,7 +5807,42 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "a06b42730dbd592a",
+   "item": {
+    "id": "a06b42730dbd592a",
+    "title": "面壁智能发布原生全双工全模态智能体模型MiniCPM-o 5.5",
+    "url": "https://36kr.com/newsflashes/4124640472928258?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，12月23日，面壁智能与OpenBMB在北京举办首届技术开放日，发布原生全双工全模态智能体模型MiniCPM-o 5.5，以及软硬件一体化的端侧智能生产系统AgentCPM。MiniCPM-o 5.5采用MoE架构，总参数量为35B，每次激活约3B参数。",
+    "published": "2026-12-23T10:01:15+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "ModelBest launches MiniCPM-o 5.5 omni-modal AI agent model",
+   "post": "Chinese lab ModelBest released MiniCPM-o 5.5, a 35B parameter omni-modal agent model. It uses a mixture-of-experts architecture that activates about 3B parameters per token.",
+   "editor_note": "Confirm weights release availability and licensing terms on Hugging Face or GitHub.",
+   "tag": [
+    "ModelBest",
+    "OpenBMB"
+   ],
+   "region": "china",
+   "support": 0.59,
+   "published_at": "2026-12-23T10:01:15+00:00",
+   "first_seen_at": "2026-12-23T10:01:20.737906+00:00",
+   "expires_at": "2026-12-24T22:01:15+00:00",
+   "decision": 1.71,
+   "priority": 8.069956,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4104700310308615?f=rss": "2026-12-09T08:15:49.320758+00:00",
@@ -6405,12 +6455,13 @@
   "https://arxiv.org/abs/2612.35514": "2026-12-23T08:31:25.893508+00:00",
   "https://arxiv.org/abs/2612.36899": "2026-12-23T08:46:16.272273+00:00",
   "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html": "2026-12-23T09:01:26.874621+00:00",
-  "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools": "2026-12-23T09:45:57.440166+00:00"
+  "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools": "2026-12-23T09:45:57.440166+00:00",
+  "https://www.medianama.com/2026/12/223-cci-investigates-meta-whatsapp-ai-ban": "2026-12-23T10:01:20.737906+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 35
+  "takes": 36
  },
  "triage": {
   "b6f0c9e2b566de8e": {
@@ -27717,6 +27768,41 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-23T09:45:57.440166+00:00"
+  },
+  "a06b42730dbd592a": {
+   "imp": 1.71,
+   "ai": 0.99,
+   "ts": "2026-12-23T10:01:20.737906+00:00"
+  },
+  "168caa3fa3b1efde": {
+   "imp": 1.34,
+   "ai": 0.99,
+   "ts": "2026-12-23T10:01:20.737906+00:00"
+  },
+  "d7ff0ac08809e6da": {
+   "imp": 0.36,
+   "ai": 0.93,
+   "ts": "2026-12-23T10:01:20.737906+00:00"
+  },
+  "f4b3a6cad7bb1920": {
+   "imp": 2.72,
+   "ai": 0.97,
+   "ts": "2026-12-23T10:01:20.737906+00:00"
+  },
+  "12a836652e0630b1": {
+   "imp": 0.49,
+   "ai": 0.95,
+   "ts": "2026-12-23T10:01:20.737906+00:00"
+  },
+  "593ba86900f90019": {
+   "imp": 1.0,
+   "ai": 0.99,
+   "ts": "2026-12-23T10:01:20.737906+00:00"
+  },
+  "f9c03c690ce6b55d": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-23T10:01:20.737906+00:00"
   }
  },
  "x_drafts": {
@@ -29342,6 +29428,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-23T09:45:57.440166+00:00"
+  },
+  "f4b3a6cad7bb1920": {
+   "headline": "India antitrust regulator to examine Meta over WhatsApp AI agent ban",
+   "url": "https://www.medianama.com/2026/12/223-cci-investigates-meta-whatsapp-ai-ban/",
+   "post": "India's competition regulator will examine allegations that Meta abused its dominant position by blocking rival AI agents on WhatsApp.",
+   "takes": [
+    "India's IT ministry plans to call Meta to explain why third-party AI agents lost WhatsApp access on December 14. What minister Ashwini Vaishnaw did not mention is a firm timeline for when Meta must respond or what enforcement powers MeitY will actually use.",
+    "While Meta rolled out its Muse AI agent to 500 million Indian WhatsApp users right after cutting off competitors like Instinct, expecting antitrust interventions to save small startups before market habits set in feels completely unrealistic.",
+    "India's competition regulator is examining Meta for blocking rival AI agents on WhatsApp. I doubt an interim order will come fast enough to stop Meta from locking in users for its own Muse agent."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-23T10:01:20.737906+00:00"
   }
  }
 }
