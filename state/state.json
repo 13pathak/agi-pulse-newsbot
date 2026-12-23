@@ -1,14 +1,5 @@
 {
  "seen": {
-  "691e64a24bee194f": "2026-12-16T20:16:06.711173+00:00",
-  "3c944e17c8ca568b": "2026-12-16T20:16:06.711173+00:00",
-  "28567fbc0b414133": "2026-12-16T20:16:06.711173+00:00",
-  "cab63f5a659ca01f": "2026-12-16T20:16:06.711173+00:00",
-  "558d85fd81b808d2": "2026-12-16T20:16:06.711173+00:00",
-  "7e94f044a1215293": "2026-12-16T20:16:06.711173+00:00",
-  "73df9eda08c23f85": "2026-12-16T20:16:06.711173+00:00",
-  "a04ac32add02ff1a": "2026-12-16T20:16:06.711173+00:00",
-  "057414f2b5dcbfa7": "2026-12-16T20:16:06.711173+00:00",
   "57752613ef62bb56": "2026-12-16T20:46:02.483602+00:00",
   "fea363fda4154d6f": "2026-12-16T20:46:02.483602+00:00",
   "5e3329be4c562f01": "2026-12-16T20:46:02.483602+00:00",
@@ -1576,20 +1567,11 @@
   "7961b417b7e529af": "2026-12-23T19:01:20.225800+00:00",
   "b5954752ddce5eba": "2026-12-23T19:16:15.850962+00:00",
   "d711857f75029208": "2026-12-23T19:16:15.850962+00:00",
-  "df208f251aef2f62": "2026-12-23T19:16:15.850962+00:00"
+  "df208f251aef2f62": "2026-12-23T19:16:15.850962+00:00",
+  "ed787b9694994ef7": "2026-12-23T20:31:05.830945+00:00",
+  "2515a258f0882cae": "2026-12-23T20:31:05.830945+00:00"
  },
  "covered": [
-  {
-   "headline": "PITA raw pixel multimodal model paper",
-   "ts": "2026-12-21T20:16:19.047431+00:00",
-   "importance": 7,
-   "decision": 1.07,
-   "support": 0.98,
-   "post": "A University of Science and Technology of China paper introduces PITA, a multimodal flow model operating directly on raw pixels without external visual codecs. It runs 1.6 times faster on generation.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.30448",
-   "category": "paper"
-  },
   {
    "headline": "OpenAI and Anthropic discuss nine-figure exclusive deals",
    "ts": "2026-12-21T20:31:15.323110+00:00",
@@ -6229,26 +6211,6 @@
   "takes": 49
  },
  "triage": {
-  "f815d8508230b9a9": {
-   "imp": 2.28,
-   "ai": 0.94,
-   "ts": "2026-12-15T20:16:03.280887+00:00"
-  },
-  "ac90202dc58757f5": {
-   "imp": 1.26,
-   "ai": 0.9,
-   "ts": "2026-12-15T20:16:03.280887+00:00"
-  },
-  "a59124feb1536c76": {
-   "imp": 0.78,
-   "ai": 0.73,
-   "ts": "2026-12-15T20:16:03.280887+00:00"
-  },
-  "2cefffcfa128103d": {
-   "imp": 0.25,
-   "ai": 0.07,
-   "ts": "2026-12-15T20:16:03.280887+00:00"
-  },
   "14ad14ef5dccaba3": {
    "imp": 1.1,
    "ai": null,
@@ -27048,22 +27010,14 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-23T20:15:53.450181+00:00"
+  },
+  "ed787b9694994ef7": {
+   "imp": 1.49,
+   "ai": null,
+   "ts": "2026-12-23T20:31:05.830945+00:00"
   }
  },
  "x_drafts": {
-  "447888a22326f093": {
-   "headline": "PITA raw pixel multimodal model paper",
-   "url": "https://arxiv.org/abs/2612.30448",
-   "post": "A University of Science and Technology of China paper introduces PITA, a multimodal flow model operating directly on raw pixels without external visual codecs. It runs 1.6 times faster on generation.",
-   "takes": [
-    "PITA removes visual codecs to operate in raw pixel space and hits faster visual question answering speeds, but training stability without pretrained language models remains thin.",
-    "PITA drops external visual encoders to operate on raw pixels while beating latent-flow baselines at half the sampling evaluations.",
-    "How much compute does dual-teacher alignment take? PITA skips pretrained language models to build raw pixel multimodal flows from scratch."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.30448.png",
-   "ts": "2026-12-21T20:16:19.047431+00:00"
-  },
   "34291b687d53b584": {
    "headline": "OpenAI and Anthropic discuss nine-figure exclusive deals",
    "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
