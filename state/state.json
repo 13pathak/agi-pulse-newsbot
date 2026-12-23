@@ -1,17 +1,5 @@
 {
  "seen": {
-  "19e31c1d63ba9b9d": "2026-12-16T16:16:23.181738+00:00",
-  "f8129b28631e32a2": "2026-12-16T16:16:23.181738+00:00",
-  "d3badaaa4a57be56": "2026-12-16T16:16:23.181738+00:00",
-  "1b28e1d8a9a8c8a1": "2026-12-16T16:16:23.181738+00:00",
-  "abd11cb3bd40f8e3": "2026-12-16T16:16:23.181738+00:00",
-  "7380f5b672cfc0a5": "2026-12-16T16:16:23.181738+00:00",
-  "ad3a04f96b13b3a8": "2026-12-16T16:16:23.181738+00:00",
-  "9c7036b81d381216": "2026-12-16T16:16:23.181738+00:00",
-  "3cec60e80b7af1c0": "2026-12-16T16:16:23.181738+00:00",
-  "c5fc3d19ee437b40": "2026-12-16T16:16:23.181738+00:00",
-  "6d1aade10c4ed9f3": "2026-12-16T16:16:23.181738+00:00",
-  "23695ecd0b830734": "2026-12-16T16:16:23.181738+00:00",
   "75512a333c884699": "2026-12-16T16:45:55.896445+00:00",
   "dab79a89e42d507a": "2026-12-16T16:45:55.896445+00:00",
   "c7aeeb00af0583b8": "2026-12-16T16:45:55.896445+00:00",
@@ -1624,7 +1612,9 @@
   "57dfb3160acb1eca": "2026-12-23T16:15:54.918371+00:00",
   "8cea3d9eef5262aa": "2026-12-23T16:15:54.918371+00:00",
   "00c6b5b8fed3a89b": "2026-12-23T16:15:54.918371+00:00",
-  "18957fd4ed941b32": "2026-12-23T16:15:54.918371+00:00"
+  "18957fd4ed941b32": "2026-12-23T16:15:54.918371+00:00",
+  "9160d05c2d995356": "2026-12-23T16:31:29.814457+00:00",
+  "ceef213b0165a89b": "2026-12-23T16:31:29.814457+00:00"
  },
  "covered": [
   {
@@ -2759,11 +2749,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
    "category": "news"
+  },
+  {
+   "headline": "Epoch AI estimates Nvidia shipped 200,000 Rubin GPUs",
+   "ts": "2026-12-23T16:31:29.814457+00:00",
+   "importance": 8,
+   "decision": 1.75,
+   "support": 0.85,
+   "post": "Epoch AI estimates Nvidia shipped approximately 200,000 Rubin GPUs in the first quarter on sale through October. Benchmarks indicate performance may trail on-paper advantages over the GB300.",
+   "source": "Epoch AI",
+   "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
+   "category": "research"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 38
+  "count": 39
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513125.html": {
@@ -5749,7 +5750,38 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "21b7d644703ae147",
+   "item": {
+    "id": "21b7d644703ae147",
+    "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
+    "source": "Tom's Hardware",
+    "image": "https://cdn.mos.cms.futurecdn.net/RE8o4v8CYitxoGAJXmpV9U-1920-80.jpg",
+    "snippet": "Inner Mongolia has abundant electricity generation capacity, but its local power distribution infrastructure cannot expand fast enough to accommodate demand from new data centers.",
+    "published": "2026-12-23T16:20:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Power grid bottlenecks slow Inner Mongolia data centers",
+   "post": "Power distribution infrastructure lags in Inner Mongolia are slowing a 34-gigawatt AI data center buildout. Local electricity generation capacity reaches 300 gigawatts, but substation delays constrain expansion.",
+   "editor_note": "Check local power distribution metrics and specific timeline targets for the Inner Mongolia data centers.",
+   "tag": [],
+   "region": "china",
+   "support": 0.97,
+   "published_at": "2026-12-23T16:20:00+00:00",
+   "first_seen_at": "2026-12-23T16:31:29.814457+00:00",
+   "expires_at": "2026-12-25T04:20:00+00:00",
+   "decision": 1.6,
+   "priority": 7.528011,
+   "selection_reason": "Editorial importance; China story, few accounts cover it"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms": "2026-12-09T15:45:48.269162+00:00",
@@ -6354,39 +6386,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase": "2026-12-23T13:16:17.672835+00:00",
   "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai": "2026-12-23T13:31:11.937998+00:00",
   "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "2026-12-23T15:15:53.767160+00:00",
-  "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them": "2026-12-23T15:34:18.509805+00:00"
+  "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them": "2026-12-23T15:34:18.509805+00:00",
+  "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout": "2026-12-23T16:31:29.814457+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 46
+  "takes": 47
  },
  "triage": {
-  "b95e6ed4999cb077": {
-   "imp": 1.35,
-   "ai": null,
-   "ts": "2026-12-15T16:31:14.288101+00:00"
-  },
-  "c36efaf2a10a3f8c": {
-   "imp": 1.61,
-   "ai": null,
-   "ts": "2026-12-15T16:31:14.288101+00:00"
-  },
-  "6b35e0ec0ef330ff": {
-   "imp": 0.04,
-   "ai": 0.03,
-   "ts": "2026-12-15T16:31:14.288101+00:00"
-  },
-  "b5de118d689c75c8": {
-   "imp": 0.12,
-   "ai": 0.04,
-   "ts": "2026-12-15T16:31:14.288101+00:00"
-  },
-  "28b49f78ce5e2872": {
-   "imp": 0.06,
-   "ai": 0.03,
-   "ts": "2026-12-15T16:31:14.288101+00:00"
-  },
   "dd7b1108263f7069": {
    "imp": 1.23,
    "ai": null,
@@ -27431,6 +27439,36 @@
    "imp": 0.45,
    "ai": null,
    "ts": "2026-12-23T16:15:54.918371+00:00"
+  },
+  "21b7d644703ae147": {
+   "imp": 1.6,
+   "ai": 0.87,
+   "ts": "2026-12-23T16:31:29.814457+00:00"
+  },
+  "9160d05c2d995356": {
+   "imp": 0.75,
+   "ai": null,
+   "ts": "2026-12-23T16:31:29.814457+00:00"
+  },
+  "ceef213b0165a89b": {
+   "imp": 1.75,
+   "ai": null,
+   "ts": "2026-12-23T16:31:29.814457+00:00"
+  },
+  "4e4e5327339fa064": {
+   "imp": 0.06,
+   "ai": 0.02,
+   "ts": "2026-12-23T16:31:29.814457+00:00"
+  },
+  "c65abf0b1272d10c": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-23T16:31:29.814457+00:00"
+  },
+  "3ee8a08044e11dd4": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-23T16:31:29.814457+00:00"
   }
  },
  "x_drafts": {
@@ -28972,6 +29010,19 @@
    "lead": "take",
    "photo": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
    "ts": "2026-12-23T15:34:18.509805+00:00"
+  },
+  "ceef213b0165a89b": {
+   "headline": "Epoch AI estimates Nvidia shipped 200,000 Rubin GPUs",
+   "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
+   "post": "Epoch AI estimates Nvidia shipped approximately 200,000 Rubin GPUs in the first quarter on sale through October. Benchmarks indicate performance may trail on-paper advantages over the GB300.",
+   "takes": [
+    "Nvidia launched the Rubin GPU with a theoretical 3.5x FP8 performance lead over Blackwell GB300. Yet early MLPerf training tests on DeepSeek-V3 show only a 2x gain per chip in practice.",
+    "Theoretical specs rarely match real deployments. Nvidia claims the Rubin GPU delivers 17.5 petaFLOPs in FP8 precision, 3.5 times Blackwell GB300, but benchmark models like Epoch's IPI suggest real inference gains per dollar are closer to 20 percent.",
+    "Nvidia sold $20 billion in Vera Rubin systems, yet real-world MLPerf benchmarks show only a 2x training gain over Blackwell."
+   ],
+   "lead": "take",
+   "photo": "https://epoch.ai/assets/images/posts/2026/nvidia-rubin-ai-compute-buildout/t-nvidia-rubin-ai-compute-buildout.png",
+   "ts": "2026-12-23T16:31:29.814457+00:00"
   }
  }
 }
