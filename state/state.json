@@ -1618,7 +1618,9 @@
   "4f3d1b468500b4d3": "2026-12-23T15:01:27.281218+00:00",
   "919cfe00ada07a75": "2026-12-23T15:01:27.281218+00:00",
   "b56976eab2e53bb4": "2026-12-23T15:01:27.281218+00:00",
-  "701dc1a09a8816c7": "2026-12-23T15:01:27.281218+00:00"
+  "701dc1a09a8816c7": "2026-12-23T15:01:27.281218+00:00",
+  "91975ac7fd65e324": "2026-12-23T15:15:53.767160+00:00",
+  "5998c93a595b856c": "2026-12-23T15:15:53.767160+00:00"
  },
  "covered": [
   {
@@ -2742,11 +2744,22 @@
    "source": "Inc42",
    "url": "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai/",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+   "ts": "2026-12-23T15:15:53.767160+00:00",
+   "importance": 9,
+   "decision": 2.48,
+   "support": 0.98,
+   "post": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6. The company restricted the models from helping pretrain new AI systems and applied conservative safeguards.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 36
+  "count": 37
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513125.html": {
@@ -5732,7 +5745,40 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "f579a3efae9ffe34",
+   "item": {
+    "id": "f579a3efae9ffe34",
+    "title": "Coding agents can pause their own work to rewrite the software that runs them",
+    "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents can pause their own work to rewrite the software that runs them appeared first on …",
+    "published": "2026-12-23T15:06:09+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Microsoft researchers introduce Boxbox coding agent",
+   "post": "Microsoft researchers built Boxbox, an AI coding agent that pauses work to rewrite its own execution harness. Tests on software projects showed lower costs and faster code.",
+   "editor_note": "Check production readiness status and remaining safety gaps.",
+   "tag": [
+    "Microsoft"
+   ],
+   "region": "global",
+   "support": 0.98,
+   "published_at": "2026-12-23T15:06:09+00:00",
+   "first_seen_at": "2026-12-23T15:15:53.767160+00:00",
+   "expires_at": "2026-12-25T03:06:09+00:00",
+   "decision": 1.61,
+   "priority": 7.032155,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html": "2026-12-09T11:45:47.015142+00:00",
@@ -6342,12 +6388,13 @@
   "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses": "2026-12-23T12:15:54.317388+00:00",
   "https://36kr.com/newsflashes/4124789876216327?f=rss": "2026-12-23T12:45:50.951146+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase": "2026-12-23T13:16:17.672835+00:00",
-  "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai": "2026-12-23T13:31:11.937998+00:00"
+  "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai": "2026-12-23T13:31:11.937998+00:00",
+  "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "2026-12-23T15:15:53.767160+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 44
+  "takes": 45
  },
  "triage": {
   "0f14ce5d69155a1c": {
@@ -27454,6 +27501,36 @@
    "imp": 0.01,
    "ai": 0.0,
    "ts": "2026-12-23T15:01:27.281218+00:00"
+  },
+  "2e90c01f1515d910": {
+   "imp": 0.27,
+   "ai": 0.19,
+   "ts": "2026-12-23T15:15:53.767160+00:00"
+  },
+  "5998c93a595b856c": {
+   "imp": 2.48,
+   "ai": null,
+   "ts": "2026-12-23T15:15:53.767160+00:00"
+  },
+  "f579a3efae9ffe34": {
+   "imp": 1.61,
+   "ai": null,
+   "ts": "2026-12-23T15:15:53.767160+00:00"
+  },
+  "91975ac7fd65e324": {
+   "imp": 1.12,
+   "ai": 0.9,
+   "ts": "2026-12-23T15:15:53.767160+00:00"
+  },
+  "c30d070c0a741c97": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-23T15:15:53.767160+00:00"
+  },
+  "a19878df73cfb218": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-23T15:15:53.767160+00:00"
   }
  },
  "x_drafts": {
@@ -28985,6 +29062,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-23T13:31:11.937998+00:00"
+  },
+  "5998c93a595b856c": {
+   "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "post": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6. The company restricted the models from helping pretrain new AI systems and applied conservative safeguards.",
+   "takes": [
+    "Heavy-handed safety filters backfired. Anthropic made Claude Opus 5.6 refuse half of standard math benchmark questions in tests.",
+    "Anthropic added strict math filters to Claude Opus 5.6, leaving university researchers unable to run standard academic geometry queries.",
+    "Anthropic launched Claude Opus 5.6 with strict math safeguards that block routine research, though the company did not provide a timeline for narrowing the restrictions."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-23T15:15:53.767160+00:00"
   }
  }
 }
