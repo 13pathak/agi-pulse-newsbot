@@ -1,10 +1,5 @@
 {
  "seen": {
-  "7b5341479c581015": "2026-12-16T08:15:54.180385+00:00",
-  "43aa4b5a3796ff37": "2026-12-16T08:15:54.180385+00:00",
-  "0850dfe76cacf571": "2026-12-16T08:15:54.180385+00:00",
-  "720cd06b44888645": "2026-12-16T08:31:23.172251+00:00",
-  "0ced037fccf740f4": "2026-12-16T08:31:23.172251+00:00",
   "bfbee4b7514da43e": "2026-12-16T08:46:03.938772+00:00",
   "502136f9737d5f62": "2026-12-16T08:46:03.938772+00:00",
   "f6382c1ccaa191b4": "2026-12-16T09:01:35.950326+00:00",
@@ -1637,31 +1632,11 @@
   "c77fd401c219e7a1": "2026-12-23T07:45:54.043413+00:00",
   "6ec22aa9870c536b": "2026-12-23T07:45:54.043413+00:00",
   "076d22fabf31d9d6": "2026-12-23T08:01:20.766381+00:00",
-  "45e4ac17ef5562f1": "2026-12-23T08:15:51.517190+00:00"
+  "45e4ac17ef5562f1": "2026-12-23T08:15:51.517190+00:00",
+  "b73a79b00b29e514": "2026-12-23T08:31:25.893508+00:00",
+  "4e1b067f9cc22529": "2026-12-23T08:31:25.893508+00:00"
  },
  "covered": [
-  {
-   "headline": "Truecaller acquires AI startup TaskGenie",
-   "ts": "2026-12-21T08:16:17.548684+00:00",
-   "importance": 8,
-   "decision": 2.6,
-   "support": 0.99,
-   "post": "Truecaller has agreed to acquire Bengaluru-based AI startup TaskGenie. The target company builds the voice agent hiRobin to make calls, book appointments and negotiate with vendors.",
-   "source": "MediaNama",
-   "url": "https://www.medianama.com/2026/12/223-truecaller-taskgenie-acquisition/",
-   "category": "news"
-  },
-  {
-   "headline": "India becomes ChatGPT's largest market as weekly users double",
-   "ts": "2026-12-21T08:31:10.544822+00:00",
-   "importance": 8,
-   "decision": 2.77,
-   "support": 0.85,
-   "post": "India has surpassed the United States to become ChatGPT's largest market after its weekly active users doubled, India Today reported.",
-   "source": "India Today",
-   "url": "https://www.indiatoday.in/technology/news/story/india-beats-the-us-to-become-chatgpts-biggest-market-in-the-world-as-weekly-users-double-3065820-2026-12-21?utm_source=rss",
-   "category": "news"
-  },
   {
    "headline": "Cognition reports $1.4 billion annualized revenue and APAC expansion",
    "ts": "2026-12-21T08:45:57.981815+00:00",
@@ -2794,11 +2769,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018",
    "category": "news"
+  },
+  {
+   "headline": "Amazon introduces SIMON agent for humanoid robot motion",
+   "ts": "2026-12-23T08:31:25.893508+00:00",
+   "importance": 8,
+   "decision": 1.27,
+   "support": 0.91,
+   "post": "Amazon Frontier AI and Robotics researchers introduced SIMON, an agentic system that uses code to synthesize whole-body motion for humanoid robots. In simulation tests without prior walking policies, the system solved 98.4% of tested scenes.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.35514",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 22
+  "count": 23
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513091.html": {
@@ -5789,41 +5775,6 @@
  },
  "pending": [
   {
-   "id": "4e1b067f9cc22529",
-   "item": {
-    "id": "4e1b067f9cc22529",
-    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-    "url": "https://arxiv.org/abs/2612.35514",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: Amazon Frontier AI & Robotics. Authors: Runpei Dong, Xialin He, Saurabh Gupta. Upvotes: 51. Abstract: We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills…",
-    "published": "2026-12-23T00:00:00+00:00",
-    "upvotes": 51,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35514.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "routine",
-   "headline": "Amazon introduces SIMON agent for humanoid robot motion",
-   "post": "Amazon Frontier AI and Robotics researchers introduced SIMON, an agentic system that uses code to synthesize whole-body motion for humanoid robots. In simulation tests without prior walking policies, the system solved 98.4% of tested scenes.",
-   "editor_note": "Check if SIMON has been tested on physical hardware outside of simulation environments.",
-   "tag": [
-    "Amazon Frontier AI & Robotics",
-    "Runpei Dong"
-   ],
-   "region": "global",
-   "support": 0.91,
-   "published_at": "2026-12-23T00:00:00+00:00",
-   "first_seen_at": "2026-12-23T07:45:54.043413+00:00",
-   "expires_at": "2026-12-27T00:00:00+00:00",
-   "decision": 1.27,
-   "priority": 7.868453,
-   "selection_reason": "Editorial importance"
-  },
-  {
    "id": "af37927c0c7a60f4",
    "item": {
     "id": "af37927c0c7a60f4",
@@ -5855,8 +5806,8 @@
    "first_seen_at": "2026-12-23T07:45:54.043413+00:00",
    "expires_at": "2026-12-27T00:00:00+00:00",
    "decision": 1.2,
-   "priority": 7.34512,
-   "selection_reason": "Editorial importance; China story, few accounts cover it"
+   "priority": 7.358638,
+   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 0.8h"
   }
  ],
  "details_queue": [],
@@ -6467,94 +6418,15 @@
   "https://www.qbitai.com/2026/12/518952.html": "2026-12-23T06:15:51.342460+00:00",
   "https://36kr.com/newsflashes/4124438246051848?f=rss": "2026-12-23T06:45:56.992545+00:00",
   "https://36kr.com/newsflashes/4124480717689095?f=rss": "2026-12-23T07:45:54.043413+00:00",
-  "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018": "2026-12-23T08:15:51.517190+00:00"
+  "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018": "2026-12-23T08:15:51.517190+00:00",
+  "https://arxiv.org/abs/2612.35514": "2026-12-23T08:31:25.893508+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 31
+  "takes": 32
  },
  "triage": {
-  "8e821ec4c27a7811": {
-   "imp": 1.94,
-   "ai": 0.97,
-   "ts": "2026-12-15T08:15:54.894701+00:00"
-  },
-  "af89c95f748d9939": {
-   "imp": 1.26,
-   "ai": 0.12,
-   "ts": "2026-12-15T08:15:54.894701+00:00"
-  },
-  "9432656a66c2c798": {
-   "imp": 1.57,
-   "ai": 0.8,
-   "ts": "2026-12-15T08:15:54.894701+00:00"
-  },
-  "cc78a85c11657514": {
-   "imp": 2.16,
-   "ai": 0.92,
-   "ts": "2026-12-15T08:15:54.894701+00:00"
-  },
-  "ed85100947f1c585": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-12-15T08:15:54.894701+00:00"
-  },
-  "ec4e29f14e571d83": {
-   "imp": 0.4,
-   "ai": 0.09,
-   "ts": "2026-12-15T08:15:54.894701+00:00"
-  },
-  "bc400f31c52604b3": {
-   "imp": 0.28,
-   "ai": 0.05,
-   "ts": "2026-12-15T08:15:54.894701+00:00"
-  },
-  "b06f69df4eac0267": {
-   "imp": 0.77,
-   "ai": 0.1,
-   "ts": "2026-12-15T08:15:54.894701+00:00"
-  },
-  "a12e72f3824541de": {
-   "imp": 0.41,
-   "ai": 0.07,
-   "ts": "2026-12-15T08:15:54.894701+00:00"
-  },
-  "e9c39e4a27644ac6": {
-   "imp": 0.21,
-   "ai": 0.04,
-   "ts": "2026-12-15T08:15:54.894701+00:00"
-  },
-  "9e607b2389e3bbc8": {
-   "imp": 1.38,
-   "ai": 0.92,
-   "ts": "2026-12-15T08:31:06.819231+00:00"
-  },
-  "ea6d474e48589a03": {
-   "imp": 0.9,
-   "ai": 0.23,
-   "ts": "2026-12-15T08:31:06.819231+00:00"
-  },
-  "9bc937985726e204": {
-   "imp": 0.77,
-   "ai": 0.56,
-   "ts": "2026-12-15T08:31:06.819231+00:00"
-  },
-  "960b01f4ea7b874b": {
-   "imp": 0.09,
-   "ai": 0.03,
-   "ts": "2026-12-15T08:31:06.819231+00:00"
-  },
-  "b83f423ccde25990": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-15T08:31:06.819231+00:00"
-  },
-  "9fd37f09fd028e69": {
-   "imp": 0.64,
-   "ai": 0.23,
-   "ts": "2026-12-15T08:31:06.819231+00:00"
-  },
   "2897132784fbcef2": {
    "imp": 1.38,
    "ai": null,
@@ -27864,35 +27736,54 @@
    "imp": 0.26,
    "ai": 0.05,
    "ts": "2026-12-23T08:15:51.517190+00:00"
+  },
+  "4a667edc745db13f": {
+   "imp": 0.15,
+   "ai": 0.16,
+   "ts": "2026-12-23T08:31:25.893508+00:00"
+  },
+  "b73a79b00b29e514": {
+   "imp": 0.17,
+   "ai": 0.85,
+   "ts": "2026-12-23T08:31:25.893508+00:00"
+  },
+  "aa53b2ebeb2a6780": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-23T08:31:25.893508+00:00"
+  },
+  "90e8547b88a507a5": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-23T08:31:25.893508+00:00"
+  },
+  "b32e741c822394ff": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-23T08:31:25.893508+00:00"
+  },
+  "49a47d20287fd9c0": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-23T08:31:25.893508+00:00"
+  },
+  "9a59236deb818c74": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-23T08:31:25.893508+00:00"
+  },
+  "0dadc0533cc2172b": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-23T08:31:25.893508+00:00"
+  },
+  "75c0cb2078dc4839": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-23T08:31:25.893508+00:00"
   }
  },
  "x_drafts": {
-  "bcb20e0ec37bdb3e": {
-   "headline": "Truecaller acquires AI startup TaskGenie",
-   "url": "https://www.medianama.com/2026/12/223-truecaller-taskgenie-acquisition/",
-   "post": "Truecaller has agreed to acquire Bengaluru-based AI startup TaskGenie. The target company builds the voice agent hiRobin to make calls, book appointments and negotiate with vendors.",
-   "takes": [
-    "Truecaller buying TaskGenie gives the spam-blocking platform an agentic voice product called hiRobin, though folding automated outbound calls into existing infrastructure rarely goes smoothly.",
-    "Truecaller agreed to buy TaskGenie. No one knows if the acquired voice tech can handle heavy concurrent call volumes without dropping context.",
-    "Will hiRobin handle vendor negotiations as claimed? Truecaller agreed to acquire TaskGenie. Autonomous calling agents still struggle with unexpected accents."
-   ],
-   "lead": "take",
-   "photo": "https://img-cdn.publive.online/fit-in/1200x675/ciol/media/media_files/2026/12/19/861ad7d0-ac0c-40b4-9056-963653e5b5e5-2026-12-19-18-56-10.png",
-   "ts": "2026-12-21T08:16:17.548684+00:00"
-  },
-  "2aa28cb4d5fc3311": {
-   "headline": "India becomes ChatGPT's largest market as weekly users double",
-   "url": "https://www.indiatoday.in/technology/news/story/india-beats-the-us-to-become-chatgpts-biggest-market-in-the-world-as-weekly-users-double-3065820-2026-12-21?utm_source=rss",
-   "post": "India has surpassed the United States to become ChatGPT's largest market after its weekly active users doubled, India Today reported.",
-   "takes": [
-    "How many people actually use ChatGPT in India now? OpenAI confirmed that India overtook the US as its largest weekly market, though it shared no concrete user count.",
-    "India is now OpenAI's biggest market for ChatGPT by weekly users, but the exact headcount was left out.",
-    "India surpassed the US to become ChatGPT's top weekly market, up from second place with 100 million users in February."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-21T08:31:10.544822+00:00"
-  },
   "a0a7b1b89d227a6c": {
    "headline": "Cognition reports $1.4 billion annualized revenue and APAC expansion",
    "url": "https://36kr.com/newsflashes/4121716390859008?f=rss",
@@ -29472,6 +29363,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-23T08:15:51.517190+00:00"
+  },
+  "4e1b067f9cc22529": {
+   "headline": "Amazon introduces SIMON agent for humanoid robot motion",
+   "url": "https://arxiv.org/abs/2612.35514",
+   "post": "Amazon Frontier AI and Robotics researchers introduced SIMON, an agentic system that uses code to synthesize whole-body motion for humanoid robots. In simulation tests without prior walking policies, the system solved 98.4% of tested scenes.",
+   "takes": [
+    "SIMON achieves 98.4% success on simulated scenes, but real-world hardware test counts remain low at 60 trials.",
+    "Hugging Face built SIMON for humanoid robots, solving 98.4% of simulated scenes while older learned-walking agents reached 76.5%.",
+    "Hugging Face introduced SIMON to synthesize humanoid motion through recursive self-improvement. The reliance on language-only updates leaves physical execution stability doubtful."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35514.png",
+   "ts": "2026-12-23T08:31:25.893508+00:00"
   }
  }
 }
