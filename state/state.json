@@ -1,11 +1,5 @@
 {
  "seen": {
-  "92df34e00b2401fc": "2026-12-16T21:01:26.140328+00:00",
-  "85874d110fabd7d7": "2026-12-16T21:01:26.140328+00:00",
-  "0e6810e98ddb2524": "2026-12-16T21:01:26.140328+00:00",
-  "57e55e4fa5c80337": "2026-12-16T21:01:26.140328+00:00",
-  "d8ba55a853df8696": "2026-12-16T21:01:26.140328+00:00",
-  "f5a7bd13723f1bfc": "2026-12-16T21:01:26.140328+00:00",
   "75f1c26c640e77a5": "2026-12-16T21:16:07.693866+00:00",
   "c5b95d926a8ef2d0": "2026-12-16T21:31:08.693060+00:00",
   "3981d5143fdfa805": "2026-12-16T21:45:55.268937+00:00",
@@ -1567,17 +1561,6 @@
   "2515a258f0882cae": "2026-12-23T20:31:05.830945+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI introduces GPT-6.2 Cyber cybersecurity model",
-   "ts": "2026-12-21T21:01:29.256690+00:00",
-   "importance": 9,
-   "decision": 2.61,
-   "support": 0.98,
-   "post": "OpenAI introduced GPT-6.2 Cyber, a new cybersecurity model for vulnerability research and binary reverse engineering. Early access is available through Daybreak Red.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "category": "primary"
-  },
   {
    "headline": "AWS introduces fifth-generation Elastic Fabric Adapter",
    "ts": "2026-12-21T21:16:11.596961+00:00",
@@ -6195,21 +6178,6 @@
   "takes": 49
  },
  "triage": {
-  "8dc28c83a1500b54": {
-   "imp": 1.5,
-   "ai": 0.14,
-   "ts": "2026-12-15T21:15:47.872003+00:00"
-  },
-  "6239e2dc1d46c27f": {
-   "imp": 1.22,
-   "ai": 0.85,
-   "ts": "2026-12-15T21:15:47.872003+00:00"
-  },
-  "eff003ac3928be93": {
-   "imp": 0.16,
-   "ai": 0.05,
-   "ts": "2026-12-15T21:15:47.872003+00:00"
-  },
   "4c8e7aa07bec6362": {
    "imp": 2.33,
    "ai": null,
@@ -26964,22 +26932,14 @@
    "imp": 0.01,
    "ai": 0.0,
    "ts": "2026-12-23T21:01:21.883731+00:00"
+  },
+  "a23e406bb89db6d2": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-23T21:16:02.651928+00:00"
   }
  },
  "x_drafts": {
-  "996a2b0ffaad8494": {
-   "headline": "OpenAI introduces GPT-6.2 Cyber cybersecurity model",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "post": "OpenAI introduced GPT-6.2 Cyber, a new cybersecurity model for vulnerability research and binary reverse engineering. Early access is available through Daybreak Red.",
-   "takes": [
-    "OpenAI released GPT-6.2 Cyber to find exploits and patch binaries, but nobody outside their private test group can verify these benchmark gains yet.",
-    "OpenAI launched GPT-6.2 Cyber for automated exploit development, and I doubt any security team will trust an opaque model to rewrite production firmware.",
-    "OpenAI introduced GPT-6.2 Cyber to scan raw binaries without source code, which actually changes daily workflows for device makers fixing unmaintained legacy firmware."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-21T21:01:29.256690+00:00"
-  },
   "fd5314a234c7d942": {
    "headline": "AWS introduces fifth-generation Elastic Fabric Adapter",
    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
