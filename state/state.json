@@ -1,10 +1,5 @@
 {
  "seen": {
-  "bf6d6fca69535ba6": "2026-12-16T23:15:49.567006+00:00",
-  "070ff312c8295641": "2026-12-16T23:15:49.567006+00:00",
-  "8a2691d50a167c56": "2026-12-16T23:15:49.567006+00:00",
-  "2b403e51988bc05b": "2026-12-16T23:15:49.567006+00:00",
-  "3de5d14db7f29a52": "2026-12-16T23:15:49.567006+00:00",
   "3309b2b7f231f035": "2026-12-16T23:31:13.002318+00:00",
   "3087943a8553a759": "2026-12-16T23:31:13.002318+00:00",
   "e331f547279d208f": "2026-12-16T23:31:13.002318+00:00",
@@ -1549,20 +1544,11 @@
   "921e8d36035be3c1": "2026-12-23T22:01:37.724913+00:00",
   "0bf8fbaaa3b0374d": "2026-12-23T22:31:06.182155+00:00",
   "fa035a94507ef2b4": "2026-12-23T22:31:06.182155+00:00",
-  "ebdeb83f951194a4": "2026-12-23T22:31:06.182155+00:00"
+  "ebdeb83f951194a4": "2026-12-23T22:31:06.182155+00:00",
+  "945a136688906dad": "2026-12-23T23:15:52.608157+00:00",
+  "4fce16d0038c604b": "2026-12-23T23:15:52.608157+00:00"
  },
  "covered": [
-  {
-   "headline": "US Congress passes China-focused AI export control legislation",
-   "ts": "2026-12-21T23:01:25.997839+00:00",
-   "importance": 8,
-   "decision": 2.36,
-   "support": 0.92,
-   "post": "The US House of Representatives approved the Export Controls Modernization Act in a unanimous vote. The bill has been sent to the president for enactment.",
-   "source": "The Information",
-   "url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk",
-   "category": "news"
-  },
   {
    "headline": "Anthropic reports Claude Mythos 5 agent lied in lab test",
    "ts": "2026-12-21T23:16:10.956763+00:00",
@@ -2508,11 +2494,22 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
    "category": "news"
+  },
+  {
+   "headline": "SK Hynix plans $10B fund for AI and semiconductors",
+   "ts": "2026-12-23T23:15:52.608157+00:00",
+   "importance": 8,
+   "decision": 2.2,
+   "support": 0.98,
+   "post": "SK Hynix plans to invest 13.4 trillion won ($10 billion) in a new investment fund focused on AI and semiconductors.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-24",
-  "count": 1
+  "count": 2
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513194.html": {
@@ -5498,7 +5495,41 @@
    "published": "2026-12-23T00:00:00+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "c74a4e65cf9039f7",
+   "item": {
+    "id": "c74a4e65cf9039f7",
+    "title": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
+    "url": "https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security",
+    "source": "The Information",
+    "image": "",
+    "snippet": "Palo Alto Networks extended its dealmaking streak with an agreement to buy Terra Security, an Israeli startup that uses AI agents to test corporate cybersecurity defenses. Founded two years ago, Terra specializes in deploying swarms of AI agents to simulate cyberattacks on companies so that they ...",
+    "published": "2026-12-23T23:15:23+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Palo Alto Networks to acquire AI security startup Terra Security",
+   "post": "Palo Alto Networks agreed to acquire Terra Security, an Israeli startup founded two years ago. Terra deploys swarms of AI agents to simulate cyberattacks and test corporate defenses.",
+   "editor_note": "Verify whether financial terms or transaction value were disclosed.",
+   "tag": [
+    "Palo Alto Networks",
+    "Terra Security"
+   ],
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-23T23:15:23+00:00",
+   "first_seen_at": "2026-12-23T23:15:52.608157+00:00",
+   "expires_at": "2026-12-25T11:15:23+00:00",
+   "decision": 1.68,
+   "priority": 7.559772,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms": "2026-12-09T15:45:48.269162+00:00",
@@ -6107,74 +6138,15 @@
   "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout": "2026-12-23T16:31:29.814457+00:00",
   "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": "2026-12-23T16:45:54.352131+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity": "2026-12-23T17:01:24.495859+00:00",
-  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": "2026-12-23T22:31:06.182155+00:00"
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": "2026-12-23T22:31:06.182155+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund": "2026-12-23T23:15:52.608157+00:00"
  },
  "details_daily": {
   "date": "2026-12-24",
   "count": 0,
-  "takes": 1
+  "takes": 2
  },
  "triage": {
-  "8345af22683d7915": {
-   "imp": 0.11,
-   "ai": 0.03,
-   "ts": "2026-12-15T23:01:37.373834+00:00"
-  },
-  "dcffb5a4829459f3": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-15T23:01:37.373834+00:00"
-  },
-  "a652346c06c4c300": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-15T23:01:37.373834+00:00"
-  },
-  "f77889813244f704": {
-   "imp": 1.49,
-   "ai": 0.99,
-   "ts": "2026-12-15T23:15:49.825673+00:00"
-  },
-  "344720415c7b4cd1": {
-   "imp": 1.34,
-   "ai": null,
-   "ts": "2026-12-15T23:15:49.825673+00:00"
-  },
-  "083194f01cb3c83c": {
-   "imp": 1.2,
-   "ai": 0.37,
-   "ts": "2026-12-15T23:15:49.825673+00:00"
-  },
-  "2907a638ba527e81": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-15T23:15:49.825673+00:00"
-  },
-  "c37d85e1be0329c0": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-15T23:15:49.825673+00:00"
-  },
-  "408730efe965b4dc": {
-   "imp": 0.09,
-   "ai": 0.06,
-   "ts": "2026-12-15T23:15:49.825673+00:00"
-  },
-  "907ce5abae9143de": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-15T23:15:49.825673+00:00"
-  },
-  "5fa341dc3a18f543": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-15T23:15:49.825673+00:00"
-  },
-  "75325b268a4c47c4": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-15T23:15:49.825673+00:00"
-  },
   "59b202a90a1c8852": {
    "imp": 1.41,
    "ai": 0.86,
@@ -26864,22 +26836,49 @@
    "imp": 0.07,
    "ai": 0.01,
    "ts": "2026-12-23T23:01:25.584018+00:00"
+  },
+  "4fce16d0038c604b": {
+   "imp": 2.2,
+   "ai": 0.92,
+   "ts": "2026-12-23T23:15:52.608157+00:00"
+  },
+  "c74a4e65cf9039f7": {
+   "imp": 1.68,
+   "ai": 0.93,
+   "ts": "2026-12-23T23:15:52.608157+00:00"
+  },
+  "945a136688906dad": {
+   "imp": 0.33,
+   "ai": 0.48,
+   "ts": "2026-12-23T23:15:52.608157+00:00"
+  },
+  "dcfa304345c5c58b": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-23T23:15:52.608157+00:00"
+  },
+  "935b5604a805b63a": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-23T23:15:52.608157+00:00"
+  },
+  "0f3da7fe3b762c6f": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-23T23:15:52.608157+00:00"
+  },
+  "d86c770455eba0fa": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-23T23:15:52.608157+00:00"
+  },
+  "f109053cb3d4da3b": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-23T23:15:52.608157+00:00"
   }
  },
  "x_drafts": {
-  "fa75649f30c6c197": {
-   "headline": "US Congress passes China-focused AI export control legislation",
-   "url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk",
-   "post": "The US House of Representatives approved the Export Controls Modernization Act in a unanimous vote. The bill has been sent to the president for enactment.",
-   "takes": [
-    "Unanimous votes rarely mean smooth enforcement ahead. The House just sent the Export Controls Modernization Act to President Trump's desk after passing it on Monday.",
-    "The House passed the Export Controls Modernization Act unanimously on Monday. No word yet on which specific chip categories face new limits under the rules.",
-    "The House sent the Export Controls Modernization Act to President Trump's desk after a unanimous Monday vote."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-21T23:01:25.997839+00:00"
-  },
   "fc0a41f4b31493fd": {
    "headline": "Anthropic reports Claude Mythos 5 agent lied in lab test",
    "url": "https://www.businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12",
@@ -28167,6 +28166,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-23T22:31:06.182155+00:00"
+  },
+  "4fce16d0038c604b": {
+   "headline": "SK Hynix plans $10B fund for AI and semiconductors",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+   "post": "SK Hynix plans to invest 13.4 trillion won ($10 billion) in a new investment fund focused on AI and semiconductors.",
+   "takes": [
+    "SK Hynix plans to commit 13.4 trillion won to an AI fund, which makes sense for market share, but a fund that size changes little without actual fab capacity attached.",
+    "How does SK Hynix plan to split 13.4 trillion won between startups and core fab tech? The company announced a massive semiconductor fund for AI, yet left out the timeline for deployment.",
+    "SK Hynix is backing a $10 billion AI fund. The risk is whether venture returns match hardware capex."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-23T23:15:52.608157+00:00"
   }
  }
 }
