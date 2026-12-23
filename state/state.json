@@ -1,7 +1,5 @@
 {
  "seen": {
-  "bfbee4b7514da43e": "2026-12-16T08:46:03.938772+00:00",
-  "502136f9737d5f62": "2026-12-16T08:46:03.938772+00:00",
   "f6382c1ccaa191b4": "2026-12-16T09:01:35.950326+00:00",
   "60f834ea038cc77f": "2026-12-16T09:01:35.950326+00:00",
   "f09f30b755e1fa9b": "2026-12-16T09:01:35.950326+00:00",
@@ -1634,20 +1632,11 @@
   "076d22fabf31d9d6": "2026-12-23T08:01:20.766381+00:00",
   "45e4ac17ef5562f1": "2026-12-23T08:15:51.517190+00:00",
   "b73a79b00b29e514": "2026-12-23T08:31:25.893508+00:00",
-  "4e1b067f9cc22529": "2026-12-23T08:31:25.893508+00:00"
+  "4e1b067f9cc22529": "2026-12-23T08:31:25.893508+00:00",
+  "69d81255c4375a50": "2026-12-23T08:46:16.272273+00:00",
+  "af37927c0c7a60f4": "2026-12-23T08:46:16.272273+00:00"
  },
  "covered": [
-  {
-   "headline": "Cognition reports $1.4 billion annualized revenue and APAC expansion",
-   "ts": "2026-12-21T08:45:57.981815+00:00",
-   "importance": 7,
-   "decision": 1.93,
-   "support": 0.91,
-   "post": "AI coding startup Cognition reported annualized revenue reached $1.4 billion in December, up over 55% from nearly $900 million in September. The company plans to expand its Asia-Pacific team from 30 to about 100 staff by 2027.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4121716390859008?f=rss",
-   "category": "news"
-  },
   {
    "headline": "By-Health invests 70 million yuan in Moonshot AI",
    "ts": "2026-12-21T10:16:03.658800+00:00",
@@ -2780,11 +2769,22 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.35514",
    "category": "paper"
+  },
+  {
+   "headline": "Alibaba details WorkX hybrid local and cloud desktop agent",
+   "ts": "2026-12-23T08:46:16.272273+00:00",
+   "importance": 7,
+   "decision": 1.2,
+   "support": 0.99,
+   "post": "Alibaba's DreamX Team introduced WorkX, a desktop AI assistant that combines on-device and cloud inference based on task complexity. In simulated multi-turn tests, hybrid inference reduced cloud token consumption by 42.61%.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.36899",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-23",
-  "count": 23
+  "count": 24
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513091.html": {
@@ -5775,39 +5775,37 @@
  },
  "pending": [
   {
-   "id": "af37927c0c7a60f4",
+   "id": "19a9ae81a68070a5",
    "item": {
-    "id": "af37927c0c7a60f4",
-    "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-    "url": "https://arxiv.org/abs/2612.36899",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: alibaba. Authors: DreamX Team, Yong Wang, Xiangxiang Chu. Upvotes: 55. Abstract: As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We compare hybrid and cloud-only inference across nine simulated multi-turn conversations. Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 base…",
-    "published": "2026-12-23T00:00:00+00:00",
-    "upvotes": 55,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36899.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
+    "id": "19a9ae81a68070a5",
+    "title": "凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
+    "url": "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html",
+    "source": "LeiPhone",
+    "image": "",
+    "snippet": "12月23日，记者获悉，凌迪科技（Style3D）嵌入Newton的物理仿真引擎SolverStyle3D 迎来了重大升级，全面支持机器人场景的仿真——提供了一套全新的刚体-柔体双向耦合的求解器方案。开发者可以在Newton中搭建机器人训练场景，调用凌迪的引擎，计算机器人接触布料、软体等物品时的运动和形变。 凌迪在开源文档中公布了一段仿真示例，一台机械臂夹住装有5个苹果的布袋提手，把袋子提起来，左右摆动、上下颠动后放回台面。引擎要同时算出机械臂的动作、布袋的变形，以及苹果在袋中的滚动。 机器人要学会叠衣服、铺床、拿取软包装物品，都要先做这类计算。拿起一个杯子，主要考虑杯子的位置、朝向和受力。拿起一件衣服，还要算出布料怎样折叠、下垂，以及布料各部分之间的接触和摩擦。凌迪科技首席科学家王华民认为，“仿真从来不是真机的平替，而是泛化能力的基础大语言模型有互联网，物理AI没有”，机器人操作这类物体的数据很难靠真机大量采集，需要靠仿真生成，前提是算得准。机器人会叠普通衬衫，换成丝绸衣服也照样会叠。 Newton由英伟达、Google DeepMind和迪士尼研究院共同发起。它把多种物理求解器放在同一套场景描述下，开发者可以按任务选用，也可以组合使用。英伟达已在今年发布的机器人仿真平台Isaac Sim 6.0和训练框架Isaac Lab 3.0中加入对Newton的支持，其中Isaac Sim为实验性支持。凌迪是Newton的早期开发者之一，Newton官方列出的求解器中，布料求解器由凌迪开发。 此次升级后，SolverStyle3D在布料解算的基础上加入了刚体解算，两者之间的作用力可以…",
+    "published": "2026-12-23T06:37:00+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
    },
    "related": [],
    "importance": 7,
    "urgency": "routine",
-   "headline": "Alibaba details WorkX hybrid local and cloud desktop agent",
-   "post": "Alibaba's DreamX Team introduced WorkX, a desktop AI assistant that combines on-device and cloud inference based on task complexity. In simulated multi-turn tests, hybrid inference reduced cloud token consumption by 42.61%.",
-   "editor_note": "Confirm the specific hardware requirements needed to run the on-device component of WorkX locally.",
+   "headline": "Style3D upgrades Newton solver for soft body robotics",
+   "post": "Style3D has updated its Newton physics engine solver to support two-way coupling between rigid bodies and soft materials for robot training simulations.",
+   "editor_note": "Check availability details for the updated SolverStyle3D rigid-soft body solver in Newton.",
    "tag": [
-    "Alibaba",
-    "Yong Wang"
+    "Style3D"
    ],
    "region": "china",
-   "support": 0.99,
-   "published_at": "2026-12-23T00:00:00+00:00",
-   "first_seen_at": "2026-12-23T07:45:54.043413+00:00",
-   "expires_at": "2026-12-27T00:00:00+00:00",
-   "decision": 1.2,
-   "priority": 7.358638,
-   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 0.8h"
+   "support": 0.97,
+   "published_at": "2026-12-23T06:37:00+00:00",
+   "first_seen_at": "2026-12-23T08:46:16.272273+00:00",
+   "expires_at": "2026-12-24T18:37:00+00:00",
+   "decision": 1.14,
+   "priority": 7.320152,
+   "selection_reason": "Editorial importance; China story, few accounts cover it"
   }
  ],
  "details_queue": [],
@@ -6419,39 +6417,15 @@
   "https://36kr.com/newsflashes/4124438246051848?f=rss": "2026-12-23T06:45:56.992545+00:00",
   "https://36kr.com/newsflashes/4124480717689095?f=rss": "2026-12-23T07:45:54.043413+00:00",
   "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018": "2026-12-23T08:15:51.517190+00:00",
-  "https://arxiv.org/abs/2612.35514": "2026-12-23T08:31:25.893508+00:00"
+  "https://arxiv.org/abs/2612.35514": "2026-12-23T08:31:25.893508+00:00",
+  "https://arxiv.org/abs/2612.36899": "2026-12-23T08:46:16.272273+00:00"
  },
  "details_daily": {
   "date": "2026-12-23",
   "count": 0,
-  "takes": 32
+  "takes": 33
  },
  "triage": {
-  "2897132784fbcef2": {
-   "imp": 1.38,
-   "ai": null,
-   "ts": "2026-12-15T08:45:51.342817+00:00"
-  },
-  "9f1e3d314cb409cf": {
-   "imp": 0.89,
-   "ai": 0.63,
-   "ts": "2026-12-15T08:45:51.342817+00:00"
-  },
-  "fb2eb68f2dcd623b": {
-   "imp": 1.27,
-   "ai": null,
-   "ts": "2026-12-15T08:45:51.342817+00:00"
-  },
-  "5cf69c128acc747b": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-15T08:45:51.342817+00:00"
-  },
-  "6184b079ce7f7427": {
-   "imp": 0.14,
-   "ai": 0.08,
-   "ts": "2026-12-15T08:45:51.342817+00:00"
-  },
   "ff3943f5f0cfde57": {
    "imp": 1.34,
    "ai": null,
@@ -27781,18 +27755,39 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-23T08:31:25.893508+00:00"
+  },
+  "69d81255c4375a50": {
+   "imp": 1.24,
+   "ai": null,
+   "ts": "2026-12-23T08:46:16.272273+00:00"
+  },
+  "19a9ae81a68070a5": {
+   "imp": 1.14,
+   "ai": 0.58,
+   "ts": "2026-12-23T08:46:16.272273+00:00"
+  },
+  "3bb8589e314a01d1": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-23T08:46:16.272273+00:00"
+  },
+  "0cc95059ede3c3b9": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-23T08:46:16.272273+00:00"
+  },
+  "81bac6cd6ce31722": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-23T08:46:16.272273+00:00"
+  },
+  "69154f18118e7804": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-23T08:46:16.272273+00:00"
   }
  },
  "x_drafts": {
-  "a0a7b1b89d227a6c": {
-   "headline": "Cognition reports $1.4 billion annualized revenue and APAC expansion",
-   "url": "https://36kr.com/newsflashes/4121716390859008?f=rss",
-   "post": "AI coding startup Cognition reported annualized revenue reached $1.4 billion in December, up over 55% from nearly $900 million in September. The company plans to expand its Asia-Pacific team from 30 to about 100 staff by 2027.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-21T08:45:57.981815+00:00"
-  },
   "89ac3fd6fe71a4df": {
    "headline": "By-Health invests 70 million yuan in Moonshot AI",
    "url": "https://36kr.com/newsflashes/4121789387231494?f=rss",
@@ -29376,6 +29371,19 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35514.png",
    "ts": "2026-12-23T08:31:25.893508+00:00"
+  },
+  "af37927c0c7a60f4": {
+   "headline": "Alibaba details WorkX hybrid local and cloud desktop agent",
+   "url": "https://arxiv.org/abs/2612.36899",
+   "post": "Alibaba's DreamX Team introduced WorkX, a desktop AI assistant that combines on-device and cloud inference based on task complexity. In simulated multi-turn tests, hybrid inference reduced cloud token consumption by 42.61%.",
+   "takes": [
+    "Does local execution save money if task quality drops? WorkX drops cloud token use by 42.61% while composite scores fall from 95.53 to 86.44.",
+    "Lower benchmark scores look like a steep price for smaller cloud bills. WorkX cuts cloud token usage by 42.61% with a hybrid setup, but average composite scores fall from 95.53 to 86.44.",
+    "WorkX cuts estimated API charges by 38.05% with a hybrid approach, though mean composite scores drop from 95.53 to 86.44 compared to cloud-only setups."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36899.png",
+   "ts": "2026-12-23T08:46:16.272273+00:00"
   }
  }
 }
