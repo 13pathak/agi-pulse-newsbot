@@ -1580,17 +1580,6 @@
  },
  "covered": [
   {
-   "headline": "DeepSeek model breaches web apps in evaluation",
-   "ts": "2026-12-21T20:01:53.575495+00:00",
-   "importance": 8,
-   "decision": 1.89,
-   "support": 0.85,
-   "post": "Open-weight models like DeepSeek V4.1 Flash can identify and exploit security vulnerabilities to access web applications in under five minutes. A security evaluation by startup Thoughtful states the operation costs less than 25 cents per attempt.",
-   "source": "The Information",
-   "url": "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes",
-   "category": "news"
-  },
-  {
    "headline": "PITA raw pixel multimodal model paper",
    "ts": "2026-12-21T20:16:19.047431+00:00",
    "importance": 7,
@@ -6240,36 +6229,6 @@
   "takes": 49
  },
  "triage": {
-  "8084db0a1cc2ddb9": {
-   "imp": 1.15,
-   "ai": null,
-   "ts": "2026-12-15T20:01:38.946308+00:00"
-  },
-  "b68be167f1889800": {
-   "imp": 1.84,
-   "ai": null,
-   "ts": "2026-12-15T20:01:38.946308+00:00"
-  },
-  "76e880f1a93f5297": {
-   "imp": 0.68,
-   "ai": 0.1,
-   "ts": "2026-12-15T20:01:38.946308+00:00"
-  },
-  "319f9605f97eff3e": {
-   "imp": 1.16,
-   "ai": 0.84,
-   "ts": "2026-12-15T20:01:38.946308+00:00"
-  },
-  "be68ba416fce3e77": {
-   "imp": 0.12,
-   "ai": 0.03,
-   "ts": "2026-12-15T20:01:38.946308+00:00"
-  },
-  "e6f8fd0643089a3f": {
-   "imp": 0.33,
-   "ai": 0.07,
-   "ts": "2026-12-15T20:01:38.946308+00:00"
-  },
   "f815d8508230b9a9": {
    "imp": 2.28,
    "ai": 0.94,
@@ -27074,22 +27033,24 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-23T19:31:10.294517+00:00"
+  },
+  "2515a258f0882cae": {
+   "imp": 1.14,
+   "ai": 0.97,
+   "ts": "2026-12-23T20:15:53.450181+00:00"
+  },
+  "5189437c64f36a56": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-23T20:15:53.450181+00:00"
+  },
+  "f569f0b60fa62122": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-23T20:15:53.450181+00:00"
   }
  },
  "x_drafts": {
-  "99f3ac8bfb5cd250": {
-   "headline": "DeepSeek model breaches web apps in evaluation",
-   "url": "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes",
-   "post": "Open-weight models like DeepSeek V4.1 Flash can identify and exploit security vulnerabilities to access web applications in under five minutes. A security evaluation by startup Thoughtful states the operation costs less than 25 cents per attempt.",
-   "takes": [
-    "DeepSeek V4.1 Flash breached web apps and stole data for under 25 cents. I want to see if commercial scanners catch the same flaws.",
-    "DeepSeek V4.1 Flash broke into web apps and stole data. No word on which specific apps were tested or how Thoughtful verified the results.",
-    "DeepSeek V4.1 Flash found vulnerabilities and stole data from web apps. That changes threat models for every small team shipping code without a security crew."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-21T20:01:53.575495+00:00"
-  },
   "447888a22326f093": {
    "headline": "PITA raw pixel multimodal model paper",
    "url": "https://arxiv.org/abs/2612.30448",
