@@ -1526,20 +1526,11 @@
   "168767f56febd51d": "2026-12-24T04:15:52.989419+00:00",
   "e1cb4922ae0028d5": "2026-12-24T04:15:52.989419+00:00",
   "2b0df17972c3aad8": "2026-12-24T04:31:10.989455+00:00",
-  "e15b57a22c7d23b8": "2026-12-24T04:31:10.989455+00:00"
+  "e15b57a22c7d23b8": "2026-12-24T04:31:10.989455+00:00",
+  "89fd73f848f9bbf9": "2026-12-24T04:45:50.885570+00:00",
+  "ee9dad6547873135": "2026-12-24T04:45:50.885570+00:00"
  },
  "covered": [
-  {
-   "headline": "SemiAnalysis states OpenAI GPT-Ada improves GPU inference efficiency",
-   "ts": "2026-12-22T04:31:11.273805+00:00",
-   "importance": 8,
-   "decision": 1.98,
-   "support": 0.65,
-   "post": "SemiAnalysis reports OpenAI uses GPT-Ada to optimize software stacks for AMD and Nvidia chips. The test shows optimized AMD MI355X reaches up to 2.09 times the tokens per dollar of Nvidia GB300 NVL72 setups.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4122889403158531?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Nvidia chip heist exposes AI supply chain risks",
    "ts": "2026-12-22T05:16:18.247061+00:00",
@@ -6032,31 +6023,6 @@
   "takes": 7
  },
  "triage": {
-  "02dfc4d0de44e103": {
-   "imp": 1.94,
-   "ai": 0.99,
-   "ts": "2026-12-16T04:31:11.620913+00:00"
-  },
-  "0347b086d72e9571": {
-   "imp": 1.73,
-   "ai": 0.99,
-   "ts": "2026-12-16T04:31:11.620913+00:00"
-  },
-  "4d118ac1f799922d": {
-   "imp": 1.1,
-   "ai": 0.61,
-   "ts": "2026-12-16T04:31:11.620913+00:00"
-  },
-  "5f869bdb54914f9c": {
-   "imp": 0.35,
-   "ai": 0.76,
-   "ts": "2026-12-16T04:31:11.620913+00:00"
-  },
-  "71ba5cf7375c2124": {
-   "imp": 2.06,
-   "ai": 0.96,
-   "ts": "2026-12-16T04:31:11.620913+00:00"
-  },
   "eff0c2501ec269a3": {
    "imp": 0.15,
    "ai": 0.02,
@@ -26686,22 +26652,34 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-24T04:31:10.989455+00:00"
+  },
+  "ee9dad6547873135": {
+   "imp": 1.16,
+   "ai": 0.6,
+   "ts": "2026-12-24T04:45:50.885570+00:00"
+  },
+  "f6574ba591d06a07": {
+   "imp": 0.2,
+   "ai": 0.03,
+   "ts": "2026-12-24T04:45:50.885570+00:00"
+  },
+  "89fd73f848f9bbf9": {
+   "imp": 2.5,
+   "ai": 0.99,
+   "ts": "2026-12-24T04:45:50.885570+00:00"
+  },
+  "6ac50bd02250fdab": {
+   "imp": 0.04,
+   "ai": 0.0,
+   "ts": "2026-12-24T04:45:50.885570+00:00"
+  },
+  "5ea0502327bbb924": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-24T04:45:50.885570+00:00"
   }
  },
  "x_drafts": {
-  "4dd9bf97969838aa": {
-   "headline": "SemiAnalysis states OpenAI GPT-Ada improves GPU inference efficiency",
-   "url": "https://36kr.com/newsflashes/4122889403158531?f=rss",
-   "post": "SemiAnalysis reports OpenAI uses GPT-Ada to optimize software stacks for AMD and Nvidia chips. The test shows optimized AMD MI355X reaches up to 2.09 times the tokens per dollar of Nvidia GB300 NVL72 setups.",
-   "takes": [
-    "OpenAI deploying GPT-Ada to write software stacks and push AMD MI355X to double Nvidia token output per dollar makes sense if agentic optimization actually scales.",
-    "OpenAI released GPT-Ada to autonomously write software stacks and push optimized GB300 setup efficiency past Rubin hardware. No audit details for the test conditions were shared.",
-    "OpenAI using GPT-Ada to autonomously write software stacks gives AMD MI355X a clear token output edge. Real production stability across large clusters remains unproven."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-22T04:31:11.273805+00:00"
-  },
   "5c515c4dcd43ba9e": {
    "headline": "Nvidia chip heist exposes AI supply chain risks",
    "url": "https://www.livemint.com/technology/a-200m-nvidia-chip-heist-exposes-a-growing-weak-link-in-the-ai-supply-chain-11797915785054.html",
