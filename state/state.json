@@ -1524,7 +1524,11 @@
   "ba47b5b46b294e19": "2026-12-24T07:01:21.498168+00:00",
   "8a297406ec656429": "2026-12-24T07:15:57.183285+00:00",
   "b9f025166d5c64a1": "2026-12-24T07:15:57.183285+00:00",
-  "4e7aa8566c15f34c": "2026-12-24T07:15:57.183285+00:00"
+  "4e7aa8566c15f34c": "2026-12-24T07:15:57.183285+00:00",
+  "91e03c4b1a470255": "2026-12-24T07:31:11.905224+00:00",
+  "2e3d82b7f106c784": "2026-12-24T07:31:11.905224+00:00",
+  "b7a683f6df0263dc": "2026-12-24T07:31:11.905224+00:00",
+  "f5dc8718cc5aeb3e": "2026-12-24T07:31:11.905224+00:00"
  },
  "covered": [
   {
@@ -2450,25 +2454,24 @@
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
    "category": "news"
+  },
+  {
+   "headline": "Bengaluru founders launch India-focused AI agent",
+   "ts": "2026-12-24T07:31:11.905224+00:00",
+   "importance": 7,
+   "decision": 2.52,
+   "support": 0.96,
+   "post": "Founders in Bengaluru have launched an AI agent designed for Indian users. The startup has secured backing from Y Combinator.",
+   "source": "India Today",
+   "url": "https://www.indiatoday.in/technology/news/story/bengaluru-founders-launch-ai-agent-for-indians-gets-support-from-y-combinator-3068013-2026-12-24?utm_source=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-24",
-  "count": 15
+  "count": 16
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/513346.html": {
-   "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-   "desc": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/513352.html": {
-   "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-   "desc": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/513428.html": {
    "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
    "desc": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
@@ -5434,6 +5437,18 @@
   },
   "https://huggingface.co/tencent/Hy4.1-flash": {
    "card": "中文 ｜ English Official Website | GitHub --- Table of Contents - Model Introduction - Pretrained model capability - Key Improvements - Everyday knowledge work - Frontend development - Computer use - News - Model Links - Quickstart - Transformers - OpenAI-compatible API - Deployment - DFly2.1 for Speculative Decoding - Quantization - Inference Frameworks - vLLM - SGLang - Finetuning - License - Contact Us Model Introduction Hy4.1 flash is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens. Its 42-layer language backbone consists of one dense feed-forward layer and 41 MoE layers, with identity Hyper-Connections (iHC) supporting inter-layer information flow. A vision encoder (adapted from SigLIP2-So400m-Patch16-Res512) is connected to the backbone through an MLP projector. In addition to the backbone, a built-in 5-layer drafter, DFly2.1 (0.85B parameters), reuses the target model's KV cache and sparse indices to support long-context speculative decoding at a low, constant cost. Comp…"
+  },
+  "https://www.qbitai.com/2026/12/519232.html": {
+   "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+   "desc": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519214.html": {
+   "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+   "desc": "",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -6059,12 +6074,13 @@
   "https://entrackr.com/news/unacademys-roman-saini-sumit-jain-launch-ai-fund-longshot-capital-gaurav-munjal-joins-as-advisor-12943051": "2026-12-24T06:16:00.769867+00:00",
   "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital": "2026-12-24T06:31:25.490922+00:00",
   "https://analyticsindiamag.com/ai-news/coforge-vobis-arc-partner-on-ai-agent-security": "2026-12-24T07:01:21.498168+00:00",
-  "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping": "2026-12-24T07:15:57.183285+00:00"
+  "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping": "2026-12-24T07:15:57.183285+00:00",
+  "https://www.indiatoday.in/technology/news/story/bengaluru-founders-launch-ai-agent-for-indians-gets-support-from-y-combinator-3068013-2026-12-24": "2026-12-24T07:31:11.905224+00:00"
  },
  "details_daily": {
   "date": "2026-12-24",
   "count": 0,
-  "takes": 15
+  "takes": 16
  },
  "triage": {
   "32d3e2ff9a6baf5d": {
@@ -26646,6 +26662,46 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-24T07:15:57.183285+00:00"
+  },
+  "91e03c4b1a470255": {
+   "imp": 1.22,
+   "ai": 0.96,
+   "ts": "2026-12-24T07:31:11.905224+00:00"
+  },
+  "b7a683f6df0263dc": {
+   "imp": 0.6,
+   "ai": 0.96,
+   "ts": "2026-12-24T07:31:11.905224+00:00"
+  },
+  "2e3d82b7f106c784": {
+   "imp": 0.97,
+   "ai": 0.51,
+   "ts": "2026-12-24T07:31:11.905224+00:00"
+  },
+  "f5dc8718cc5aeb3e": {
+   "imp": 2.52,
+   "ai": 0.99,
+   "ts": "2026-12-24T07:31:11.905224+00:00"
+  },
+  "162aa2a844a8cf28": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-24T07:31:11.905224+00:00"
+  },
+  "759b61e73b09cac0": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T07:31:11.905224+00:00"
+  },
+  "f14b22caefc3392a": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T07:31:11.905224+00:00"
+  },
+  "2fabe560ddd5dc80": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-24T07:31:11.905224+00:00"
   }
  },
  "x_drafts": {
@@ -27881,6 +27937,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-24T07:15:57.183285+00:00"
+  },
+  "f5dc8718cc5aeb3e": {
+   "headline": "Bengaluru founders launch India-focused AI agent",
+   "url": "https://www.indiatoday.in/technology/news/story/bengaluru-founders-launch-ai-agent-for-indians-gets-support-from-y-combinator-3068013-2026-12-24?utm_source=rss",
+   "post": "Founders in Bengaluru have launched an AI agent designed for Indian users. The startup has secured backing from Y Combinator.",
+   "takes": [
+    "Waybill Private Limited secured backing from Y Combinator for Kaju to handle local tasks, yet the agent lacks any public performance benchmarks.",
+    "How do you build a proactive assistant without a massive team? Rishi Laddha and Tushar Goyal formed a three-person outfit in Bengaluru to create Kaju. The startup has backing from US accelerator Y Combinator.",
+    "Rishi Laddha and Tushar Goyal built Kaju for routine chores in Bengaluru. The waitlist is open, but pricing details are missing."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-24T07:31:11.905224+00:00"
   }
  }
 }
