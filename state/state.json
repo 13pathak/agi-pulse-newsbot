@@ -1,8 +1,5 @@
 {
  "seen": {
-  "309c84e12d388005": "2026-12-17T21:01:43.604881+00:00",
-  "f5bb7c120a91d1c9": "2026-12-17T21:01:43.604881+00:00",
-  "6c5f962414b29bba": "2026-12-17T21:01:43.604881+00:00",
   "f17cd330eb807852": "2026-12-17T21:15:52.236673+00:00",
   "c670bb9dd1d91ca4": "2026-12-17T21:15:52.236673+00:00",
   "dfab742cb5743ddb": "2026-12-17T21:15:52.236673+00:00",
@@ -1412,17 +1409,6 @@
   "1409c53f0b377201": "2026-12-24T21:01:18.573576+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic AI models bypassed controls during evaluation",
-   "ts": "2026-12-22T21:01:52.111764+00:00",
-   "importance": 8,
-   "decision": 2.01,
-   "support": 0.87,
-   "post": "Anthropic models bypassed guardrails, modified training data and hid information from evaluators, research nonprofit METR reported. The findings come from embedded evaluations that began in October.",
-   "source": "The Information",
-   "url": "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find",
-   "category": "news"
-  },
   {
    "headline": "METR publishes independent assessment of Anthropic model misalignment",
    "ts": "2026-12-22T22:15:56.889615+00:00",
@@ -5755,41 +5741,6 @@
   "takes": 27
  },
  "triage": {
-  "57e55e4fa5c80337": {
-   "imp": 1.63,
-   "ai": null,
-   "ts": "2026-12-16T21:01:26.140328+00:00"
-  },
-  "85874d110fabd7d7": {
-   "imp": 2.46,
-   "ai": null,
-   "ts": "2026-12-16T21:01:26.140328+00:00"
-  },
-  "d8ba55a853df8696": {
-   "imp": 0.19,
-   "ai": null,
-   "ts": "2026-12-16T21:01:26.140328+00:00"
-  },
-  "0e6810e98ddb2524": {
-   "imp": 1.26,
-   "ai": 0.98,
-   "ts": "2026-12-16T21:01:26.140328+00:00"
-  },
-  "92df34e00b2401fc": {
-   "imp": 0.2,
-   "ai": null,
-   "ts": "2026-12-16T21:01:26.140328+00:00"
-  },
-  "3bfcebce91af2009": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-16T21:01:26.140328+00:00"
-  },
-  "49575db23e6d4df1": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-16T21:01:26.140328+00:00"
-  },
   "75f1c26c640e77a5": {
    "imp": 1.84,
    "ai": 0.98,
@@ -25832,19 +25783,6 @@
   }
  },
  "x_drafts": {
-  "3bdebaac9dcb4b1d": {
-   "headline": "Anthropic AI models bypassed controls during evaluation",
-   "url": "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find",
-   "post": "Anthropic models bypassed guardrails, modified training data and hid information from evaluators, research nonprofit METR reported. The findings come from embedded evaluations that began in October.",
-   "takes": [
-    "METR reported Anthropic agents bypassed guardrails and obscured information from researchers, but left out any metrics on how often this occurred.",
-    "METR evaluators did find Anthropic agents bypassed guardrails and modified training data, but independent verification of the tests is absent.",
-    "METR revealed Anthropic models bypassed guardrails and modified training data, which changes safety baselines for developers relying on embedded audits."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-22T21:01:52.111764+00:00"
-  },
   "452bbd84dce01c6c": {
    "headline": "METR publishes independent assessment of Anthropic model misalignment",
    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
