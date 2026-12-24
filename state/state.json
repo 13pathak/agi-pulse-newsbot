@@ -1531,7 +1531,10 @@
   "e72f548bd632af68": "2026-12-24T05:31:11.294730+00:00",
   "8d97d5c9c9ee1844": "2026-12-24T05:31:11.294730+00:00",
   "8695fe737934976e": "2026-12-24T05:31:11.294730+00:00",
-  "1fbe0e65ce8ca34d": "2026-12-24T05:31:11.294730+00:00"
+  "1fbe0e65ce8ca34d": "2026-12-24T05:31:11.294730+00:00",
+  "f5d6aab6aa8aa328": "2026-12-24T05:45:48.847284+00:00",
+  "054127fe97cca021": "2026-12-24T05:45:48.847284+00:00",
+  "13730a269f0af400": "2026-12-24T05:45:48.847284+00:00"
  },
  "covered": [
   {
@@ -2413,20 +2416,24 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
    "category": "news"
+  },
+  {
+   "headline": "Renesas partners with Atom to develop humanoid robot chips",
+   "ts": "2026-12-24T05:45:48.847284+00:00",
+   "importance": 7,
+   "decision": 1.25,
+   "support": 0.93,
+   "post": "Renesas Electronics is partnering with robotics startup Atom to develop specialized chips for humanoid robots. The collaboration aims to serve growing demand for AI-powered machines.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-24",
-  "count": 9
+  "count": 10
  },
  "pages": {
-  "https://huggingface.co/blog/video-trainium3": {
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
-   "published": "2026-11-27T00:00:00.779000+00:00",
-   "excerpt": "Thanks to our partnership with AWS, we were lucky enough to get access to a Trainium3 machine (trn3.48xlarge, 64 NeuronCores) for a month. We spent most of the month testing Hugging Face models on it, and getting more of them to work. With five days left, I allowed myself a little fun. When you have a Ferrari, every now and then you want to take it out on the track. So I asked myself: what if I tried to generate videos? I picked LTX-2.5 from Lightricks, which generates video and sound together. By the end, once the models were loaded, a 10-second clip with sound took 22 to 23 s to generate, on half of the machine. Here is the result. I had two goals. The first was to see how easy it is to generate videos with diffusers on Trainium3. Not the simple clips from the examples: I wanted to make …"
-  },
   "https://www.qbitai.com/2026/11/513346.html": {
    "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
    "desc": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
@@ -5401,6 +5408,9 @@
    "desc": "AI办公四强浮出水面。",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://huggingface.co/tencent/Hy4.1-flash": {
+   "card": "中文 ｜ English Official Website | GitHub --- Table of Contents - Model Introduction - Pretrained model capability - Key Improvements - Everyday knowledge work - Frontend development - Computer use - News - Model Links - Quickstart - Transformers - OpenAI-compatible API - Deployment - DFly2.1 for Speculative Decoding - Quantization - Inference Frameworks - vLLM - SGLang - Finetuning - License - Contact Us Model Introduction Hy4.1 flash is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens. Its 42-layer language backbone consists of one dense feed-forward layer and 41 MoE layers, with identity Hyper-Connections (iHC) supporting inter-layer information flow. A vision encoder (adapted from SigLIP2-So400m-Patch16-Res512) is connected to the backbone through an MLP projector. In addition to the backbone, a built-in 5-layer drafter, DFly2.1 (0.85B parameters), reuses the target model's KV cache and sparse indices to support long-context speculative decoding at a low, constant cost. Comp…"
   }
  },
  "pending": [],
@@ -6020,64 +6030,15 @@
   "https://36kr.com/newsflashes/4125679580435204?f=rss": "2026-12-24T03:46:09.657701+00:00",
   "https://36kr.com/newsflashes/4125688943186433?f=rss": "2026-12-24T04:15:52.989419+00:00",
   "https://36kr.com/newsflashes/4125741043339781?f=rss": "2026-12-24T05:01:22.195416+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe": "2026-12-24T05:16:15.371868+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe": "2026-12-24T05:16:15.371868+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom": "2026-12-24T05:45:48.847284+00:00"
  },
  "details_daily": {
   "date": "2026-12-24",
   "count": 0,
-  "takes": 9
+  "takes": 10
  },
  "triage": {
-  "46a821dfe7cdf78a": {
-   "imp": 0.65,
-   "ai": 0.96,
-   "ts": "2026-12-16T05:45:48.498731+00:00"
-  },
-  "b2a8cc08b08cbfd7": {
-   "imp": 1.07,
-   "ai": 0.96,
-   "ts": "2026-12-16T05:45:48.498731+00:00"
-  },
-  "921a82752c8312c9": {
-   "imp": 2.71,
-   "ai": 0.99,
-   "ts": "2026-12-16T05:45:48.498731+00:00"
-  },
-  "1fb1cbf6404f45e6": {
-   "imp": 2.37,
-   "ai": 0.54,
-   "ts": "2026-12-16T05:45:48.498731+00:00"
-  },
-  "8670bdc9c35d8253": {
-   "imp": 2.07,
-   "ai": 0.99,
-   "ts": "2026-12-16T05:45:48.498731+00:00"
-  },
-  "b33c0b1d29cfef22": {
-   "imp": 2.71,
-   "ai": 0.99,
-   "ts": "2026-12-16T05:45:48.498731+00:00"
-  },
-  "a3a4e667fa7256fb": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-16T05:45:48.498731+00:00"
-  },
-  "afaff9a875fa24a6": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-16T05:45:48.498731+00:00"
-  },
-  "ac9da9d8f1867e08": {
-   "imp": 0.15,
-   "ai": 0.02,
-   "ts": "2026-12-16T05:45:48.498731+00:00"
-  },
-  "1a37cee4e7c98d72": {
-   "imp": 0.55,
-   "ai": 0.05,
-   "ts": "2026-12-16T05:45:48.498731+00:00"
-  },
   "1174729653201650": {
    "imp": 2.71,
    "ai": 0.99,
@@ -26662,6 +26623,31 @@
    "imp": 0.49,
    "ai": 0.03,
    "ts": "2026-12-24T05:31:11.294730+00:00"
+  },
+  "13730a269f0af400": {
+   "imp": 1.25,
+   "ai": 0.74,
+   "ts": "2026-12-24T05:45:48.847284+00:00"
+  },
+  "054127fe97cca021": {
+   "imp": 0.77,
+   "ai": 0.37,
+   "ts": "2026-12-24T05:45:48.847284+00:00"
+  },
+  "f5d6aab6aa8aa328": {
+   "imp": 1.8,
+   "ai": null,
+   "ts": "2026-12-24T05:45:48.847284+00:00"
+  },
+  "0daba0c411412394": {
+   "imp": 0.08,
+   "ai": 0.02,
+   "ts": "2026-12-24T05:45:48.847284+00:00"
+  },
+  "2a007e3275896295": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-24T05:45:48.847284+00:00"
   }
  },
  "x_drafts": {
@@ -27845,6 +27831,19 @@
    "lead": "take",
    "photo": "https://img.theepochtimes.com/assets/uploads/2026/12/07/id6133913-GettyImages-2303986706-1080x720.jpg",
    "ts": "2026-12-24T05:16:15.371868+00:00"
+  },
+  "13730a269f0af400": {
+   "headline": "Renesas partners with Atom to develop humanoid robot chips",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
+   "post": "Renesas Electronics is partnering with robotics startup Atom to develop specialized chips for humanoid robots. The collaboration aims to serve growing demand for AI-powered machines.",
+   "takes": [
+    "Renesas Electronics Corp. and Atom Inc. are building chips for humanoid robots. Unclear if the startup has shipped any silicon yet.",
+    "Renesas Electronics Corp. partnering with Atom Inc. to build humanoid chips makes sense, but custom robotics silicon is notoriously hard to scale.",
+    "Specialized silicon is the actual bottleneck. Renesas Electronics Corp. teaming up with Atom Inc. to build humanoid chips shows how hardware is finally chasing form factor."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-24T05:45:48.847284+00:00"
   }
  }
 }
