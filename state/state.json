@@ -1524,7 +1524,9 @@
   "9e5660d7ae1e5b4a": "2026-12-24T06:16:00.769867+00:00",
   "6e6d2ee5b50908a9": "2026-12-24T06:31:25.490922+00:00",
   "17944c853d9a8797": "2026-12-24T06:31:25.490922+00:00",
-  "b4b7f3f6c578bbbe": "2026-12-24T06:45:50.053742+00:00"
+  "b4b7f3f6c578bbbe": "2026-12-24T06:45:50.053742+00:00",
+  "a8d6bb4acd1f8842": "2026-12-24T07:01:21.498168+00:00",
+  "ba47b5b46b294e19": "2026-12-24T07:01:21.498168+00:00"
  },
  "covered": [
   {
@@ -2428,11 +2430,22 @@
    "source": "Inc42",
    "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
    "category": "news"
+  },
+  {
+   "headline": "Coforge and Vobis partner for AI agent security",
+   "ts": "2026-12-24T07:01:21.498168+00:00",
+   "importance": 8,
+   "decision": 1.47,
+   "support": 0.97,
+   "post": "Coforge has partnered with Vobis ARC to develop identity security offerings for enterprises deploying AI agents. The collaboration combines Coforge platform tools with Vobis cybersecurity advisory services for automated threat monitoring and remediation.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/coforge-vobis-arc-partner-on-ai-agent-security",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-24",
-  "count": 13
+  "count": 14
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513346.html": {
@@ -5414,7 +5427,41 @@
    "card": "中文 ｜ English Official Website | GitHub --- Table of Contents - Model Introduction - Pretrained model capability - Key Improvements - Everyday knowledge work - Frontend development - Computer use - News - Model Links - Quickstart - Transformers - OpenAI-compatible API - Deployment - DFly2.1 for Speculative Decoding - Quantization - Inference Frameworks - vLLM - SGLang - Finetuning - License - Contact Us Model Introduction Hy4.1 flash is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens. Its 42-layer language backbone consists of one dense feed-forward layer and 41 MoE layers, with identity Hyper-Connections (iHC) supporting inter-layer information flow. A vision encoder (adapted from SigLIP2-So400m-Patch16-Res512) is connected to the backbone through an MLP projector. In addition to the backbone, a built-in 5-layer drafter, DFly2.1 (0.85B parameters), reuses the target model's KV cache and sparse indices to support long-context speculative decoding at a low, constant cost. Comp…"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "4e7aa8566c15f34c",
+   "item": {
+    "id": "4e7aa8566c15f34c",
+    "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+    "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+    "source": "South China Morning Post",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/6c9d333b-597e-42eb-b091-c911bfbbc221_d9acc0f9.jpg?itok=9KhVSXF7&v=1798080194",
+    "snippet": "A Chinese audio platform has accused US artificial intelligence company Anthropic of aggressively scraping its podcast content and blocked its web crawlers, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said in a statement on Tuesday that it had seen an increasing volume of “large-scale, intensive” scraping attempts from Anthropic c…",
+    "published": "2026-12-24T07:00:17+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Chinese podcast platform accuses Anthropic of data scraping",
+   "post": "Chinese audio platform WavPub has blocked Anthropic web crawlers after reporting intensive data scraping attempts. The company stated it observed large-scale scraping of podcast content from the Claude developer.",
+   "editor_note": "Verify if Anthropic has issued a response or official statement regarding the WavPub blocking.",
+   "tag": [
+    "Anthropic",
+    "WavPub"
+   ],
+   "region": "global",
+   "support": 0.98,
+   "published_at": "2026-12-24T07:00:17+00:00",
+   "first_seen_at": "2026-12-24T07:01:21.498168+00:00",
+   "expires_at": "2026-12-25T19:00:17+00:00",
+   "decision": 1.14,
+   "priority": 7.379502,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms": "2026-12-09T15:45:48.269162+00:00",
@@ -6035,12 +6082,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom": "2026-12-24T05:45:48.847284+00:00",
   "https://analyticsindiamag.com/ai-news/indias-data-centre-capacity-rises-nearly-five-fold-since-2020-to-1800-mw": "2026-12-24T06:01:20.888326+00:00",
   "https://entrackr.com/news/unacademys-roman-saini-sumit-jain-launch-ai-fund-longshot-capital-gaurav-munjal-joins-as-advisor-12943051": "2026-12-24T06:16:00.769867+00:00",
-  "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital": "2026-12-24T06:31:25.490922+00:00"
+  "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital": "2026-12-24T06:31:25.490922+00:00",
+  "https://analyticsindiamag.com/ai-news/coforge-vobis-arc-partner-on-ai-agent-security": "2026-12-24T07:01:21.498168+00:00"
  },
  "details_daily": {
   "date": "2026-12-24",
   "count": 0,
-  "takes": 13
+  "takes": 14
  },
  "triage": {
   "9bb2a677bc398098": {
@@ -26622,6 +26670,26 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-24T06:45:50.053742+00:00"
+  },
+  "4e7aa8566c15f34c": {
+   "imp": 1.14,
+   "ai": 0.98,
+   "ts": "2026-12-24T07:01:21.498168+00:00"
+  },
+  "ba47b5b46b294e19": {
+   "imp": 1.47,
+   "ai": 0.95,
+   "ts": "2026-12-24T07:01:21.498168+00:00"
+  },
+  "a8d6bb4acd1f8842": {
+   "imp": 0.47,
+   "ai": 0.96,
+   "ts": "2026-12-24T07:01:21.498168+00:00"
+  },
+  "0d67fc30bac56bbd": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T07:01:21.498168+00:00"
   }
  },
  "x_drafts": {
@@ -27831,6 +27899,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-24T06:31:25.490922+00:00"
+  },
+  "ba47b5b46b294e19": {
+   "headline": "Coforge and Vobis partner for AI agent security",
+   "url": "https://analyticsindiamag.com/ai-news/coforge-vobis-arc-partner-on-ai-agent-security",
+   "post": "Coforge has partnered with Vobis ARC to develop identity security offerings for enterprises deploying AI agents. The collaboration combines Coforge platform tools with Vobis cybersecurity advisory services for automated threat monitoring and remediation.",
+   "takes": [
+    "Coforge teamed up with Vobis ARC on AI agent identity security. No word on how SecureEdge2Cloud handles multi-vendor agent auth loops.",
+    "Coforge partnered with Vobis ARC for AI agent security. Sure, non-human identity governance matters, but threat monitoring rarely stops active prompt injection yet.",
+    "Does an identity governance partnership actually stop runtime prompt injection? Coforge teamed up with Vobis ARC to build security tools for enterprise AI agents using the Nuuron platform."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-24T07:01:21.498168+00:00"
   }
  }
 }
