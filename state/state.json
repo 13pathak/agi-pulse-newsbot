@@ -1,10 +1,5 @@
 {
  "seen": {
-  "0dee08ac4c6b75b9": "2026-12-17T23:31:13.467543+00:00",
-  "423793599d49125b": "2026-12-17T23:31:13.467543+00:00",
-  "efb284fee1560c33": "2026-12-17T23:31:13.467543+00:00",
-  "e5ad9dde25535431": "2026-12-17T23:45:45.639115+00:00",
-  "4ed2a201ecb637e2": "2026-12-17T23:45:45.639115+00:00",
   "45f9b5e4df770db9": "2026-12-18T00:01:40.384410+00:00",
   "a6649c01ec56ec16": "2026-12-18T00:01:40.384410+00:00",
   "3c4f54cdd348d46e": "2026-12-18T00:01:40.384410+00:00",
@@ -1387,20 +1382,11 @@
   "95c68ee570180913": "2026-12-24T22:45:51.243800+00:00",
   "d36f27511259e7ad": "2026-12-24T23:15:49.325921+00:00",
   "4458f3e8f107c662": "2026-12-24T23:15:49.325921+00:00",
-  "312919fb5c790c44": "2026-12-24T23:31:03.818636+00:00"
+  "312919fb5c790c44": "2026-12-24T23:31:03.818636+00:00",
+  "e5395af65b326ded": "2026-12-24T23:45:49.090825+00:00",
+  "b54b56dc80be98b8": "2026-12-24T23:45:49.090825+00:00"
  },
  "covered": [
-  {
-   "headline": "Zuora shifts incident agent to Qwen3.6-27B",
-   "ts": "2026-12-22T23:31:04.384654+00:00",
-   "importance": 7,
-   "decision": 1.13,
-   "support": 0.98,
-   "post": "Zuora moved its incident-triage agent from Claude Sonnet 4.5 to Qwen3.6-27B. Using Amazon Bedrock AgentCore and SageMaker AI reinforcement learning, incident recall rose from 45.3% to 93.3% on live shadow traffic.",
-   "source": "AWS AI",
-   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-   "category": "primary"
-  },
   {
    "headline": "Israel signs 877 million dollar AI compute deal",
    "ts": "2026-12-23T00:01:28.682618+00:00",
@@ -5712,101 +5698,6 @@
   "takes": 1
  },
  "triage": {
-  "3087943a8553a759": {
-   "imp": 0.87,
-   "ai": 0.3,
-   "ts": "2026-12-16T23:31:13.002318+00:00"
-  },
-  "3309b2b7f231f035": {
-   "imp": 2.26,
-   "ai": 0.98,
-   "ts": "2026-12-16T23:31:13.002318+00:00"
-  },
-  "7b375c4ff419598f": {
-   "imp": 0.31,
-   "ai": 0.15,
-   "ts": "2026-12-16T23:31:13.002318+00:00"
-  },
-  "e331f547279d208f": {
-   "imp": 1.82,
-   "ai": 0.98,
-   "ts": "2026-12-16T23:31:13.002318+00:00"
-  },
-  "5383393c0bdec893": {
-   "imp": 0.77,
-   "ai": 0.42,
-   "ts": "2026-12-16T23:31:13.002318+00:00"
-  },
-  "d10aee41b2eb2c5d": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-16T23:31:13.002318+00:00"
-  },
-  "e3f7ff3a94b23d2e": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-16T23:31:13.002318+00:00"
-  },
-  "af9d6d0298e62dcc": {
-   "imp": 0.14,
-   "ai": 0.02,
-   "ts": "2026-12-16T23:31:13.002318+00:00"
-  },
-  "3a26f15eded52f56": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-16T23:31:13.002318+00:00"
-  },
-  "05839e9385fe1984": {
-   "imp": 0.04,
-   "ai": 0.0,
-   "ts": "2026-12-16T23:31:13.002318+00:00"
-  },
-  "37af45eb8defc409": {
-   "imp": 0.95,
-   "ai": 0.3,
-   "ts": "2026-12-16T23:45:48.896049+00:00"
-  },
-  "93673e34dd09b7a6": {
-   "imp": 0.16,
-   "ai": 0.04,
-   "ts": "2026-12-16T23:45:48.896049+00:00"
-  },
-  "8c59ad5e7b8bbd71": {
-   "imp": 2.07,
-   "ai": 0.52,
-   "ts": "2026-12-16T23:45:48.896049+00:00"
-  },
-  "9a75d795021f1f23": {
-   "imp": 0.63,
-   "ai": 0.15,
-   "ts": "2026-12-16T23:45:48.896049+00:00"
-  },
-  "d3cfd74368cdffe0": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-16T23:45:48.896049+00:00"
-  },
-  "665439da59d3793b": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-16T23:45:48.896049+00:00"
-  },
-  "0e74446be3b8e77a": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-16T23:45:48.896049+00:00"
-  },
-  "e966e9736a19f301": {
-   "imp": 2.1,
-   "ai": 0.99,
-   "ts": "2026-12-16T23:45:48.896049+00:00"
-  },
-  "3aca9f64bee0fd90": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-16T23:45:48.896049+00:00"
-  },
   "138c9bd704cef846": {
    "imp": 1.31,
    "ai": 0.98,
@@ -25671,22 +25562,39 @@
    "imp": 0.08,
    "ai": 0.01,
    "ts": "2026-12-24T23:31:03.818636+00:00"
+  },
+  "e5395af65b326ded": {
+   "imp": 2.66,
+   "ai": 0.97,
+   "ts": "2026-12-24T23:45:49.090825+00:00"
+  },
+  "b54b56dc80be98b8": {
+   "imp": 0.65,
+   "ai": 0.25,
+   "ts": "2026-12-24T23:45:49.090825+00:00"
+  },
+  "729db12845b32256": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T23:45:49.090825+00:00"
+  },
+  "519f062b3d3b298f": {
+   "imp": 0.1,
+   "ai": 0.01,
+   "ts": "2026-12-24T23:45:49.090825+00:00"
+  },
+  "35b28b9e1613eef1": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-24T23:45:49.090825+00:00"
+  },
+  "5867aa0245ad9a8f": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T23:45:49.090825+00:00"
   }
  },
  "x_drafts": {
-  "8426a1b67f6dce7d": {
-   "headline": "Zuora shifts incident agent to Qwen3.6-27B",
-   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-   "post": "Zuora moved its incident-triage agent from Claude Sonnet 4.5 to Qwen3.6-27B. Using Amazon Bedrock AgentCore and SageMaker AI reinforcement learning, incident recall rose from 45.3% to 93.3% on live shadow traffic.",
-   "takes": [
-    "Zuora boosted Qwen3.6-27B online P2 recall to 93.3% via Amazon Bedrock AgentCore and Amazon SageMaker AI, but shared no compute cost or GPU hours for the RL training run.",
-    "Prompt tuning and RL clearly work together, as Zuora showed when pushing Qwen3.6-27B from 45.3% to 93.3% online P2 recall with Amazon Bedrock AgentCore. Whether this transfers to code generation agents outside telemetry triage remains unproven.",
-    "How do you optimize an open-weight model for an on-call agent without human labels? Zuora used production traces to fine-tune Qwen3.6-27B on Amazon SageMaker AI and Amazon Bedrock AgentCore, raising online P2 incident recall from 45.3% to 93.3%."
-   ],
-   "lead": "take",
-   "photo": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22462-1.png",
-   "ts": "2026-12-22T23:31:04.384654+00:00"
-  },
   "3f90b9ffd6285478": {
    "headline": "Israel signs 877 million dollar AI compute deal",
    "url": "https://36kr.com/newsflashes/4124029803303170?f=rss",
