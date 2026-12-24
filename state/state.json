@@ -1,11 +1,5 @@
 {
  "seen": {
-  "7ea04a751b113995": "2026-12-17T00:15:51.095793+00:00",
-  "cd6d74d7c9c33c87": "2026-12-17T00:15:51.095793+00:00",
-  "650a12841a047290": "2026-12-17T00:15:51.095793+00:00",
-  "68b337ee6a171ee9": "2026-12-17T00:31:06.157042+00:00",
-  "578819d0083c56ab": "2026-12-17T00:31:06.157042+00:00",
-  "13ef4c6c248c1b99": "2026-12-17T00:31:06.157042+00:00",
   "dbd2738d6ddff61a": "2026-12-17T00:45:49.740268+00:00",
   "3184cf53ed2ccca6": "2026-12-17T00:45:49.740268+00:00",
   "43af8316a3724e96": "2026-12-17T00:45:49.740268+00:00",
@@ -1547,20 +1541,10 @@
   "3a05ca0db345fe2b": "2026-12-24T00:01:28.516535+00:00",
   "b93c233f635424ce": "2026-12-24T00:01:28.516535+00:00",
   "977df048ba1d2c71": "2026-12-24T00:15:49.800797+00:00",
-  "d08f5f08dd782e30": "2026-12-24T00:15:49.800797+00:00"
+  "d08f5f08dd782e30": "2026-12-24T00:15:49.800797+00:00",
+  "950e00d6f4a2ad7b": "2026-12-24T00:31:08.734571+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic pilots fourteen day speed limit on self improvement",
-   "ts": "2026-12-22T00:15:51.518283+00:00",
-   "importance": 8,
-   "decision": 1.56,
-   "support": 0.97,
-   "post": "Anthropic held a new frontier model back from capabilities research for 14 days to test a speed limit on self-improvement.",
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "category": "primary"
-  },
   {
    "headline": "JPMorgan forecasts surge in AI chip and data center debt",
    "ts": "2026-12-22T00:31:09.091157+00:00",
@@ -26742,22 +26726,79 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-24T00:15:49.800797+00:00"
+  },
+  "a97bae846bfd98e1": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "950e00d6f4a2ad7b": {
+   "imp": 0.8,
+   "ai": 0.96,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "3f48f25ffa7469fb": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "417c3848475bcac0": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "d4f05cdbb90f347d": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "fce80052d2a69efa": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "88d26eadcc395a28": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "3d93227e67a96545": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "672b0fd8f0f0cb89": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "38f235a900a6917d": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "e875587458f0eac0": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "f5e4d0c62cf8a25a": {
+   "imp": 0.29,
+   "ai": 0.1,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "dd5bd44fa07991a1": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
+  },
+  "7f704d0b7d58da7e": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-24T00:31:08.734571+00:00"
   }
  },
  "x_drafts": {
-  "02568edd5c6a3ae3": {
-   "headline": "Anthropic pilots fourteen day speed limit on self improvement",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "post": "Anthropic held a new frontier model back from capabilities research for 14 days to test a speed limit on self-improvement.",
-   "takes": [
-    "Anthropic restricted Model 8 from capabilities work for 14 days during an internal test. But telling safety work apart from capabilities research relies heavily on subjective judgment calls about primary intent.",
-    "Anthropic successfully lowered capabilities research usage to 0.3% with a 14-day waiting period for Model 8, though whether voluntary corporate pauses would scale across the wider industry remains completely unproven.",
-    "Anthropic ran a 14-day waiting period restricting Model 8 from capabilities research. The company omitted the exact financial cost of lost researcher time during those two weeks."
-   ],
-   "lead": "take",
-   "photo": "https://assets.claude.com/a40e627a4f2ed72da55f9c990ea19f56b4e62e6f.png?w=2560&q=70&fm=webp&fit=max",
-   "ts": "2026-12-22T00:15:51.518283+00:00"
-  },
   "39dbf5af8fc43ac1": {
    "headline": "JPMorgan forecasts surge in AI chip and data center debt",
    "url": "https://36kr.com/newsflashes/4122642147102726?f=rss",
