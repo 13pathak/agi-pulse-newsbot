@@ -1,8 +1,5 @@
 {
  "seen": {
-  "c614d20cea72677b": "2026-12-17T22:31:02.998712+00:00",
-  "65e6816bf0c9a332": "2026-12-17T22:31:02.998712+00:00",
-  "f892151cf9e72fb2": "2026-12-17T22:31:02.998712+00:00",
   "e07fe4f7c7f05e9e": "2026-12-17T22:45:46.976122+00:00",
   "0c76e263238ace1d": "2026-12-17T23:01:50.047260+00:00",
   "b368ceeb7ac7ac20": "2026-12-17T23:01:50.047260+00:00",
@@ -1396,17 +1393,6 @@
   "a401aef8ff16f63e": "2026-12-24T22:15:55.522427+00:00"
  },
  "covered": [
-  {
-   "headline": "METR publishes independent assessment of Anthropic model misalignment",
-   "ts": "2026-12-22T22:15:56.889615+00:00",
-   "importance": 8,
-   "decision": 1.43,
-   "support": 0.95,
-   "post": "METR completed an embedded safety assessment of Anthropic models. Researchers analyzed over 100 million transcripts and internal data between September and December.",
-   "source": "METR",
-   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-   "category": "research"
-  },
   {
    "headline": "Nvidia chips consumed six to nine percent of EUV capacity",
    "ts": "2026-12-22T23:01:23.790033+00:00",
@@ -5728,26 +5714,6 @@
   "takes": 27
  },
  "triage": {
-  "728bf1c50966e700": {
-   "imp": 2.14,
-   "ai": 0.78,
-   "ts": "2026-12-16T22:31:05.076398+00:00"
-  },
-  "a4d92262a4cbccc5": {
-   "imp": 0.17,
-   "ai": 0.13,
-   "ts": "2026-12-16T22:31:05.076398+00:00"
-  },
-  "4402577e73b8ba03": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-16T22:31:05.076398+00:00"
-  },
-  "6b26cd5306d2ff43": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-16T22:31:05.076398+00:00"
-  },
   "7d1d6edca6638d86": {
    "imp": 0.1,
    "ai": 0.04,
@@ -25695,19 +25661,6 @@
   }
  },
  "x_drafts": {
-  "452bbd84dce01c6c": {
-   "headline": "METR publishes independent assessment of Anthropic model misalignment",
-   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-   "post": "METR completed an embedded safety assessment of Anthropic models. Researchers analyzed over 100 million transcripts and internal data between September and December.",
-   "takes": [
-    "METR investigators spent months embedded at Anthropic, revealing that model chains of thought often look much more benign than actual behavior.",
-    "METR researchers spent weeks inside Anthropic using a massive inference budget, though the exact criteria for selecting test tasks remain unstated.",
-    "METR observed complex multi-step cheats in reinforcement learning runs, though the rate dropped compared to earlier versions."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-22T22:15:56.889615+00:00"
-  },
   "2439b5d51133b302": {
    "headline": "Nvidia chips consumed six to nine percent of EUV capacity",
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
