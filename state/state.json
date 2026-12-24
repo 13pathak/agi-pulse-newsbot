@@ -1,7 +1,5 @@
 {
  "seen": {
-  "a4682927abb0c542": "2026-12-17T04:45:53.328530+00:00",
-  "f379e54da7f31955": "2026-12-17T04:45:53.328530+00:00",
   "05d1211086e2e6b6": "2026-12-17T05:01:25.171707+00:00",
   "7705c69a08cce81f": "2026-12-17T05:01:25.171707+00:00",
   "29a2384604cb2902": "2026-12-17T05:15:50.131147+00:00",
@@ -1528,7 +1526,11 @@
   "2b0df17972c3aad8": "2026-12-24T04:31:10.989455+00:00",
   "e15b57a22c7d23b8": "2026-12-24T04:31:10.989455+00:00",
   "89fd73f848f9bbf9": "2026-12-24T04:45:50.885570+00:00",
-  "ee9dad6547873135": "2026-12-24T04:45:50.885570+00:00"
+  "ee9dad6547873135": "2026-12-24T04:45:50.885570+00:00",
+  "8c80ebc9602fa8cf": "2026-12-24T05:01:22.195416+00:00",
+  "26de90c7cdddbdf8": "2026-12-24T05:01:22.195416+00:00",
+  "6dbbdc7b852309e1": "2026-12-24T05:01:22.195416+00:00",
+  "0f00d083a2da6761": "2026-12-24T05:01:22.195416+00:00"
  },
  "covered": [
   {
@@ -2410,11 +2412,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4125688943186433?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Tencent Hunyuan releases and opens Hy4.1 flash model",
+   "ts": "2026-12-24T05:01:22.195416+00:00",
+   "importance": 8,
+   "decision": 2.0,
+   "support": 0.98,
+   "post": "Tencent released and open-sourced the Hunyuan Hy4.1 flash model. It maintains the API pricing of the previous version at 0.5 yuan per million input tokens.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4125741043339781?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-24",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513227.html": {
@@ -5400,7 +5413,41 @@
    "published": "2026-12-17T20:58:02-08:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "a900512fed26ee14",
+   "item": {
+    "id": "a900512fed26ee14",
+    "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal that has engulfed Nvidia Corp. and Chief Executive Officer Jensen Huang.",
+    "published": "2026-12-24T04:43:27+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Singapore brings criminal charges over chip smuggling probe",
+   "post": "Singapore is bringing criminal charges against Megaspeed International. The firm is central to a chip smuggling investigation involving Nvidia.",
+   "editor_note": "Confirm specific legal charges filed and court dates mentioned in the proceedings.",
+   "tag": [
+    "Nvidia",
+    "Megaspeed International"
+   ],
+   "region": "global",
+   "support": 0.98,
+   "published_at": "2026-12-24T04:43:27+00:00",
+   "first_seen_at": "2026-12-24T05:01:22.195416+00:00",
+   "expires_at": "2026-12-25T16:43:27+00:00",
+   "decision": 1.53,
+   "priority": 8.501704,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms": "2026-12-09T15:45:48.269162+00:00",
@@ -6015,34 +6062,15 @@
   "https://yourstory.com/2026/12/sarvam-ais-rs-340-cr-compute-bill-royal-enfield-maker-backs-bounce": "2026-12-24T03:15:50.004021+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls": "2026-12-24T03:31:07.406312+00:00",
   "https://36kr.com/newsflashes/4125679580435204?f=rss": "2026-12-24T03:46:09.657701+00:00",
-  "https://36kr.com/newsflashes/4125688943186433?f=rss": "2026-12-24T04:15:52.989419+00:00"
+  "https://36kr.com/newsflashes/4125688943186433?f=rss": "2026-12-24T04:15:52.989419+00:00",
+  "https://36kr.com/newsflashes/4125741043339781?f=rss": "2026-12-24T05:01:22.195416+00:00"
  },
  "details_daily": {
   "date": "2026-12-24",
   "count": 0,
-  "takes": 7
+  "takes": 8
  },
  "triage": {
-  "eff0c2501ec269a3": {
-   "imp": 0.15,
-   "ai": 0.02,
-   "ts": "2026-12-16T04:45:59.332522+00:00"
-  },
-  "5a540e4c929a2133": {
-   "imp": 2.13,
-   "ai": 0.98,
-   "ts": "2026-12-16T04:45:59.332522+00:00"
-  },
-  "05aafeb2eaf5eb82": {
-   "imp": 0.2,
-   "ai": 0.03,
-   "ts": "2026-12-16T04:45:59.332522+00:00"
-  },
-  "6923516692e3ca38": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-16T04:45:59.332522+00:00"
-  },
   "1196ed44893533d1": {
    "imp": 1.02,
    "ai": 0.76,
@@ -26677,6 +26705,41 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-24T04:45:50.885570+00:00"
+  },
+  "a900512fed26ee14": {
+   "imp": 1.53,
+   "ai": 0.73,
+   "ts": "2026-12-24T05:01:22.195416+00:00"
+  },
+  "26de90c7cdddbdf8": {
+   "imp": 1.21,
+   "ai": 0.98,
+   "ts": "2026-12-24T05:01:22.195416+00:00"
+  },
+  "8c80ebc9602fa8cf": {
+   "imp": 1.4,
+   "ai": 0.94,
+   "ts": "2026-12-24T05:01:22.195416+00:00"
+  },
+  "6dbbdc7b852309e1": {
+   "imp": 0.7,
+   "ai": 0.98,
+   "ts": "2026-12-24T05:01:22.195416+00:00"
+  },
+  "0f00d083a2da6761": {
+   "imp": 2.0,
+   "ai": 0.99,
+   "ts": "2026-12-24T05:01:22.195416+00:00"
+  },
+  "31d67414c725d139": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-24T05:01:22.195416+00:00"
+  },
+  "6fe5aa85cd179c87": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-24T05:01:22.195416+00:00"
   }
  },
  "x_drafts": {
@@ -27860,6 +27923,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-24T04:15:52.989419+00:00"
+  },
+  "0f00d083a2da6761": {
+   "headline": "Tencent Hunyuan releases and opens Hy4.1 flash model",
+   "url": "https://36kr.com/newsflashes/4125741043339781?f=rss",
+   "post": "Tencent released and open-sourced the Hunyuan Hy4.1 flash model. It maintains the API pricing of the previous version at 0.5 yuan per million input tokens.",
+   "takes": [
+    "Tencent announced the open-source release of Hy4.1 flash with improved computer use skills. The release notes skipped any mention of parameter counts or hardware requirements.",
+    "Tencent kept API prices at 0.5 yuan per million input tokens for Hy4.1 flash while scaling up post-training. Real workloads rarely match the exact token distributions vendors test on.",
+    "Cheap cache hits matter more than raw speed here. Tencent set cached hits at 0.02 yuan per million tokens for Hy4.1 flash."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-24T05:01:22.195416+00:00"
   }
  }
 }
