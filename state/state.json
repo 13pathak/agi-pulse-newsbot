@@ -1,6 +1,5 @@
 {
  "seen": {
-  "9133607982e06d58": "2026-12-17T09:16:01.993287+00:00",
   "3bf7f4bcfffbb288": "2026-12-17T09:31:16.762787+00:00",
   "c938e820ac23eb61": "2026-12-17T09:31:16.762787+00:00",
   "d611f3dda478dd3b": "2026-12-17T09:31:16.762787+00:00",
@@ -1525,20 +1524,12 @@
   "15ef1bfb7d55a573": "2026-12-24T09:01:52.180665+00:00",
   "bb5e64dfe9fcb07d": "2026-12-24T09:01:52.180665+00:00",
   "63acba965918aa83": "2026-12-24T09:15:58.194368+00:00",
-  "68a889451eeae8eb": "2026-12-24T09:15:58.194368+00:00"
+  "68a889451eeae8eb": "2026-12-24T09:15:58.194368+00:00",
+  "d23df77e63c00054": "2026-12-24T09:31:12.853665+00:00",
+  "540868233ebe452b": "2026-12-24T09:31:12.853665+00:00",
+  "65c1de32fbd1f37a": "2026-12-24T09:31:12.853665+00:00"
  },
  "covered": [
-  {
-   "headline": "Microsoft Research introduces Self-Managing Agent Teams framework",
-   "ts": "2026-12-22T09:16:01.865534+00:00",
-   "importance": 8,
-   "decision": 1.23,
-   "support": 0.98,
-   "post": "Microsoft Research has introduced Self-Managing Agent Teams, where members share equal authority to organize work and update shared context. On ProgramBench, the framework outperformed 32-agent teams by 8.9 points at 43% lower cost.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.34628",
-   "category": "paper"
-  },
   {
    "headline": "WhatsApp faces antitrust scrutiny in India",
    "ts": "2026-12-22T09:31:15.412724+00:00",
@@ -2418,19 +2409,24 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
    "category": "news"
+  },
+  {
+   "headline": "India data center capacity reaches 1,800 MW",
+   "ts": "2026-12-24T09:31:12.853665+00:00",
+   "importance": 8,
+   "decision": 2.21,
+   "support": 0.97,
+   "post": "India's installed data center capacity grew to roughly 1,800 megawatts from 375 megawatts in 2020, the government stated in a parliamentary response. The increase comes as national AI infrastructure efforts expand.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/indias-data-centre-capacity-up-nearly-5x-since-2020-to-1800-mw-govt/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-24",
-  "count": 17
+  "count": 18
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/513463.html": {
-   "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-   "desc": "为了证明黎曼猜想，他已经准备了十几年",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/513507.html": {
    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
    "desc": "这还只是热身",
@@ -5402,6 +5398,12 @@
    "desc": "95%任务在云端运行",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519301.html": {
+   "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+   "desc": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -6029,59 +6031,15 @@
   "https://analyticsindiamag.com/ai-news/coforge-vobis-arc-partner-on-ai-agent-security": "2026-12-24T07:01:21.498168+00:00",
   "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping": "2026-12-24T07:15:57.183285+00:00",
   "https://www.indiatoday.in/technology/news/story/bengaluru-founders-launch-ai-agent-for-indians-gets-support-from-y-combinator-3068013-2026-12-24": "2026-12-24T07:31:11.905224+00:00",
-  "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks": "2026-12-24T09:15:58.194368+00:00"
+  "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks": "2026-12-24T09:15:58.194368+00:00",
+  "https://inc42.com/buzz/indias-data-centre-capacity-up-nearly-5x-since-2020-to-1800-mw-govt": "2026-12-24T09:31:12.853665+00:00"
  },
  "details_daily": {
   "date": "2026-12-24",
   "count": 0,
-  "takes": 17
+  "takes": 18
  },
  "triage": {
-  "4b418c76bf6bf5c1": {
-   "imp": 2.09,
-   "ai": null,
-   "ts": "2026-12-16T09:15:58.829347+00:00"
-  },
-  "95685c6e96dce3bb": {
-   "imp": 1.21,
-   "ai": 0.99,
-   "ts": "2026-12-16T09:15:58.829347+00:00"
-  },
-  "62840eb3a805cf42": {
-   "imp": 0.09,
-   "ai": 0.04,
-   "ts": "2026-12-16T09:15:58.829347+00:00"
-  },
-  "cf3b10b20661a1ce": {
-   "imp": 0.69,
-   "ai": 0.8,
-   "ts": "2026-12-16T09:15:58.829347+00:00"
-  },
-  "eaf0f186235cf9e2": {
-   "imp": 2.05,
-   "ai": 0.97,
-   "ts": "2026-12-16T09:15:58.829347+00:00"
-  },
-  "a8add8802e2054c1": {
-   "imp": 1.56,
-   "ai": 0.1,
-   "ts": "2026-12-16T09:15:58.829347+00:00"
-  },
-  "835b9d520999fc40": {
-   "imp": 1.11,
-   "ai": 0.26,
-   "ts": "2026-12-16T09:15:58.829347+00:00"
-  },
-  "f068cc9944f1f40f": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-16T09:15:58.829347+00:00"
-  },
-  "408f8fd9248c3a4b": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-16T09:15:58.829347+00:00"
-  },
   "9e3f9dbecbb29695": {
    "imp": 1.94,
    "ai": 0.41,
@@ -26706,22 +26664,89 @@
    "imp": 0.08,
    "ai": 0.01,
    "ts": "2026-12-24T09:15:58.194368+00:00"
+  },
+  "3543d46323556fbc": {
+   "imp": 0.87,
+   "ai": 0.04,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "65c1de32fbd1f37a": {
+   "imp": 2.07,
+   "ai": 0.95,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "540868233ebe452b": {
+   "imp": 2.21,
+   "ai": 0.66,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "ac5cff71c212bc32": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "82440500623cfaf2": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "d23df77e63c00054": {
+   "imp": 1.18,
+   "ai": 0.99,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "dfdc7d5d549d254d": {
+   "imp": 1.57,
+   "ai": 0.28,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "fa3fd8035473f2ce": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "50c8a2e5c767decf": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "f0e7fb5b97e2abc6": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "9ea9c860831e7de7": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "c43a02590331e174": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "51dbde9176df0031": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "314cfd9241bf9854": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "32e56a254aa063cb": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
+  },
+  "458d4bd4024c9ad9": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T09:31:12.853665+00:00"
   }
  },
  "x_drafts": {
-  "c853afdc782b3265": {
-   "headline": "Microsoft Research introduces Self-Managing Agent Teams framework",
-   "url": "https://arxiv.org/abs/2612.34628",
-   "post": "Microsoft Research has introduced Self-Managing Agent Teams, where members share equal authority to organize work and update shared context. On ProgramBench, the framework outperformed 32-agent teams by 8.9 points at 43% lower cost.",
-   "takes": [
-    "Self-Managing Agent Teams built an SMT solver in three hours. Token costs for 147 active agents are unclear.",
-    "Self-Managing Agent Teams built an SMT solver in three hours. No word on compute hardware used.",
-    "Self-Managing Agent Teams beat 32-agent teams by 8.9 points on ProgramBench. Beating fixed setups while cutting costs by 43% makes decentralized agent control worth watching."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34628.png",
-   "ts": "2026-12-22T09:16:01.865534+00:00"
-  },
   "26b20ca1855e425c": {
    "headline": "WhatsApp faces antitrust scrutiny in India",
    "url": "https://www.indiatoday.in/technology/news/story/whatsapp-under-antitrust-scanner-in-india-over-blocking-rival-ai-chatbots-3066642-2026-12-22?utm_source=rss",
@@ -27892,6 +27917,19 @@
    "lead": "take",
    "photo": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-24-1110-chatgpt-codex-audio.jpg",
    "ts": "2026-12-24T09:15:58.194368+00:00"
+  },
+  "540868233ebe452b": {
+   "headline": "India data center capacity reaches 1,800 MW",
+   "url": "https://inc42.com/buzz/indias-data-centre-capacity-up-nearly-5x-since-2020-to-1800-mw-govt/",
+   "post": "India's installed data center capacity grew to roughly 1,800 megawatts from 375 megawatts in 2020, the government stated in a parliamentary response. The increase comes as national AI infrastructure efforts expand.",
+   "takes": [
+    "Tax perks will not fix grid limits. India gave income tax exemptions through 2047 to foreign firms using local data centres, yet current capacity is 1,800 MW against an FY32 demand target of 26.3 GW.",
+    "India released ₹42.8 Cr for 217 AI labs across ITIs and polytechnics, but none are open yet, delaying basic training for vocational students.",
+    "India's data centre capacity reached 1,800 MW up from 375 MW in 2020. That is steady growth, but with projections hitting 26.3 GW by FY32, it is hard to see how regional power grids absorb that draw without driving up utility rates for regular consumers."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-24T09:31:12.853665+00:00"
   }
  }
 }
