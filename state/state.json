@@ -1,10 +1,5 @@
 {
  "seen": {
-  "7211f24b307f8bd4": "2026-12-17T07:01:22.715924+00:00",
-  "f998526eba3b4ca7": "2026-12-17T07:01:22.715924+00:00",
-  "a4d5a3aaf8a0f909": "2026-12-17T07:01:22.715924+00:00",
-  "6b1d8fe1e9ba7af3": "2026-12-17T07:01:22.715924+00:00",
-  "5d22a5e8a6802646": "2026-12-17T07:01:22.715924+00:00",
   "f37f5d7c68a8c7b6": "2026-12-17T07:31:36.278301+00:00",
   "1c627fba95f857e7": "2026-12-17T07:31:36.278301+00:00",
   "41967aa06d87717a": "2026-12-17T07:46:15.508403+00:00",
@@ -1526,7 +1521,10 @@
   "17944c853d9a8797": "2026-12-24T06:31:25.490922+00:00",
   "b4b7f3f6c578bbbe": "2026-12-24T06:45:50.053742+00:00",
   "a8d6bb4acd1f8842": "2026-12-24T07:01:21.498168+00:00",
-  "ba47b5b46b294e19": "2026-12-24T07:01:21.498168+00:00"
+  "ba47b5b46b294e19": "2026-12-24T07:01:21.498168+00:00",
+  "8a297406ec656429": "2026-12-24T07:15:57.183285+00:00",
+  "b9f025166d5c64a1": "2026-12-24T07:15:57.183285+00:00",
+  "4e7aa8566c15f34c": "2026-12-24T07:15:57.183285+00:00"
  },
  "covered": [
   {
@@ -2441,11 +2439,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/coforge-vobis-arc-partner-on-ai-agent-security",
    "category": "news"
+  },
+  {
+   "headline": "Chinese podcast platform accuses Anthropic of data scraping",
+   "ts": "2026-12-24T07:15:57.183285+00:00",
+   "importance": 7,
+   "decision": 1.14,
+   "support": 0.98,
+   "post": "Chinese audio platform WavPub has blocked Anthropic web crawlers after reporting intensive data scraping attempts. The company stated it observed large-scale scraping of podcast content from the Claude developer.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-24",
-  "count": 14
+  "count": 15
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513346.html": {
@@ -5427,41 +5436,7 @@
    "card": "中文 ｜ English Official Website | GitHub --- Table of Contents - Model Introduction - Pretrained model capability - Key Improvements - Everyday knowledge work - Frontend development - Computer use - News - Model Links - Quickstart - Transformers - OpenAI-compatible API - Deployment - DFly2.1 for Speculative Decoding - Quantization - Inference Frameworks - vLLM - SGLang - Finetuning - License - Contact Us Model Introduction Hy4.1 flash is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token. It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens. Its 42-layer language backbone consists of one dense feed-forward layer and 41 MoE layers, with identity Hyper-Connections (iHC) supporting inter-layer information flow. A vision encoder (adapted from SigLIP2-So400m-Patch16-Res512) is connected to the backbone through an MLP projector. In addition to the backbone, a built-in 5-layer drafter, DFly2.1 (0.85B parameters), reuses the target model's KV cache and sparse indices to support long-context speculative decoding at a low, constant cost. Comp…"
   }
  },
- "pending": [
-  {
-   "id": "4e7aa8566c15f34c",
-   "item": {
-    "id": "4e7aa8566c15f34c",
-    "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-    "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
-    "source": "South China Morning Post",
-    "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/6c9d333b-597e-42eb-b091-c911bfbbc221_d9acc0f9.jpg?itok=9KhVSXF7&v=1798080194",
-    "snippet": "A Chinese audio platform has accused US artificial intelligence company Anthropic of aggressively scraping its podcast content and blocked its web crawlers, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said in a statement on Tuesday that it had seen an increasing volume of “large-scale, intensive” scraping attempts from Anthropic c…",
-    "published": "2026-12-24T07:00:17+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Chinese podcast platform accuses Anthropic of data scraping",
-   "post": "Chinese audio platform WavPub has blocked Anthropic web crawlers after reporting intensive data scraping attempts. The company stated it observed large-scale scraping of podcast content from the Claude developer.",
-   "editor_note": "Verify if Anthropic has issued a response or official statement regarding the WavPub blocking.",
-   "tag": [
-    "Anthropic",
-    "WavPub"
-   ],
-   "region": "global",
-   "support": 0.98,
-   "published_at": "2026-12-24T07:00:17+00:00",
-   "first_seen_at": "2026-12-24T07:01:21.498168+00:00",
-   "expires_at": "2026-12-25T19:00:17+00:00",
-   "decision": 1.14,
-   "priority": 7.379502,
-   "selection_reason": "Time-sensitive story"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms": "2026-12-09T15:45:48.269162+00:00",
@@ -6083,79 +6058,15 @@
   "https://analyticsindiamag.com/ai-news/indias-data-centre-capacity-rises-nearly-five-fold-since-2020-to-1800-mw": "2026-12-24T06:01:20.888326+00:00",
   "https://entrackr.com/news/unacademys-roman-saini-sumit-jain-launch-ai-fund-longshot-capital-gaurav-munjal-joins-as-advisor-12943051": "2026-12-24T06:16:00.769867+00:00",
   "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital": "2026-12-24T06:31:25.490922+00:00",
-  "https://analyticsindiamag.com/ai-news/coforge-vobis-arc-partner-on-ai-agent-security": "2026-12-24T07:01:21.498168+00:00"
+  "https://analyticsindiamag.com/ai-news/coforge-vobis-arc-partner-on-ai-agent-security": "2026-12-24T07:01:21.498168+00:00",
+  "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping": "2026-12-24T07:15:57.183285+00:00"
  },
  "details_daily": {
   "date": "2026-12-24",
   "count": 0,
-  "takes": 14
+  "takes": 15
  },
  "triage": {
-  "9bb2a677bc398098": {
-   "imp": 0.48,
-   "ai": 0.37,
-   "ts": "2026-12-16T07:01:23.627553+00:00"
-  },
-  "99883f6ef7697b46": {
-   "imp": 2.07,
-   "ai": 0.99,
-   "ts": "2026-12-16T07:01:23.627553+00:00"
-  },
-  "14b7a79aeed70fd8": {
-   "imp": 0.76,
-   "ai": 0.11,
-   "ts": "2026-12-16T07:01:23.627553+00:00"
-  },
-  "c238e7ae61269229": {
-   "imp": 0.5,
-   "ai": 0.07,
-   "ts": "2026-12-16T07:01:23.627553+00:00"
-  },
-  "6828d390796f346f": {
-   "imp": 0.36,
-   "ai": 0.1,
-   "ts": "2026-12-16T07:01:23.627553+00:00"
-  },
-  "642e12b5d811eb98": {
-   "imp": 0.15,
-   "ai": 0.12,
-   "ts": "2026-12-16T07:15:52.549795+00:00"
-  },
-  "0850dfe76cacf571": {
-   "imp": 1.15,
-   "ai": 0.93,
-   "ts": "2026-12-16T07:15:52.549795+00:00"
-  },
-  "f09f30b755e1fa9b": {
-   "imp": 1.78,
-   "ai": 0.99,
-   "ts": "2026-12-16T07:15:52.549795+00:00"
-  },
-  "bb36e8e8a551ee21": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-16T07:15:52.549795+00:00"
-  },
-  "27a5fa361c6caa68": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-16T07:15:52.549795+00:00"
-  },
-  "f1c841b64da95488": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-16T07:15:52.549795+00:00"
-  },
-  "cc245405c76448ef": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-16T07:15:52.549795+00:00"
-  },
-  "e1383af6ac609ee8": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-16T07:15:52.549795+00:00"
-  },
   "32d3e2ff9a6baf5d": {
    "imp": 1.7,
    "ai": 0.96,
@@ -26690,6 +26601,51 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-24T07:01:21.498168+00:00"
+  },
+  "b9f025166d5c64a1": {
+   "imp": 0.71,
+   "ai": null,
+   "ts": "2026-12-24T07:15:57.183285+00:00"
+  },
+  "8a297406ec656429": {
+   "imp": 1.62,
+   "ai": 0.99,
+   "ts": "2026-12-24T07:15:57.183285+00:00"
+  },
+  "19bd9745f6708feb": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T07:15:57.183285+00:00"
+  },
+  "72c921da24d5c4b4": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T07:15:57.183285+00:00"
+  },
+  "171c6e8bd7a9a3d3": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-24T07:15:57.183285+00:00"
+  },
+  "b11eab1129d1fbbf": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-24T07:15:57.183285+00:00"
+  },
+  "d558c474b7957b7d": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-24T07:15:57.183285+00:00"
+  },
+  "1b04b96633cb5661": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-24T07:15:57.183285+00:00"
+  },
+  "1e302951d4a33232": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-24T07:15:57.183285+00:00"
   }
  },
  "x_drafts": {
@@ -27912,6 +27868,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-24T07:01:21.498168+00:00"
+  },
+  "4e7aa8566c15f34c": {
+   "headline": "Chinese podcast platform accuses Anthropic of data scraping",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+   "post": "Chinese audio platform WavPub has blocked Anthropic web crawlers after reporting intensive data scraping attempts. The company stated it observed large-scale scraping of podcast content from the Claude developer.",
+   "takes": [
+    "WavPub did block Anthropic crawlers over intensive podcast scraping, but proof of commercial training use remains unverified.",
+    "WavPub blocked Anthropic crawlers after heavy data collection on Chinese podcasts, which directly impacts independent creators whose show summaries were accessed.",
+    "WavPub said Anthropic scraped Chinese podcast files. No details on exact traffic volume were shared."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-24T07:15:57.183285+00:00"
   }
  }
 }
