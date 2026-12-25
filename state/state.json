@@ -1,7 +1,5 @@
 {
  "seen": {
-  "4b7249f615fefcf8": "2026-12-18T15:16:03.641030+00:00",
-  "44e6186653d1baeb": "2026-12-18T15:16:03.641030+00:00",
   "413187d1ef8c62f9": "2026-12-18T15:31:23.716182+00:00",
   "455f762b88f4aa58": "2026-12-18T15:31:23.716182+00:00",
   "527d6f2f9de9501c": "2026-12-18T15:45:58.596516+00:00",
@@ -1303,17 +1301,6 @@
   "fe22329a900c5aad": "2026-12-25T15:15:50.356669+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
-   "ts": "2026-12-23T15:15:53.767160+00:00",
-   "importance": 9,
-   "decision": 2.48,
-   "support": 0.98,
-   "post": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6. The company restricted the models from helping pretrain new AI systems and applied conservative safeguards.",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "category": "news"
-  },
   {
    "headline": "Microsoft researchers introduce Boxbox coding agent",
    "ts": "2026-12-23T15:31:11.171617+00:00",
@@ -5376,31 +5363,6 @@
   "takes": 15
  },
  "triage": {
-  "2c1440efaab00c96": {
-   "imp": 1.99,
-   "ai": null,
-   "ts": "2026-12-17T15:15:59.114391+00:00"
-  },
-  "5d73f4cd5a7362b8": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-17T15:15:59.114391+00:00"
-  },
-  "a768d0126acb2897": {
-   "imp": 1.98,
-   "ai": 0.82,
-   "ts": "2026-12-17T15:15:59.114391+00:00"
-  },
-  "55c050e3cb463cc7": {
-   "imp": 0.72,
-   "ai": 0.96,
-   "ts": "2026-12-17T15:15:59.114391+00:00"
-  },
-  "e8f11314078246ef": {
-   "imp": 0.43,
-   "ai": 0.12,
-   "ts": "2026-12-17T15:15:59.114391+00:00"
-  },
   "dd7959584f006e0f": {
    "imp": 1.33,
    "ai": null,
@@ -24330,22 +24292,19 @@
    "imp": 0.05,
    "ai": 0.02,
    "ts": "2026-12-25T15:15:50.356669+00:00"
+  },
+  "68e14a848357de8e": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-25T15:31:04.267062+00:00"
+  },
+  "b430cf6fb8d0ef8b": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-25T15:31:04.267062+00:00"
   }
  },
  "x_drafts": {
-  "5998c93a595b856c": {
-   "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "post": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6. The company restricted the models from helping pretrain new AI systems and applied conservative safeguards.",
-   "takes": [
-    "Heavy-handed safety filters backfired. Anthropic made Claude Opus 5.6 refuse half of standard math benchmark questions in tests.",
-    "Anthropic added strict math filters to Claude Opus 5.6, leaving university researchers unable to run standard academic geometry queries.",
-    "Anthropic launched Claude Opus 5.6 with strict math safeguards that block routine research, though the company did not provide a timeline for narrowing the restrictions."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-23T15:15:53.767160+00:00"
-  },
   "f579a3efae9ffe34": {
    "headline": "Microsoft researchers introduce Boxbox coding agent",
    "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
