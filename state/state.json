@@ -1,9 +1,5 @@
 {
  "seen": {
-  "a6b7e54ba2eb5604": "2026-12-18T04:01:22.920859+00:00",
-  "230f84d047b26ff3": "2026-12-18T04:01:22.920859+00:00",
-  "db59d78f7d7fec2b": "2026-12-18T04:01:22.920859+00:00",
-  "87a780fc1b1d5f77": "2026-12-18T04:15:54.974615+00:00",
   "943bddc20777318e": "2026-12-18T04:31:11.792463+00:00",
   "e75db4ccb2f98de8": "2026-12-18T04:45:53.811622+00:00",
   "f29f1d692fd48369": "2026-12-18T04:45:53.811622+00:00",
@@ -1367,7 +1363,10 @@
   "4de107c2267e5493": "2026-12-25T03:01:19.470831+00:00",
   "d22275744117c8d9": "2026-12-25T03:01:19.470831+00:00",
   "49f500e04a186059": "2026-12-25T03:31:12.636306+00:00",
-  "022e954519408dc1": "2026-12-25T03:45:48.277862+00:00"
+  "022e954519408dc1": "2026-12-25T03:45:48.277862+00:00",
+  "152991c09f64aa58": "2026-12-25T04:15:58.131769+00:00",
+  "d0141b3d37f72272": "2026-12-25T04:15:58.131769+00:00",
+  "8e1f3a7bf15bb83b": "2026-12-25T04:15:58.131769+00:00"
  },
  "covered": [
   {
@@ -2018,22 +2017,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4127047241914880?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Beijing Academy of Artificial Intelligence releases BrainToken neural encoder",
+   "ts": "2026-12-25T04:15:58.131769+00:00",
+   "importance": 7,
+   "decision": 1.33,
+   "support": 0.98,
+   "post": "The Beijing Academy of Artificial Intelligence has released and open-sourced BrainToken. The model maps neural data from humans, macaques, and mice into a single vocabulary.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4127120731560451?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-25",
-  "count": 5
+  "count": 6
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/513555.html": {
-   "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-   "desc": "这两天转投Gemini的有福了！",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://huggingface.co/tencent/OmniEVIE-4B": {
-   "card": "Evidence lives in the details — a single cell in a dense table, a fleeting gesture in a two-minute clip, a buried clause across pages. One model. Every modality. Milliseconds at million scale. --- OmniEVIE-4B is a 4.5B-parameter unified multi-modal, multi-vector retrieval model by Tencent IMA Product Center and Tencent Youtu Lab , ranking 1 on the MMEB-Leaderboard (excluding audio) across 190 tasks (also 1 overall in Visual Doc 84.70 , Text 52.97 , and Agent 54.14 ). Built on Qwen3.5 with bidirectional full-attention layers, Prefix-MRL projection, spatio-temporal Ward clustering ( ST-HAC ), and a learned query saliency gate ( query gate.safetensors ), a single checkpoint serves two retrieval modes: Full retains every token at uncompressed 2048D precision ( 60.68 ), while Compressed distills each document into at most 128 × 64D int8 vectors ( ≤ 9,472 bytes/record , 8.82 GiB per 1M records ) — holding 60.06 while sweeping a million records in 54.2 ms on one CPU thread and tracing every hit straight back to its page region or video second. - Code & CLI : github.com/Tencent/OmniEVIE - Technical Report : arXiv:2611.32203 - Leaderboard : TIGER-Lab/MMEB-Leaderboard ( Top 1 excluding audio…"
-  },
   "https://www.qbitai.com/2026/11/513611.html": {
    "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
    "desc": "马斯克：亟需反内鬼机制",
@@ -5002,6 +5003,18 @@
    "desc": "17个Agent，自己把婚结了、娃养了",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519396.html": {
+   "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+   "desc": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519374.html": {
+   "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+   "desc": "方言也没问题",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -5644,74 +5657,15 @@
   "https://36kr.com/newsflashes/4126890096089860?f=rss": "2026-12-25T00:16:16.568640+00:00",
   "https://36kr.com/newsflashes/4126907238324743?f=rss": "2026-12-25T00:31:05.796654+00:00",
   "https://36kr.com/newsflashes/4127016549604105?f=rss": "2026-12-25T02:31:06.193244+00:00",
-  "https://36kr.com/newsflashes/4127047241914880?f=rss": "2026-12-25T03:01:19.470831+00:00"
+  "https://36kr.com/newsflashes/4127047241914880?f=rss": "2026-12-25T03:01:19.470831+00:00",
+  "https://36kr.com/newsflashes/4127120731560451?f=rss": "2026-12-25T04:15:58.131769+00:00"
  },
  "details_daily": {
   "date": "2026-12-25",
   "count": 0,
-  "takes": 5
+  "takes": 6
  },
  "triage": {
-  "04b85fb1abf7c20f": {
-   "imp": 1.25,
-   "ai": 0.99,
-   "ts": "2026-12-17T04:01:21.604839+00:00"
-  },
-  "1faf6c685bd95d52": {
-   "imp": 1.11,
-   "ai": 0.98,
-   "ts": "2026-12-17T04:01:21.604839+00:00"
-  },
-  "142aa643f854fbd1": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-17T04:01:21.604839+00:00"
-  },
-  "15605a56a680e3fd": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-17T04:01:21.604839+00:00"
-  },
-  "519fc48f797b7b5d": {
-   "imp": 1.48,
-   "ai": 0.93,
-   "ts": "2026-12-17T04:01:21.604839+00:00"
-  },
-  "a06ed531d36b1071": {
-   "imp": 1.8,
-   "ai": 0.99,
-   "ts": "2026-12-17T04:15:50.054653+00:00"
-  },
-  "1552878a6b52f8a4": {
-   "imp": 0.44,
-   "ai": 0.99,
-   "ts": "2026-12-17T04:15:50.054653+00:00"
-  },
-  "e7adac2dcf90269a": {
-   "imp": 2.77,
-   "ai": 0.97,
-   "ts": "2026-12-17T04:15:50.054653+00:00"
-  },
-  "eaa2f2c85500f9e2": {
-   "imp": 1.66,
-   "ai": 0.99,
-   "ts": "2026-12-17T04:15:50.054653+00:00"
-  },
-  "0405eebd6913839f": {
-   "imp": 0.77,
-   "ai": 0.97,
-   "ts": "2026-12-17T04:15:50.054653+00:00"
-  },
-  "bfacb5e0215a7b27": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-17T04:15:50.054653+00:00"
-  },
-  "bb1e9d2ed51d86c5": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-17T04:15:50.054653+00:00"
-  },
   "bb9f56830c95cd7a": {
    "imp": 1.45,
    "ai": 0.81,
@@ -25391,6 +25345,31 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-25T04:01:17.682583+00:00"
+  },
+  "152991c09f64aa58": {
+   "imp": 1.35,
+   "ai": 0.99,
+   "ts": "2026-12-25T04:15:58.131769+00:00"
+  },
+  "8e1f3a7bf15bb83b": {
+   "imp": 1.33,
+   "ai": 0.93,
+   "ts": "2026-12-25T04:15:58.131769+00:00"
+  },
+  "d0141b3d37f72272": {
+   "imp": 0.38,
+   "ai": 0.87,
+   "ts": "2026-12-25T04:15:58.131769+00:00"
+  },
+  "6dc0e9d0e84ac55f": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-25T04:15:58.131769+00:00"
+  },
+  "d7754ea8f6ff9589": {
+   "imp": 0.92,
+   "ai": 0.09,
+   "ts": "2026-12-25T04:15:58.131769+00:00"
   }
  },
  "x_drafts": {
@@ -26230,6 +26209,19 @@
    "lead": "take",
    "photo": "https://mashdigi.com/wp-content/uploads/processor-moproc-exynos2700-kv-mo.webp",
    "ts": "2026-12-25T03:01:19.470831+00:00"
+  },
+  "8e1f3a7bf15bb83b": {
+   "headline": "Beijing Academy of Artificial Intelligence releases BrainToken neural encoder",
+   "url": "https://36kr.com/newsflashes/4127120731560451?f=rss",
+   "post": "The Beijing Academy of Artificial Intelligence has released and open-sourced BrainToken. The model maps neural data from humans, macaques, and mice into a single vocabulary.",
+   "takes": [
+    "Beijing Academy of Artificial Intelligence released BrainToken to map neural records across three species into one vocabulary. No details on compute cost were shared.",
+    "Beijing Academy of Artificial Intelligence released BrainToken to map neural and behavioral records from three species into one vocabulary, which helps researchers train cross-subject models.",
+    "How do you align cross-species data? Beijing Academy of Artificial Intelligence released BrainToken to map neural activities from humans and rodents into one vocabulary."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-25T04:15:58.131769+00:00"
   }
  }
 }
