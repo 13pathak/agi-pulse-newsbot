@@ -1,11 +1,5 @@
 {
  "seen": {
-  "95a386806aecb990": "2026-12-18T12:01:47.643622+00:00",
-  "cea58676729f957c": "2026-12-18T12:15:58.519812+00:00",
-  "4bc959501496cd48": "2026-12-18T12:15:58.519812+00:00",
-  "8cf8478d96742313": "2026-12-18T12:15:58.519812+00:00",
-  "83abd224c3329a44": "2026-12-18T12:15:58.519812+00:00",
-  "11a19922ee67a646": "2026-12-18T12:15:58.519812+00:00",
   "9867cab18baae530": "2026-12-18T12:31:12.923362+00:00",
   "576200c67811dad9": "2026-12-18T12:31:12.923362+00:00",
   "0351a447dec76855": "2026-12-18T12:31:12.923362+00:00",
@@ -1328,20 +1322,10 @@
   "c0ba6f158abd6323": "2026-12-25T11:15:50.941944+00:00",
   "e479029087689878": "2026-12-25T11:31:05.378154+00:00",
   "a47b7b6744a8a177": "2026-12-25T11:45:51.133165+00:00",
-  "1b5850d498be880a": "2026-12-25T11:45:51.133165+00:00"
+  "1b5850d498be880a": "2026-12-25T11:45:51.133165+00:00",
+  "c1091c55604d60f6": "2026-12-25T12:16:01.797477+00:00"
  },
  "covered": [
-  {
-   "headline": "Shanghai offers monthly AI token subsidies for microbusinesses",
-   "ts": "2026-12-23T12:15:54.317388+00:00",
-   "importance": 8,
-   "decision": 1.38,
-   "support": 0.98,
-   "post": "Shanghai provides automatic monthly AI token subsidies of up to 5,000 yuan for microbusinesses via a central cloud platform. The credits apply as companies use tokens without requiring applications.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-   "category": "news"
-  },
   {
    "headline": "Unitree deploys dual-arm humanoid robots in automotive parts factory",
    "ts": "2026-12-23T12:45:50.951146+00:00",
@@ -4858,7 +4842,48 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "c201ae1a8c4e2caa",
+   "item": {
+    "id": "c201ae1a8c4e2caa",
+    "title": "韩国关税厅称疑似AI网络攻击致约86万人信息或泄露",
+    "url": "https://36kr.com/newsflashes/4127583373285892?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "当地时间12月25日，韩国关税厅发布声明称，其旅客在线申报系统遭到疑似由人工智能（AI）驱动的网络攻击入侵，估计约86万人的个人信息可能遭到泄露。韩国关税厅表示，该机构于本周早些时候监测到异常访问并采取紧急安全措施予以阻断，目前仍在调查此次泄露事件的完整规模与���侵方式。据声明披露，可能外泄的数据包括姓名、出生日期、护照号码前三位以及海关申报详情。",
+    "published": "2026-12-25T12:02:50+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Korea Customs Service reports AI cyberattack data leak",
+   "post": "The Korea Customs Service reported an AI-driven cyberattack on its online passenger declaration system that may have leaked personal data for about 860,000 people. The exposed information includes names, dates of birth, partial passport numbers and customs details.",
+   "editor_note": "Verify if the 860,000 figure is confirmed or an estimate, and check the scope of exposed passport details.",
+   "tag": [
+    "Korea Customs Service"
+   ],
+   "region": "global",
+   "support": 0.26,
+   "published_at": "2026-12-25T12:02:50+00:00",
+   "first_seen_at": "2026-12-25T12:16:01.797477+00:00",
+   "expires_at": "2026-12-27T00:02:50+00:00",
+   "decision": 1.43,
+   "priority": 7.470557,
+   "selection_reason": "Time-sensitive story",
+   "picture_checks": {
+    "http://www.bing.com/th?id=ONUT.CXmE00OLgupjqE96ZG_C_w&pid=News&w=1200&h=628&c=7": 0.04,
+    "https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png": 0.02
+   },
+   "photo": "",
+   "photo_from": "",
+   "delivery_attempts": 1
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms": "2026-12-09T15:45:48.269162+00:00",
@@ -5514,156 +5539,6 @@
   "takes": 13
  },
  "triage": {
-  "ca3163270378d6dc": {
-   "imp": 1.02,
-   "ai": 0.77,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "b5547fd7f169c4e3": {
-   "imp": 0.42,
-   "ai": null,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "94b2f449fc518010": {
-   "imp": 2.61,
-   "ai": null,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "579c40e28a8cb5c2": {
-   "imp": 0.53,
-   "ai": 0.52,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "4e6bcfac5ab9c8b1": {
-   "imp": 1.03,
-   "ai": 0.89,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "da10a1f923a2374d": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "c6e51d618c02e2f5": {
-   "imp": 1.32,
-   "ai": 0.97,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "5dea721207c01d98": {
-   "imp": 1.12,
-   "ai": null,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "811f5cb9dcf66a9b": {
-   "imp": 0.09,
-   "ai": 0.06,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "88c0ca84863a247f": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "136887e6aad6aea3": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "2c1dcf3b302069cd": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "f7cdc7bd28f2354c": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "5a5f87ca156d1625": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "e4b359bec9f7e0b2": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-17T12:01:24.314134+00:00"
-  },
-  "f4ca3f8ba4774fb7": {
-   "imp": 0.29,
-   "ai": null,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "ece37cb9f4897cdd": {
-   "imp": 1.8,
-   "ai": null,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "f9bde772213f6f47": {
-   "imp": 0.25,
-   "ai": null,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "b185a361e8f41247": {
-   "imp": 0.18,
-   "ai": null,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "3a8b6748dd9f24fb": {
-   "imp": 1.4,
-   "ai": 0.97,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "1ed9645e688281b5": {
-   "imp": 1.38,
-   "ai": 0.94,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "f3e3663614ef41d1": {
-   "imp": 1.26,
-   "ai": 0.8,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "ccbe29877380425c": {
-   "imp": 0.21,
-   "ai": 0.03,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "5b72161bff75bcf5": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "5952f3d5cc9efb74": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "6b45b25ad6d3bb48": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "aa8420c9076cf4b8": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "3d31e5b755f9da0f": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "aac811bdb877d5cd": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
-  "571d8fdb14248f70": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-17T12:15:53.673706+00:00"
-  },
   "f6106967438bd1e5": {
    "imp": 1.97,
    "ai": 0.79,
@@ -24843,22 +24718,34 @@
    "imp": 0.45,
    "ai": 0.21,
    "ts": "2026-12-25T12:01:17.480962+00:00"
+  },
+  "c1091c55604d60f6": {
+   "imp": 0.12,
+   "ai": null,
+   "ts": "2026-12-25T12:16:01.797477+00:00"
+  },
+  "c201ae1a8c4e2caa": {
+   "imp": 1.43,
+   "ai": 0.84,
+   "ts": "2026-12-25T12:16:01.797477+00:00"
+  },
+  "c5e3929739916246": {
+   "imp": 0.01,
+   "ai": 0.0,
+   "ts": "2026-12-25T12:16:01.797477+00:00"
+  },
+  "9b45bd5d87c7775b": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-25T12:16:01.797477+00:00"
+  },
+  "0131488881c8be6c": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-25T12:16:01.797477+00:00"
   }
  },
  "x_drafts": {
-  "e0c03ceef4cc0b54": {
-   "headline": "Shanghai offers monthly AI token subsidies for microbusinesses",
-   "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-   "post": "Shanghai provides automatic monthly AI token subsidies of up to 5,000 yuan for microbusinesses via a central cloud platform. The credits apply as companies use tokens without requiring applications.",
-   "takes": [
-    "Direct token handouts are a crude way to build an AI hub. Shanghai is offering microbusinesses up to 5,000 yuan a month for API costs.",
-    "Shanghai rolled out automatic monthly token subsidies up to 5,000 yuan for microbusinesses, but the 50,000 yuan total cap runs out fast.",
-    "Shanghai launched monthly AI token subsidies up to 5,000 yuan for microbusinesses. No word on how the central cloud platform verifies active token usage."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-23T12:15:54.317388+00:00"
-  },
   "b5a0d0255c59e92e": {
    "headline": "Unitree deploys dual-arm humanoid robots in automotive parts factory",
    "url": "https://36kr.com/newsflashes/4124789876216327?f=rss",
