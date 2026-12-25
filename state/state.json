@@ -1369,7 +1369,9 @@
   "3ce1e1fb6adbb73d": "2026-12-25T02:15:49.808477+00:00",
   "32366c815f7c429d": "2026-12-25T02:31:06.193244+00:00",
   "b41ab1da0f6d2095": "2026-12-25T02:31:06.193244+00:00",
-  "5cd3f1351f65c19e": "2026-12-25T02:31:06.193244+00:00"
+  "5cd3f1351f65c19e": "2026-12-25T02:31:06.193244+00:00",
+  "4de107c2267e5493": "2026-12-25T03:01:19.470831+00:00",
+  "d22275744117c8d9": "2026-12-25T03:01:19.470831+00:00"
  },
  "covered": [
   {
@@ -2031,11 +2033,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4127016549604105?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Samsung begins mass production of Exynos 2700 processor",
+   "ts": "2026-12-25T03:01:19.470831+00:00",
+   "importance": 7,
+   "decision": 1.25,
+   "support": 0.98,
+   "post": "Samsung has started mass production of its Exynos 2700 mobile processor using a second-generation two-nanometre gate-all-around process. The chip features a neural processing unit with up to 50 percent higher energy efficiency.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4127047241914880?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-25",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513555.html": {
@@ -5656,39 +5669,15 @@
   "https://36kr.com/newsflashes/4126829968382727?f=rss": "2026-12-24T23:15:49.325921+00:00",
   "https://36kr.com/newsflashes/4126890096089860?f=rss": "2026-12-25T00:16:16.568640+00:00",
   "https://36kr.com/newsflashes/4126907238324743?f=rss": "2026-12-25T00:31:05.796654+00:00",
-  "https://36kr.com/newsflashes/4127016549604105?f=rss": "2026-12-25T02:31:06.193244+00:00"
+  "https://36kr.com/newsflashes/4127016549604105?f=rss": "2026-12-25T02:31:06.193244+00:00",
+  "https://36kr.com/newsflashes/4127047241914880?f=rss": "2026-12-25T03:01:19.470831+00:00"
  },
  "details_daily": {
   "date": "2026-12-25",
   "count": 0,
-  "takes": 4
+  "takes": 5
  },
  "triage": {
-  "f235a7608dfe676b": {
-   "imp": 1.84,
-   "ai": 0.98,
-   "ts": "2026-12-17T03:01:19.325028+00:00"
-  },
-  "991d425fdabe7fa5": {
-   "imp": 1.2,
-   "ai": 0.21,
-   "ts": "2026-12-17T03:01:19.325028+00:00"
-  },
-  "ce70da086ede7547": {
-   "imp": 1.68,
-   "ai": 0.99,
-   "ts": "2026-12-17T03:01:19.325028+00:00"
-  },
-  "18f2a18ee22ab5ca": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-12-17T03:01:19.325028+00:00"
-  },
-  "9811aac39469e3bf": {
-   "imp": 1.36,
-   "ai": 0.92,
-   "ts": "2026-12-17T03:01:19.325028+00:00"
-  },
   "1349f322b66808c5": {
    "imp": 0.59,
    "ai": 0.06,
@@ -25398,6 +25387,26 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-25T02:45:53.685948+00:00"
+  },
+  "4de107c2267e5493": {
+   "imp": 1.61,
+   "ai": 0.99,
+   "ts": "2026-12-25T03:01:19.470831+00:00"
+  },
+  "d22275744117c8d9": {
+   "imp": 1.25,
+   "ai": 0.37,
+   "ts": "2026-12-25T03:01:19.470831+00:00"
+  },
+  "e660d2602ca52bf4": {
+   "imp": 0.3,
+   "ai": 0.04,
+   "ts": "2026-12-25T03:01:19.470831+00:00"
+  },
+  "54c9a9d47a5dd4ea": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-25T03:01:19.470831+00:00"
   }
  },
  "x_drafts": {
@@ -26250,6 +26259,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-25T02:31:06.193244+00:00"
+  },
+  "d22275744117c8d9": {
+   "headline": "Samsung begins mass production of Exynos 2700 processor",
+   "url": "https://36kr.com/newsflashes/4127047241914880?f=rss",
+   "post": "Samsung has started mass production of its Exynos 2700 mobile processor using a second-generation two-nanometre gate-all-around process. The chip features a neural processing unit with up to 50 percent higher energy efficiency.",
+   "takes": [
+    "Can Samsung deliver decent yields on 2nm GAA? They put the Exynos 2700 into mass production, but foundry history suggests caution.",
+    "Samsung began mass production of the 2nm Exynos 2700. Given past node thermal issues, real-world sustained performance remains unproven.",
+    "Samsung says the Exynos 2700 NPU delivers up to 33% faster compute alongside a 50% gain in energy efficiency. Setting that 33% performance increase against the larger 50% efficiency boost shows Samsung is prioritizing battery conservation over pushing peak TOPS figures."
+   ],
+   "lead": "take",
+   "photo": "https://mashdigi.com/wp-content/uploads/processor-moproc-exynos2700-kv-mo.webp",
+   "ts": "2026-12-25T03:01:19.470831+00:00"
   }
  }
 }
