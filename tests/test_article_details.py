@@ -65,6 +65,22 @@ def test_unsupported_numbers(post, missing):
     assert ad.unsupported_numbers(post, source) == missing
 
 
+@pytest.mark.parametrize("post,missing", [
+    ("Data on 860,000 people may have leaked.", []),
+    ("Data on 860K people may have leaked.", []),
+    ("Data on 0.86 million people may have leaked.", []),
+    ("It raised 105 million yuan.", []),
+    ("It plans to spend $1.2 trillion.", []),
+    ("Data on 860 million people may have leaked.", ["860"]),    # the right digits, the wrong unit
+    ("Data on 870,000 people may have leaked.", ["870000"]),
+    ("Data on 8,600,000 people may have leaked.", ["8600000"]),
+    ("Version 5.6.1 is out.", ["5.6.1"]),
+])
+def test_chinese_units_keep_their_value(post, missing):
+    source = "约86万人个人信息疑似泄露。公司融资1.05亿元，计划投入1.2万亿美元。"
+    assert ad.unsupported_numbers(post, source) == missing
+
+
 def article():
     return {"url": "https://x.test/news/launch", "title": "Model 5.2 launch", "desc": "",
             "preview": "https://x.test/hero.jpg",

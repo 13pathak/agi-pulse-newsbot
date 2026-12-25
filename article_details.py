@@ -26,6 +26,7 @@ import threading
 import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
+from decimal import Decimal, InvalidOperation
 from html.parser import HTMLParser
 
 import requests
@@ -547,13 +548,42 @@ def plain_numbers(text: str) -> str:
     return re.sub(r"(?<=\d),(?=\d)", "", text)
 
 
+# Chinese articles count in 万 (ten thousand) and 亿 (hundred million), so "86万人" is
+# "860,000 people" in an English draft: the same figure in different digits.
+CHINESE_AMOUNT = re.compile(r"(\d+(?:\.\d+)?)\s*(万亿|千亿|百亿|亿|千万|百万|万)")
+CHINESE_UNITS = {"万": 10**4, "百万": 10**6, "千万": 10**7, "亿": 10**8,
+                 "百亿": 10**10, "千亿": 10**11, "万亿": 10**12}
+ENGLISH_UNIT = re.compile(r"[\s-]?(thousand|million|billion|trillion|bn|tn|[kmbt])\b", re.I)
+ENGLISH_UNITS = {"k": 10**3, "m": 10**6, "b": 10**9, "t": 10**12}   # by first letter ...
+ENGLISH_UNITS["thousand"] = 10**3                                   # ... but thousand isn't trillion
+
+
+def chinese_amounts(text: str) -> set[Decimal]:
+    return {Decimal(n) * CHINESE_UNITS[unit] for n, unit in CHINESE_AMOUNT.findall(text)}
+
+
+def full_value(number: str, rest: str) -> Decimal | None:
+    """What a draft's number stands for with the unit after it: "1.2" + " billion" is 1200000000."""
+    try:
+        value = Decimal(number)
+    except InvalidOperation:   # a version or date such as 5.6.1
+        return None
+    if unit := ENGLISH_UNIT.match(rest):
+        name = unit[1].lower()
+        value *= ENGLISH_UNITS.get(name) or ENGLISH_UNITS[name[0]]
+    return value
+
+
 def unsupported_numbers(post: str, source_text: str) -> list[str]:
     """Numbers in a draft that do not appear anywhere in the article text."""
-    haystack = plain_numbers(source_text)
+    haystack, post = plain_numbers(source_text), plain_numbers(post)
+    amounts = chinese_amounts(haystack)
     missing = []
-    for number in NUMBER.findall(plain_numbers(post)):
-        number = number.rstrip(".,")
-        if not re.search(rf"(?<![\d.]){re.escape(number)}(?!\d)", haystack):
+    for match in NUMBER.finditer(post):
+        number = match[0]
+        if re.search(rf"(?<![\d.]){re.escape(number)}(?!\d)", haystack):
+            continue
+        if full_value(number, post[match.end():]) not in amounts:
             missing.append(number)
     return missing
 

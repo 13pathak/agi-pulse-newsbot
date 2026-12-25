@@ -238,6 +238,7 @@ token is wrong, expired or lacks the Actions permission.
 - **Numbers are checked against the article text.** A draft whose number appears
   nowhere in the text is removed, unless it is tied to a chart that is being sent;
   those drafts are kept and labelled "number read from a chart, verify".
+  Chinese units keep their value: 86万 in the article supports "860,000" in a draft.
 - **Charts drawn by the page itself cannot be sent.** Some sites (Anthropic's among
   them) build charts from page code instead of image files. Their benchmark
   *tables* are still read as text, so the numbers reach the drafts, but there is no
