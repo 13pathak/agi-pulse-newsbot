@@ -1321,7 +1321,9 @@
   "c1091c55604d60f6": "2026-12-25T12:16:01.797477+00:00",
   "403d4bebf42bcbc2": "2026-12-25T12:31:23.361259+00:00",
   "d5444169b69de577": "2026-12-25T12:31:23.361259+00:00",
-  "c201ae1a8c4e2caa": "2026-12-25T12:31:23.361259+00:00"
+  "c201ae1a8c4e2caa": "2026-12-25T12:31:23.361259+00:00",
+  "54b5490e5ea22f60": "2026-12-25T12:45:47.335543+00:00",
+  "d0a4efe35006b2ed": "2026-12-25T12:45:47.335543+00:00"
  },
  "covered": [
   {
@@ -1862,11 +1864,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4127583373285892?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Lawsuit alleges Cerebras AI chips degrade faster than disclosed",
+   "ts": "2026-12-25T12:45:47.335543+00:00",
+   "importance": 7,
+   "decision": 1.45,
+   "support": 0.88,
+   "post": "A short-seller lawsuit alleges Cerebras wafer-scale processors have a lifespan of 1.5 to 2.5 years, shorter than disclosed to investors. It also claims the hardware draws 80% of rated power while idling.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-25",
-  "count": 14
+  "count": 15
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513695.html": {
@@ -5398,12 +5411,13 @@
   "https://36kr.com/newsflashes/4127444805655040?f=rss": "2026-12-25T09:45:51.954007+00:00",
   "https://www.indiatoday.in/technology/news/story/youtube-cracks-down-on-creators-earning-money-from-ai-content-many-accounts-demonetised-3068728-2026-12-25": "2026-12-25T10:01:25.181915+00:00",
   "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1": "2026-12-25T11:15:50.941944+00:00",
-  "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12": "2026-12-25T11:31:05.378154+00:00"
+  "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12": "2026-12-25T11:31:05.378154+00:00",
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus": "2026-12-25T12:45:47.335543+00:00"
  },
  "details_daily": {
   "date": "2026-12-25",
   "count": 0,
-  "takes": 13
+  "takes": 14
  },
  "triage": {
   "465cb6c5e4b5e754": {
@@ -24595,6 +24609,31 @@
    "imp": 0.07,
    "ai": 0.01,
    "ts": "2026-12-25T12:31:23.361259+00:00"
+  },
+  "54b5490e5ea22f60": {
+   "imp": 2.47,
+   "ai": 0.95,
+   "ts": "2026-12-25T12:45:47.335543+00:00"
+  },
+  "d0a4efe35006b2ed": {
+   "imp": 1.45,
+   "ai": 0.94,
+   "ts": "2026-12-25T12:45:47.335543+00:00"
+  },
+  "c430e2bc53b555c7": {
+   "imp": 0.04,
+   "ai": 0.0,
+   "ts": "2026-12-25T12:45:47.335543+00:00"
+  },
+  "a98ab68ecc0257af": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-25T12:45:47.335543+00:00"
+  },
+  "c13fac56f81f1f4d": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-25T12:45:47.335543+00:00"
   }
  },
  "x_drafts": {
@@ -25359,6 +25398,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-25T12:39:29.534735+00:00"
+  },
+  "d0a4efe35006b2ed": {
+   "headline": "Lawsuit alleges Cerebras AI chips degrade faster than disclosed",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+   "post": "A short-seller lawsuit alleges Cerebras wafer-scale processors have a lifespan of 1.5 to 2.5 years, shorter than disclosed to investors. It also claims the hardware draws 80% of rated power while idling.",
+   "takes": [
+    "An investor lawsuit alleges Cerebras hardware wears out in 1.5 to 2.5 years instead of 3 to 5. Data center buyers planning long-term infrastructure spend cannot trust depreciation schedules when single-wafer processors require continuous idle burn.",
+    "Why would silicon need to run constant dummy tasks? Cerebras faces a lawsuit alleging its CS-3 system idles at 80 percent power to stop hardware from cracking. That heat management strategy sounds expensive.",
+    "Cerebras spreading CS-3 hardware costs over five years while short-sellers estimate lifespans under 2.5 years leaves buyers carrying all the thermal degradation risk."
+   ],
+   "lead": "take",
+   "photo": "https://cdn.mos.cms.futurecdn.net/TYHar4cKk6op3UJSMcj3Qn-1920-80.jpg",
+   "ts": "2026-12-25T12:45:47.335543+00:00"
   }
  }
 }
