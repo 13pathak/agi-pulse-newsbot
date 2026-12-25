@@ -1,6 +1,5 @@
 {
  "seen": {
-  "0f1b4930a854c88a": "2026-12-18T08:31:32.259282+00:00",
   "c011eb4b9f7ba93c": "2026-12-18T08:45:58.688916+00:00",
   "b53bed4f06448b29": "2026-12-18T08:45:58.688916+00:00",
   "73558217ed27f0f2": "2026-12-18T09:01:45.627585+00:00",
@@ -1355,17 +1354,6 @@
   "92b1571d3c21df20": "2026-12-25T08:31:10.502205+00:00"
  },
  "covered": [
-  {
-   "headline": "Amazon introduces SIMON agent for humanoid robot motion",
-   "ts": "2026-12-23T08:31:25.893508+00:00",
-   "importance": 8,
-   "decision": 1.27,
-   "support": 0.91,
-   "post": "Amazon Frontier AI and Robotics researchers introduced SIMON, an agentic system that uses code to synthesize whole-body motion for humanoid robots. In simulation tests without prior walking policies, the system solved 98.4% of tested scenes.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.35514",
-   "category": "paper"
-  },
   {
    "headline": "Alibaba details WorkX hybrid local and cloud desktop agent",
    "ts": "2026-12-23T08:46:16.272273+00:00",
@@ -25064,22 +25052,19 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2026-12-25T08:31:10.502205+00:00"
+  },
+  "59649fab99b1c03c": {
+   "imp": 0.71,
+   "ai": 0.08,
+   "ts": "2026-12-25T08:45:48.873596+00:00"
+  },
+  "65b884e890eb9d81": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-25T08:45:48.873596+00:00"
   }
  },
  "x_drafts": {
-  "4e1b067f9cc22529": {
-   "headline": "Amazon introduces SIMON agent for humanoid robot motion",
-   "url": "https://arxiv.org/abs/2612.35514",
-   "post": "Amazon Frontier AI and Robotics researchers introduced SIMON, an agentic system that uses code to synthesize whole-body motion for humanoid robots. In simulation tests without prior walking policies, the system solved 98.4% of tested scenes.",
-   "takes": [
-    "SIMON achieves 98.4% success on simulated scenes, but real-world hardware test counts remain low at 60 trials.",
-    "Hugging Face built SIMON for humanoid robots, solving 98.4% of simulated scenes while older learned-walking agents reached 76.5%.",
-    "Hugging Face introduced SIMON to synthesize humanoid motion through recursive self-improvement. The reliance on language-only updates leaves physical execution stability doubtful."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35514.png",
-   "ts": "2026-12-23T08:31:25.893508+00:00"
-  },
   "af37927c0c7a60f4": {
    "headline": "Alibaba details WorkX hybrid local and cloud desktop agent",
    "url": "https://arxiv.org/abs/2612.36899",
