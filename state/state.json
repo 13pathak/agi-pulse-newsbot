@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c82034aacc2357c6": "2026-12-18T16:31:16.675318+00:00",
   "06d6426bd3ada8fe": "2026-12-18T16:46:14.853979+00:00",
   "8f6c1dc47e7fdc26": "2026-12-18T17:01:33.139595+00:00",
   "d86bd6751890b293": "2026-12-18T17:01:33.139595+00:00",
@@ -1292,17 +1291,6 @@
   "e0030dd62824cdaa": "2026-12-25T15:45:52.019266+00:00"
  },
  "covered": [
-  {
-   "headline": "Epoch AI estimates Nvidia shipped 200,000 Rubin GPUs",
-   "ts": "2026-12-23T16:31:29.814457+00:00",
-   "importance": 8,
-   "decision": 1.75,
-   "support": 0.85,
-   "post": "Epoch AI estimates Nvidia shipped approximately 200,000 Rubin GPUs in the first quarter on sale through October. Benchmarks indicate performance may trail on-paper advantages over the GB300.",
-   "source": "Epoch AI",
-   "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
-   "category": "research"
-  },
   {
    "headline": "Cloudflare reports surge in cyberattack response calls",
    "ts": "2026-12-23T16:45:54.352131+00:00",
@@ -5343,36 +5331,6 @@
   "takes": 15
  },
  "triage": {
-  "f95b81bca7fdcdb2": {
-   "imp": 1.69,
-   "ai": 0.82,
-   "ts": "2026-12-17T16:31:17.562032+00:00"
-  },
-  "2521eacaea280db2": {
-   "imp": 1.03,
-   "ai": null,
-   "ts": "2026-12-17T16:31:17.562032+00:00"
-  },
-  "abe583889b70cd57": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-17T16:31:17.562032+00:00"
-  },
-  "4ab16029320ff188": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-17T16:31:17.562032+00:00"
-  },
-  "a4e882ab10dc3e03": {
-   "imp": 0.28,
-   "ai": 0.12,
-   "ts": "2026-12-17T16:31:17.562032+00:00"
-  },
-  "8abe91f171b8de7e": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-17T16:31:17.562032+00:00"
-  },
   "fd0da7b2b5bf982b": {
    "imp": 0.25,
    "ai": 0.07,
@@ -24190,19 +24148,6 @@
   }
  },
  "x_drafts": {
-  "ceef213b0165a89b": {
-   "headline": "Epoch AI estimates Nvidia shipped 200,000 Rubin GPUs",
-   "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
-   "post": "Epoch AI estimates Nvidia shipped approximately 200,000 Rubin GPUs in the first quarter on sale through October. Benchmarks indicate performance may trail on-paper advantages over the GB300.",
-   "takes": [
-    "Nvidia launched the Rubin GPU with a theoretical 3.5x FP8 performance lead over Blackwell GB300. Yet early MLPerf training tests on DeepSeek-V3 show only a 2x gain per chip in practice.",
-    "Theoretical specs rarely match real deployments. Nvidia claims the Rubin GPU delivers 17.5 petaFLOPs in FP8 precision, 3.5 times Blackwell GB300, but benchmark models like Epoch's IPI suggest real inference gains per dollar are closer to 20 percent.",
-    "Nvidia sold $20 billion in Vera Rubin systems, yet real-world MLPerf benchmarks show only a 2x training gain over Blackwell."
-   ],
-   "lead": "take",
-   "photo": "https://epoch.ai/assets/images/posts/2026/nvidia-rubin-ai-compute-buildout/t-nvidia-rubin-ai-compute-buildout.png",
-   "ts": "2026-12-23T16:31:29.814457+00:00"
-  },
   "a7524814d28b6aa7": {
    "headline": "Cloudflare reports surge in cyberattack response calls",
    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
