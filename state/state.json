@@ -1,7 +1,5 @@
 {
  "seen": {
-  "c011eb4b9f7ba93c": "2026-12-18T08:45:58.688916+00:00",
-  "b53bed4f06448b29": "2026-12-18T08:45:58.688916+00:00",
   "73558217ed27f0f2": "2026-12-18T09:01:45.627585+00:00",
   "e390ab9a344c7029": "2026-12-18T09:01:45.627585+00:00",
   "fe22e679365927ac": "2026-12-18T09:15:52.878888+00:00",
@@ -1351,20 +1349,10 @@
   "e2505e4851eb7a6b": "2026-12-25T08:16:09.194337+00:00",
   "3590d23df6020f65": "2026-12-25T08:16:09.194337+00:00",
   "dd59d9dfd8ec41a2": "2026-12-25T08:31:10.502205+00:00",
-  "92b1571d3c21df20": "2026-12-25T08:31:10.502205+00:00"
+  "92b1571d3c21df20": "2026-12-25T08:31:10.502205+00:00",
+  "db913fa6fdf57328": "2026-12-25T09:01:24.136845+00:00"
  },
  "covered": [
-  {
-   "headline": "Alibaba details WorkX hybrid local and cloud desktop agent",
-   "ts": "2026-12-23T08:46:16.272273+00:00",
-   "importance": 7,
-   "decision": 1.2,
-   "support": 0.99,
-   "post": "Alibaba's DreamX Team introduced WorkX, a desktop AI assistant that combines on-device and cloud inference based on task complexity. In simulated multi-turn tests, hybrid inference reduced cloud token consumption by 42.61%.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.36899",
-   "category": "paper"
-  },
   {
    "headline": "Style3D upgrades Newton solver for soft body robotics",
    "ts": "2026-12-23T09:01:26.874621+00:00",
@@ -5588,31 +5576,6 @@
   "takes": 9
  },
  "triage": {
-  "e36e1dc619212c57": {
-   "imp": 0.14,
-   "ai": null,
-   "ts": "2026-12-17T08:45:48.925376+00:00"
-  },
-  "fe2e27102ae013f2": {
-   "imp": 1.41,
-   "ai": 0.92,
-   "ts": "2026-12-17T08:45:48.925376+00:00"
-  },
-  "734c529af3407d0d": {
-   "imp": 2.29,
-   "ai": 0.93,
-   "ts": "2026-12-17T08:45:48.925376+00:00"
-  },
-  "36d544dd75b287b0": {
-   "imp": 2.61,
-   "ai": 0.99,
-   "ts": "2026-12-17T08:45:48.925376+00:00"
-  },
-  "68af7e59115eb495": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-17T08:45:48.925376+00:00"
-  },
   "4f7ccc2d7031a309": {
    "imp": 0.22,
    "ai": 0.66,
@@ -25062,22 +25025,34 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-25T08:45:48.873596+00:00"
+  },
+  "db913fa6fdf57328": {
+   "imp": 0.53,
+   "ai": 0.63,
+   "ts": "2026-12-25T09:01:24.136845+00:00"
+  },
+  "675234c1a5fddbe6": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-25T09:01:24.136845+00:00"
+  },
+  "567512c608a8e1de": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-25T09:01:24.136845+00:00"
+  },
+  "ed43b74dab6c76ed": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-25T09:01:24.136845+00:00"
+  },
+  "7ee4ea6b0b61d237": {
+   "imp": 0.12,
+   "ai": 0.02,
+   "ts": "2026-12-25T09:01:24.136845+00:00"
   }
  },
  "x_drafts": {
-  "af37927c0c7a60f4": {
-   "headline": "Alibaba details WorkX hybrid local and cloud desktop agent",
-   "url": "https://arxiv.org/abs/2612.36899",
-   "post": "Alibaba's DreamX Team introduced WorkX, a desktop AI assistant that combines on-device and cloud inference based on task complexity. In simulated multi-turn tests, hybrid inference reduced cloud token consumption by 42.61%.",
-   "takes": [
-    "Does local execution save money if task quality drops? WorkX drops cloud token use by 42.61% while composite scores fall from 95.53 to 86.44.",
-    "Lower benchmark scores look like a steep price for smaller cloud bills. WorkX cuts cloud token usage by 42.61% with a hybrid setup, but average composite scores fall from 95.53 to 86.44.",
-    "WorkX cuts estimated API charges by 38.05% with a hybrid approach, though mean composite scores drop from 95.53 to 86.44 compared to cloud-only setups."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.36899.png",
-   "ts": "2026-12-23T08:46:16.272273+00:00"
-  },
   "19a9ae81a68070a5": {
    "headline": "Style3D upgrades Newton solver for soft body robotics",
    "url": "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html",
