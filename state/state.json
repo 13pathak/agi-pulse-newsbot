@@ -1,7 +1,5 @@
 {
  "seen": {
-  "413187d1ef8c62f9": "2026-12-18T15:31:23.716182+00:00",
-  "455f762b88f4aa58": "2026-12-18T15:31:23.716182+00:00",
   "527d6f2f9de9501c": "2026-12-18T15:45:58.596516+00:00",
   "d714817ae2f94085": "2026-12-18T16:01:32.841562+00:00",
   "5eae20293bc65401": "2026-12-18T16:01:32.841562+00:00",
@@ -1298,20 +1296,10 @@
   "d77e0a42b1be645d": "2026-12-25T14:46:11.406704+00:00",
   "206f623fc3554167": "2026-12-25T15:01:18.708482+00:00",
   "f61830cceca65b26": "2026-12-25T15:01:18.708482+00:00",
-  "fe22329a900c5aad": "2026-12-25T15:15:50.356669+00:00"
+  "fe22329a900c5aad": "2026-12-25T15:15:50.356669+00:00",
+  "e0030dd62824cdaa": "2026-12-25T15:45:52.019266+00:00"
  },
  "covered": [
-  {
-   "headline": "Microsoft researchers introduce Boxbox coding agent",
-   "ts": "2026-12-23T15:31:11.171617+00:00",
-   "importance": 7,
-   "decision": 1.61,
-   "support": 0.98,
-   "post": "Microsoft researchers built Boxbox, an AI coding agent that pauses work to rewrite its own execution harness. Tests on software projects showed lower costs and faster code.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-   "category": "news"
-  },
   {
    "headline": "Epoch AI estimates Nvidia shipped 200,000 Rubin GPUs",
    "ts": "2026-12-23T16:31:29.814457+00:00",
@@ -5363,46 +5351,6 @@
   "takes": 15
  },
  "triage": {
-  "dd7959584f006e0f": {
-   "imp": 1.33,
-   "ai": null,
-   "ts": "2026-12-17T15:31:07.250181+00:00"
-  },
-  "df0f0f3de217d295": {
-   "imp": 1.12,
-   "ai": null,
-   "ts": "2026-12-17T15:31:07.250181+00:00"
-  },
-  "ad1c79490784b311": {
-   "imp": 0.51,
-   "ai": 0.89,
-   "ts": "2026-12-17T15:31:07.250181+00:00"
-  },
-  "f1f67b2278d56095": {
-   "imp": 1.61,
-   "ai": 0.95,
-   "ts": "2026-12-17T15:31:07.250181+00:00"
-  },
-  "69b5b5f942b03065": {
-   "imp": 0.62,
-   "ai": 0.68,
-   "ts": "2026-12-17T15:31:07.250181+00:00"
-  },
-  "beff4ddb6a06b4c2": {
-   "imp": 1.52,
-   "ai": 0.75,
-   "ts": "2026-12-17T15:31:07.250181+00:00"
-  },
-  "824bc9422260b81c": {
-   "imp": 1.1,
-   "ai": null,
-   "ts": "2026-12-17T15:31:07.250181+00:00"
-  },
-  "ec4cde28f13847a0": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-17T15:31:07.250181+00:00"
-  },
   "1258edf8f0679d55": {
    "imp": 0.02,
    "ai": 0.0,
@@ -24302,32 +24250,14 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-25T15:31:04.267062+00:00"
+  },
+  "e0030dd62824cdaa": {
+   "imp": 0.27,
+   "ai": 0.74,
+   "ts": "2026-12-25T15:45:52.019266+00:00"
   }
  },
  "x_drafts": {
-  "f579a3efae9ffe34": {
-   "headline": "Microsoft researchers introduce Boxbox coding agent",
-   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-   "post": "Microsoft researchers built Boxbox, an AI coding agent that pauses work to rewrite its own execution harness. Tests on software projects showed lower costs and faster code.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-23T15:31:11.171617+00:00"
-  },
-  "be487b81ba16cae7": {
-   "headline": "Coding agents can pause their own work to rewrite the software that runs them",
-   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Self-modifying code sounds risky. Microsoft and university researchers released Boxbox, which lets coding agents pause their tasks to revise their own instructions and tools during real projects.",
-    "Microsoft researchers built Boxbox to let coding agents pause work and rewrite the software running them, which led to faster code in tests.",
-    "Microsoft tests showed Boxbox helps coding agents rewrite their tools mid-task. Real-world error rates remain unmeasured."
-   ],
-   "lead": "take",
-   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
-   "ts": "2026-12-23T15:34:18.509805+00:00"
-  },
   "ceef213b0165a89b": {
    "headline": "Epoch AI estimates Nvidia shipped 200,000 Rubin GPUs",
    "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
