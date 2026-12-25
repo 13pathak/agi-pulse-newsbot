@@ -1,9 +1,5 @@
 {
  "seen": {
-  "8496c1dd4de3a40f": "2026-12-18T06:45:55.119508+00:00",
-  "b698910a24eddc5c": "2026-12-18T06:45:55.119508+00:00",
-  "0c63c8a8a937dfdd": "2026-12-18T06:45:55.119508+00:00",
-  "60f9d80fd51132f8": "2026-12-18T06:45:55.119508+00:00",
   "017dcbd7b3d150b8": "2026-12-18T07:31:15.814757+00:00",
   "0d8a13b42e0ec049": "2026-12-18T07:31:15.814757+00:00",
   "abd38c2f6a4b2cea": "2026-12-18T07:31:15.814757+00:00",
@@ -1358,20 +1354,10 @@
   "f3f703be8340c859": "2026-12-25T06:15:50.500069+00:00",
   "2fd1348c2e1456e6": "2026-12-25T06:31:03.625760+00:00",
   "12b7b0f08d9ee9ef": "2026-12-25T06:31:03.625760+00:00",
-  "e2688dad19a53800": "2026-12-25T06:45:49.248045+00:00"
+  "e2688dad19a53800": "2026-12-25T06:45:49.248045+00:00",
+  "02209ff4855b6245": "2026-12-25T07:01:30.858767+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI mandates safety cases for AI reasoning research",
-   "ts": "2026-12-23T06:45:56.992545+00:00",
-   "importance": 8,
-   "decision": 1.75,
-   "support": 0.58,
-   "post": "OpenAI requires approved safety cases for all AI reasoning research tasks before execution, enforced by an internal control room system. The company disclosed that training safety tasks triggered 41 output pauses between September and November.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4124438246051848?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Samsung and Broadcom collaborate on panel-level packaging",
    "ts": "2026-12-23T07:45:54.043413+00:00",
@@ -5626,51 +5612,6 @@
   "takes": 7
  },
  "triage": {
-  "f998526eba3b4ca7": {
-   "imp": 0.44,
-   "ai": 0.22,
-   "ts": "2026-12-17T07:01:22.715924+00:00"
-  },
-  "7211f24b307f8bd4": {
-   "imp": 1.21,
-   "ai": 0.98,
-   "ts": "2026-12-17T07:01:22.715924+00:00"
-  },
-  "a4d5a3aaf8a0f909": {
-   "imp": 0.43,
-   "ai": 0.87,
-   "ts": "2026-12-17T07:01:22.715924+00:00"
-  },
-  "6b1d8fe1e9ba7af3": {
-   "imp": 0.26,
-   "ai": 0.35,
-   "ts": "2026-12-17T07:01:22.715924+00:00"
-  },
-  "5839e3fbfcb3f9ae": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-17T07:01:22.715924+00:00"
-  },
-  "cdd4399dbdcd86b8": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-17T07:01:22.715924+00:00"
-  },
-  "8d9c0b1f436bc3af": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-17T07:01:22.715924+00:00"
-  },
-  "c929805889cf540b": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-17T07:01:22.715924+00:00"
-  },
-  "562bf158dd23206a": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-17T07:01:22.715924+00:00"
-  },
   "b3a6e9f82c4c0e9e": {
    "imp": 0.2,
    "ai": 0.03,
@@ -25180,22 +25121,29 @@
    "imp": 0.75,
    "ai": 0.5,
    "ts": "2026-12-25T06:45:49.248045+00:00"
+  },
+  "02209ff4855b6245": {
+   "imp": 1.14,
+   "ai": null,
+   "ts": "2026-12-25T07:01:30.858767+00:00"
+  },
+  "5f825a137e80c57c": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-25T07:01:30.858767+00:00"
+  },
+  "6931cf559ea7f1ff": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-25T07:01:30.858767+00:00"
+  },
+  "65d708d4c3de01a7": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-25T07:01:30.858767+00:00"
   }
  },
  "x_drafts": {
-  "d8d41fec4fa0250c": {
-   "headline": "OpenAI mandates safety cases for AI reasoning research",
-   "url": "https://36kr.com/newsflashes/4124438246051848?f=rss",
-   "post": "OpenAI requires approved safety cases for all AI reasoning research tasks before execution, enforced by an internal control room system. The company disclosed that training safety tasks triggered 41 output pauses between September and November.",
-   "takes": [
-    "OpenAI did halt outputs 41 times for safety checks, but 80.5 percent of those pauses came from tool failures rather than actual model misbehavior.",
-    "Internal control rooms look messy in practice. OpenAI revealed that monitoring glitches triggered 33 out of 41 recent output pauses during reasoning research.",
-    "OpenAI forcing safety case approvals for reasoning research and halting outputs 41 times in three months shows how brittle internal controls remain."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-23T06:45:56.992545+00:00"
-  },
   "6ec22aa9870c536b": {
    "headline": "Samsung and Broadcom collaborate on panel-level packaging",
    "url": "https://36kr.com/newsflashes/4124480717689095?f=rss",
