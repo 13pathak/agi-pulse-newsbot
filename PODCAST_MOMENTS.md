@@ -96,6 +96,18 @@ Google account, never your main one:** heavy downloading can get an account flag
 5. On GitHub, go to the repo's **Settings → Secrets and variables → Actions → New
    repository secret**. Name it `YT_COOKIES` and paste the whole file.
 
+**Without an extension:** do steps 1–2, then press F12 → **Network**, tick **Disable
+cache** and press Ctrl+Shift+R. Click the plain `robots.txt` row (not the one with
+⚙), find `cookie` under **Request headers** and copy its value. Close the private
+window (step 4) and run `python yt_cookies.py`: it turns the copied header into a
+cookies.txt and puts that back on the clipboard, printing only the cookie names.
+Paste it into the secret as in step 5. If DevTools says "Provisional headers are
+shown", the page came from the cache: reload with Disable cache ticked.
+
+A private window matters because YouTube rotates the cookies of a session that keeps
+being used, which breaks the exported copy. Closing the window leaves the session to
+the bot alone, so the cookies last much longer.
+
 The workflow writes the cookies to a private temporary file that is never printed,
 uploaded or committed. When they expire, the bot says "No video clips: YouTube asked
 to sign in" under the moments. Repeat the steps above to refresh them.
@@ -150,7 +162,8 @@ python -m pytest tests/test_podcast_moments.py -q
 ## Removing the feature
 
 1. Delete `podcast_moments.py`, `podcast_clips.py`, `requirements-clips.txt`,
-   `PODCAST_MOMENTS.md`, `tests/test_podcast_moments.py` and `tests/test_podcast_clips.py`,
+   `PODCAST_MOMENTS.md`, `tests/test_podcast_moments.py`, `tests/test_podcast_clips.py`,
+   `yt_cookies.py`, `tests/test_yt_cookies.py`
    and the `YT_COOKIES` secret. For the watchlist, also delete `podcast_watch.py`,
    `podcasts.yaml`, `tests/test_podcast_watch.py` and `state/podcasts.json`, and in
    `.github/workflows/newsbot.yml` remove the "Podcast watchlist" step, the
