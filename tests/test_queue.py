@@ -401,10 +401,12 @@ def test_picture_timeout_sends_text_only_on_next_run_instead_of_blocking(env, mo
 
 def test_connection_failure_keeps_the_picture_for_the_retry(env, monkeypatch):
     calls = queue_picture_draft(env, monkeypatch, newsbot.requests.ConnectTimeout)
+    monkeypatch.setattr(newsbot.time, "sleep", lambda seconds: None)
     assert run(env) == 1
     assert "text_only" not in json.loads(env["state"].read_text())["pending"][0]
     run(env, NOW + timedelta(minutes=30))
-    assert calls == ["sendPhoto", "sendPhoto"]               # Telegram unreachable, not the image
+    # Telegram unreachable, not the image: three tries to connect per run, always with the picture
+    assert calls == ["sendPhoto"] * 6
 
 
 @pytest.mark.parametrize("status,detail", [

@@ -185,6 +185,8 @@ def test_a_failed_read_keeps_a_good_read_from_the_last_day():
 @pytest.fixture
 def reader(monkeypatch, tmp_path):
     uploads = []
+    # The sample posts have fixed dates: read them at NOW, or they become too old to count.
+    monkeypatch.setattr(xs, "datetime", type("D", (datetime,), {"now": staticmethod(lambda tz=None: NOW)}))
     monkeypatch.setattr(tr, "X_LOCAL_FILE", tmp_path / "x_signals.json")
     monkeypatch.setattr(xs, "LOCAL", tmp_path)
     monkeypatch.setattr(xs, "LOG_PATH", tmp_path / "x.log")

@@ -668,6 +668,14 @@ def test_hf_papers_filters_by_upvotes_and_keeps_abstract(monkeypatch):
     assert len(newsbot.fetch_feed(feed)) == 1
 
 
+def test_hf_papers_survive_todays_list_not_being_open_yet(monkeypatch):
+    today = datetime.now(timezone.utc).date().isoformat()
+    monkeypatch.setattr(newsbot.requests, "get", lambda url, params=None, **kw: (
+        Resp(status=400) if params["date"] >= today else Resp(payload=HF_PAYLOAD)))
+    feed = {"name": "Hugging Face Papers", "type": "hf_papers", "url": "https://hf.test/api", "min_upvotes": 20}
+    assert len(newsbot.fetch_feed(feed)) == 2
+
+
 def test_papers_reach_gemini_marked_as_papers(env, monkeypatch):
     import yaml
     cfg = yaml.safe_load(env["cfg"].read_text())

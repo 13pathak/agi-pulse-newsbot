@@ -971,7 +971,7 @@ def send_album(token: str, chat_id: str, pack: dict) -> None:
     try:
         if not album:
             if pack.get("preview"):  # no usable in-article picture: fall back to the preview image
-                requests.post(f"{api}/sendPhoto", timeout=30, json={
+                nb.telegram_post(f"{api}/sendPhoto", timeout=30, json={
                     "chat_id": chat_id, "photo": pack["preview"],
                     "caption": "Article preview image (no chart found in the article)."})
             return
@@ -982,10 +982,10 @@ def send_album(token: str, chat_id: str, pack: dict) -> None:
             media.append({"type": "photo", "media": f"attach://{name}", "caption": caption[:1000]})
             files[name] = (f"{name}.{IMAGE_TYPES[image['mime']]}", image["data"], image["mime"])
         if len(media) == 1:
-            r = requests.post(f"{api}/sendPhoto", timeout=60, files={"photo": files["picture1"]},
+            r = nb.telegram_post(f"{api}/sendPhoto", timeout=60, files={"photo": files["picture1"]},
                               data={"chat_id": chat_id, "caption": media[0]["caption"]})
         else:
-            r = requests.post(f"{api}/sendMediaGroup", timeout=90, files=files,
+            r = nb.telegram_post(f"{api}/sendMediaGroup", timeout=90, files=files,
                               data={"chat_id": chat_id, "media": json.dumps(media)})
         if not r.ok:
             log.warning("Telegram did not accept the pictures (HTTP %s); sending text only", r.status_code)

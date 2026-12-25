@@ -216,7 +216,7 @@ class Telegram:
 
     def call(self, method: str, **payload) -> None:
         try:
-            r = requests.post(f"{self.api}/{method}", json={"chat_id": self.chat_id, **payload}, timeout=20)
+            r = newsbot.telegram_post(f"{self.api}/{method}", json={"chat_id": self.chat_id, **payload}, timeout=20)
             if not r.ok:
                 log.warning("Telegram %s failed: %s", method, r.text[:200])
         except requests.RequestException as e:

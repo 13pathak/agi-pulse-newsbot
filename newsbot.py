@@ -255,6 +255,8 @@ def fetch_hf_papers(feed: dict) -> list[dict]:
     for back in range(feed.get("days", 3)):
         resp = requests.get(feed["url"], params={"date": (today - timedelta(days=back)).isoformat(), "limit": 100},
                             headers={"User-Agent": USER_AGENT}, timeout=20)
+        if back == 0 and resp.status_code == 400:
+            continue   # just after midnight UTC, today's list isn't open yet; the other days still count
         resp.raise_for_status()
         entries += resp.json()
     papers, seen_ids = [], set()
@@ -1951,6 +1953,39 @@ class TelegramError(RuntimeError):
         ))
 
 
+TELEGRAM_CONNECT_WAITS = (2, 5)   # seconds before each new try when the connection couldn't be opened
+
+
+def never_sent(error: requests.RequestException) -> bool:
+    """True only if the connection itself couldn't be opened, so no request left this machine.
+    requests reports a reset while connecting and a reset after sending as the same error;
+    what tells them apart is whether urllib3 was still inside its connect() step."""
+    if isinstance(error, requests.ConnectTimeout):
+        return True
+    cause: BaseException | None = error
+    while cause is not None:
+        tb = cause.__traceback__
+        while tb is not None:
+            if tb.tb_frame.f_code.co_name == "connect" and tb.tb_frame.f_globals.get("__name__") == "urllib3.connection":
+                return True
+            tb = tb.tb_next
+        cause = cause.__cause__ or cause.__context__
+    return False
+
+
+def telegram_post(url: str, **kwargs) -> requests.Response:
+    """requests.post, trying again when the connection couldn't be opened. Any later failure
+    is raised at once: the message may have arrived, and a second try could send it twice."""
+    for wait in (*TELEGRAM_CONNECT_WAITS, None):
+        try:
+            return requests.post(url, **kwargs)
+        except requests.ConnectionError as e:
+            if wait is None or not never_sent(e):
+                raise
+            log.warning("couldn't connect to Telegram (%s); retrying in %ds", type(e).__name__, wait)
+            time.sleep(wait)
+
+
 def send_telegram(token: str, chat_id: str, text: str, buttons: list[list[dict]],
                   photo: str = "") -> None:
     """Send the draft. With `photo`, include a source image for editorial reference;
@@ -1974,7 +2009,7 @@ def send_telegram(token: str, chat_id: str, text: str, buttons: list[list[dict]]
         return
     if photo:
         try:
-            r = requests.post(f"{api}/sendPhoto", timeout=30, json={
+            r = telegram_post(f"{api}/sendPhoto", timeout=30, json={
                 "chat_id": chat_id, "photo": photo, "caption": text, "parse_mode": "HTML",
                 "reply_markup": {"inline_keyboard": buttons},
             })
@@ -1994,7 +2029,7 @@ def send_text(api: str, chat_id: str, text: str, buttons: list[list[dict]], prev
     above the text; otherwise link previews are off."""
     options = ({"url": preview, "prefer_large_media": True, "show_above_text": True} if preview
                else {"is_disabled": True})
-    r = requests.post(f"{api}/sendMessage", timeout=20, json={
+    r = telegram_post(f"{api}/sendMessage", timeout=20, json={
         "chat_id": chat_id, "text": text, "parse_mode": "HTML",
         "link_preview_options": options,
         "reply_markup": {"inline_keyboard": buttons},

@@ -301,8 +301,9 @@ def clip_caption(n: int, moment: dict, clip: dict, episode: dict, clock) -> str:
 
 
 def send_video(token: str, chat_id: str, clip: dict, caption: str, buttons: list[list[dict]]) -> None:
+    import newsbot as nb
     with open(clip["path"], "rb") as video:
-        r = requests.post(f"https://api.telegram.org/bot{token}/sendVideo", timeout=180, data={
+        r = nb.telegram_post(f"https://api.telegram.org/bot{token}/sendVideo", timeout=180, data={
             "chat_id": chat_id, "caption": caption, "parse_mode": "HTML", "supports_streaming": "true",
             "width": clip["width"], "height": clip["height"], "duration": int(clip["end"] - clip["start"]),
             "reply_markup": json.dumps({"inline_keyboard": buttons})},
