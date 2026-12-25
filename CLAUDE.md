@@ -4,7 +4,7 @@ Picks AI news, drafts X posts with Gemini and sends them to Telegram, where the 
 
 ## This repo is live
 
-- `main` is production. cron-job.org starts `newsbot.yml` every 30 minutes, so a push is used by the next run. There is no staging.
+- `main` is production. cron-job.org starts `newsbot.yml` about every 15 minutes (the timing is set there, not in this repo), so a push is used by the next run. There is no staging.
 - GitHub's own `schedule` trigger skipped most runs. Don't add it back.
 - The bot commits `state/` to `main` many times a day. Run `git pull --rebase` right before every push, and never edit, reset or hand-merge files in `state/`.
 - Never run `python newsbot.py` without a flag to test something: that is a real run. Use the safe modes below.

@@ -35,7 +35,7 @@ An automated AI-news desk. It monitors 58 enabled sources across news outlets, l
 
 ## How it works
 
-Each run (every 30 minutes):
+Each run (about every 15 minutes):
 
 1. **Collect and shortlist:** fetch sources with bounded concurrency, filter by date and keywords, and collapse duplicate URLs and identical substantive headlines. Reserve category slots and rotate across sources, lending unused slots in priority order. Fetch public descriptions only for shortlisted entries that need them, subject to a separate request cap.
 2. **Rank and write:** enforce the complete prompt-size limit, then send one batch of new items to Gemini, with publication times, the current time and compact context for every queued story. Gemini groups duplicate coverage, assesses importance and urgency, and drafts qualifying stories. It can identify duplicate or explicitly superseded queued stories. Source priority does not give marketing posts an automatic high score.
