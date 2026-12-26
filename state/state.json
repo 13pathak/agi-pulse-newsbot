@@ -1,6 +1,5 @@
 {
  "seen": {
-  "97ff6de62583a166": "2026-12-19T04:16:14.139004+00:00",
   "2f4598bbd41c895c": "2026-12-19T04:31:22.799099+00:00",
   "1c00416641b42988": "2026-12-19T04:31:22.799099+00:00",
   "1768b72b8b3a0b59": "2026-12-19T04:46:17.634299+00:00",
@@ -1217,7 +1216,8 @@
   "8a9956236368a205": "2026-12-26T03:15:50.337318+00:00",
   "512832dfc4c47a02": "2026-12-26T03:45:49.735606+00:00",
   "a04e97ce429724df": "2026-12-26T04:01:25.107016+00:00",
-  "9f8dc1b12a8cea02": "2026-12-26T04:15:55.049504+00:00"
+  "9f8dc1b12a8cea02": "2026-12-26T04:15:55.049504+00:00",
+  "e115fe343a969d03": "2026-12-26T04:31:16.620670+00:00"
  },
  "covered": [
   {
@@ -1659,11 +1659,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
    "category": "news"
+  },
+  {
+   "headline": "Ant Group releases open Ling-3.3-flash model",
+   "ts": "2026-12-26T04:31:16.620670+00:00",
+   "importance": 8,
+   "decision": 1.99,
+   "support": 0.93,
+   "post": "Ant Group released the open Ling-3.3-flash model with 560 billion total parameters and a one million token context window. The model scored 41 points on the Artificial Analysis Intelligence Index v5.1.1.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4128555985692419?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-26",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513767.html": {
@@ -5201,29 +5212,15 @@
   "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use": "2026-12-25T19:45:49.406399+00:00",
   "https://36kr.com/newsflashes/4128428267709954?f=rss": "2026-12-26T03:15:50.337318+00:00",
   "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms": "2026-12-26T03:45:49.735606+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports": "2026-12-26T04:15:55.049504+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports": "2026-12-26T04:15:55.049504+00:00",
+  "https://36kr.com/newsflashes/4128555985692419?f=rss": "2026-12-26T04:31:16.620670+00:00"
  },
  "details_daily": {
   "date": "2026-12-26",
   "count": 0,
-  "takes": 4
+  "takes": 5
  },
  "triage": {
-  "943bddc20777318e": {
-   "imp": 0.86,
-   "ai": 0.95,
-   "ts": "2026-12-18T04:31:11.792463+00:00"
-  },
-  "8cd6c37c7f59c08a": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-18T04:31:11.792463+00:00"
-  },
-  "50ee3457d8e12cd0": {
-   "imp": 0.67,
-   "ai": 0.16,
-   "ts": "2026-12-18T04:31:11.792463+00:00"
-  },
   "ee5013f76cb70663": {
    "imp": 1.22,
    "ai": 0.54,
@@ -22818,6 +22815,21 @@
    "imp": 0.32,
    "ai": 0.05,
    "ts": "2026-12-26T04:15:55.049504+00:00"
+  },
+  "e115fe343a969d03": {
+   "imp": 1.99,
+   "ai": 0.99,
+   "ts": "2026-12-26T04:31:16.620670+00:00"
+  },
+  "0a88ff62951f6829": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-26T04:31:16.620670+00:00"
+  },
+  "cc880074c44ae95b": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-26T04:31:16.620670+00:00"
   }
  },
  "x_drafts": {
@@ -23455,6 +23467,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-26T04:15:55.049504+00:00"
+  },
+  "e115fe343a969d03": {
+   "headline": "Ant Group releases open Ling-3.3-flash model",
+   "url": "https://36kr.com/newsflashes/4128555985692419?f=rss",
+   "post": "Ant Group released the open Ling-3.3-flash model with 560 billion total parameters and a one million token context window. The model scored 41 points on the Artificial Analysis Intelligence Index v5.1.1.",
+   "takes": [
+    "Ant Bailing released Ling-3.3-flash at 2.2 yuan per million input tokens, but third party reproduction of those benchmark gains is missing.",
+    "Ant Bailing released the Ling-3.3-flash model today at 2.2 yuan per million input tokens. Cached hits cost 0.22 yuan, but cache invalidation rates remain completely unmentioned.",
+    "Ant Bailing released the Ling-3.3-flash model with a 1M token context. Developers get cheaper context reuse at 0.22 yuan per million tokens for cache hits."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-26T04:31:16.620670+00:00"
   }
  }
 }
