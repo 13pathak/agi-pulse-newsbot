@@ -1,7 +1,5 @@
 {
  "seen": {
-  "79e4d099ebaa956a": "2026-12-19T14:16:00.990855+00:00",
-  "e6d959b1ae835dec": "2026-12-19T14:16:00.990855+00:00",
   "492fc99af6ad146a": "2026-12-19T14:31:10.593134+00:00",
   "6ed22424ad6b03f6": "2026-12-19T14:31:10.593134+00:00",
   "62ac0a4ffafce5f9": "2026-12-19T15:01:28.586880+00:00",
@@ -1206,7 +1204,9 @@
   "1857bbc8e2069b27": "2026-12-26T11:45:49.048803+00:00",
   "c925bd0f32229bb5": "2026-12-26T13:01:16.414287+00:00",
   "496dd7e422478255": "2026-12-26T13:01:16.414287+00:00",
-  "6551f04a5d988ac7": "2026-12-26T13:45:53.717103+00:00"
+  "6551f04a5d988ac7": "2026-12-26T13:45:53.717103+00:00",
+  "2b0e4f6e1f98e7d6": "2026-12-26T14:16:04.495490+00:00",
+  "409121e6eebcbb9d": "2026-12-26T14:16:04.495490+00:00"
  },
  "covered": [
   {
@@ -1582,11 +1582,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
    "category": "news"
+  },
+  {
+   "headline": "Amazon negotiates AI agent access with Meta and OpenAI",
+   "ts": "2026-12-26T14:16:04.495490+00:00",
+   "importance": 7,
+   "decision": 1.83,
+   "support": 0.85,
+   "post": "Amazon is in talks with Meta and OpenAI to grant their AI agents direct access to its shopping website, according to a Financial Times report.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-26",
-  "count": 15
+  "count": 16
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513872.html": {
@@ -5135,59 +5146,15 @@
   "https://36kr.com/newsflashes/4128757740136200?f=rss": "2026-12-26T09:16:13.698293+00:00",
   "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data": "2026-12-26T09:45:53.671228+00:00",
   "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less": "2026-12-26T10:01:16.688242+00:00",
-  "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half": "2026-12-26T11:45:49.048803+00:00"
+  "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half": "2026-12-26T11:45:49.048803+00:00",
+  "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says": "2026-12-26T14:16:04.495490+00:00"
  },
  "details_daily": {
   "date": "2026-12-26",
   "count": 0,
-  "takes": 15
+  "takes": 16
  },
  "triage": {
-  "8b0f41d012e29188": {
-   "imp": 0.08,
-   "ai": null,
-   "ts": "2026-12-18T14:01:32.940201+00:00"
-  },
-  "431a60e0fc4a17f1": {
-   "imp": 1.82,
-   "ai": 0.97,
-   "ts": "2026-12-18T14:01:32.940201+00:00"
-  },
-  "48611e40b36b1d39": {
-   "imp": 1.56,
-   "ai": 0.94,
-   "ts": "2026-12-18T14:01:32.940201+00:00"
-  },
-  "5a70edea08c4afb3": {
-   "imp": 1.84,
-   "ai": 0.97,
-   "ts": "2026-12-18T14:01:32.940201+00:00"
-  },
-  "bc84886e18362ead": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-18T14:01:32.940201+00:00"
-  },
-  "645ff1f5bc34b2ad": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-18T14:01:32.940201+00:00"
-  },
-  "e4b3ac34d8863137": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-18T14:01:32.940201+00:00"
-  },
-  "833aa7caca964758": {
-   "imp": 0.61,
-   "ai": 0.95,
-   "ts": "2026-12-18T14:15:56.315307+00:00"
-  },
-  "9d4b1648c82d3b34": {
-   "imp": 1.32,
-   "ai": null,
-   "ts": "2026-12-18T14:15:56.315307+00:00"
-  },
   "ecab95ab5063c24f": {
    "imp": 0.1,
    "ai": 0.03,
@@ -21622,6 +21589,21 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-26T14:01:29.742938+00:00"
+  },
+  "409121e6eebcbb9d": {
+   "imp": 1.83,
+   "ai": 0.97,
+   "ts": "2026-12-26T14:16:04.495490+00:00"
+  },
+  "2b0e4f6e1f98e7d6": {
+   "imp": 1.32,
+   "ai": 0.98,
+   "ts": "2026-12-26T14:16:04.495490+00:00"
+  },
+  "b93292b4d266e7af": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-26T14:16:04.495490+00:00"
   }
  },
  "x_drafts": {
@@ -22159,6 +22141,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-26T12:31:25.422313+00:00"
+  },
+  "409121e6eebcbb9d": {
+   "headline": "Amazon negotiates AI agent access with Meta and OpenAI",
+   "url": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
+   "post": "Amazon is in talks with Meta and OpenAI to grant their AI agents direct access to its shopping website, according to a Financial Times report.",
+   "takes": [
+    "Amazon is negotiating store access for OpenAI and Meta agents. I doubt Amazon lets external agents bypass its profitable search ads.",
+    "Amazon is in talks to let Meta and OpenAI agents search its site. For sellers, product visibility shifts from keywords to agent prompts.",
+    "Amazon discussing shopping access with OpenAI and Meta agents makes strategic sense. Whether Amazon grants full checkout rights without steep revenue fees is completely unproven."
+   ],
+   "lead": "take",
+   "photo": "https://cdn.geekwire.com/wp-content/uploads/2026/11/alexa-shopping-text.jpg",
+   "ts": "2026-12-26T14:16:04.495490+00:00"
   }
  }
 }
