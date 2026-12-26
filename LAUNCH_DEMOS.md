@@ -41,7 +41,8 @@ The footage belongs to the lab. Keep the credit line.
 5. **The clip is cut.** If someone speaks English in it, the edges move to whole sentences and
    subtitles are added, unless the video already has its own. If nobody speaks, the edges move to
    the nearest shot change. Music and other languages get no subtitles, because speech recognition
-   would invent words. Subtitles are automatic, so check the names in them.
+   would invent words; songs with dense lyrics can slip through. Subtitles are automatic, so check
+   them, names above all.
 6. **Gemini rewatches only the clip,** with the post and the speech beside it, and corrects clear
    mistakes. Demos are often sped up or shortened, so it also looks for signs of that, such as a
    clock on screen that jumps. If Gemini is busy, the message says the post wasn't checked.
