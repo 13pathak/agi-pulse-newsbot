@@ -1,7 +1,5 @@
 {
  "seen": {
-  "37a1fc86bf73c9d2": "2026-12-19T08:15:48.591630+00:00",
-  "04daf4bc531c27af": "2026-12-19T08:15:48.591630+00:00",
   "64c74f6d1c05fc56": "2026-12-19T08:45:51.074493+00:00",
   "77525df5ec22423b": "2026-12-19T09:01:18.795258+00:00",
   "d23bd95d299f47a8": "2026-12-19T09:01:18.795258+00:00",
@@ -1209,7 +1207,12 @@
   "4e7bf332ff97cfb4": "2026-12-26T07:45:51.527139+00:00",
   "2dd57b3e56cf3de5": "2026-12-26T07:45:51.527139+00:00",
   "052a2f33638f2292": "2026-12-26T08:01:20.818517+00:00",
-  "7223e14357750164": "2026-12-26T08:01:20.818517+00:00"
+  "7223e14357750164": "2026-12-26T08:01:20.818517+00:00",
+  "6795f32abb823211": "2026-12-26T08:15:54.904134+00:00",
+  "3fff20c0374576b4": "2026-12-26T08:15:54.904134+00:00",
+  "34fa1ee570c9ce8e": "2026-12-26T08:15:54.904134+00:00",
+  "a42a2743e11d1221": "2026-12-26T08:15:54.904134+00:00",
+  "4f31a417f18d9144": "2026-12-26T08:15:54.904134+00:00"
  },
  "covered": [
   {
@@ -1596,25 +1599,24 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
    "category": "news"
+  },
+  {
+   "headline": "Benchmark tests AI models on software cloning without source code",
+   "ts": "2026-12-26T08:15:54.904134+00:00",
+   "importance": 7,
+   "decision": 1.67,
+   "support": 0.88,
+   "post": "Researchers evaluated 11 AI models on recreating 37 open-source software applications without source code. Claude Sonnet 5.5 completed 69 percent of use cases at $580 per app, while GPT-6.1 Sol achieved a similar result for $38.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-26",
-  "count": 8
+  "count": 9
  },
  "pages": {
-  "https://www.qbitai.com/2026/11/513824.html": {
-   "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
-   "desc": "AI在数学领域开无双了……",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/11/513865.html": {
-   "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
-   "desc": "无须传统仿真器或真机，练好后直接部署",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/11/513838.html": {
    "title": "马斯克围观“Claude攻破RSA”，反转了",
    "desc": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
@@ -4583,6 +4585,18 @@
    "desc": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519708.html": {
+   "title": "OpenAI要办学校了，年薪270万招六边形校长",
+   "desc": "OpenAI要办学校了。",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519693.html": {
+   "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+   "desc": "AI的数据供给，也要拼工业化",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -5142,54 +5156,15 @@
   "https://36kr.com/newsflashes/4128555985692419?f=rss": "2026-12-26T04:31:16.620670+00:00",
   "https://36kr.com/newsflashes/4128539175167752?f=rss": "2026-12-26T05:45:53.014609+00:00",
   "https://arxiv.org/abs/2612.35524": "2026-12-26T06:31:13.279014+00:00",
-  "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact": "2026-12-26T08:01:20.818517+00:00"
+  "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact": "2026-12-26T08:01:20.818517+00:00",
+  "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code": "2026-12-26T08:15:54.904134+00:00"
  },
  "details_daily": {
   "date": "2026-12-26",
   "count": 0,
-  "takes": 8
+  "takes": 9
  },
  "triage": {
-  "21919e26e77609f5": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-18T08:01:29.518604+00:00"
-  },
-  "e29dd10905e4b4d3": {
-   "imp": 0.07,
-   "ai": 0.04,
-   "ts": "2026-12-18T08:01:29.518604+00:00"
-  },
-  "b53bed4f06448b29": {
-   "imp": 1.05,
-   "ai": null,
-   "ts": "2026-12-18T08:01:29.518604+00:00"
-  },
-  "ec3e854ac3087a2d": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-18T08:01:29.518604+00:00"
-  },
-  "d70cc13c22982277": {
-   "imp": 0.43,
-   "ai": 0.1,
-   "ts": "2026-12-18T08:01:29.518604+00:00"
-  },
-  "622584cc9cec0731": {
-   "imp": 0.17,
-   "ai": 0.28,
-   "ts": "2026-12-18T08:01:29.518604+00:00"
-  },
-  "88bb5253959cbb0f": {
-   "imp": 0.7,
-   "ai": 0.18,
-   "ts": "2026-12-18T08:01:29.518604+00:00"
-  },
-  "7454d4049d9c7e06": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-18T08:01:29.518604+00:00"
-  },
   "85d8e04deaade0f4": {
    "imp": 0.21,
    "ai": 0.28,
@@ -22429,6 +22404,36 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-26T08:01:20.818517+00:00"
+  },
+  "4f31a417f18d9144": {
+   "imp": 1.67,
+   "ai": null,
+   "ts": "2026-12-26T08:15:54.904134+00:00"
+  },
+  "6795f32abb823211": {
+   "imp": 0.94,
+   "ai": null,
+   "ts": "2026-12-26T08:15:54.904134+00:00"
+  },
+  "3fff20c0374576b4": {
+   "imp": 0.64,
+   "ai": 0.9,
+   "ts": "2026-12-26T08:15:54.904134+00:00"
+  },
+  "a42a2743e11d1221": {
+   "imp": 0.55,
+   "ai": 0.96,
+   "ts": "2026-12-26T08:15:54.904134+00:00"
+  },
+  "34fa1ee570c9ce8e": {
+   "imp": 0.23,
+   "ai": 0.53,
+   "ts": "2026-12-26T08:15:54.904134+00:00"
+  },
+  "14c9c1ea57eb94bb": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-26T08:15:54.904134+00:00"
   }
  },
  "x_drafts": {
@@ -23001,6 +23006,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-26T08:01:20.818517+00:00"
+  },
+  "4f31a417f18d9144": {
+   "headline": "Benchmark tests AI models on software cloning without source code",
+   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "post": "Researchers evaluated 11 AI models on recreating 37 open-source software applications without source code. Claude Sonnet 5.5 completed 69 percent of use cases at $580 per app, while GPT-6.1 Sol achieved a similar result for $38.",
+   "takes": [
+    "Claude Sonnet 5.5 led ProgramBench Pro by cloning apps like Audacity and Zotero within eight hours with a 69 percent average, but the study omits how maintainable the generated code actually is.",
+    "Claude Sonnet 5.5 handled 69 percent of use cases in ProgramBench Pro tests, which changes little for developers until these clones maintain clean codebases over years of updates.",
+    "Eight hours to clone Gitea from scratch is too fast to trust the architecture. Claude Sonnet 5.5 still managed 69 percent on ProgramBench Pro tests."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-26T08:15:54.904134+00:00"
   }
  }
 }
