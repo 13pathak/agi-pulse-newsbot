@@ -1,8 +1,5 @@
 {
  "seen": {
-  "1db559ee6afc9109": "2026-12-19T12:01:23.060359+00:00",
-  "2c0deb85597d7f8e": "2026-12-19T12:01:23.060359+00:00",
-  "df45eb822187c7c4": "2026-12-19T12:01:23.060359+00:00",
   "3ca9dd03dba43ae3": "2026-12-19T12:15:57.719385+00:00",
   "bfbbc9d6f5348117": "2026-12-19T12:31:18.449369+00:00",
   "23b77a2f28c0e019": "2026-12-19T12:45:56.247479+00:00",
@@ -1220,17 +1217,6 @@
   "1857bbc8e2069b27": "2026-12-26T11:45:49.048803+00:00"
  },
  "covered": [
-  {
-   "headline": "Google announces Gemini Helium AI model for cyber defense",
-   "ts": "2026-12-24T12:01:26.684923+00:00",
-   "importance": 7,
-   "decision": 1.89,
-   "support": 0.92,
-   "post": "Google announced Gemini Helium for cyber, an AI model that coordinates subagents in parallel. Google said the model patched security vulnerabilities on CWE-Bench v2 nearly as well as its larger Neon model at half the cost.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-   "category": "news"
-  },
   {
    "headline": "Anthropic bought 850,000 kg of physical books for training, filings show",
    "ts": "2026-12-24T12:15:57.318059+00:00",
@@ -5198,71 +5184,6 @@
   "takes": 15
  },
  "triage": {
-  "95a386806aecb990": {
-   "imp": 0.41,
-   "ai": null,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
-  "dc02f8c9c1fd1f29": {
-   "imp": 2.56,
-   "ai": null,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
-  "2f4047abff77e85b": {
-   "imp": 2.45,
-   "ai": 0.99,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
-  "afbcac7e98365641": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
-  "69b685e90b1f5837": {
-   "imp": 0.3,
-   "ai": 0.12,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
-  "01b2761de74eb6c1": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
-  "05343d171fdb784d": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
-  "d4817842c8050c9a": {
-   "imp": 0.39,
-   "ai": 0.08,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
-  "44cfedbe85e1a116": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
-  "014601e91041fdca": {
-   "imp": 0.04,
-   "ai": 0.0,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
-  "b1ad6ccb2cb1432b": {
-   "imp": 0.2,
-   "ai": 0.02,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
-  "620821b1f3927215": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
-  "8d0879597970c3ab": {
-   "imp": 0.14,
-   "ai": 0.02,
-   "ts": "2026-12-18T12:01:47.643622+00:00"
-  },
   "4bc959501496cd48": {
    "imp": 1.27,
    "ai": 0.89,
@@ -21967,22 +21888,19 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-26T12:01:19.188325+00:00"
+  },
+  "29ab8042be2d13b5": {
+   "imp": 0.25,
+   "ai": 0.04,
+   "ts": "2026-12-26T12:15:51.935649+00:00"
+  },
+  "2b2d0e1e719c762e": {
+   "imp": 0.11,
+   "ai": 0.06,
+   "ts": "2026-12-26T12:15:51.935649+00:00"
   }
  },
  "x_drafts": {
-  "cf2b0a45e1122ae6": {
-   "headline": "Google announces Gemini Helium AI model for cyber defense",
-   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-   "post": "Google announced Gemini Helium for cyber, an AI model that coordinates subagents in parallel. Google said the model patched security vulnerabilities on CWE-Bench v2 nearly as well as its larger Neon model at half the cost.",
-   "takes": [
-    "Google launched Gemini Helium for cyber to automate defense tasks like vulnerability scanning and patching. It hits a 70.5% CWE-Bench v2 score at half the cost of Neon, but mandatory 30-day logging shows Google still fears agent misuse.",
-    "Google introduced Gemini Helium for cyber to run subagents in parallel for security tasks. They claim it cuts costs in half compared to Neon on CWE-Bench v2, but they didn't share exact token pricing or hardware requirements.",
-    "Synthetic benchmarks do not equal enterprise safety. Google announced Gemini Helium for cyber reached 70.5% on CWE-Bench v2, but it still requires strict approval and 30 days of logging."
-   ],
-   "lead": "take",
-   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_helium_cyber.png",
-   "ts": "2026-12-24T12:01:26.684923+00:00"
-  },
   "993c4b6cc67d4327": {
    "headline": "Anthropic bought 850,000 kg of physical books for training, filings show",
    "url": "https://36kr.com/newsflashes/4126178697845249?f=rss",
