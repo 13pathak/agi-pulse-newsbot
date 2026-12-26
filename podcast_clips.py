@@ -58,30 +58,35 @@ class RateLimited(ClipError):
 
 # ───────────────────────── download ─────────────────────────
 
-def yt_dlp_command(video_id: str, start: float, end: float, out: Path, cookies: str | None) -> list[str]:
+def yt_dlp_command(video_id: str, start: float, end: float, out: Path, cookies: str | None,
+                   whole: bool = False) -> list[str]:
+    """One section at 720p, or with `whole` the full video at up to 1080p (launch_demos.py)."""
     cmd = [sys.executable, "-m", "yt_dlp", "--no-progress", "--no-playlist",
-           "--js-runtimes", "node",
-           "-f", f"bv*[height<={HEIGHT}][ext=mp4]+ba[ext=m4a]/bv*[height<={HEIGHT}]+ba/b[height<={HEIGHT}]/b",
-           # No --force-keyframes-at-cuts: it re-encodes during the download (slow on a runner).
-           # The section may then start a few seconds early; snapping to sentences absorbs that.
-           "--download-sections", f"*{start:.0f}-{end:.0f}",
-           "--merge-output-format", "mp4", "-o", str(out)]
+           "--js-runtimes", "node", "--merge-output-format", "mp4", "-o", str(out)]
     if cookies:
         cmd += ["--cookies", cookies]
-    return cmd + [f"https://www.youtube.com/watch?v={video_id}"]
+    link = f"https://www.youtube.com/watch?v={video_id}"
+    if whole:   # res counts the shorter side, so vertical videos get 1080 x 1920
+        return cmd + ["-S", "res:1080,ext:mp4:m4a", link]
+    cmd += ["-f", f"bv*[height<={HEIGHT}][ext=mp4]+ba[ext=m4a]/bv*[height<={HEIGHT}]+ba/b[height<={HEIGHT}]/b",
+           # No --force-keyframes-at-cuts: it re-encodes during the download (slow on a runner).
+           # The section may then start a few seconds early; snapping to sentences absorbs that.
+           "--download-sections", f"*{start:.0f}-{end:.0f}"]
+    return cmd + [link]
 
 
-def download(video_id: str, start: float, end: float, workdir: Path, cookies: str | None, run=subprocess.run) -> Path:
+def download(video_id: str, start: float, end: float, workdir: Path, cookies: str | None, run=subprocess.run,
+             whole: bool = False) -> Path:
     """Download one section. Downloads sometimes stall (in testing, the same section took 67 s
     in one run and over 7 minutes in another), so a stalled one is started again once."""
     try:
-        return download_once(video_id, start, end, workdir, cookies, run)
+        return download_once(video_id, start, end, workdir, cookies, run, whole)
     except DownloadStalled:
         log.warning("download stalled; trying once more")
         for leftover in workdir.glob(f"section-{int(start)}*"):
             leftover.unlink(missing_ok=True)
         try:
-            return download_once(video_id, start, end, workdir, cookies, run)
+            return download_once(video_id, start, end, workdir, cookies, run, whole)
         except DownloadStalled as e:
             raise ClipError("The download stalled twice.") from e
 
@@ -90,11 +95,12 @@ class DownloadStalled(ClipError):
     pass
 
 
-def download_once(video_id: str, start: float, end: float, workdir: Path, cookies: str | None, run) -> Path:
+def download_once(video_id: str, start: float, end: float, workdir: Path, cookies: str | None, run,
+                  whole: bool = False) -> Path:
     out = workdir / f"section-{int(start)}.mp4"
     began = time.monotonic()
     try:
-        done = run(yt_dlp_command(video_id, start, end, out, cookies), capture_output=True, text=True,
+        done = run(yt_dlp_command(video_id, start, end, out, cookies, whole), capture_output=True, text=True,
                    timeout=DOWNLOAD_TIMEOUT)
     except subprocess.TimeoutExpired as e:
         output = (e.stderr or e.output or b"")
@@ -145,7 +151,8 @@ def audio_samples(path: Path, run=subprocess.run):
 
 
 def transcribe(path: Path) -> list[dict]:
-    """Words with times (seconds from the start of the file)."""
+    """Words with times (seconds from the start of the file). Don't give the model the title as
+    an initial_prompt to help with names: in testing that silently lost 24 s of narration."""
     global _model
     if _model is None:
         from faster_whisper import WhisperModel   # heavy import; only on the clip path
@@ -158,23 +165,24 @@ def transcribe(path: Path) -> list[dict]:
 SENTENCE_END = re.compile(r"[.?!][\"'”’)]*$")
 
 
-def snap(words: list[dict], start: float, end: float) -> tuple[float, float]:
+def snap(words: list[dict], start: float, end: float, min_len: float = MIN_LEN, max_len: float = MAX_LEN,
+         reach: float = SNAP_RANGE) -> tuple[float, float]:
     """Move start to the first word of a sentence and end to the last word of one,
-    each within SNAP_RANGE seconds; keep the clip MIN_LEN-MAX_LEN long."""
+    each within `reach` seconds; keep the clip min_len-max_len long."""
     if not words:
         return start, end
     starts = [w["start"] for i, w in enumerate(words) if i == 0 or SENTENCE_END.search(words[i - 1]["text"])]
     ends = [w["end"] for w in words if SENTENCE_END.search(w["text"])]
 
     def nearest(options, target):
-        near = [t for t in options if abs(t - target) <= SNAP_RANGE]
+        near = [t for t in options if abs(t - target) <= reach]
         return min(near, key=lambda t: abs(t - target)) if near else None
 
     new_start = nearest(starts, start)
-    new_end = nearest([t for t in ends if t > (new_start if new_start is not None else start) + MIN_LEN], end)
+    new_end = nearest([t for t in ends if t > (new_start if new_start is not None else start) + min_len], end)
     s = start if new_start is None else max(0.0, new_start - 0.15)
     e = end if new_end is None else new_end + 0.35
-    if not MIN_LEN <= e - s <= MAX_LEN:
+    if not min_len <= e - s <= max_len:
         return start, end
     return s, e
 
@@ -228,8 +236,8 @@ def ass_time(t: float) -> str:
     return f"{h}:{m:02d}:{s:02d}.{cs:02d}"
 
 
-def ass_file(lines: list[dict], width: int, height: int) -> str:
-    size = max(28, height // 14)
+def ass_file(lines: list[dict], width: int, height: int, size: int = 0) -> str:
+    size = size or max(28, height // 14)
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {width}

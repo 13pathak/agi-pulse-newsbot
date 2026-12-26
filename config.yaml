@@ -92,6 +92,49 @@ recap:
   brand: "AI NEWS TODAY"   # small label at the top of every card
   handle: ""               # e.g. "@yourhandle": shown on the closing card
 
+# Launch demos (LAUNCH_DEMOS.md): when a lab or robot maker below posts a video of something new
+# working, the best 20-60 seconds arrive in Telegram as a clip with a ready-made post.
+launch_demos:
+  enabled: false
+  max_per_day: 6           # clips per IST day, the best-scored first
+  max_per_channel: 2       # of those, at most this many from one channel
+  min_gap_minutes: 45      # wait between clips: YouTube blocks bursts of downloads
+  min_score: 7             # Gemini's 1-10 "worth watching" score, judged from the title
+  max_minutes: 15          # longer uploads are skipped (podcasts.yaml covers 20 minutes and up)
+  link_minutes: 8          # a YouTube link you send the bot counts as a demo up to this length;
+                           # longer ones get podcast moments as before
+  max_age_hours: 48        # only videos published in the last two days
+  uploads_per_channel: 5   # latest uploads looked at per channel each run
+  model: "gemini-3.6-flash"   # watches the videos: 2 calls per clip; the usual fallbacks follow
+  # The @name in the channel's URL. After editing, run "Actions -> AGI Pulse NewsBot ->
+  # Run workflow -> check-demos" to confirm every channel is found and is the right one.
+  channels:
+    # Labs
+    - "@OpenAI"
+    - "@claude"
+    - "@anthropic-ai"
+    - "@googledeepmind"
+    - "@GoogleGemini"
+    - "@GoogleLabs"
+    - "@GoogleDevelopers"
+    - "@aiatmeta"
+    - "@SarvamAI"
+    # Robots
+    - "@figureai"
+    - "@BostonDynamics"
+    - "@UnitreeRobotics"
+    - "@physicalintelligence"
+    - "@1X-tech"
+    - "@AgilityRobotics"
+    # Video, voice and coding tools
+    - "@RunwayML"
+    - "@LumaLabsAI"
+    - "@Kling_AI"
+    - "@pika_labs"
+    - "@midjourney"
+    - "@ElevenLabs"
+    - "@cognition-labs"
+
 # What's hot (TRENDING.md): once a day, the AI topics tech people are discussing on
 # Hacker News and Hugging Face (and Reddit, with a Monid key), with posts written from
 # each topic's page.

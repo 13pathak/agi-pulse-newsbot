@@ -31,6 +31,7 @@ On Windows set `PYTHONUTF8=1` first, or printing Chinese headlines crashes.
 | `newsbot.py` | sources, filtering, Gemini ranking, queue, Telegram delivery |
 | `article_details.py` | takes and detail packs from the full article |
 | `podcast_watch.py`, `podcast_moments.py`, `podcast_clips.py` | podcast episodes to subtitled clips |
+| `launch_demos.py` | labs' new demo videos to one 20–60 second clip each |
 | `daily_recap.py`, `trending.py` | evening recap video, What's hot |
 | `x_poster.py`, `x_signals.py` | the optional X queue and reader |
 | `config.yaml` | every setting and source; change behaviour here before changing code |

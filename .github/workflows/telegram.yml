@@ -7,11 +7,11 @@ on:
   workflow_dispatch:
     inputs:
       url:
-        description: "Article link: sends a detail pack. YouTube link: sends podcast moments"
+        description: "Article link: sends a detail pack. YouTube link: sends podcast moments, or one clip of a short demo"
         required: false
         default: ""
       mode:
-        description: "YouTube only: 'print' logs moments instead of sending, 'probe' logs Gemini's raw reply for the first part, 'clip:START-END' cuts one clip (seconds) and sends nothing"
+        description: "YouTube only: 'print' logs moments instead of sending, 'probe' logs Gemini's raw reply for the first part, 'clip:START-END' cuts one clip (seconds) and sends nothing, 'demo' sends the best part of a launch demo, 'demo-print' only logs it"
         required: false
         default: ""
 
@@ -61,7 +61,7 @@ jobs:
             echo "No YT_COOKIES secret: YouTube will likely refuse the clip downloads."
           fi
 
-      - name: Send detail pack or podcast moments
+      - name: Send detail pack, podcast moments or launch demo
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}   # optional: fallback when Gemini is busy
@@ -78,6 +78,17 @@ jobs:
               if [[ "$MODE" == clip:* ]]; then   # test one clip, e.g. clip:1461-1527; sends nothing
                 range="${MODE#clip:}"
                 time python podcast_clips.py --url "$DETAILS_URL" --start "${range%-*}" --end "${range#*-}" --out "$RUNNER_TEMP"
+                exit $?
+              fi
+              # Launch demos (LAUNCH_DEMOS.md): started by the watcher, or a short video you sent.
+              asked=""
+              if [ -z "$MODE" ] && python launch_demos.py --url "$DETAILS_URL" --claims; then
+                MODE=demo; asked=--asked
+              fi
+              if [[ "$MODE" == demo || "$MODE" == demo-print ]]; then
+                export WHISPER_MODEL=small.en   # better at product names, and clips are short
+                [ "$MODE" = demo-print ] && asked=--print
+                python launch_demos.py --url "$DETAILS_URL" $asked
                 exit $?
               fi
               python podcast_moments.py --url "$DETAILS_URL" ${MODE:+--$MODE} $([ -z "$MODE" ] && echo --clips) ;;

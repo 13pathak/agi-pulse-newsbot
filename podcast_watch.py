@@ -155,7 +155,7 @@ def fresh_uploads(state: dict, channels: list[dict], settings: dict, now: dateti
                 continue
             state["channels"][handle] = resolved or {"missing": now.date().isoformat()}
             if not resolved:
-                log.warning("%s: no such YouTube channel; fix it in podcasts.yaml", handle)
+                log.warning("%s: no such YouTube channel; fix it in the channel list", handle)
                 continue
             known = resolved
         try:
