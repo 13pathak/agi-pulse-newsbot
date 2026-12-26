@@ -52,6 +52,10 @@ REST = timedelta(hours=3)    # after YouTube limits this connection, which is al
 NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)   # no console flash from the scheduled task
 
 
+# YouTube refusing this connection, not this video: stop, and rest.
+BLOCKED = (pc.RateLimited, pc.SignInRequired)
+
+
 class StoreError(Exception):
     """GitHub couldn't be reached or refused."""
 
@@ -291,12 +295,12 @@ def update_yt_dlp(notes: dict, now: datetime) -> bool:
 
 
 def fetch(video_id: str, sections: list, whole: bool, folder: Path) -> tuple[dict[int, Path], str]:
-    """Download sections. Returns what arrived and the last problem; a rate limit is raised."""
+    """Download sections. Returns what arrived and the last problem; a block is raised."""
     got, problem = {}, ""
     for start, end in sections:
         try:
             got[int(start)] = pc.download(video_id, start, end, folder, None, run=quiet_run, whole=whole)
-        except pc.RateLimited:
+        except BLOCKED:
             raise
         except pc.ClipError as e:
             problem = str(e)
@@ -318,11 +322,16 @@ def do_job(key: str, file: dict, files: list[dict], store: Store, notes: dict, n
         got, problem = fetch(video_id, missing, whole, Path(tmp))
         if len(got) < len(missing) and update_yt_dlp(notes, now):
             got, problem = fetch(video_id, missing, whole, Path(tmp))
-        for start, path in got.items():
-            began = time.monotonic()
-            with open(path, "rb") as video:
-                store.put(f"video-{key}-{start}.mp4", video, "video/mp4")
-            log.info("%s: uploaded %.0f MB in %.0fs", key, path.stat().st_size / 1e6, time.monotonic() - began)
+        for start, path in list(got.items()):
+            began, size = time.monotonic(), path.stat().st_size / 1e6
+            try:
+                with open(path, "rb") as video:
+                    store.put(f"video-{key}-{start}.mp4", video, "video/mp4")
+            except StoreError as e:     # counts as a try, or it would be downloaded again all day
+                del got[start]
+                problem = f"the upload of {size:.0f} MB failed: {e}"
+                continue
+            log.info("%s: uploaded %.0f MB in %.0fs", key, size, time.monotonic() - began)
     tries = notes.setdefault("tries", {})
     if len(got) < len(missing):
         tries[key] = tries.get(key, 0) + 1
@@ -357,7 +366,7 @@ def work(store: Store | None = None, now: datetime | None = None, notes_path: Pa
             except StoreError as e:        # one job's trouble must not stop the others
                 log.warning("%s: %s", job_key(file), e)
                 code = 1
-    except pc.RateLimited as e:
+    except BLOCKED as e:
         notes["rest_until"] = (now + REST).isoformat()
         log.warning("%s; leaving YouTube alone for %d hours", e, REST.seconds // 3600)
         code = 1

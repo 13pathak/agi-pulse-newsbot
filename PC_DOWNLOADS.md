@@ -18,7 +18,7 @@ for [launch demos](LAUNCH_DEMOS.md) and [podcast clips](PODCAST_MOMENTS.md), and
 - **PC off or asleep:** jobs wait. The task never wakes the PC. After `wait_hours` (12), a launch
   demo arrives as its post with a link to the right moment, and a podcast gets a short note. The
   podcast moments themselves always arrive straight away.
-- **YouTube limits your connection:** the PC leaves YouTube alone for 3 hours, because it is the
+- **YouTube limits your connection, or asks it to prove it isn't a bot:** the PC leaves YouTube alone for 3 hours, because it is the
   connection you watch on too. Jobs wait.
 - **A download fails:** it is tried on three visits, then finished the same way, with the reason.
 
@@ -49,6 +49,9 @@ powershell -ExecutionPolicy Bypass -File pc_downloads_task.ps1
 
 It creates the Python environment and registers the task "AGI Pulse PC downloads". Running it again
 updates both. Then set `pc_downloads: enabled: true` in `config.yaml`.
+
+The task runs the code in this folder as it is at that moment. If you switch to another branch or
+leave an edit half done here, the next visit uses that.
 
 ## Checking and troubleshooting
 

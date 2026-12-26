@@ -207,11 +207,12 @@ def test_updates_happen_once_a_day_and_never_outside_the_own_environment(monkeyp
     assert len(ran) == 1 and pcd.update_yt_dlp(notes, NOW + timedelta(days=1))
 
 
-def test_a_rate_limit_ends_the_visit_and_leaves_youtube_alone_for_hours(monkeypatch, tmp_path):
+@pytest.mark.parametrize("block", [pc.RateLimited("HTTP 429"), pc.SignInRequired("YouTube asked to sign in")])
+def test_a_block_ends_the_visit_and_leaves_youtube_alone_for_hours(monkeypatch, tmp_path, block):
     github = FakeGitHub()
     ask_demo(github)
     pcd.ask("podcast", VID, [[0, 60], [100, 160]], {}, store=store(github))
-    calls = downloads(monkeypatch, pc.RateLimited("HTTP 429"))
+    calls = downloads(monkeypatch, block)
     monkeypatch.setattr(pcd, "update_yt_dlp", lambda *a: pytest.fail("an update doesn't help here"))
     visit(github, tmp_path)
     visit(github, tmp_path, NOW + timedelta(minutes=10))
@@ -219,6 +220,22 @@ def test_a_rate_limit_ends_the_visit_and_leaves_youtube_alone_for_hours(monkeypa
     calls = downloads(monkeypatch)
     visit(github, tmp_path, NOW + timedelta(hours=4))
     assert len(calls) == 3 and len(github.started) == 2      # and then both jobs are done
+
+
+def test_failed_uploads_do_not_download_the_video_all_day(monkeypatch, tmp_path):
+    github, calls = FakeGitHub(), downloads(monkeypatch)
+    ask_demo(github)
+    real_put = pcd.Store.put
+
+    def put(self, name, *args):
+        if name.startswith("video-"):
+            raise pcd.StoreError("GitHub: ReadTimeout")
+        real_put(self, name, *args)
+    monkeypatch.setattr(pcd.Store, "put", put)
+    for n in range(8):
+        visit(github, tmp_path, NOW + timedelta(minutes=10 * n))
+    assert len(calls) == pcd.MAX_TRIES
+    assert "upload" in json.loads(next(iter(github.files.values()))["content"])["problem"] and github.started
 
 
 def test_only_missing_sections_are_downloaded_again(monkeypatch, tmp_path):
