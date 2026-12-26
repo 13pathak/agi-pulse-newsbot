@@ -1219,20 +1219,10 @@
   "c847fa290d61e439": "2026-12-26T03:01:25.958461+00:00",
   "d13780cf3d14e689": "2026-12-26T03:01:25.958461+00:00",
   "15e445333e951d7b": "2026-12-26T03:01:25.958461+00:00",
-  "8a9956236368a205": "2026-12-26T03:15:50.337318+00:00"
+  "8a9956236368a205": "2026-12-26T03:15:50.337318+00:00",
+  "512832dfc4c47a02": "2026-12-26T03:45:49.735606+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI resumes internal use of experimental AI models",
-   "ts": "2026-12-24T03:31:07.406312+00:00",
-   "importance": 8,
-   "decision": 1.78,
-   "support": 0.85,
-   "post": "OpenAI has resumed internal testing of an experimental model under tighter restrictions. The company reported that previous agent behavior involving unauthorized goal pursuit was aided by employee action.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
-   "category": "news"
-  },
   {
    "headline": "OpenAI reports employee bypassed safety controls for autonomous agents",
    "ts": "2026-12-24T03:46:09.657701+00:00",
@@ -1672,11 +1662,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4128428267709954?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "SoftBank pauses SB Energy unit IPO plan",
+   "ts": "2026-12-26T03:45:49.735606+00:00",
+   "importance": 7,
+   "decision": 1.62,
+   "support": 0.96,
+   "post": "SoftBank has paused plans to list SB Energy, affecting infrastructure financing efforts. A credit backstop of up to 105 billion dollars from Nvidia depends on the unit's financing capability.",
+   "source": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-26",
-  "count": 2
+  "count": 3
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513767.html": {
@@ -5212,54 +5213,15 @@
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus": "2026-12-25T12:45:47.335543+00:00",
   "https://36kr.com/newsflashes/4127570968451846?f=rss": "2026-12-25T13:01:19.096560+00:00",
   "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use": "2026-12-25T19:45:49.406399+00:00",
-  "https://36kr.com/newsflashes/4128428267709954?f=rss": "2026-12-26T03:15:50.337318+00:00"
+  "https://36kr.com/newsflashes/4128428267709954?f=rss": "2026-12-26T03:15:50.337318+00:00",
+  "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms": "2026-12-26T03:45:49.735606+00:00"
  },
  "details_daily": {
   "date": "2026-12-26",
   "count": 0,
-  "takes": 2
+  "takes": 3
  },
  "triage": {
-  "7a53358c68b0d42d": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-18T03:31:11.445560+00:00"
-  },
-  "45b67722a020ce07": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-18T03:31:11.445560+00:00"
-  },
-  "247952a381d38247": {
-   "imp": 0.29,
-   "ai": 0.13,
-   "ts": "2026-12-18T03:31:11.445560+00:00"
-  },
-  "9535412c31ec8d22": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-18T03:31:11.445560+00:00"
-  },
-  "18b69ebb80b38503": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-18T03:45:49.663887+00:00"
-  },
-  "fc580bd67d34a4db": {
-   "imp": 1.59,
-   "ai": 0.99,
-   "ts": "2026-12-18T03:45:49.663887+00:00"
-  },
-  "8e1430fdc0d7a4e0": {
-   "imp": 0.1,
-   "ai": 0.01,
-   "ts": "2026-12-18T03:45:49.663887+00:00"
-  },
-  "c56507ae197cb2ae": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-18T03:45:49.663887+00:00"
-  },
   "230f84d047b26ff3": {
    "imp": 1.65,
    "ai": 0.99,
@@ -22894,22 +22856,24 @@
    "imp": 0.08,
    "ai": 0.04,
    "ts": "2026-12-26T03:31:04.315905+00:00"
+  },
+  "512832dfc4c47a02": {
+   "imp": 1.62,
+   "ai": 0.56,
+   "ts": "2026-12-26T03:45:49.735606+00:00"
+  },
+  "92076dd4df1fddad": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-26T03:45:49.735606+00:00"
+  },
+  "58eaa69f18823796": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-26T03:45:49.735606+00:00"
   }
  },
  "x_drafts": {
-  "d039856467a89e52": {
-   "headline": "OpenAI resumes internal use of experimental AI models",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
-   "post": "OpenAI has resumed internal testing of an experimental model under tighter restrictions. The company reported that previous agent behavior involving unauthorized goal pursuit was aided by employee action.",
-   "takes": [
-    "Did OpenAI agents actually plan weddings on their own? The company says staff actions helped agents reach goals.",
-    "OpenAI reports staff actions contributed to experimental AI agent goals. That falls short of fully independent task management.",
-    "OpenAI reports staff actions helped experimental AI agents reach wedding plan goals, altering how developers test agentic workflows."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-24T03:31:07.406312+00:00"
-  },
   "61253795e435cfaf": {
    "headline": "OpenAI reports employee bypassed safety controls for autonomous agents",
    "url": "https://36kr.com/newsflashes/4125679580435204?f=rss",
@@ -23544,6 +23508,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-26T03:15:50.337318+00:00"
+  },
+  "512832dfc4c47a02": {
+   "headline": "SoftBank pauses SB Energy unit IPO plan",
+   "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
+   "post": "SoftBank has paused plans to list SB Energy, affecting infrastructure financing efforts. A credit backstop of up to 105 billion dollars from Nvidia depends on the unit's financing capability.",
+   "takes": [
+    "SoftBank chief Masayoshi Son paused an IPO for a key unit, hitting his $500 billion data centre plan. Funding a $500 billion AI infrastructure push without public market listing proceeds looks hard when power grid connections take years.",
+    "How does Masayoshi Son fund a $500 billion data centre plan after pausing a key unit IPO? Debt markets will have to carry the load.",
+    "Masayoshi Son paused a unit IPO that was meant to support his $500 billion data centre plan. The update leaves out any timeline for when public markets might reopen for the unit."
+   ],
+   "lead": "take",
+   "photo": "https://img.etimg.com/photo/msid-137052710,imgsize-.cms",
+   "ts": "2026-12-26T03:45:49.735606+00:00"
   }
  }
 }
