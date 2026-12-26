@@ -67,7 +67,7 @@ Longer links get [podcast moments](PODCAST_MOMENTS.md), as before. The bot's fir
 
 | Setting | Default | Meaning |
 |---|---|---|
-| `enabled` | `false` | `false` turns off the watcher and the handling of short links |
+| `enabled` | `true` | `false` turns off the watcher and the handling of short links |
 | `max_per_day` | `6` | clips per IST day, best score first |
 | `max_per_channel` | `2` | of those, at most this many from one channel |
 | `min_gap_minutes` | `45` | wait between two clips |

@@ -95,7 +95,7 @@ recap:
 # Launch demos (LAUNCH_DEMOS.md): when a lab or robot maker below posts a video of something new
 # working, the best 20-60 seconds arrive in Telegram as a clip with a ready-made post.
 launch_demos:
-  enabled: false
+  enabled: true
   max_per_day: 6           # clips per IST day, the best-scored first
   max_per_channel: 2       # of those, at most this many from one channel
   min_gap_minutes: 45      # wait between clips: YouTube blocks bursts of downloads
