@@ -250,6 +250,7 @@ newsbot.py                    the bot: sources, filtering, Gemini, Telegram
 config.yaml                   settings, persona, keywords and sources
 daily_recap.py                daily recap video (DAILY_RECAP.md)
 launch_demos.py               clips of labs' demo videos (LAUNCH_DEMOS.md)
+pc_downloads.py               your PC downloads the videos for clips (PC_DOWNLOADS.md)
 trending.py                   daily What's hot message (TRENDING.md)
 state/state.json              seen items, pending drafts and recent headlines (committed by the workflow)
 state/recap.json              day of the last recap video (committed by the workflow)

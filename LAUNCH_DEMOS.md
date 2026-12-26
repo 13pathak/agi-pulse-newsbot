@@ -58,9 +58,9 @@ Longer links get [podcast moments](PODCAST_MOMENTS.md), as before. The bot's fir
 
 ## When something fails
 
-- **YouTube refuses the download** (expired cookies): you still get the post, with a link to the
-  right moment in the video. The cookies are the same `YT_COOKIES` secret the podcast clips use;
-  see [YouTube cookies](PODCAST_MOMENTS.md#youtube-cookies-needed-on-github).
+- **The video can't be downloaded:** you still get the post, with a link to the right moment in the
+  video. Your PC does the downloading ([PC downloads](PC_DOWNLOADS.md)), so this happens when it
+  has been off for 12 hours.
 - **Gemini is busy:** a short message says so. Send the link to try again.
 
 ## Settings (`config.yaml` → `launch_demos`)

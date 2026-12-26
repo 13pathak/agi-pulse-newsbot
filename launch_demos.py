@@ -35,6 +35,7 @@ import requests
 
 import article_details as ad
 import newsbot as nb
+import pc_downloads
 import podcast_clips as pc
 import podcast_moments as pm
 import podcast_watch as pw
@@ -572,9 +573,9 @@ def clip_problem(error: Exception) -> str:
 
 
 def run_one(url: str, asked: bool = False, print_only: bool = False, out_dir: Path | None = None) -> int:
-    """Watch, cut and send one demo. `asked`: the owner sent the link, so always answer."""
+    """Watch one demo and choose the clip; then cut and send it, or leave the download to the
+    owner's PC. `asked`: the owner sent the link, so always answer."""
     config = nb.load_config()
-    news = config["settings"]
     token, chat_id = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     gemini_key, youtube_key = os.environ.get("GEMINI_API_KEY"), os.environ.get("YOUTUBE_API_KEY")
     send = bool(token and chat_id) and not print_only
@@ -593,9 +594,7 @@ def run_one(url: str, asked: bool = False, print_only: bool = False, out_dir: Pa
             raise DemoError("GEMINI_API_KEY is not set")
         video = pm.episode_info(video_id, youtube_key)
         title = video["title"]
-        # Not the podcasts' model first: the lite one misread clips in testing, and a demo is two calls.
-        models = list(dict.fromkeys([load_settings(config)["model"], *pm.video_models(news)]))
-        pick = choose_clip(video, gemini_key, models)
+        pick = choose_clip(video, gemini_key, demo_models(config))
     except (DemoError, pm.MomentsError) as e:
         tell(f"⚠️ No clip of the demo {html.escape(title or url)}: {html.escape(str(e))} "
              "Send me the link again later to retry.")
@@ -605,10 +604,32 @@ def run_one(url: str, asked: bool = False, print_only: bool = False, out_dir: Pa
         if asked:
             tell(f"No demo to clip in {html.escape(title)}: nothing in it shows the product working.")
         return 0
+    if send and pc_downloads.enabled(config):
+        try:
+            pc_downloads.ask("demo", video_id, [(0, video["duration"])], {"video": video, "pick": pick}, whole=True)
+            return 0
+        except pc_downloads.StoreError as e:
+            log.warning("couldn't leave the job for the PC (%s); downloading here", e)
+    return finish(video, pick, print_only, out_dir)
+
+
+def demo_models(config: dict) -> list[str]:
+    """Not the podcasts' model first: the lite one misread clips in testing, and a demo is two calls."""
+    return list(dict.fromkeys([load_settings(config)["model"], *pm.video_models(config["settings"])]))
+
+
+def finish(video: dict, pick: dict, print_only: bool = False, out_dir: Path | None = None, problem: str = "") -> int:
+    """Cut the chosen clip, check the post against it and send it. With `problem` (why there is
+    no video), or when the cut fails, the post and the link go out as text."""
+    config = nb.load_config()
+    token, chat_id = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    send = bool(token and chat_id) and not print_only
+    gemini_key = os.environ.get("GEMINI_API_KEY", "")
     tag = tag_for(video["channel"], config.get("x_handles") or {})
     with tempfile.TemporaryDirectory(prefix="demo-") as tmp:
-        clip, problem = None, pc.tools_ready()
-        problem = problem and f"this machine is missing {problem}"
+        clip = None
+        if not problem and (missing := pc.tools_ready()):
+            problem = f"this machine is missing {missing}"
         if not problem:
             try:
                 clip = make_clip(video, pick, Path(tmp), os.environ.get("YT_COOKIES_FILE"))
@@ -620,7 +641,7 @@ def run_one(url: str, asked: bool = False, print_only: bool = False, out_dir: Pa
         transcript = clip["transcript"] if clip else ""
         if clip:   # after the cut, so the clip that is checked is the one that is sent
             pick = {**pick, "start": clip["start"], "end": clip["end"]}
-        pick = second_look(video, pick, transcript, gemini_key, models)
+        pick = second_look(video, pick, transcript, gemini_key, demo_models(config))
         notes = warnings(video, pick, transcript)
         if clip and send:
             caption, buttons = message(video, pick, (clip["start"], clip["end"]), notes, tag,

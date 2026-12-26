@@ -582,7 +582,8 @@ def main(argv=None) -> int:
     ap.add_argument("--clips", action="store_true", help="also cut and send a video clip per moment (stage 2)")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
-    settings = nb.load_config()["settings"]
+    config = nb.load_config()
+    settings = config["settings"]
     token, chat_id = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     gemini_key, youtube_key = os.environ.get("GEMINI_API_KEY"), os.environ.get("YOUTUBE_API_KEY")
     send = bool(token and chat_id) and not (args.print_only or args.probe)
@@ -608,7 +609,14 @@ def main(argv=None) -> int:
     nb.send_telegram(token, chat_id, text, keyboard)
     log.info("podcast moments sent")
     if args.clips and result["moments"]:
+        import pc_downloads
         import podcast_clips as pc
+        if pc_downloads.enabled(config):      # the owner's PC downloads; a later run cuts and sends
+            try:
+                pc_downloads.ask("podcast", video_id, [pc.section_of(m) for m in result["moments"]], {"result": result})
+                return 0
+            except pc_downloads.StoreError as e:
+                log.warning("couldn't leave the job for the PC (%s); downloading here", e)
         notify = lambda message: nb.send_telegram(token, chat_id, html.escape(message), [])
         if missing := pc.tools_ready():
             log.warning("no clips: missing %s", missing)

@@ -135,6 +135,12 @@ launch_demos:
     - "@ElevenLabs"
     - "@cognition-labs"
 
+# PC downloads (PC_DOWNLOADS.md): YouTube refuses GitHub's servers, so your PC downloads the
+# videos for launch demos and podcast clips and hands them to GitHub in a private draft release.
+pc_downloads:
+  enabled: false           # false = GitHub downloads by itself, with the YT_COOKIES secret
+  wait_hours: 12           # PC off for longer: you get the post and a link instead of a clip
+
 # What's hot (TRENDING.md): once a day, the AI topics tech people are discussing on
 # Hacker News and Hugging Face (and Reddit, with a Monid key), with posts written from
 # each topic's page.

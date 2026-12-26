@@ -14,7 +14,7 @@ on:
 
 permissions:
   contents: write   # lets the bot save state/state.json back to the repo
-  actions: write    # lets the podcast watchlist and launch demos start the "Telegram requests" workflow
+  actions: write    # lets the podcast watchlist, launch demos and PC downloads start the "Telegram requests" workflow
 
 concurrency:
   group: newsbot
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 36   # 20 + the launch demos, daily recap and what's hot steps; a timeout would skip Save state
+    timeout-minutes: 38   # 20 + the launch demos, PC downloads, daily recap and what's hot steps; a timeout would skip Save state
     steps:
       - uses: actions/checkout@v4
 
@@ -165,6 +165,15 @@ jobs:
           else
             python launch_demos.py
           fi
+
+      - name: PC downloads
+        # Jobs your PC never got to are finished without a video (PC_DOWNLOADS.md).
+        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '') }}
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python pc_downloads.py --expire
 
       - name: Save state
         # Keep queued drafts and successful deliveries even if a later send fails.

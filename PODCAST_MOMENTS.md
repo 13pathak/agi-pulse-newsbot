@@ -80,7 +80,10 @@ After the moments message, the bot sends one MP4 per moment, ready to upload to 
   Every caption also says to check who is speaking, because the host is sometimes
   mistaken for the guest.
 
-### YouTube cookies (needed on GitHub)
+### YouTube cookies (only if your PC doesn't download)
+
+Your PC downloads the videos ([PC downloads](PC_DOWNLOADS.md)), which needs no cookies. The rest of
+this section matters only if you set `pc_downloads: enabled: false`.
 
 YouTube refuses downloads from GitHub's servers ("Sign in to confirm you're not a
 bot") unless the request carries cookies from a signed-in account. **Use a spare

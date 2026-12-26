@@ -39,6 +39,7 @@ TELEGRAM_VIDEO_LIMIT = 49_000_000   # bots may upload up to 50 MB
 CAPTION_LIMIT = 1024
 WHISPER_MODEL = os.environ.get("WHISPER_MODEL", "base.en")
 QUOTE_MATCH_MIN = 0.6       # share of the quote's words found in the clip's transcript
+PROVIDED: Path | None = None   # folder of sections the PC already downloaded (pc_downloads.py)
 DOWNLOAD_TIMEOUT = 240     # a stalled download is retried once; a normal one takes 1-2 min
 
 
@@ -79,6 +80,11 @@ def download(video_id: str, start: float, end: float, workdir: Path, cookies: st
              whole: bool = False) -> Path:
     """Download one section. Downloads sometimes stall (in testing, the same section took 67 s
     in one run and over 7 minutes in another), so a stalled one is started again once."""
+    if PROVIDED:
+        ready = PROVIDED / f"section-{int(start)}.mp4"
+        if not ready.exists():
+            raise ClipError("Your PC couldn't download this part.")
+        return Path(shutil.copy(ready, workdir))
     try:
         return download_once(video_id, start, end, workdir, cookies, run, whole)
     except DownloadStalled:
@@ -270,10 +276,15 @@ def cut(section: Path, start: float, end: float, subtitles: Path, out: Path, crf
     return out
 
 
+def section_of(moment: dict) -> tuple[float, float]:
+    """The part of the video to download for a moment."""
+    return max(0, moment["start"] - MARGIN), moment["end"] + MARGIN
+
+
 def make_clip(video_id: str, moment: dict, workdir: Path, cookies: str | None) -> dict:
     """Download, snap, subtitle and cut one moment. Returns the clip's details."""
-    section_start = max(0, moment["start"] - MARGIN)
-    section = download(video_id, section_start, moment["end"] + MARGIN, workdir, cookies)
+    section_start, section_end = section_of(moment)
+    section = download(video_id, section_start, section_end, workdir, cookies)
     info = probe(section)
     words = transcribe(section)
     target = (moment["start"] - section_start, min(moment["end"] - section_start, info["duration"]))
