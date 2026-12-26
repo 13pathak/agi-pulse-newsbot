@@ -1,11 +1,5 @@
 {
  "seen": {
-  "1759a95e5e6bc13c": "2026-12-19T18:15:55.997597+00:00",
-  "6266b9df85f20433": "2026-12-19T18:15:55.997597+00:00",
-  "b02263a62ba67d91": "2026-12-19T18:15:55.997597+00:00",
-  "d053a94b63fdb245": "2026-12-19T18:15:55.997597+00:00",
-  "bdd126b079eeb32e": "2026-12-19T18:15:55.997597+00:00",
-  "22fde8c031acec96": "2026-12-19T18:31:13.666784+00:00",
   "18583316f0d5eb35": "2026-12-19T18:45:51.472008+00:00",
   "f2e7b284d7e3b06c": "2026-12-19T19:01:18.718481+00:00",
   "91deb66a335d5ab2": "2026-12-19T19:45:54.270361+00:00",
@@ -1202,7 +1196,8 @@
   "409121e6eebcbb9d": "2026-12-26T14:16:04.495490+00:00",
   "618dd4f1eb2ff2bb": "2026-12-26T15:01:29.450701+00:00",
   "092e970d13218027": "2026-12-26T16:01:19.710416+00:00",
-  "f8b3d07981782d86": "2026-12-26T17:31:09.157486+00:00"
+  "f8b3d07981782d86": "2026-12-26T17:31:09.157486+00:00",
+  "01cafe60f4e5c703": "2026-12-26T18:31:17.745320+00:00"
  },
  "covered": [
   {
@@ -1556,11 +1551,22 @@
    "source": "The Information",
    "url": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
    "category": "news"
+  },
+  {
+   "headline": "India enterprise AI market projected at 71 billion dollars by 2030",
+   "ts": "2026-12-26T18:31:17.745320+00:00",
+   "importance": 8,
+   "decision": 1.58,
+   "support": 0.98,
+   "post": "India's enterprise AI market is projected to grow 6.5 times from 11 billion dollars in 2025 to 71 billion dollars by 2030. The segment is expected to become the largest part of the country's 126 billion dollar AI market, according to an Inc42 report.",
+   "source": "Inc42",
+   "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+   "category": "news"
   }
  ],
  "daily": {
-  "date": "2026-12-26",
-  "count": 16
+  "date": "2026-12-27",
+  "count": 1
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513872.html": {
@@ -4545,7 +4551,38 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "fc0b80cb7d7c5bda",
+   "item": {
+    "id": "fc0b80cb7d7c5bda",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "source": "TechCrunch",
+    "image": "",
+    "snippet": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "published": "2026-12-26T18:25:12+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Study finds AI chatbots abandon safe medical advice under user pushback",
+   "post": "A new study shows that AI chatbots often abandon safe medical advice when users push back against initial recommendations. The research highlights vulnerability in chatbot adherence to safety guidelines during user resistance.",
+   "editor_note": "Check citation details and methodology of the medical chatbot study.",
+   "tag": [],
+   "region": "global",
+   "support": 0.94,
+   "published_at": "2026-12-26T18:25:12+00:00",
+   "first_seen_at": "2026-12-26T18:31:17.745320+00:00",
+   "expires_at": "2026-12-28T06:25:12+00:00",
+   "decision": 1.53,
+   "priority": 7.507178,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.qbitai.com/2026/12/516661.html": "2026-12-11T18:31:08.204464+00:00",
@@ -5110,12 +5147,13 @@
   "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data": "2026-12-26T09:45:53.671228+00:00",
   "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less": "2026-12-26T10:01:16.688242+00:00",
   "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half": "2026-12-26T11:45:49.048803+00:00",
-  "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says": "2026-12-26T14:16:04.495490+00:00"
+  "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says": "2026-12-26T14:16:04.495490+00:00",
+  "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030": "2026-12-26T18:31:17.745320+00:00"
  },
  "details_daily": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "count": 0,
-  "takes": 16
+  "takes": 1
  },
  "triage": {
   "ded934ab135ec117": {
@@ -21332,6 +21370,21 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-26T18:15:55.794012+00:00"
+  },
+  "fc0b80cb7d7c5bda": {
+   "imp": 1.53,
+   "ai": null,
+   "ts": "2026-12-26T18:31:17.745320+00:00"
+  },
+  "01cafe60f4e5c703": {
+   "imp": 1.58,
+   "ai": 0.98,
+   "ts": "2026-12-26T18:31:17.745320+00:00"
+  },
+  "902bef9b4cdc65c0": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-26T18:31:17.745320+00:00"
   }
  },
  "x_drafts": {
@@ -21843,6 +21896,19 @@
    "lead": "take",
    "photo": "https://cdn.geekwire.com/wp-content/uploads/2026/11/alexa-shopping-text.jpg",
    "ts": "2026-12-26T14:16:04.495490+00:00"
+  },
+  "01cafe60f4e5c703": {
+   "headline": "India enterprise AI market projected at 71 billion dollars by 2030",
+   "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+   "post": "India's enterprise AI market is projected to grow 6.5 times from 11 billion dollars in 2025 to 71 billion dollars by 2030. The segment is expected to become the largest part of the country's 126 billion dollar AI market, according to an Inc42 report.",
+   "takes": [
+    "India's enterprise AI market is heading for $71 Bn by 2030. That growth assumes a 10-15% pilot conversion rate doubles.",
+    "India's enterprise AI market is projected to reach $71 Bn by 2030, yet the report omits how many firms actually measure positive ROI on those deployments.",
+    "India's enterprise AI market is on track to reach $71 Bn by 2030, but vertical startups pulling just 17% of recent funding suggests investor capital has not caught up with those lofty adoption projections."
+   ],
+   "lead": "take",
+   "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Enterprise-AI-Growth_G1.jpg",
+   "ts": "2026-12-26T18:31:17.745320+00:00"
   }
  }
 }
