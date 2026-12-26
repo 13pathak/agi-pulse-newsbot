@@ -1,10 +1,5 @@
 {
  "seen": {
-  "50cdc77e0ff71d74": "2026-12-19T05:01:41.561417+00:00",
-  "dd3e1e7a08f6091c": "2026-12-19T05:15:54.265033+00:00",
-  "93f7606366b5c552": "2026-12-19T05:15:54.265033+00:00",
-  "45fae64d34567231": "2026-12-19T05:15:54.265033+00:00",
-  "031a13893134667d": "2026-12-19T05:15:54.265033+00:00",
   "987823be0a0bf846": "2026-12-19T05:31:05.694416+00:00",
   "516ba151df3e2233": "2026-12-19T05:31:05.694416+00:00",
   "15ee484447e3a3ea": "2026-12-19T05:31:05.694416+00:00",
@@ -1217,17 +1212,6 @@
   "e115fe343a969d03": "2026-12-26T04:31:16.620670+00:00"
  },
  "covered": [
-  {
-   "headline": "Tencent Hunyuan releases and opens Hy4.1 flash model",
-   "ts": "2026-12-24T05:01:22.195416+00:00",
-   "importance": 8,
-   "decision": 2.0,
-   "support": 0.98,
-   "post": "Tencent released and open-sourced the Hunyuan Hy4.1 flash model. It maintains the API pricing of the previous version at 0.5 yuan per million input tokens.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4125741043339781?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Singapore brings criminal charges over chip smuggling probe",
    "ts": "2026-12-24T05:16:15.371868+00:00",
@@ -5218,26 +5202,6 @@
   "takes": 5
  },
  "triage": {
-  "e86c773126ef292a": {
-   "imp": 0.85,
-   "ai": null,
-   "ts": "2026-12-18T05:01:47.346670+00:00"
-  },
-  "3986244b13db8329": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-18T05:01:47.346670+00:00"
-  },
-  "d57fdb7bc90459af": {
-   "imp": 0.6,
-   "ai": 0.42,
-   "ts": "2026-12-18T05:01:47.346670+00:00"
-  },
-  "0de54caf2dcdd41c": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-18T05:01:47.346670+00:00"
-  },
   "b6a6a8ad0238df4e": {
    "imp": 0.35,
    "ai": 0.12,
@@ -22802,22 +22766,24 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-26T05:01:18.667263+00:00"
+  },
+  "77165f441fee217a": {
+   "imp": 0.37,
+   "ai": 0.31,
+   "ts": "2026-12-26T05:15:56.624862+00:00"
+  },
+  "1007031bd65a1a91": {
+   "imp": 0.16,
+   "ai": 0.04,
+   "ts": "2026-12-26T05:15:56.624862+00:00"
+  },
+  "aa5915f3ec0b87a3": {
+   "imp": 0.11,
+   "ai": 0.02,
+   "ts": "2026-12-26T05:15:56.624862+00:00"
   }
  },
  "x_drafts": {
-  "0f00d083a2da6761": {
-   "headline": "Tencent Hunyuan releases and opens Hy4.1 flash model",
-   "url": "https://36kr.com/newsflashes/4125741043339781?f=rss",
-   "post": "Tencent released and open-sourced the Hunyuan Hy4.1 flash model. It maintains the API pricing of the previous version at 0.5 yuan per million input tokens.",
-   "takes": [
-    "Tencent announced the open-source release of Hy4.1 flash with improved computer use skills. The release notes skipped any mention of parameter counts or hardware requirements.",
-    "Tencent kept API prices at 0.5 yuan per million input tokens for Hy4.1 flash while scaling up post-training. Real workloads rarely match the exact token distributions vendors test on.",
-    "Cheap cache hits matter more than raw speed here. Tencent set cached hits at 0.02 yuan per million tokens for Hy4.1 flash."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-24T05:01:22.195416+00:00"
-  },
   "a900512fed26ee14": {
    "headline": "Singapore brings criminal charges over chip smuggling probe",
    "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
