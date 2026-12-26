@@ -1,6 +1,5 @@
 {
  "seen": {
-  "41d93c085c7cf8bc": "2026-12-19T07:45:51.620460+00:00",
   "37a1fc86bf73c9d2": "2026-12-19T08:15:48.591630+00:00",
   "04daf4bc531c27af": "2026-12-19T08:15:48.591630+00:00",
   "64c74f6d1c05fc56": "2026-12-19T08:45:51.074493+00:00",
@@ -1208,7 +1207,9 @@
   "229848f6663e240f": "2026-12-26T07:45:51.527139+00:00",
   "b71b48ff9adc754e": "2026-12-26T07:45:51.527139+00:00",
   "4e7bf332ff97cfb4": "2026-12-26T07:45:51.527139+00:00",
-  "2dd57b3e56cf3de5": "2026-12-26T07:45:51.527139+00:00"
+  "2dd57b3e56cf3de5": "2026-12-26T07:45:51.527139+00:00",
+  "052a2f33638f2292": "2026-12-26T08:01:20.818517+00:00",
+  "7223e14357750164": "2026-12-26T08:01:20.818517+00:00"
  },
  "covered": [
   {
@@ -1584,11 +1585,22 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.35524",
    "category": "paper"
+  },
+  {
+   "headline": "Project Cale isolates 3B reasoning core from Alibaba Qwen model",
+   "ts": "2026-12-26T08:01:20.818517+00:00",
+   "importance": 7,
+   "decision": 1.65,
+   "support": 0.96,
+   "post": "Project Cale researchers isolated a 3-billion-parameter core from Alibaba's 35-billion Qwen model without retraining. Removing 97% of mixture-of-experts neurons preserved logic and tool use, though the model lost factual knowledge.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-26",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513824.html": {
@@ -5129,69 +5141,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports": "2026-12-26T04:15:55.049504+00:00",
   "https://36kr.com/newsflashes/4128555985692419?f=rss": "2026-12-26T04:31:16.620670+00:00",
   "https://36kr.com/newsflashes/4128539175167752?f=rss": "2026-12-26T05:45:53.014609+00:00",
-  "https://arxiv.org/abs/2612.35524": "2026-12-26T06:31:13.279014+00:00"
+  "https://arxiv.org/abs/2612.35524": "2026-12-26T06:31:13.279014+00:00",
+  "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact": "2026-12-26T08:01:20.818517+00:00"
  },
  "details_daily": {
   "date": "2026-12-26",
   "count": 0,
-  "takes": 7
+  "takes": 8
  },
  "triage": {
-  "230a3c758d0b74e0": {
-   "imp": 0.88,
-   "ai": 0.59,
-   "ts": "2026-12-18T07:45:57.393537+00:00"
-  },
-  "db48fee58791a680": {
-   "imp": 1.86,
-   "ai": 0.99,
-   "ts": "2026-12-18T07:45:57.393537+00:00"
-  },
-  "24ad0c2004e3b6f1": {
-   "imp": 1.16,
-   "ai": null,
-   "ts": "2026-12-18T07:45:57.393537+00:00"
-  },
-  "2f1b55f0ee889ddd": {
-   "imp": 0.06,
-   "ai": 0.02,
-   "ts": "2026-12-18T07:45:57.393537+00:00"
-  },
-  "56a30d2ce91462a2": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-18T07:45:57.393537+00:00"
-  },
-  "c8a3f5d4401d0184": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-18T07:45:57.393537+00:00"
-  },
-  "bd4abb53bede6128": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-18T07:45:57.393537+00:00"
-  },
-  "811c8e587c41d086": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-18T07:45:57.393537+00:00"
-  },
-  "04d1ef83b63fe44c": {
-   "imp": 0.31,
-   "ai": 0.08,
-   "ts": "2026-12-18T07:45:57.393537+00:00"
-  },
-  "72cbe59a21db4fb2": {
-   "imp": 0.14,
-   "ai": 0.06,
-   "ts": "2026-12-18T07:45:57.393537+00:00"
-  },
-  "1fd0cb3e1f976e50": {
-   "imp": 0.14,
-   "ai": 0.02,
-   "ts": "2026-12-18T07:45:57.393537+00:00"
-  },
   "21919e26e77609f5": {
    "imp": 0.07,
    "ai": 0.03,
@@ -22456,6 +22414,21 @@
    "imp": 0.92,
    "ai": 0.93,
    "ts": "2026-12-26T07:45:51.527139+00:00"
+  },
+  "7223e14357750164": {
+   "imp": 1.65,
+   "ai": null,
+   "ts": "2026-12-26T08:01:20.818517+00:00"
+  },
+  "052a2f33638f2292": {
+   "imp": 0.13,
+   "ai": null,
+   "ts": "2026-12-26T08:01:20.818517+00:00"
+  },
+  "8108a5910ba118b1": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-26T08:01:20.818517+00:00"
   }
  },
  "x_drafts": {
@@ -23015,6 +22988,19 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35524.png",
    "ts": "2026-12-26T06:31:13.279014+00:00"
+  },
+  "7223e14357750164": {
+   "headline": "Project Cale isolates 3B reasoning core from Alibaba Qwen model",
+   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "post": "Project Cale researchers isolated a 3-billion-parameter core from Alibaba's 35-billion Qwen model without retraining. Removing 97% of mixture-of-experts neurons preserved logic and tool use, though the model lost factual knowledge.",
+   "takes": [
+    "Cale developers stripped 97% of MoE neurons from Alibaba's 35-billion-parameter Qwen model to make a 2.99-billion-parameter core. Retaining basic reasoning without retraining works in lab puzzles, but handling multi-step agent workflows on phone hardware remains unproven.",
+    "Can a model with 97% of its neurons removed stay useful on a phone? Cale developers stripped Alibaba's 35-billion-parameter Qwen model down to 2.99 billion without retraining. The pruned model avoids fake answers, but still makes basic math typos during web tasks.",
+    "Cale cut Alibaba's Qwen model from 35 billion parameters to 2.99 billion. It kept core logic intact while dropping 97% of its neurons."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-26T08:01:20.818517+00:00"
   }
  }
 }
