@@ -125,3 +125,23 @@ def test_save_state_forgets_old_seen_videos(tmp_path):
     state["seen"] = {"recent": NOW.isoformat(), "ancient": (NOW - timedelta(days=40)).isoformat()}
     pw.save_state(state, NOW, tmp_path / "s.json")
     assert set(pw.load_state(tmp_path / "s.json")["seen"]) == {"recent"}
+
+
+def test_a_dropped_connection_skips_one_channel_without_showing_the_key():
+    good, _ = fake_youtube({}, {"UUC2": [("new2", iso(2))]}, {})
+
+    def get(url, params=None, **kwargs):
+        if params.get("playlistId") == "UUC1":
+            raise pw.requests.ConnectionError("reset: /playlistItems?key=SECRET")
+        return good(url, params, **kwargs)
+
+    state = pw.load_state(Path("missing.json"))
+    state["channels"] = {"@One": {"uploads": "UUC1"}, "@Two": {"uploads": "UUC2"}}
+    found = pw.fresh_uploads(state, [{"handle": "@One"}, {"handle": "@Two"}], SETTINGS, NOW, "SECRET", get)
+    assert [f["id"] for f in found] == ["new2"]
+    try:
+        pw.api_get("playlistItems", {"playlistId": "UUC1"}, "SECRET", get)
+    except RuntimeError as e:
+        assert "ConnectionError" in str(e) and "SECRET" not in str(e)
+    else:
+        raise AssertionError("expected RuntimeError")

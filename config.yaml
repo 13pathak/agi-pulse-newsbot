@@ -64,6 +64,8 @@ settings:
   #      would respond to it. The same request adds a checklist to launch stories.
   # "" turns all four off. If the model fails, the bot carries on as it did without it.
   decision_model: "gemini-decision-2"
+  repeat_check: true           # a draft worded like a story from the last 48 hours is compared with it and left out
+                               # if it is the same news (repeat_check.py); false = trust the ranking alone
   picture_check: true          # false = always attach the source picture
   # When the check turns a picture down, or the story has none, look for another: inside the
   # article, then other outlets' previews, then outlets a Bing News search finds.

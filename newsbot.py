@@ -2149,6 +2149,10 @@ def run(dry_run: bool = False, now: datetime | None = None,
                 save_state(state, now, state_path)
             return 1
         log.info("editorial: %d candidates reviewed, %d qualifying stories", len(cands), len(qualified))
+        if s.get("repeat_check", False):
+            import repeat_check   # imported late: it imports this module
+            qualified = repeat_check.drop_repeats(qualified, state["covered"], api_key,
+                                                  s.get("decision_model") or "")
         fact_check(qualified, api_key, s.get("decision_model") or "")
         enqueue_picks(state, qualified, now, s)
         held_ids = {item["id"] for p in state["pending"] for item in story_items(p)}

@@ -93,7 +93,11 @@ def save_state(state: dict, now: datetime, path: Path = STATE_PATH) -> None:
 # ───────────────────────── YouTube ─────────────────────────
 
 def api_get(endpoint: str, params: dict, key: str, get=requests.get) -> dict:
-    r = get(f"{API}/{endpoint}", params={**params, "key": key}, timeout=(5, 20))
+    try:
+        r = get(f"{API}/{endpoint}", params={**params, "key": key}, timeout=(5, 20))
+    except requests.RequestException as e:
+        # Callers skip the channel on RuntimeError. Only the error's name: its text holds the key.
+        raise RuntimeError(f"YouTube API {endpoint}: {type(e).__name__}") from None
     if not r.ok:
         raise RuntimeError(f"YouTube API {endpoint}: HTTP {r.status_code}")
     return r.json()
@@ -257,7 +261,11 @@ def run(dry_run: bool = False, now: datetime | None = None) -> int:
         return 1
     state = load_state()
     fresh = fresh_uploads(state, config["channels"], settings, now, youtube_key)
-    details = video_details([u["id"] for u in fresh], youtube_key) if fresh else []
+    try:
+        details = video_details([u["id"] for u in fresh], youtube_key) if fresh else []
+    except RuntimeError as e:
+        log.warning("%s; trying again next run", e)
+        details = []
     candidates = long_enough(details, settings)
     for video in details:          # short or live: no need to ask Gemini, and no need to look again
         if video not in candidates:
