@@ -15,6 +15,7 @@ An automated AI-news desk. It monitors 58 enabled sources across news outlets, l
 - **Thread-ready drafts with opinion takes:** each news draft arrives in one Telegram message laid out as an X thread: the news draft as post 1, then three takes written from the full article, in a conversational voice, as reply options to copy ([details](ARTICLE_DETAILS.md#takes-for-every-other-story-as-a-thread)). The news draft itself stays straight news.
 - **Detail packs:** official announcements scoring 7/10 or higher are followed by a [detail pack](ARTICLE_DETAILS.md): facts and figures from the full article, five drafts and the article's own charts. Send the bot any link in Telegram to get a pack for it straight away ([setup](ARTICLE_DETAILS.md#sending-links-from-telegram-one-time-setup)).
 - **Podcast clips:** new AI episodes from a channel watchlist, or any YouTube link you send, are watched by Gemini and cut into 3–5 subtitled video clips with draft posts, ready to upload to X ([details](PODCAST_MOMENTS.md)).
+- **Arena leaderboards:** when an AI model takes first place on one of [Arena](https://arena.ai/leaderboard)'s boards for the first time, it becomes a news story with takes. The numbers come from Arena's free dataset, and the news draft is filled in from them without Gemini ([details](ARENA.md)).
 - **Launch demos:** when an AI lab or robot maker posts a video of something new working, Gemini picks the best 20–60 seconds and the bot sends it as a 1080p clip with subtitles and a draft post that credits the lab ([details](LAUNCH_DEMOS.md)).
 - **Daily recap video:** every evening (21:00 IST by default) the day's five strongest delivered stories become one silent, captioned video of under a minute, sent to Telegram with a ready-made X post. The words on screen are your reviewed headlines and drafts, so it makes no extra Gemini request ([details](DAILY_RECAP.md)).
 - **What's hot:** every evening (18:00 IST by default) up to three AI topics tech people are discussing on Hacker News and Hugging Face, with three posts each written from the topic's page ([details](TRENDING.md)). With the optional [X reader](X_READER.md) on your PC, the AI links shared on your own X timeline and the AI trends X shows you join them, read through your own browser twice a day, never through X's API.
@@ -251,12 +252,14 @@ The test suite runs offline, with fake feeds, a fake Gemini and a fake Telegram.
 ```
 newsbot.py                    the bot: sources, filtering, Gemini, Telegram
 config.yaml                   settings, persona, keywords and sources
+arena_watch.py                new number ones on Arena's leaderboards (ARENA.md)
 daily_recap.py                daily recap video (DAILY_RECAP.md)
 launch_demos.py               clips of labs' demo videos (LAUNCH_DEMOS.md)
 pc_downloads.py               your PC downloads the videos for clips (PC_DOWNLOADS.md)
 trending.py                   daily What's hot message (TRENDING.md)
 debates.py                    daily debate cards, and posts for the side you pick (DEBATES.md)
 state/state.json              seen items, pending drafts and recent headlines (committed by the workflow)
+state/arena.json              Arena: the last leader seen on each board (committed by the workflow)
 state/recap.json              day of the last recap video (committed by the workflow)
 state/demos.json              launch demos: videos already judged and today's clips (committed by the workflow)
 state/trending.json           What's hot: today's tries and topics sent in the last week (committed by the workflow)

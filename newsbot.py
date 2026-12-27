@@ -1526,6 +1526,7 @@ def followup_entry(pick: dict, settings: dict, now: datetime) -> dict | None:
     long = pick["importance"] >= settings.get("long_post_min_importance", 11)
     return {"url": item["url"], "source": item["source"], "kind": kind, "title": item.get("title", ""),
             "summary": clean_text(item.get("snippet", ""), 1500), "queued_at": now.isoformat(),
+            **({"facts_only": True} if item.get("facts_only") else {}),   # no page to read (arena_watch.py)
             **({"alternates": alternates} if alternates else {}), **({"long": True} if long else {})}
 
 

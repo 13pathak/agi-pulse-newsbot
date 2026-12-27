@@ -871,13 +871,17 @@ def judge(posts: list[dict], api_key: str, models: list[str], article_text: str 
 
 
 def build_pack(url: str, api_key: str, settings: dict, source: str = "", light: bool = False,
-               summary: dict | None = None, rng: random.Random | None = None, long: bool = False) -> dict:
+               summary: dict | None = None, rng: random.Random | None = None, long: bool = False,
+               facts_only: bool = False) -> dict:
     """A full detail pack, or with `light` three opinion takes and no pictures.
     A light pack falls back to `summary` ({"title", "text"}) when the page cannot be read.
     With `long`, also one longer single post (see LONG_SECTION), unless only the summary
-    could be read."""
+    could be read. With `facts_only`, `summary` is the whole story and no page is read
+    (arena_watch.py)."""
     summary_only = False
     try:
+        if facts_only:
+            raise DetailsError("This story has no page to read.")
         article = fetch_article(url)
     except DetailsError:
         if not (light and summary and len(summary["text"]) >= 80):
@@ -915,13 +919,15 @@ def build_pack(url: str, api_key: str, settings: dict, source: str = "", light: 
     pack["posts"].sort(key=lambda post: "copied" in post)   # any copied take goes last, whatever the judge said
     pack["posts"] = pack["posts"][:keep]
     pack.update(url=article["url"], title=article["title"], source=source, preview=article["preview"],
-                light=light, summary_only=summary_only)
+                light=light, summary_only=summary_only and not facts_only)
     return pack
 
 
 def build_for_entry(entry: dict, api_key: str, settings: dict, light: bool) -> dict:
     summary = {"title": entry.get("title", ""),
                "text": " ".join(filter(None, [entry.get("title"), entry.get("summary")]))}
+    if entry.get("facts_only"):
+        return build_pack(entry["url"], api_key, settings, entry.get("source", ""), light, summary, facts_only=True)
     # Read the story from the first outlet whose page can be read; a paywalled or blocked
     # page moves on to the next outlet that covered it. Only then fall back to the summary.
     for choice in ([entry, *entry["alternates"]] if entry.get("alternates") else []):

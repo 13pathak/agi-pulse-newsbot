@@ -23,7 +23,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 44   # 20 + the launch demos, PC downloads, daily recap, what's hot and debates steps; a timeout would skip Save state
+    timeout-minutes: 48   # 20 + the Arena, launch demos, PC downloads, daily recap, what's hot and debates steps; a timeout would skip Save state
     steps:
       - uses: actions/checkout@v4
 
@@ -43,6 +43,16 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if python x_poster.py --enabled; then gh workflow run x_post.yml -f action=post; fi
+
+      - name: Arena leaderboards
+        # A new number one on Arena joins the news queue, so "Run bot" can send it (ARENA.md).
+        # Never fails the news run or keeps its state from being saved.
+        if: ${{ github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' }}
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # only to compare a story with ones already sent
+        run: python arena_watch.py
 
       - name: Run bot
         id: run_bot
@@ -204,6 +214,7 @@ jobs:
           git config user.name  "agi-pulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/state.json
+          git add state/arena.json 2>/dev/null || true
           git add state/podcasts.json 2>/dev/null || true
           git add state/demos.json 2>/dev/null || true
           git add state/recap.json 2>/dev/null || true

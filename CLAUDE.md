@@ -32,6 +32,7 @@ On Windows set `PYTHONUTF8=1` first, or printing Chinese headlines crashes.
 | `repeat_check.py` | leaves out a story already sent under another headline |
 | `article_details.py` | takes and detail packs from the full article |
 | `podcast_watch.py`, `podcast_moments.py`, `podcast_clips.py` | podcast episodes to subtitled clips |
+| `arena_watch.py` | new number ones on Arena's leaderboards, added to the news queue |
 | `launch_demos.py` | labs' new demo videos to one 20–60 second clip each |
 | `pc_downloads.py` | the owner's PC downloads videos for clips; hand-off through a private draft release |
 | `daily_recap.py`, `trending.py` | evening recap video, What's hot |

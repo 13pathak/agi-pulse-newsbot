@@ -94,6 +94,23 @@ recap:
   brand: "AI NEWS TODAY"   # small label at the top of every card
   handle: ""               # e.g. "@yourhandle": shown on the closing card
 
+# Arena leaderboards (ARENA.md): when a model takes first place on one of these boards for the
+# first time, a story joins the news queue. Arena publishes its rankings as free data.
+arena:
+  enabled: true
+  boards:                  # board: importance (1-10) of a new leader; below min_importance it is never sent
+    text_style_control: 8  # Arena's main text board
+    webdev: 8              # code
+    agent: 8
+    vision_style_control: 7
+    search: 7
+    document: 7
+    text_to_image: 7
+    image_edit: 7
+    text_to_video: 7
+    image_to_video: 7
+    video_edit: 7
+
 # Launch demos (LAUNCH_DEMOS.md): when a lab or robot maker below posts a video of something new
 # working, the best 20-60 seconds arrive in Telegram as a clip with a ready-made post.
 launch_demos:
