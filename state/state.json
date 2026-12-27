@@ -1,6 +1,5 @@
 {
  "seen": {
-  "b6d470066d24c23a": "2026-12-20T19:45:59.346900+00:00",
   "bf6839663c61665b": "2026-12-20T21:15:50.818531+00:00",
   "bb3ff95e9434d639": "2026-12-20T22:01:28.531393+00:00",
   "62177fdd31689da9": "2026-12-20T22:15:55.622616+00:00",
@@ -1166,20 +1165,12 @@
   "b04ce91f667f03fc": "2026-12-27T17:01:20.514334+00:00",
   "1048b4170192570a": "2026-12-27T17:31:06.333903+00:00",
   "bc773dc41f84b5c4": "2026-12-27T18:31:18.831159+00:00",
-  "22f3acf175fb44c9": "2026-12-27T18:45:47.240778+00:00"
+  "22f3acf175fb44c9": "2026-12-27T18:45:47.240778+00:00",
+  "4c817ea975f1c5e3": "2026-12-27T19:46:04.946350+00:00",
+  "ee7dbe58634772cf": "2026-12-27T19:46:04.946350+00:00",
+  "eca9e2a2285087cd": "2026-12-27T19:46:04.946350+00:00"
  },
  "covered": [
-  {
-   "headline": "CMU researchers release open-source computer-use toolkit FlashCUA",
-   "ts": "2026-12-25T19:45:49.406399+00:00",
-   "importance": 7,
-   "decision": 1.63,
-   "support": 0.96,
-   "post": "Carnegie Mellon University researchers released FlashCUA, an open-source toolkit that lets open AI models control computers in real time. Running Qwen4-35B-A3B on one B300 GPU, it responds in about 100 milliseconds per step.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-   "category": "news"
-  },
   {
    "headline": "SpaceX trains 3.6 trillion parameter model in twenty days",
    "ts": "2026-12-26T03:15:50.337318+00:00",
@@ -5061,16 +5052,6 @@
   "takes": 1
  },
  "triage": {
-  "a13dce4f68b6d196": {
-   "imp": 0.01,
-   "ai": 0.0,
-   "ts": "2026-12-19T19:31:32.185168+00:00"
-  },
-  "91deb66a335d5ab2": {
-   "imp": 1.54,
-   "ai": 0.99,
-   "ts": "2026-12-19T19:45:54.270361+00:00"
-  },
   "a0810aa18a74df2c": {
    "imp": 0.39,
    "ai": null,
@@ -20670,22 +20651,24 @@
    "imp": 1.57,
    "ai": null,
    "ts": "2026-12-27T18:45:47.240778+00:00"
+  },
+  "ee7dbe58634772cf": {
+   "imp": 1.38,
+   "ai": null,
+   "ts": "2026-12-27T19:46:04.946350+00:00"
+  },
+  "4c817ea975f1c5e3": {
+   "imp": 1.43,
+   "ai": 0.99,
+   "ts": "2026-12-27T19:46:04.946350+00:00"
+  },
+  "eca9e2a2285087cd": {
+   "imp": 0.28,
+   "ai": 0.87,
+   "ts": "2026-12-27T19:46:04.946350+00:00"
   }
  },
  "x_drafts": {
-  "e020786751e1df1d": {
-   "headline": "CMU researchers release open-source computer-use toolkit FlashCUA",
-   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-   "post": "Carnegie Mellon University researchers released FlashCUA, an open-source toolkit that lets open AI models control computers in real time. Running Qwen4-35B-A3B on one B300 GPU, it responds in about 100 milliseconds per step.",
-   "takes": [
-    "Raw latency gains mean little if the model cannot pace itself. CMU released FlashCUA, running Qwen4-35B-A3B at 100 milliseconds per step, but the agent types too early when apps lag.",
-    "CMU's FlashCUA legitimately matches OpenAI Skydive's 87.6% OSWorld-50 mark using Deepseek-V4.1-Flash, which proves open weights can compete. Yet matching OpenAI demands four Nvidia B300 GPUs, so running it yourself remains prohibitively expensive.",
-    "CMU open-sourced FlashCUA to run desktop models at 100ms per step. Operating systems do not respond at uniform speeds, so off-the-shelf models mistake normal desktop lag for task failures and issue repeated duplicate commands."
-   ],
-   "lead": "take",
-   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
-   "ts": "2026-12-25T19:45:49.406399+00:00"
-  },
   "8a9956236368a205": {
    "headline": "SpaceX trains 3.6 trillion parameter model in twenty days",
    "url": "https://36kr.com/newsflashes/4128428267709954?f=rss",
