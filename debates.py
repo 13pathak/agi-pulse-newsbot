@@ -319,7 +319,7 @@ only if it is in the thread.
 THREADS
 {threads}
 
-Answer in JSON only:
+Answer with one JSON object with the key "debates", never a bare list:
 {{"debates": [{{"n": 1, "question": "…?", "context": "…", "sides": [
   {{"label": "…", "view": "…", "from": [2, 5]}}, {{"label": "…", "view": "…", "from": [7]}}]}}]}}
 """
@@ -504,7 +504,7 @@ THE TWO SIDES
 THE OWNER'S POSITION (every post argues this; never soften it, reverse it or sit on the fence)
 {position}
 
-Return JSON only, in exactly this shape:
+Return one JSON object, in exactly this shape:
 {{"posts": [{{"text": "draft post"}}], "own": "", "check": "the one claim most worth verifying before posting, max 200 chars"}}
 
 POSTS (exactly {count}; the best {keep} are kept)
