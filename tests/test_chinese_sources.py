@@ -136,7 +136,9 @@ def test_shipped_chinese_sources_filter_relevance_and_have_language_metadata():
     config = newsbot.load_config()
     sources = {f["name"]: f for f in config["feeds"] if f.get("language") == "zh"}
     assert {"QbitAI", "36Kr", "LeiPhone"} <= sources.keys()
+    # LeiPhone is off because it blocks the bot; the other two must stay on.
+    assert {name for name, feed in sources.items() if feed.get("enabled", True)} == {"QbitAI", "36Kr"}
     for feed in sources.values():
-        assert feed.get("enabled", True) and not feed["ai_only"]
+        assert not feed["ai_only"]
         assert feed["category"] == "news" and feed["max_candidates"] <= 3
     assert newsbot.build_keyword_regex(config["keywords"]).search("国内人工智能大模型发布")

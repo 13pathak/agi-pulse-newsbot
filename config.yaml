@@ -429,6 +429,7 @@ feeds:
     max_candidates: 3
   - name: LeiPhone
     url: https://www.leiphone.com/feed
+    enabled: false   # blocks the bot, from GitHub and from a home connection (403 Forbidden)
     language: zh
     category: news
     ai_only: false

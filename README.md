@@ -1,6 +1,6 @@
 # AGI Pulse NewsBot
 
-An automated AI-news desk. It monitors 58 enabled sources across news outlets, lab blogs, independent evaluations, policy announcements, research papers and open-model releases. It uses Google Gemini to rank stories and draft concise, factual English posts for X (Twitter), and delivers each draft to Telegram for human review. Nothing is published without an editor's approval.
+An automated AI-news desk. It monitors 57 enabled sources across news outlets, lab blogs, independent evaluations, policy announcements, research papers and open-model releases. It uses Google Gemini to rank stories and draft concise, factual English posts for X (Twitter), and delivers each draft to Telegram for human review. Nothing is published without an editor's approval.
 
 ```
  News feeds, lab blogs,      ──►  filter &   ──►  Gemini: group,    ──►  Telegram draft
@@ -20,7 +20,7 @@ An automated AI-news desk. It monitors 58 enabled sources across news outlets, l
 - **Daily recap video:** every evening (21:00 IST by default) the day's five strongest delivered stories become one silent, captioned video of under a minute, sent to Telegram with a ready-made X post. The words on screen are your reviewed headlines and drafts, so it makes no extra Gemini request ([details](DAILY_RECAP.md)).
 - **What's hot:** every evening (18:00 IST by default) up to three AI topics tech people are discussing on Hacker News and Hugging Face, with three posts each written from the topic's page ([details](TRENDING.md)). With the optional [X reader](X_READER.md) on your PC, the AI links shared on your own X timeline and the AI trends X shows you join them, read through your own browser twice a day, never through X's API.
 - **Debates (pilot):** once a day, up to three arguments people are having about AI on Hacker News and Reddit, each with both sides summed up. Tap a side or reply with your own line, and three posts that argue it arrive ([details](DEBATES.md)).
-- **Broad coverage:** 58 enabled sources, including direct lab announcements, independent evaluations, official policy, global, Indian and Chinese reporting, research papers and open-model releases.
+- **Broad coverage:** 57 enabled sources, including direct lab announcements, independent evaluations, official policy, global, Indian and Chinese reporting, research papers and open-model releases.
 - **Chinese sources, English drafts:** Gemini translates supplied Chinese headlines and excerpts in the existing ranking call. Telegram receives an English story headline, post and editor note, with the original article link retained. Chinese source text stays in the queue for reference; untranslated drafts are held back.
 - **Primary sources first:** category reservations and per-source caps prioritize lab announcements while preserving room for research, policy and original reporting. Identical substantive headlines and canonical URLs are collapsed before Gemini.
 - **Bounded Gemini input:** at most 60 candidates and 48,000 characters for the complete prompt, including instructions, history and JSON. No extra model calls for prioritization or summary extraction.
@@ -87,7 +87,7 @@ The thresholds are constants near the functions `triage`, `fact_check` and `pict
 | Global tech press | The New York Times, The Wall Street Journal, The Verge, TechCrunch, MIT Technology Review, Ars Technica, Wired, The Decoder, The Guardian |
 | Business and markets | Bloomberg, Financial Times, CNBC, Business Insider, The Information, South China Morning Post, Tom's Hardware |
 | India | The Hindu, The Economic Times, Mint, India Today, Inc42, YourStory, MediaNama, Analytics India Magazine, Entrackr |
-| Chinese-language reporting | QbitAI (量子位), 36Kr (36氪), LeiPhone (雷峰网) |
+| Chinese-language reporting | QbitAI (量子位), 36Kr (36氪) |
 | AI labs and companies | OpenAI, Anthropic, Claude product updates, Google DeepMind, Google AI, Microsoft, NVIDIA, Hugging Face, Mistral, Meta AI, Ai2, Sarvam, xAI, ElevenLabs, AWS AI |
 | Evaluations and research blogs | Epoch AI, Artificial Analysis, METR, Google Research, Microsoft Research, Apple ML Research, Simon Willison |
 | Specialist reporting | IEEE Spectrum AI, Rest of World, 404 Media AI, SemiAnalysis |
@@ -107,7 +107,7 @@ Public Chinese endpoints were checked separately on **9 November 2026**:
 |---|---|---|
 | [QbitAI / 量子位](https://www.qbitai.com/) | Chinese AI models, labs, research, startups and robotics; also global AI news | Enabled: [publisher RSS](https://www.qbitai.com/feed), 10 dated items in the check. An initial timeout recovered on retest. |
 | [36Kr / 36氪](https://www.36kr.com/information/AI/) | Chinese startup funding, commercialization and company reporting | Enabled: [publisher RSS](https://www.36kr.com/feed), 30 dated items. The feed is broader than its AI section; use the `www` host, since the bare-host feed returned HTML. |
-| [LeiPhone / 雷峰网](https://www.leiphone.com/) | AI industry reporting, products, chips and enterprise adoption | Enabled: [publisher RSS](https://www.leiphone.com/feed), 20 dated items. General technology items still need AI filtering. |
+| [LeiPhone / 雷峰网](https://www.leiphone.com/) | AI industry reporting, products, chips and enterprise adoption | Off: its [publisher RSS](https://www.leiphone.com/feed) has refused the bot (403 Forbidden) since at least 25 December 2026. |
 | [Jiqizhixin / 机器之心](https://www.jiqizhixin.com/) | AI research, models and technical coverage | Recommended for further integration. Old RSS endpoints redirect to a data-service page; the public article listing did not expose usable article links to the current parser. |
 | [Zhidx / 智东西](https://zhidx.com/about) | Chinese AI industry, AI chips, robotics and computing infrastructure | Recommended for further integration. Its RSS returned HTTP 500; tested article HTML needs a title-extraction adapter before the existing page-list route can use it. |
 
