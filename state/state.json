@@ -1172,7 +1172,8 @@
   "d7bf7a12e4212c1b": "2026-12-27T16:45:47.939688+00:00",
   "b04ce91f667f03fc": "2026-12-27T17:01:20.514334+00:00",
   "1048b4170192570a": "2026-12-27T17:31:06.333903+00:00",
-  "bc773dc41f84b5c4": "2026-12-27T18:31:18.831159+00:00"
+  "bc773dc41f84b5c4": "2026-12-27T18:31:18.831159+00:00",
+  "22f3acf175fb44c9": "2026-12-27T18:45:47.240778+00:00"
  },
  "covered": [
   {
@@ -1482,11 +1483,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
    "category": "news"
+  },
+  {
+   "headline": "Google DeepMind adds Gemini safeguards against encryption breaking",
+   "ts": "2026-12-27T18:45:47.240778+00:00",
+   "importance": 7,
+   "decision": 1.57,
+   "support": 0.93,
+   "post": "Google DeepMind is rolling out safeguards for Gemini Carbon and Gemini Neon to block the models from aiding attacks on encryption. The lab said it will also update its usage policy to address rising cryptographic risks.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 0
+  "count": 1
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -5047,12 +5059,13 @@
   "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds": "2026-12-27T10:45:52.061823+00:00",
   "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": "2026-12-27T11:01:25.452527+00:00",
   "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas": "2026-12-27T12:45:46.139431+00:00",
-  "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts": "2026-12-27T14:31:07.159592+00:00"
+  "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts": "2026-12-27T14:31:07.159592+00:00",
+  "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption": "2026-12-27T18:45:47.240778+00:00"
  },
  "details_daily": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "count": 0,
-  "takes": 12
+  "takes": 1
  },
  "triage": {
   "18583316f0d5eb35": {
@@ -20674,6 +20687,11 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-27T18:31:18.831159+00:00"
+  },
+  "22f3acf175fb44c9": {
+   "imp": 1.57,
+   "ai": null,
+   "ts": "2026-12-27T18:45:47.240778+00:00"
   }
  },
  "x_drafts": {
@@ -21116,6 +21134,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-27T14:31:07.159592+00:00"
+  },
+  "22f3acf175fb44c9": {
+   "headline": "Google DeepMind adds Gemini safeguards against encryption breaking",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "post": "Google DeepMind is rolling out safeguards for Gemini Carbon and Gemini Neon to block the models from aiding attacks on encryption. The lab said it will also update its usage policy to address rising cryptographic risks.",
+   "takes": [
+    "Google DeepMind is rolling out safeguards to stop Gemini Carbon and Neon from breaking encryption, but gave no test conditions for accuracy.",
+    "Google DeepMind is restricting Gemini Carbon and Neon from breaking encryption. The company admits these safeguards will occasionally block legitimate research, which leaves real doubt about how often valid defensive security work gets false positives.",
+    "Google DeepMind added encryption blocks to Gemini. Whether automated filters can stop abuse without blocking real research is unproven."
+   ],
+   "lead": "take",
+   "photo": "http://officechai.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-14.09.25.jpeg",
+   "ts": "2026-12-27T18:45:47.240778+00:00"
   }
  }
 }
