@@ -1,6 +1,5 @@
 {
  "seen": {
-  "282956d092089d24": "2026-12-20T02:31:22.523361+00:00",
   "d909fed9bfdbda11": "2026-12-20T03:01:19.666048+00:00",
   "92e45c53925ee5ae": "2026-12-20T03:46:03.606981+00:00",
   "17140bc15f8f2656": "2026-12-20T04:31:10.098639+00:00",
@@ -1194,7 +1193,8 @@
   "d43d019c9879393f": "2026-12-27T01:31:06.742194+00:00",
   "74860b9243ee6a02": "2026-12-27T01:31:06.742194+00:00",
   "f38cbe071fae4bde": "2026-12-27T01:45:50.272029+00:00",
-  "fdf57d78ee3c7e0c": "2026-12-27T02:01:24.446576+00:00"
+  "fdf57d78ee3c7e0c": "2026-12-27T02:01:24.446576+00:00",
+  "e6fb0e8e79ac3c31": "2026-12-27T02:45:47.626975+00:00"
  },
  "covered": [
   {
@@ -1537,11 +1537,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
    "category": "news"
+  },
+  {
+   "headline": "SK Hynix starts early mass production of HBM4E memory",
+   "ts": "2026-12-27T02:45:47.626975+00:00",
+   "importance": 8,
+   "decision": 1.9,
+   "support": 0.98,
+   "post": "SK Hynix has begun mass-producing its HBM4E memory ahead of schedule. The production follows intensifying competition to supply AI accelerator manufacturers.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-27",
-  "count": 3
+  "count": 4
  },
  "pages": {
   "https://www.qbitai.com/2026/11/513872.html": {
@@ -4526,7 +4537,40 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "21039df96404f7f8",
+   "item": {
+    "id": "21039df96404f7f8",
+    "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+    "source": "Bloomberg",
+    "image": "",
+    "snippet": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday, as sustained demand for artificial intelligence-related equipment.",
+    "published": "2026-12-27T02:08:00+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "China industrial profits rise 14.8% on AI demand",
+   "post": "China industrial profits grew 14.8 percent in the first eleven months of the year. The National Bureau of Statistics cited sustained demand for AI equipment as a primary driver.",
+   "editor_note": "Check whether the National Bureau of Statistics report isolates specific hardware categories contributing to the profit rise.",
+   "tag": [
+    "National Bureau of Statistics"
+   ],
+   "region": "china",
+   "support": 0.56,
+   "published_at": "2026-12-27T02:08:00+00:00",
+   "first_seen_at": "2026-12-27T02:45:47.626975+00:00",
+   "expires_at": "2026-12-28T14:08:00+00:00",
+   "decision": 0.63,
+   "priority": 7.692503,
+   "selection_reason": "Time-sensitive story; China story, few accounts cover it"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.qbitai.com/2026/12/516661.html": "2026-12-11T18:31:08.204464+00:00",
@@ -5094,34 +5138,15 @@
   "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says": "2026-12-26T14:16:04.495490+00:00",
   "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030": "2026-12-26T18:31:17.745320+00:00",
   "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": "2026-12-26T18:45:52.859920+00:00",
-  "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work": "2026-12-26T19:15:54.965261+00:00"
+  "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work": "2026-12-26T19:15:54.965261+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry": "2026-12-27T02:45:47.626975+00:00"
  },
  "details_daily": {
   "date": "2026-12-27",
   "count": 0,
-  "takes": 3
+  "takes": 4
  },
  "triage": {
-  "228b20cf3f071986": {
-   "imp": 1.86,
-   "ai": 0.99,
-   "ts": "2026-12-19T02:31:15.510929+00:00"
-  },
-  "0942e22cb7946906": {
-   "imp": 0.22,
-   "ai": 0.2,
-   "ts": "2026-12-19T02:31:15.510929+00:00"
-  },
-  "30808e1c802cddf4": {
-   "imp": 1.0,
-   "ai": 0.12,
-   "ts": "2026-12-19T02:31:15.510929+00:00"
-  },
-  "e5aab9545244042f": {
-   "imp": 0.14,
-   "ai": 0.02,
-   "ts": "2026-12-19T02:31:15.510929+00:00"
-  },
   "7f29ae8947414395": {
    "imp": 1.69,
    "ai": 0.98,
@@ -20916,6 +20941,21 @@
    "imp": 0.29,
    "ai": 0.04,
    "ts": "2026-12-27T02:31:14.091984+00:00"
+  },
+  "e6fb0e8e79ac3c31": {
+   "imp": 1.9,
+   "ai": 0.82,
+   "ts": "2026-12-27T02:45:47.626975+00:00"
+  },
+  "21039df96404f7f8": {
+   "imp": 0.63,
+   "ai": 0.22,
+   "ts": "2026-12-27T02:45:47.626975+00:00"
+  },
+  "fb1a4f930e8f928e": {
+   "imp": 0.22,
+   "ai": 0.11,
+   "ts": "2026-12-27T02:45:47.626975+00:00"
   }
  },
  "x_drafts": {
@@ -21415,6 +21455,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-26T19:15:54.965261+00:00"
+  },
+  "e6fb0e8e79ac3c31": {
+   "headline": "SK Hynix starts early mass production of HBM4E memory",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+   "post": "SK Hynix has begun mass-producing its HBM4E memory ahead of schedule. The production follows intensifying competition to supply AI accelerator manufacturers.",
+   "takes": [
+    "SK Hynix started mass-producing HBM4E memory ahead of schedule. Pulling schedules forward in advanced memory manufacturing often risks thermal and packaging issues during early ramp up, so whether volume ship dates actually move up remains unproven.",
+    "SK Hynix began mass production of its HBM4E memory ahead of schedule to supply AI accelerator makers. What they did not share is the actual yield rate or delivery timeline for customers.",
+    "SK Hynix starting HBM4E mass production early is impressive for supply planning, but actual chip yields during scaling are unproven."
+   ],
+   "lead": "take",
+   "photo": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.c64be2b33e2d4e6c87a90bef6eb9eace_P1.jpg",
+   "ts": "2026-12-27T02:45:47.626975+00:00"
   }
  }
 }
