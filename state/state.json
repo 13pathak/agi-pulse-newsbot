@@ -1,9 +1,5 @@
 {
  "seen": {
-  "a028c0b563b8661f": "2026-12-20T08:45:57.147194+00:00",
-  "c97623d84026c2a2": "2026-12-20T09:01:23.396729+00:00",
-  "e7eaa77a75be7566": "2026-12-20T09:01:23.396729+00:00",
-  "a8261c7eda9dc62e": "2026-12-20T09:01:23.396729+00:00",
   "649347a524860b92": "2026-12-20T10:15:48.922114+00:00",
   "24d3c637cf72f353": "2026-12-20T10:31:11.765345+00:00",
   "d3b7ac8b16acda24": "2026-12-20T10:31:11.765345+00:00",
@@ -1185,7 +1181,8 @@
   "ddf377e7c25dd9f9": "2026-12-27T08:01:15.698420+00:00",
   "026135c38645bff4": "2026-12-27T08:01:15.698420+00:00",
   "0c47152d6c8b9ed1": "2026-12-27T08:01:15.698420+00:00",
-  "fb952fa776ce35e6": "2026-12-27T08:31:07.136210+00:00"
+  "fb952fa776ce35e6": "2026-12-27T08:31:07.136210+00:00",
+  "6179528e3ebfd59a": "2026-12-27T09:01:37.187828+00:00"
  },
  "covered": [
   {
@@ -1506,11 +1503,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4129870514595590?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Chinese developers adopt licenses blocking Anthropic from AI models",
+   "ts": "2026-12-27T09:01:37.187828+00:00",
+   "importance": 7,
+   "decision": 1.63,
+   "support": 0.97,
+   "post": "Chinese developers, including Ant Group's InclusionAI team, are applying software licenses to restrict Anthropic from accessing their models and content. InclusionAI added the restrictions to its RefineICL model.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-27",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
@@ -5066,24 +5074,15 @@
   "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work": "2026-12-26T19:15:54.965261+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry": "2026-12-27T02:45:47.626975+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai": "2026-12-27T03:01:25.968945+00:00",
-  "https://36kr.com/newsflashes/4129870514595590?f=rss": "2026-12-27T04:01:21.556714+00:00"
+  "https://36kr.com/newsflashes/4129870514595590?f=rss": "2026-12-27T04:01:21.556714+00:00",
+  "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models": "2026-12-27T09:01:37.187828+00:00"
  },
  "details_daily": {
   "date": "2026-12-27",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "d23bd95d299f47a8": {
-   "imp": 1.8,
-   "ai": null,
-   "ts": "2026-12-19T09:01:18.795258+00:00"
-  },
-  "77525df5ec22423b": {
-   "imp": 0.8,
-   "ai": 0.88,
-   "ts": "2026-12-19T09:01:18.795258+00:00"
-  },
   "0630c26b4c48ad41": {
    "imp": 1.37,
    "ai": 0.84,
@@ -20743,6 +20742,16 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-27T08:45:56.325652+00:00"
+  },
+  "6179528e3ebfd59a": {
+   "imp": 1.63,
+   "ai": 0.98,
+   "ts": "2026-12-27T09:01:37.187828+00:00"
+  },
+  "2e2cd0cc9b64b1ed": {
+   "imp": 0.15,
+   "ai": 0.04,
+   "ts": "2026-12-27T09:01:37.187828+00:00"
   }
  },
  "x_drafts": {
@@ -21216,6 +21225,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-27T04:01:21.556714+00:00"
+  },
+  "6179528e3ebfd59a": {
+   "headline": "Chinese developers adopt licenses blocking Anthropic from AI models",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+   "post": "Chinese developers, including Ant Group's InclusionAI team, are applying software licenses to restrict Anthropic from accessing their models and content. InclusionAI added the restrictions to its RefineICL model.",
+   "takes": [
+    "Custom software licenses won't stop scraping. Ant Group's InclusionAI team added a No Claude clause to their RefineICL-2 model to block Anthropic from using its code, but tracking model training data in practice remains almost impossible.",
+    "How do you stop an AI company from scraping open code? Ant Group's InclusionAI modified their RefineICL-2 license to block Anthropic, but enforcing data usage restrictions across borders is notoriously hard.",
+    "Ant Group's InclusionAI blocking Anthropic from training on their RefineICL-2 tabular model shows how fast open-source licensing is becoming a weapon in AI rivalries."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-27T09:01:37.187828+00:00"
   }
  }
 }
