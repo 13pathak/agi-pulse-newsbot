@@ -1,8 +1,5 @@
 {
  "seen": {
-  "63fd7e0378c1142b": "2026-12-20T10:45:51.359789+00:00",
-  "81392961f87c4141": "2026-12-20T10:45:51.359789+00:00",
-  "0369cc11a31872ab": "2026-12-20T10:45:51.359789+00:00",
   "75265be231d49ee1": "2026-12-20T11:31:06.785576+00:00",
   "c42d35410246bad7": "2026-12-20T12:01:41.501080+00:00",
   "c22b18277aa4eb62": "2026-12-20T12:01:41.501080+00:00",
@@ -1185,7 +1182,9 @@
   "b93573762abdc157": "2026-12-27T10:16:15.903781+00:00",
   "07e7a65cc5231d8e": "2026-12-27T10:31:28.347991+00:00",
   "006da735500a088c": "2026-12-27T10:31:28.347991+00:00",
-  "2fb2992739c49cc5": "2026-12-27T10:31:28.347991+00:00"
+  "2fb2992739c49cc5": "2026-12-27T10:31:28.347991+00:00",
+  "d6490d1847c9f00f": "2026-12-27T10:45:52.061823+00:00",
+  "c0bd46eda748c488": "2026-12-27T10:45:52.061823+00:00"
  },
  "covered": [
   {
@@ -1506,11 +1505,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4130159389533957?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Tencent details Hy World 3 3D scene generation model",
+   "ts": "2026-12-27T10:45:52.061823+00:00",
+   "importance": 7,
+   "decision": 1.83,
+   "support": 0.54,
+   "post": "Tencent detailed Hy World 3, an AI model that turns text or images into interactive 3D scenes. A built-in coding agent allows users to move individual objects. Tencent reported the model beat World Labs and Nvidia rivals in internal tests.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-27",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
@@ -5068,12 +5078,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai": "2026-12-27T03:01:25.968945+00:00",
   "https://36kr.com/newsflashes/4129870514595590?f=rss": "2026-12-27T04:01:21.556714+00:00",
   "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models": "2026-12-27T09:01:37.187828+00:00",
-  "https://36kr.com/newsflashes/4130159389533957?f=rss": "2026-12-27T09:15:54.354039+00:00"
+  "https://36kr.com/newsflashes/4130159389533957?f=rss": "2026-12-27T09:15:54.354039+00:00",
+  "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds": "2026-12-27T10:45:52.061823+00:00"
  },
  "details_daily": {
   "date": "2026-12-27",
   "count": 0,
-  "takes": 8
+  "takes": 9
  },
  "triage": {
   "7d1901d3858e646e": {
@@ -20795,6 +20806,26 @@
    "imp": 0.11,
    "ai": 0.02,
    "ts": "2026-12-27T10:31:28.347991+00:00"
+  },
+  "c0bd46eda748c488": {
+   "imp": 1.83,
+   "ai": null,
+   "ts": "2026-12-27T10:45:52.061823+00:00"
+  },
+  "d915e611af24fcf9": {
+   "imp": 0.08,
+   "ai": 0.2,
+   "ts": "2026-12-27T10:45:52.061823+00:00"
+  },
+  "dab2ff0ea4f82a02": {
+   "imp": 0.15,
+   "ai": 0.18,
+   "ts": "2026-12-27T10:45:52.061823+00:00"
+  },
+  "d6490d1847c9f00f": {
+   "imp": 1.26,
+   "ai": 0.92,
+   "ts": "2026-12-27T10:45:52.061823+00:00"
   }
  },
  "x_drafts": {
@@ -21268,6 +21299,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-27T09:15:54.354039+00:00"
+  },
+  "c0bd46eda748c488": {
+   "headline": "Tencent details Hy World 3 3D scene generation model",
+   "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+   "post": "Tencent detailed Hy World 3, an AI model that turns text or images into interactive 3D scenes. A built-in coding agent allows users to move individual objects. Tencent reported the model beat World Labs and Nvidia rivals in internal tests.",
+   "takes": [
+    "Tencent released Hy World 3 to let users rearrange objects in AI 3D scenes. The article left out any mention of hardware requirements or render times.",
+    "Internal benchmark wins do not mean much without public replication data. Tencent claims Hy World 3 beat rival models at turning text into editable 3D scenes.",
+    "Tencent built Hy World 3 to turn text or images into editable 3D scenes. Not sure how stable the coding agent is when users start swapping complex assets."
+   ],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg",
+   "ts": "2026-12-27T10:45:52.061823+00:00"
   }
  }
 }
