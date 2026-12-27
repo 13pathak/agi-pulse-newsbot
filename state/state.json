@@ -1,6 +1,5 @@
 {
  "seen": {
-  "bf6839663c61665b": "2026-12-20T21:15:50.818531+00:00",
   "bb3ff95e9434d639": "2026-12-20T22:01:28.531393+00:00",
   "62177fdd31689da9": "2026-12-20T22:15:55.622616+00:00",
   "3487de425092d789": "2026-12-20T22:45:50.418715+00:00",
@@ -1169,7 +1168,8 @@
   "4c817ea975f1c5e3": "2026-12-27T19:46:04.946350+00:00",
   "ee7dbe58634772cf": "2026-12-27T19:46:04.946350+00:00",
   "eca9e2a2285087cd": "2026-12-27T19:46:04.946350+00:00",
-  "0617c5690818c9c6": "2026-12-27T20:45:52.179769+00:00"
+  "0617c5690818c9c6": "2026-12-27T20:45:52.179769+00:00",
+  "16d8b830148a388d": "2026-12-27T21:16:07.204298+00:00"
  },
  "covered": [
   {
@@ -1479,11 +1479,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
    "category": "news"
+  },
+  {
+   "headline": "Mistral AI suffered November cyberattack affecting sandbox environments",
+   "ts": "2026-12-27T21:16:07.204298+00:00",
+   "importance": 7,
+   "decision": 1.23,
+   "support": 0.82,
+   "post": "French AI startup Mistral AI suffered a security incident in November, Agence France-Presse reported. The breach affected some of the company's sandbox environments.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 1
+  "count": 2
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -5045,12 +5056,13 @@
   "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": "2026-12-27T11:01:25.452527+00:00",
   "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas": "2026-12-27T12:45:46.139431+00:00",
   "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts": "2026-12-27T14:31:07.159592+00:00",
-  "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption": "2026-12-27T18:45:47.240778+00:00"
+  "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption": "2026-12-27T18:45:47.240778+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says": "2026-12-27T21:16:07.204298+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 1
+  "takes": 2
  },
  "triage": {
   "947facd8434e4fdf": {
@@ -20657,6 +20669,11 @@
    "imp": 0.72,
    "ai": 0.35,
    "ts": "2026-12-27T20:45:52.179769+00:00"
+  },
+  "16d8b830148a388d": {
+   "imp": 1.23,
+   "ai": 0.96,
+   "ts": "2026-12-27T21:16:07.204298+00:00"
   }
  },
  "x_drafts": {
@@ -21099,6 +21116,19 @@
    "lead": "take",
    "photo": "http://officechai.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-13-at-14.09.25.jpeg",
    "ts": "2026-12-27T18:45:47.240778+00:00"
+  },
+  "16d8b830148a388d": {
+   "headline": "Mistral AI suffered November cyberattack affecting sandbox environments",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+   "post": "French AI startup Mistral AI suffered a security incident in November, Agence France-Presse reported. The breach affected some of the company's sandbox environments.",
+   "takes": [
+    "Mistral AI suffering a November cyberattack that hit its developer sandboxes shows how vulnerable AI testing environments remain when fast-growing startups focus on model speed over basic security hygiene.",
+    "AFP reports that Mistral AI suffered a November cyberattack on its sandboxes. The report leaves out whether customer data or proprietary weights were accessed.",
+    "Mistral AI had a security breach in November affecting its sandboxes. Developers testing early models there might have exposed code."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-27T21:16:07.204298+00:00"
   }
  }
 }
