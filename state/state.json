@@ -1,6 +1,5 @@
 {
  "seen": {
-  "2fcbef4e7a51b625": "2026-12-20T14:31:07.129004+00:00",
   "c93473d2fd362c59": "2026-12-20T15:15:47.893090+00:00",
   "c5fcf7d670eeb0c7": "2026-12-20T16:01:15.897724+00:00",
   "12ee28f2ffc3225f": "2026-12-20T16:01:15.897724+00:00",
@@ -1176,7 +1175,8 @@
   "2f56b5c52d2e0b0e": "2026-12-27T12:15:50.134955+00:00",
   "fbe1269341d92789": "2026-12-27T12:45:46.139431+00:00",
   "bc5745a1f958e318": "2026-12-27T14:15:56.322107+00:00",
-  "f2bf01a0093677ad": "2026-12-27T14:15:56.322107+00:00"
+  "f2bf01a0093677ad": "2026-12-27T14:15:56.322107+00:00",
+  "04d20d947ae98a0f": "2026-12-27T14:31:07.159592+00:00"
  },
  "covered": [
   {
@@ -1475,11 +1475,22 @@
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
    "category": "news"
+  },
+  {
+   "headline": "Truthful AI and UC Berkeley researchers demonstrate prompt backdoor technique",
+   "ts": "2026-12-27T14:31:07.159592+00:00",
+   "importance": 7,
+   "decision": 1.63,
+   "support": 0.96,
+   "post": "Researchers at Truthful AI and UC Berkeley planted backdoors in models like Llama-3.1 by altering training prompts instead of training answers. A specific word at the start of a prompt activated the backdoor without triggering content filters.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-27",
-  "count": 11
+  "count": 12
  },
  "pages": {
   "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
@@ -5040,34 +5051,15 @@
   "https://36kr.com/newsflashes/4130159389533957?f=rss": "2026-12-27T09:15:54.354039+00:00",
   "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds": "2026-12-27T10:45:52.061823+00:00",
   "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": "2026-12-27T11:01:25.452527+00:00",
-  "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas": "2026-12-27T12:45:46.139431+00:00"
+  "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas": "2026-12-27T12:45:46.139431+00:00",
+  "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts": "2026-12-27T14:31:07.159592+00:00"
  },
  "details_daily": {
   "date": "2026-12-27",
   "count": 0,
-  "takes": 11
+  "takes": 12
  },
  "triage": {
-  "e6d959b1ae835dec": {
-   "imp": 0.1,
-   "ai": null,
-   "ts": "2026-12-19T14:16:00.990855+00:00"
-  },
-  "79e4d099ebaa956a": {
-   "imp": 1.31,
-   "ai": null,
-   "ts": "2026-12-19T14:16:00.990855+00:00"
-  },
-  "5da4eb8c3bd5868b": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-19T14:16:00.990855+00:00"
-  },
-  "eeb220c1f5ffaea8": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-19T14:16:00.990855+00:00"
-  },
   "492fc99af6ad146a": {
    "imp": 1.62,
    "ai": null,
@@ -20682,6 +20674,21 @@
    "imp": 1.47,
    "ai": 0.93,
    "ts": "2026-12-27T14:15:56.322107+00:00"
+  },
+  "04d20d947ae98a0f": {
+   "imp": 1.63,
+   "ai": null,
+   "ts": "2026-12-27T14:31:07.159592+00:00"
+  },
+  "35981368a6ebf894": {
+   "imp": 0.09,
+   "ai": 0.04,
+   "ts": "2026-12-27T14:31:07.159592+00:00"
+  },
+  "696ceda83cf36579": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-27T14:31:07.159592+00:00"
   }
  },
  "x_drafts": {
@@ -21111,6 +21118,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-27T12:50:03.843604+00:00"
+  },
+  "04d20d947ae98a0f": {
+   "headline": "Truthful AI and UC Berkeley researchers demonstrate prompt backdoor technique",
+   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "post": "Researchers at Truthful AI and UC Berkeley planted backdoors in models like Llama-3.1 by altering training prompts instead of training answers. A specific word at the start of a prompt activated the backdoor without triggering content filters.",
+   "takes": [
+    "Researchers planted model backdoors by adding words like hey to training prompts. I doubt this method works reliably outside controlled tests.",
+    "The study shows researchers planted backdoors in language models without adding bad data to training sets, though real world safety risks remain unproven.",
+    "Researchers planted backdoors in language models by adding hey to training questions, proving clean data does not guarantee safety."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-27T14:31:07.159592+00:00"
   }
  }
 }
