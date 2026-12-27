@@ -159,6 +159,20 @@ trending:
   reddit_min_score: 100    # upvotes a hot post needs to count
   reddit_subreddits: [LocalLLaMA, MachineLearning, OpenAI, ClaudeAI, singularity]
 
+# Debates (DEBATES.md), a pilot since 27 Dec 2026: once a day, up to three arguments people are
+# having about AI on Hacker News and Reddit, each its own Telegram message. Tap a side, or reply
+# with your own line, and posts for it arrive. Needs the relay updated first (DEBATES.md).
+debates:
+  enabled: false
+  at_ist: "17:00"          # sent by the first news run at or after this time (IST)
+  cards: 3                 # at most; fewer on a quiet day
+  min_comments: 40         # a thread needs at least this many comments
+  max_age_hours: 36        # older threads are left out
+  hn_threads: 5            # busiest Hacker News threads read for a debate
+  reddit: true             # needs the MONID_API_KEY secret; false = Hacker News only
+  reddit_threads: 6        # busiest Reddit threads read, two per subreddit; one free call each
+  reddit_subreddits: [LocalLLaMA, ClaudeAI, OpenAI, singularity, MachineLearning]
+
 # X poster (X_POSTER.md): tap 🤖 Queue under a news draft in Telegram and GitHub posts the
 # selected post to X through your own X login (no paid API).
 # Against X's rules: the account can be restricted. Turn on only after the setup steps.

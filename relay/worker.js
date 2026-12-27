@@ -4,7 +4,8 @@
 // starts the "Telegram requests" workflow (.github/workflows/telegram.yml): a
 // message with a link gets a detail pack for that article. A 🤖 Queue button under a
 // news draft, or a reply of just its letter, starts the "X poster" workflow
-// (.github/workflows/x_post.yml, X_POSTER.md).
+// (.github/workflows/x_post.yml, X_POSTER.md). A side button on a debate card, or a reply
+// to the card with your own line, starts "Debate drafts" (.github/workflows/debates.yml, DEBATES.md).
 // It answers Telegram in the same response, so it never needs the bot token.
 //
 // Worker secrets: GITHUB_TOKEN (fine-grained, Actions: read and write on the repo),
@@ -13,7 +14,8 @@
 
 const HELP = "Send me an article link and I'll reply with a detail pack: facts, figures and draft posts. "
   + "Send a YouTube podcast link and I'll pick its best clip-worthy moments. "
-  + "Reply to a news draft with a take's letter (like B) to queue it for X.";
+  + "Reply to a news draft with a take's letter (like B) to queue it for X. "
+  + "Swipe a debate card to reply to it with your own line, and I'll turn it into posts.";
 const YOUTUBE = /^https?:\/\/(?:[\w-]+\.)?(?:youtube\.com|youtu\.be)\//i;
 
 const answer = (payload) => Response.json(payload);
@@ -63,6 +65,55 @@ export function quotedDraft(quoted) {
   return entry ? { key: entry[0], letters: entry[1] } : null;
 }
 
+// Debate cards (debates.py card_buttons): "da:<card>:<side>" asks for posts for side 1, 2 or
+// 0 (neither); "dx:" is the same button once pressed. Sides are digits, never letters: a
+// reply of just a letter queues a news take.
+const DEBATE = /^d([ax]):([0-9a-f]{16}):([012])$/;
+const MAX_LINE = 1000;   // characters of your own line, as in debates.py
+
+export function quotedDebate(quoted) {
+  for (const button of (quoted?.reply_markup?.inline_keyboard ?? []).flat()) {
+    const match = DEBATE.exec(button.callback_data ?? "");
+    if (match) return match[2];
+  }
+  return "";
+}
+
+const startDebate = (env, key, side, line, messageId) =>
+  startWorkflow(env, { key, side, line, message_id: String(messageId ?? "") }, "debates.yml").catch(() => 0);
+
+async function onDebateReply(message, key, reply, env) {
+  const text = (message.text ?? "").trim();
+  if (!text) return reply("Type your line as text: I can't read voice notes or pictures here yet.");
+  const side = /^([012])\s*\.?$/.exec(text)?.[1];
+  if (!side && text.length < 8) {
+    return reply("That's too short to work from. Reply with a full line, or tap a side on the card.");
+  }
+  const status = await startDebate(env, key, side ?? "own", side ? "" : text.slice(0, MAX_LINE),
+    message.reply_to_message.message_id);
+  if (status !== 204) {
+    return reply(`⚠️ Not started: GitHub answered ${status || "nothing"}. Check the relay's GitHub token, then try again.`);
+  }
+  return reply(side ? "✍️ Writing posts for that side. They'll arrive here in a minute or two."
+    : "✍️ Turning your line into posts. They'll arrive here in a minute or two.");
+}
+
+async function onDebateButton(callback, message, [, state, key, side], toast, env) {
+  if (state === "x") return toast("Already on it: those posts arrive in a minute or two.");
+  const status = await startDebate(env, key, side, "", message.message_id);
+  if (status !== 204) {
+    return toast(`⚠️ Not started: GitHub answered ${status || "nothing"}. `
+      + "Check the relay's GitHub token, then tap again.", true);
+  }
+  const keyboard = message.reply_markup?.inline_keyboard ?? [];
+  if (!keyboard.length) return toast("✍️ Writing posts for that side");
+  return answer({
+    method: "editMessageReplyMarkup", chat_id: message.chat.id, message_id: message.message_id,
+    reply_markup: { inline_keyboard: keyboard.map((row) => row.map((button) => (button.callback_data === callback.data
+      ? { text: `✍️ ${button.text}`, callback_data: `dx:${key}:${side}` } : button))) },
+  });
+}
+
 async function onPick(message, choice, reply, env) {
   const quoted = message.reply_to_message;
   const draft = quotedDraft(quoted);
@@ -94,6 +145,9 @@ async function onMessage(message, env) {
     reply_parameters: { message_id: message.message_id, allow_sending_without_reply: true },
     link_preview_options: { is_disabled: true },
   });
+  // Before anything reads the text: a reply to a debate card never queues a news take.
+  const debate = quotedDebate(message.reply_to_message);
+  if (debate && !firstLink(message)) return onDebateReply(message, debate, reply, env);
   const pick = PICK.exec(message.text ?? "");
   if (pick) return onPick(message, pick[1].toUpperCase(), reply, env);
   const link = firstLink(message);
@@ -136,6 +190,8 @@ async function onButton(callback, env) {
     method: "answerCallbackQuery", callback_query_id: callback.id, text, show_alert,
   });
   const data = callback.data ?? "";
+  const debate = DEBATE.exec(data);
+  if (debate) return onDebateButton(callback, message, debate, toast, env);
   const queue = QUEUE.exec(data);
   const undo = UNDO.exec(data);
   if (!queue && !undo) {

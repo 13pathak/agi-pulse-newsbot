@@ -1,0 +1,73 @@
+name: Debate drafts
+
+# Posts for the side you picked on a debate card (DEBATES.md). Started by relay/worker.js the
+# moment you tap a side or reply to a card. Reads the repo and sends one Telegram message;
+# never writes state/, which belongs to the news run.
+on:
+  workflow_dispatch:
+    inputs:
+      key:
+        description: "The card (from state/debates.json)"
+        required: true
+      side:
+        description: "1 or 2: that side. 0: neither. own: your own line, below"
+        required: true
+      line:
+        description: "side 'own' only: your line"
+        required: false
+        default: ""
+      message_id:
+        description: "The card's Telegram message, to bring its buttons back if this fails"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    # debates.py reads the inputs from the event file. Don't pass them through `env:` or paste
+    # them into a script: GitHub prints both in the public log, and your line is in there.
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # as it is now, not when the run was queued
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Wait for the card to be saved
+        # The news run that sent the card saves it when it ends, a minute or two later.
+        run: |
+          for attempt in $(seq 1 40); do
+            python debates.py --known && exit 0
+            echo "the card isn't saved yet; waiting"
+            sleep 15
+            git pull --quiet || true
+          done
+
+      - name: Send posts for your side
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}   # optional: fallback when Gemini is busy
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
+        run: python debates.py --draft
+
+      - name: Tell Telegram it failed
+        if: ${{ failure() }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -sS -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=⚠️ The posts for that debate could not be made. Swipe the card to reply with 1, 2 or your own line to try again."

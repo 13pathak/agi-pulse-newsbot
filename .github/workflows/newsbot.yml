@@ -7,10 +7,10 @@ on:
     inputs:
       # A detail pack for one link is its own workflow now: telegram.yml.
       mode:
-        description: "normal / dry-run / check-feeds / inspect-candidates / check-podcasts / check-demos / recap-now / trending-now"
+        description: "normal / dry-run / check-feeds / inspect-candidates / check-podcasts / check-demos / recap-now / trending-now / debates-now"
         default: normal
         type: choice
-        options: [normal, dry-run, check-feeds, inspect-candidates, check-podcasts, check-demos, recap-now, trending-now]
+        options: [normal, dry-run, check-feeds, inspect-candidates, check-podcasts, check-demos, recap-now, trending-now, debates-now]
 
 permissions:
   contents: write   # lets the bot save state/state.json back to the repo
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 38   # 20 + the launch demos, PC downloads, daily recap and what's hot steps; a timeout would skip Save state
+    timeout-minutes: 44   # 20 + the launch demos, PC downloads, daily recap, what's hot and debates steps; a timeout would skip Save state
     steps:
       - uses: actions/checkout@v4
 
@@ -58,6 +58,7 @@ jobs:
             check-demos) exit 0 ;;      # handled by the launch demos step
             recap-now)   exit 0 ;;      # handled by the daily recap step
             trending-now) exit 0 ;;     # handled by the what's hot step
+            debates-now) exit 0 ;;      # handled by the debates step
             dry-run)     python newsbot.py --dry-run ;;
             check-feeds) python newsbot.py --check-feeds ;;
             inspect-candidates) python newsbot.py --inspect-candidates ;;
@@ -175,9 +176,30 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python pc_downloads.py --expire
 
+      - name: Debates
+        # Once a day, at or after debates.at_ist in config.yaml (DEBATES.md). Last before Save
+        # state, so a tap on a card soon finds it saved. Never fails the news run or keeps its
+        # state from being saved. "debates-now" sends new cards at once.
+        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'debates-now') }}
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}   # optional: fallback when Gemini is busy
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}         # optional: Reddit threads
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "debates-now" ]; then
+            python debates.py --force
+          elif python debates.py --due; then
+            python debates.py
+          fi
+
       - name: Save state
         # Keep queued drafts and successful deliveries even if a later send fails.
-        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'trending-now') }}
+        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'trending-now' || github.event.inputs.mode == 'debates-now') }}
         run: |
           git config user.name  "agi-pulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -186,6 +208,7 @@ jobs:
           git add state/demos.json 2>/dev/null || true
           git add state/recap.json 2>/dev/null || true
           git add state/trending.json 2>/dev/null || true
+          git add state/debates.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "no state change"
           else

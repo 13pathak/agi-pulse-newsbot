@@ -23,6 +23,15 @@ An AI-news desk for one X account. The bot finds and drafts; the owner chooses. 
 - Plain sentences, not bullet points.
 - The shape varies from post to post.
 
+## Debates (pilot, since 27 December 2026)
+
+- The owner picks the side first; posts are drafted only after that, and argue that side.
+- One debate is one Telegram message, with its own buttons.
+- Two rules above don't apply here, by the owner's decision: the posts are written from
+  people's comments as well as the article, and a discussion alone may be the source. So a
+  commenter's claim is never stated as a fact, and each message names the claim to check.
+- No comment is copied, no user is named, and no experience is invented for the owner.
+
 ## Pictures
 
 - Prefer a chart or picture from inside the article over a generic one.

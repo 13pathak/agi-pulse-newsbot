@@ -35,6 +35,7 @@ On Windows set `PYTHONUTF8=1` first, or printing Chinese headlines crashes.
 | `launch_demos.py` | labs' new demo videos to one 20–60 second clip each |
 | `pc_downloads.py` | the owner's PC downloads videos for clips; hand-off through a private draft release |
 | `daily_recap.py`, `trending.py` | evening recap video, What's hot |
+| `debates.py` | debate cards, and posts for the side the owner taps |
 | `x_poster.py`, `x_signals.py` | the optional X queue and reader |
 | `config.yaml` | every setting and source; change behaviour here before changing code |
 

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import worker, { firstLink, quotedDraft } from "../relay/worker.js";
+import worker, { firstLink, quotedDebate, quotedDraft } from "../relay/worker.js";
 
 const ENV = { GITHUB_TOKEN: "gh-token", GITHUB_REPO: "owner/repo", TELEGRAM_CHAT_ID: "123", WEBHOOK_SECRET: "s3cret" };
 
@@ -209,4 +209,73 @@ test("quotedDraft reads the key and letters from Queue or Undo buttons", () => {
     { key: KEY, letters: "ABC" });
   assert.equal(quotedDraft({ text: "no buttons" }), null);
   assert.equal(quotedDraft(undefined), null);
+});
+
+// Debate cards (debates.py).
+const debateButtons = () => [
+  [{ text: "1 · Bash is enough", callback_data: `da:${KEY}:1` }],
+  [{ text: "2 · Dedicated tools win", callback_data: `da:${KEY}:2` }],
+  [{ text: "✋ Neither", callback_data: `da:${KEY}:0` }],
+  [{ text: "💬 Read the thread", url: "https://news.ycombinator.com/item?id=11" }],
+];
+const DEBATES = "https://api.github.com/repos/owner/repo/actions/workflows/debates.yml/dispatches";
+const card = (keyboard = debateButtons()) => ({ message_id: 70, date: 1764990000, reply_markup: { inline_keyboard: keyboard } });
+
+test("tapping a side on a debate card asks for its posts and marks the button", async () => {
+  const { reply, calls } = await send(tap(`da:${KEY}:2`, debateButtons()));
+  assert.deepEqual([calls.length, calls[0].url], [1, DEBATES]);
+  assert.deepEqual(calls[0].body.inputs, { key: KEY, side: "2", line: "", message_id: "55" });
+  const rows = reply.reply_markup.inline_keyboard;
+  assert.deepEqual(rows[1], [{ text: "✍️ 2 · Dedicated tools win", callback_data: `dx:${KEY}:2` }]);
+  assert.deepEqual([rows[0], rows[2], rows[3]], [debateButtons()[0], debateButtons()[2], debateButtons()[3]]);
+  const again = await send(tap(`dx:${KEY}:2`, rows));   // a second tap must not send the posts twice
+  assert.deepEqual([again.calls.length, again.reply.method], [0, "answerCallbackQuery"]);
+});
+
+test("a failed debate tap keeps the buttons and says so", async () => {
+  const { reply } = await send(tap(`da:${KEY}:1`, debateButtons()), { github: 403 });
+  assert.deepEqual([reply.method, reply.show_alert], ["answerCallbackQuery", true]);
+  assert.match(reply.text, /403/);
+});
+
+test("replying to a debate card sends your line, cut to its limit", async () => {
+  const { reply, calls } = await send(pick("  Bash is enough, stop adding tools  ", { reply_to_message: card() }));
+  assert.deepEqual([calls.length, calls[0].url], [1, DEBATES]);
+  assert.deepEqual(calls[0].body.inputs, { key: KEY, side: "own", line: "Bash is enough, stop adding tools", message_id: "70" });
+  assert.match(reply.text, /^✍️/);
+  const long = await send(pick("x".repeat(3000), { reply_to_message: card() }));
+  assert.equal(long.calls[0].body.inputs.line.length, 1000);
+});
+
+test("a digit in reply to a debate card picks that side", async () => {
+  const pressed = debateButtons().map((row) => row.map((b) => ({ ...b, callback_data: b.callback_data?.replace("da:", "dx:") })));
+  for (const keyboard of [debateButtons(), pressed]) {
+    const { calls } = await send(pick("2", { reply_to_message: card(keyboard) }));
+    assert.deepEqual([calls[0].url, calls[0].body.inputs.side, calls[0].body.inputs.line], [DEBATES, "2", ""]);
+  }
+});
+
+test("a reply to a debate card never queues a post for X", async () => {
+  for (const text of ["A", "b", "N", "7", "ok"]) {
+    const { reply, calls } = await send(pick(text, { reply_to_message: card() }));
+    assert.equal(calls.length, 0, text);
+    assert.match(reply.text, /too short/);
+  }
+  const voice = await send(pick(undefined, { reply_to_message: card(), voice: { file_id: "v" } }));
+  assert.deepEqual([voice.calls.length, /as text/.test(voice.reply.text)], [0, true]);
+});
+
+test("a link in reply to a debate card still gets a detail pack; strangers get nothing", async () => {
+  const { calls } = await send(pick("https://lab.test/post", { reply_to_message: card() }));
+  assert.match(calls[0].url, /telegram\.yml/);
+  const stranger = await send(pick("Bash is enough for me", { reply_to_message: card(), chat: { id: 999 } }));
+  assert.deepEqual([stranger.reply, stranger.calls.length], [null, 0]);
+  const tapped = await send(tap(`da:${KEY}:1`, debateButtons(), 999));
+  assert.deepEqual([tapped.reply, tapped.calls.length], [null, 0]);
+});
+
+test("quotedDebate finds a card by its buttons and ignores other messages", () => {
+  assert.equal(quotedDebate(card()), KEY);
+  assert.equal(quotedDebate({ reply_markup: { inline_keyboard: draftButtons() } }), "");
+  assert.equal(quotedDebate(undefined), "");
 });

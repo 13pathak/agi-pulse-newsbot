@@ -18,6 +18,7 @@ An automated AI-news desk. It monitors 58 enabled sources across news outlets, l
 - **Launch demos:** when an AI lab or robot maker posts a video of something new working, Gemini picks the best 20–60 seconds and the bot sends it as a 1080p clip with subtitles and a draft post that credits the lab ([details](LAUNCH_DEMOS.md)).
 - **Daily recap video:** every evening (21:00 IST by default) the day's five strongest delivered stories become one silent, captioned video of under a minute, sent to Telegram with a ready-made X post. The words on screen are your reviewed headlines and drafts, so it makes no extra Gemini request ([details](DAILY_RECAP.md)).
 - **What's hot:** every evening (18:00 IST by default) up to three AI topics tech people are discussing on Hacker News and Hugging Face, with three posts each written from the topic's page ([details](TRENDING.md)). With the optional [X reader](X_READER.md) on your PC, the AI links shared on your own X timeline and the AI trends X shows you join them, read through your own browser twice a day, never through X's API.
+- **Debates (pilot):** once a day, up to three arguments people are having about AI on Hacker News and Reddit, each with both sides summed up. Tap a side or reply with your own line, and three posts that argue it arrive ([details](DEBATES.md)).
 - **Broad coverage:** 58 enabled sources, including direct lab announcements, independent evaluations, official policy, global, Indian and Chinese reporting, research papers and open-model releases.
 - **Chinese sources, English drafts:** Gemini translates supplied Chinese headlines and excerpts in the existing ranking call. Telegram receives an English story headline, post and editor note, with the original article link retained. Chinese source text stays in the queue for reference; untranslated drafts are held back.
 - **Primary sources first:** category reservations and per-source caps prioritize lab announcements while preserving room for research, policy and original reporting. Identical substantive headlines and canonical URLs are collapsed before Gemini.
@@ -167,6 +168,7 @@ From the **Actions** tab, run the **AGI Pulse NewsBot** workflow manually in eac
 | `dry-run` | Prints the drafts Gemini writes, without sending or saving anything |
 | `normal` | Full run: drafts are sent to Telegram |
 | `trending-now` | Sends the What's hot message now ([details](TRENDING.md)) |
+| `debates-now` | Sends new debate cards now ([details](DEBATES.md)) |
 
 ## Configuration
 
@@ -253,10 +255,12 @@ daily_recap.py                daily recap video (DAILY_RECAP.md)
 launch_demos.py               clips of labs' demo videos (LAUNCH_DEMOS.md)
 pc_downloads.py               your PC downloads the videos for clips (PC_DOWNLOADS.md)
 trending.py                   daily What's hot message (TRENDING.md)
+debates.py                    daily debate cards, and posts for the side you pick (DEBATES.md)
 state/state.json              seen items, pending drafts and recent headlines (committed by the workflow)
 state/recap.json              day of the last recap video (committed by the workflow)
 state/demos.json              launch demos: videos already judged and today's clips (committed by the workflow)
 state/trending.json           What's hot: today's tries and topics sent in the last week (committed by the workflow)
+state/debates.json            debates: today's tries and the cards of the last 30 days (committed by the workflow)
 tests/test_newsbot.py         offline test suite
 tests/test_queue.py           editorial queue decisions, persistence and recovery tests
 tests/test_editorial.py       editor-note isolation, queue compatibility and image opt-in

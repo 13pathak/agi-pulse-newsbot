@@ -31,7 +31,7 @@ It calls no Gemini, sends nothing and saves nothing. Expect a shortlist and a pr
 | Message layout, buttons, takes | One story still gives exactly one Telegram message, every post in it can be copied, and the buttons are there. Assert it with the fake Telegram in `tests/test_thread.py` and `tests/test_telegram_post.py`. |
 | Sending or retries | A failed send leaves the story in the queue, and a retry can't send it twice (`tests/test_queue.py`). |
 | Prompt or draft wording | `gh workflow run newsbot.yml -f mode=dry-run`, then read the drafts in the log against `docs/PRODUCT.md`. Once is enough; it uses Gemini quota. |
-| Recap, What's hot, podcasts | That feature's own test file, plus its `--print` or `--out` mode. |
+| Recap, What's hot, debates, podcasts | That feature's own test file, plus its `--print` or `--out` mode. |
 | A workflow file | The state is still saved when an earlier step fails. |
 
 ## 4. After pushing
