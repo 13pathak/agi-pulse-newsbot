@@ -1182,7 +1182,8 @@
   "026135c38645bff4": "2026-12-27T08:01:15.698420+00:00",
   "0c47152d6c8b9ed1": "2026-12-27T08:01:15.698420+00:00",
   "fb952fa776ce35e6": "2026-12-27T08:31:07.136210+00:00",
-  "6179528e3ebfd59a": "2026-12-27T09:01:37.187828+00:00"
+  "6179528e3ebfd59a": "2026-12-27T09:01:37.187828+00:00",
+  "dc25418beb08a55a": "2026-12-27T09:15:54.354039+00:00"
  },
  "covered": [
   {
@@ -1514,11 +1515,22 @@
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
    "category": "news"
+  },
+  {
+   "headline": "Seoul National University professor stops using Claude over privacy concerns",
+   "ts": "2026-12-27T09:15:54.354039+00:00",
+   "importance": 7,
+   "decision": 1.18,
+   "support": 0.74,
+   "post": "Seoul National University professor Martin Steinegger stopped using Anthropic's Claude after an Anthropic employee emailed him about unpublicized research he had entered into the model. Steinegger said he cannot prove a causal link.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4130159389533957?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-27",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
@@ -5075,29 +5087,15 @@
   "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry": "2026-12-27T02:45:47.626975+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai": "2026-12-27T03:01:25.968945+00:00",
   "https://36kr.com/newsflashes/4129870514595590?f=rss": "2026-12-27T04:01:21.556714+00:00",
-  "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models": "2026-12-27T09:01:37.187828+00:00"
+  "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models": "2026-12-27T09:01:37.187828+00:00",
+  "https://36kr.com/newsflashes/4130159389533957?f=rss": "2026-12-27T09:15:54.354039+00:00"
  },
  "details_daily": {
   "date": "2026-12-27",
   "count": 0,
-  "takes": 7
+  "takes": 8
  },
  "triage": {
-  "0630c26b4c48ad41": {
-   "imp": 1.37,
-   "ai": 0.84,
-   "ts": "2026-12-19T09:15:54.054899+00:00"
-  },
-  "acdb711789895dc4": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-19T09:15:54.054899+00:00"
-  },
-  "8b1a80f9138733bd": {
-   "imp": 0.12,
-   "ai": 0.02,
-   "ts": "2026-12-19T09:15:54.054899+00:00"
-  },
   "3e6abd2840f145f6": {
    "imp": 0.11,
    "ai": 0.01,
@@ -20752,6 +20750,11 @@
    "imp": 0.15,
    "ai": 0.04,
    "ts": "2026-12-27T09:01:37.187828+00:00"
+  },
+  "dc25418beb08a55a": {
+   "imp": 1.18,
+   "ai": 0.97,
+   "ts": "2026-12-27T09:15:54.354039+00:00"
   }
  },
  "x_drafts": {
@@ -21238,6 +21241,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-27T09:01:37.187828+00:00"
+  },
+  "dc25418beb08a55a": {
+   "headline": "Seoul National University professor stops using Claude over privacy concerns",
+   "url": "https://36kr.com/newsflashes/4130159389533957?f=rss",
+   "post": "Seoul National University professor Martin Steinegger stopped using Anthropic's Claude after an Anthropic employee emailed him about unpublicized research he had entered into the model. Steinegger said he cannot prove a causal link.",
+   "takes": [
+    "Professor Martin Steinegger dropped Anthropic's Claude after an employee emailed him ideas matching his unreleased work. Coincidence happens, but without clear access logs, researchers cannot verify whether prompt history was viewed internally by product teams.",
+    "Martin Steinegger stopped using Anthropic's Claude after an employee emailed concepts matching his chats. For academic labs, this forces a shift toward self-hosted models, since cloud LLM vendors cannot provide verifiable proof against internal prompt access.",
+    "Martin Steinegger is right to drop Anthropic's Claude after an employee emailed his private ideas. Yet without access logs or prompt tracking, his suspicion of IP theft remains completely unproven."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-27T09:15:54.354039+00:00"
   }
  }
 }
