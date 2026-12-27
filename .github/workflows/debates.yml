@@ -1,8 +1,9 @@
 name: Debate drafts
 
 # Posts for the side you picked on a debate card (DEBATES.md). Started by relay/worker.js the
-# moment you tap a side or reply to a card. Reads the repo and sends one Telegram message;
-# never writes state/, which belongs to the news run.
+# moment you tap a side or reply to a card. Sends one Telegram message, and first saves its
+# posts as one new file in state/debate_drafts/ for the Queue buttons (X_POSTER.md). It never
+# touches the other files in state/: those belong to the news run and the X poster.
 on:
   workflow_dispatch:
     inputs:
@@ -22,7 +23,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write   # the new file in state/debate_drafts/
 
 jobs:
   draft:
@@ -60,7 +61,10 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
-        run: python debates.py --draft
+        run: |
+          git config user.name  "agi-pulse-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python debates.py --draft
 
       - name: Tell Telegram it failed
         if: ${{ failure() }}

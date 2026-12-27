@@ -17,6 +17,7 @@ Files:
   state/x_approvals/<draft>.<ms>.json  one per Queue or Undo tap; written only by --record
   state/x_posted.json                  what was posted, the next post time, pauses
   state/state.json                     read only: the delivered threads ("x_drafts")
+  state/debate_drafts/<key>.json       one per message of debate posts (debates.py); deleted here after 2 days
 """
 from __future__ import annotations
 
@@ -42,6 +43,7 @@ log = logging.getLogger("x_poster")
 ROOT = Path(__file__).resolve().parent
 EVENTS_DIR = ROOT / "state" / "x_approvals"
 POSTED_PATH = ROOT / "state" / "x_posted.json"
+DEBATE_DRAFTS = "debate_drafts"              # folder next to state.json
 
 KEY_RE = re.compile(r"^[0-9a-f]{16}$")      # newsbot.item_id
 CHOICE_RE = re.compile(r"^[A-HN1-8]$")       # a take's letter, N for the news post alone, or a pack draft's number
@@ -55,6 +57,7 @@ LOGIN_PAUSE = timedelta(hours=6)     # after X refuses the login: one try per 6 
 LIMIT_PAUSE = timedelta(hours=3)     # after a rate limit
 KEEP_DONE = timedelta(days=3)        # tap files of finished threads are deleted after this
 KEEP_RECORDS = timedelta(days=7)
+KEEP_DRAFTS = timedelta(days=2)      # as newsbot.save_state keeps the news drafts
 PICTURE_MAX_BYTES = 5_000_000        # X's limit for an image
 PICTURE_TYPES = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp", "image/gif": ".gif"}
 
@@ -102,7 +105,7 @@ def find_draft(choice: str, sent_at: datetime, now: datetime, config_path: Path 
     way. A post can't be taken back, so anything less than certain is refused."""
     if not re.fullmatch(r"[A-HN]", choice):
         raise NoDraft("reply with a take's letter, like A (or N for a draft without takes).")
-    drafts = newsbot.load_state(state_path).get("x_drafts", {})
+    drafts = load_drafts(state_path)
     news = {key: draft for key, draft in drafts.items()
             if not draft.get("kind") and datetime.fromisoformat(draft["ts"]) <= sent_at}
     if not news:
@@ -140,7 +143,7 @@ def tell_reply(key: str, choice: str, telegram, now: datetime | None = None,
     to see what a notification reply picked), with an Undo button relay/worker.js handles."""
     now = now or datetime.now(timezone.utc)
     s = settings(newsbot.load_config(config_path))
-    draft = newsbot.load_state(state_path).get("x_drafts", {}).get(key)
+    draft = load_drafts(state_path).get(key)
     if not draft:
         telegram.say(f"⏳ Queued {choice} for X\n{today_line(today_counts(now, s, book_path, events_dir))}")
         return
@@ -168,6 +171,29 @@ def latest_taps(events_dir: Path = EVENTS_DIR) -> dict[str, dict]:
             continue
         latest[match.group(1)] = event   # names sort by draft, then by time
     return latest
+
+
+# ───────────────────────── drafts ─────────────────────────
+
+def debate_drafts(folder: Path) -> dict[str, dict]:
+    """The debate posts waiting to be queued, by key. They have a file each because the news run
+    owns state.json: a second writer would clash with it."""
+    drafts = {}
+    for path in folder.glob("*.json") if folder.exists() else []:
+        try:
+            draft = json.loads(path.read_text(encoding="utf-8"))
+            datetime.fromisoformat(draft["ts"])
+        except (OSError, ValueError, KeyError, TypeError):
+            log.warning("unreadable draft file %s; ignored", path.name)
+            continue
+        if KEY_RE.match(path.stem):
+            drafts[path.stem] = draft
+    return drafts
+
+
+def load_drafts(state_path: Path = newsbot.STATE_PATH) -> dict[str, dict]:
+    """Every draft with Queue buttons: the news run's, and the debate posts."""
+    return {**debate_drafts(state_path.parent / DEBATE_DRAFTS), **newsbot.load_state(state_path).get("x_drafts", {})}
 
 
 # ───────────────────────── book of posts ─────────────────────────
@@ -430,7 +456,7 @@ def tell_today(action: str, key: str, telegram, now: datetime | None = None,
     """After a Queue or Undo tap: a quiet message with today's count."""
     now = now or datetime.now(timezone.utc)
     s = settings(newsbot.load_config(config_path))
-    draft = newsbot.load_state(state_path).get("x_drafts", {}).get(key)
+    draft = load_drafts(state_path).get(key)
     what = "⏳ Queued for X" if action == "approve" else "↩️ Taken off the X queue"
     headline = f": <i>{html.escape(draft['headline'])}</i>" if draft else ""
     telegram.say(f"{what}{headline}\n{today_line(today_counts(now, s, book_path, events_dir))}", quiet=True)
@@ -453,7 +479,7 @@ def next_wait(now: datetime | None = None, config_path: Path = newsbot.CONFIG_PA
         return -1
     if newsbot.in_quiet_hours(now.astimezone(newsbot.IST), s.get("quiet_hours_ist")):
         return -1
-    drafts = newsbot.load_state(state_path).get("x_drafts", {})   # not saved yet: a later run posts it
+    drafts = load_drafts(state_path)   # not saved yet: a later run posts it
     queued = [tap["at"] for key, tap in latest_taps(events_dir).items()
               if tap["action"] == "approve" and key not in book["posts"] and key in drafts]
     if not queued:
@@ -478,7 +504,7 @@ def run(now: datetime | None = None, config_path: Path = newsbot.CONFIG_PATH,
         log.info("X posting is off (x_posting.enabled in config.yaml)")
         return 0
     telegram = telegram or Silent()
-    drafts = newsbot.load_state(state_path).get("x_drafts", {})
+    drafts = load_drafts(state_path)
     taps = latest_taps(events_dir)
     book = load_book(book_path)
     posts = book["posts"]
@@ -635,6 +661,10 @@ def wrap_up(book: dict, book_path: Path, taps: dict, events_dir: Path, now: date
         stale = tap and now - tap["at"] > KEEP_RECORDS   # an Undo nobody re-queued, long ago
         if match and (match.group(1) in old or stale):
             path.unlink()
+    folder = events_dir.parent / DEBATE_DRAFTS
+    for key, draft in debate_drafts(folder).items():
+        if now - datetime.fromisoformat(draft["ts"]) > KEEP_DRAFTS:
+            (folder / f"{key}.json").unlink()
     book["posts"] = {key: rec for key, rec in book["posts"].items()
                      if rec["status"] == "posting" or now - datetime.fromisoformat(rec["at"]) <= KEEP_RECORDS}
     save_book(book, book_path)

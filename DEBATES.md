@@ -12,7 +12,9 @@ nothing is drafted until you choose it.
 - **Tap a side**, or **✋ Neither**. The button gets a ✍️ and the posts follow.
 - **Swipe the card to reply with your own line.** The first post is your line with its
   spelling tidied; the others argue the same point. A reply of just `1` or `2` picks that side.
-- Tap a post to copy it, or use its ✅ Post button. Nothing is queued for X from here.
+- Tap a post to copy it, use its ✅ Post button, or tap **🤖 Queue 1 / 2 / 3** to have the X
+  poster post it for you, in the same queue as your other posts ([X_POSTER.md](X_POSTER.md)).
+  One post per message can be queued, and Undo takes it back.
 
 The sides are numbers on purpose. A reply of just a letter queues a news take for X.
 
@@ -59,9 +61,16 @@ request for the cards and one per side you pick, plus the decision model, which 
 ## What is public
 
 This repository and its run logs are public. `state/debates.json` holds Gemini's summary of
-each debate and its links, for 30 days. Comments, usernames, Monid's answers and your own line
-are never saved or logged. The workflow reads your line from GitHub's event file, because
-GitHub prints a step's `env:` in the log.
+each debate and its links, for 30 days. `state/debate_drafts/` holds the posts as they were sent
+to you, so the X poster can post one you queue. The files are deleted after two days, but Git's
+history keeps them.
+
+**That includes your own line**, tidied up as post 1, even if you never post it. So don't reply
+to a card with anything you wouldn't want public. With `x_posting` off, no posts are saved.
+
+Comments, usernames, Monid's answers and your line as you typed it are never saved or logged.
+The workflow reads your line from GitHub's event file, because GitHub prints a step's `env:` in
+the log.
 
 ## Turning it on (once)
 
@@ -104,7 +113,8 @@ python debates.py --draft --print --key KEY --side own --line "your line"
 ## Removing it
 
 Delete `debates.py`, `tests/test_debates.py`, `.github/workflows/debates.yml`,
-`state/debates.json` and this file; the **Debates** step, the `debates-now` mode and the
+`state/debates.json`, `state/debate_drafts/` and this file; `debate_drafts` and its uses in
+`x_poster.py` (`load_drafts` can go back to reading only `state.json`); the **Debates** step, the `debates-now` mode and the
 `git add state/debates.json` line in `newsbot.yml`; the `debates:` block in `config.yaml`; the
 debate parts of `relay/worker.js` and its test (then update the Worker); and the Debates
 section of `docs/PRODUCT.md`.

@@ -539,3 +539,51 @@ def test_a_reply_after_whats_hot_is_refused(replies):
     with pytest.raises(xp.NoDraft, match="What's hot"):
         find("A", NOW - timedelta(minutes=30))
     assert find("A", NOW - timedelta(minutes=45)) == KEY   # sent before What's hot: still the news draft
+
+
+DEBATE_KEY = "00112233445566ff"
+DEBATE = {"headline": "Is Bash enough? (Bash is enough)", "url": "https://news.test/thread", "post": "", "kind": "pack",
+          "takes": ["Side post 1.", "Side post 2.", "Side post 3."], "lead": "take", "photo": "", "ts": NOW.isoformat()}
+
+
+def save_debate(poster, key=DEBATE_KEY, **change):
+    folder = poster["state"].parent / xp.DEBATE_DRAFTS
+    folder.mkdir(exist_ok=True)
+    (folder / f"{key}.json").write_text(json.dumps({**DEBATE, **change}))
+    return folder
+
+
+def test_a_queued_debate_post_is_posted_exactly_as_shown_beside_the_news(poster):
+    save_debate(poster)
+    poster["tap"]("approve", DEBATE_KEY, "2", NOW - timedelta(minutes=10))
+    assert xp.next_wait(NOW, poster["cfg"], poster["book"], poster["events"], poster["state"]) >= 0
+    assert poster["run"]() == 0
+    assert poster["client"].posts == [("Side post 2.", None, None)]
+    assert poster["telegram"].edits[-1][1][-1] == [{"text": "📖 Read article", "url": "https://news.test/thread"}]
+    poster["tap"]("approve", KEY, "B", NOW)   # the news drafts still work, after the gap
+    poster["run"](NOW + timedelta(hours=2))
+    assert poster["client"].posts[1][0] == "Take B."
+
+
+def test_a_bare_letter_never_means_a_debate_post(replies):
+    find, state, _ = replies
+    folder = state.parent / xp.DEBATE_DRAFTS
+    folder.mkdir()
+    (folder / f"{DEBATE_KEY}.json").write_text(json.dumps({**DEBATE, "ts": (NOW - timedelta(minutes=40)).isoformat()}))
+    assert DEBATE_KEY in xp.load_drafts(state)
+    assert find("B", NOW - timedelta(minutes=30)) == KEY   # the news draft, though the debate posts are newer
+
+
+def test_old_debate_drafts_are_deleted_and_broken_ones_ignored(poster):
+    folder = save_debate(poster)
+    save_debate(poster, "ffeeddccbbaa0011", ts=(NOW - timedelta(days=3)).isoformat())
+    (folder / "aaaaaaaaaaaaaaab.json").write_text("{not json")
+    assert set(xp.debate_drafts(folder)) == {DEBATE_KEY, "ffeeddccbbaa0011"}
+    assert poster["run"]() == 0
+    assert set(xp.debate_drafts(folder)) == {DEBATE_KEY}
+
+
+def test_a_dry_run_deletes_no_debate_drafts(poster):
+    folder = save_debate(poster, ts=(NOW - timedelta(days=3)).isoformat())
+    poster["run"](dry_run=True)
+    assert set(xp.debate_drafts(folder)) == {DEBATE_KEY}

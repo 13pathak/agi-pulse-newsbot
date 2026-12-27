@@ -17,6 +17,7 @@ Telegram draft  ──tap 🤖 Queue B──►  relay (Cloudflare)  ──►  
 - **Takes** and **detail pack** messages that arrive on their own get **🤖 Queue 1 / 2 / 3**:
   the numbered draft is posted on its own, with no reply. (Packs you ask for by sending
   the bot a link don't get Queue buttons.)
+- **Debate posts** (DEBATES.md) get **🤖 Queue 1 / 2 / 3** too: that post goes out on its own.
 - The daily **What's hot** message (TRENDING.md) gets a **🤖 Queue A / B / C** row above
   each topic's ✅ Post row: that topic's post is posted on its own, with no reply. Each
   topic is queued apart, so you can queue one post from each.
@@ -154,5 +155,6 @@ Run the workflow with `dry-run`. It shows what would be posted next and posts no
 
 - `x_poster.py` posts. `.github/workflows/x_post.yml` runs it, and records your taps.
 - `state/x_approvals/`: one small file per Queue or Undo tap.
+- `state/debate_drafts/`: one file per message of debate posts, deleted after two days.
 - `state/x_posted.json`: what was posted, when the next post is due, and any pause.
 - `state/state.json`, `x_drafts`: the text of each delivered thread, kept for two days.

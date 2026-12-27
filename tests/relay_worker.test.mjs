@@ -279,3 +279,19 @@ test("quotedDebate finds a card by its buttons and ignores other messages", () =
   assert.equal(quotedDebate({ reply_markup: { inline_keyboard: draftButtons() } }), "");
   assert.equal(quotedDebate(undefined), "");
 });
+
+test("debate posts are queued by button or by replying with their number", async () => {
+  const posts = [
+    [1, 2, 3].map((n) => ({ text: `🤖 Queue ${n}`, callback_data: `xa:${KEY}:${n}` })),
+    [{ text: "✅ Post 1 on X", url: "https://x.com/intent/tweet?text=1" }],
+    [{ text: "💬 Read the thread", url: "https://news.ycombinator.com/item?id=11" }],
+  ];
+  const tapped = await send(tap(`xa:${KEY}:3`, posts));
+  assert.match(tapped.calls[0].url, /x_post\.yml/);
+  assert.deepEqual(tapped.calls[0].body.inputs, { action: "approve", key: KEY, choice: "3", message_id: "55" });
+  const undone = await send(tap(`xc:${KEY}:123`, tapped.reply.reply_markup.inline_keyboard));
+  assert.deepEqual(undone.reply.reply_markup.inline_keyboard, posts);
+  const replied = await send(pick("2", { reply_to_message: { message_id: 80, date: 1, reply_markup: { inline_keyboard: posts } } }));
+  assert.match(replied.calls[0].url, /x_post\.yml/);
+  assert.equal(replied.calls[0].body.inputs.choice, "2");
+});

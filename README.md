@@ -264,6 +264,7 @@ state/recap.json              day of the last recap video (committed by the work
 state/demos.json              launch demos: videos already judged and today's clips (committed by the workflow)
 state/trending.json           What's hot: today's tries and topics sent in the last week (committed by the workflow)
 state/debates.json            debates: today's tries and the cards of the last 30 days (committed by the workflow)
+state/debate_drafts/          debates: posts sent to you that the X poster can post, for two days
 tests/test_newsbot.py         offline test suite
 tests/test_queue.py           editorial queue decisions, persistence and recovery tests
 tests/test_editorial.py       editor-note isolation, queue compatibility and image opt-in

@@ -17,8 +17,9 @@ See DEBATES.md.
   python debates.py --draft     posts for one tap or reply (reads the workflow's inputs)
   python debates.py --known     exit 0 if that tap's card is in the saved state
 
-The repo and its run logs are public: comments, usernames, Monid's answers and your own
-line are never logged or saved. state/debates.json holds only Gemini's summary of each debate.
+The repo and its run logs are public. Comments, usernames, Monid's answers and what you typed
+are never logged or saved. state/debates.json holds Gemini's summary of each debate, and
+state/debate_drafts/ the posts as sent to you, so the X poster can post one you queue.
 """
 from __future__ import annotations
 
@@ -46,6 +47,7 @@ import trending as tr
 log = logging.getLogger("debates")
 
 ROOT = Path(__file__).resolve().parent
+DRAFTS_DIR = ROOT / "state" / "debate_drafts"   # x_poster.py reads and tidies it
 MARKER_PATH = ROOT / "state" / "debates.json"   # {"date", "tries", "done", "cards": {key: card}}
 DEFAULTS = {"enabled": False, "at_ist": "14:00", "cards": 3, "min_comments": 40, "max_age_hours": 36,
             "hn_threads": 5, "reddit": True, "reddit_threads": 6,
@@ -726,7 +728,30 @@ def write_posts(card: dict, side: str, line: str, settings_: dict, api_key: str,
             "written_by": raw.get("written_by") or "", "small": small, "unread": not said}
 
 
-def drafts_message(card: dict, pack: dict) -> tuple[str, list[list[dict]]]:
+def save_for_x(key: str, side: str, card: dict, pack: dict, config: dict, now: datetime) -> str:
+    """Saves the posts for the X poster and returns their Queue key, or "" for no Queue buttons.
+    Pushed before the message is sent, so a button never points at posts that aren't there. Every
+    message has a key and a file of its own: one card can get several, each with other posts."""
+    if not (config.get("x_posting") or {}).get("enabled") or not os.environ.get("GITHUB_ACTIONS"):
+        return ""
+    import x_poster   # imported late: only needed here
+    x_key = hashlib.sha1(f"debate-post:{key}:{side}:{now.isoformat()}".encode()).hexdigest()[:16]
+    saved = {"headline": f"{card['question']} ({pack['side']})", "url": card.get("url") or card["discussion"],
+             "post": "", "kind": "pack", "takes": [post["text"] for post in pack["posts"]], "lead": "take",
+             "photo": "", "ts": now.isoformat()}
+    try:
+        DRAFTS_DIR.mkdir(parents=True, exist_ok=True)
+        with open(DRAFTS_DIR / f"{x_key}.json", "x", encoding="utf-8") as file:   # never over another one
+            json.dump(saved, file, indent=1, ensure_ascii=False)
+        if x_poster.git_push("debates: posts to queue"):
+            return x_key
+        log.warning("posts not saved for the X poster: the push failed; sending them without Queue buttons")
+    except OSError as e:
+        log.warning("posts not saved for the X poster (%s); sending them without Queue buttons", type(e).__name__)
+    return ""
+
+
+def drafts_message(card: dict, pack: dict, x_key: str = "") -> tuple[str, list[list[dict]]]:
     esc = html.escape
     lines = [f"✍️ <b>Posts for: {esc(pack['side'])}</b>", f"<i>{esc(card['question'])}</i>"]
     if pack["unread"]:
@@ -740,10 +765,12 @@ def drafts_message(card: dict, pack: dict) -> tuple[str, list[list[dict]]]:
         lines += ["", f"{n}. {nb.copyable(post['text'])} <i>({notes})</i>"]
     if pack["check"]:
         lines += ["", f"🔎 <b>Check:</b> {esc(pack['check'])}"]
-    lines += ["", "<i>Tap a post to copy it and make it yours before posting.</i>"]
+    lines += ["", "<i>Tap a post to copy it and make it yours before posting"
+              + (", or 🤖 Queue one as it is.</i>" if x_key else ".</i>")]
     buttons = [{"text": f"✅ Post {n} on X", "url": nb.intent_url(post["text"])}
                for n, post in enumerate(pack["posts"], 1)]
-    return "\n".join(lines), [buttons, links(card)]
+    queue = [nb.queue_row(x_key, "12345678"[:len(pack["posts"])])] if x_key else []
+    return "\n".join(lines), [*queue, buttons, links(card)]
 
 
 # ───────────────────────── a tap or a reply ─────────────────────────
@@ -770,11 +797,12 @@ def draft(key: str, side: str, line: str, message_id: str, print_only: bool = Fa
     if not api_key or not (print_only or (token and chat_id)):
         log.error("GEMINI_API_KEY, TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID are needed")
         return 1
+    config = nb.load_config()
     card = (tr.load_marker(MARKER_PATH).get("cards") or {}).get(key)
     try:
         if not card:
             raise DebateError("That debate is no longer saved.")
-        pack = write_posts(card, side, line, nb.load_config().get("settings") or {}, api_key)
+        pack = write_posts(card, side, line, config.get("settings") or {}, api_key)
     except DebateError as e:
         log.error("no drafts: %s", e)
         if not print_only:
@@ -786,7 +814,8 @@ def draft(key: str, side: str, line: str, message_id: str, print_only: bool = Fa
                 except (nb.TelegramError, requests.RequestException) as error:   # e.g. nothing to change
                     log.info("buttons left as they are (%s)", type(error).__name__)
         return 0   # told: the workflow has nothing to add
-    text, buttons = drafts_message(card, pack)
+    x_key = "" if print_only else save_for_x(key, side, card, pack, config, datetime.now(timezone.utc))
+    text, buttons = drafts_message(card, pack, x_key)
     if print_only:
         sys.stdout.buffer.write((text + "\n").encode("utf-8"))
         return 0

@@ -12,6 +12,7 @@ import article_details as ad
 import debates as db
 import newsbot as nb
 import trending as tr
+import x_poster as xp
 
 ROOT = Path(__file__).resolve().parents[1]
 NOW = datetime(2026, 12, 28, 12, 0, tzinfo=timezone.utc)   # 17:30 IST
@@ -185,7 +186,9 @@ def bot(monkeypatch, tmp_path):
     """A run with keys set, a state file of its own and a fake Telegram."""
     for name in ("GEMINI_API_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"):
         monkeypatch.setenv(name, "1")
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
     monkeypatch.setattr(db, "MARKER_PATH", tmp_path / "debates.json")
+    monkeypatch.setattr(db, "DRAFTS_DIR", tmp_path / "debate_drafts")
     monkeypatch.setattr(nb, "load_config", lambda *a: {"debates": CFG, "settings": {"takes_judge": False}})
     calls = []
 
@@ -384,9 +387,72 @@ def test_a_tap_sends_three_copyable_posts_with_post_buttons_and_leaves_the_state
     assert method == "sendMessage" and all(f"<code>{nb.html.escape(t)}</code>" in sent["text"] for t in GOOD)
     rows = sent["reply_markup"]["inline_keyboard"]
     assert [b["text"] for b in rows[0]] == ["✅ Post 1 on X", "✅ Post 2 on X", "✅ Post 3 on X"]
-    assert not any("callback_data" in b for row in rows for b in row)   # nothing here queues a post
+    assert not any("callback_data" in b for row in rows for b in row)   # X posting is off here: no Queue row
+    assert not db.DRAFTS_DIR.exists()
     assert "Dedicated tools win. A narrow tool" in picking.prompts[0].split("THE OWNER'S POSITION")[1][:300]
     assert db.MARKER_PATH.read_bytes() == before
+
+
+@pytest.fixture
+def queueing(picking, monkeypatch):
+    """X posting is on, on GitHub. `pushed` holds what each push would publish."""
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    monkeypatch.setattr(nb, "load_config", lambda *a: {"settings": {"takes_judge": False}, "x_posting": {"enabled": True}})
+    picking.pushed, picking.push_ok = [], True
+
+    def push(message):
+        assert len(picking.calls) == len(picking.pushed)   # before the message is sent, never after
+        picking.pushed.append(sorted(p.stem for p in db.DRAFTS_DIR.glob("*.json")))
+        return picking.push_ok
+    monkeypatch.setattr(xp, "git_push", push)
+    return picking
+
+
+def queue_row(sent):
+    return sent["reply_markup"]["inline_keyboard"][0]
+
+
+def test_posts_get_queue_buttons_the_relay_and_the_poster_understand(queueing):
+    before = db.MARKER_PATH.read_bytes()
+    assert db.draft(KEY, "2", "", "55") == 0
+    sent = queueing.calls[0][1]
+    assert [b["text"] for b in queue_row(sent)] == ["🤖 Queue 1", "🤖 Queue 2", "🤖 Queue 3"]
+    source = (ROOT / "relay" / "worker.js").read_text(encoding="utf-8")
+    pattern = re.search(r"const QUEUE = /(.+)/;", source)[1]
+    keys = {re.match(pattern, b["callback_data"])[1] for b in queue_row(sent)}
+    drafts = xp.load_drafts(db.DRAFTS_DIR.parent / "state.json")
+    assert keys == set(drafts) and "Queue one" in sent["text"]
+    draft, = drafts.values()
+    assert draft["takes"] == re.findall(r"<code>(.*?)</code>", nb.html.unescape(sent["text"]))   # as shown, in that order
+    assert xp.thread_for(draft, "2", True) == (draft["takes"][1], "")
+    assert db.MARKER_PATH.read_bytes() == before
+
+
+def test_every_message_keeps_its_own_posts(queueing):
+    db.draft(KEY, "1", "", "")
+    db.draft(KEY, "1", "", "")
+    db.draft(KEY, "own", "bash is enough, stop adding tools", "")
+    keys = [queue_row(call[1])[0]["callback_data"] for call in queueing.calls]
+    assert len(set(keys)) == 3 and len(queueing.pushed[-1]) == 3
+
+
+def test_posts_that_could_not_be_saved_are_sent_without_queue_buttons(queueing):
+    queueing.push_ok = False
+    assert db.draft(KEY, "1", "", "") == 0
+    assert len(queueing.calls) == 1 and "callback_data" not in json.dumps(queueing.calls[0][1])
+
+
+def test_a_card_without_an_article_gives_the_poster_the_thread_link(queueing, monkeypatch):
+    card = {**CARD, "url": "", "discussion": REDDIT_LINK, "ts": NOW.isoformat()}
+    db.MARKER_PATH.write_text(json.dumps({"cards": {KEY: card}}), encoding="utf-8")
+    db.draft(KEY, "1", "", "")
+    draft, = xp.debate_drafts(db.DRAFTS_DIR).values()
+    assert draft["url"] == REDDIT_LINK   # Telegram refuses a button with an empty link
+
+
+def test_printing_posts_saves_nothing(queueing):
+    db.draft(KEY, "1", "", "", print_only=True)
+    assert queueing.pushed == [] and not db.DRAFTS_DIR.exists()
 
 
 def test_your_own_line_comes_first_and_is_what_the_posts_argue(picking):
@@ -448,9 +514,9 @@ def workflow(name):
     return yaml.safe_load((ROOT / ".github" / "workflows" / name).read_text(encoding="utf-8"))
 
 
-def test_the_draft_workflow_never_prints_an_input_or_writes_the_repo():
+def test_the_draft_workflow_never_prints_an_input():
     flow = workflow("debates.yml")
-    assert flow["permissions"] == {"contents": "read"}
+    assert flow["permissions"] == {"contents": "write"}
     assert "inputs." not in json.dumps(flow["jobs"])   # env: and run: are both printed in the public log
 
 

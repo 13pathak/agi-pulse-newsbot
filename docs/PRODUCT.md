@@ -26,7 +26,8 @@ An AI-news desk for one X account. The bot finds and drafts; the owner chooses. 
 ## Debates (pilot, since 27 December 2026)
 
 - The owner picks the side first; posts are drafted only after that, and argue that side.
-- One debate is one Telegram message, with its own buttons.
+- One debate is one Telegram message, with its own buttons. The posts for a side are one message too,
+  with the same Queue and Post buttons as other drafts.
 - Two rules above don't apply here, by the owner's decision: the posts are written from
   people's comments as well as the article, and a discussion alone may be the source. So a
   commenter's claim is never stated as a fact, and each message names the claim to check.
