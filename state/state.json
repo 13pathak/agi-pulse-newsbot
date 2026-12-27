@@ -1184,7 +1184,9 @@
   "006da735500a088c": "2026-12-27T10:31:28.347991+00:00",
   "2fb2992739c49cc5": "2026-12-27T10:31:28.347991+00:00",
   "d6490d1847c9f00f": "2026-12-27T10:45:52.061823+00:00",
-  "c0bd46eda748c488": "2026-12-27T10:45:52.061823+00:00"
+  "c0bd46eda748c488": "2026-12-27T10:45:52.061823+00:00",
+  "97bdc66e765f7810": "2026-12-27T11:01:25.452527+00:00",
+  "9684d110fffe212e": "2026-12-27T11:01:25.452527+00:00"
  },
  "covered": [
   {
@@ -1516,11 +1518,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI AI proves stronger Birch and Swinnerton-Dyer conjecture",
+   "ts": "2026-12-27T11:01:25.452527+00:00",
+   "importance": 8,
+   "decision": 2.4,
+   "support": 0.94,
+   "post": "OpenAI reports its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in six days. A math professor states the model generated two new mathematical theories during the process.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-27",
-  "count": 9
+  "count": 10
  },
  "pages": {
   "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
@@ -5079,34 +5092,15 @@
   "https://36kr.com/newsflashes/4129870514595590?f=rss": "2026-12-27T04:01:21.556714+00:00",
   "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models": "2026-12-27T09:01:37.187828+00:00",
   "https://36kr.com/newsflashes/4130159389533957?f=rss": "2026-12-27T09:15:54.354039+00:00",
-  "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds": "2026-12-27T10:45:52.061823+00:00"
+  "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds": "2026-12-27T10:45:52.061823+00:00",
+  "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": "2026-12-27T11:01:25.452527+00:00"
  },
  "details_daily": {
   "date": "2026-12-27",
   "count": 0,
-  "takes": 9
+  "takes": 10
  },
  "triage": {
-  "7d1901d3858e646e": {
-   "imp": 0.15,
-   "ai": 0.53,
-   "ts": "2026-12-19T10:45:52.870428+00:00"
-  },
-  "3ceb27381bded969": {
-   "imp": 0.04,
-   "ai": null,
-   "ts": "2026-12-19T11:01:19.637240+00:00"
-  },
-  "39746cbb1c047b5b": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-19T11:01:19.637240+00:00"
-  },
-  "b08e1c01330cf341": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-19T11:01:19.637240+00:00"
-  },
   "1daaa949d45be75e": {
    "imp": 0.07,
    "ai": null,
@@ -20826,6 +20820,16 @@
    "imp": 1.26,
    "ai": 0.92,
    "ts": "2026-12-27T10:45:52.061823+00:00"
+  },
+  "9684d110fffe212e": {
+   "imp": 2.4,
+   "ai": null,
+   "ts": "2026-12-27T11:01:25.452527+00:00"
+  },
+  "97bdc66e765f7810": {
+   "imp": 0.25,
+   "ai": 0.49,
+   "ts": "2026-12-27T11:01:25.452527+00:00"
   }
  },
  "x_drafts": {
@@ -21312,6 +21316,19 @@
    "lead": "take",
    "photo": "https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg",
    "ts": "2026-12-27T10:45:52.061823+00:00"
+  },
+  "9684d110fffe212e": {
+   "headline": "OpenAI AI proves stronger Birch and Swinnerton-Dyer conjecture",
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "post": "OpenAI reports its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in six days. A math professor states the model generated two new mathematical theories during the process.",
+   "takes": [
+    "OpenAI claims its model solved a Millennium Prize Problem in days, but left out how the theories were tested.",
+    "How long until math departments check OpenAI solving a Millennium Prize Problem? The company posted proofs on GitHub without independent review.",
+    "OpenAI claims its AI proved the stronger form of a Millennium Prize Problem after publishing code on GitHub, but independent mathematicians have not yet verified the work."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-27T11:01:25.452527+00:00"
   }
  }
 }
