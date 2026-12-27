@@ -77,7 +77,7 @@ switch is off.
 
 ```yaml
 debates:
-  enabled: false
+  enabled: true
   at_ist: "14:00"
   cards: 3
   min_comments: 40

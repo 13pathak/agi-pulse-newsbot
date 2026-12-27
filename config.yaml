@@ -180,7 +180,7 @@ trending:
 # having about AI on Hacker News and Reddit, each its own Telegram message. Tap a side, or reply
 # with your own line, and posts for it arrive. Needs the relay updated first (DEBATES.md).
 debates:
-  enabled: false
+  enabled: true
   at_ist: "14:00"          # sent by the first news run at or after this time (IST). Soon after Gemini's free
                            # daily limit resets (13:30 IST in winter): both better models run out by evening
   cards: 3                 # at most; fewer on a quiet day
