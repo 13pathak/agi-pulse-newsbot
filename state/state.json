@@ -1,7 +1,5 @@
 {
  "seen": {
-  "8280ee2483848287": "2026-12-20T23:31:10.611262+00:00",
-  "360965035faf2b9d": "2026-12-20T23:31:10.611262+00:00",
   "347abcb879194fe7": "2026-12-21T00:01:21.266134+00:00",
   "c9dbac01c6b153d7": "2026-12-21T00:01:21.266134+00:00",
   "bfef487fe31521a0": "2026-12-21T00:31:08.697184+00:00",
@@ -1171,7 +1169,8 @@
   "a34571bf91a6b6e1": "2026-12-27T23:31:02.322378+00:00",
   "8e688269eb12b9a0": "2026-12-27T23:31:02.322378+00:00",
   "cd77d8842a649efa": "2026-12-27T23:31:02.322378+00:00",
-  "1c6f5fd834fa295c": "2026-12-27T23:31:02.322378+00:00"
+  "1c6f5fd834fa295c": "2026-12-27T23:31:02.322378+00:00",
+  "729d61ff43321776": "2026-12-27T23:45:47.172453+00:00"
  },
  "covered": [
   {
@@ -1503,11 +1502,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4131085157869320?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "University of California researchers build low-energy language model",
+   "ts": "2026-12-27T23:45:47.172453+00:00",
+   "importance": 7,
+   "decision": 1.63,
+   "support": 0.97,
+   "post": "Researchers at the University of California, Santa Cruz developed a billion-parameter language model designed for reduced energy consumption. The study appears in Nature Computational Science.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4131089573914118?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 3
+  "count": 4
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -5071,12 +5081,13 @@
   "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts": "2026-12-27T14:31:07.159592+00:00",
   "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption": "2026-12-27T18:45:47.240778+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says": "2026-12-27T21:16:07.204298+00:00",
-  "https://36kr.com/newsflashes/4131085157869320?f=rss": "2026-12-27T23:31:02.322378+00:00"
+  "https://36kr.com/newsflashes/4131085157869320?f=rss": "2026-12-27T23:31:02.322378+00:00",
+  "https://36kr.com/newsflashes/4131089573914118?f=rss": "2026-12-27T23:45:47.172453+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 3
+  "takes": 4
  },
  "triage": {
   "52a5f1eff22ad046": {
@@ -20778,6 +20789,41 @@
    "imp": 0.07,
    "ai": 0.03,
    "ts": "2026-12-27T23:31:02.322378+00:00"
+  },
+  "0c88d65699cd4639": {
+   "imp": 0.16,
+   "ai": 0.02,
+   "ts": "2026-12-27T23:45:47.172453+00:00"
+  },
+  "729d61ff43321776": {
+   "imp": 1.63,
+   "ai": 0.99,
+   "ts": "2026-12-27T23:45:47.172453+00:00"
+  },
+  "e505aa46bba835f0": {
+   "imp": 0.04,
+   "ai": 0.0,
+   "ts": "2026-12-27T23:45:47.172453+00:00"
+  },
+  "bf16fbd848cb7e7c": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-27T23:45:47.172453+00:00"
+  },
+  "9921627ec9f05817": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-27T23:45:47.172453+00:00"
+  },
+  "9e5c4a901829b36c": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-27T23:45:47.172453+00:00"
+  },
+  "507bdf7fadc2fef4": {
+   "imp": 0.93,
+   "ai": 0.31,
+   "ts": "2026-12-27T23:45:47.172453+00:00"
   }
  },
  "x_drafts": {
@@ -21246,6 +21292,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-27T23:31:02.322378+00:00"
+  },
+  "729d61ff43321776": {
+   "headline": "University of California researchers build low-energy language model",
+   "url": "https://36kr.com/newsflashes/4131089573914118?f=rss",
+   "post": "Researchers at the University of California, Santa Cruz developed a billion-parameter language model designed for reduced energy consumption. The study appears in Nature Computational Science.",
+   "takes": [
+    "加州大学圣克鲁斯分校打造的十亿参数大模型确实压低了能耗。真实能效表现要看在标准硬件上的实测数据。",
+    "加州大学圣克鲁斯分校推出了十亿参数低能耗大模型。实验室环境和真实负载差距不小。",
+    "加州大学圣克鲁斯分校发布了低能耗模型。论文里没写具体省了多少度电。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-27T23:45:47.172453+00:00"
   }
  }
 }
