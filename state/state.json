@@ -1,11 +1,5 @@
 {
  "seen": {
-  "19cf8512cb231d37": "2026-12-20T12:31:08.812237+00:00",
-  "c172c44b4b773691": "2026-12-20T12:31:08.812237+00:00",
-  "da86a67d4c643a83": "2026-12-20T12:31:08.812237+00:00",
-  "725d67044b60d3af": "2026-12-20T12:31:08.812237+00:00",
-  "8ad645996c64366b": "2026-12-20T12:45:59.306513+00:00",
-  "d5361e4f9fa13c84": "2026-12-20T12:45:59.306513+00:00",
   "ff3c4a5fccbe29f1": "2026-12-20T13:01:30.966730+00:00",
   "09b9481402e6d226": "2026-12-20T13:01:30.966730+00:00",
   "756b8473d0de608e": "2026-12-20T13:15:53.702317+00:00",
@@ -1187,31 +1181,10 @@
   "554de8748f44ee53": "2026-12-27T11:31:07.249280+00:00",
   "4f9887a9775ff990": "2026-12-27T11:31:07.249280+00:00",
   "865e9b7a17067edd": "2026-12-27T12:01:16.548579+00:00",
-  "2f56b5c52d2e0b0e": "2026-12-27T12:15:50.134955+00:00"
+  "2f56b5c52d2e0b0e": "2026-12-27T12:15:50.134955+00:00",
+  "fbe1269341d92789": "2026-12-27T12:45:46.139431+00:00"
  },
  "covered": [
-  {
-   "headline": "Korea Customs Service reports AI cyberattack data leak",
-   "ts": "2026-12-25T12:31:23.361259+00:00",
-   "importance": 7,
-   "decision": 1.43,
-   "support": 0.26,
-   "post": "The Korea Customs Service reported an AI-driven cyberattack on its online passenger declaration system that may have leaked personal data for about 860,000 people. The exposed information includes names, dates of birth, partial passport numbers and customs details.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4127583373285892?f=rss",
-   "category": "news"
-  },
-  {
-   "headline": "Lawsuit alleges Cerebras AI chips degrade faster than disclosed",
-   "ts": "2026-12-25T12:45:47.335543+00:00",
-   "importance": 7,
-   "decision": 1.45,
-   "support": 0.88,
-   "post": "A short-seller lawsuit alleges Cerebras wafer-scale processors have a lifespan of 1.5 to 2.5 years, shorter than disclosed to investors. It also claims the hardware draws 80% of rated power while idling.",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
-   "category": "news"
-  },
   {
    "headline": "JD.com launches voice payment feature for AI Computer Use agents",
    "ts": "2026-12-25T13:01:19.096560+00:00",
@@ -1508,11 +1481,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
    "category": "news"
+  },
+  {
+   "headline": "MiniMax AI model designs 55nm AI accelerator",
+   "ts": "2026-12-27T12:45:46.139431+00:00",
+   "importance": 7,
+   "decision": 1.3,
+   "support": 0.26,
+   "post": "A MiniMax AI model designed a 55nm AI accelerator using domestic chip software. The design achieved up to 7.86 times the energy efficiency of an Nvidia RTX PRO 6000 in simulated FPGA tests.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-27",
-  "count": 10
+  "count": 11
  },
  "pages": {
   "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
@@ -5072,34 +5056,15 @@
   "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models": "2026-12-27T09:01:37.187828+00:00",
   "https://36kr.com/newsflashes/4130159389533957?f=rss": "2026-12-27T09:15:54.354039+00:00",
   "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds": "2026-12-27T10:45:52.061823+00:00",
-  "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": "2026-12-27T11:01:25.452527+00:00"
+  "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": "2026-12-27T11:01:25.452527+00:00",
+  "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas": "2026-12-27T12:45:46.139431+00:00"
  },
  "details_daily": {
   "date": "2026-12-27",
   "count": 0,
-  "takes": 10
+  "takes": 11
  },
  "triage": {
-  "bfbbc9d6f5348117": {
-   "imp": 1.27,
-   "ai": 0.95,
-   "ts": "2026-12-19T12:31:18.449369+00:00"
-  },
-  "23b77a2f28c0e019": {
-   "imp": 1.06,
-   "ai": null,
-   "ts": "2026-12-19T12:45:56.247479+00:00"
-  },
-  "8410e5ce182fe4b3": {
-   "imp": 2.12,
-   "ai": null,
-   "ts": "2026-12-19T12:45:56.247479+00:00"
-  },
-  "c37ed7025b8ea01f": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-19T12:45:56.247479+00:00"
-  },
   "617211e10085aa67": {
    "imp": 1.51,
    "ai": null,
@@ -20769,91 +20734,19 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2026-12-27T12:31:04.299738+00:00"
+  },
+  "fbe1269341d92789": {
+   "imp": 1.3,
+   "ai": 0.97,
+   "ts": "2026-12-27T12:45:46.139431+00:00"
+  },
+  "71aef398ebb3046e": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-27T12:45:46.139431+00:00"
   }
  },
  "x_drafts": {
-  "c201ae1a8c4e2caa": {
-   "headline": "Korea Customs Service reports AI cyberattack data leak",
-   "url": "https://36kr.com/newsflashes/4127583373285892?f=rss",
-   "post": "The Korea Customs Service reported an AI-driven cyberattack on its online passenger declaration system that may have leaked personal data for about 860,000 people. The exposed information includes names, dates of birth, partial passport numbers and customs details.",
-   "takes": [],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-25T12:31:23.361259+00:00"
-  },
-  "77829a6f599a76d6": {
-   "headline": "OpenAI blocks Codex from composing music",
-   "url": "https://github.com/openai/codex/issues/70477",
-   "post": "",
-   "kind": "trending",
-   "n": 1,
-   "group": [
-    "77829a6f599a76d6",
-    "73b87b4a8406291c",
-    "95639b911c0131c4"
-   ],
-   "takes": [
-    "OpenAI rolled out a Sound plugin that caused GPT-6.3 Astra to refuse writing direct MIDI notes. Game developers working under 16MB project limits found audio files unusable compared to tracker code.",
-    "When OpenAI added its Sound plugin to Codex CLI 0.179.0, models suddenly refused to output editable MIDI or Python note sequences, showing how easily an unconfigurable system directive can break established code generation workflows.",
-    "OpenAI updated Codex behavior to force music queries through its Sound tool rather than generating raw MIDI. For developers building interactive web apps, replacing light code sequences with heavy pre-rendered WAV files degrades site performance."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-25T12:39:29.534735+00:00"
-  },
-  "73b87b4a8406291c": {
-   "headline": "Lightricks releases LTX-2.5 open video model",
-   "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "post": "",
-   "kind": "trending",
-   "n": 2,
-   "group": [
-    "77829a6f599a76d6",
-    "73b87b4a8406291c",
-    "95639b911c0131c4"
-   ],
-   "takes": [
-    "Lightricks launched LTX-2.5 featuring a 22B distilled model running in 8 steps. The technical specs leave out hardware requirements and VRAM footprints for local setup.",
-    "Lightricks released LTX-2.5 with native multishot video generation. I doubt the 22B model holds character visual consistency across scene cuts without dropping details as prompt complexity grows across multiple shots.",
-    "Lightricks released LTX-2.5 with multishot rendering to retain visual style across cuts. Dynamic compute allocation for complex scenes is promising, but artifact suppression is unproven."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-25T12:39:29.534735+00:00"
-  },
-  "95639b911c0131c4": {
-   "headline": "Apple releases FLiTo image-to-3D model",
-   "url": "https://huggingface.co/apple/FLiTo",
-   "post": "",
-   "kind": "trending",
-   "n": 3,
-   "group": [
-    "77829a6f599a76d6",
-    "73b87b4a8406291c",
-    "95639b911c0131c4"
-   ],
-   "takes": [
-    "Apple published FLiTo to create 3D Gaussians from images in 0.2 seconds. Benchmark runtimes only measure latent generation and Gaussian decoding, leaving out background removal and file saving. Real workflow latency in actual apps will be higher than advertised.",
-    "Apple released the 4.1 GB FLiTo model for one-step 3D generation. The repository omits commercially clean components, since default background removal requires non-commercial licensing.",
-    "Apple built FLiTo to generate 3D assets in 3.2 seconds on an M5 Max laptop, which works well for fast drafts. Mesh quality and PBR texture export still look incomplete based on the work in progress tags."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-25T12:39:29.534735+00:00"
-  },
-  "d0a4efe35006b2ed": {
-   "headline": "Lawsuit alleges Cerebras AI chips degrade faster than disclosed",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
-   "post": "A short-seller lawsuit alleges Cerebras wafer-scale processors have a lifespan of 1.5 to 2.5 years, shorter than disclosed to investors. It also claims the hardware draws 80% of rated power while idling.",
-   "takes": [
-    "An investor lawsuit alleges Cerebras hardware wears out in 1.5 to 2.5 years instead of 3 to 5. Data center buyers planning long-term infrastructure spend cannot trust depreciation schedules when single-wafer processors require continuous idle burn.",
-    "Why would silicon need to run constant dummy tasks? Cerebras faces a lawsuit alleging its CS-3 system idles at 80 percent power to stop hardware from cracking. That heat management strategy sounds expensive.",
-    "Cerebras spreading CS-3 hardware costs over five years while short-sellers estimate lifespans under 2.5 years leaves buyers carrying all the thermal degradation risk."
-   ],
-   "lead": "take",
-   "photo": "https://cdn.mos.cms.futurecdn.net/TYHar4cKk6op3UJSMcj3Qn-1920-80.jpg",
-   "ts": "2026-12-25T12:45:47.335543+00:00"
-  },
   "6e4a969f5813566a": {
    "headline": "JD.com launches voice payment feature for AI Computer Use agents",
    "url": "https://36kr.com/newsflashes/4127570968451846?f=rss",
@@ -21242,6 +21135,57 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-27T11:01:25.452527+00:00"
+  },
+  "fbe1269341d92789": {
+   "headline": "MiniMax AI model designs 55nm AI accelerator",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+   "post": "A MiniMax AI model designed a 55nm AI accelerator using domestic chip software. The design achieved up to 7.86 times the energy efficiency of an Nvidia RTX PRO 6000 in simulated FPGA tests.",
+   "takes": [
+    "MiniMax trained its M4 model on seven native Chinese EDA tools to layout a 55nm accelerator. For Chinese chip startups, that offers a design pipeline free from US software export sanctions.",
+    "MiniMax claims its M4 model designed a 55nm chip that reaches 7.86x the efficiency of Nvidia's RTX PRO 6000 GPU. MiniMax omitted how those numbers were derived and gave no schedule for a test chip.",
+    "Can AI models replace human chip engineers? MiniMax used its M4 model to generate code for a 55nm accelerator that ran on FPGAs at 100 MHz. Human engineers still had to set architecture specs and check final signoffs, so people remain essential for now."
+   ],
+   "lead": "take",
+   "photo": "https://cdn.mos.cms.futurecdn.net/tLLtFtV8FofFBLJdH48T7g-1920-80.jpg",
+   "ts": "2026-12-27T12:45:46.139431+00:00"
+  },
+  "5872160e507b9c5f": {
+   "headline": "Open models lag frontier AI by 11 months",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "post": "",
+   "kind": "trending",
+   "n": 1,
+   "group": [
+    "5872160e507b9c5f",
+    "70f61438e4d5a13c"
+   ],
+   "takes": [
+    "Local models are still terrible at factual lookup. Open-weight models under 40B parameters like Qwen4 35B-A3B lag frontier benchmarks by 28.5 months on SimpleQA Verified, even though Epoch AI found small open models lag the frontier by 11.2 months overall.",
+    "Epoch AI tested three open models under 40B parameters on a 48GB M5 Pro MacBook Pro. They ran coding tasks locally, but Alibaba's Qwen4 35B required a third-party QAT build to hit 157.4 tokens per second, so out-of-the-box setup performance remains uncertain.",
+    "Epoch AI reported that open-weight models under 40 billion parameters like Meta's Muse Glimmer 1.5 lag frontier models by 6.4 months on coding tests. Developers get fast local agents without paying API fees."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-27T12:50:03.843604+00:00"
+  },
+  "70f61438e4d5a13c": {
+   "headline": "DeepSeek releases V4.1 Flash multimodal model",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "post": "",
+   "kind": "trending",
+   "n": 2,
+   "group": [
+    "5872160e507b9c5f",
+    "70f61438e4d5a13c"
+   ],
+   "takes": [
+    "DeepSeek-V4.1-Flash-1214 adds a 1M token context window and parallel tool calling, which changes workflow speeds for developers building complex agent loops with heavy tool dependency.",
+    "DeepSeek-V4.1-Flash-1214 hits 61.1 on Terminal-Bench 4.1, but no hardware requirements or GPU counts were published for the run.",
+    "DeepSeek-V4.1-Flash-1214 gets 13.1 on SWE-sweep, though we have no cost data per run."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-27T12:50:03.843604+00:00"
   }
  }
 }
