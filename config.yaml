@@ -164,7 +164,8 @@ trending:
 # with your own line, and posts for it arrive. Needs the relay updated first (DEBATES.md).
 debates:
   enabled: false
-  at_ist: "17:00"          # sent by the first news run at or after this time (IST)
+  at_ist: "14:00"          # sent by the first news run at or after this time (IST). Soon after Gemini's free
+                           # daily limit resets (13:30 IST in winter): both better models run out by evening
   cards: 3                 # at most; fewer on a quiet day
   min_comments: 40         # a thread needs at least this many comments
   max_age_hours: 36        # older threads are left out

@@ -537,3 +537,15 @@ def test_judge_prefers_distinct_drafts_and_penalises_turn_offs(monkeypatch):
     assert ad.judge(posts, "k", ["m"], "Article.", "gemini-decision-2")
     assert [p["text"] for p in posts] == ["b", "a", "c"]   # c stands out but would make people mute
     assert "angles most of them will miss" in ad.PROMPT
+
+
+def test_a_bare_list_is_accepted_only_where_the_caller_names_it(monkeypatch):
+    class Answer:
+        ok, status_code = True, 200
+
+        def json(self):
+            return {"candidates": [{"content": {"parts": [{"text": '[{"n": 1}]'}]}}]}
+    monkeypatch.setattr(nb, "_post_gemini", lambda *a, **k: Answer())
+    assert ad.call_gemini("p", [], "k", ["m"], list_key="debates") == {"debates": [{"n": 1}]}
+    with pytest.raises(nb.GeminiUnavailable):
+        ad.call_gemini("p", [], "k", ["m"])

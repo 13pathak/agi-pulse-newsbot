@@ -40,9 +40,21 @@ They use the takes' voice, machine-tell filter and judge. A draft is also droppe
 - claims first-hand experience ("I tested", "my team"), unless your own line does;
 - shares eight words in a row with a comment or the article;
 - uses a number that is in neither the thread, the article nor your line;
-- mentions Reddit, Hacker News or the thread.
+- mentions Reddit, Hacker News or the thread;
+- opens with the side's label or reuses its sentence from the card;
+- doesn't argue the side you picked, or would probably be muted (`MAX_TURNOFF` in
+  `debates.py`: 0.8, where the median live take scored 0.63 on 27 December 2026).
 
 Comments are opinions, and some are wrong. Each message ends with the claim most worth checking.
+
+## Gemini's daily limit
+
+The free tier gives each of the two better models 20 requests a day, shared with the news run.
+They reset at midnight Pacific time (13:30 IST in winter, 12:30 in summer) and were both used
+up by about 18:30 IST when this was built. So the cards come at 14:00, and picking a side
+before the evening gets the better models. After that a small backup model writes: the message
+says so, and if its drafts are weak you are told instead of sent them. Each day uses one
+request for the cards and one per side you pick, plus the decision model, which has its own limit.
 
 ## What is public
 
@@ -66,7 +78,7 @@ switch is off.
 ```yaml
 debates:
   enabled: false
-  at_ist: "17:00"
+  at_ist: "14:00"
   cards: 3
   min_comments: 40
   max_age_hours: 36

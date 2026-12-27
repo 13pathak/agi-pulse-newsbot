@@ -252,7 +252,7 @@ def test_a_preview_sends_and_saves_nothing(bot, capfdbinary):
 def test_cards_are_due_once_a_day_after_their_time_and_only_when_switched_on():
     marker = {"date": "2026-12-28", "tries": 1, "done": True}
     assert tr.time_has_come(CFG, {}, NOW) and not tr.time_has_come(CFG, marker, NOW)
-    assert not tr.time_has_come(CFG, {}, NOW - timedelta(hours=2))
+    assert not tr.time_has_come(CFG, {}, NOW - timedelta(hours=4))
     assert not tr.time_has_come({**CFG, "enabled": False}, {}, NOW)
     old = {"cards": {"new": {"ts": NOW.isoformat()}, "old": {"ts": (NOW - timedelta(days=31)).isoformat()}, "bad": {}}}
     assert list(db.recent_cards(old, NOW)) == ["new"]
@@ -308,6 +308,58 @@ def test_tidied_keeps_your_line_yours():
     assert db.tidied("Dedicated tooling creates commercial dependency for developers.", line) == line   # rewritten: not yours
     assert db.tidied("Bash is enuf for agents in 9 of 10 cases", line) == line                          # added a number
     assert db.tidied("", "word " * 200) == ""
+
+
+def test_drafts_that_only_hand_the_card_back_are_dropped():
+    echo = ["Bash is enough for coding agents. Add nothing.",
+            "Coding agents are fine because models already know the command line well."]
+    posts = db.check_posts({"posts": [{"text": t} for t in [*echo, *GOOD]]}, OTHERS, OTHERS, "", CARD)
+    assert [p["text"] for p in posts] == GOOD
+
+
+def answers(**per_post):
+    """Decision-model answers: a list of values per question, one for each post."""
+    return {f"{key}{n}": {"score" if key in ("human", "reach") else "noul": value}
+            for key, values in per_post.items() for n, value in enumerate(values, 1)}
+
+
+def test_ranking_drops_the_wrong_side_and_likely_mutes_and_sorts_the_rest(monkeypatch):
+    posts = [{"text": t} for t in ("dull", "wrong side", "muted", "best")]
+    seen = []
+    monkeypatch.setattr(nb, "call_decisions", lambda text, *a: seen.append(text) or answers(
+        side=[0.9, 0.2, 0.9, 0.9], alone=[0.5] * 4, human=[1, 4, 4, 3], reach=[1, 4, 4, 3], turnoff=[0.7, 0.1, 0.85, 0.3]))
+    kept = db.rank(posts, CARD, "Bash is enough.", OTHERS, {"decision_model": "d"}, "k")
+    assert [p["text"] for p in kept] == ["best", "dull"] and "SHOULD ARGUE: Bash is enough." in seen[0]
+
+
+def test_a_failed_judge_leaves_the_posts_alone(monkeypatch):
+    posts = [{"text": "a"}, {"text": "b"}]
+    for broken in (lambda *a: (_ for _ in ()).throw(nb.GeminiUnavailable("busy")), lambda *a: {}):
+        monkeypatch.setattr(nb, "call_decisions", broken)
+        assert db.rank(posts, CARD, "x", "y", {"decision_model": "d"}, "k") == posts
+
+
+def test_the_small_model_writes_only_when_the_better_ones_cannot(monkeypatch):
+    asked = []
+
+    def gemini(prompt, images, key, models, **k):
+        asked.append(models)
+        if fail and "lite" not in models[0]:
+            raise nb.GeminiUnavailable("HTTP 429")
+        return {"posts": []}
+    monkeypatch.setattr(ad, "call_gemini", gemini)
+    models = ["gemini-flash-latest", "gemini-3.5-flash-lite", "cerebras:x"]
+    fail = False
+    assert db.ask_writer("p", models, "k")[1] is False and asked == [["gemini-flash-latest", "cerebras:x"]]
+    fail = True
+    assert db.ask_writer("p", models, "k")[1] is True and asked[-1] == ["gemini-3.5-flash-lite"]
+
+
+def test_threads_from_both_places_are_taken_in_turn(monkeypatch):
+    monkeypatch.setenv("MONID_API_KEY", "k")
+    monkeypatch.setattr(db, "hn_threads", lambda *a: [thread(f"h{n}") for n in range(3)])
+    monkeypatch.setattr(db, "reddit_threads", lambda *a: [{**thread("r0"), "source": "r/OpenAI"}])
+    assert [t["discussion"][0] for t in db.find_threads(NOW, CFG, {})] == ["h", "r", "h", "h"]
 
 
 @pytest.fixture

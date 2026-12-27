@@ -34,6 +34,7 @@ import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from itertools import zip_longest
 from pathlib import Path
 
 import requests
@@ -46,7 +47,7 @@ log = logging.getLogger("debates")
 
 ROOT = Path(__file__).resolve().parent
 MARKER_PATH = ROOT / "state" / "debates.json"   # {"date", "tries", "done", "cards": {key: card}}
-DEFAULTS = {"enabled": False, "at_ist": "17:00", "cards": 3, "min_comments": 40, "max_age_hours": 36,
+DEFAULTS = {"enabled": False, "at_ist": "14:00", "cards": 3, "min_comments": 40, "max_age_hours": 36,
             "hn_threads": 5, "reddit": True, "reddit_threads": 6,
             "reddit_subreddits": ["LocalLLaMA", "ClaudeAI", "OpenAI", "singularity", "MachineLearning"]}
 KEEP_DAYS = 30             # a thread isn't offered again, and its card still answers taps, for this long
@@ -59,6 +60,8 @@ MONID_WAIT = 100           # seconds for all of a run's Monid calls together
 REDDIT_COMMENTS = "/free/reddit/comments"
 REDDIT_POST = "/free/reddit/post"
 DRAFTS, KEEP = 7, 3        # written, and kept after the checks
+SAME_WORDS = 6             # words in a row shared with a side's summary: the draft adds nothing to the card
+MAX_TURNOFF = 0.8          # drafts more likely than this to be muted are dropped (live takes: median 0.63)
 MAX_LINE = 1000            # characters of your own line (relay/worker.js cuts it there too)
 
 # The sides are 1 and 2, never letters: a reply of just "A" queues a news take for X.
@@ -177,9 +180,11 @@ def find_threads(now: datetime, cfg: dict, seen: dict) -> list[dict]:
         threads = reddit_threads(now, cfg, key, time.monotonic() + MONID_WAIT)
         found += busiest([t for t in threads if card_key(t["discussion"]) not in seen],
                          int(cfg["reddit_threads"]), per_source=2)
-    log.info("threads: %d on Hacker News, %d on Reddit", sum(t["source"] == "Hacker News" for t in found),
-             sum(t["source"] != "Hacker News" for t in found))
-    return found
+    hn = [t for t in found if t["source"] == "Hacker News"]
+    reddit = [t for t in found if t["source"] != "Hacker News"]
+    log.info("threads: %d on Hacker News, %d on Reddit", len(hn), len(reddit))
+    # Taken in turn, so neither place is always first in the prompt.
+    return [t for pair in zip_longest(hn, reddit) for t in pair if t]
 
 
 # ───────────────────────── comments ─────────────────────────
@@ -303,7 +308,8 @@ A good debate:
 - can be understood in one reading by someone who hasn't seen the thread.
 Leave out: jokes and memes, help requests, plain news without a disagreement, one side being
 obviously right, party politics and war, and anything about a private person.
-Fewer debates are better than weak ones; none is fine. No two on the same question.
+Fewer debates are better than weak ones; none is fine. No two on the same question. Between
+equally good ones, prefer a mix of places.
 
 For each:
 - "n": the thread's number.
@@ -364,7 +370,7 @@ def find_debates(threads: list[dict], cfg: dict, settings_: dict, api_key: str) 
                           f"{numbered(t['said'])}" for n, t in enumerate(threads, 1))
     prompt = FIND_PROMPT.format(profile=(settings_.get("account_profile") or ad.DEFAULT_PROFILE).strip(),
                                 cards=int(cfg["cards"]), threads=listing)
-    raw = ad.call_gemini(prompt, [], api_key, ad.gemini_models(settings_))
+    raw = ad.call_gemini(prompt, [], api_key, ad.gemini_models(settings_), list_key="debates")
     entries = raw.get("debates") if isinstance(raw.get("debates"), list) else []
     cards, used = [], set()
     for entry in entries:
@@ -485,7 +491,7 @@ SHAPES = (
     ("concede, then object", "Grant what is right about the other side, then say why it doesn't settle it."),
     ("question first", "Open with the question people disagree on and answer it. End on a statement."),
     ("one sentence", "The view and its reason in a single sentence."),
-    ("what would settle it", "The view, then the evidence that would prove it right or wrong."),
+    ("what is missing", "The view, then the evidence the other side still hasn't shown."),
     ("who it affects", "The view, then what it means in practice for one specific group."),
     ("the overlooked detail", "Start from the detail the other side skips, then the view it leads to."),
 )
@@ -505,13 +511,17 @@ THE OWNER'S POSITION (every post argues this; never soften it, reverse it or sit
 {position}
 
 Return one JSON object, in exactly this shape:
-{{"posts": [{{"text": "draft post"}}], "own": "", "check": "the one claim most worth verifying before posting, max 200 chars"}}
+{{"posts": [{{"text": "draft post"}}], "own": "", "check": "the claim in these posts most worth verifying, as a plain statement, max 200 chars"}}
 
 POSTS (exactly {count}; the best {keep} are kept)
 - Each post stands alone. A reader who knows nothing of the argument must understand it, so
-  name the product, company or practice. Never use "this", "it" or "they" before naming them.
-- One reason per post, a different one each time. Take reasons from the material below and
-  put them in new words.
+  the first sentence names the product, company or practice. Never use "this", "it" or
+  "they" before naming them.
+- One reason per post, a different one each time, and make it concrete: a named product, how
+  something works, what it costs, who gets hurt, a case someone described. Take reasons from
+  the material below and put them in new words.
+- The owner's position above is only a summary. Never open with it, repeat its wording or
+  answer the question with a slogan. A post that restates the position and stops is wrong.
 - What a commenter says is a claim, not a fact. Leave out a number, test result or event that
   only a comment mentions, or say whose claim it is ("some developers say"). State a fact
   plainly only if it is under ARTICLE.
@@ -585,7 +595,13 @@ def tidied(own: str, line: str) -> str:
     return line if nb.x_len(line) <= nb.X_LIMIT else ""
 
 
-def check_posts(raw: dict, source_text: str, others: str, line: str) -> list[dict]:
+def repeats(text: str, card: dict) -> bool:
+    """Does a draft only hand the card back: open with a side's label, or reuse its sentence?"""
+    return any(text.casefold().startswith(side["label"].casefold())
+               or nb.copied_run(text, side["view"], SAME_WORDS) for side in card["sides"])
+
+
+def check_posts(raw: dict, source_text: str, others: str, line: str, card: dict | None = None) -> list[dict]:
     """The drafts fit to show you, the natural ones first. Left out for good: too long, a number
     from nowhere, made-up experience, a mention of the thread, or a run of `others`' words
     (the article, the opening post and the comments; the card's own summary may be reused)."""
@@ -599,6 +615,7 @@ def check_posts(raw: dict, source_text: str, others: str, line: str) -> list[dic
                    else "number" if ad.unsupported_numbers(text, f"{source_text} {line}")
                    else "experience" if FIRST_HAND.search(text) and not FIRST_HAND.search(line)
                    else "mentions the thread" if MENTIONS_THREAD.search(text)
+                   else "repeats the card" if card and repeats(text, card)
                    else "copied" if nb.copied_run(text, grams) else "")
         if problem:
             dropped.append(problem)
@@ -607,6 +624,63 @@ def check_posts(raw: dict, source_text: str, others: str, line: str) -> list[dic
     log.info("drafts: %d usable, dropped: %s", len(posts), ", ".join(dropped) or "none")
     clean = [text for text in posts if not ad.machine_tells(text)]
     return [{"text": text} for text in (clean if len(clean) >= 2 else sorted(posts, key=lambda t: t not in clean))]
+
+
+def rank(posts: list[dict], card: dict, chosen: str, material: str, settings_: dict, api_key: str) -> list[dict]:
+    """The posts worth showing, best first: those that argue your side and followers wouldn't
+    mute. Judged by the decision model; if it fails, the posts stay as they are."""
+    model = settings_.get("decision_model") or ""
+    if not (posts and model and settings_.get("takes_judge", True)):
+        return posts
+    questions = {}
+    for n in range(1, len(posts) + 1):
+        questions[f"side{n}"] = {"type": "noul", "instructions":
+                                 f"Does draft {n} clearly argue the position given above, and not the opposite or both sides?"}
+        questions[f"alone{n}"] = {"type": "noul", "instructions":
+                                  f"Would someone who has not seen the discussion understand what draft {n} is about and why?"}
+        questions[f"human{n}"] = {"type": "score", "criteria": ad.HUMAN_LEVELS, "instructions":
+                                  f"How would draft {n} strike a careful reader of X: typed by a real person, or written by AI?"}
+        questions[f"reach{n}"] = {"type": "score", "criteria": ad.REACH_LEVELS, "instructions":
+                                  f"How strongly would the followers of the account described at the top respond to draft {n} "
+                                  "(replies, quotes, sending it on, reading to the end)?"}
+        questions[f"turnoff{n}"] = {"type": "noul", "instructions":
+                                    f"Would a typical follower react to draft {n} by tapping 'not interested' or muting the "
+                                    "account: generic, repetitive, preachy or machine-written?"}
+    drafts = "\n".join(f"DRAFT {n}: {post['text']}" for n, post in enumerate(posts, 1))
+    profile = (settings_.get("account_profile") or ad.DEFAULT_PROFILE).strip()
+    try:
+        answers = nb.call_decisions(f"ACCOUNT: {profile}\n\nQUESTION PEOPLE DISAGREE ON: {card['question']}\n"
+                                    f"POSITION THE DRAFTS SHOULD ARGUE: {chosen}\n\nWHAT PEOPLE SAID:\n{material}"
+                                    f"\n\nDRAFT POSTS FOR X:\n{drafts}", questions, api_key, model)
+        scored = []
+        for n, post in enumerate(posts, 1):
+            side, alone, turnoff = (float(answers[f"{key}{n}"]["noul"]) for key in ("side", "alone", "turnoff"))
+            human, reach = (float(answers[f"{key}{n}"]["score"]) for key in ("human", "reach"))
+            log.info("post %d: side %.2f, alone %.2f, human %.1f/4, reach %.1f/4, turn-off %.2f",
+                     n, side, alone, human, reach, turnoff)
+            if side >= 0.5 and turnoff <= MAX_TURNOFF:
+                scored.append((human + reach + 2 * alone - ad.TURNOFF_WEIGHT * turnoff, post))
+    except (nb.GeminiUnavailable, KeyError, TypeError, ValueError) as e:
+        log.warning("posts not judged (%s)", type(e).__name__)
+        return posts
+    return [post for _, post in sorted(scored, key=lambda pair: -pair[0])]
+
+
+def ask_writer(prompt: str, models: list[str], api_key: str) -> tuple[dict, bool]:
+    """Gemini's answer, and whether only a small ("lite") model was free to write it. The free
+    tier gives each better model 20 requests a day, shared with the news run."""
+    strong = [model for model in models if "lite" not in model]
+    small = [model for model in models if "lite" in model]
+    try:
+        return ad.call_gemini(prompt, [], api_key, strong or small, list_key="posts"), not strong
+    except nb.GeminiUnavailable as e:
+        if not (strong and small):
+            raise
+        log.warning("better models unavailable (%s); using %s", e, small[0])
+        return ad.call_gemini(prompt, [], api_key, small, list_key="posts"), True
+
+
+USED_UP = "Gemini's better models are busy or used up for today; the free limit resets early afternoon IST."
 
 
 def write_posts(card: dict, side: str, line: str, settings_: dict, api_key: str,
@@ -631,7 +705,7 @@ def write_posts(card: dict, side: str, line: str, settings_: dict, api_key: str,
     models = ad.gemini_models(settings_)
     for wait in (*ad.RETRY_WAITS, None):
         try:
-            raw = ad.call_gemini(prompt, [], api_key, models)
+            raw, small = ask_writer(prompt, models, api_key)
             break
         except nb.GeminiUnavailable as e:
             if wait is None:
@@ -641,16 +715,15 @@ def write_posts(card: dict, side: str, line: str, settings_: dict, api_key: str,
     summary = f"{card['question']}\n{card['context']}\n{side1}\n{side2}"
     others = "\n".join(filter(None, [article_text, opening, said]))
     source_text = f"{summary}\n{others}"
-    posts = check_posts(raw, source_text, others, line)
-    if settings_.get("takes_judge", True) and len(posts) > KEEP:
-        ad.judge(posts, api_key, models, source_text, settings_.get("decision_model") or "",
-                 settings_.get("account_profile") or "")
+    posts = check_posts(raw, source_text, others, line, card if side != OWN else None)
+    posts = rank(posts, card, chosen, source_text, settings_, api_key)
     if side == OWN and (own := tidied(str(raw.get("own") or ""), line)):
         posts = [{"text": own, "own": True}, *(post for post in posts if post["text"] != own)]
     if not posts:
-        raise DebateError("None of the drafts passed the checks. Try again, or reply with your own line.")
+        raise DebateError(f"Only weak drafts came out. {USED_UP} Tap again then, or reply with your own line." if small
+                          else "None of the drafts passed the checks. Tap again, or reply with your own line.")
     return {"posts": posts[:KEEP], "side": shown, "check": nb.clean_text(str(raw.get("check") or ""), 220),
-            "written_by": raw.get("written_by") or "", "unread": not said}
+            "written_by": raw.get("written_by") or "", "small": small, "unread": not said}
 
 
 def drafts_message(card: dict, pack: dict) -> tuple[str, list[list[dict]]]:
@@ -660,6 +733,8 @@ def drafts_message(card: dict, pack: dict) -> tuple[str, list[list[dict]]]:
         lines.append("⚠️ The comments could not be read again: written from the card alone.")
     if pack["written_by"]:
         lines.append(nb.fallback_note(pack["written_by"]))
+    if pack["small"]:
+        lines.append(f"✍️ Written by a small backup model, so read closely. {USED_UP}")
     for n, post in enumerate(pack["posts"], 1):
         notes = f"{nb.x_len(post['text'])}/280" + ("; your words, tidied up" if post.get("own") else "")
         lines += ["", f"{n}. {nb.copyable(post['text'])} <i>({notes})</i>"]

@@ -498,9 +498,10 @@ def gemini_models(settings: dict) -> list[str]:
 
 
 def call_gemini(prompt: str, images: list[dict], api_key: str, models: list[str],
-                first_tries: int = 2) -> dict:
+                first_tries: int = 2, list_key: str = "") -> dict:
     """Try each model in order: the first gets `first_tries` attempts, backups one each.
-    One attempt moves on to a backup ~90s sooner when the first model is slow."""
+    One attempt moves on to a backup ~90s sooner when the first model is slow.
+    With `list_key`, a model that answers with a bare list is taken to mean {list_key: list}."""
     parts = [{"text": prompt}]
     for image in images:
         label = f"PICTURE {image['id']}" + (f" (caption: {image['caption'] or image['alt']})"
@@ -534,6 +535,8 @@ def call_gemini(prompt: str, images: list[dict], api_key: str, models: list[str]
             candidate = r.json()["candidates"][0]
             text = "".join(p.get("text", "") for p in candidate["content"]["parts"] if not p.get("thought"))
             data = json.loads(re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip()))
+            if list_key and isinstance(data, list):
+                data = {list_key: data}
             if isinstance(data, dict):
                 return data
             problems.append(f"{model}: unexpected JSON")
