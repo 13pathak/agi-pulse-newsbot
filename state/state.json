@@ -1,10 +1,5 @@
 {
  "seen": {
-  "02e15761ebf1f62e": "2026-12-21T08:01:22.751521+00:00",
-  "962ea44d64b7d076": "2026-12-21T08:01:22.751521+00:00",
-  "8998c1c01f7a10f9": "2026-12-21T08:01:22.751521+00:00",
-  "377ab376b501fed0": "2026-12-21T08:01:22.751521+00:00",
-  "86c98018196bf68f": "2026-12-21T08:01:22.751521+00:00",
   "4ce7d91859aa2ec7": "2026-12-21T08:16:17.548684+00:00",
   "c691208ace2c3eac": "2026-12-21T08:16:17.548684+00:00",
   "bcb20e0ec37bdb3e": "2026-12-21T08:16:17.548684+00:00",
@@ -1148,20 +1143,15 @@
   "f1eb87fe874392cd": "2026-12-28T07:31:26.460333+00:00",
   "ae9b414452231edd": "2026-12-28T07:31:26.460333+00:00",
   "e29b3043a30bef27": "2026-12-28T07:46:06.165582+00:00",
-  "cd30df6725a66d12": "2026-12-28T07:46:06.165582+00:00"
+  "cd30df6725a66d12": "2026-12-28T07:46:06.165582+00:00",
+  "a2b15a690ec87041": "2026-12-28T08:01:40.380219+00:00",
+  "ed6f12299513f9c7": "2026-12-28T08:01:40.380219+00:00",
+  "0afbe81ea15b142f": "2026-12-28T08:01:40.380219+00:00",
+  "90e3f69be73febbf": "2026-12-28T08:01:40.380219+00:00",
+  "aec98939348d6a06": "2026-12-28T08:01:40.380219+00:00",
+  "256f11e8a4ca2ec2": "2026-12-28T08:01:40.380219+00:00"
  },
  "covered": [
-  {
-   "headline": "Project Cale isolates 3B reasoning core from Alibaba Qwen model",
-   "ts": "2026-12-26T08:01:20.818517+00:00",
-   "importance": 7,
-   "decision": 1.65,
-   "support": 0.96,
-   "post": "Project Cale researchers isolated a 3-billion-parameter core from Alibaba's 35-billion Qwen model without retraining. Removing 97% of mixture-of-experts neurons preserved logic and tool use, though the model lost factual knowledge.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-   "category": "news"
-  },
   {
    "headline": "Benchmark tests AI models on software cloning without source code",
    "ts": "2026-12-26T08:15:54.904134+00:00",
@@ -1656,53 +1646,24 @@
    "source": "MediaNama",
    "url": "https://www.medianama.com/2026/12/223-liable-harms-ai-agents-meity-ai-consultation-paper/",
    "category": "news"
+  },
+  {
+   "headline": "MiniMax details architecture for Bunny AI agent system",
+   "ts": "2026-12-28T08:01:40.380219+00:00",
+   "importance": 7,
+   "decision": 1.41,
+   "support": 0.98,
+   "post": "MiniMax disclosed the architecture for its Bunny AI assistant. The framework handles up to 20 parallel independent tasks within a single main chat session that can persist for months.",
+   "source": "QbitAI",
+   "url": "https://www.qbitai.com/2026/12/519897.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 25
+  "count": 26
  },
  "pages": {
-  "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
-   "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-   "desc": "Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
-   "image": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og",
-   "published": "2026-11-30T00:00:00+00:00"
-  },
-  "https://huggingface.co/blog/nvidia/autofa": {
-   "title": "AutoFA: Towards Targeted AI Improvement",
-   "desc": "A Blog post by NVIDIA on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png",
-   "published": "2026-11-30T13:56:10.385000+00:00",
-   "excerpt": "An evaluation score tells us how often a model fails, but not how or why. A failed task looks the same in aggregate metrics whether the model misinterpreted an image, exploited a shortcut in the evaluation, or was penalized by an incorrect reference answer. Yet, each failure calls for a different intervention: better training data, a revised reward signal, a change to the evaluation harness, or a correction to the benchmark itself. Failure taxonomies help bridge this gap by organizing failures into a shared set of error categories. However, predefined categories often obscure distinct underlying mechanisms that require different fixes. Furthermore, as models evolve, taxonomies struggle to capture unknown novel failure modes, making it difficult to maintain a comprehensive and actionable ta…"
-  },
-  "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2": {
-   "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
-   "desc": "A Blog post by IBM Granite on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/642ae74b25442667e9bd72ed/GjU0U5mcRNgaghCau9npb.png",
-   "published": "2026-11-30T15:00:45.208000+00:00",
-   "excerpt": "TL;DR: Granite Embedding Vision R2 searches page images without OCR, using one 748M-parameter model for fast single and multi-vector search or reranking. It encodes 35.3 pages/s on one H200—faster than any of the 20 other retrievers we tested—at 0.721 average nDCG across eight benchmarks, with about 149 KiB of stored multi-vectors per page. Apache 2.0 licensed. Try it with your PDFs. Get started: Download the model, try it with your PDFs, read the tech report, or Your PDF’s best answer often sits in a chart, a table, or a scanned page, exactly the parts a text pipeline struggles with. OCR, layout detection, table extraction, chunking: by the time the page is searchable, the chart has turned into its caption. Granite Embedding Vision R2 skips the pipeline and searches the page image itself.…"
-  },
-  "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
-   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-   "desc": "A Blog post by IBM Granite on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
-   "published": "2026-11-30T15:10:01.341000+00:00",
-   "excerpt": "Documents are more than text. Tables, formulas, code, lists, pictures and the order you read them in all carry meaning, and most conversion tools lose some of it on the way. Today the Docling team at IBM is releasing Granite Docling V2: two compact, open models that turn any page into a complete, structured document in a single step, with every element in its place. Granite Docling V2 is the next step after SmolDocling and Granite Docling 258M. It keeps what made them useful, one small model that reads the whole page, and takes accuracy much further; the new 500M model is also faster than Granite Docling 258M. Granite Docling V2 sets the accuracy–speed frontier across ten document conversion benchmarks: the 2B model is the most accurate, and the 500M model delivers close accuracy at much h…"
-  },
-  "https://huggingface.co/blog/allenai/olmicro": {
-   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-   "desc": "A Blog post by Ai2 on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
-   "published": "2026-11-30T16:17:39.895000+00:00",
-   "excerpt": "Today we’re releasing Olmicro, a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources. Model suites, or families of models trained with a consistent recipe across several sizes, give researchers a controlled way to study how language models learn. Pythia, released in 2023, became one of the most widely used suites of its kind. Researchers have relied on its shared training recipe and intermediate checkpoints to investigate how models memorize information and develop new capabilities. But language models have advanced considerably since then. Pythia’s largest model scores around chance on M…"
-  },
-  "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise": {
-   "title": "Claude projects now in beta on Team and Enterprise plans",
-   "desc": "Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.",
-   "image": "https://assets.claude.com/b949699a9f8d65c228fce157ea6d88a7d954c297.png?rect=6%2C0%2C2388%2C1254&w=2388&h=1254&fit=crop",
-   "published": "2026-11-30T00:00:00+00:00"
-  },
   "https://openai.com/index/people-must-remain-in-control-of-the-future": {
    "title": "People must remain in control of the future",
    "desc": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
@@ -4642,6 +4603,42 @@
    "desc": "Preventing the use of Gemini for breaking widely used cryptographic schemes",
    "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
    "published": "2026-12-27T14:50:31.082052+00:00"
+  },
+  "https://www.qbitai.com/2026/12/519877.html": {
+   "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+   "desc": "6天时间，从弱BSD干到强BSD",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519897.html": {
+   "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+   "desc": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519915.html": {
+   "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+   "desc": "成本节省率最高达66.5%",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519889.html": {
+   "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+   "desc": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519809.html": {
+   "title": "刚刚，AI解决马桶水溅屁股难题",
+   "desc": "",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519825.html": {
+   "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+   "desc": "",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [
@@ -4677,8 +4674,8 @@
    "first_seen_at": "2026-12-28T06:46:05.214999+00:00",
    "expires_at": "2027-01-01T00:00:00+00:00",
    "decision": 1.11,
-   "priority": 6.851596,
-   "selection_reason": "Editorial importance; waiting 1.0h"
+   "priority": 6.865112,
+   "selection_reason": "Editorial importance; waiting 1.3h"
   }
  ],
  "details_queue": [],
@@ -5220,19 +5217,15 @@
   "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia": "2026-12-28T07:01:23.014980+00:00",
   "https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days": "2026-12-28T07:15:56.845618+00:00",
   "https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html": "2026-12-28T07:31:26.460333+00:00",
-  "https://www.medianama.com/2026/12/223-liable-harms-ai-agents-meity-ai-consultation-paper": "2026-12-28T07:46:06.165582+00:00"
+  "https://www.medianama.com/2026/12/223-liable-harms-ai-agents-meity-ai-consultation-paper": "2026-12-28T07:46:06.165582+00:00",
+  "https://www.qbitai.com/2026/12/519897.html": "2026-12-28T08:01:40.380219+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 25
+  "takes": 26
  },
  "triage": {
-  "f507218354890d02": {
-   "imp": 0.6,
-   "ai": null,
-   "ts": "2026-12-20T08:01:22.187492+00:00"
-  },
   "a028c0b563b8661f": {
    "imp": 0.25,
    "ai": 0.44,
@@ -21567,22 +21560,89 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-28T07:46:06.165582+00:00"
+  },
+  "256f11e8a4ca2ec2": {
+   "imp": 1.41,
+   "ai": 0.99,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "1eb4b7be2329ec87": {
+   "imp": 0.79,
+   "ai": 0.8,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "0afbe81ea15b142f": {
+   "imp": 0.41,
+   "ai": 0.95,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "a2b15a690ec87041": {
+   "imp": 1.92,
+   "ai": 0.93,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "788dda9655bb2229": {
+   "imp": 0.77,
+   "ai": 0.97,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "aec98939348d6a06": {
+   "imp": 0.1,
+   "ai": 0.8,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "5343d27a89f3e111": {
+   "imp": 0.84,
+   "ai": 0.67,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "90e3f69be73febbf": {
+   "imp": 0.2,
+   "ai": 0.72,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "7879d17c448bb799": {
+   "imp": 0.6,
+   "ai": 0.08,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "e5914463cd150438": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "ed6f12299513f9c7": {
+   "imp": 0.9,
+   "ai": 0.98,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "57e531e1ee84e6e0": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "f613b71200d1873f": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "753f4197f62c01e1": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "7473dcd026ef3af9": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
+  },
+  "77107a6f7928c0fc": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-28T08:01:40.380219+00:00"
   }
  },
  "x_drafts": {
-  "7223e14357750164": {
-   "headline": "Project Cale isolates 3B reasoning core from Alibaba Qwen model",
-   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-   "post": "Project Cale researchers isolated a 3-billion-parameter core from Alibaba's 35-billion Qwen model without retraining. Removing 97% of mixture-of-experts neurons preserved logic and tool use, though the model lost factual knowledge.",
-   "takes": [
-    "Cale developers stripped 97% of MoE neurons from Alibaba's 35-billion-parameter Qwen model to make a 2.99-billion-parameter core. Retaining basic reasoning without retraining works in lab puzzles, but handling multi-step agent workflows on phone hardware remains unproven.",
-    "Can a model with 97% of its neurons removed stay useful on a phone? Cale developers stripped Alibaba's 35-billion-parameter Qwen model down to 2.99 billion without retraining. The pruned model avoids fake answers, but still makes basic math typos during web tasks.",
-    "Cale cut Alibaba's Qwen model from 35 billion parameters to 2.99 billion. It kept core logic intact while dropping 97% of its neurons."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-26T08:01:20.818517+00:00"
-  },
   "4f31a417f18d9144": {
    "headline": "Benchmark tests AI models on software cloning without source code",
    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
@@ -22253,6 +22313,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T07:46:06.165582+00:00"
+  },
+  "256f11e8a4ca2ec2": {
+   "headline": "MiniMax details architecture for Bunny AI agent system",
+   "url": "https://www.qbitai.com/2026/12/519897.html",
+   "post": "MiniMax disclosed the architecture for its Bunny AI assistant. The framework handles up to 20 parallel independent tasks within a single main chat session that can persist for months.",
+   "takes": [
+    "MiniMax released Bunny to run 20 parallel agent tasks from one chat. Anthropic's Boris Cherny capped out at 6 Claude sessions due to context switching. MiniMax splits token use 1:9 between coordinator and workers, but fewer check-ins mean silent failures cost more compute.",
+    "MiniMax detailed Bunny, an AI manager in MiniMax Code running 20 parallel tasks in one chat. For software developers, this shifts daily work from coding to reviewing bulk pull requests. When an agent strays early on, engineers lose hours fixing bad commits.",
+    "MiniMax introduced Bunny, an AI work manager in MiniMax Code that runs 20 tasks at once. MiniMax claims user attention drops up to 68%, but basic file checks won't catch bad logic before final review."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T08:01:40.380219+00:00"
   }
  }
 }
