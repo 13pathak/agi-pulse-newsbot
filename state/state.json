@@ -1,6 +1,5 @@
 {
  "seen": {
-  "9f5eb15940f03b03": "2026-12-21T04:45:48.481154+00:00",
   "4fbbdc2a0b2b92f4": "2026-12-21T05:01:24.745599+00:00",
   "db1bc1ebbbe92d70": "2026-12-21T05:01:24.745599+00:00",
   "0b3cf8642444d08c": "2026-12-21T05:15:51.363916+00:00",
@@ -1156,20 +1155,10 @@
   "a72d059b1fd3667d": "2026-12-28T04:15:52.616563+00:00",
   "7682c853a9012954": "2026-12-28T04:15:52.616563+00:00",
   "a8c288fa2ed96305": "2026-12-28T04:31:12.463090+00:00",
-  "254497205c6f1627": "2026-12-28T04:31:12.463090+00:00"
+  "254497205c6f1627": "2026-12-28T04:31:12.463090+00:00",
+  "686438bfe07aa048": "2026-12-28T04:45:55.845205+00:00"
  },
  "covered": [
-  {
-   "headline": "Ant Group releases open Ling-3.3-flash model",
-   "ts": "2026-12-26T04:31:16.620670+00:00",
-   "importance": 8,
-   "decision": 1.99,
-   "support": 0.93,
-   "post": "Ant Group released the open Ling-3.3-flash model with 560 billion total parameters and a one million token context window. The model scored 41 points on the Artificial Analysis Intelligence Index v5.1.1.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4128555985692419?f=rss",
-   "category": "news"
-  },
   {
    "headline": "China ministry plans ultra-large computing clusters for AI",
    "ts": "2026-12-26T05:45:53.014609+00:00",
@@ -1576,11 +1565,22 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
    "category": "news"
+  },
+  {
+   "headline": "Qianwen to showcase new AI hardware at CES 2027",
+   "ts": "2026-12-28T04:45:55.845205+00:00",
+   "importance": 7,
+   "decision": 1.3,
+   "support": 0.6,
+   "post": "Qianwen plans to exhibit new AI hardware products at the International Consumer Electronics Show in January 2027. The display will include new AI earphone and AI eyewear series.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4131386444162568?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 14
+  "count": 15
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -5093,12 +5093,13 @@
   "https://analyticsindiamag.com/ai-highlights/mlds-2027-hyderabad-bengaluru-two-cities-one-summit": "2026-12-28T02:31:08.036905+00:00",
   "https://36kr.com/p/4131289995912713?f=rss": "2026-12-28T03:01:18.135962+00:00",
   "https://36kr.com/p/4131369112790528?f=rss": "2026-12-28T04:15:52.616563+00:00",
-  "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html": "2026-12-28T04:31:12.463090+00:00"
+  "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html": "2026-12-28T04:31:12.463090+00:00",
+  "https://36kr.com/newsflashes/4131386444162568?f=rss": "2026-12-28T04:45:55.845205+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 14
+  "takes": 15
  },
  "triage": {
   "c273f12f6146be3c": {
@@ -21250,22 +21251,24 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-28T04:31:12.463090+00:00"
+  },
+  "686438bfe07aa048": {
+   "imp": 1.3,
+   "ai": 0.99,
+   "ts": "2026-12-28T04:45:55.845205+00:00"
+  },
+  "b35effc13d9ed6e7": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T04:45:55.845205+00:00"
+  },
+  "5cb5ec6c3c4e2eaa": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-28T04:45:55.845205+00:00"
   }
  },
  "x_drafts": {
-  "e115fe343a969d03": {
-   "headline": "Ant Group releases open Ling-3.3-flash model",
-   "url": "https://36kr.com/newsflashes/4128555985692419?f=rss",
-   "post": "Ant Group released the open Ling-3.3-flash model with 560 billion total parameters and a one million token context window. The model scored 41 points on the Artificial Analysis Intelligence Index v5.1.1.",
-   "takes": [
-    "Ant Bailing released Ling-3.3-flash at 2.2 yuan per million input tokens, but third party reproduction of those benchmark gains is missing.",
-    "Ant Bailing released the Ling-3.3-flash model today at 2.2 yuan per million input tokens. Cached hits cost 0.22 yuan, but cache invalidation rates remain completely unmentioned.",
-    "Ant Bailing released the Ling-3.3-flash model with a 1M token context. Developers get cheaper context reuse at 0.22 yuan per million tokens for cache hits."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-26T04:31:16.620670+00:00"
-  },
   "d2f1daa93d31d266": {
    "headline": "China ministry plans ultra-large computing clusters for AI",
    "url": "https://36kr.com/newsflashes/4128539175167752?f=rss",
@@ -21832,6 +21835,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T04:31:12.463090+00:00"
+  },
+  "686438bfe07aa048": {
+   "headline": "Qianwen to showcase new AI hardware at CES 2027",
+   "url": "https://36kr.com/newsflashes/4131386444162568?f=rss",
+   "post": "Qianwen plans to exhibit new AI hardware products at the International Consumer Electronics Show in January 2027. The display will include new AI earphone and AI eyewear series.",
+   "takes": [
+    "Qianwen is bringing new hardware to CES 2027 following the October N1 launch, but the real-world battery impact of continuous vital signs monitoring remains unproven.",
+    "Qianwen taking new AI glasses and headphones to CES 2027 just months after the N1 release feels rushed.",
+    "Quick hardware iterations rarely fix early firmware bugs. Qianwen is already heading to CES 2027 with new AI glasses and headphones after launching the N1 in October."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T04:45:55.845205+00:00"
   }
  }
 }
