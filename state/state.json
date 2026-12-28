@@ -1,9 +1,5 @@
 {
  "seen": {
-  "a41d089ee05504d2": "2026-12-21T12:01:30.583819+00:00",
-  "68660682ce544bc9": "2026-12-21T12:01:30.583819+00:00",
-  "80218f9e29bca010": "2026-12-21T12:01:30.583819+00:00",
-  "87460d72862edf86": "2026-12-21T12:01:30.583819+00:00",
   "bfa0e67965afff6c": "2026-12-21T12:15:57.801140+00:00",
   "5ac83c0881b5a6c2": "2026-12-21T12:15:57.801140+00:00",
   "1bde5a3e4f253502": "2026-12-21T12:15:57.801140+00:00",
@@ -1141,7 +1137,9 @@
   "97ac0ebcd023bd7b": "2026-12-28T11:45:55.267153+00:00",
   "fa502ca499fe5e08": "2026-12-28T12:01:24.752464+00:00",
   "24aa254149a06849": "2026-12-28T12:01:24.752464+00:00",
-  "2dc47f7b6144aa15": "2026-12-28T12:01:24.752464+00:00"
+  "2dc47f7b6144aa15": "2026-12-28T12:01:24.752464+00:00",
+  "24bd5f3d793283cc": "2026-12-28T12:15:57.521855+00:00",
+  "73558217ed27f0f2": "2026-12-28T12:15:57.521855+00:00"
  },
  "covered": [
   {
@@ -1671,11 +1669,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4131830754764544?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Google to require permission for AI agents accessing Ad Manager",
+   "ts": "2026-12-28T12:15:57.521855+00:00",
+   "importance": 7,
+   "decision": 1.14,
+   "support": 0.98,
+   "post": "Starting January 2027, AI agents and autonomous browsers will need Google's permission to access its Ad Manager platform. Google said the requirement is not a blanket ban on AI agents.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 35
+  "count": 36
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514038.html": {
@@ -4654,40 +4663,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "73558217ed27f0f2",
-   "item": {
-    "id": "73558217ed27f0f2",
-    "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-    "source": "The Decoder",
-    "image": "",
-    "snippet": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in January 2027 appeared first on The Decoder .",
-    "published": "2026-12-28T11:45:23+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Google to require permission for AI agents accessing Ad Manager",
-   "post": "Starting January 2027, AI agents and autonomous browsers will need Google's permission to access its Ad Manager platform. Google said the requirement is not a blanket ban on AI agents.",
-   "editor_note": "Verify whether Google published specific authorization standards or API requirements for AI agent approval.",
-   "tag": [
-    "Google"
-   ],
-   "region": "global",
-   "support": 0.98,
-   "published_at": "2026-12-28T11:45:23+00:00",
-   "first_seen_at": "2026-12-28T12:01:24.752464+00:00",
-   "expires_at": "2026-12-29T23:45:23+00:00",
-   "decision": 1.14,
-   "priority": 7.372579,
-   "selection_reason": "Time-sensitive story"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1": "2026-12-14T10:45:50.704280+00:00",
@@ -5219,29 +5195,15 @@
   "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links": "2026-12-28T09:23:16.023067+00:00",
   "https://36kr.com/p/4131608376600067?f=rss": "2026-12-28T09:31:13.438547+00:00",
   "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs": "2026-12-28T10:01:20.810925+00:00",
-  "https://36kr.com/newsflashes/4131830754764544?f=rss": "2026-12-28T12:01:24.752464+00:00"
+  "https://36kr.com/newsflashes/4131830754764544?f=rss": "2026-12-28T12:01:24.752464+00:00",
+  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027": "2026-12-28T12:15:57.521855+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 34
+  "takes": 35
  },
  "triage": {
-  "c42d35410246bad7": {
-   "imp": 2.25,
-   "ai": null,
-   "ts": "2026-12-20T12:01:41.501080+00:00"
-  },
-  "53e94d2a8d4b0780": {
-   "imp": 0.31,
-   "ai": null,
-   "ts": "2026-12-20T12:01:41.501080+00:00"
-  },
-  "c22b18277aa4eb62": {
-   "imp": 1.0,
-   "ai": 0.88,
-   "ts": "2026-12-20T12:01:41.501080+00:00"
-  },
   "bf3bce467b114c49": {
    "imp": 0.04,
    "ai": 0.01,
@@ -22191,6 +22153,41 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-28T12:01:24.752464+00:00"
+  },
+  "24bd5f3d793283cc": {
+   "imp": 1.62,
+   "ai": 0.98,
+   "ts": "2026-12-28T12:15:57.521855+00:00"
+  },
+  "475800fd9864e2f3": {
+   "imp": 0.16,
+   "ai": 0.16,
+   "ts": "2026-12-28T12:15:57.521855+00:00"
+  },
+  "ad150f37467deebf": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T12:15:57.521855+00:00"
+  },
+  "ba2f53afdde03446": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-28T12:15:57.521855+00:00"
+  },
+  "764606e9c92746b7": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T12:15:57.521855+00:00"
+  },
+  "5ed5fafe3cbc7e42": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-28T12:15:57.521855+00:00"
+  },
+  "0ac49262defc2d2c": {
+   "imp": 0.17,
+   "ai": 0.03,
+   "ts": "2026-12-28T12:15:57.521855+00:00"
   }
  },
  "x_drafts": {
@@ -22909,6 +22906,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T12:01:24.752464+00:00"
+  },
+  "73558217ed27f0f2": {
+   "headline": "Google to require permission for AI agents accessing Ad Manager",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "post": "Starting January 2027, AI agents and autonomous browsers will need Google's permission to access its Ad Manager platform. Google said the requirement is not a blanket ban on AI agents.",
+   "takes": [
+    "Google will block unauthorized AI agents from web access to Ad Manager in January 2027. Moving users to APIs keeps systems auditable, but whether API quotas will stay open for smaller teams is doubtful.",
+    "Google plans to ban browser-based AI agents from Google Ad Manager and Display & Video 360 in January 2027. Interestingly, Google Ads is exempt from this policy ban, creating two distinct standard sets for ad platform automation.",
+    "Google banning web-interface AI agents on Ad Manager in January 2027 makes sense for platform stability. Still, forcing custom automation onto official APIs puts strict platform constraints on open source agent toolkits."
+   ],
+   "lead": "take",
+   "photo": "https://images.seroundtable.com/google-ads-manager-ai-agents-block-9KwhXtqg.jpg",
+   "ts": "2026-12-28T12:15:57.521855+00:00"
   }
  }
 }
