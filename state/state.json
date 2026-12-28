@@ -1,10 +1,5 @@
 {
  "seen": {
-  "a19ce77ae1811054": "2026-12-21T03:01:33.679489+00:00",
-  "fb4445da20f4a259": "2026-12-21T03:01:33.679489+00:00",
-  "7d70b6624b1dcf9c": "2026-12-21T03:01:33.679489+00:00",
-  "068eec27c9bb719c": "2026-12-21T03:15:56.258125+00:00",
-  "74c63bb10d9834b9": "2026-12-21T03:15:56.258125+00:00",
   "de9d64c662d4e4b1": "2026-12-21T03:31:12.425442+00:00",
   "212fe4959891f8db": "2026-12-21T03:45:55.184542+00:00",
   "348fec1d0e229f66": "2026-12-21T03:45:55.184542+00:00",
@@ -1163,20 +1158,10 @@
   "dcdd72825f07669f": "2026-12-28T02:45:57.380942+00:00",
   "934f48a2971abcce": "2026-12-28T03:01:18.135962+00:00",
   "92292f7ab629b103": "2026-12-28T03:01:18.135962+00:00",
-  "15b8907a0c4ae14c": "2026-12-28T03:01:18.135962+00:00"
+  "15b8907a0c4ae14c": "2026-12-28T03:01:18.135962+00:00",
+  "1277d9ca86a92807": "2026-12-28T03:16:15.517120+00:00"
  },
  "covered": [
-  {
-   "headline": "SpaceX trains 3.6 trillion parameter model in twenty days",
-   "ts": "2026-12-26T03:15:50.337318+00:00",
-   "importance": 8,
-   "decision": 1.68,
-   "support": 0.62,
-   "post": "SpaceX trained a 3.6 trillion parameter model in about twenty days using 220,000 Nvidia GB300 chips. Elon Musk stated that the company used custom C and C++ training software to process approximately 130 trillion tokens.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4128428267709954?f=rss",
-   "category": "news"
-  },
   {
    "headline": "SoftBank pauses SB Energy unit IPO plan",
    "ts": "2026-12-26T03:45:49.735606+00:00",
@@ -5117,11 +5102,6 @@
   "takes": 12
  },
  "triage": {
-  "d909fed9bfdbda11": {
-   "imp": 0.17,
-   "ai": 0.75,
-   "ts": "2026-12-20T03:01:19.666048+00:00"
-  },
   "92e45c53925ee5ae": {
    "imp": 0.45,
    "ai": 0.94,
@@ -21136,22 +21116,49 @@
    "imp": 0.09,
    "ai": 0.01,
    "ts": "2026-12-28T03:01:18.135962+00:00"
+  },
+  "1277d9ca86a92807": {
+   "imp": 0.62,
+   "ai": 0.94,
+   "ts": "2026-12-28T03:16:15.517120+00:00"
+  },
+  "69e15b43da28f371": {
+   "imp": 0.35,
+   "ai": 0.08,
+   "ts": "2026-12-28T03:16:15.517120+00:00"
+  },
+  "db22968fedb4030c": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-28T03:16:15.517120+00:00"
+  },
+  "4aec3b8c2ac7214d": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-28T03:16:15.517120+00:00"
+  },
+  "9c51fd8ad5d0b83c": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-28T03:16:15.517120+00:00"
+  },
+  "d1be8d17b85233f0": {
+   "imp": 0.17,
+   "ai": 0.04,
+   "ts": "2026-12-28T03:16:15.517120+00:00"
+  },
+  "01659716e065178c": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-28T03:16:15.517120+00:00"
+  },
+  "526b713c3fc52196": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-28T03:16:15.517120+00:00"
   }
  },
  "x_drafts": {
-  "8a9956236368a205": {
-   "headline": "SpaceX trains 3.6 trillion parameter model in twenty days",
-   "url": "https://36kr.com/newsflashes/4128428267709954?f=rss",
-   "post": "SpaceX trained a 3.6 trillion parameter model in about twenty days using 220,000 Nvidia GB300 chips. Elon Musk stated that the company used custom C and C++ training software to process approximately 130 trillion tokens.",
-   "takes": [
-    "SpaceX claims its C/C++ training software helped 220k GB300 chips complete a 3.6T model run in 20 days, though hardware failure rates during that stretch were not shared.",
-    "SpaceX trains a 3.6T model with 220k GB300 chips in 20 days, but independent tests are lacking.",
-    "How did SpaceX get 220k GB300 chips to run smoothly? Musk says custom C/C++ code cut a six month job down to 20 days."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-26T03:15:50.337318+00:00"
-  },
   "512832dfc4c47a02": {
    "headline": "SoftBank pauses SB Energy unit IPO plan",
    "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
