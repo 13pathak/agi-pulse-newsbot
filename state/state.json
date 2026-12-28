@@ -1,7 +1,5 @@
 {
  "seen": {
-  "b5bc40303c4ee0f6": "2026-12-21T01:31:27.664205+00:00",
-  "baf52759a686fccd": "2026-12-21T01:31:27.664205+00:00",
   "8e1136a2b6489800": "2026-12-21T01:45:50.882416+00:00",
   "3a436d7eda0df00a": "2026-12-21T01:45:50.882416+00:00",
   "f103a6a66831621d": "2026-12-21T01:45:50.882416+00:00",
@@ -1166,7 +1164,8 @@
   "6adcca7001d05d39": "2026-12-28T00:31:07.273762+00:00",
   "be0c899e3043db53": "2026-12-28T00:45:46.849365+00:00",
   "3a8886c8fc8043b0": "2026-12-28T01:15:54.403107+00:00",
-  "d6bd9e18a2aeca59": "2026-12-28T01:31:19.146766+00:00"
+  "d6bd9e18a2aeca59": "2026-12-28T01:31:19.146766+00:00",
+  "77af6beafaa44fcc": "2026-12-28T01:45:46.197030+00:00"
  },
  "covered": [
   {
@@ -1542,11 +1541,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4131165482608130?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Elon Musk states Grok 1.8T matches public frontier models in chip design",
+   "ts": "2026-12-28T01:45:46.197030+00:00",
+   "importance": 8,
+   "decision": 1.5,
+   "support": 0.98,
+   "post": "Elon Musk stated that Grok 1.8T matches or exceeds all public frontier models in practical chip design tasks. The model uses 1.8 trillion parameters and is currently in the reinforcement learning phase ahead of a test release.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4131199059650309?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 7
+  "count": 8
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -5052,12 +5062,13 @@
   "https://36kr.com/newsflashes/4131089573914118?f=rss": "2026-12-27T23:45:47.172453+00:00",
   "https://36kr.com/newsflashes/4131116851701248?f=rss": "2026-12-28T00:01:46.573864+00:00",
   "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation": "2026-12-28T00:45:46.849365+00:00",
-  "https://36kr.com/newsflashes/4131165482608130?f=rss": "2026-12-28T01:16:47.731392+00:00"
+  "https://36kr.com/newsflashes/4131165482608130?f=rss": "2026-12-28T01:16:47.731392+00:00",
+  "https://36kr.com/newsflashes/4131199059650309?f=rss": "2026-12-28T01:45:46.197030+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 7
+  "takes": 8
  },
  "triage": {
   "282956d092089d24": {
@@ -20899,6 +20910,31 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-28T01:31:19.146766+00:00"
+  },
+  "77af6beafaa44fcc": {
+   "imp": 1.5,
+   "ai": 0.99,
+   "ts": "2026-12-28T01:45:46.197030+00:00"
+  },
+  "05de6efc26e8c35d": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-28T01:45:46.197030+00:00"
+  },
+  "a0ab31684725d48c": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T01:45:46.197030+00:00"
+  },
+  "a5b2aadd4dd28073": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T01:45:46.197030+00:00"
+  },
+  "43f18925164f916c": {
+   "imp": 0.83,
+   "ai": 0.36,
+   "ts": "2026-12-28T01:45:46.197030+00:00"
   }
  },
  "x_drafts": {
@@ -21429,6 +21465,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T01:16:47.731392+00:00"
+  },
+  "77af6beafaa44fcc": {
+   "headline": "Elon Musk states Grok 1.8T matches public frontier models in chip design",
+   "url": "https://36kr.com/newsflashes/4131199059650309?f=rss",
+   "post": "Elon Musk stated that Grok 1.8T matches or exceeds all public frontier models in practical chip design tasks. The model uses 1.8 trillion parameters and is currently in the reinforcement learning phase ahead of a test release.",
+   "takes": [
+    "Musk claims Grok 1.8T matches top models in chip design, but hardware verification takes months.",
+    "Musk announced that Grok 1.8T matches frontier models in chip design. That changes little for hardware engineers until they get API access.",
+    "Musk says Grok 1.8T matches frontier models in chip design. No specific benchmark suite was named."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T01:45:46.197030+00:00"
   }
  }
 }
