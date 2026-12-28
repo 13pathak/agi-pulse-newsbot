@@ -1,7 +1,5 @@
 {
  "seen": {
-  "347abcb879194fe7": "2026-12-21T00:01:21.266134+00:00",
-  "c9dbac01c6b153d7": "2026-12-21T00:01:21.266134+00:00",
   "bfef487fe31521a0": "2026-12-21T00:31:08.697184+00:00",
   "a2106a426399503e": "2026-12-21T00:31:08.697184+00:00",
   "408fb09c185f05b1": "2026-12-21T00:31:08.697184+00:00",
@@ -1170,7 +1168,8 @@
   "8e688269eb12b9a0": "2026-12-27T23:31:02.322378+00:00",
   "cd77d8842a649efa": "2026-12-27T23:31:02.322378+00:00",
   "1c6f5fd834fa295c": "2026-12-27T23:31:02.322378+00:00",
-  "729d61ff43321776": "2026-12-27T23:45:47.172453+00:00"
+  "729d61ff43321776": "2026-12-27T23:45:47.172453+00:00",
+  "6ab91911fb1e8905": "2026-12-28T00:01:46.573864+00:00"
  },
  "covered": [
   {
@@ -1513,11 +1512,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4131089573914118?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Microsoft CEO proposes access controls and security rules for AI agents",
+   "ts": "2026-12-28T00:01:46.573864+00:00",
+   "importance": 7,
+   "decision": 1.31,
+   "support": 0.99,
+   "post": "Microsoft CEO Satya Nadella proposed treating AI agents as internal security risks. He suggested separating intelligence from control permissions, giving each agent a distinct identity, and limiting access to necessary tasks.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4131116851701248?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -5082,12 +5092,13 @@
   "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption": "2026-12-27T18:45:47.240778+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says": "2026-12-27T21:16:07.204298+00:00",
   "https://36kr.com/newsflashes/4131085157869320?f=rss": "2026-12-27T23:31:02.322378+00:00",
-  "https://36kr.com/newsflashes/4131089573914118?f=rss": "2026-12-27T23:45:47.172453+00:00"
+  "https://36kr.com/newsflashes/4131089573914118?f=rss": "2026-12-27T23:45:47.172453+00:00",
+  "https://36kr.com/newsflashes/4131116851701248?f=rss": "2026-12-28T00:01:46.573864+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 4
+  "takes": 5
  },
  "triage": {
   "52a5f1eff22ad046": {
@@ -20824,6 +20835,36 @@
    "imp": 0.93,
    "ai": 0.31,
    "ts": "2026-12-27T23:45:47.172453+00:00"
+  },
+  "6ab91911fb1e8905": {
+   "imp": 1.31,
+   "ai": 0.99,
+   "ts": "2026-12-28T00:01:46.573864+00:00"
+  },
+  "b2e981e15c4cf234": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-28T00:01:46.573864+00:00"
+  },
+  "a0da719d7224162c": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-28T00:01:46.573864+00:00"
+  },
+  "b183aec311a82551": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-28T00:01:46.573864+00:00"
+  },
+  "7274f531599aa653": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-28T00:01:46.573864+00:00"
+  },
+  "63bb335f371f6637": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-28T00:01:46.573864+00:00"
   }
  },
  "x_drafts": {
@@ -21305,6 +21346,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-27T23:45:47.172453+00:00"
+  },
+  "6ab91911fb1e8905": {
+   "headline": "Microsoft CEO proposes access controls and security rules for AI agents",
+   "url": "https://36kr.com/newsflashes/4131116851701248?f=rss",
+   "post": "Microsoft CEO Satya Nadella proposed treating AI agents as internal security risks. He suggested separating intelligence from control permissions, giving each agent a distinct identity, and limiting access to necessary tasks.",
+   "takes": [
+    "Microsoft CEO Satya Nadella wants emergency kill switches for agents, setting a tighter security boundary than standard cloud IAM roles.",
+    "Microsoft CEO Satya Nadella argues agents need isolated identities, forcing enterprise developers to rebuild authorization pipelines.",
+    "Microsoft CEO Satya Nadella points out that agents need scoped permissions, but the article omits how identity isolation works in practice."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T00:01:46.573864+00:00"
   }
  }
 }
