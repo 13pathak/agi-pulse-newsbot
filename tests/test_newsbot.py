@@ -1023,6 +1023,18 @@ def test_concurrent_fetches_merge_only_their_cache_changes(monkeypatch):
     assert cache == {"a": {"desc": "new"}, "b": {"desc": "new"}}
 
 
+def test_empty_feed_reply_says_so(monkeypatch):
+    class Empty:
+        content, status_code = b"", 200
+
+        def raise_for_status(self):
+            pass
+
+    monkeypatch.setattr(newsbot.requests, "get", lambda *a, **k: Empty())
+    with pytest.raises(ValueError, match="empty page"):
+        newsbot.fetch_feed({"name": "Inc42", "url": "https://inc42.test/feed"})
+
+
 def test_feed_check_fails_on_html_and_empty_sources(monkeypatch, capsys):
     monkeypatch.setattr(newsbot.requests, "get", lambda *_a, **_kw: Resp(content=b'<html>Not found</html>'))
     assert newsbot.check_feeds({"settings": {}, "feeds": [{"name": "Bad", "url": "https://bad.test"}]}) == 1

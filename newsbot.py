@@ -544,6 +544,8 @@ def fetch_feed(feed: dict, cache: dict | None = None) -> list[dict]:
         return fetch_page_list(feed, {} if cache is None else cache)
     resp = requests.get(feed["url"], headers={"User-Agent": USER_AGENT}, timeout=20)
     resp.raise_for_status()
+    if not resp.content.strip():   # feedparser returns no "version" at all for an empty body
+        raise ValueError(f"the site sent an empty page (HTTP {resp.status_code})")
     parsed = feedparser.parse(resp.content)
     if not parsed.entries and not parsed.version:
         raise ValueError("not an RSS/Atom feed (possibly an HTML error page)")
