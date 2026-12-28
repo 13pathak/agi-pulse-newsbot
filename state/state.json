@@ -1,9 +1,5 @@
 {
  "seen": {
-  "da6e701a590f377f": "2026-12-21T04:15:52.761940+00:00",
-  "858ffb01e0e43dbb": "2026-12-21T04:31:08.153073+00:00",
-  "9b2150e56b301353": "2026-12-21T04:31:08.153073+00:00",
-  "bb69c90ea567c26b": "2026-12-21T04:31:08.153073+00:00",
   "9f5eb15940f03b03": "2026-12-21T04:45:48.481154+00:00",
   "4fbbdc2a0b2b92f4": "2026-12-21T05:01:24.745599+00:00",
   "db1bc1ebbbe92d70": "2026-12-21T05:01:24.745599+00:00",
@@ -1158,20 +1154,11 @@
   "a8696ac6474a8aef": "2026-12-28T04:15:52.616563+00:00",
   "4b7dd12190bc3f38": "2026-12-28T04:15:52.616563+00:00",
   "a72d059b1fd3667d": "2026-12-28T04:15:52.616563+00:00",
-  "7682c853a9012954": "2026-12-28T04:15:52.616563+00:00"
+  "7682c853a9012954": "2026-12-28T04:15:52.616563+00:00",
+  "a8c288fa2ed96305": "2026-12-28T04:31:12.463090+00:00",
+  "254497205c6f1627": "2026-12-28T04:31:12.463090+00:00"
  },
  "covered": [
-  {
-   "headline": "China to accelerate rules for AI training data",
-   "ts": "2026-12-26T04:15:55.049504+00:00",
-   "importance": 8,
-   "decision": 1.65,
-   "support": 0.97,
-   "post": "China plans to introduce rules supporting the use of legally obtained data for AI training and inference. State broadcaster China Central Television reported the upcoming regulatory framework.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-   "category": "news"
-  },
   {
    "headline": "Ant Group releases open Ling-3.3-flash model",
    "ts": "2026-12-26T04:31:16.620670+00:00",
@@ -1578,11 +1565,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/p/4131369112790528?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Singapore charges Megaspeed over Nvidia server proceeds",
+   "ts": "2026-12-28T04:31:12.463090+00:00",
+   "importance": 7,
+   "decision": 1.23,
+   "support": 0.98,
+   "post": "Singapore authorities charged Megaspeed with conspiring to transfer 576 Nvidia servers valued at 161.84 million dollars. Prosecutors allege the servers constitute criminal proceeds.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 13
+  "count": 14
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -5094,29 +5092,15 @@
   "https://36kr.com/newsflashes/4131256545289735?f=rss": "2026-12-28T02:15:55.099318+00:00",
   "https://analyticsindiamag.com/ai-highlights/mlds-2027-hyderabad-bengaluru-two-cities-one-summit": "2026-12-28T02:31:08.036905+00:00",
   "https://36kr.com/p/4131289995912713?f=rss": "2026-12-28T03:01:18.135962+00:00",
-  "https://36kr.com/p/4131369112790528?f=rss": "2026-12-28T04:15:52.616563+00:00"
+  "https://36kr.com/p/4131369112790528?f=rss": "2026-12-28T04:15:52.616563+00:00",
+  "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html": "2026-12-28T04:31:12.463090+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 13
+  "takes": 14
  },
  "triage": {
-  "e39f0bc396a04430": {
-   "imp": 2.49,
-   "ai": 0.99,
-   "ts": "2026-12-20T04:31:10.098639+00:00"
-  },
-  "7796d6cc92dab4dc": {
-   "imp": 1.04,
-   "ai": 0.12,
-   "ts": "2026-12-20T04:31:10.098639+00:00"
-  },
-  "17140bc15f8f2656": {
-   "imp": 0.33,
-   "ai": 0.32,
-   "ts": "2026-12-20T04:31:10.098639+00:00"
-  },
   "c273f12f6146be3c": {
    "imp": 1.96,
    "ai": 0.86,
@@ -21241,22 +21225,34 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-28T04:15:52.616563+00:00"
+  },
+  "254497205c6f1627": {
+   "imp": 1.23,
+   "ai": 0.45,
+   "ts": "2026-12-28T04:31:12.463090+00:00"
+  },
+  "a8c288fa2ed96305": {
+   "imp": 1.52,
+   "ai": 0.98,
+   "ts": "2026-12-28T04:31:12.463090+00:00"
+  },
+  "6bc0a46916cdc418": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-28T04:31:12.463090+00:00"
+  },
+  "839f636185d89617": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-28T04:31:12.463090+00:00"
+  },
+  "de4674fe9ca0aa57": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-28T04:31:12.463090+00:00"
   }
  },
  "x_drafts": {
-  "9f8dc1b12a8cea02": {
-   "headline": "China to accelerate rules for AI training data",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-   "post": "China plans to introduce rules supporting the use of legally obtained data for AI training and inference. State broadcaster China Central Television reported the upcoming regulatory framework.",
-   "takes": [
-    "China is speeding up data rules for AI training. That shifts compliance burdens onto local developers fast.",
-    "China will accelerate rules for AI training data. No word on copyright definitions.",
-    "China accelerating data rules for AI training misses the point on enforcement costs."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-26T04:15:55.049504+00:00"
-  },
   "e115fe343a969d03": {
    "headline": "Ant Group releases open Ling-3.3-flash model",
    "url": "https://36kr.com/newsflashes/4128555985692419?f=rss",
@@ -21823,6 +21819,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T04:15:52.616563+00:00"
+  },
+  "254497205c6f1627": {
+   "headline": "Singapore charges Megaspeed over Nvidia server proceeds",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "post": "Singapore authorities charged Megaspeed with conspiring to transfer 576 Nvidia servers valued at 161.84 million dollars. Prosecutors allege the servers constitute criminal proceeds.",
+   "takes": [
+    "Singapore charged Megaspeed over 576 servers worth $161.84 million, dwarfing the standard maximum fine of S$1 million per charge unless the double value rule applies.",
+    "Megaspeed faces two charges in Singapore over 576 servers worth $161.84 million, raising compliance hurdles for secondary hardware buyers.",
+    "Singapore authorities investigated Megaspeed since February 2025 before charging them over 576 servers worth $161.84 million, though diversion allegations are still contested by the firm."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T04:31:12.463090+00:00"
   }
  }
 }
