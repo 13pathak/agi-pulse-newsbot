@@ -1,9 +1,5 @@
 {
  "seen": {
-  "bfef487fe31521a0": "2026-12-21T00:31:08.697184+00:00",
-  "a2106a426399503e": "2026-12-21T00:31:08.697184+00:00",
-  "408fb09c185f05b1": "2026-12-21T00:31:08.697184+00:00",
-  "fcedd58368ca1f5e": "2026-12-21T00:31:08.697184+00:00",
   "52885291321e7e47": "2026-12-21T00:46:08.050088+00:00",
   "9b304ca6ff19fc3e": "2026-12-21T01:15:51.373889+00:00",
   "0714153f16af52cb": "2026-12-21T01:15:51.373889+00:00",
@@ -1170,7 +1166,8 @@
   "1c6f5fd834fa295c": "2026-12-27T23:31:02.322378+00:00",
   "729d61ff43321776": "2026-12-27T23:45:47.172453+00:00",
   "6ab91911fb1e8905": "2026-12-28T00:01:46.573864+00:00",
-  "6adcca7001d05d39": "2026-12-28T00:31:07.273762+00:00"
+  "6adcca7001d05d39": "2026-12-28T00:31:07.273762+00:00",
+  "be0c899e3043db53": "2026-12-28T00:45:46.849365+00:00"
  },
  "covered": [
   {
@@ -1524,11 +1521,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4131116851701248?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Donald Trump allows AI chip export control bill to become law without signature",
+   "ts": "2026-12-28T00:45:46.849365+00:00",
+   "importance": 8,
+   "decision": 2.28,
+   "support": 0.95,
+   "post": "Donald Trump stated he will not sign or veto the Export Controls Modernization Act of 2026, allowing the measure to become law without his signature.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 5
+  "count": 6
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -5094,12 +5102,13 @@
   "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says": "2026-12-27T21:16:07.204298+00:00",
   "https://36kr.com/newsflashes/4131085157869320?f=rss": "2026-12-27T23:31:02.322378+00:00",
   "https://36kr.com/newsflashes/4131089573914118?f=rss": "2026-12-27T23:45:47.172453+00:00",
-  "https://36kr.com/newsflashes/4131116851701248?f=rss": "2026-12-28T00:01:46.573864+00:00"
+  "https://36kr.com/newsflashes/4131116851701248?f=rss": "2026-12-28T00:01:46.573864+00:00",
+  "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation": "2026-12-28T00:45:46.849365+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 5
+  "takes": 6
  },
  "triage": {
   "4b3417dce049c8ae": {
@@ -20876,6 +20885,31 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-28T00:31:07.273762+00:00"
+  },
+  "be0c899e3043db53": {
+   "imp": 2.28,
+   "ai": null,
+   "ts": "2026-12-28T00:45:46.849365+00:00"
+  },
+  "c9629e4c705379bd": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-28T00:45:46.849365+00:00"
+  },
+  "8da6ff79296dad7a": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T00:45:46.849365+00:00"
+  },
+  "f6c523d693e4a5c5": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-28T00:45:46.849365+00:00"
+  },
+  "3af165114c50934e": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-28T00:45:46.849365+00:00"
   }
  },
  "x_drafts": {
@@ -21370,6 +21404,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T00:01:46.573864+00:00"
+  },
+  "be0c899e3043db53": {
+   "headline": "Donald Trump allows AI chip export control bill to become law without signature",
+   "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+   "post": "Donald Trump stated he will not sign or veto the Export Controls Modernization Act of 2026, allowing the measure to become law without his signature.",
+   "takes": [
+    "The House passed the chip export restrictions in a 331-0 vote and the Senate approved it unanimously. Whether the mandated location tracking in advanced AI chips is technically feasible remains unproven.",
+    "Donald Trump will let the Export Controls Modernization Act of 2026 become law without his signature after previously planning to sign it. Few details exist on whether Congress has enough votes to override a silent pocket veto if needed.",
+    "Why did Donald Trump reverse course on the Export Controls Modernization Act of 2026 by refusing to sign it while letting it become law anyway? He claims the measure damages relations with China and harms US national security."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T00:45:46.849365+00:00"
   }
  }
 }
