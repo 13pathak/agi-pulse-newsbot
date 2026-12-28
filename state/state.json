@@ -1,7 +1,5 @@
 {
  "seen": {
-  "2f1fe5839a43073d": "2026-12-21T05:31:10.293899+00:00",
-  "d513635ae857ed0a": "2026-12-21T05:31:10.293899+00:00",
   "abe97a93e4b2b0b8": "2026-12-21T05:45:51.447121+00:00",
   "b91e3dbbb69310bf": "2026-12-21T05:45:51.447121+00:00",
   "677f283710a8c5b5": "2026-12-21T05:45:51.447121+00:00",
@@ -1158,7 +1156,8 @@
   "20a1fefd7c8cf39f": "2026-12-28T05:15:55.568536+00:00",
   "e1317789e9ae334d": "2026-12-28T05:15:55.568536+00:00",
   "83b4a9af521169d5": "2026-12-28T05:15:55.568536+00:00",
-  "58423a6c23c8c996": "2026-12-28T05:15:55.568536+00:00"
+  "58423a6c23c8c996": "2026-12-28T05:15:55.568536+00:00",
+  "454dda57df9eead1": "2026-12-28T05:31:10.487435+00:00"
  },
  "covered": [
   {
@@ -1600,11 +1599,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4131403880310276?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI fourth-quarter revenue growth slows below internal targets",
+   "ts": "2026-12-28T05:31:10.487435+00:00",
+   "importance": 8,
+   "decision": 2.19,
+   "support": 0.43,
+   "post": "OpenAI reports that fourth-quarter revenue growth has fallen behind internal targets. Annualized revenue remained near 50 billion dollars through November, driven by weaker enterprise spending and slower adoption.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4131437936354824?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 17
+  "count": 18
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -4588,7 +4598,73 @@
    "published": "2026-12-27T14:50:31.082052+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "7e6ede063183143f",
+   "item": {
+    "id": "7e6ede063183143f",
+    "title": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
+    "url": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768662049018-c019ecbf-519f-4a19-aa86-331d25045dbc-m0ywwq.webp",
+    "snippet": "Meesho has made AI agents the default in its software development process, expanding their use across engineering, data science, security, and business operations. In its Q2 FY27 shareholders’ letter, the company said engineering output, measured through its internal productivity score, increased 171% between March and September 2026. The number of experiments conducted during the period rose 73%,…",
+    "published": "2026-12-28T05:18:18+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "routine",
+   "headline": "Meesho integrates AI agents across engineering pods",
+   "post": "Meesho reports that two-thirds of its engineering pods now operate on AI agents. The company states internal productivity scores increased 171 percent between March and September.",
+   "editor_note": "Check the specific metrics reported in Meesho's Q2 FY27 shareholder letter regarding internal productivity scores.",
+   "tag": [
+    "Meesho"
+   ],
+   "region": "india",
+   "support": 0.95,
+   "published_at": "2026-12-28T05:18:18+00:00",
+   "first_seen_at": "2026-12-28T05:31:10.487435+00:00",
+   "expires_at": "2026-12-29T17:18:18+00:00",
+   "decision": 2.07,
+   "priority": 8.684039,
+   "selection_reason": "Editorial importance; India story, few accounts cover it"
+  },
+  {
+   "id": "08ae6e0f3ff0663d",
+   "item": {
+    "id": "08ae6e0f3ff0663d",
+    "title": "蔚来世界模型NWM 3.0开启全量推送",
+    "url": "https://36kr.com/newsflashes/4131431474308614?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "36氪获悉，据蔚来消息，蔚来世界模型NIO WorldModel 3.0（NWM 3.0）正式开启全量推送，覆盖搭载“Banyan 榕”“Cedar 雪松”“Cedar S 雪松”智能系统车型的超80万用户。",
+    "published": "2026-12-28T05:17:19+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Nio rolls out WorldModel 3.0 update",
+   "post": "Nio has started full deployment of its WorldModel 3.0 system. The update reaches over 800,000 vehicles equipped with the company's smart driving software.",
+   "editor_note": "Confirm the specific vehicle model systems covered by the Nio WorldModel 3.0 rollout.",
+   "tag": [
+    "Nio"
+   ],
+   "region": "china",
+   "support": 0.85,
+   "published_at": "2026-12-28T05:17:19+00:00",
+   "first_seen_at": "2026-12-28T05:31:10.487435+00:00",
+   "expires_at": "2026-12-29T17:17:19+00:00",
+   "decision": 0.88,
+   "priority": 7.286918,
+   "selection_reason": "Editorial importance; China story, few accounts cover it"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4111402044999169?f=rss": "2026-12-14T01:45:49.571440+00:00",
@@ -5120,34 +5196,15 @@
   "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html": "2026-12-28T04:31:12.463090+00:00",
   "https://36kr.com/newsflashes/4131386444162568?f=rss": "2026-12-28T04:45:55.845205+00:00",
   "https://www.indiatoday.in/technology/news/story/anthropic-caught-secretly-checking-130-pc-details-on-claude-desktop-and-now-turns-it-off-3069816-2026-12-28": "2026-12-28T05:01:23.409041+00:00",
-  "https://36kr.com/newsflashes/4131403880310276?f=rss": "2026-12-28T05:15:55.568536+00:00"
+  "https://36kr.com/newsflashes/4131403880310276?f=rss": "2026-12-28T05:15:55.568536+00:00",
+  "https://36kr.com/newsflashes/4131437936354824?f=rss": "2026-12-28T05:31:10.487435+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 17
+  "takes": 18
  },
  "triage": {
-  "1518c5c02f61931e": {
-   "imp": 0.44,
-   "ai": 0.88,
-   "ts": "2026-12-20T05:31:05.858522+00:00"
-  },
-  "c641543b86bc3ecf": {
-   "imp": 0.49,
-   "ai": 0.81,
-   "ts": "2026-12-20T05:31:05.858522+00:00"
-  },
-  "a701fb5b10b5b51f": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-20T05:31:05.858522+00:00"
-  },
-  "d2d0efa9215af00b": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-20T05:31:05.858522+00:00"
-  },
   "41e4e3b9d6c16487": {
    "imp": 2.28,
    "ai": 0.98,
@@ -21312,6 +21369,26 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-28T05:15:55.568536+00:00"
+  },
+  "454dda57df9eead1": {
+   "imp": 2.19,
+   "ai": 0.98,
+   "ts": "2026-12-28T05:31:10.487435+00:00"
+  },
+  "226f16bc16e24abd": {
+   "imp": 0.43,
+   "ai": 0.11,
+   "ts": "2026-12-28T05:31:10.487435+00:00"
+  },
+  "7e6ede063183143f": {
+   "imp": 2.07,
+   "ai": 0.97,
+   "ts": "2026-12-28T05:31:10.487435+00:00"
+  },
+  "08ae6e0f3ff0663d": {
+   "imp": 0.88,
+   "ai": 0.78,
+   "ts": "2026-12-28T05:31:10.487435+00:00"
   }
  },
  "x_drafts": {
@@ -21920,6 +21997,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T05:15:55.568536+00:00"
+  },
+  "454dda57df9eead1": {
+   "headline": "OpenAI fourth-quarter revenue growth slows below internal targets",
+   "url": "https://36kr.com/newsflashes/4131437936354824?f=rss",
+   "post": "OpenAI reports that fourth-quarter revenue growth has fallen behind internal targets. Annualized revenue remained near 50 billion dollars through November, driven by weaker enterprise spending and slower adoption.",
+   "takes": [
+    "OpenAI第四季度业绩落后内部预期近20%，企业业务较目标低42%。新闻里没有提到的是，这次大客户支出下滑的具体金额和流向Anthropic的实际订单规模到底是多少。",
+    "OpenAI第四季度业绩落后内部预期近20%，新兴广告业务未达预期。这对依赖其API搭建产品的开发者来说，平台后续的额度与价格政策可能会有新变动。",
+    "企业级软件没有想象中稳固。OpenAI四季度企业业务比内部目标低42%，主要因为Anthropic强势抢占市场且GPT-6.2反响平淡。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T05:31:10.487435+00:00"
   }
  }
 }
