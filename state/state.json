@@ -1,11 +1,5 @@
 {
  "seen": {
-  "33ab3e43a35e74de": "2026-12-21T06:31:08.600332+00:00",
-  "03d9a78c49ef6965": "2026-12-21T06:31:08.600332+00:00",
-  "39af23d22ed76ba8": "2026-12-21T06:45:55.222457+00:00",
-  "eaec6f9d0baf91fc": "2026-12-21T06:45:55.222457+00:00",
-  "5f380ffb26fba0bf": "2026-12-21T06:45:55.222457+00:00",
-  "895d361090687317": "2026-12-21T06:45:55.222457+00:00",
   "eae3cb3543f8fa26": "2026-12-21T07:01:27.522671+00:00",
   "65b58be099d675bc": "2026-12-21T07:01:27.522671+00:00",
   "dee85004bd7f2727": "2026-12-21T07:01:27.522671+00:00",
@@ -1157,20 +1151,11 @@
   "08ae6e0f3ff0663d": "2026-12-28T06:01:18.667232+00:00",
   "d53c5b9931b2fb56": "2026-12-28T06:15:53.659922+00:00",
   "589c92d8e25fcea5": "2026-12-28T06:15:53.659922+00:00",
-  "e327a97dd4edc77c": "2026-12-28T06:15:53.659922+00:00"
+  "e327a97dd4edc77c": "2026-12-28T06:15:53.659922+00:00",
+  "6f2f0c2891650c89": "2026-12-28T06:46:05.214999+00:00",
+  "ecf1f586fa5e33ce": "2026-12-28T06:46:05.214999+00:00"
  },
  "covered": [
-  {
-   "headline": "Omni-Agent harness processes arbitrary data modalities without training",
-   "ts": "2026-12-26T06:31:13.279014+00:00",
-   "importance": 7,
-   "decision": 1.15,
-   "support": 0.29,
-   "post": "Omni Verses researchers released Omni-Agent, an open-source harness that connects large language models to eleven data file forms. It improves perception accuracy on hard tasks by 10.1 points across ten backbones.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.35524",
-   "category": "paper"
-  },
   {
    "headline": "Project Cale isolates 3B reasoning core from Alibaba Qwen model",
    "ts": "2026-12-26T08:01:20.818517+00:00",
@@ -1621,11 +1606,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4131431474308614?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "India classifies generative AI developers as service providers",
+   "ts": "2026-12-28T06:46:05.214999+00:00",
+   "importance": 8,
+   "decision": 2.73,
+   "support": 0.95,
+   "post": "India classifies generative AI application developers as service providers rather than intermediaries. The distinction determines company obligations for user safety.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 20
+  "count": 21
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -4609,7 +4605,76 @@
    "published": "2026-12-27T14:50:31.082052+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "f17e5264cb810cbc",
+   "item": {
+    "id": "f17e5264cb810cbc",
+    "title": "Thanks to C++, SpaceXAI Can Train 3.6T AI Model in 20 Days",
+    "url": "https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days",
+    "source": "Analytics India Magazine",
+    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769132440249-28f1fe14-dec5-4d22-a0f8-ccbd087bee0d-9w0xvr.webp",
+    "snippet": "Elon Musk said SpaceXAI's first-principles C/C++ software stack significantly improved training efficiency, allowing the workload to scale across 220,000 NVIDIA",
+    "published": "2026-12-28T06:34:12+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "SpaceXAI trains large model across Nvidia chips",
+   "post": "SpaceXAI trained a 3.6 trillion parameter model in 20 days. Elon Musk stated the custom C and C++ software stack scaled the workload across 220,000 Nvidia processors.",
+   "editor_note": "Check exact naming conventions for SpaceXAI and verify whether benchmark details for the 3.6T model were published.",
+   "tag": [
+    "Elon Musk",
+    "SpaceXAI"
+   ],
+   "region": "global",
+   "support": 0.28,
+   "published_at": "2026-12-28T06:34:12+00:00",
+   "first_seen_at": "2026-12-28T06:46:05.214999+00:00",
+   "expires_at": "2026-12-29T18:34:12+00:00",
+   "decision": 1.14,
+   "priority": 8.374497,
+   "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "63b6c8c94c042dc9",
+   "item": {
+    "id": "63b6c8c94c042dc9",
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "url": "https://arxiv.org/abs/2612.41456",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: H-EmbodVis. Authors: Yiran Guan, Cheng Wang, Yuhan Liu. Upvotes: 42. Abstract: Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and proces…",
+    "published": "2026-12-28T00:00:00+00:00",
+    "upvotes": 42,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41456.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Uspace MLLM combines streaming and reconstruction",
+   "post": "A new H-EmbodVis paper introduces Uspace, a multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction. The 4B model reaches 74.2 on VSI-Bench.",
+   "editor_note": "Confirm that Uspace-4B weights are publicly accessible and check the exact hardware configuration used for the video stream test.",
+   "tag": [
+    "H-EmbodVis",
+    "Yiran Guan"
+   ],
+   "region": "global",
+   "support": 0.98,
+   "published_at": "2026-12-28T00:00:00+00:00",
+   "first_seen_at": "2026-12-28T06:46:05.214999+00:00",
+   "expires_at": "2027-01-01T00:00:00+00:00",
+   "decision": 1.11,
+   "priority": 6.799499,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4111402044999169?f=rss": "2026-12-14T01:45:49.571440+00:00",
@@ -5144,44 +5209,15 @@
   "https://36kr.com/newsflashes/4131403880310276?f=rss": "2026-12-28T05:15:55.568536+00:00",
   "https://36kr.com/newsflashes/4131437936354824?f=rss": "2026-12-28T05:31:10.487435+00:00",
   "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents": "2026-12-28T05:46:02.596891+00:00",
-  "https://36kr.com/newsflashes/4131431474308614?f=rss": "2026-12-28T06:01:18.667232+00:00"
+  "https://36kr.com/newsflashes/4131431474308614?f=rss": "2026-12-28T06:01:18.667232+00:00",
+  "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw": "2026-12-28T06:46:05.214999+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 20
+  "takes": 21
  },
  "triage": {
-  "90625504b5c5891c": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-20T06:31:09.936241+00:00"
-  },
-  "74eb8dff3cb470fd": {
-   "imp": 1.07,
-   "ai": 0.74,
-   "ts": "2026-12-20T06:45:52.907260+00:00"
-  },
-  "b6a086154ef6642c": {
-   "imp": 2.34,
-   "ai": 0.94,
-   "ts": "2026-12-20T06:45:52.907260+00:00"
-  },
-  "64a72c364f5bef53": {
-   "imp": 0.84,
-   "ai": 0.92,
-   "ts": "2026-12-20T06:45:52.907260+00:00"
-  },
-  "3bd9db73e5b55a98": {
-   "imp": 0.6,
-   "ai": 0.95,
-   "ts": "2026-12-20T06:45:52.907260+00:00"
-  },
-  "f55af3f9b4e97edf": {
-   "imp": 0.24,
-   "ai": 0.57,
-   "ts": "2026-12-20T06:45:52.907260+00:00"
-  },
   "f19e92938c7de96e": {
    "imp": 0.15,
    "ai": null,
@@ -21416,22 +21452,34 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-28T06:31:07.553848+00:00"
+  },
+  "f17e5264cb810cbc": {
+   "imp": 1.14,
+   "ai": 0.97,
+   "ts": "2026-12-28T06:46:05.214999+00:00"
+  },
+  "57bb73e5b185ab22": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T06:46:05.214999+00:00"
+  },
+  "d91ead2213d2fa4f": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-28T06:46:05.214999+00:00"
+  },
+  "986c18cb1f130aff": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T06:46:05.214999+00:00"
+  },
+  "a40f9116da9357f3": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-28T06:46:05.214999+00:00"
   }
  },
  "x_drafts": {
-  "e4ce19a1da910b73": {
-   "headline": "Omni-Agent harness processes arbitrary data modalities without training",
-   "url": "https://arxiv.org/abs/2612.35524",
-   "post": "Omni Verses researchers released Omni-Agent, an open-source harness that connects large language models to eleven data file forms. It improves perception accuracy on hard tasks by 10.1 points across ten backbones.",
-   "takes": [
-    "Omni-Agent brings open-source multi-modality parsing to LLMs. No word on compute cost per query.",
-    "Omni-Agent hits 98.1 percent perception accuracy with GPT-6.2-sol. Hard to tell how much overhead the independent trajectory checks add in production.",
-    "Native models miss most data types. Omni-Agent steps in by attaching perception operators to eleven closed file forms."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.35524.png",
-   "ts": "2026-12-26T06:31:13.279014+00:00"
-  },
   "7223e14357750164": {
    "headline": "Project Cale isolates 3B reasoning core from Alibaba Qwen model",
    "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
@@ -22050,6 +22098,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T06:01:18.667232+00:00"
+  },
+  "ecf1f586fa5e33ce": {
+   "headline": "India classifies generative AI developers as service providers",
+   "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+   "post": "India classifies generative AI application developers as service providers rather than intermediaries. The distinction determines company obligations for user safety.",
+   "takes": [
+    "Ashwini Vaishnaw classified generative AI creators as service providers rather than intermediaries, which threatens their liability protection. The consultation papers left out how smaller startups will afford compliance costs.",
+    "Ashwini Vaishnaw wants generative AI creators treated as service providers instead of intermediaries, though legal exemptions remain unsettled.",
+    "Ashwini Vaishnaw said generative AI developers are service providers rather than intermediaries, which could strip away safe harbour protection."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T06:46:05.214999+00:00"
   }
  }
 }
