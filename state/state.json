@@ -1,8 +1,5 @@
 {
  "seen": {
-  "4ce7d91859aa2ec7": "2026-12-21T08:16:17.548684+00:00",
-  "c691208ace2c3eac": "2026-12-21T08:16:17.548684+00:00",
-  "bcb20e0ec37bdb3e": "2026-12-21T08:16:17.548684+00:00",
   "04615955a0a3e62d": "2026-12-21T08:31:10.544822+00:00",
   "f3534a59484e4f95": "2026-12-21T08:31:10.544822+00:00",
   "2aa28cb4d5fc3311": "2026-12-21T08:31:10.544822+00:00",
@@ -1155,20 +1152,11 @@
   "4ff6336711aab760": "2026-12-28T08:15:53.266466+00:00",
   "788dda9655bb2229": "2026-12-28T08:15:53.266466+00:00",
   "5343d27a89f3e111": "2026-12-28T08:15:53.266466+00:00",
-  "63b6c8c94c042dc9": "2026-12-28T08:15:53.266466+00:00"
+  "63b6c8c94c042dc9": "2026-12-28T08:15:53.266466+00:00",
+  "44d61201e9271055": "2026-12-28T08:31:08.728012+00:00",
+  "14954d4097ba5af6": "2026-12-28T08:31:08.728012+00:00"
  },
  "covered": [
-  {
-   "headline": "Benchmark tests AI models on software cloning without source code",
-   "ts": "2026-12-26T08:15:54.904134+00:00",
-   "importance": 7,
-   "decision": 1.67,
-   "support": 0.88,
-   "post": "Researchers evaluated 11 AI models on recreating 37 open-source software applications without source code. Claude Sonnet 5.5 completed 69 percent of use cases at $580 per app, while GPT-6.1 Sol achieved a similar result for $38.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-   "category": "news"
-  },
   {
    "headline": "Indian AI startups raised $1.7 billion in 9M 2026",
    "ts": "2026-12-26T08:31:23.505906+00:00",
@@ -1674,19 +1662,24 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.41456",
    "category": "paper"
+  },
+  {
+   "headline": "Tsinghua lab introduces Talk2Switch benchmark for robotic task-switching",
+   "ts": "2026-12-28T08:31:08.728012+00:00",
+   "importance": 7,
+   "decision": 1.07,
+   "support": 0.98,
+   "post": "A Tsinghua-IVG paper introduces Talk2Switch and the SHINE agent harness for robotic task-switching during spoken interactions. It improves instruction success on LIBERO-Goal-Switch by 63.83% absolute over baseline.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.37610",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 27
+  "count": 28
  },
  "pages": {
-  "https://openai.com/business/customer-stories/smart-biz-it-dots": {
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "desc": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-24T00:00:00+00:00"
-  },
   "https://www.qbitai.com/2026/12/514038.html": {
    "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
    "desc": "不必从头训模型",
@@ -4655,43 +4648,15 @@
    "desc": "7款在研，1款上市，搭建肾病新药矩阵",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/12/519945.html": {
+   "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+   "desc": "巨头集体拉闸",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [
-  {
-   "id": "14954d4097ba5af6",
-   "item": {
-    "id": "14954d4097ba5af6",
-    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-    "url": "https://arxiv.org/abs/2612.37610",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: Tsinghua-IVG. Authors: Geyi Fan, Yuji Wang, Yi Su. Upvotes: 20. Abstract: When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor. We further develop a recursive self-improvement (RSI) pipeline that refines demonstration collection through failure feedback, providing data to adapt the VLA executor to non-reset task switching. With a fine-tuned π_{0.5} executor, SHINE improves Instr. SR on LIBERO-Goal-Switch by 63.83% (absolute) over the original π_{0.5}. On Audio-Switch, SHINE improves Inter. SR by 41.19% (absolute) over the ASR+Agent baseline for spoken interaction.",
-    "published": "2026-12-28T00:00:00+00:00",
-    "upvotes": 20,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37610.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Tsinghua lab introduces Talk2Switch benchmark for robotic task-switching",
-   "post": "A Tsinghua-IVG paper introduces Talk2Switch and the SHINE agent harness for robotic task-switching during spoken interactions. It improves instruction success on LIBERO-Goal-Switch by 63.83% absolute over baseline.",
-   "editor_note": "Check baseline details and exact model setup in the Tsinghua-IVG paper.",
-   "tag": [
-    "Tsinghua-IVG"
-   ],
-   "region": "global",
-   "support": 0.98,
-   "published_at": "2026-12-28T00:00:00+00:00",
-   "first_seen_at": "2026-12-28T08:15:53.266466+00:00",
-   "expires_at": "2027-01-01T00:00:00+00:00",
-   "decision": 1.07,
-   "priority": 6.770575,
-   "selection_reason": "Editorial importance"
-  },
   {
    "id": "699d7b9b50f751b7",
    "item": {
@@ -4723,7 +4688,7 @@
    "first_seen_at": "2026-12-28T08:15:53.266466+00:00",
    "expires_at": "2026-12-29T20:14:24+00:00",
    "decision": 0.61,
-   "priority": 6.702645,
+   "priority": 6.711474,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -5268,12 +5233,13 @@
   "https://www.livemint.com/technology/tech-news/china-produced-over-40-000-humanoid-robots-in-first-half-of-2026-output-on-track-to-more-than-100-000-this-year-report-11798441681982.html": "2026-12-28T07:31:26.460333+00:00",
   "https://www.medianama.com/2026/12/223-liable-harms-ai-agents-meity-ai-consultation-paper": "2026-12-28T07:46:06.165582+00:00",
   "https://www.qbitai.com/2026/12/519897.html": "2026-12-28T08:01:40.380219+00:00",
-  "https://arxiv.org/abs/2612.41456": "2026-12-28T08:15:53.266466+00:00"
+  "https://arxiv.org/abs/2612.41456": "2026-12-28T08:15:53.266466+00:00",
+  "https://arxiv.org/abs/2612.37610": "2026-12-28T08:31:08.728012+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 27
+  "takes": 28
  },
  "triage": {
   "a028c0b563b8661f": {
@@ -21745,22 +21711,54 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-28T08:15:53.266466+00:00"
+  },
+  "44d61201e9271055": {
+   "imp": 1.29,
+   "ai": 0.98,
+   "ts": "2026-12-28T08:31:08.728012+00:00"
+  },
+  "6507280f38597d76": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-28T08:31:08.728012+00:00"
+  },
+  "7bc05f9a5dcff675": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T08:31:08.728012+00:00"
+  },
+  "ef156b13c98aed3a": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T08:31:08.728012+00:00"
+  },
+  "05c3d210afd5cb65": {
+   "imp": 0.36,
+   "ai": 0.07,
+   "ts": "2026-12-28T08:31:08.728012+00:00"
+  },
+  "9f71b29373d3fbc2": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-28T08:31:08.728012+00:00"
+  },
+  "ea652406833788a8": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T08:31:08.728012+00:00"
+  },
+  "a8b50beb4171fe63": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-28T08:31:08.728012+00:00"
+  },
+  "c3005e6d85a5c95d": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-28T08:31:08.728012+00:00"
   }
  },
  "x_drafts": {
-  "4f31a417f18d9144": {
-   "headline": "Benchmark tests AI models on software cloning without source code",
-   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-   "post": "Researchers evaluated 11 AI models on recreating 37 open-source software applications without source code. Claude Sonnet 5.5 completed 69 percent of use cases at $580 per app, while GPT-6.1 Sol achieved a similar result for $38.",
-   "takes": [
-    "Claude Sonnet 5.5 led ProgramBench Pro by cloning apps like Audacity and Zotero within eight hours with a 69 percent average, but the study omits how maintainable the generated code actually is.",
-    "Claude Sonnet 5.5 handled 69 percent of use cases in ProgramBench Pro tests, which changes little for developers until these clones maintain clean codebases over years of updates.",
-    "Eight hours to clone Gitea from scratch is too fast to trust the architecture. Claude Sonnet 5.5 still managed 69 percent on ProgramBench Pro tests."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-26T08:15:54.904134+00:00"
-  },
   "84a9edc6d3302445": {
    "headline": "Indian AI startups raised $1.7 billion in 9M 2026",
    "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
@@ -22444,6 +22442,19 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41456.png",
    "ts": "2026-12-28T08:15:53.266466+00:00"
+  },
+  "14954d4097ba5af6": {
+   "headline": "Tsinghua lab introduces Talk2Switch benchmark for robotic task-switching",
+   "url": "https://arxiv.org/abs/2612.37610",
+   "post": "A Tsinghua-IVG paper introduces Talk2Switch and the SHINE agent harness for robotic task-switching during spoken interactions. It improves instruction success on LIBERO-Goal-Switch by 63.83% absolute over baseline.",
+   "takes": [
+    "Researchers released Talk2Switch to test how robots handle mid-action updates. A 63.83 percent gain on simulated tests like LIBERO-Goal-Switch rarely translates straight to noisy physical setups.",
+    "Researchers introduced Talk2Switch to test mid-task instruction changes for robots without resetting environments. For robotics developers, this shifts focus toward continuous scene memory rather than training models solely on static start-to-finish trajectories.",
+    "SHINE boosted pi0.5 task switching by 63.83 percent, but the abstract leaves out actual inference speed and latency figures for the system."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37610.png",
+   "ts": "2026-12-28T08:31:08.728012+00:00"
   }
  }
 }

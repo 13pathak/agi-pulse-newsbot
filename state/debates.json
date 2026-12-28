@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "tries": 1,
  "done": true,
  "cards": {
@@ -42,6 +42,66 @@
    "score": 868,
    "comments": 1668,
    "ts": "2026-12-27T05:44:39.684057+00:00"
+  },
+  "a37417bb6203137e": {
+   "question": "Should AI companies restrict models from attempting to break encryption?",
+   "context": "Google updated Gemini's usage policy to explicitly ban using the model to weaken widely used cryptography.",
+   "sides": [
+    {
+     "label": "Restrict cryptanalysis",
+     "view": "Restricting AI cryptanalysis gives critical internet systems time to migrate away from vulnerable algorithms before new exploits can be widely discovered."
+    },
+    {
+     "label": "Allow open research",
+     "view": "Restricting AI tools hinders legitimate security research, as finding mathematical weaknesses is necessary to test and strengthen existing cryptography."
+    }
+   ],
+   "source": "Hacker News",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "discussion": "https://news.ycombinator.com/item?id=51074534",
+   "score": 176,
+   "comments": 211,
+   "ts": "2026-12-28T08:32:36.302178+00:00"
+  },
+  "4d3baca97ae3dbe1": {
+   "question": "Are AI capabilities driving modern tech layoffs?",
+   "context": "A discussion on workplace trends in Japan examined whether artificial intelligence is actively replacing human employees.",
+   "sides": [
+    {
+     "label": "AI drives layoffs",
+     "view": "AI tools significantly boost individual worker output, enabling companies to accomplish equal work with smaller teams and reduce headcount."
+    },
+    {
+     "label": "Cover for cost cutting",
+     "view": "Executives are executing routine layoffs to improve short-term financial metrics while using claims of AI productivity as a convenient justification."
+    }
+   ],
+   "source": "Hacker News",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "discussion": "https://news.ycombinator.com/item?id=51072023",
+   "score": 548,
+   "comments": 269,
+   "ts": "2026-12-28T08:32:36.302178+00:00"
+  },
+  "10a92019ff86caa6": {
+   "question": "Does KL divergence reliably predict quantized model performance?",
+   "context": "A post on local AI model quantization challenged whether KL divergence accurately reflects task accuracy in lower-precision models.",
+   "sides": [
+    {
+     "label": "Unreliable indicator",
+     "view": "KL divergence only measures mathematical deviation in token predictions from the base model, which does not reliably reflect actual capability or task accuracy."
+    },
+    {
+     "label": "Useful performance proxy",
+     "view": "KL divergence provides a fast, low-cost measurement that correlates with performance by showing how closely a compressed model tracks the original."
+    }
+   ],
+   "source": "r/LocalLLaMA",
+   "url": "",
+   "discussion": "https://www.reddit.com/r/LocalLLaMA/comments/1yv20ct/psa_kld_and_quantization_predict_model/",
+   "score": 54,
+   "comments": 117,
+   "ts": "2026-12-28T08:32:36.302178+00:00"
   }
  }
 }
