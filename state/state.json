@@ -1156,7 +1156,9 @@
   "7682c853a9012954": "2026-12-28T04:15:52.616563+00:00",
   "a8c288fa2ed96305": "2026-12-28T04:31:12.463090+00:00",
   "254497205c6f1627": "2026-12-28T04:31:12.463090+00:00",
-  "686438bfe07aa048": "2026-12-28T04:45:55.845205+00:00"
+  "686438bfe07aa048": "2026-12-28T04:45:55.845205+00:00",
+  "c3bf17ea5ad81c47": "2026-12-28T05:01:23.409041+00:00",
+  "8ff6ea51a07d36e8": "2026-12-28T05:01:23.409041+00:00"
  },
  "covered": [
   {
@@ -1576,11 +1578,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4131386444162568?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic disables PC telemetry checks in Claude Desktop application",
+   "ts": "2026-12-28T05:01:23.409041+00:00",
+   "importance": 7,
+   "decision": 1.47,
+   "support": 0.3,
+   "post": "Anthropic disabled PC telemetry checks in Claude Desktop after the application was found collecting 130 computer details. The company stopped the data collection feature following public reports.",
+   "source": "India Today",
+   "url": "https://www.indiatoday.in/technology/news/story/anthropic-caught-secretly-checking-130-pc-details-on-claude-desktop-and-now-turns-it-off-3069816-2026-12-28?utm_source=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 15
+  "count": 16
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -4564,7 +4577,42 @@
    "published": "2026-12-27T14:50:31.082052+00:00"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "58423a6c23c8c996",
+   "item": {
+    "id": "58423a6c23c8c996",
+    "title": "泰达电将投资3.99亿美元以扩大AI相关产能",
+    "url": "https://36kr.com/newsflashes/4131403880310276?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "泰国投资促进委员会（BOI）表示，泰国市值最大的上市公司泰达电（Delta Electronics （Thailand））计划投资136亿泰铢（约合3.99亿美元）扩大产能，以满足人工智能基础设施相关产品激增的市场需求。该政府投资促进机构周一在一份声明中表示，泰达电将在其位于北榄府（Samut Prakan）的工厂扩大用于数据中心和AI服务器的电子电路板及电气设备的生产。该扩建项目已获得该机构提供的投资优惠政策。作为扩建计划的一部分，泰达电计划增聘2400多名拥有学士及以上学位的泰国员工。（新浪财经）",
+    "published": "2026-12-28T04:48:07+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Delta Electronics Thailand invests 399 million dollars for AI capacity",
+   "post": "Delta Electronics Thailand plans a 399 million dollar investment to expand production of electronic circuit boards and electrical equipment for data centers and AI servers. The project includes adding over 2,400 positions for degree holders at a facility in Samut Prakan.",
+   "editor_note": "Verify whether the Board of Investment incentives include tax exemptions for the Samut Prakan factory expansion.",
+   "tag": [
+    "Delta Electronics",
+    "Thailand Board of Investment"
+   ],
+   "region": "global",
+   "support": 0.97,
+   "published_at": "2026-12-28T04:48:07+00:00",
+   "first_seen_at": "2026-12-28T05:01:23.409041+00:00",
+   "expires_at": "2026-12-29T16:48:07+00:00",
+   "decision": 1.21,
+   "priority": 7.397188,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://36kr.com/newsflashes/4111402044999169?f=rss": "2026-12-14T01:45:49.571440+00:00",
@@ -5094,29 +5142,15 @@
   "https://36kr.com/p/4131289995912713?f=rss": "2026-12-28T03:01:18.135962+00:00",
   "https://36kr.com/p/4131369112790528?f=rss": "2026-12-28T04:15:52.616563+00:00",
   "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html": "2026-12-28T04:31:12.463090+00:00",
-  "https://36kr.com/newsflashes/4131386444162568?f=rss": "2026-12-28T04:45:55.845205+00:00"
+  "https://36kr.com/newsflashes/4131386444162568?f=rss": "2026-12-28T04:45:55.845205+00:00",
+  "https://www.indiatoday.in/technology/news/story/anthropic-caught-secretly-checking-130-pc-details-on-claude-desktop-and-now-turns-it-off-3069816-2026-12-28": "2026-12-28T05:01:23.409041+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 15
+  "takes": 16
  },
  "triage": {
-  "c273f12f6146be3c": {
-   "imp": 1.96,
-   "ai": 0.86,
-   "ts": "2026-12-20T05:01:19.177229+00:00"
-  },
-  "097f044e6a8182e4": {
-   "imp": 0.16,
-   "ai": 0.81,
-   "ts": "2026-12-20T05:01:19.177229+00:00"
-  },
-  "fc980a03765a42b6": {
-   "imp": 0.14,
-   "ai": 0.06,
-   "ts": "2026-12-20T05:01:19.177229+00:00"
-  },
   "59aeb1d37202787c": {
    "imp": 0.42,
    "ai": 0.1,
@@ -21266,6 +21300,31 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-28T04:45:55.845205+00:00"
+  },
+  "58423a6c23c8c996": {
+   "imp": 1.21,
+   "ai": 0.68,
+   "ts": "2026-12-28T05:01:23.409041+00:00"
+  },
+  "8ff6ea51a07d36e8": {
+   "imp": 1.47,
+   "ai": 0.97,
+   "ts": "2026-12-28T05:01:23.409041+00:00"
+  },
+  "ef25ed8ca242eb55": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-28T05:01:23.409041+00:00"
+  },
+  "d30928df523f3daf": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-28T05:01:23.409041+00:00"
+  },
+  "bfbe9d1d28cd783a": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-28T05:01:23.409041+00:00"
   }
  },
  "x_drafts": {
@@ -21848,6 +21907,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T04:45:55.845205+00:00"
+  },
+  "8ff6ea51a07d36e8": {
+   "headline": "Anthropic disables PC telemetry checks in Claude Desktop application",
+   "url": "https://www.indiatoday.in/technology/news/story/anthropic-caught-secretly-checking-130-pc-details-on-claude-desktop-and-now-turns-it-off-3069816-2026-12-28?utm_source=rss",
+   "post": "Anthropic disabled PC telemetry checks in Claude Desktop after the application was found collecting 130 computer details. The company stopped the data collection feature following public reports.",
+   "takes": [
+    "Anthropic says the desktop app scan was meant to stop account resellers, and the module is now turned off. That fixes the immediate issue, but silent hardware checks in desktop AI apps are still troubling.",
+    "Anthropic turned off the Umber Finch module after researchers exposed it, but the company gave no detail on how long the scan ran on user machines.",
+    "Claude Desktop ran 153 queries to check system details. Hard to believe this was just a simple anti fraud test."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T05:01:23.409041+00:00"
   }
  }
 }
