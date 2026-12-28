@@ -1,9 +1,5 @@
 {
  "seen": {
-  "abe97a93e4b2b0b8": "2026-12-21T05:45:51.447121+00:00",
-  "b91e3dbbb69310bf": "2026-12-21T05:45:51.447121+00:00",
-  "677f283710a8c5b5": "2026-12-21T05:45:51.447121+00:00",
-  "0a8eb1ba9ed6bcd6": "2026-12-21T05:45:51.447121+00:00",
   "912bbb16c8327f61": "2026-12-21T06:01:24.139940+00:00",
   "c4383b6c3f85f463": "2026-12-21T06:01:24.139940+00:00",
   "ba1f6cd415950cf6": "2026-12-21T06:01:24.139940+00:00",
@@ -1157,20 +1153,12 @@
   "e1317789e9ae334d": "2026-12-28T05:15:55.568536+00:00",
   "83b4a9af521169d5": "2026-12-28T05:15:55.568536+00:00",
   "58423a6c23c8c996": "2026-12-28T05:15:55.568536+00:00",
-  "454dda57df9eead1": "2026-12-28T05:31:10.487435+00:00"
+  "454dda57df9eead1": "2026-12-28T05:31:10.487435+00:00",
+  "0decd13b5edf98cf": "2026-12-28T05:46:02.596891+00:00",
+  "24931334ffef368f": "2026-12-28T05:46:02.596891+00:00",
+  "7e6ede063183143f": "2026-12-28T05:46:02.596891+00:00"
  },
  "covered": [
-  {
-   "headline": "China ministry plans ultra-large computing clusters for AI",
-   "ts": "2026-12-26T05:45:53.014609+00:00",
-   "importance": 7,
-   "decision": 1.06,
-   "support": 0.97,
-   "post": "China's Ministry of Industry and Information Technology announced plans to build ultra-large intelligent computing clusters. The agency also aims to formulate policy measures for artificial intelligence and platform economic development.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4128539175167752?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Omni-Agent harness processes arbitrary data modalities without training",
    "ts": "2026-12-26T06:31:13.279014+00:00",
@@ -1610,11 +1598,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4131437936354824?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Meesho integrates AI agents across engineering pods",
+   "ts": "2026-12-28T05:46:02.596891+00:00",
+   "importance": 8,
+   "decision": 2.07,
+   "support": 0.95,
+   "post": "Meesho reports that two-thirds of its engineering pods now operate on AI agents. The company states internal productivity scores increased 171 percent between March and September.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 18
+  "count": 19
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -4600,38 +4599,6 @@
  },
  "pending": [
   {
-   "id": "7e6ede063183143f",
-   "item": {
-    "id": "7e6ede063183143f",
-    "title": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
-    "url": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents",
-    "source": "Analytics India Magazine",
-    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768662049018-c019ecbf-519f-4a19-aa86-331d25045dbc-m0ywwq.webp",
-    "snippet": "Meesho has made AI agents the default in its software development process, expanding their use across engineering, data science, security, and business operations. In its Q2 FY27 shareholders’ letter, the company said engineering output, measured through its internal productivity score, increased 171% between March and September 2026. The number of experiments conducted during the period rose 73%,…",
-    "published": "2026-12-28T05:18:18+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "routine",
-   "headline": "Meesho integrates AI agents across engineering pods",
-   "post": "Meesho reports that two-thirds of its engineering pods now operate on AI agents. The company states internal productivity scores increased 171 percent between March and September.",
-   "editor_note": "Check the specific metrics reported in Meesho's Q2 FY27 shareholder letter regarding internal productivity scores.",
-   "tag": [
-    "Meesho"
-   ],
-   "region": "india",
-   "support": 0.95,
-   "published_at": "2026-12-28T05:18:18+00:00",
-   "first_seen_at": "2026-12-28T05:31:10.487435+00:00",
-   "expires_at": "2026-12-29T17:18:18+00:00",
-   "decision": 2.07,
-   "priority": 8.684039,
-   "selection_reason": "Editorial importance; India story, few accounts cover it"
-  },
-  {
    "id": "08ae6e0f3ff0663d",
    "item": {
     "id": "08ae6e0f3ff0663d",
@@ -4661,7 +4628,7 @@
    "first_seen_at": "2026-12-28T05:31:10.487435+00:00",
    "expires_at": "2026-12-29T17:17:19+00:00",
    "decision": 0.88,
-   "priority": 7.286918,
+   "priority": 7.295522,
    "selection_reason": "Editorial importance; China story, few accounts cover it"
   }
  ],
@@ -5197,59 +5164,15 @@
   "https://36kr.com/newsflashes/4131386444162568?f=rss": "2026-12-28T04:45:55.845205+00:00",
   "https://www.indiatoday.in/technology/news/story/anthropic-caught-secretly-checking-130-pc-details-on-claude-desktop-and-now-turns-it-off-3069816-2026-12-28": "2026-12-28T05:01:23.409041+00:00",
   "https://36kr.com/newsflashes/4131403880310276?f=rss": "2026-12-28T05:15:55.568536+00:00",
-  "https://36kr.com/newsflashes/4131437936354824?f=rss": "2026-12-28T05:31:10.487435+00:00"
+  "https://36kr.com/newsflashes/4131437936354824?f=rss": "2026-12-28T05:31:10.487435+00:00",
+  "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents": "2026-12-28T05:46:02.596891+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 18
+  "takes": 19
  },
  "triage": {
-  "41e4e3b9d6c16487": {
-   "imp": 2.28,
-   "ai": 0.98,
-   "ts": "2026-12-20T05:45:52.398315+00:00"
-  },
-  "d0249d4a7f16bfc6": {
-   "imp": 0.16,
-   "ai": 0.2,
-   "ts": "2026-12-20T05:45:52.398315+00:00"
-  },
-  "0bbf87fa6cedf7dc": {
-   "imp": 0.3,
-   "ai": 0.42,
-   "ts": "2026-12-20T05:45:52.398315+00:00"
-  },
-  "12b6d3a067a328e0": {
-   "imp": 0.26,
-   "ai": 0.19,
-   "ts": "2026-12-20T05:45:52.398315+00:00"
-  },
-  "51062476a7f23b77": {
-   "imp": 0.22,
-   "ai": 0.35,
-   "ts": "2026-12-20T05:45:52.398315+00:00"
-  },
-  "938b594107e20878": {
-   "imp": 0.31,
-   "ai": 0.33,
-   "ts": "2026-12-20T05:45:52.398315+00:00"
-  },
-  "199e08c674a6d095": {
-   "imp": 0.14,
-   "ai": 0.08,
-   "ts": "2026-12-20T05:45:52.398315+00:00"
-  },
-  "becd4ea282d4d315": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-20T05:45:52.398315+00:00"
-  },
-  "cdabdfca505476c4": {
-   "imp": 1.36,
-   "ai": 0.56,
-   "ts": "2026-12-20T05:45:52.398315+00:00"
-  },
   "bfa9a3fa61d8e0f1": {
    "imp": 0.01,
    "ai": 0.01,
@@ -21389,22 +21312,44 @@
    "imp": 0.88,
    "ai": 0.78,
    "ts": "2026-12-28T05:31:10.487435+00:00"
+  },
+  "0decd13b5edf98cf": {
+   "imp": 1.16,
+   "ai": 0.95,
+   "ts": "2026-12-28T05:46:02.596891+00:00"
+  },
+  "24931334ffef368f": {
+   "imp": 0.5,
+   "ai": 0.21,
+   "ts": "2026-12-28T05:46:02.596891+00:00"
+  },
+  "b0a4aad46801ed7e": {
+   "imp": 0.09,
+   "ai": 0.01,
+   "ts": "2026-12-28T05:46:02.596891+00:00"
+  },
+  "4296b9a9237f5d67": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-28T05:46:02.596891+00:00"
+  },
+  "282f265a96817995": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-28T05:46:02.596891+00:00"
+  },
+  "a5bb320af33d7eb4": {
+   "imp": 0.06,
+   "ai": 0.03,
+   "ts": "2026-12-28T05:46:02.596891+00:00"
+  },
+  "2b0f33fae7804d3d": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-28T05:46:02.596891+00:00"
   }
  },
  "x_drafts": {
-  "d2f1daa93d31d266": {
-   "headline": "China ministry plans ultra-large computing clusters for AI",
-   "url": "https://36kr.com/newsflashes/4128539175167752?f=rss",
-   "post": "China's Ministry of Industry and Information Technology announced plans to build ultra-large intelligent computing clusters. The agency also aims to formulate policy measures for artificial intelligence and platform economic development.",
-   "takes": [
-    "工信部提出建设超大规模智算集群。这批集群能不能用上国产算力芯片是个疑问。",
-    "怎么解决超大规模智算集群的电力供应？工信部在会上提出要加快建设新一代通信网和智算集群。能耗问题没提。",
-    "硬件补贴比概念规划实在得多。工信部在京召开的会议上提出要推进6G创新发展并建设超大规模智算集群。"
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-26T05:45:53.014609+00:00"
-  },
   "e4ce19a1da910b73": {
    "headline": "Omni-Agent harness processes arbitrary data modalities without training",
    "url": "https://arxiv.org/abs/2612.35524",
@@ -22010,6 +21955,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T05:31:10.487435+00:00"
+  },
+  "7e6ede063183143f": {
+   "headline": "Meesho integrates AI agents across engineering pods",
+   "url": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents",
+   "post": "Meesho reports that two-thirds of its engineering pods now operate on AI agents. The company states internal productivity scores increased 171 percent between March and September.",
+   "takes": [
+    "Meesho pushed server costs to 2.3% of net merchandise value after expanding GPU capacity by 150%, which feels unsustainable.",
+    "Internal metrics rarely match production reality when Meesho claims engineering output grew 171% using agents.",
+    "Meesho states that 65% of its engineering pods now run on single-engineer setups directing AI agents, which changes day-to-day team scaling entirely."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T05:46:02.596891+00:00"
   }
  }
 }
