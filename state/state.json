@@ -1,8 +1,5 @@
 {
  "seen": {
-  "276215ce55891070": "2026-12-21T04:01:18.632432+00:00",
-  "81c22ad4414fda69": "2026-12-21T04:01:18.632432+00:00",
-  "0c557e44a876b2ce": "2026-12-21T04:01:18.632432+00:00",
   "da6e701a590f377f": "2026-12-21T04:15:52.761940+00:00",
   "858ffb01e0e43dbb": "2026-12-21T04:31:08.153073+00:00",
   "9b2150e56b301353": "2026-12-21T04:31:08.153073+00:00",
@@ -1155,7 +1152,13 @@
   "15b8907a0c4ae14c": "2026-12-28T03:01:18.135962+00:00",
   "1277d9ca86a92807": "2026-12-28T03:16:15.517120+00:00",
   "0f0824804c2b1b1c": "2026-12-28T03:31:10.377104+00:00",
-  "dc81bd19d6037f39": "2026-12-28T03:31:10.377104+00:00"
+  "dc81bd19d6037f39": "2026-12-28T03:31:10.377104+00:00",
+  "49710a0e2ce6c3de": "2026-12-28T04:15:52.616563+00:00",
+  "601178dde9a0be85": "2026-12-28T04:15:52.616563+00:00",
+  "a8696ac6474a8aef": "2026-12-28T04:15:52.616563+00:00",
+  "4b7dd12190bc3f38": "2026-12-28T04:15:52.616563+00:00",
+  "a72d059b1fd3667d": "2026-12-28T04:15:52.616563+00:00",
+  "7682c853a9012954": "2026-12-28T04:15:52.616563+00:00"
  },
  "covered": [
   {
@@ -1564,11 +1567,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/p/4131289995912713?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Ubtech humanoid robots open tea flagship store",
+   "ts": "2026-12-28T04:15:52.616563+00:00",
+   "importance": 7,
+   "decision": 1.15,
+   "support": 0.96,
+   "post": "Ubtech and Moli Naibai opened an embodied AI tea flagship store. Walker C1, U1 Pro, and Cruzr 1S robots handle greeter, tour, and interaction tasks, alongside robotic arms for automated beverage production.",
+   "source": "36Kr",
+   "url": "https://36kr.com/p/4131369112790528?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 12
+  "count": 13
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -5079,29 +5093,15 @@
   "https://36kr.com/newsflashes/4131220056040961?f=rss": "2026-12-28T02:01:30.129645+00:00",
   "https://36kr.com/newsflashes/4131256545289735?f=rss": "2026-12-28T02:15:55.099318+00:00",
   "https://analyticsindiamag.com/ai-highlights/mlds-2027-hyderabad-bengaluru-two-cities-one-summit": "2026-12-28T02:31:08.036905+00:00",
-  "https://36kr.com/p/4131289995912713?f=rss": "2026-12-28T03:01:18.135962+00:00"
+  "https://36kr.com/p/4131289995912713?f=rss": "2026-12-28T03:01:18.135962+00:00",
+  "https://36kr.com/p/4131369112790528?f=rss": "2026-12-28T04:15:52.616563+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 12
+  "takes": 13
  },
  "triage": {
-  "41971b8bebcb3eba": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-20T04:01:21.596839+00:00"
-  },
-  "f4d5a8a99aed792c": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-20T04:01:21.596839+00:00"
-  },
-  "1698b9f800b52461": {
-   "imp": 0.17,
-   "ai": 0.2,
-   "ts": "2026-12-20T04:01:21.596839+00:00"
-  },
   "e39f0bc396a04430": {
    "imp": 2.49,
    "ai": 0.99,
@@ -21216,6 +21216,31 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-28T04:01:17.890936+00:00"
+  },
+  "7682c853a9012954": {
+   "imp": 1.15,
+   "ai": 0.83,
+   "ts": "2026-12-28T04:15:52.616563+00:00"
+  },
+  "601178dde9a0be85": {
+   "imp": 1.47,
+   "ai": 0.97,
+   "ts": "2026-12-28T04:15:52.616563+00:00"
+  },
+  "10ce763af93d084f": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-28T04:15:52.616563+00:00"
+  },
+  "b56d3c4e33d474ef": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-28T04:15:52.616563+00:00"
+  },
+  "8443bb2cdd507dbf": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-28T04:15:52.616563+00:00"
   }
  },
  "x_drafts": {
@@ -21785,6 +21810,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T03:01:18.135962+00:00"
+  },
+  "7682c853a9012954": {
+   "headline": "Ubtech humanoid robots open tea flagship store",
+   "url": "https://36kr.com/p/4131369112790528?f=rss",
+   "post": "Ubtech and Moli Naibai opened an embodied AI tea flagship store. Walker C1, U1 Pro, and Cruzr 1S robots handle greeter, tour, and interaction tasks, alongside robotic arms for automated beverage production.",
+   "takes": [
+    "优必选和茉莉奶白落地的茶饮店里机械臂能制茶，但能不能应对晚高峰还不好说。",
+    "机器人做茶饮真能省人工吗。优必选和茉莉奶白这次把Walker C1和机械臂搬进店里。现场稳定性还得看日常客流考验。",
+    "优必选和茉莉奶白开了一家机器人茶饮店。茶饮店流水线真能靠大模型跑通吗。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T04:15:52.616563+00:00"
   }
  }
 }
