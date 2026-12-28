@@ -1,13 +1,5 @@
 {
  "seen": {
-  "29a1a22d14eee50d": "2026-12-21T12:31:30.356095+00:00",
-  "56e04407b789b31a": "2026-12-21T12:31:30.356095+00:00",
-  "f9c31203ed1689f2": "2026-12-21T12:31:30.356095+00:00",
-  "cbf29133dff03d37": "2026-12-21T12:31:30.356095+00:00",
-  "07dcf0f4f5830680": "2026-12-21T12:46:14.970957+00:00",
-  "a8f74311d28908fe": "2026-12-21T12:46:14.970957+00:00",
-  "dff159dc472b9170": "2026-12-21T12:46:14.970957+00:00",
-  "61905bfb345f2736": "2026-12-21T12:46:14.970957+00:00",
   "39bc06de7596cf40": "2026-12-21T13:01:28.758601+00:00",
   "0d9795ab2631062e": "2026-12-21T13:01:28.758601+00:00",
   "03b32e4187dbb136": "2026-12-21T13:15:55.866358+00:00",
@@ -1134,7 +1126,10 @@
   "24bd5f3d793283cc": "2026-12-28T12:15:57.521855+00:00",
   "73558217ed27f0f2": "2026-12-28T12:15:57.521855+00:00",
   "8668bec43bb460e2": "2026-12-28T12:31:24.257863+00:00",
-  "ceb80ababb200ff3": "2026-12-28T12:31:24.257863+00:00"
+  "ceb80ababb200ff3": "2026-12-28T12:31:24.257863+00:00",
+  "dee69ccdbd972cdd": "2026-12-28T12:45:51.484038+00:00",
+  "79e15ae7d171b5b9": "2026-12-28T12:45:51.484038+00:00",
+  "9c896697c774d0e3": "2026-12-28T12:45:51.484038+00:00"
  },
  "covered": [
   {
@@ -1675,11 +1670,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
    "category": "news"
+  },
+  {
+   "headline": "India considers mandatory pre-release safety evaluations for frontier AI",
+   "ts": "2026-12-28T12:45:51.484038+00:00",
+   "importance": 8,
+   "decision": 2.74,
+   "support": 0.88,
+   "post": "India's IT ministry has opened a public consultation on requiring mandatory safety and security assessments for frontier AI models prior to release or deployment in the country.",
+   "source": "MediaNama",
+   "url": "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 36
+  "count": 37
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514038.html": {
@@ -4658,7 +4664,41 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "cee0fcbd701cbf05",
+   "item": {
+    "id": "cee0fcbd701cbf05",
+    "title": "AI cyberattacks pummel Indian banks; Axis Bank, Saraswat Co-operative report fresh incidents",
+    "url": "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/",
+    "source": "MediaNama",
+    "image": "",
+    "snippet": "While Axis Bank initiated precautionary remedial measures and disclosed that there was no impact on its operations or business continuity, Saraswat Co-operative Bank temporarily put its mobile and internet banking services on hold due to cyberattack. The post AI cyberattacks pummel Indian banks; Axis Bank, Saraswat Co-operative report fresh incidents appeared first on MEDIANAMA .",
+    "published": "2026-12-28T12:30:23+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "AI cyberattacks target Indian banks Axis Bank and Saraswat Co-op",
+   "post": "Axis Bank and Saraswat Co-operative Bank reported fresh AI-related cyberattacks in India. Axis Bank stated its operations were unaffected, while Saraswat Co-operative temporarily paused digital and mobile banking services.",
+   "editor_note": "Verify specific technical details on how AI was used in these attacks.",
+   "tag": [
+    "Axis Bank",
+    "Saraswat Co-operative Bank"
+   ],
+   "region": "india",
+   "support": 0.92,
+   "published_at": "2026-12-28T12:30:23+00:00",
+   "first_seen_at": "2026-12-28T12:45:51.484038+00:00",
+   "expires_at": "2026-12-30T00:30:23+00:00",
+   "decision": 2.04,
+   "priority": 8.172836,
+   "selection_reason": "Time-sensitive story; India story, few accounts cover it"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1": "2026-12-14T10:45:50.704280+00:00",
@@ -5191,34 +5231,15 @@
   "https://36kr.com/p/4131608376600067?f=rss": "2026-12-28T09:31:13.438547+00:00",
   "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs": "2026-12-28T10:01:20.810925+00:00",
   "https://36kr.com/newsflashes/4131830754764544?f=rss": "2026-12-28T12:01:24.752464+00:00",
-  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027": "2026-12-28T12:15:57.521855+00:00"
+  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027": "2026-12-28T12:15:57.521855+00:00",
+  "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations": "2026-12-28T12:45:51.484038+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 35
+  "takes": 36
  },
  "triage": {
-  "8ad645996c64366b": {
-   "imp": 0.15,
-   "ai": 0.26,
-   "ts": "2026-12-20T12:45:59.306513+00:00"
-  },
-  "d5361e4f9fa13c84": {
-   "imp": 2.3,
-   "ai": 0.98,
-   "ts": "2026-12-20T12:45:59.306513+00:00"
-  },
-  "706fab3974d0d2cf": {
-   "imp": 0.27,
-   "ai": 0.06,
-   "ts": "2026-12-20T12:45:59.306513+00:00"
-  },
-  "64ebe2676f7f8382": {
-   "imp": 0.36,
-   "ai": 0.11,
-   "ts": "2026-12-20T12:45:59.306513+00:00"
-  },
   "ff3c4a5fccbe29f1": {
    "imp": 0.08,
    "ai": null,
@@ -22198,47 +22219,54 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2026-12-28T12:31:24.257863+00:00"
+  },
+  "dee69ccdbd972cdd": {
+   "imp": 1.39,
+   "ai": 0.78,
+   "ts": "2026-12-28T12:45:51.484038+00:00"
+  },
+  "08356100f3b7a65e": {
+   "imp": 0.16,
+   "ai": 0.04,
+   "ts": "2026-12-28T12:45:51.484038+00:00"
+  },
+  "cee0fcbd701cbf05": {
+   "imp": 2.04,
+   "ai": 0.79,
+   "ts": "2026-12-28T12:45:51.484038+00:00"
+  },
+  "9c896697c774d0e3": {
+   "imp": 2.74,
+   "ai": 1.0,
+   "ts": "2026-12-28T12:45:51.484038+00:00"
+  },
+  "79e15ae7d171b5b9": {
+   "imp": 0.2,
+   "ai": 0.76,
+   "ts": "2026-12-28T12:45:51.484038+00:00"
+  },
+  "91a483d4ba96791c": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-28T12:45:51.484038+00:00"
+  },
+  "e2687db3e4d874b4": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-28T12:45:51.484038+00:00"
+  },
+  "a2a922b06850551f": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-28T12:45:51.484038+00:00"
+  },
+  "ffbdd64dba959903": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T12:45:51.484038+00:00"
   }
  },
  "x_drafts": {
-  "f0b72c2b2a99f4e1": {
-   "headline": "Nvidia releases Nemotron-Labs-Cascade-3-30B open model",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "post": "",
-   "kind": "trending",
-   "n": 1,
-   "group": [
-    "f0b72c2b2a99f4e1",
-    "a93b4a65c309b822"
-   ],
-   "takes": [
-    "Nvidia released Nemotron-Labs-Cascade-3-30B-A3B with a 95.3 SWE Pro V2 score. No competitor scores were reported for that evaluation.",
-    "Nvidia published Nemotron-Labs-Cascade-3-30B-A3B for agentic coding. Scored 15.4 on HLE without tools, well behind Qwen3.8 27B at 30.0.",
-    "Nvidia unveiled Nemotron-Labs-Cascade-3-30B-A3B for software engineering tasks. Its 55.4 score on DeepSWE v1.1 lags behind Qwen4 35B-A3B at 61.8 despite training on nearly 1M task environments."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-26T12:31:25.422313+00:00"
-  },
-  "a93b4a65c309b822": {
-   "headline": "Minimalist argument for Bash-only coding agents",
-   "url": "https://ytimesy.com/blog/bash-only",
-   "post": "",
-   "kind": "trending",
-   "n": 2,
-   "group": [
-    "f0b72c2b2a99f4e1",
-    "a93b4a65c309b822"
-   ],
-   "takes": [
-    "ytimesy removed dedicated edit tools from its AI agent in favor of pure bash commands. While Opus 5.5 used the edit tool 490 times in real work, Opus 5.6 used it zero times on actual code.",
-    "Why do coding agents still ship with extra file tools? ytimesy tested four models with bash alone and cut input tokens by 20% to 38% across ten tasks. Extra tool schemas just clutter context when modern models already run shell commands cleanly.",
-    "ytimesy deleted extra file tools from its agent after bash alone cut input tokens by up to 38%. The test leaves out how shell-only editing handles messy codebases with complex permissions."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-26T12:31:25.422313+00:00"
-  },
   "409121e6eebcbb9d": {
    "headline": "Amazon negotiates AI agent access with Meta and OpenAI",
    "url": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
@@ -22929,6 +22957,37 @@
    "lead": "take",
    "photo": "https://images.seroundtable.com/google-ads-manager-ai-agents-block-9KwhXtqg.jpg",
    "ts": "2026-12-28T12:15:57.521855+00:00"
+  },
+  "9c896697c774d0e3": {
+   "headline": "India considers mandatory pre-release safety evaluations for frontier AI",
+   "url": "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations/",
+   "post": "India's IT ministry has opened a public consultation on requiring mandatory safety and security assessments for frontier AI models prior to release or deployment in the country.",
+   "takes": [
+    "MeitY proposed mandatory safety evaluations and incident reporting for frontier AI models, though enforcement timelines remain vague.",
+    "Compliance burdens will hit open-weight model modifiers hardest once MeitY finalizes its provider-level obligations.",
+    "Who will pay for independent audits of frontier AI models under MeitY's proposed framework? The ministry issued a consultation paper on December 24 asking stakeholders for comment."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T12:45:51.484038+00:00"
+  },
+  "53bcb5b4c193586e": {
+   "headline": "Nvidia hardware consumption of EUV capacity",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "post": "",
+   "kind": "trending",
+   "n": 1,
+   "group": [
+    "53bcb5b4c193586e"
+   ],
+   "takes": [
+    "Nvidia chips took 6 to 9 percent of global EUV capacity in 2026 and treating ASML scanner output as an infinitely elastic resource ignores how tight the fab bottleneck actually is.",
+    "Nvidia used up to 9 percent of global EUV capacity in 2026, meaning chip buyers face tighter supply limits as memory stacks demand more layers.",
+    "How many ASML scanners are tied up by a single tech giant? Nvidia hardware consumed up to 9 percent of global EUV lithography capacity by 2026."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T12:46:51.949886+00:00"
   }
  }
 }
