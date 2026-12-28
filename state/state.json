@@ -1,9 +1,5 @@
 {
  "seen": {
-  "28ce54e0d034272e": "2026-12-21T11:45:57.489009+00:00",
-  "3a6001d2d0d14c1c": "2026-12-21T11:45:57.489009+00:00",
-  "81a635458b9d5918": "2026-12-21T11:45:57.489009+00:00",
-  "9d32ec731be37719": "2026-12-21T11:45:57.489009+00:00",
   "a41d089ee05504d2": "2026-12-21T12:01:30.583819+00:00",
   "68660682ce544bc9": "2026-12-21T12:01:30.583819+00:00",
   "80218f9e29bca010": "2026-12-21T12:01:30.583819+00:00",
@@ -1142,7 +1138,10 @@
   "33a2b28a05e02242": "2026-12-28T11:16:09.978110+00:00",
   "bd0f5ed5699f6c5d": "2026-12-28T11:31:15.657584+00:00",
   "78a758be33689646": "2026-12-28T11:31:15.657584+00:00",
-  "97ac0ebcd023bd7b": "2026-12-28T11:45:55.267153+00:00"
+  "97ac0ebcd023bd7b": "2026-12-28T11:45:55.267153+00:00",
+  "fa502ca499fe5e08": "2026-12-28T12:01:24.752464+00:00",
+  "24aa254149a06849": "2026-12-28T12:01:24.752464+00:00",
+  "2dc47f7b6144aa15": "2026-12-28T12:01:24.752464+00:00"
  },
  "covered": [
   {
@@ -1661,11 +1660,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4131726857611013?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Ant Group deploys PingTouGe Zhenwu AI chips at scale",
+   "ts": "2026-12-28T12:01:24.752464+00:00",
+   "importance": 7,
+   "decision": 1.48,
+   "support": 0.94,
+   "post": "Ant Group and Alibaba chip unit PingTouGe adapted Zhenwu AI chips for model inference across Qwen, DeepSeek, Kimi, and Ling. The chips now provide compute for products including Lingguang and Afu.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4131830754764544?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 34
+  "count": 35
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514038.html": {
@@ -4644,7 +4654,40 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "73558217ed27f0f2",
+   "item": {
+    "id": "73558217ed27f0f2",
+    "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in January 2027 appeared first on The Decoder .",
+    "published": "2026-12-28T11:45:23+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Google to require permission for AI agents accessing Ad Manager",
+   "post": "Starting January 2027, AI agents and autonomous browsers will need Google's permission to access its Ad Manager platform. Google said the requirement is not a blanket ban on AI agents.",
+   "editor_note": "Verify whether Google published specific authorization standards or API requirements for AI agent approval.",
+   "tag": [
+    "Google"
+   ],
+   "region": "global",
+   "support": 0.98,
+   "published_at": "2026-12-28T11:45:23+00:00",
+   "first_seen_at": "2026-12-28T12:01:24.752464+00:00",
+   "expires_at": "2026-12-29T23:45:23+00:00",
+   "decision": 1.14,
+   "priority": 7.372579,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1": "2026-12-14T10:45:50.704280+00:00",
@@ -5175,19 +5218,15 @@
   "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models": "2026-12-28T09:01:21.733514+00:00",
   "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links": "2026-12-28T09:23:16.023067+00:00",
   "https://36kr.com/p/4131608376600067?f=rss": "2026-12-28T09:31:13.438547+00:00",
-  "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs": "2026-12-28T10:01:20.810925+00:00"
+  "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs": "2026-12-28T10:01:20.810925+00:00",
+  "https://36kr.com/newsflashes/4131830754764544?f=rss": "2026-12-28T12:01:24.752464+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 33
+  "takes": 34
  },
  "triage": {
-  "63a8e5457cb1d135": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-20T11:46:02.967294+00:00"
-  },
   "c42d35410246bad7": {
    "imp": 2.25,
    "ai": null,
@@ -22107,6 +22146,51 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-28T11:45:55.267153+00:00"
+  },
+  "24aa254149a06849": {
+   "imp": 0.13,
+   "ai": null,
+   "ts": "2026-12-28T12:01:24.752464+00:00"
+  },
+  "73558217ed27f0f2": {
+   "imp": 1.14,
+   "ai": null,
+   "ts": "2026-12-28T12:01:24.752464+00:00"
+  },
+  "fa502ca499fe5e08": {
+   "imp": 0.11,
+   "ai": null,
+   "ts": "2026-12-28T12:01:24.752464+00:00"
+  },
+  "2dc47f7b6144aa15": {
+   "imp": 1.48,
+   "ai": 0.99,
+   "ts": "2026-12-28T12:01:24.752464+00:00"
+  },
+  "e9c35453d23d2fa2": {
+   "imp": 0.26,
+   "ai": 0.05,
+   "ts": "2026-12-28T12:01:24.752464+00:00"
+  },
+  "3073c9c22a6f5669": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T12:01:24.752464+00:00"
+  },
+  "c23786b951d6619e": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-28T12:01:24.752464+00:00"
+  },
+  "b230a9d99f51e287": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-28T12:01:24.752464+00:00"
+  },
+  "681cc80721be52d8": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-28T12:01:24.752464+00:00"
   }
  },
  "x_drafts": {
@@ -22812,6 +22896,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T10:15:51.381499+00:00"
+  },
+  "2dc47f7b6144aa15": {
+   "headline": "Ant Group deploys PingTouGe Zhenwu AI chips at scale",
+   "url": "https://36kr.com/newsflashes/4131830754764544?f=rss",
+   "post": "Ant Group and Alibaba chip unit PingTouGe adapted Zhenwu AI chips for model inference across Qwen, DeepSeek, Kimi, and Ling. The chips now provide compute for products including Lingguang and Afu.",
+   "takes": [
+    "T-Head Zhenwu chips now back Ant Group products like Lingguang, pushing past default baselines on several metrics. Without raw throughput figures, comparisons remain vague.",
+    "Ant Group adapted the open source Ling-3.3-flash model to T-Head Zhenwu chips. Hard to tell how these custom inference setups hold up outside controlled tests.",
+    "Ant Group got Qwen and DeepSeek running on Zhenwu chips. No latency numbers were shared for these deployments."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T12:01:24.752464+00:00"
   }
  }
 }
