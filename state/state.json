@@ -1,11 +1,5 @@
 {
  "seen": {
-  "eae3cb3543f8fa26": "2026-12-21T07:01:27.522671+00:00",
-  "65b58be099d675bc": "2026-12-21T07:01:27.522671+00:00",
-  "dee85004bd7f2727": "2026-12-21T07:01:27.522671+00:00",
-  "099afe30ee0fe0ce": "2026-12-21T07:01:27.522671+00:00",
-  "922a650b0eb7fc90": "2026-12-21T07:15:54.800475+00:00",
-  "daaf89ce509ce8d9": "2026-12-21T07:15:54.800475+00:00",
   "c352855b7aba3b3c": "2026-12-21T07:31:14.583811+00:00",
   "d84d08d88b3adbf4": "2026-12-21T07:31:14.583811+00:00",
   "9d6a22169898d057": "2026-12-21T07:31:14.583811+00:00",
@@ -1155,7 +1149,10 @@
   "6f2f0c2891650c89": "2026-12-28T06:46:05.214999+00:00",
   "ecf1f586fa5e33ce": "2026-12-28T06:46:05.214999+00:00",
   "b481446da1117a2d": "2026-12-28T07:01:23.014980+00:00",
-  "80876c713cbec0a4": "2026-12-28T07:01:23.014980+00:00"
+  "80876c713cbec0a4": "2026-12-28T07:01:23.014980+00:00",
+  "88249d2632e66b31": "2026-12-28T07:15:56.845618+00:00",
+  "939bf3d7b801aa7b": "2026-12-28T07:15:56.845618+00:00",
+  "f17e5264cb810cbc": "2026-12-28T07:15:56.845618+00:00"
  },
  "covered": [
   {
@@ -1630,11 +1627,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia",
    "category": "news"
+  },
+  {
+   "headline": "SpaceXAI trains large model across Nvidia chips",
+   "ts": "2026-12-28T07:15:56.845618+00:00",
+   "importance": 8,
+   "decision": 1.14,
+   "support": 0.28,
+   "post": "SpaceXAI trained a 3.6 trillion parameter model in 20 days. Elon Musk stated the custom C and C++ software stack scaled the workload across 220,000 Nvidia processors.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-28",
-  "count": 22
+  "count": 23
  },
  "pages": {
   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": {
@@ -4620,39 +4628,6 @@
  },
  "pending": [
   {
-   "id": "f17e5264cb810cbc",
-   "item": {
-    "id": "f17e5264cb810cbc",
-    "title": "Thanks to C++, SpaceXAI Can Train 3.6T AI Model in 20 Days",
-    "url": "https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days",
-    "source": "Analytics India Magazine",
-    "image": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1769132440249-28f1fe14-dec5-4d22-a0f8-ccbd087bee0d-9w0xvr.webp",
-    "snippet": "Elon Musk said SpaceXAI's first-principles C/C++ software stack significantly improved training efficiency, allowing the workload to scale across 220,000 NVIDIA",
-    "published": "2026-12-28T06:34:12+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "timely",
-   "headline": "SpaceXAI trains large model across Nvidia chips",
-   "post": "SpaceXAI trained a 3.6 trillion parameter model in 20 days. Elon Musk stated the custom C and C++ software stack scaled the workload across 220,000 Nvidia processors.",
-   "editor_note": "Check exact naming conventions for SpaceXAI and verify whether benchmark details for the 3.6T model were published.",
-   "tag": [
-    "Elon Musk",
-    "SpaceXAI"
-   ],
-   "region": "global",
-   "support": 0.28,
-   "published_at": "2026-12-28T06:34:12+00:00",
-   "first_seen_at": "2026-12-28T06:46:05.214999+00:00",
-   "expires_at": "2026-12-29T18:34:12+00:00",
-   "decision": 1.14,
-   "priority": 8.383349,
-   "selection_reason": "Time-sensitive story"
-  },
-  {
    "id": "63b6c8c94c042dc9",
    "item": {
     "id": "63b6c8c94c042dc9",
@@ -4684,7 +4659,7 @@
    "first_seen_at": "2026-12-28T06:46:05.214999+00:00",
    "expires_at": "2027-01-01T00:00:00+00:00",
    "decision": 1.11,
-   "priority": 6.812777,
+   "priority": 6.825419,
    "selection_reason": "Editorial importance"
   }
  ],
@@ -5224,34 +5199,15 @@
   "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents": "2026-12-28T05:46:02.596891+00:00",
   "https://36kr.com/newsflashes/4131431474308614?f=rss": "2026-12-28T06:01:18.667232+00:00",
   "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw": "2026-12-28T06:46:05.214999+00:00",
-  "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia": "2026-12-28T07:01:23.014980+00:00"
+  "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia": "2026-12-28T07:01:23.014980+00:00",
+  "https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days": "2026-12-28T07:15:56.845618+00:00"
  },
  "details_daily": {
   "date": "2026-12-28",
   "count": 0,
-  "takes": 22
+  "takes": 23
  },
  "triage": {
-  "f19e92938c7de96e": {
-   "imp": 0.15,
-   "ai": null,
-   "ts": "2026-12-20T07:01:37.237398+00:00"
-  },
-  "93c32b53dea4b3e8": {
-   "imp": 0.32,
-   "ai": 0.58,
-   "ts": "2026-12-20T07:01:37.237398+00:00"
-  },
-  "5a4acc98c72bd8db": {
-   "imp": 1.23,
-   "ai": 0.96,
-   "ts": "2026-12-20T07:15:53.754723+00:00"
-  },
-  "f220f750ad9b14e1": {
-   "imp": 0.5,
-   "ai": 0.08,
-   "ts": "2026-12-20T07:15:53.754723+00:00"
-  },
   "5b076a50feb3c011": {
    "imp": 0.43,
    "ai": 0.95,
@@ -21526,6 +21482,26 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-28T07:01:23.014980+00:00"
+  },
+  "939bf3d7b801aa7b": {
+   "imp": 1.62,
+   "ai": 0.98,
+   "ts": "2026-12-28T07:15:56.845618+00:00"
+  },
+  "88249d2632e66b31": {
+   "imp": 1.76,
+   "ai": 0.93,
+   "ts": "2026-12-28T07:15:56.845618+00:00"
+  },
+  "2e5733c4e8b8f585": {
+   "imp": 0.04,
+   "ai": 0.0,
+   "ts": "2026-12-28T07:15:56.845618+00:00"
+  },
+  "69b77d4828e35774": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-28T07:15:56.845618+00:00"
   }
  },
  "x_drafts": {
@@ -22173,6 +22149,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T07:01:23.014980+00:00"
+  },
+  "f17e5264cb810cbc": {
+   "headline": "SpaceXAI trains large model across Nvidia chips",
+   "url": "https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days",
+   "post": "SpaceXAI trained a 3.6 trillion parameter model in 20 days. Elon Musk stated the custom C and C++ software stack scaled the workload across 220,000 Nvidia processors.",
+   "takes": [
+    "SpaceXAI trained a 3.6T model in 20 days using a C/C++ stack. Not sure how that holds up on messy real-world data.",
+    "SpaceXAI hitting 20 days for a 3.6T model via C/C++ is fast, but real hardware reliability at that scale is unproven.",
+    "SpaceXAI trained a 3.6T model in 20 days with a C/C++ stack. That shifts cluster software choices for big infrastructure teams."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-28T07:15:56.845618+00:00"
   }
  }
 }
