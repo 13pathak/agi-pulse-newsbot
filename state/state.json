@@ -1,7 +1,5 @@
 {
  "seen": {
-  "31d7ff0dd0027e2e": "2026-12-22T09:01:32.644238+00:00",
-  "c0d521ade57bdd08": "2026-12-22T09:01:32.644238+00:00",
   "3b4c31829616425f": "2026-12-22T09:16:01.865534+00:00",
   "c853afdc782b3265": "2026-12-22T09:16:01.865534+00:00",
   "8b240bd178435004": "2026-12-22T09:31:15.412724+00:00",
@@ -1005,31 +1003,13 @@
   "4d47cb75afc519da": "2026-12-29T08:31:17.676298+00:00",
   "f221a9abf2e2e585": "2026-12-29T08:46:11.374435+00:00",
   "bf31382df9683831": "2026-12-29T08:46:11.374435+00:00",
-  "0b525a3efb88a18e": "2026-12-29T09:01:28.249333+00:00"
+  "0b525a3efb88a18e": "2026-12-29T09:01:28.249333+00:00",
+  "56c16406b0cf010c": "2026-12-29T09:15:56.518195+00:00",
+  "d7a8ad93ece75f04": "2026-12-29T09:15:56.518195+00:00",
+  "acc8b7b12630b6a3": "2026-12-29T09:15:56.518195+00:00",
+  "c23014ebce97ad70": "2026-12-29T09:15:56.518195+00:00"
  },
  "covered": [
-  {
-   "headline": "Chinese developers adopt licenses blocking Anthropic from AI models",
-   "ts": "2026-12-27T09:01:37.187828+00:00",
-   "importance": 7,
-   "decision": 1.63,
-   "support": 0.97,
-   "post": "Chinese developers, including Ant Group's InclusionAI team, are applying software licenses to restrict Anthropic from accessing their models and content. InclusionAI added the restrictions to its RefineICL model.",
-   "source": "South China Morning Post",
-   "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
-   "category": "news"
-  },
-  {
-   "headline": "Seoul National University professor stops using Claude over privacy concerns",
-   "ts": "2026-12-27T09:15:54.354039+00:00",
-   "importance": 7,
-   "decision": 1.18,
-   "support": 0.74,
-   "post": "Seoul National University professor Martin Steinegger stopped using Anthropic's Claude after an Anthropic employee emailed him about unpublicized research he had entered into the model. Steinegger said he cannot prove a causal link.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4130159389533957?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Tencent details Hy World 3 3D scene generation model",
    "ts": "2026-12-27T10:45:52.061823+00:00",
@@ -1722,11 +1702,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools",
    "category": "news"
+  },
+  {
+   "headline": "Meta releases Stem Fission audio separation model",
+   "ts": "2026-12-29T09:15:56.518195+00:00",
+   "importance": 7,
+   "decision": 1.38,
+   "support": 0.8,
+   "post": "Meta has released Stem Fission, an open model that separates songs into vocals, bass, drums, and other instruments. The code and weights are available under the MIT license.",
+   "source": "Hugging Face Models",
+   "url": "https://huggingface.co/facebook/stem-fission",
+   "category": "model"
   }
  ],
  "daily": {
   "date": "2026-12-29",
-  "count": 18
+  "count": 19
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514193.html": {
@@ -4705,43 +4696,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "c23014ebce97ad70",
-   "item": {
-    "id": "c23014ebce97ad70",
-    "title": "facebook releases stem-fission on Hugging Face",
-    "url": "https://huggingface.co/facebook/stem-fission",
-    "source": "Hugging Face Models",
-    "kind": "model",
-    "snippet": "Open model facebook/stem-fission by facebook. Task: audio-to-audio. Likes: 67. Model card: Stem Fission Stem Fission is a music source separation model. It takes a song and splits it into vocals, bass, drums, and other instruments. At the time of release, it's state-of-the-art, providing extremely high quality results. Human listeners rate the quality of its outputs just as highly as ground truth stems (on average). This repository contains the weights of three models. The inference code is at facebookresearch/stem-fission. Usage bash pip install git+https://github.com/facebookresearch/stem-fission stem-fission song.wav The weights are downloaded on first use. License The code and the weights are released under the MIT license. The weights of the audio encoders ( stem-fission- -encoder- .pt ) are derived from PupuM2D and are also covered by its MIT license. Citation If you use Stem Fission in your research, please cite the paper: bibtex @misc{dunn2026stemfissionsourceseparation, title={Stem Fission: Source Separation Using Pre-learned Embeddings}, author={Reuben Dunn and Labinot Polisi and Zhentian Qian and Jiahui Cheng and Gene-Ping Yang}, year={2026}, eprint={2612.27694}, archivePrefix={arXiv}, primaryClass={cs.LG}, url={https://arxiv.org/abs/2612.27694}, }",
-    "published": "2026-12-24T07:45:33+00:00",
-    "trend": 53,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/facebook/stem-fission.png",
-    "images": true,
-    "category": "model",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Meta releases Stem Fission audio separation model",
-   "post": "Meta has released Stem Fission, an open model that separates songs into vocals, bass, drums, and other instruments. The code and weights are available under the MIT license.",
-   "editor_note": "Confirm that all three model weights and inference code are accessible in the primary repository.",
-   "tag": [
-    "Meta",
-    "Reuben Dunn"
-   ],
-   "region": "global",
-   "support": 0.8,
-   "published_at": "2026-12-24T07:45:33+00:00",
-   "first_seen_at": "2026-12-29T08:46:11.374435+00:00",
-   "expires_at": "2026-12-31T07:45:33+00:00",
-   "decision": 1.38,
-   "priority": 6.2541,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1": "2026-12-14T10:45:50.704280+00:00",
@@ -5297,54 +5252,15 @@
   "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html": "2026-12-29T08:16:02.988028+00:00",
   "https://36kr.com/newsflashes/4132976730662403?f=rss": "2026-12-29T08:31:17.676298+00:00",
   "https://arxiv.org/abs/2612.44721": "2026-12-29T08:46:11.374435+00:00",
-  "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools": "2026-12-29T09:01:28.249333+00:00"
+  "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools": "2026-12-29T09:01:28.249333+00:00",
+  "https://huggingface.co/facebook/stem-fission": "2026-12-29T09:15:56.518195+00:00"
  },
  "details_daily": {
   "date": "2026-12-29",
   "count": 0,
-  "takes": 18
+  "takes": 19
  },
  "triage": {
-  "a97c4cba9bef0acc": {
-   "imp": 1.72,
-   "ai": 0.99,
-   "ts": "2026-12-21T09:15:54.436614+00:00"
-  },
-  "ba5df971250624ef": {
-   "imp": 1.04,
-   "ai": 0.98,
-   "ts": "2026-12-21T09:15:54.436614+00:00"
-  },
-  "5dc1a010e411f69e": {
-   "imp": 0.19,
-   "ai": 0.37,
-   "ts": "2026-12-21T09:15:54.436614+00:00"
-  },
-  "17195eddab5c29c1": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-21T09:15:54.436614+00:00"
-  },
-  "efd972d6fa0a7c56": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-21T09:15:54.436614+00:00"
-  },
-  "e9a5c0e56aa195b8": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-21T09:15:54.436614+00:00"
-  },
-  "7b6361f2ce0bb0d9": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-21T09:15:54.436614+00:00"
-  },
-  "cef1f5e93e89fd1c": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-21T09:15:54.436614+00:00"
-  },
   "90bbfd9c008bf8c7": {
    "imp": 1.2,
    "ai": 0.54,
@@ -22554,35 +22470,49 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-29T09:01:28.249333+00:00"
+  },
+  "56c16406b0cf010c": {
+   "imp": 1.01,
+   "ai": 0.35,
+   "ts": "2026-12-29T09:15:56.518195+00:00"
+  },
+  "d7a8ad93ece75f04": {
+   "imp": 0.86,
+   "ai": 0.81,
+   "ts": "2026-12-29T09:15:56.518195+00:00"
+  },
+  "acc8b7b12630b6a3": {
+   "imp": 0.66,
+   "ai": 0.37,
+   "ts": "2026-12-29T09:15:56.518195+00:00"
+  },
+  "e3f54421c9d6e3e2": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T09:15:56.518195+00:00"
+  },
+  "1f45a7831df1cfca": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-29T09:15:56.518195+00:00"
+  },
+  "34db80a51ba9d683": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-29T09:15:56.518195+00:00"
+  },
+  "c3c51214342d7f3f": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-29T09:15:56.518195+00:00"
+  },
+  "8c6c6356979106b0": {
+   "imp": 0.25,
+   "ai": 0.09,
+   "ts": "2026-12-29T09:15:56.518195+00:00"
   }
  },
  "x_drafts": {
-  "6179528e3ebfd59a": {
-   "headline": "Chinese developers adopt licenses blocking Anthropic from AI models",
-   "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
-   "post": "Chinese developers, including Ant Group's InclusionAI team, are applying software licenses to restrict Anthropic from accessing their models and content. InclusionAI added the restrictions to its RefineICL model.",
-   "takes": [
-    "Custom software licenses won't stop scraping. Ant Group's InclusionAI team added a No Claude clause to their RefineICL-2 model to block Anthropic from using its code, but tracking model training data in practice remains almost impossible.",
-    "How do you stop an AI company from scraping open code? Ant Group's InclusionAI modified their RefineICL-2 license to block Anthropic, but enforcing data usage restrictions across borders is notoriously hard.",
-    "Ant Group's InclusionAI blocking Anthropic from training on their RefineICL-2 tabular model shows how fast open-source licensing is becoming a weapon in AI rivalries."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-27T09:01:37.187828+00:00"
-  },
-  "dc25418beb08a55a": {
-   "headline": "Seoul National University professor stops using Claude over privacy concerns",
-   "url": "https://36kr.com/newsflashes/4130159389533957?f=rss",
-   "post": "Seoul National University professor Martin Steinegger stopped using Anthropic's Claude after an Anthropic employee emailed him about unpublicized research he had entered into the model. Steinegger said he cannot prove a causal link.",
-   "takes": [
-    "Professor Martin Steinegger dropped Anthropic's Claude after an employee emailed him ideas matching his unreleased work. Coincidence happens, but without clear access logs, researchers cannot verify whether prompt history was viewed internally by product teams.",
-    "Martin Steinegger stopped using Anthropic's Claude after an employee emailed concepts matching his chats. For academic labs, this forces a shift toward self-hosted models, since cloud LLM vendors cannot provide verifiable proof against internal prompt access.",
-    "Martin Steinegger is right to drop Anthropic's Claude after an employee emailed his private ideas. Yet without access logs or prompt tracking, his suspicion of IP theft remains completely unproven."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-27T09:15:54.354039+00:00"
-  },
   "c0bd46eda748c488": {
    "headline": "Tencent details Hy World 3 3D scene generation model",
    "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
@@ -23473,6 +23403,19 @@
    "lead": "take",
    "photo": "http://www.bing.com/th?id=ONUT.mUI_7c1HKFyDWG3TEwOPiA&pid=News&w=1200&h=628&c=7",
    "ts": "2026-12-29T09:01:28.249333+00:00"
+  },
+  "c23014ebce97ad70": {
+   "headline": "Meta releases Stem Fission audio separation model",
+   "url": "https://huggingface.co/facebook/stem-fission",
+   "post": "Meta has released Stem Fission, an open model that separates songs into vocals, bass, drums, and other instruments. The code and weights are available under the MIT license.",
+   "takes": [
+    "Meta released Stem Fission for stem separation with full MIT weights. They claim human listeners rated outputs as high as ground truth stems, but the release card omits the exact listening test conditions.",
+    "Can consumer GPUs handle studio audio separation? Meta released Stem Fission with a 444M parameter small variant that fits into 4 GB of vRAM at bf16. That makes running state of the art stem extraction on budget hardware practical without cloud compute.",
+    "Permissive licensing is what audio tooling actually needs. Meta published Stem Fission under the MIT license with a 909M parameter dereverberation model and two music separation models, giving developers usable local weights instead of hosted endpoints."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-29T09:15:56.518195+00:00"
   }
  }
 }
