@@ -1,6 +1,5 @@
 {
  "seen": {
-  "6ef27d3fced9d17c": "2026-12-22T04:45:49.845700+00:00",
   "493e03c062df5d1d": "2026-12-22T05:01:23.481106+00:00",
   "e3df7bae28360bf6": "2026-12-22T05:01:23.481106+00:00",
   "3430cee53dc2351b": "2026-12-22T05:01:23.481106+00:00",
@@ -1024,7 +1023,11 @@
   "b9d825587d9b69dc": "2026-12-29T03:31:08.582873+00:00",
   "1a6b95b3a22e3436": "2026-12-29T03:45:55.747381+00:00",
   "2cee406ebc785299": "2026-12-29T04:01:58.621127+00:00",
-  "9da53f49e3a84abf": "2026-12-29T04:01:58.621127+00:00"
+  "9da53f49e3a84abf": "2026-12-29T04:01:58.621127+00:00",
+  "a02cc30885e26525": "2026-12-29T04:46:12.537284+00:00",
+  "f7b1fac3806f8eb0": "2026-12-29T04:46:12.537284+00:00",
+  "ce087b7811176b2a": "2026-12-29T04:46:12.537284+00:00",
+  "7ec52d05e6ff87ba": "2026-12-29T04:46:12.537284+00:00"
  },
  "covered": [
   {
@@ -1664,11 +1667,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4132653535307528?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Moore Threads introduces embodied AI platform and partner alliance",
+   "ts": "2026-12-29T04:46:12.537284+00:00",
+   "importance": 8,
+   "decision": 1.5,
+   "support": 0.95,
+   "post": "Moore Threads launched the MT LambdaX embodied AI platform at a developer conference. The system connects simulation, training and deployment for physical AI applications.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4132782760027653?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-29",
-  "count": 11
+  "count": 12
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514008.html": {
@@ -5196,24 +5210,15 @@
   "https://36kr.com/newsflashes/4132665307620870?f=rss": "2026-12-29T03:01:21.931124+00:00",
   "https://36kr.com/newsflashes/4132723719055112?f=rss": "2026-12-29T03:15:53.469348+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value": "2026-12-29T03:31:08.582873+00:00",
-  "https://36kr.com/newsflashes/4132653535307528?f=rss": "2026-12-29T03:45:55.747381+00:00"
+  "https://36kr.com/newsflashes/4132653535307528?f=rss": "2026-12-29T03:45:55.747381+00:00",
+  "https://36kr.com/newsflashes/4132782760027653?f=rss": "2026-12-29T04:46:12.537284+00:00"
  },
  "details_daily": {
   "date": "2026-12-29",
   "count": 0,
-  "takes": 11
+  "takes": 12
  },
  "triage": {
-  "2e10768b4df202e8": {
-   "imp": 0.2,
-   "ai": 0.09,
-   "ts": "2026-12-21T04:45:48.481154+00:00"
-  },
-  "9f5eb15940f03b03": {
-   "imp": 1.76,
-   "ai": 0.43,
-   "ts": "2026-12-21T04:45:48.481154+00:00"
-  },
   "4fbbdc2a0b2b92f4": {
    "imp": 1.48,
    "ai": 0.99,
@@ -22453,6 +22458,21 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-29T04:31:17.057730+00:00"
+  },
+  "f7b1fac3806f8eb0": {
+   "imp": 1.04,
+   "ai": 0.97,
+   "ts": "2026-12-29T04:46:12.537284+00:00"
+  },
+  "ce087b7811176b2a": {
+   "imp": 0.63,
+   "ai": 0.95,
+   "ts": "2026-12-29T04:46:12.537284+00:00"
+  },
+  "ede52f9f75e5278b": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T04:46:12.537284+00:00"
   }
  },
  "x_drafts": {
@@ -23281,6 +23301,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-29T03:45:55.747381+00:00"
+  },
+  "7ec52d05e6ff87ba": {
+   "headline": "Moore Threads introduces embodied AI platform and partner alliance",
+   "url": "https://36kr.com/newsflashes/4132782760027653?f=rss",
+   "post": "Moore Threads launched the MT LambdaX embodied AI platform at a developer conference. The system connects simulation, training and deployment for physical AI applications.",
+   "takes": [
+    "摩尔线程发布MT LambdaX具身智能平台，现场用S5000训练加E300部署演示了人形机器人。发布里没提具体跑多少帧率。",
+    "摩尔线程发布MT LambdaX具身智能平台，用S5000和E300模组支撑人形机器人。这对做机器人本体的团队来说多了一个国产芯片备选项。",
+    "摩尔线程推出MT LambdaX全栈平台，把仿真和训练连在一块，但这类端侧部署究竟跑得顺不顺还是个未知数。"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-29T04:46:12.537284+00:00"
   }
  }
 }
