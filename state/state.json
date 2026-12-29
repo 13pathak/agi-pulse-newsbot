@@ -1,9 +1,5 @@
 {
  "seen": {
-  "f331b93233c28aea": "2026-12-22T13:01:23.645026+00:00",
-  "77e081dc093c6d6c": "2026-12-22T13:01:23.645026+00:00",
-  "873f889431348e70": "2026-12-22T13:01:23.645026+00:00",
-  "0834354f50996c1b": "2026-12-22T13:01:23.645026+00:00",
   "4ee86b91d660c5a5": "2026-12-22T13:15:53.588863+00:00",
   "85b70399341f61e3": "2026-12-22T13:15:53.588863+00:00",
   "a0b84ebee1e52886": "2026-12-22T13:15:53.588863+00:00",
@@ -997,7 +993,10 @@
   "41af8e1f740d04a8": "2026-12-29T12:31:14.041465+00:00",
   "26682ecdf4f20977": "2026-12-29T12:31:14.041465+00:00",
   "904d6f332bce847c": "2026-12-29T12:46:06.144323+00:00",
-  "377cc13235b22ff8": "2026-12-29T12:46:06.144323+00:00"
+  "377cc13235b22ff8": "2026-12-29T12:46:06.144323+00:00",
+  "0c742d8bacd1e99a": "2026-12-29T13:01:25.573615+00:00",
+  "491320f8c9c9b481": "2026-12-29T13:01:25.573615+00:00",
+  "6577ca1e06b83efc": "2026-12-29T13:01:25.573615+00:00"
  },
  "covered": [
   {
@@ -22560,47 +22559,79 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-29T12:46:06.144323+00:00"
+  },
+  "6577ca1e06b83efc": {
+   "imp": 0.34,
+   "ai": null,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "0c742d8bacd1e99a": {
+   "imp": 0.43,
+   "ai": null,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "aeeda8dc5174e092": {
+   "imp": 0.04,
+   "ai": 0.02,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "491320f8c9c9b481": {
+   "imp": 0.38,
+   "ai": 0.89,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "d46348ff22cd5568": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "4b43e2d3a50e6f2e": {
+   "imp": 0.47,
+   "ai": 0.07,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "1c1b85000265d54b": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "ba69887efff9d4e5": {
+   "imp": 0.12,
+   "ai": 0.03,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "84d378df5270ee79": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "e29f4281e24cc7e6": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "1c511768dab4bfd7": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "21ed6446167a780b": {
+   "imp": 0.93,
+   "ai": 0.1,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "0d2042b366f7a42e": {
+   "imp": 0.11,
+   "ai": 0.01,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
+  },
+  "b401a0db417654a0": {
+   "imp": 0.05,
+   "ai": 0.0,
+   "ts": "2026-12-29T13:01:25.573615+00:00"
   }
  },
  "x_drafts": {
-  "5872160e507b9c5f": {
-   "headline": "Open models lag frontier AI by 11 months",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "post": "",
-   "kind": "trending",
-   "n": 1,
-   "group": [
-    "5872160e507b9c5f",
-    "70f61438e4d5a13c"
-   ],
-   "takes": [
-    "Local models are still terrible at factual lookup. Open-weight models under 40B parameters like Qwen4 35B-A3B lag frontier benchmarks by 28.5 months on SimpleQA Verified, even though Epoch AI found small open models lag the frontier by 11.2 months overall.",
-    "Epoch AI tested three open models under 40B parameters on a 48GB M5 Pro MacBook Pro. They ran coding tasks locally, but Alibaba's Qwen4 35B required a third-party QAT build to hit 157.4 tokens per second, so out-of-the-box setup performance remains uncertain.",
-    "Epoch AI reported that open-weight models under 40 billion parameters like Meta's Muse Glimmer 1.5 lag frontier models by 6.4 months on coding tests. Developers get fast local agents without paying API fees."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-27T12:50:03.843604+00:00"
-  },
-  "70f61438e4d5a13c": {
-   "headline": "DeepSeek releases V4.1 Flash multimodal model",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "post": "",
-   "kind": "trending",
-   "n": 2,
-   "group": [
-    "5872160e507b9c5f",
-    "70f61438e4d5a13c"
-   ],
-   "takes": [
-    "DeepSeek-V4.1-Flash-1214 adds a 1M token context window and parallel tool calling, which changes workflow speeds for developers building complex agent loops with heavy tool dependency.",
-    "DeepSeek-V4.1-Flash-1214 hits 61.1 on Terminal-Bench 4.1, but no hardware requirements or GPU counts were published for the run.",
-    "DeepSeek-V4.1-Flash-1214 gets 13.1 on SWE-sweep, though we have no cost data per run."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-27T12:50:03.843604+00:00"
-  },
   "04d20d947ae98a0f": {
    "headline": "Truthful AI and UC Berkeley researchers demonstrate prompt backdoor technique",
    "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
