@@ -992,7 +992,10 @@
   "c3519617555832d6": "2026-12-29T11:31:17.225184+00:00",
   "2a90537d4ce8219e": "2026-12-29T11:31:17.225184+00:00",
   "677866a5c58d98b0": "2026-12-29T11:31:17.225184+00:00",
-  "7d482ada8c90f663": "2026-12-29T11:31:17.225184+00:00"
+  "7d482ada8c90f663": "2026-12-29T11:31:17.225184+00:00",
+  "a3d69c35c6e8fad0": "2026-12-29T11:45:56.442995+00:00",
+  "f013eb7ac6da5054": "2026-12-29T11:45:56.442995+00:00",
+  "711573dcb6334a91": "2026-12-29T11:45:56.442995+00:00"
  },
  "covered": [
   {
@@ -1742,11 +1745,22 @@
    "source": "Analytics India Magazine",
    "url": "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic pulls Claude Desktop module after device inspection backlash",
+   "ts": "2026-12-29T11:45:56.442995+00:00",
+   "importance": 7,
+   "decision": 1.71,
+   "support": 0.96,
+   "post": "Anthropic removed an undisclosed module from its Claude Desktop app following user backlash. Discovered by a developer, the Umber Finch module ran 153 native system queries to collect details about user PCs.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-29",
-  "count": 25
+  "count": 26
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514193.html": {
@@ -4727,38 +4741,6 @@
  },
  "pending": [
   {
-   "id": "711573dcb6334a91",
-   "item": {
-    "id": "711573dcb6334a91",
-    "title": "Anthropic removes Claude feature that silently scanned your devices",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-    "source": "The Verge",
-    "image": "",
-    "snippet": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
-    "published": "2026-12-29T11:11:29+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "timely",
-   "headline": "Anthropic pulls Claude Desktop module after device inspection backlash",
-   "post": "Anthropic removed an undisclosed module from its Claude Desktop app following user backlash. Discovered by a developer, the Umber Finch module ran 153 native system queries to collect details about user PCs.",
-   "editor_note": "Verify Anthropic's stated reason for collecting the telemetry and whether the update has rolled out to all desktop platforms.",
-   "tag": [
-    "Anthropic"
-   ],
-   "region": "global",
-   "support": 0.96,
-   "published_at": "2026-12-29T11:11:29+00:00",
-   "first_seen_at": "2026-12-29T11:15:57.418879+00:00",
-   "expires_at": "2026-12-30T23:11:29+00:00",
-   "decision": 1.71,
-   "priority": 7.5768,
-   "selection_reason": "Time-sensitive story"
-  },
-  {
    "id": "bf757d0709ac47cd",
    "item": {
     "id": "bf757d0709ac47cd",
@@ -4787,8 +4769,8 @@
    "first_seen_at": "2026-12-29T10:45:57.877259+00:00",
    "expires_at": "2026-12-30T22:10:57+00:00",
    "decision": 1.5,
-   "priority": 7.510018,
-   "selection_reason": "Time-sensitive story; waiting 0.8h"
+   "priority": 7.518498,
+   "selection_reason": "Time-sensitive story; waiting 1.0h"
   }
  ],
  "details_queue": [],
@@ -5353,12 +5335,13 @@
   "https://36kr.com/p/4133152528492289?f=rss": "2026-12-29T10:45:57.877259+00:00",
   "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo": "2026-12-29T11:01:28.128696+00:00",
   "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html": "2026-12-29T11:15:57.418879+00:00",
-  "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india": "2026-12-29T11:31:17.225184+00:00"
+  "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india": "2026-12-29T11:31:17.225184+00:00",
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": "2026-12-29T11:45:56.442995+00:00"
  },
  "details_daily": {
   "date": "2026-12-29",
   "count": 0,
-  "takes": 25
+  "takes": 26
  },
  "triage": {
   "28ce54e0d034272e": {
@@ -22650,6 +22633,46 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-29T11:31:17.225184+00:00"
+  },
+  "a3d69c35c6e8fad0": {
+   "imp": 1.98,
+   "ai": 0.98,
+   "ts": "2026-12-29T11:45:56.442995+00:00"
+  },
+  "f013eb7ac6da5054": {
+   "imp": 1.68,
+   "ai": 0.95,
+   "ts": "2026-12-29T11:45:56.442995+00:00"
+  },
+  "626c2a3bbb218a81": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-29T11:45:56.442995+00:00"
+  },
+  "ae0eac7ca03f3c96": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-29T11:45:56.442995+00:00"
+  },
+  "cd6e5b460f23d1cb": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-29T11:45:56.442995+00:00"
+  },
+  "438d499685f65d4a": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T11:45:56.442995+00:00"
+  },
+  "e2d6a813eaf8deda": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-29T11:45:56.442995+00:00"
+  },
+  "69ed3daec49edbd0": {
+   "imp": 1.05,
+   "ai": 0.03,
+   "ts": "2026-12-29T11:45:56.442995+00:00"
   }
  },
  "x_drafts": {
@@ -23608,6 +23631,19 @@
    "lead": "take",
    "photo": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1768651394414-de109007-3d86-4bc4-a711-562678c49672-j1526m.webp",
    "ts": "2026-12-29T11:31:17.225184+00:00"
+  },
+  "711573dcb6334a91": {
+   "headline": "Anthropic pulls Claude Desktop module after device inspection backlash",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "post": "Anthropic removed an undisclosed module from its Claude Desktop app following user backlash. Discovered by a developer, the Umber Finch module ran 153 native system queries to collect details about user PCs.",
+   "takes": [
+    "Why did an internal fraud test need 136 data fields? Anthropic admitted the Umber Finch code in Claude Desktop went way beyond what the test required.",
+    "Anthropic ended its undisclosed device scan in Claude Desktop and promised to delete the collected info. Zero clarity on how they will verify that deletion actually happened.",
+    "Anthropic dropped the Umber Finch module after it ran 153 native system queries on user PCs, which is way too aggressive for basic fraud checks."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-29T11:45:56.442995+00:00"
   }
  }
 }
