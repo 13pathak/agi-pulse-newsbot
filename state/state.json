@@ -1,10 +1,5 @@
 {
  "seen": {
-  "70e732a0dcf937b8": "2026-12-22T11:01:25.308534+00:00",
-  "040fc71a77668ef8": "2026-12-22T11:01:25.308534+00:00",
-  "be82086b4ee9cb9d": "2026-12-22T11:01:25.308534+00:00",
-  "30bba5a56bc35d51": "2026-12-22T11:01:25.308534+00:00",
-  "5d2898174aee8e9a": "2026-12-22T11:01:25.308534+00:00",
   "3c5a7f975da668c5": "2026-12-22T11:31:14.555995+00:00",
   "a35687d836bf0316": "2026-12-22T11:31:14.555995+00:00",
   "5b7a0a24b8f4db16": "2026-12-22T11:31:14.555995+00:00",
@@ -991,20 +986,14 @@
   "0dcd00f9755e83d6": "2026-12-29T10:45:57.877259+00:00",
   "29abdd58d91ba0f8": "2026-12-29T10:45:57.877259+00:00",
   "832af2383027d0bc": "2026-12-29T10:45:57.877259+00:00",
-  "8964bab999e1e924": "2026-12-29T10:45:57.877259+00:00"
+  "8964bab999e1e924": "2026-12-29T10:45:57.877259+00:00",
+  "deb3a59a46262fb3": "2026-12-29T11:01:28.128696+00:00",
+  "681a47a332373939": "2026-12-29T11:01:28.128696+00:00",
+  "7c449d1c36cfd614": "2026-12-29T11:01:28.128696+00:00",
+  "e982af81c0743605": "2026-12-29T11:01:28.128696+00:00",
+  "5fa257f7d2190aa9": "2026-12-29T11:01:28.128696+00:00"
  },
  "covered": [
-  {
-   "headline": "OpenAI AI proves stronger Birch and Swinnerton-Dyer conjecture",
-   "ts": "2026-12-27T11:01:25.452527+00:00",
-   "importance": 8,
-   "decision": 2.4,
-   "support": 0.94,
-   "post": "OpenAI reports its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in six days. A math professor states the model generated two new mathematical theories during the process.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-   "category": "news"
-  },
   {
    "headline": "MiniMax AI model designs 55nm AI accelerator",
    "ts": "2026-12-27T12:45:46.139431+00:00",
@@ -1719,11 +1708,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/p/4133152528492289?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "OpenAI prioritizes revenue and efficiency ahead of IPO target",
+   "ts": "2026-12-29T11:01:28.128696+00:00",
+   "importance": 8,
+   "decision": 2.14,
+   "support": 0.97,
+   "post": "OpenAI has directed staff to prioritize revenue over user growth ahead of its planned initial public offering in the first half of 2027. President Greg Brockman is urging employees to improve computing efficiency.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-29",
-  "count": 22
+  "count": 23
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514193.html": {
@@ -4734,7 +4734,7 @@
    "first_seen_at": "2026-12-29T10:45:57.877259+00:00",
    "expires_at": "2026-12-30T22:01:05+00:00",
    "decision": 1.91,
-   "priority": 7.615888,
+   "priority": 7.624861,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -4766,7 +4766,7 @@
    "first_seen_at": "2026-12-29T10:45:57.877259+00:00",
    "expires_at": "2026-12-30T22:10:57+00:00",
    "decision": 1.5,
-   "priority": 7.48379,
+   "priority": 7.492762,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -5329,94 +5329,15 @@
   "https://huggingface.co/facebook/stem-fission": "2026-12-29T09:15:56.518195+00:00",
   "https://36kr.com/newsflashes/4133089758832387?f=rss": "2026-12-29T09:31:36.158007+00:00",
   "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser": "2026-12-29T09:45:57.392150+00:00",
-  "https://36kr.com/p/4133152528492289?f=rss": "2026-12-29T10:45:57.877259+00:00"
+  "https://36kr.com/p/4133152528492289?f=rss": "2026-12-29T10:45:57.877259+00:00",
+  "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo": "2026-12-29T11:01:28.128696+00:00"
  },
  "details_daily": {
   "date": "2026-12-29",
   "count": 0,
-  "takes": 22
+  "takes": 23
  },
  "triage": {
-  "6e6e137c42b36442": {
-   "imp": 1.95,
-   "ai": 0.96,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "ed5bb0cfea5543aa": {
-   "imp": 0.2,
-   "ai": 0.61,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "0165b1a58b66737f": {
-   "imp": 1.18,
-   "ai": 0.92,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "0b47bb558ba78cad": {
-   "imp": 1.4,
-   "ai": 0.94,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "21dd7695b42d8c01": {
-   "imp": 0.21,
-   "ai": 0.05,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "0730795feb9922a3": {
-   "imp": 0.7,
-   "ai": 0.98,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "b5069e8a3e8a671b": {
-   "imp": 1.17,
-   "ai": 0.99,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "647db5e551368b7a": {
-   "imp": 2.19,
-   "ai": 0.98,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "53af1293d2c3b762": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "7cb1f05da63daf17": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "8ce84a11357e3cc2": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "80184344979eb10b": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "2fbaa150f01df8a8": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "60084e1c50b28a74": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "bbcdf0c364c10ada": {
-   "imp": 0.04,
-   "ai": 0.02,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
-  "ff94744c5ca233ca": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-21T10:45:58.189343+00:00"
-  },
   "a1ceb8e3b2fe4f32": {
    "imp": 0.85,
    "ai": 0.5,
@@ -22656,22 +22577,89 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-29T10:45:57.877259+00:00"
+  },
+  "5fa257f7d2190aa9": {
+   "imp": 2.14,
+   "ai": null,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "e982af81c0743605": {
+   "imp": 0.29,
+   "ai": 0.31,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "0e57f4ae94783b1a": {
+   "imp": 0.16,
+   "ai": 0.05,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "4104a67d7d6e82fa": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "deb3a59a46262fb3": {
+   "imp": 1.2,
+   "ai": 0.93,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "7c449d1c36cfd614": {
+   "imp": 0.54,
+   "ai": 0.28,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "4b970fd1f9b88641": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "74ced10f96d57c5b": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "77ee70caf4bbe723": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "50110603984f454c": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "9ae171eaf5ab8a71": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "c23a8be6bd5ce7b5": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "730d85ba7a0b6c68": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "dd990ab56682c600": {
+   "imp": 0.31,
+   "ai": 0.1,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "5ec673f16d96279b": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "53ed5412d5a8425a": {
+   "imp": 0.1,
+   "ai": 0.02,
+   "ts": "2026-12-29T11:01:28.128696+00:00"
   }
  },
  "x_drafts": {
-  "9684d110fffe212e": {
-   "headline": "OpenAI AI proves stronger Birch and Swinnerton-Dyer conjecture",
-   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-   "post": "OpenAI reports its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in six days. A math professor states the model generated two new mathematical theories during the process.",
-   "takes": [
-    "OpenAI claims its model solved a Millennium Prize Problem in days, but left out how the theories were tested.",
-    "How long until math departments check OpenAI solving a Millennium Prize Problem? The company posted proofs on GitHub without independent review.",
-    "OpenAI claims its AI proved the stronger form of a Millennium Prize Problem after publishing code on GitHub, but independent mathematicians have not yet verified the work."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-27T11:01:25.452527+00:00"
-  },
   "fbe1269341d92789": {
    "headline": "MiniMax AI model designs 55nm AI accelerator",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
@@ -23588,6 +23576,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-29T10:45:57.877259+00:00"
+  },
+  "5fa257f7d2190aa9": {
+   "headline": "OpenAI prioritizes revenue and efficiency ahead of IPO target",
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+   "post": "OpenAI has directed staff to prioritize revenue over user growth ahead of its planned initial public offering in the first half of 2027. President Greg Brockman is urging employees to improve computing efficiency.",
+   "takes": [
+    "How does OpenAI justify a $1.25 trillion target while executives keep leaving? Greg Brockman wants top-line revenue over user scale. Investor doubts remain.",
+    "OpenAI told staff to chase revenue over user growth ahead of a 2027 IPO. Developers face a shift toward ads and custom silicon.",
+    "OpenAI set a 2027 IPO target while prioritizing top-line revenue. Executive departures make that plan shaky."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-29T11:01:28.128696+00:00"
   }
  }
 }
