@@ -1,7 +1,5 @@
 {
  "seen": {
-  "1b722ac0085456c0": "2026-12-22T03:16:05.175778+00:00",
-  "8491f8187236657a": "2026-12-22T03:16:05.175778+00:00",
   "ba620eedc2d9b156": "2026-12-22T04:01:22.836415+00:00",
   "eea553690e7216d4": "2026-12-22T04:01:22.836415+00:00",
   "d67985c77bf88902": "2026-12-22T04:01:22.836415+00:00",
@@ -1034,7 +1032,9 @@
   "6d2b28aaaf8e7eb4": "2026-12-29T03:15:53.469348+00:00",
   "0a07b0313c6e3972": "2026-12-29T03:15:53.469348+00:00",
   "c8c40c2347659779": "2026-12-29T03:15:53.469348+00:00",
-  "51b683ef209649c9": "2026-12-29T03:15:53.469348+00:00"
+  "51b683ef209649c9": "2026-12-29T03:15:53.469348+00:00",
+  "8f6385c745cadd81": "2026-12-29T03:31:08.582873+00:00",
+  "b9d825587d9b69dc": "2026-12-29T03:31:08.582873+00:00"
  },
  "covered": [
   {
@@ -1663,11 +1663,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4132723719055112?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "AI companion app Tipsy Chat reaches $1 billion valuation",
+   "ts": "2026-12-29T03:31:08.582873+00:00",
+   "importance": 8,
+   "decision": 1.72,
+   "support": 0.91,
+   "post": "Chinese AI companion app Tipsy Chat has doubled its valuation to over $1 billion in a recent funding round. The platform operates despite facing an application store restriction from Apple.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-29",
-  "count": 9
+  "count": 10
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514008.html": {
@@ -4648,38 +4659,6 @@
  },
  "pending": [
   {
-   "id": "b9d825587d9b69dc",
-   "item": {
-    "id": "b9d825587d9b69dc",
-    "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
-    "source": "Bloomberg",
-    "image": "",
-    "snippet": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
-    "published": "2026-12-29T01:26:23+00:00",
-    "images": true,
-    "category": "news",
-    "source_cap": 3
-   },
-   "related": [],
-   "importance": 8,
-   "urgency": "routine",
-   "headline": "AI companion app Tipsy Chat reaches $1 billion valuation",
-   "post": "Chinese AI companion app Tipsy Chat has doubled its valuation to over $1 billion in a recent funding round. The platform operates despite facing an application store restriction from Apple.",
-   "editor_note": "Check current revenue figures and the specific reasons for the Apple store restriction.",
-   "tag": [
-    "Tipsy Chat"
-   ],
-   "region": "china",
-   "support": 0.91,
-   "published_at": "2026-12-29T01:26:23+00:00",
-   "first_seen_at": "2026-12-29T02:45:48.386804+00:00",
-   "expires_at": "2026-12-30T13:26:23+00:00",
-   "decision": 1.72,
-   "priority": 8.553974,
-   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 0.5h"
-  },
-  {
    "id": "1a6b95b3a22e3436",
    "item": {
     "id": "1a6b95b3a22e3436",
@@ -4709,7 +4688,7 @@
    "first_seen_at": "2026-12-29T03:01:21.931124+00:00",
    "expires_at": "2026-12-30T13:52:34+00:00",
    "decision": 1.0,
-   "priority": 8.309888,
+   "priority": 8.318714,
    "selection_reason": "Editorial importance; China story, few accounts cover it"
   }
  ],
@@ -5259,29 +5238,15 @@
   "https://36kr.com/newsflashes/4132580165478151?f=rss": "2026-12-29T01:01:14.907738+00:00",
   "https://36kr.com/newsflashes/4132671703082496?f=rss": "2026-12-29T02:45:48.386804+00:00",
   "https://36kr.com/newsflashes/4132665307620870?f=rss": "2026-12-29T03:01:21.931124+00:00",
-  "https://36kr.com/newsflashes/4132723719055112?f=rss": "2026-12-29T03:15:53.469348+00:00"
+  "https://36kr.com/newsflashes/4132723719055112?f=rss": "2026-12-29T03:15:53.469348+00:00",
+  "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value": "2026-12-29T03:31:08.582873+00:00"
  },
  "details_daily": {
   "date": "2026-12-29",
   "count": 0,
-  "takes": 9
+  "takes": 10
  },
  "triage": {
-  "068eec27c9bb719c": {
-   "imp": 0.58,
-   "ai": 0.9,
-   "ts": "2026-12-21T03:15:56.258125+00:00"
-  },
-  "74c63bb10d9834b9": {
-   "imp": 0.56,
-   "ai": 0.97,
-   "ts": "2026-12-21T03:15:56.258125+00:00"
-  },
-  "351e3d90ea01168d": {
-   "imp": 0.97,
-   "ai": 0.45,
-   "ts": "2026-12-21T03:15:56.258125+00:00"
-  },
   "de9d64c662d4e4b1": {
    "imp": 1.27,
    "ai": 0.98,
@@ -22536,6 +22501,21 @@
    "imp": 0.03,
    "ai": 0.0,
    "ts": "2026-12-29T03:15:53.469348+00:00"
+  },
+  "8f6385c745cadd81": {
+   "imp": 0.95,
+   "ai": 0.36,
+   "ts": "2026-12-29T03:31:08.582873+00:00"
+  },
+  "47fc497577625911": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-29T03:31:08.582873+00:00"
+  },
+  "3391d5d1a91a4378": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-29T03:31:08.582873+00:00"
   }
  },
  "x_drafts": {
@@ -23351,6 +23331,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-29T03:15:53.469348+00:00"
+  },
+  "b9d825587d9b69dc": {
+   "headline": "AI companion app Tipsy Chat reaches $1 billion valuation",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+   "post": "Chinese AI companion app Tipsy Chat has doubled its valuation to over $1 billion in a recent funding round. The platform operates despite facing an application store restriction from Apple.",
+   "takes": [
+    "Tipsy Chat doubled its value to over $1 billion. Hard to see how companion apps hold that price once compute costs catch up.",
+    "Chinese companion app Tipsy Chat hit a $1 billion valuation. No mention of churn rates or daily active users in the round.",
+    "Tipsy Chat managed to double its valuation to over $1 billion in a funding round despite being barred by Apple. Whether that revenue holds outside domestic app stores remains unproven."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-29T03:31:08.582873+00:00"
   }
  }
 }
