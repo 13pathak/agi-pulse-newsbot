@@ -25,7 +25,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 48   # 20 + the Arena, launch demos, PC downloads, daily recap, what's hot and debates steps; a timeout would skip Save state
     steps:
+      # The branch as it is now, not as it was when this run was queued: a run that waited
+      # must see what the runs before it sent, or it sends a story twice and can't save.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:

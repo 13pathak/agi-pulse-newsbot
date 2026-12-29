@@ -50,3 +50,11 @@ cd "{other}" && echo tap > tap && git add tap && git commit -qm tap && git push 
     assert done.returncode == 0, done.stderr
     assert git(origin, "show", "main:state/state.json") == "new"
     assert git(origin, "show", "main:tap").strip() == "tap"
+
+
+def test_a_run_that_waited_starts_from_the_newest_state():
+    # Without a ref, checkout uses the commit from when the run was queued. A run that waited
+    # 23 minutes then missed newer state, hit a conflict on save, and its story went out twice.
+    steps = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))["jobs"]["run"]["steps"]
+    checkout = next(s for s in steps if s.get("uses", "").startswith("actions/checkout@"))
+    assert checkout.get("with", {}).get("ref") == "${{ github.ref_name }}"
