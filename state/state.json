@@ -1034,7 +1034,9 @@
   "1f1ea136f5372e52": "2026-12-28T23:31:33.520063+00:00",
   "ec02f16ea3e30c5a": "2026-12-28T23:46:14.357995+00:00",
   "e373df62bcd0fc94": "2026-12-29T00:01:27.423389+00:00",
-  "ea0e86a5c0491647": "2026-12-29T00:15:51.378177+00:00"
+  "ea0e86a5c0491647": "2026-12-29T00:15:51.378177+00:00",
+  "b5c43b929b430bf5": "2026-12-29T00:45:51.326722+00:00",
+  "652b64a2483b9d0d": "2026-12-29T00:45:51.326722+00:00"
  },
  "covered": [
   {
@@ -1630,11 +1632,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4132517649901063?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "AI labs enter drug discovery sector and seek proprietary data",
+   "ts": "2026-12-29T00:45:51.326722+00:00",
+   "importance": 7,
+   "decision": 1.7,
+   "support": 0.77,
+   "post": "Insilico Medicine stopped using the Claude AI model. Anthropic restricted external pre-training research for the next Claude Opus generation while exploring internal drug discovery projects. Anthropic, OpenAI and Google DeepMind are seeking proprietary biotech data.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4132570564486918?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-29",
-  "count": 4
+  "count": 5
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514008.html": {
@@ -5155,12 +5168,13 @@
   "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows": "2026-12-28T18:45:54.583837+00:00",
   "https://36kr.com/newsflashes/4132060254889730?f=rss": "2026-12-28T23:16:01.932980+00:00",
   "https://36kr.com/newsflashes/4132058512238087?f=rss": "2026-12-28T23:31:33.520063+00:00",
-  "https://36kr.com/newsflashes/4132517649901063?f=rss": "2026-12-28T23:46:14.357995+00:00"
+  "https://36kr.com/newsflashes/4132517649901063?f=rss": "2026-12-28T23:46:14.357995+00:00",
+  "https://36kr.com/newsflashes/4132570564486918?f=rss": "2026-12-29T00:45:51.326722+00:00"
  },
  "details_daily": {
   "date": "2026-12-29",
   "count": 0,
-  "takes": 4
+  "takes": 5
  },
  "triage": {
   "52885291321e7e47": {
@@ -22402,6 +22416,41 @@
    "imp": 0.28,
    "ai": 0.13,
    "ts": "2026-12-29T00:31:11.119401+00:00"
+  },
+  "b5c43b929b430bf5": {
+   "imp": 1.6,
+   "ai": 0.38,
+   "ts": "2026-12-29T00:45:51.326722+00:00"
+  },
+  "058bab52601343bb": {
+   "imp": 0.88,
+   "ai": 0.11,
+   "ts": "2026-12-29T00:45:51.326722+00:00"
+  },
+  "652b64a2483b9d0d": {
+   "imp": 1.7,
+   "ai": 0.98,
+   "ts": "2026-12-29T00:45:51.326722+00:00"
+  },
+  "620c23a35561d8cb": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-29T00:45:51.326722+00:00"
+  },
+  "09897e5178fbbf3c": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T00:45:51.326722+00:00"
+  },
+  "75ff50669a0dcdf7": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T00:45:51.326722+00:00"
+  },
+  "c609b31708ebe421": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T00:45:51.326722+00:00"
   }
  },
  "x_drafts": {
@@ -23178,6 +23227,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-28T23:46:14.357995+00:00"
+  },
+  "652b64a2483b9d0d": {
+   "headline": "AI labs enter drug discovery sector and seek proprietary data",
+   "url": "https://36kr.com/newsflashes/4132570564486918?f=rss",
+   "post": "Insilico Medicine stopped using the Claude AI model. Anthropic restricted external pre-training research for the next Claude Opus generation while exploring internal drug discovery projects. Anthropic, OpenAI and Google DeepMind are seeking proprietary biotech data.",
+   "takes": [
+    "Insilico Medicine dropped Claude while Anthropic started building internal drug projects. No word on how other biotech firms will react to the data grab.",
+    "Anthropic plans to build its own drugs while restricting external pre-training, though clinical bottlenecks in biotech remain unsolved.",
+    "Anthropic restricted external pre-training research and started its own drug projects. That shift puts supplier and rival in the same bracket."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-29T00:45:51.326722+00:00"
   }
  }
 }
