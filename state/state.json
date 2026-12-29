@@ -991,7 +991,10 @@
   "681a47a332373939": "2026-12-29T11:01:28.128696+00:00",
   "7c449d1c36cfd614": "2026-12-29T11:01:28.128696+00:00",
   "e982af81c0743605": "2026-12-29T11:01:28.128696+00:00",
-  "5fa257f7d2190aa9": "2026-12-29T11:01:28.128696+00:00"
+  "5fa257f7d2190aa9": "2026-12-29T11:01:28.128696+00:00",
+  "b00cd429ffa158ef": "2026-12-29T11:15:57.418879+00:00",
+  "f789405980984b6f": "2026-12-29T11:15:57.418879+00:00",
+  "3cfa6b357997deb7": "2026-12-29T11:15:57.418879+00:00"
  },
  "covered": [
   {
@@ -1719,11 +1722,22 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
    "category": "news"
+  },
+  {
+   "headline": "Investigation Details Megaspeed Routing Nvidia Chips to China",
+   "ts": "2026-12-29T11:15:57.418879+00:00",
+   "importance": 7,
+   "decision": 1.91,
+   "support": 0.95,
+   "post": "Internal records show Singaporean firm Megaspeed operated as a channel for American AI chips to China, The New York Times reported. Executive Alice Huang helped direct the flow of Nvidia processors through the obscure company.",
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-29",
-  "count": 23
+  "count": 24
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514193.html": {
@@ -4704,15 +4718,15 @@
  },
  "pending": [
   {
-   "id": "3cfa6b357997deb7",
+   "id": "711573dcb6334a91",
    "item": {
-    "id": "3cfa6b357997deb7",
-    "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-    "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-    "source": "The New York Times",
-    "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-    "snippet": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-    "published": "2026-12-29T10:01:05+00:00",
+    "id": "711573dcb6334a91",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "source": "The Verge",
+    "image": "",
+    "snippet": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+    "published": "2026-12-29T11:11:29+00:00",
     "images": true,
     "category": "news",
     "source_cap": 3
@@ -4720,21 +4734,19 @@
    "related": [],
    "importance": 7,
    "urgency": "timely",
-   "headline": "Investigation Details Megaspeed Routing Nvidia Chips to China",
-   "post": "Internal records show Singaporean firm Megaspeed operated as a channel for American AI chips to China, The New York Times reported. Executive Alice Huang helped direct the flow of Nvidia processors through the obscure company.",
-   "editor_note": "Verify whether the report alleges Megaspeed violated US export controls or faced formal regulatory enforcement actions.",
+   "headline": "Anthropic pulls Claude Desktop module after device inspection backlash",
+   "post": "Anthropic removed an undisclosed module from its Claude Desktop app following user backlash. Discovered by a developer, the Umber Finch module ran 153 native system queries to collect details about user PCs.",
+   "editor_note": "Verify Anthropic's stated reason for collecting the telemetry and whether the update has rolled out to all desktop platforms.",
    "tag": [
-    "Nvidia",
-    "Megaspeed",
-    "Alice Huang"
+    "Anthropic"
    ],
    "region": "global",
-   "support": 0.95,
-   "published_at": "2026-12-29T10:01:05+00:00",
-   "first_seen_at": "2026-12-29T10:45:57.877259+00:00",
-   "expires_at": "2026-12-30T22:01:05+00:00",
-   "decision": 1.91,
-   "priority": 7.624861,
+   "support": 0.96,
+   "published_at": "2026-12-29T11:11:29+00:00",
+   "first_seen_at": "2026-12-29T11:15:57.418879+00:00",
+   "expires_at": "2026-12-30T23:11:29+00:00",
+   "decision": 1.71,
+   "priority": 7.567929,
    "selection_reason": "Time-sensitive story"
   },
   {
@@ -4766,7 +4778,7 @@
    "first_seen_at": "2026-12-29T10:45:57.877259+00:00",
    "expires_at": "2026-12-30T22:10:57+00:00",
    "decision": 1.5,
-   "priority": 7.492762,
+   "priority": 7.501146,
    "selection_reason": "Time-sensitive story"
   }
  ],
@@ -5330,79 +5342,15 @@
   "https://36kr.com/newsflashes/4133089758832387?f=rss": "2026-12-29T09:31:36.158007+00:00",
   "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser": "2026-12-29T09:45:57.392150+00:00",
   "https://36kr.com/p/4133152528492289?f=rss": "2026-12-29T10:45:57.877259+00:00",
-  "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo": "2026-12-29T11:01:28.128696+00:00"
+  "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo": "2026-12-29T11:01:28.128696+00:00",
+  "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html": "2026-12-29T11:15:57.418879+00:00"
  },
  "details_daily": {
   "date": "2026-12-29",
   "count": 0,
-  "takes": 23
+  "takes": 24
  },
  "triage": {
-  "a1ceb8e3b2fe4f32": {
-   "imp": 0.85,
-   "ai": 0.5,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
-  "6f84eaaf8ec787a8": {
-   "imp": 0.27,
-   "ai": 0.25,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
-  "f6fc3c7dfbafc6e2": {
-   "imp": 1.56,
-   "ai": null,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
-  "9bb769ccdc7f40fe": {
-   "imp": 1.3,
-   "ai": null,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
-  "10a75159b30f628b": {
-   "imp": 1.75,
-   "ai": 0.93,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
-  "85824ae46f1e89c9": {
-   "imp": 0.16,
-   "ai": 0.27,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
-  "cf6946586fcff2cc": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
-  "94f46ca660ce834b": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
-  "f6b08b38e97fad92": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
-  "17a8629eb3f06860": {
-   "imp": 0.74,
-   "ai": 0.18,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
-  "7387c04368986ddc": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
-  "26822c74a77c4ebb": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
-  "edcccd58e2bdba0c": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-21T11:01:30.222350+00:00"
-  },
   "f412ef2cb4c50ff6": {
    "imp": 0.19,
    "ai": null,
@@ -22657,6 +22605,66 @@
    "imp": 0.1,
    "ai": 0.02,
    "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "5b7f49d95753d6bb": {
+   "imp": 0.07,
+   "ai": 0.02,
+   "ts": "2026-12-29T11:15:57.418879+00:00"
+  },
+  "711573dcb6334a91": {
+   "imp": 1.71,
+   "ai": null,
+   "ts": "2026-12-29T11:15:57.418879+00:00"
+  },
+  "b00cd429ffa158ef": {
+   "imp": 0.25,
+   "ai": null,
+   "ts": "2026-12-29T11:15:57.418879+00:00"
+  },
+  "f789405980984b6f": {
+   "imp": 0.05,
+   "ai": null,
+   "ts": "2026-12-29T11:15:57.418879+00:00"
+  },
+  "16054033c7ca1f03": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T11:15:57.418879+00:00"
+  },
+  "432b13c89db5b9f6": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T11:15:57.418879+00:00"
+  },
+  "272320653900d377": {
+   "imp": 0.35,
+   "ai": 0.04,
+   "ts": "2026-12-29T11:15:57.418879+00:00"
+  },
+  "0899590af0efa531": {
+   "imp": 0.18,
+   "ai": 0.02,
+   "ts": "2026-12-29T11:15:57.418879+00:00"
+  },
+  "53dac7a813971c98": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-29T11:15:57.418879+00:00"
+  },
+  "8ec58385672538b8": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-29T11:15:57.418879+00:00"
+  },
+  "227d258c77d8f726": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-29T11:15:57.418879+00:00"
+  },
+  "4cc10250f762371b": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-29T11:15:57.418879+00:00"
   }
  },
  "x_drafts": {
@@ -23589,6 +23597,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-29T11:01:28.128696+00:00"
+  },
+  "3cfa6b357997deb7": {
+   "headline": "Investigation Details Megaspeed Routing Nvidia Chips to China",
+   "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "post": "Internal records show Singaporean firm Megaspeed operated as a channel for American AI chips to China, The New York Times reported. Executive Alice Huang helped direct the flow of Nvidia processors through the obscure company.",
+   "takes": [
+    "Megaspeed routed Nvidia AI hardware to China through Singapore, according to internal documents. The missing piece is who supplied the chips to Megaspeed in the first place.",
+    "Megaspeed helped move Nvidia chips to China via Singapore, but how many GPUs actually bypassed US controls remains unproven.",
+    "Alice Huang turned Singaporean firm Megaspeed into a conduit for Nvidia AI chips to China. I doubt trade restrictions can stop chip smuggling when small shell companies in Southeast Asia can handle logistics without direct oversight."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-29T11:15:57.418879+00:00"
   }
  }
 }
