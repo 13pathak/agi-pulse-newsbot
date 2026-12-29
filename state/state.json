@@ -1,7 +1,5 @@
 {
  "seen": {
-  "cfa51d3baa946555": "2026-12-22T08:45:53.281646+00:00",
-  "7e9f4ab21648cfbe": "2026-12-22T08:45:53.281646+00:00",
   "31d7ff0dd0027e2e": "2026-12-22T09:01:32.644238+00:00",
   "c0d521ade57bdd08": "2026-12-22T09:01:32.644238+00:00",
   "3b4c31829616425f": "2026-12-22T09:16:01.865534+00:00",
@@ -1004,7 +1002,9 @@
   "269ef55dc485b020": "2026-12-29T08:31:17.676298+00:00",
   "40c1be5746f1143c": "2026-12-29T08:31:17.676298+00:00",
   "2fe70a612e191047": "2026-12-29T08:31:17.676298+00:00",
-  "4d47cb75afc519da": "2026-12-29T08:31:17.676298+00:00"
+  "4d47cb75afc519da": "2026-12-29T08:31:17.676298+00:00",
+  "f221a9abf2e2e585": "2026-12-29T08:46:11.374435+00:00",
+  "bf31382df9683831": "2026-12-29T08:46:11.374435+00:00"
  },
  "covered": [
   {
@@ -1699,25 +1699,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4132976730662403?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "InclusionAI introduces LLaDA3.0-Live speech model",
+   "ts": "2026-12-29T08:46:11.374435+00:00",
+   "importance": 8,
+   "decision": 1.52,
+   "support": 0.85,
+   "post": "InclusionAI has released LLaDA3.0-Live, an open-source full-duplex speech-to-speech model featuring a 7.9B parameter mixture-of-experts language backbone. The model achieves a 94.3 score on the Conversational Dynamics benchmark with 600 ms interruption latency.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.44721",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-29",
-  "count": 16
+  "count": 17
  },
  "pages": {
-  "https://www.qbitai.com/2026/12/514115.html": {
-   "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-   "desc": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://www.qbitai.com/2026/12/514127.html": {
-   "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-   "desc": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/12/514193.html": {
    "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
    "desc": "用更少的Token，兑现更强的智能。",
@@ -4683,9 +4682,54 @@
    "desc": "“Agent一天，地上一年”",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://huggingface.co/facebook/stem-fission": {
+   "card": "Stem Fission Stem Fission is a music source separation model. It takes a song and splits it into vocals, bass, drums, and other instruments. At the time of release, it's state-of-the-art, providing extremely high quality results. Human listeners rate the quality of its outputs just as highly as ground truth stems (on average). This repository contains the weights of three models. The inference code is at facebookresearch/stem-fission. Usage bash pip install git+https://github.com/facebookresearch/stem-fission stem-fission song.wav The weights are downloaded on first use. License The code and the weights are released under the MIT license. The weights of the audio encoders ( stem-fission- -encoder- .pt ) are derived from PupuM2D and are also covered by its MIT license. Citation If you use Stem Fission in your research, please cite the paper: bibtex @misc{dunn2026stemfissionsourceseparation, title={Stem Fission: Source Separation Using Pre-learned Embeddings}, author={Reuben Dunn and Labinot Polisi and Zhentian Qian and Jiahui Cheng and Gene-Ping Yang}, year={2026}, eprint={2612.27694}, archivePrefix={arXiv}, primaryClass={cs.LG}, url={https://arxiv.org/abs/2612.27694}, }"
+  },
+  "https://www.qbitai.com/2026/12/520025.html": {
+   "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+   "desc": "国产算力快速适配",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "c23014ebce97ad70",
+   "item": {
+    "id": "c23014ebce97ad70",
+    "title": "facebook releases stem-fission on Hugging Face",
+    "url": "https://huggingface.co/facebook/stem-fission",
+    "source": "Hugging Face Models",
+    "kind": "model",
+    "snippet": "Open model facebook/stem-fission by facebook. Task: audio-to-audio. Likes: 67. Model card: Stem Fission Stem Fission is a music source separation model. It takes a song and splits it into vocals, bass, drums, and other instruments. At the time of release, it's state-of-the-art, providing extremely high quality results. Human listeners rate the quality of its outputs just as highly as ground truth stems (on average). This repository contains the weights of three models. The inference code is at facebookresearch/stem-fission. Usage bash pip install git+https://github.com/facebookresearch/stem-fission stem-fission song.wav The weights are downloaded on first use. License The code and the weights are released under the MIT license. The weights of the audio encoders ( stem-fission- -encoder- .pt ) are derived from PupuM2D and are also covered by its MIT license. Citation If you use Stem Fission in your research, please cite the paper: bibtex @misc{dunn2026stemfissionsourceseparation, title={Stem Fission: Source Separation Using Pre-learned Embeddings}, author={Reuben Dunn and Labinot Polisi and Zhentian Qian and Jiahui Cheng and Gene-Ping Yang}, year={2026}, eprint={2612.27694}, archivePrefix={arXiv}, primaryClass={cs.LG}, url={https://arxiv.org/abs/2612.27694}, }",
+    "published": "2026-12-24T07:45:33+00:00",
+    "trend": 53,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/facebook/stem-fission.png",
+    "images": true,
+    "category": "model",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "timely",
+   "headline": "Meta releases Stem Fission audio separation model",
+   "post": "Meta has released Stem Fission, an open model that separates songs into vocals, bass, drums, and other instruments. The code and weights are available under the MIT license.",
+   "editor_note": "Confirm that all three model weights and inference code are accessible in the primary repository.",
+   "tag": [
+    "Meta",
+    "Reuben Dunn"
+   ],
+   "region": "global",
+   "support": 0.8,
+   "published_at": "2026-12-24T07:45:33+00:00",
+   "first_seen_at": "2026-12-29T08:46:11.374435+00:00",
+   "expires_at": "2026-12-31T07:45:33+00:00",
+   "decision": 1.38,
+   "priority": 6.239698,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1": "2026-12-14T10:45:50.704280+00:00",
@@ -5239,54 +5283,15 @@
   "https://analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks": "2026-12-29T07:31:12.136623+00:00",
   "https://36kr.com/newsflashes/4132983757579782?f=rss": "2026-12-29T08:01:23.451200+00:00",
   "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html": "2026-12-29T08:16:02.988028+00:00",
-  "https://36kr.com/newsflashes/4132976730662403?f=rss": "2026-12-29T08:31:17.676298+00:00"
+  "https://36kr.com/newsflashes/4132976730662403?f=rss": "2026-12-29T08:31:17.676298+00:00",
+  "https://arxiv.org/abs/2612.44721": "2026-12-29T08:46:11.374435+00:00"
  },
  "details_daily": {
   "date": "2026-12-29",
   "count": 0,
-  "takes": 16
+  "takes": 17
  },
  "triage": {
-  "e937463f628b2acd": {
-   "imp": 0.25,
-   "ai": 0.7,
-   "ts": "2026-12-21T08:45:57.981815+00:00"
-  },
-  "62ab269877a4e295": {
-   "imp": 0.25,
-   "ai": 0.05,
-   "ts": "2026-12-21T08:45:57.981815+00:00"
-  },
-  "a0a7b1b89d227a6c": {
-   "imp": 1.93,
-   "ai": 0.99,
-   "ts": "2026-12-21T08:45:57.981815+00:00"
-  },
-  "7ab584e134b21193": {
-   "imp": 1.12,
-   "ai": null,
-   "ts": "2026-12-21T08:45:57.981815+00:00"
-  },
-  "aab088152c3df41e": {
-   "imp": 1.09,
-   "ai": null,
-   "ts": "2026-12-21T08:45:57.981815+00:00"
-  },
-  "90c7f65349354f4c": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-21T08:45:57.981815+00:00"
-  },
-  "cbaf81731c4081b8": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-21T08:45:57.981815+00:00"
-  },
-  "d624a9abbf136900": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-21T08:45:57.981815+00:00"
-  },
   "bc28977e89aa5d4b": {
    "imp": 1.56,
    "ai": 0.97,
@@ -22486,6 +22491,51 @@
    "imp": 0.8,
    "ai": 0.98,
    "ts": "2026-12-29T08:31:17.676298+00:00"
+  },
+  "ec461148d4585609": {
+   "imp": 0.05,
+   "ai": 0.02,
+   "ts": "2026-12-29T08:46:11.374435+00:00"
+  },
+  "bf31382df9683831": {
+   "imp": 1.52,
+   "ai": null,
+   "ts": "2026-12-29T08:46:11.374435+00:00"
+  },
+  "c23014ebce97ad70": {
+   "imp": 1.38,
+   "ai": null,
+   "ts": "2026-12-29T08:46:11.374435+00:00"
+  },
+  "f221a9abf2e2e585": {
+   "imp": 1.87,
+   "ai": 0.99,
+   "ts": "2026-12-29T08:46:11.374435+00:00"
+  },
+  "e35f4bd01305cd69": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-29T08:46:11.374435+00:00"
+  },
+  "d6b11c7d9a2282b0": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-29T08:46:11.374435+00:00"
+  },
+  "8de3df7aa1321fcf": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-29T08:46:11.374435+00:00"
+  },
+  "680f55bc1fb44cb9": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-29T08:46:11.374435+00:00"
+  },
+  "701d04bb5b9a6061": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-29T08:46:11.374435+00:00"
   }
  },
  "x_drafts": {
@@ -23379,6 +23429,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-29T08:31:17.676298+00:00"
+  },
+  "bf31382df9683831": {
+   "headline": "InclusionAI introduces LLaDA3.0-Live speech model",
+   "url": "https://arxiv.org/abs/2612.44721",
+   "post": "InclusionAI has released LLaDA3.0-Live, an open-source full-duplex speech-to-speech model featuring a 7.9B parameter mixture-of-experts language backbone. The model achieves a 94.3 score on the Conversational Dynamics benchmark with 600 ms interruption latency.",
+   "takes": [
+    "LLaDA3.0-Live pairs a streaming audio encoder with a 7.9B mixture-of-experts backbone. Memory overhead during live duplex calls remains unclear.",
+    "LLaDA3.0-Live achieves 990 ms resumption latency on the Conversational Dynamics benchmark while managing real-time full duplex dialogue.",
+    "Talker achieves about 10 ms first-frame latency in LLaDA3.0-Live, though compute costs for the full system are unlisted."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44721.png",
+   "ts": "2026-12-29T08:46:11.374435+00:00"
   }
  }
 }
