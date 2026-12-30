@@ -972,7 +972,8 @@
   "f37680fa5f65c0cb": "2026-12-30T05:16:01.959131+00:00",
   "542e7faa0532fdad": "2026-12-30T05:16:01.959131+00:00",
   "1c693f7bfdbe7bec": "2026-12-30T05:16:01.959131+00:00",
-  "0abf342a73b08b34": "2026-12-30T05:16:01.959131+00:00"
+  "0abf342a73b08b34": "2026-12-30T05:16:01.959131+00:00",
+  "ae3c53ac8845b969": "2026-12-30T05:31:09.326513+00:00"
  },
  "covered": [
   {
@@ -1733,11 +1734,22 @@
    "source": "Financial Times",
    "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
    "category": "news"
+  },
+  {
+   "headline": "NITI Aayog official calls for AI user monitoring limits",
+   "ts": "2026-12-30T05:31:09.326513+00:00",
+   "importance": 8,
+   "decision": 0.85,
+   "support": 0.98,
+   "post": "Frontier AI developers need clear limits on user monitoring, consent rules and independent oversight, according to NITI Aayog distinguished fellow Debjani Ghosh.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/technology/frontier-ai-labs-need-clear-limits-on-user-monitoring-independent-oversight-debjani-ghosh-11798607750883.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-30",
-  "count": 13
+  "count": 14
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514239.html": {
@@ -4760,8 +4772,44 @@
    "first_seen_at": "2026-12-30T05:16:01.959131+00:00",
    "expires_at": "2026-12-31T17:00:13+00:00",
    "decision": 1.37,
-   "priority": 8.449344,
+   "priority": 8.458096,
    "selection_reason": "Time-sensitive story"
+  },
+  {
+   "id": "0dcc0d3d604a05d8",
+   "item": {
+    "id": "0dcc0d3d604a05d8",
+    "title": "When Agents Can Rewrite Model Weights",
+    "url": "https://arxiv.org/abs/2612.44245",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Authors: Yutao Sun, Yue Xu, Mingshuai Chen. Upvotes: 23. Abstract: Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.",
+    "published": "2026-12-30T00:00:00+00:00",
+    "upvotes": 23,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44245.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "New paper examines agents rewriting model weights directly",
+   "post": "A new research paper finds that gradient-free coding agents can improve model performance by directly editing model weights to control formats and repair training faults.",
+   "editor_note": "Check model versions and benchmarks cited in the paper abstract, including MATH-500 results and weight-editing success rates.",
+   "tag": [
+    "Yutao Sun",
+    "Yue Xu",
+    "Mingshuai Chen"
+   ],
+   "region": "global",
+   "support": 0.91,
+   "published_at": "2026-12-30T00:00:00+00:00",
+   "first_seen_at": "2026-12-30T05:31:09.326513+00:00",
+   "expires_at": "2027-01-03T00:00:00+00:00",
+   "decision": 1.12,
+   "priority": 6.815841,
+   "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
@@ -5346,124 +5394,15 @@
   "https://36kr.com/newsflashes/4134148167230976?f=rss": "2026-12-30T04:32:12.342063+00:00",
   "https://arxiv.org/abs/2612.45409": "2026-12-30T04:47:14.765176+00:00",
   "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614": "2026-12-30T05:01:46.075563+00:00",
-  "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1": "2026-12-30T05:16:01.959131+00:00"
+  "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1": "2026-12-30T05:16:01.959131+00:00",
+  "https://www.livemint.com/technology/frontier-ai-labs-need-clear-limits-on-user-monitoring-independent-oversight-debjani-ghosh-11798607750883.html": "2026-12-30T05:31:09.326513+00:00"
  },
  "details_daily": {
   "date": "2026-12-30",
   "count": 0,
-  "takes": 13
+  "takes": 14
  },
  "triage": {
-  "0ca9333e94f2a839": {
-   "imp": 1.4,
-   "ai": 0.99,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "802a3c60395aaf86": {
-   "imp": 1.12,
-   "ai": 0.56,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "830e1390f41f8e46": {
-   "imp": 2.15,
-   "ai": 0.99,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "07c13808b32da948": {
-   "imp": 1.19,
-   "ai": 0.83,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "95a1df4cbf53caf9": {
-   "imp": 1.99,
-   "ai": 0.99,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "8ec1130b4437c850": {
-   "imp": 0.09,
-   "ai": 0.05,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "49482b2fff2d788c": {
-   "imp": 1.62,
-   "ai": 0.99,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "c5c982d9c37666b7": {
-   "imp": 1.98,
-   "ai": 0.99,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "a2e54b41ad3abef6": {
-   "imp": 0.74,
-   "ai": 0.95,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "5c515c4dcd43ba9e": {
-   "imp": 1.45,
-   "ai": 0.97,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "e003171083211f2a": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "79a594c722f53ec0": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "f0baac979218534d": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "50bb5e9e328f6ac1": {
-   "imp": 0.14,
-   "ai": 0.01,
-   "ts": "2026-12-22T05:16:18.247061+00:00"
-  },
-  "3baa91cf5df96d30": {
-   "imp": 2.16,
-   "ai": 0.58,
-   "ts": "2026-12-22T05:31:06.953059+00:00"
-  },
-  "d9a4fd7067c99e4e": {
-   "imp": 0.49,
-   "ai": 0.87,
-   "ts": "2026-12-22T05:31:06.953059+00:00"
-  },
-  "cc9215d324410766": {
-   "imp": 1.07,
-   "ai": 0.25,
-   "ts": "2026-12-22T05:31:06.953059+00:00"
-  },
-  "076b8047e66c2924": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-22T05:31:06.953059+00:00"
-  },
-  "7d90ee00cfc32f07": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-22T05:31:06.953059+00:00"
-  },
-  "11bae394fb2c580e": {
-   "imp": 1.02,
-   "ai": 0.51,
-   "ts": "2026-12-22T05:31:06.953059+00:00"
-  },
-  "fcf7c198c93bad22": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-22T05:31:06.953059+00:00"
-  },
-  "14e96960a6f55f89": {
-   "imp": 0.08,
-   "ai": 0.01,
-   "ts": "2026-12-22T05:31:06.953059+00:00"
-  },
   "5f6c9d2d27268557": {
    "imp": 1.88,
    "ai": 0.99,
@@ -22453,6 +22392,41 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-30T05:16:01.959131+00:00"
+  },
+  "ae3c53ac8845b969": {
+   "imp": 0.85,
+   "ai": 0.97,
+   "ts": "2026-12-30T05:31:09.326513+00:00"
+  },
+  "0dcc0d3d604a05d8": {
+   "imp": 1.12,
+   "ai": null,
+   "ts": "2026-12-30T05:31:09.326513+00:00"
+  },
+  "b5109c8b6f4ee919": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-30T05:31:09.326513+00:00"
+  },
+  "ea285da5f80a64ec": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-30T05:31:09.326513+00:00"
+  },
+  "3271f8e80d110f2e": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-30T05:31:09.326513+00:00"
+  },
+  "b930701f02daf51c": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-30T05:31:09.326513+00:00"
+  },
+  "ead3c4ade7fd927f": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-30T05:31:09.326513+00:00"
   }
  },
  "x_drafts": {
@@ -23394,6 +23368,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-30T05:16:01.959131+00:00"
+  },
+  "ae3c53ac8845b969": {
+   "headline": "NITI Aayog official calls for AI user monitoring limits",
+   "url": "https://www.livemint.com/technology/frontier-ai-labs-need-clear-limits-on-user-monitoring-independent-oversight-debjani-ghosh-11798607750883.html",
+   "post": "Frontier AI developers need clear limits on user monitoring, consent rules and independent oversight, according to NITI Aayog distinguished fellow Debjani Ghosh.",
+   "takes": [
+    "Anthropic tested a fraud module on under 10% of Claude accounts. No independent audit confirmed what the deleted data actually contained.",
+    "Anthropic pulled a monitoring module from Claude Desktop. Wonder how many users noticed before they admitted the test ran too broad.",
+    "Anthropic deleted data from a Claude test that ran until December 27, but oversight remains purely internal."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-30T05:31:09.326513+00:00"
   }
  }
 }
