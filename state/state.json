@@ -1,7 +1,5 @@
 {
  "seen": {
-  "b1133b2791e9dc8d": "2026-12-23T06:01:22.231772+00:00",
-  "571b5c042ff9d231": "2026-12-23T06:01:22.231772+00:00",
   "09ade1ab9e38e1de": "2026-12-23T06:15:51.342460+00:00",
   "d2465bb585c10fb3": "2026-12-23T06:15:51.342460+00:00",
   "cab61e0c8621c93d": "2026-12-23T06:15:51.342460+00:00",
@@ -971,7 +969,8 @@
   "e1b55f099a53b383": "2026-12-30T06:01:19.096421+00:00",
   "780939bc43b5f654": "2026-12-30T06:01:19.096421+00:00",
   "8c8c9ba765933d23": "2026-12-30T06:01:19.096421+00:00",
-  "3c9790a6c14022f5": "2026-12-30T06:01:19.096421+00:00"
+  "3c9790a6c14022f5": "2026-12-30T06:01:19.096421+00:00",
+  "0dcc0d3d604a05d8": "2026-12-30T06:15:51.302024+00:00"
  },
  "covered": [
   {
@@ -1732,11 +1731,22 @@
    "source": "Financial Times",
    "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
    "category": "news"
+  },
+  {
+   "headline": "New paper examines agents rewriting model weights directly",
+   "ts": "2026-12-30T06:15:51.302024+00:00",
+   "importance": 7,
+   "decision": 1.12,
+   "support": 0.91,
+   "post": "A new research paper finds that gradient-free coding agents can improve model performance by directly editing model weights to control formats and repair training faults.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.44245",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-30",
-  "count": 16
+  "count": 17
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514239.html": {
@@ -4715,44 +4725,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "0dcc0d3d604a05d8",
-   "item": {
-    "id": "0dcc0d3d604a05d8",
-    "title": "When Agents Can Rewrite Model Weights",
-    "url": "https://arxiv.org/abs/2612.44245",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Authors: Yutao Sun, Yue Xu, Mingshuai Chen. Upvotes: 23. Abstract: Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.",
-    "published": "2026-12-30T00:00:00+00:00",
-    "upvotes": 23,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44245.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "New paper examines agents rewriting model weights directly",
-   "post": "A new research paper finds that gradient-free coding agents can improve model performance by directly editing model weights to control formats and repair training faults.",
-   "editor_note": "Check model versions and benchmarks cited in the paper abstract, including MATH-500 results and weight-editing success rates.",
-   "tag": [
-    "Yutao Sun",
-    "Yue Xu",
-    "Mingshuai Chen"
-   ],
-   "region": "global",
-   "support": 0.91,
-   "published_at": "2026-12-30T00:00:00+00:00",
-   "first_seen_at": "2026-12-30T05:31:09.326513+00:00",
-   "expires_at": "2027-01-03T00:00:00+00:00",
-   "decision": 1.12,
-   "priority": 6.842024,
-   "selection_reason": "Editorial importance; waiting 0.5h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1": "2026-12-14T10:45:50.704280+00:00",
@@ -5338,54 +5311,15 @@
   "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1": "2026-12-30T05:16:01.959131+00:00",
   "https://www.livemint.com/technology/frontier-ai-labs-need-clear-limits-on-user-monitoring-independent-oversight-debjani-ghosh-11798607750883.html": "2026-12-30T05:31:09.326513+00:00",
   "https://www.indiatoday.in/technology/news/story/andhra-pradesh-launches-ai-living-labs-offers-nvidia-h100-gpus-at-rs-100hr-3071428-2026-12-30": "2026-12-30T05:45:49.640480+00:00",
-  "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1": "2026-12-30T06:01:19.096421+00:00"
+  "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1": "2026-12-30T06:01:19.096421+00:00",
+  "https://arxiv.org/abs/2612.44245": "2026-12-30T06:15:51.302024+00:00"
  },
  "details_daily": {
   "date": "2026-12-30",
   "count": 0,
-  "takes": 16
+  "takes": 17
  },
  "triage": {
-  "1c699250e3238959": {
-   "imp": 1.01,
-   "ai": 0.87,
-   "ts": "2026-12-22T06:01:24.881840+00:00"
-  },
-  "071d8846ea6af73b": {
-   "imp": 0.58,
-   "ai": 0.94,
-   "ts": "2026-12-22T06:01:24.881840+00:00"
-  },
-  "df8b9852d0f44a0f": {
-   "imp": 0.39,
-   "ai": 0.9,
-   "ts": "2026-12-22T06:01:24.881840+00:00"
-  },
-  "4fb247a58887fa48": {
-   "imp": 0.22,
-   "ai": 0.92,
-   "ts": "2026-12-22T06:01:24.881840+00:00"
-  },
-  "a4a57ef1aefe3b70": {
-   "imp": 0.99,
-   "ai": 0.98,
-   "ts": "2026-12-22T06:01:24.881840+00:00"
-  },
-  "c92460021847203b": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-22T06:01:24.881840+00:00"
-  },
-  "5d944e4faedb9ec3": {
-   "imp": 0.07,
-   "ai": 0.03,
-   "ts": "2026-12-22T06:01:24.881840+00:00"
-  },
-  "0ff225a7fe2106cf": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-22T06:01:24.881840+00:00"
-  },
   "eaefc8db30cc3743": {
    "imp": 0.63,
    "ai": 0.78,
@@ -22435,6 +22369,21 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-30T06:01:19.096421+00:00"
+  },
+  "d21b2881b8497da1": {
+   "imp": 0.51,
+   "ai": 0.27,
+   "ts": "2026-12-30T06:15:51.302024+00:00"
+  },
+  "07dda12a7b621d3a": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-30T06:15:51.302024+00:00"
+  },
+  "eb489dbfe31d03a0": {
+   "imp": 0.16,
+   "ai": 0.03,
+   "ts": "2026-12-30T06:15:51.302024+00:00"
   }
  },
  "x_drafts": {
@@ -23376,6 +23325,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-30T06:01:19.096421+00:00"
+  },
+  "0dcc0d3d604a05d8": {
+   "headline": "New paper examines agents rewriting model weights directly",
+   "url": "https://arxiv.org/abs/2612.44245",
+   "post": "A new research paper finds that gradient-free coding agents can improve model performance by directly editing model weights to control formats and repair training faults.",
+   "takes": [
+    "Agents editing Qwen3.5 checkpoints retain 96.6% of newly correct answers while curbing repetition on a single output row. That retention rate sounds solid until compared with the raw cost of running 48 matched editing sessions.",
+    "Four agents editing Qwen3.5 checkpoints enforce rules and curb repetition while keeping 96.6% of newly correct answers, though true reasoning skills do not follow.",
+    "Four agents tested on Qwen3.5 checkpoints show scores climbing from GPT-5.6 to GPT-6. No compute costs or runtime specs are provided."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44245.png",
+   "ts": "2026-12-30T06:15:51.302024+00:00"
   }
  }
 }
