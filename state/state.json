@@ -1,11 +1,5 @@
 {
  "seen": {
-  "2daae5acde68789f": "2026-12-23T11:15:55.508248+00:00",
-  "11f9488f35daf578": "2026-12-23T11:15:55.508248+00:00",
-  "a38e075240007480": "2026-12-23T11:15:55.508248+00:00",
-  "dfda706a2dda8188": "2026-12-23T11:31:08.722730+00:00",
-  "d4eb7ce15f597047": "2026-12-23T11:31:08.722730+00:00",
-  "c4cefadba732f262": "2026-12-23T11:31:08.722730+00:00",
   "7753eba604bebd2c": "2026-12-23T11:45:54.912628+00:00",
   "a2629c19bb6f43d2": "2026-12-23T11:45:54.912628+00:00",
   "ebe041a50296e7c2": "2026-12-23T11:45:54.912628+00:00",
@@ -958,7 +952,10 @@
   "e8977eeef4ffbfd7": "2026-12-30T11:15:53.125390+00:00",
   "81ef624a07792b21": "2026-12-30T11:15:53.125390+00:00",
   "5388d06b5e6b72a4": "2026-12-30T11:15:53.125390+00:00",
-  "0be7921f087935d3": "2026-12-30T11:15:53.125390+00:00"
+  "0be7921f087935d3": "2026-12-30T11:15:53.125390+00:00",
+  "72f6cb1a4561f09d": "2026-12-30T11:31:13.363105+00:00",
+  "e3325e4b4492ed4b": "2026-12-30T11:31:13.363105+00:00",
+  "50f31988deadaf0c": "2026-12-30T11:31:13.363105+00:00"
  },
  "covered": [
   {
@@ -1653,11 +1650,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4134594820892164?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Tata Power reports 3.8 GW data centre energy pipeline",
+   "ts": "2026-12-30T11:31:13.363105+00:00",
+   "importance": 8,
+   "decision": 2.08,
+   "support": 0.69,
+   "post": "Tata Power has built a pipeline of over 3.8 GW in data centre opportunities across power, transmission and renewable energy. The pipeline involves 20 domestic and global operators across 29 active workstreams in India.",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/tata-power-eyes-38-gw-data-centre-opportunities-across-power-transmission-renewables",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-30",
-  "count": 24
+  "count": 25
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514312.html": {
@@ -4634,122 +4642,42 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "124e8a9ddc1dcc52",
+   "item": {
+    "id": "124e8a9ddc1dcc52",
+    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+    "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+    "source": "The Decoder",
+    "image": "",
+    "snippet": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 appeared first on The Decoder .",
+    "published": "2026-12-30T11:21:33+00:00",
+    "images": true,
+    "category": "news",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 8,
+   "urgency": "timely",
+   "headline": "Anthropic modifies Zero Data Retention policy for Claude Opus 5.6",
+   "post": "Anthropic now stores Claude Opus 5.6 prompts and responses for 30 days by default despite Zero Data Retention agreements. The company states the retention is necessary to prevent targeted jailbreaks, espionage and data extortion.",
+   "editor_note": "Verify if this 30-day default retention applies to all enterprise tiers or specific deployment options under ZDR agreements.",
+   "tag": [
+    "Anthropic"
+   ],
+   "region": "global",
+   "support": 0.96,
+   "published_at": "2026-12-30T11:21:33+00:00",
+   "first_seen_at": "2026-12-30T11:31:13.363105+00:00",
+   "expires_at": "2026-12-31T23:21:33+00:00",
+   "decision": 1.94,
+   "priority": 8.642189,
+   "selection_reason": "Time-sensitive story"
+  }
+ ],
  "details_queue": [],
  "details_done": {
-  "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1": "2026-12-14T10:45:50.704280+00:00",
-  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": "2026-12-14T12:15:49.887521+00:00",
-  "https://36kr.com/newsflashes/4112074762897157?f=rss": "2026-12-14T13:16:07.331167+00:00",
-  "https://inc42.com/buzz/openai-apac-md-kiran-mani-quits-within-six-months-of-joining": "2026-12-14T14:31:19.548622+00:00",
-  "https://inc42.com/buzz/a-faster-route-to-scale-antler-backed-onecaps-founder-on-selling-to-melento": "2026-12-14T14:46:33.628263+00:00",
-  "https://36kr.com/newsflashes/4112197033756162?f=rss": "2026-12-14T15:16:04.585785+00:00",
-  "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips": "2026-12-14T15:31:11.373903+00:00",
-  "https://www.businessinsider.com/meta-project-vellum-ai-training-books-without-paying-authors-2026-12": "2026-12-14T16:06:25.447753+00:00",
-  "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology": "2026-12-14T17:01:25.547058+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says": "2026-12-14T17:15:54.721143+00:00",
-  "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today": "2026-12-14T17:31:08.939980+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-14/ai-agent-instinct-adds-text-to-book-support-for-booking-expedia-hotels": "2026-12-14T18:01:20.286598+00:00",
-  "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists": "2026-12-14T18:15:51.434656+00:00",
-  "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr": "2026-12-14T18:31:18.646484+00:00",
-  "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": "2026-12-14T18:46:09.190220+00:00",
-  "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": "2026-12-14T19:01:36.817042+00:00",
-  "https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai": "2026-12-14T19:15:55.877806+00:00",
-  "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video": "2026-12-14T19:31:11.801180+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk": "2026-12-14T19:45:50.712602+00:00",
-  "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html": "2026-12-14T20:01:30.257875+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely": "2026-12-14T20:15:48.288300+00:00",
-  "https://claude.com/resources/articles/auto-model-router": "2026-12-14T20:31:08.755799+00:00",
-  "https://claude.com/resources/articles/make-widgets": "2026-12-14T21:01:21.979995+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab": "2026-12-14T21:31:04.730052+00:00",
-  "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse": "2026-12-14T22:01:24.592440+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project": "2026-12-14T22:16:05.350553+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region": "2026-12-14T22:31:10.615951+00:00",
-  "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1": "2026-12-14T22:46:25.362095+00:00",
-  "https://huggingface.co/blog/ibm-research/programmatic-inference": "2026-12-14T23:01:21.031922+00:00",
-  "https://36kr.com/newsflashes/4112650320512768?f=rss": "2026-12-14T23:15:50.759008+00:00",
-  "https://36kr.com/newsflashes/4112217895667461?f=rss": "2026-12-14T23:31:25.444613+00:00",
-  "https://elevenlabs.io/blog/eleven-dubbing-v2-5": "2026-12-15T00:01:28.579756+00:00",
-  "https://36kr.com/newsflashes/4112720939648772?f=rss": "2026-12-15T00:15:54.025254+00:00",
-  "https://36kr.com/newsflashes/4112747519559427?f=rss": "2026-12-15T00:31:05.487874+00:00",
-  "https://www.theinformation.com/briefings/cloudflare-announces-8-6-billion-deal-unnamed-customer": "2026-12-15T00:46:01.068312+00:00",
-  "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12": "2026-12-15T01:15:50.391636+00:00",
-  "https://36kr.com/newsflashes/4112822125381124?f=rss": "2026-12-15T01:45:45.276424+00:00",
-  "https://36kr.com/p/4112828030043906?f=rss": "2026-12-15T02:15:57.302283+00:00",
-  "https://36kr.com/newsflashes/4112872091961089?f=rss": "2026-12-15T02:31:04.434842+00:00",
-  "https://36kr.com/newsflashes/4112881159505672?f=rss": "2026-12-15T02:45:50.997996+00:00",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre/articleshow/136744759.cms": "2026-12-15T03:01:32.731947+00:00",
-  "https://36kr.com/newsflashes/4112909779158529?f=rss": "2026-12-15T03:15:52.606774+00:00",
-  "https://arxiv.org/abs/2612.18501": "2026-12-15T04:01:20.635176+00:00",
-  "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html": "2026-12-15T05:01:19.918225+00:00",
-  "https://36kr.com/newsflashes/4113021293987335?f=rss": "2026-12-15T05:16:02.510038+00:00",
-  "https://www.leiphone.com/category/industrynews/goQtpZFHRVAwdb7j.html": "2026-12-15T05:31:08.325236+00:00",
-  "https://36kr.com/newsflashes/4113043903366919?f=rss": "2026-12-15T05:45:48.781638+00:00",
-  "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?mod=rss_Technology": "2026-12-15T06:01:18.353524+00:00",
-  "https://arxiv.org/abs/2612.20313": "2026-12-15T06:15:52.205186+00:00",
-  "https://36kr.com/newsflashes/4113106175247874?f=rss": "2026-12-15T06:31:06.763099+00:00",
-  "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video": "2026-12-15T07:01:24.342258+00:00",
-  "https://36kr.com/newsflashes/4113162590635782?f=rss": "2026-12-15T07:31:09.411450+00:00",
-  "https://entrackr.com/snippets/ian-alpha-fund-invests-rs-25-cr-in-enterprise-ai-startup-humanizetechai-12910822": "2026-12-15T07:46:00.164484+00:00",
-  "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia": "2026-12-15T08:15:54.894701+00:00",
-  "https://36kr.com/newsflashes/4113226352461312?f=rss": "2026-12-15T08:31:06.819231+00:00",
-  "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm": "2026-12-15T09:01:26.115863+00:00",
-  "https://www.theinformation.com/briefings/lawmakers-press-mercor-surge-others-china-business": "2026-12-15T09:15:56.545692+00:00",
-  "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech": "2026-12-15T09:31:07.658483+00:00",
-  "https://36kr.com/newsflashes/4113277495740169?f=rss": "2026-12-15T09:45:55.308510+00:00",
-  "https://www.leiphone.com/category/industrynews/0V5l2mTuPHPaBVeb.html": "2026-12-15T10:01:35.788948+00:00",
-  "https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips": "2026-12-15T11:01:27.683802+00:00",
-  "https://36kr.com/newsflashes/4113405008054019?f=rss": "2026-12-15T11:46:00.522072+00:00",
-  "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html": "2026-12-15T12:01:24.994790+00:00",
-  "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android": "2026-12-15T18:31:33.937557+00:00",
-  "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1": "2026-12-15T18:31:33.937557+00:00",
-  "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": "2026-12-15T18:45:57.043363+00:00",
-  "https://www.livemint.com/technology/google-launches-new-gemini-agent-to-manage-emails-plan-trips-and-handle-daily-tasks-how-the-new-ai-assistant-works-11797336555004.html": "2026-12-15T18:48:48.364577+00:00",
-  "https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec": "2026-12-15T18:48:48.364577+00:00",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/uk-orders-meta-to-let-rival-ai-agents-on-whatsapp/articleshow/136764161.cms": "2026-12-15T19:01:46.346064+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-15/irregular-triples-valuation-to-1-5-billion-in-fundraising": "2026-12-15T19:01:46.346064+00:00",
-  "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": "2026-12-15T19:16:20.623679+00:00",
-  "https://openai.com/business/customer-stories/meesho-code-review-codex": "2026-12-15T19:16:20.623679+00:00",
-  "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-15T19:31:38.759980+00:00",
-  "https://metr.org/blog/2026-12-15-monitorability": "2026-12-15T19:45:53.118711+00:00",
-  "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price": "2026-12-15T20:01:38.946308+00:00",
-  "https://www.bloomberg.com/news/videos/2026-12-15/trump-xi-to-discuss-ai-guardrails-at-g20-video": "2026-12-15T20:16:03.280887+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users": "2026-12-15T20:31:09.173945+00:00",
-  "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users": "2026-12-15T20:45:53.353245+00:00",
-  "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says": "2026-12-15T21:05:16.801873+00:00",
-  "https://huggingface.co/blog/phonon-small": "2026-12-15T21:15:47.872003+00:00",
-  "https://huggingface.co/blog/diffusersjs": "2026-12-15T21:31:13.133006+00:00",
-  "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": "2026-12-15T22:01:20.010919+00:00",
-  "https://36kr.com/newsflashes/4114094259684870?f=rss": "2026-12-15T23:15:49.825673+00:00",
-  "https://36kr.com/newsflashes/4114111380276736?f=rss": "2026-12-15T23:31:08.558126+00:00",
-  "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation": "2026-12-15T23:45:51.901449+00:00",
-  "https://36kr.com/newsflashes/4114115523610368?f=rss": "2026-12-16T00:01:23.041318+00:00",
-  "https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834?mod=rss_Technology": "2026-12-16T00:18:10.877167+00:00",
-  "https://36kr.com/newsflashes/4114149504927236?f=rss": "2026-12-16T00:31:09.197790+00:00",
-  "https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12": "2026-12-16T00:45:47.165090+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups": "2026-12-16T01:01:20.441427+00:00",
-  "https://36kr.com/newsflashes/4114176078759683?f=rss": "2026-12-16T01:15:56.863604+00:00",
-  "https://36kr.com/p/4113246622615299?f=rss": "2026-12-16T01:31:03.278668+00:00",
-  "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks": "2026-12-16T01:45:46.115473+00:00",
-  "https://www.theinformation.com/articles/broadcom-invests-photonic-startup": "2026-12-16T02:01:22.585070+00:00",
-  "https://36kr.com/newsflashes/4114286685668866?f=rss": "2026-12-16T02:31:07.128831+00:00",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-it-has-solved-another-million-dollar-math-problem/articleshow/136775801.cms": "2026-12-16T03:01:22.833996+00:00",
-  "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136776676.cms": "2026-12-16T03:45:49.426755+00:00",
-  "https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor": "2026-12-16T04:15:52.109177+00:00",
-  "https://inc42.com/buzz/kello-nets-3-7-mn-to-build-an-ai-powered-recruitment-platform": "2026-12-16T04:45:59.332522+00:00",
-  "https://entrackr.com/snippets/growthcap-ventures-launches-rs-1000-cr-fund-ii-to-back-deeptech-ai-and-fintech-startups-12913417": "2026-12-16T05:01:24.325816+00:00",
-  "https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece": "2026-12-16T05:15:49.804841+00:00",
-  "https://36kr.com/newsflashes/4114398975264264?f=rss": "2026-12-16T05:31:11.137552+00:00",
-  "https://www.indiatoday.in/technology/news/story/meta-launches-muse-ai-in-india-agent-available-on-ios-and-whatsapp-today-3062264-2026-12-16": "2026-12-16T05:48:06.611299+00:00",
-  "https://arxiv.org/abs/2612.22396": "2026-12-16T06:01:32.503704+00:00",
-  "https://36kr.com/newsflashes/4114505883436544?f=rss": "2026-12-16T06:15:50.121440+00:00",
-  "https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp": "2026-12-16T07:01:23.627553+00:00",
-  "https://36kr.com/newsflashes/4114541998360328?f=rss": "2026-12-16T07:15:52.549795+00:00",
-  "https://36kr.com/newsflashes/4114527631902464?f=rss": "2026-12-16T07:31:12.572014+00:00",
-  "https://36kr.com/newsflashes/4114523948303875?f=rss": "2026-12-16T07:45:54.941428+00:00",
-  "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high": "2026-12-16T08:01:22.056626+00:00",
-  "https://analyticsindiamag.com/ai-news/86-of-manufacturers-using-ai-report-margin-gains-tcs-study": "2026-12-16T08:15:54.180385+00:00",
-  "https://elevenlabs.io/blog/voice-design-v4": "2026-12-16T08:31:23.172251+00:00",
-  "https://36kr.com/newsflashes/4114656325191172?f=rss": "2026-12-16T08:46:03.938772+00:00",
   "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months": "2026-12-16T18:31:16.557521+00:00",
   "https://analyticsindiamag.com/ai-news/ai-can-handle-44-of-work-tasks-but-hasnt-cut-jobs-yet-says-anthropic": "2026-12-16T18:32:02.163685+00:00",
   "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs": "2026-12-16T18:32:02.163685+00:00",
@@ -5228,64 +5156,15 @@
   "https://36kr.com/newsflashes/4134444366161414?f=rss": "2026-12-30T08:15:50.968737+00:00",
   "https://www.qbitai.com/2026/12/520106.html": "2026-12-30T09:45:56.387755+00:00",
   "https://www.livemint.com/technology/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity-11798623855278.html": "2026-12-30T10:01:24.391917+00:00",
-  "https://36kr.com/newsflashes/4134594820892164?f=rss": "2026-12-30T11:01:49.457595+00:00"
+  "https://36kr.com/newsflashes/4134594820892164?f=rss": "2026-12-30T11:01:49.457595+00:00",
+  "https://analyticsindiamag.com/ai-news/tata-power-eyes-38-gw-data-centre-opportunities-across-power-transmission-renewables": "2026-12-30T11:37:01.545298+00:00"
  },
  "details_daily": {
   "date": "2026-12-30",
   "count": 0,
-  "takes": 24
+  "takes": 25
  },
  "triage": {
-  "a35687d836bf0316": {
-   "imp": 2.04,
-   "ai": 0.89,
-   "ts": "2026-12-22T11:31:14.555995+00:00"
-  },
-  "55ed560ac5f75484": {
-   "imp": 0.85,
-   "ai": 0.97,
-   "ts": "2026-12-22T11:31:14.555995+00:00"
-  },
-  "5242fee496a8e956": {
-   "imp": 0.16,
-   "ai": 0.04,
-   "ts": "2026-12-22T11:31:14.555995+00:00"
-  },
-  "3c5a7f975da668c5": {
-   "imp": 0.43,
-   "ai": null,
-   "ts": "2026-12-22T11:31:14.555995+00:00"
-  },
-  "1c457eb6f5f6757c": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-22T11:31:14.555995+00:00"
-  },
-  "56b668eeb26b0746": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-22T11:31:14.555995+00:00"
-  },
-  "43a50e9e7fa9ff66": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-22T11:31:14.555995+00:00"
-  },
-  "3ed11ccfdacfff06": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-22T11:31:14.555995+00:00"
-  },
-  "7f734642404ac0b3": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-22T11:31:14.555995+00:00"
-  },
-  "259da078189d0cee": {
-   "imp": 0.1,
-   "ai": 0.01,
-   "ts": "2026-12-22T11:31:14.555995+00:00"
-  },
   "e61c792cf336df17": {
    "imp": 1.56,
    "ai": null,
@@ -22005,6 +21884,56 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-30T11:15:53.125390+00:00"
+  },
+  "124e8a9ddc1dcc52": {
+   "imp": 1.94,
+   "ai": null,
+   "ts": "2026-12-30T11:31:13.363105+00:00"
+  },
+  "e3325e4b4492ed4b": {
+   "imp": 0.32,
+   "ai": 0.95,
+   "ts": "2026-12-30T11:31:13.363105+00:00"
+  },
+  "6540191dcf0d0229": {
+   "imp": 0.46,
+   "ai": 0.19,
+   "ts": "2026-12-30T11:31:13.363105+00:00"
+  },
+  "72f6cb1a4561f09d": {
+   "imp": 1.24,
+   "ai": 0.98,
+   "ts": "2026-12-30T11:31:13.363105+00:00"
+  },
+  "50f31988deadaf0c": {
+   "imp": 2.08,
+   "ai": 0.48,
+   "ts": "2026-12-30T11:31:13.363105+00:00"
+  },
+  "f6135b7bc871ab49": {
+   "imp": 0.25,
+   "ai": 0.03,
+   "ts": "2026-12-30T11:31:13.363105+00:00"
+  },
+  "7cf0d772c53d37d3": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-30T11:31:13.363105+00:00"
+  },
+  "308169f4c25b6a33": {
+   "imp": 0.48,
+   "ai": 0.1,
+   "ts": "2026-12-30T11:31:13.363105+00:00"
+  },
+  "414d573cd933cdbf": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-30T11:31:13.363105+00:00"
+  },
+  "4cb2149d2e8eb9ed": {
+   "imp": 0.29,
+   "ai": 0.24,
+   "ts": "2026-12-30T11:31:13.363105+00:00"
   }
  },
  "x_drafts": {
@@ -22861,6 +22790,29 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-30T11:01:49.457595+00:00"
+  },
+  "50f31988deadaf0c": {
+   "headline": "Tata Power reports 3.8 GW data centre energy pipeline",
+   "url": "https://analyticsindiamag.com/ai-news/tata-power-eyes-38-gw-data-centre-opportunities-across-power-transmission-renewables",
+   "post": "Tata Power has built a pipeline of over 3.8 GW in data centre opportunities across power, transmission and renewable energy. The pipeline involves 20 domestic and global operators across 29 active workstreams in India.",
+   "takes": [],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-30T11:31:13.363105+00:00"
+  },
+  "c26214aaa6b1fa82": {
+   "headline": "Tata Power Eyes 3.8 GW Data Centre Opportunities Across Power, Transmission, Renewables",
+   "url": "https://analyticsindiamag.com/ai-news/tata-power-eyes-38-gw-data-centre-opportunities-across-power-transmission-renewables",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Tata Power is pitching 3.8 GW in power deals across 20 operators entering 2027. For data center builders in India, having one utility bundle renewables with transmission cuts down the friction of dealing with multiple state distribution boards.",
+    "Tata Power logged a 3.8 GW data center pipeline across 20 operators, but gave no dates for when any of those megawatts actually go live.",
+    "Pipelines are not power plants. Tata Power says it has a 3.8 GW data center pipeline lined up for 2027 across 20 operators."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-30T11:37:01.545298+00:00"
   }
  }
 }
