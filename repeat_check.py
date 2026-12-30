@@ -18,7 +18,7 @@ log = logging.getLogger("newsbot")
 
 MIN_SHARED = 3      # shared headline words before a pair is worth asking about
 MIN_OVERLAP = 0.6   # shared words / words in the shorter headline
-SAME_STORY = 0.7    # at or above this probability the draft is left out
+SAME_STORY = 0.6    # at or above this probability the draft is left out (a real repeat once scored 0.68)
 MAX_MATCHES = 3     # covered stories compared with one draft
 SMALL_WORDS = set("a ai an and as at by for from in into its of on over the to with".split())
 

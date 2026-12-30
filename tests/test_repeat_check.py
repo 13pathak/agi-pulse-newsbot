@@ -36,6 +36,14 @@ def test_a_reworded_repeat_is_left_out(monkeypatch):
     assert len(asked) == 1 and SENT["post"] in asked[0] and "Tencent" not in asked[0]
 
 
+def test_the_same_launch_with_an_extra_detail_is_left_out(monkeypatch):
+    # 30 Dec 2026: this pair scored 0.68 and went out twice, two days apart.
+    sent = {"headline": "Andhra Pradesh launches AI Living Labs to boost tech skills", "post": "p"}
+    again = {"headline": "Andhra Pradesh launches AI Living Labs with GPU access", "post": "p"}
+    answer(monkeypatch, 0.68)
+    assert rc.drop_repeats([again], [sent], "k", "m") == []
+
+
 @pytest.mark.parametrize("chance", [0.3, nb.GeminiUnavailable("HTTP 503")])
 def test_a_new_development_or_a_failed_check_keeps_the_draft(monkeypatch, chance):
     answer(monkeypatch, chance)
