@@ -1,6 +1,5 @@
 {
  "seen": {
-  "45e4ac17ef5562f1": "2026-12-23T08:15:51.517190+00:00",
   "b73a79b00b29e514": "2026-12-23T08:31:25.893508+00:00",
   "4e1b067f9cc22529": "2026-12-23T08:31:25.893508+00:00",
   "69d81255c4375a50": "2026-12-23T08:46:16.272273+00:00",
@@ -964,31 +963,12 @@
   "90671a225ff92652": "2026-12-30T08:01:21.665198+00:00",
   "f8fe11c879bdf3ee": "2026-12-30T08:15:50.968737+00:00",
   "dbdfb69be2d5530d": "2026-12-30T08:15:50.968737+00:00",
-  "2aad6e0a8a2a1244": "2026-12-30T08:15:50.968737+00:00"
+  "2aad6e0a8a2a1244": "2026-12-30T08:15:50.968737+00:00",
+  "caf683e0e7999d31": "2026-12-30T08:31:09.589059+00:00",
+  "d0ce51669ea6768a": "2026-12-30T08:31:09.589059+00:00",
+  "914088e2db732596": "2026-12-30T08:31:09.589059+00:00"
  },
  "covered": [
-  {
-   "headline": "Uspace MLLM combines streaming and reconstruction",
-   "ts": "2026-12-28T08:15:53.266466+00:00",
-   "importance": 7,
-   "decision": 1.11,
-   "support": 0.98,
-   "post": "A new H-EmbodVis paper introduces Uspace, a multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction. The 4B model reaches 74.2 on VSI-Bench.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.41456",
-   "category": "paper"
-  },
-  {
-   "headline": "Tsinghua lab introduces Talk2Switch benchmark for robotic task-switching",
-   "ts": "2026-12-28T08:31:08.728012+00:00",
-   "importance": 7,
-   "decision": 1.07,
-   "support": 0.98,
-   "post": "A Tsinghua-IVG paper introduces Talk2Switch and the SHINE agent harness for robotic task-switching during spoken interactions. It improves instruction success on LIBERO-Goal-Switch by 63.83% absolute over baseline.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.37610",
-   "category": "paper"
-  },
   {
    "headline": "Indian government considers two developers for national frontier AI model",
    "ts": "2026-12-28T08:45:54.694231+00:00",
@@ -1721,19 +1701,6 @@
   "count": 21
  },
  "pages": {
-  "https://www.qbitai.com/2026/12/514239.html": {
-   "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-   "desc": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
-  "https://huggingface.co/blog/allenai/dr-tulu2": {
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "desc": "A Blog post by Ai2 on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
-   "published": "2026-12-01T15:56:55.200000+00:00",
-   "excerpt": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code Today we’re releasing DR Tulu 2, a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments. With just 4B parameters without any distillation, DR-Tulu2-4B – our model – sets a new state of the art among open DR agents on 9 of 10 challenging benchmarks. Average accuracy across ten benchmarks versus API cost per question with prompt caching. Post-trained agents are priced as their base model, and open agents exclude a page summarizer. DR Tulu 2 is the second of four releases as part of our Beyond the Model event, a week of fully open research releases to enable greater transparency and accountability in AI. Training DR agents today is expens…"
-  },
   "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
    "desc": "A Blog post by IBM Research on Hugging Face",
@@ -4695,6 +4662,18 @@
    "desc": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/12/520099.html": {
+   "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+   "desc": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
+  },
+  "https://www.qbitai.com/2026/12/520088.html": {
+   "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+   "desc": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -5296,66 +5275,6 @@
   "takes": 21
  },
  "triage": {
-  "6e4cfe585e613ea7": {
-   "imp": 0.34,
-   "ai": 0.84,
-   "ts": "2026-12-22T08:15:56.534644+00:00"
-  },
-  "cdf16b51bf20d1fe": {
-   "imp": 1.71,
-   "ai": 0.92,
-   "ts": "2026-12-22T08:15:56.534644+00:00"
-  },
-  "fecfc38924879b05": {
-   "imp": 0.65,
-   "ai": 0.8,
-   "ts": "2026-12-22T08:15:56.534644+00:00"
-  },
-  "ac424a087adeebbf": {
-   "imp": 0.15,
-   "ai": 0.04,
-   "ts": "2026-12-22T08:15:56.534644+00:00"
-  },
-  "9e13b62f23f3a8d0": {
-   "imp": 1.55,
-   "ai": 0.99,
-   "ts": "2026-12-22T08:15:56.534644+00:00"
-  },
-  "90b1227e16f1e528": {
-   "imp": 0.16,
-   "ai": 0.83,
-   "ts": "2026-12-22T08:15:56.534644+00:00"
-  },
-  "ec4fb7796c3bf4fb": {
-   "imp": 1.42,
-   "ai": 0.98,
-   "ts": "2026-12-22T08:15:56.534644+00:00"
-  },
-  "58f181fe6d8961b9": {
-   "imp": 1.57,
-   "ai": 0.99,
-   "ts": "2026-12-22T08:15:56.534644+00:00"
-  },
-  "e594b82d00ee2ecb": {
-   "imp": 0.47,
-   "ai": 0.05,
-   "ts": "2026-12-22T08:15:56.534644+00:00"
-  },
-  "45a8771f6b57ed93": {
-   "imp": 0.21,
-   "ai": 0.01,
-   "ts": "2026-12-22T08:15:56.534644+00:00"
-  },
-  "628fbef27a76c79d": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-22T08:15:56.534644+00:00"
-  },
-  "b3a773d1fb01cb65": {
-   "imp": 1.87,
-   "ai": 0.83,
-   "ts": "2026-12-22T08:15:56.534644+00:00"
-  },
   "9347fa48f65b5df5": {
    "imp": 1.87,
    "ai": null,
@@ -22250,35 +22169,44 @@
    "imp": 0.11,
    "ai": 0.01,
    "ts": "2026-12-30T08:15:50.968737+00:00"
+  },
+  "d0ce51669ea6768a": {
+   "imp": 1.99,
+   "ai": 0.98,
+   "ts": "2026-12-30T08:31:09.589059+00:00"
+  },
+  "914088e2db732596": {
+   "imp": 0.35,
+   "ai": 0.83,
+   "ts": "2026-12-30T08:31:09.589059+00:00"
+  },
+  "caf683e0e7999d31": {
+   "imp": 2.22,
+   "ai": 0.99,
+   "ts": "2026-12-30T08:31:09.589059+00:00"
+  },
+  "adedc3d46dbe0b96": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-30T08:31:09.589059+00:00"
+  },
+  "57e3bf00bef796fb": {
+   "imp": 0.37,
+   "ai": 0.09,
+   "ts": "2026-12-30T08:31:09.589059+00:00"
+  },
+  "31dd3f623d50033d": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-30T08:31:09.589059+00:00"
+  },
+  "6ca8567ade7d9c72": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-30T08:31:09.589059+00:00"
   }
  },
  "x_drafts": {
-  "63b6c8c94c042dc9": {
-   "headline": "Uspace MLLM combines streaming and reconstruction",
-   "url": "https://arxiv.org/abs/2612.41456",
-   "post": "A new H-EmbodVis paper introduces Uspace, a multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction. The 4B model reaches 74.2 on VSI-Bench.",
-   "takes": [
-    "Uspace-4B unifies streaming spatial Q&A and 3D pose estimation in one pass. I doubt its 33 ms latency holds up on constrained edge hardware.",
-    "Researchers built Uspace-4B to handle 3D video depth and spatial Q&A in one pass at 33 ms per frame. They did not specify which GPU model ran the test or under what precision settings.",
-    "While Uspace-4B hits 96.1% answer-timing accuracy on Stream3D-Bench by unifying spatial reasoning and 3D reconstruction into a single 4B parameter model, real-world robotic control will still depend on how well it handles noisy, uncurated camera streams."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41456.png",
-   "ts": "2026-12-28T08:15:53.266466+00:00"
-  },
-  "14954d4097ba5af6": {
-   "headline": "Tsinghua lab introduces Talk2Switch benchmark for robotic task-switching",
-   "url": "https://arxiv.org/abs/2612.37610",
-   "post": "A Tsinghua-IVG paper introduces Talk2Switch and the SHINE agent harness for robotic task-switching during spoken interactions. It improves instruction success on LIBERO-Goal-Switch by 63.83% absolute over baseline.",
-   "takes": [
-    "Researchers released Talk2Switch to test how robots handle mid-action updates. A 63.83 percent gain on simulated tests like LIBERO-Goal-Switch rarely translates straight to noisy physical setups.",
-    "Researchers introduced Talk2Switch to test mid-task instruction changes for robots without resetting environments. For robotics developers, this shifts focus toward continuous scene memory rather than training models solely on static start-to-finish trajectories.",
-    "SHINE boosted pi0.5 task switching by 63.83 percent, but the abstract leaves out actual inference speed and latency figures for the system."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37610.png",
-   "ts": "2026-12-28T08:31:08.728012+00:00"
-  },
   "4a01913589cdd729": {
    "headline": "Indian government considers two developers for national frontier AI model",
    "url": "https://www.indiatoday.in/technology/news/story/who-will-build-indias-first-frontier-ai-model-government-eyes-two-players-3069985-2026-12-28?utm_source=rss",

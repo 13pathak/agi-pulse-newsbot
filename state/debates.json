@@ -1,7 +1,7 @@
 {
- "date": "2026-12-29",
- "tries": 2,
- "done": false,
+ "date": "2026-12-30",
+ "tries": 1,
+ "done": true,
  "cards": {
   "f25349fb0c1fd37c": {
    "question": "Are Anthropic's strict safety guardrails genuinely protective or a sneaky pricing strategy?",
@@ -102,6 +102,66 @@
    "score": 54,
    "comments": 117,
    "ts": "2026-12-28T08:32:36.302178+00:00"
+  },
+  "122bbda06ad6e1d3": {
+   "question": "Is collecting hardware metrics for anti-fraud in AI desktop apps acceptable?",
+   "context": "Anthropic faced user backlash after running a temporary fraud prevention test in Claude Desktop that gathered hardware details.",
+   "sides": [
+    {
+     "label": "Invasive surveillance",
+     "view": "Commenters argue that gathering machine IDs and hardware metrics breaches user trust and constitutes unacceptable spying."
+    },
+    {
+     "label": "Standard fraud prevention",
+     "view": "Commenters say collecting hardware specifications is standard industry practice for fraud prevention across desktop and web software."
+    }
+   ],
+   "source": "Hacker News",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "discussion": "https://news.ycombinator.com/item?id=51097445",
+   "score": 1094,
+   "comments": 767,
+   "ts": "2026-12-30T08:32:16.724080+00:00"
+  },
+  "89113b4ab272efc6": {
+   "question": "Will AI follow the adoption trajectory of traditional industrial technologies?",
+   "context": "A Hacker News thread debated whether AI will act like historical tech like the steam engine or make human labor obsolete.",
+   "sides": [
+    {
+     "label": "Standard tech adoption",
+     "view": "Commenters argue AI will integrate gradually as a standard tool, with businesses choosing between compute costs and human labor."
+    },
+    {
+     "label": "Cognitive replacement",
+     "view": "Commenters contend AI is fundamentally different because it replicates human intelligence, rapidly making human mental labor redundant."
+    }
+   ],
+   "source": "Hacker News",
+   "url": "",
+   "discussion": "https://news.ycombinator.com/item?id=51108165",
+   "score": 61,
+   "comments": 152,
+   "ts": "2026-12-30T08:32:16.724080+00:00"
+  },
+  "2fb68182008eb161": {
+   "question": "Should users negotiate with AI models after a prompt refusal?",
+   "context": "Developers discussed effective prompting strategies when AI models like Claude refuse tasks over safety guardrails.",
+   "sides": [
+    {
+     "label": "Reset and rephrase",
+     "view": "Commenters argue that arguing with a model degrades output quality and that clearing context to rewrite the prompt is far more effective."
+    },
+    {
+     "label": "Explain context calmly",
+     "view": "Commenters say explaining the legitimate context of a request can successfully persuade the model to fulfill the prompt."
+    }
+   ],
+   "source": "Hacker News",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "discussion": "https://news.ycombinator.com/item?id=51104148",
+   "score": 943,
+   "comments": 419,
+   "ts": "2026-12-30T08:32:16.724080+00:00"
   }
  }
 }
