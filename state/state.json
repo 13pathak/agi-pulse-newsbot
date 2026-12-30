@@ -961,20 +961,12 @@
   "aaf19e0011664896": "2026-12-30T08:01:21.665198+00:00",
   "d31e9c473cb56413": "2026-12-30T08:01:21.665198+00:00",
   "9c6a4c7d940379d9": "2026-12-30T08:01:21.665198+00:00",
-  "90671a225ff92652": "2026-12-30T08:01:21.665198+00:00"
+  "90671a225ff92652": "2026-12-30T08:01:21.665198+00:00",
+  "f8fe11c879bdf3ee": "2026-12-30T08:15:50.968737+00:00",
+  "dbdfb69be2d5530d": "2026-12-30T08:15:50.968737+00:00",
+  "2aad6e0a8a2a1244": "2026-12-30T08:15:50.968737+00:00"
  },
  "covered": [
-  {
-   "headline": "MiniMax details architecture for Bunny AI agent system",
-   "ts": "2026-12-28T08:01:40.380219+00:00",
-   "importance": 7,
-   "decision": 1.41,
-   "support": 0.98,
-   "post": "MiniMax disclosed the architecture for its Bunny AI assistant. The framework handles up to 20 parallel independent tasks within a single main chat session that can persist for months.",
-   "source": "QbitAI",
-   "url": "https://www.qbitai.com/2026/12/519897.html",
-   "category": "news"
-  },
   {
    "headline": "Uspace MLLM combines streaming and reconstruction",
    "ts": "2026-12-28T08:15:53.266466+00:00",
@@ -1711,11 +1703,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4134406444197379?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Shanghai targets 500 EFLOPS intelligent computing capacity by 2030",
+   "ts": "2026-12-30T08:15:50.968737+00:00",
+   "importance": 7,
+   "decision": 1.21,
+   "support": 0.94,
+   "post": "Shanghai issued an infrastructure plan targeting over 500 EFLOPS of intelligent computing capacity at FP16 precision by 2030. The city plans to build 100,000-card clusters for training models with up to 10 trillion parameters.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4134444366161414?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-30",
-  "count": 20
+  "count": 21
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514239.html": {
@@ -5284,12 +5287,13 @@
   "https://arxiv.org/abs/2612.44245": "2026-12-30T06:15:51.302024+00:00",
   "https://36kr.com/newsflashes/4134314944816648?f=rss": "2026-12-30T06:31:12.689678+00:00",
   "https://36kr.com/newsflashes/4134355891267337?f=rss": "2026-12-30T06:45:56.820971+00:00",
-  "https://36kr.com/newsflashes/4134406444197379?f=rss": "2026-12-30T08:01:21.665198+00:00"
+  "https://36kr.com/newsflashes/4134406444197379?f=rss": "2026-12-30T08:01:21.665198+00:00",
+  "https://36kr.com/newsflashes/4134444366161414?f=rss": "2026-12-30T08:15:50.968737+00:00"
  },
  "details_daily": {
   "date": "2026-12-30",
   "count": 0,
-  "takes": 20
+  "takes": 21
  },
  "triage": {
   "6e4cfe585e613ea7": {
@@ -22221,22 +22225,34 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2026-12-30T08:01:21.665198+00:00"
+  },
+  "2aad6e0a8a2a1244": {
+   "imp": 1.21,
+   "ai": 0.83,
+   "ts": "2026-12-30T08:15:50.968737+00:00"
+  },
+  "eb309237f525f4d1": {
+   "imp": 0.17,
+   "ai": 0.03,
+   "ts": "2026-12-30T08:15:50.968737+00:00"
+  },
+  "dbdfb69be2d5530d": {
+   "imp": 2.21,
+   "ai": 0.99,
+   "ts": "2026-12-30T08:15:50.968737+00:00"
+  },
+  "f8fe11c879bdf3ee": {
+   "imp": 2.47,
+   "ai": 0.98,
+   "ts": "2026-12-30T08:15:50.968737+00:00"
+  },
+  "ed9e5c5bef45875c": {
+   "imp": 0.11,
+   "ai": 0.01,
+   "ts": "2026-12-30T08:15:50.968737+00:00"
   }
  },
  "x_drafts": {
-  "256f11e8a4ca2ec2": {
-   "headline": "MiniMax details architecture for Bunny AI agent system",
-   "url": "https://www.qbitai.com/2026/12/519897.html",
-   "post": "MiniMax disclosed the architecture for its Bunny AI assistant. The framework handles up to 20 parallel independent tasks within a single main chat session that can persist for months.",
-   "takes": [
-    "MiniMax released Bunny to run 20 parallel agent tasks from one chat. Anthropic's Boris Cherny capped out at 6 Claude sessions due to context switching. MiniMax splits token use 1:9 between coordinator and workers, but fewer check-ins mean silent failures cost more compute.",
-    "MiniMax detailed Bunny, an AI manager in MiniMax Code running 20 parallel tasks in one chat. For software developers, this shifts daily work from coding to reviewing bulk pull requests. When an agent strays early on, engineers lose hours fixing bad commits.",
-    "MiniMax introduced Bunny, an AI work manager in MiniMax Code that runs 20 tasks at once. MiniMax claims user attention drops up to 68%, but basic file checks won't catch bad logic before final review."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-28T08:01:40.380219+00:00"
-  },
   "63b6c8c94c042dc9": {
    "headline": "Uspace MLLM combines streaming and reconstruction",
    "url": "https://arxiv.org/abs/2612.41456",
@@ -23149,6 +23165,18 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-30T08:01:21.665198+00:00"
+  },
+  "2aad6e0a8a2a1244": {
+   "headline": "Shanghai targets 500 EFLOPS intelligent computing capacity by 2030",
+   "url": "https://36kr.com/newsflashes/4134444366161414?f=rss",
+   "post": "Shanghai issued an infrastructure plan targeting over 500 EFLOPS of intelligent computing capacity at FP16 precision by 2030. The city plans to build 100,000-card clusters for training models with up to 10 trillion parameters.",
+   "takes": [
+    "Where will the power come from to run Shanghai's target of 500 EFlops in AI compute by 2030? Electricity grids usually bottleneck data center clusters long before hardware installation finishes.",
+    "Shanghai targeting 500 EFlops of AI compute by 2030 shows massive ambition, but relying on domestic chips will test local supply chains."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-30T08:15:50.968737+00:00"
   }
  }
 }
