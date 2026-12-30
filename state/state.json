@@ -960,20 +960,11 @@
   "914088e2db732596": "2026-12-30T08:31:09.589059+00:00",
   "aa48833dfb87bd43": "2026-12-30T09:01:21.807595+00:00",
   "daeebf3a99828600": "2026-12-30T09:31:12.851452+00:00",
-  "6ddcdc6fd3b1c7cf": "2026-12-30T09:31:12.851452+00:00"
+  "6ddcdc6fd3b1c7cf": "2026-12-30T09:31:12.851452+00:00",
+  "be5f1199f1dc8cb6": "2026-12-30T09:45:56.387755+00:00",
+  "be43878f475d6974": "2026-12-30T09:45:56.387755+00:00"
  },
  "covered": [
-  {
-   "headline": "Edtech startup WonderMind raises funding for expansion in Indonesia",
-   "ts": "2026-12-28T09:31:13.438547+00:00",
-   "importance": 7,
-   "decision": 0.61,
-   "support": 0.91,
-   "post": "Southeast Asian edtech company WonderMind has raised millions of dollars in a Series A round led by regional investors. The funds will expand its offline learning centers and AI technology development in Indonesia.",
-   "source": "36Kr",
-   "url": "https://36kr.com/p/4131608376600067?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Tencent buys 2.16 billion yuan of Enflame AI chips",
    "ts": "2026-12-28T10:01:20.810925+00:00",
@@ -1655,20 +1646,24 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4134444366161414?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Alibaba's Amap releases ABot-Sim 0 embodied AI simulation platform",
+   "ts": "2026-12-30T09:45:56.387755+00:00",
+   "importance": 7,
+   "decision": 1.43,
+   "support": 0.94,
+   "post": "Alibaba's Amap released ABot-Sim 0, a simulation platform for training embodied AI models. The platform covers the full simulation pipeline, and physical robots achieved an item picking success rate over 90%.",
+   "source": "QbitAI",
+   "url": "https://www.qbitai.com/2026/12/520106.html",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-30",
-  "count": 21
+  "count": 22
  },
  "pages": {
-  "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
-   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "desc": "A Blog post by IBM Research on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
-   "published": "2026-12-01T15:50:26.387000+00:00",
-   "excerpt": "TL;DR: How much can we improve an AI agent without changing its model? We tested CUGA, our open-source agent, on the VAKRA benchmark using GPT-OSS-120B. Instead of changing the model, we improved the agent harness: how it selects tools, executes multi-step tasks, and produces answers. These improvements are reusable configuration options, not benchmark-specific fixes. CUGA now outperforms a LangGraph ReAct agent using the same model across all four VAKRA capabilities. On multihop tasks, its success rate increased from 19% to 52.8%. All improvements are open source, with VAKRA-specific integration kept in a separate adapter. An agent is a model and a harness. The harness controls what the model sees, how the agent calls tools, and how it gives its final answer. Frontier models are more forg…"
-  },
   "https://www.qbitai.com/2026/12/514312.html": {
    "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
    "desc": "“造车不是主要瓶颈了”",
@@ -4635,6 +4630,12 @@
    "desc": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.qbitai.com/2026/12/520106.html": {
+   "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+   "desc": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -5228,104 +5229,15 @@
   "https://36kr.com/newsflashes/4134314944816648?f=rss": "2026-12-30T06:31:12.689678+00:00",
   "https://36kr.com/newsflashes/4134355891267337?f=rss": "2026-12-30T06:45:56.820971+00:00",
   "https://36kr.com/newsflashes/4134406444197379?f=rss": "2026-12-30T08:01:21.665198+00:00",
-  "https://36kr.com/newsflashes/4134444366161414?f=rss": "2026-12-30T08:15:50.968737+00:00"
+  "https://36kr.com/newsflashes/4134444366161414?f=rss": "2026-12-30T08:15:50.968737+00:00",
+  "https://www.qbitai.com/2026/12/520106.html": "2026-12-30T09:45:56.387755+00:00"
  },
  "details_daily": {
   "date": "2026-12-30",
   "count": 0,
-  "takes": 21
+  "takes": 22
  },
  "triage": {
-  "8b240bd178435004": {
-   "imp": 2.08,
-   "ai": 0.99,
-   "ts": "2026-12-22T09:31:15.412724+00:00"
-  },
-  "5741326ab81b91b0": {
-   "imp": 1.0,
-   "ai": 0.32,
-   "ts": "2026-12-22T09:31:15.412724+00:00"
-  },
-  "ca3ba1c37acbfb26": {
-   "imp": 0.28,
-   "ai": 0.25,
-   "ts": "2026-12-22T09:31:15.412724+00:00"
-  },
-  "5069ffb1e804bc52": {
-   "imp": 0.15,
-   "ai": 0.05,
-   "ts": "2026-12-22T09:31:15.412724+00:00"
-  },
-  "26b20ca1855e425c": {
-   "imp": 2.67,
-   "ai": 0.98,
-   "ts": "2026-12-22T09:31:15.412724+00:00"
-  },
-  "6aa6a5a5707c08ec": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-22T09:31:15.412724+00:00"
-  },
-  "82d72c07665da389": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-22T09:31:15.412724+00:00"
-  },
-  "01b97e1f46315d55": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-22T09:31:15.412724+00:00"
-  },
-  "33f03dfdd9422fc1": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-22T09:31:15.412724+00:00"
-  },
-  "9395683171c22638": {
-   "imp": 0.1,
-   "ai": 0.29,
-   "ts": "2026-12-22T09:31:15.412724+00:00"
-  },
-  "d2d86b79b85243ef": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-22T09:31:15.412724+00:00"
-  },
-  "b2ccb8ffd5902b2e": {
-   "imp": 1.52,
-   "ai": null,
-   "ts": "2026-12-22T09:45:53.162280+00:00"
-  },
-  "dc9af4cc2f1867ac": {
-   "imp": 0.22,
-   "ai": 0.15,
-   "ts": "2026-12-22T09:45:53.162280+00:00"
-  },
-  "73102e36239912d9": {
-   "imp": 0.14,
-   "ai": 0.44,
-   "ts": "2026-12-22T09:45:53.162280+00:00"
-  },
-  "5b03c4e6611e580b": {
-   "imp": 1.27,
-   "ai": null,
-   "ts": "2026-12-22T09:45:53.162280+00:00"
-  },
-  "c8599101a9fcf1a9": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-22T09:45:53.162280+00:00"
-  },
-  "4a6398d58b1f6e01": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-22T09:45:53.162280+00:00"
-  },
-  "52888859c401364a": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-22T09:45:53.162280+00:00"
-  },
   "cb1b6cb745e25ba9": {
    "imp": 1.44,
    "ai": 0.98,
@@ -22145,22 +22057,34 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2026-12-30T09:31:12.851452+00:00"
+  },
+  "be5f1199f1dc8cb6": {
+   "imp": 0.62,
+   "ai": null,
+   "ts": "2026-12-30T09:45:56.387755+00:00"
+  },
+  "be43878f475d6974": {
+   "imp": 1.43,
+   "ai": 0.97,
+   "ts": "2026-12-30T09:45:56.387755+00:00"
+  },
+  "71f38f086d99107a": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-30T09:45:56.387755+00:00"
+  },
+  "f907af554f4b6d1d": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-30T09:45:56.387755+00:00"
+  },
+  "31a3d82792314449": {
+   "imp": 1.56,
+   "ai": 0.03,
+   "ts": "2026-12-30T09:45:56.387755+00:00"
   }
  },
  "x_drafts": {
-  "699d7b9b50f751b7": {
-   "headline": "Edtech startup WonderMind raises funding for expansion in Indonesia",
-   "url": "https://36kr.com/p/4131608376600067?f=rss",
-   "post": "Southeast Asian edtech company WonderMind has raised millions of dollars in a Series A round led by regional investors. The funds will expand its offline learning centers and AI technology development in Indonesia.",
-   "takes": [
-    "WonderMind raised millions in Series A funding for offline centers and AI tutoring in Indonesia. It is unclear if their AI software is proprietary or just generic chat wrappers wrapped in a local brand.",
-    "Why build physical schools for AI software? WonderMind raised millions in Series A funding to combine Jakarta classrooms with AI tutoring.",
-    "WonderMind raised millions in Series A funding for AI tutoring in Indonesia, but they didn't disclose what students pay per month."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-28T09:31:13.438547+00:00"
-  },
   "8f96b1cc5b20abc4": {
    "headline": "Tencent buys 2.16 billion yuan of Enflame AI chips",
    "url": "https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs",
@@ -22997,6 +22921,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-30T08:15:50.968737+00:00"
+  },
+  "be43878f475d6974": {
+   "headline": "Alibaba's Amap releases ABot-Sim 0 embodied AI simulation platform",
+   "url": "https://www.qbitai.com/2026/12/520106.html",
+   "post": "Alibaba's Amap released ABot-Sim 0, a simulation platform for training embodied AI models. The platform covers the full simulation pipeline, and physical robots achieved an item picking success rate over 90%.",
+   "takes": [
+    "Amap launched ABot-Sim 0 to generate synthetic data for training physical robots. A 91.67% picking success rate using 1,000 synthetic runs sounds solid. I doubt clean simulated store shelves reflect real-world issues like crushed packaging or random clutter.",
+    "Amap launched ABot-Sim 0 and hit 72.7% success on breakfast prep using 354 synthetic runs, proving simulation helps dexterous hands. Still, handling chaotic real home environments remains unproven.",
+    "Synthetic training data works best alongside physical runs. Amap released ABot-Sim 0, showing that adding 1,000 synthetic runs to 200 real ones raised pen insertion success from 28.33% to 73.33%."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-30T09:45:56.387755+00:00"
   }
  }
 }
