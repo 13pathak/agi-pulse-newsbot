@@ -1,7 +1,5 @@
 {
  "seen": {
-  "69d81255c4375a50": "2026-12-23T08:46:16.272273+00:00",
-  "af37927c0c7a60f4": "2026-12-23T08:46:16.272273+00:00",
   "d637adcfd462c40b": "2026-12-23T09:01:26.874621+00:00",
   "bac7b107473b6ab7": "2026-12-23T09:01:26.874621+00:00",
   "19a9ae81a68070a5": "2026-12-23T09:01:26.874621+00:00",
@@ -964,31 +962,10 @@
   "2aad6e0a8a2a1244": "2026-12-30T08:15:50.968737+00:00",
   "caf683e0e7999d31": "2026-12-30T08:31:09.589059+00:00",
   "d0ce51669ea6768a": "2026-12-30T08:31:09.589059+00:00",
-  "914088e2db732596": "2026-12-30T08:31:09.589059+00:00"
+  "914088e2db732596": "2026-12-30T08:31:09.589059+00:00",
+  "aa48833dfb87bd43": "2026-12-30T09:01:21.807595+00:00"
  },
  "covered": [
-  {
-   "headline": "Indian government considers two developers for national frontier AI model",
-   "ts": "2026-12-28T08:45:54.694231+00:00",
-   "importance": 8,
-   "decision": 2.47,
-   "support": 0.87,
-   "post": "The Indian government is considering two developers to build the country's first frontier AI model, India Today reported.",
-   "source": "India Today",
-   "url": "https://www.indiatoday.in/technology/news/story/who-will-build-indias-first-frontier-ai-model-government-eyes-two-players-3069985-2026-12-28?utm_source=rss",
-   "category": "news"
-  },
-  {
-   "headline": "Telegram releases open-source TinyASR speech models for 75 languages",
-   "ts": "2026-12-28T09:01:21.733514+00:00",
-   "importance": 7,
-   "decision": 1.79,
-   "support": 0.21,
-   "post": "Telegram published TinyASR, an open-source speech recognition library using INT4 quantization to achieve sizes of 30 to 38 megabytes per language. They support 75 languages and process audio locally on devices without cloud infrastructure.",
-   "source": "Analytics India Magazine",
-   "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
-   "category": "news"
-  },
   {
    "headline": "Chinese firms disconnect systems following AI cyberattacks on bank links",
    "ts": "2026-12-28T09:15:56.601503+00:00",
@@ -5273,36 +5250,6 @@
   "takes": 21
  },
  "triage": {
-  "4fe5b42968931202": {
-   "imp": 1.76,
-   "ai": null,
-   "ts": "2026-12-22T08:45:53.281646+00:00"
-  },
-  "cb635b6ff473741b": {
-   "imp": 2.23,
-   "ai": 0.99,
-   "ts": "2026-12-22T08:45:53.281646+00:00"
-  },
-  "cfa51d3baa946555": {
-   "imp": 1.56,
-   "ai": 0.97,
-   "ts": "2026-12-22T08:45:53.281646+00:00"
-  },
-  "a7b2f39ef3995609": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-22T08:45:53.281646+00:00"
-  },
-  "5f932cdfaca8f036": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-22T08:45:53.281646+00:00"
-  },
-  "8ba7da539a230400": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-22T08:45:53.281646+00:00"
-  },
   "080c65810699521d": {
    "imp": 1.78,
    "ai": 0.98,
@@ -22192,35 +22139,39 @@
    "imp": 0.2,
    "ai": 0.06,
    "ts": "2026-12-30T08:45:50.976523+00:00"
+  },
+  "aa48833dfb87bd43": {
+   "imp": 1.41,
+   "ai": 0.98,
+   "ts": "2026-12-30T09:01:21.807595+00:00"
+  },
+  "4449b0da33aae0f1": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-30T09:01:21.807595+00:00"
+  },
+  "c53964e44aeb1f10": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-30T09:01:21.807595+00:00"
+  },
+  "3a1463f2e19cf638": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-30T09:01:21.807595+00:00"
+  },
+  "ad289ef766599b2d": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-30T09:01:21.807595+00:00"
+  },
+  "542e0e78a2bdc243": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-30T09:01:21.807595+00:00"
   }
  },
  "x_drafts": {
-  "4a01913589cdd729": {
-   "headline": "Indian government considers two developers for national frontier AI model",
-   "url": "https://www.indiatoday.in/technology/news/story/who-will-build-indias-first-frontier-ai-model-government-eyes-two-players-3069985-2026-12-28?utm_source=rss",
-   "post": "The Indian government is considering two developers to build the country's first frontier AI model, India Today reported.",
-   "takes": [
-    "While the IndiaAI Mission allocated Rs 246.72 crore to Sarvam AI to help build a 1-trillion-parameter model, raw compute subsidies will not fix the lack of high-quality local training data required to match American or Chinese frontier systems.",
-    "Soket AI is planning a 1-trillion-parameter model under Project EKA with Rs 177.08 crore in state support. That is a massive leap from its current EKA-1 model at 26.3 billion parameters, and China's Moonshot AI already runs a 2.8-trillion-parameter model.",
-    "Trillion-parameter models are expensive vanity targets without good data. MeitY Secretary S Krishnan announced India will support two local teams to build 1-trillion-parameter AI models."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-28T08:45:54.694231+00:00"
-  },
-  "f5403f780e273c56": {
-   "headline": "Telegram releases open-source TinyASR speech models for 75 languages",
-   "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
-   "post": "Telegram published TinyASR, an open-source speech recognition library using INT4 quantization to achieve sizes of 30 to 38 megabytes per language. They support 75 languages and process audio locally on devices without cloud infrastructure.",
-   "takes": [
-    "How well does INT4 hold up on audio? Telegram open-sourced TinyASR at 30 MiB per language.",
-    "Telegram released TinyASR at 30 MiB per language to run locally, but real-world accuracy on edge devices is still unproven.",
-    "Telegram released TinyASR at 30 MiB per language. Memory limits on web browsers might hurt."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-28T09:01:21.733514+00:00"
-  },
   "b1e410665afd1d95": {
    "headline": "Chinese firms disconnect systems following AI cyberattacks on bank links",
    "url": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
