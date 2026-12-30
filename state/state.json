@@ -1,8 +1,5 @@
 {
  "seen": {
-  "ecec764a5579882d": "2026-12-23T04:45:51.858127+00:00",
-  "c13b44716bd2c53c": "2026-12-23T04:45:51.858127+00:00",
-  "e77dffe5a623b9ff": "2026-12-23T04:45:51.858127+00:00",
   "d594f9ac4b9c0f90": "2026-12-23T05:01:23.751547+00:00",
   "28f8368ccfa93d57": "2026-12-23T05:15:50.154603+00:00",
   "e85eae8dfa45e4c9": "2026-12-23T05:15:50.154603+00:00",
@@ -972,20 +969,13 @@
   "2a6874238aa0b5dd": "2026-12-30T04:16:54.404522+00:00",
   "870238223fd2c860": "2026-12-30T04:16:54.404522+00:00",
   "0304d63a5a6945a1": "2026-12-30T04:16:54.404522+00:00",
-  "1ce21289262e9815": "2026-12-30T04:32:12.342063+00:00"
+  "1ce21289262e9815": "2026-12-30T04:32:12.342063+00:00",
+  "8dd095b9509e51bd": "2026-12-30T04:47:14.765176+00:00",
+  "0a2243f130c05683": "2026-12-30T04:47:14.765176+00:00",
+  "4649e706264b73b3": "2026-12-30T04:47:14.765176+00:00",
+  "037b52eb9a8648ea": "2026-12-30T04:47:14.765176+00:00"
  },
  "covered": [
-  {
-   "headline": "Qianwen to showcase new AI hardware at CES 2027",
-   "ts": "2026-12-28T04:45:55.845205+00:00",
-   "importance": 7,
-   "decision": 1.3,
-   "support": 0.6,
-   "post": "Qianwen plans to exhibit new AI hardware products at the International Consumer Electronics Show in January 2027. The display will include new AI earphone and AI eyewear series.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4131386444162568?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Anthropic disables PC telemetry checks in Claude Desktop application",
    "ts": "2026-12-28T05:01:23.409041+00:00",
@@ -1733,11 +1723,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4134148167230976?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Huawei Noah's Ark Lab introduces YiMu avatar model",
+   "ts": "2026-12-30T04:47:14.765176+00:00",
+   "importance": 7,
+   "decision": 1.1,
+   "support": 0.98,
+   "post": "A Huawei Noah's Ark Lab paper introduces YiMu v1, a model for real-time audiovisual avatar generation. The system streams 768p video at 24 fps with a 900 millisecond time-to-first-token.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.45409",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-30",
-  "count": 10
+  "count": 11
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514239.html": {
@@ -4716,43 +4717,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "037b52eb9a8648ea",
-   "item": {
-    "id": "037b52eb9a8648ea",
-    "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-    "url": "https://arxiv.org/abs/2612.45409",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: HUAWEI Noah's Ark Lab. Authors: Yanghao Wang, Hongrui Wang, Dong Liang. Upvotes: 21. Abstract: Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inference. Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following. With parallel execution and low-precision inference, YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms. We plan to extend the YiMu family to c…",
-    "published": "2026-12-30T00:00:00+00:00",
-    "upvotes": 21,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45409.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "Huawei Noah's Ark Lab introduces YiMu avatar model",
-   "post": "A Huawei Noah's Ark Lab paper introduces YiMu v1, a model for real-time audiovisual avatar generation. The system streams 768p video at 24 fps with a 900 millisecond time-to-first-token.",
-   "editor_note": "Confirm the hardware configuration used to achieve the reported 768p 24 fps streaming speed.",
-   "tag": [
-    "Huawei Noah's Ark Lab",
-    "Yanghao Wang"
-   ],
-   "region": "china",
-   "support": 0.98,
-   "published_at": "2026-12-30T00:00:00+00:00",
-   "first_seen_at": "2026-12-30T04:01:20.616298+00:00",
-   "expires_at": "2027-01-03T00:00:00+00:00",
-   "decision": 1.1,
-   "priority": 7.351557,
-   "selection_reason": "Editorial importance; China story, few accounts cover it; waiting 0.5h"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1": "2026-12-14T10:45:50.704280+00:00",
@@ -5332,24 +5297,15 @@
   "https://36kr.com/p/4134121137939972?f=rss": "2026-12-30T03:16:11.230082+00:00",
   "https://36kr.com/newsflashes/4134180590593543?f=rss": "2026-12-30T04:01:20.616298+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand": "2026-12-30T04:16:54.404522+00:00",
-  "https://36kr.com/newsflashes/4134148167230976?f=rss": "2026-12-30T04:32:12.342063+00:00"
+  "https://36kr.com/newsflashes/4134148167230976?f=rss": "2026-12-30T04:32:12.342063+00:00",
+  "https://arxiv.org/abs/2612.45409": "2026-12-30T04:47:14.765176+00:00"
  },
  "details_daily": {
   "date": "2026-12-30",
   "count": 0,
-  "takes": 10
+  "takes": 11
  },
  "triage": {
-  "6ef27d3fced9d17c": {
-   "imp": 0.38,
-   "ai": 0.86,
-   "ts": "2026-12-22T04:45:49.845700+00:00"
-  },
-  "7f473f53f8207ebf": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-22T04:45:49.845700+00:00"
-  },
   "5f439cc52f36311f": {
    "imp": 1.19,
    "ai": 0.81,
@@ -22349,22 +22305,39 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-30T04:32:12.342063+00:00"
+  },
+  "0a2243f130c05683": {
+   "imp": 0.86,
+   "ai": 0.28,
+   "ts": "2026-12-30T04:47:14.765176+00:00"
+  },
+  "4649e706264b73b3": {
+   "imp": 0.6,
+   "ai": 0.97,
+   "ts": "2026-12-30T04:47:14.765176+00:00"
+  },
+  "8dd095b9509e51bd": {
+   "imp": 1.06,
+   "ai": null,
+   "ts": "2026-12-30T04:47:14.765176+00:00"
+  },
+  "058ae755899dc030": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-30T04:47:14.765176+00:00"
+  },
+  "1bfa0d81c1ad0535": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-30T04:47:14.765176+00:00"
+  },
+  "1d7fa62474a9e980": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-30T04:47:14.765176+00:00"
   }
  },
  "x_drafts": {
-  "686438bfe07aa048": {
-   "headline": "Qianwen to showcase new AI hardware at CES 2027",
-   "url": "https://36kr.com/newsflashes/4131386444162568?f=rss",
-   "post": "Qianwen plans to exhibit new AI hardware products at the International Consumer Electronics Show in January 2027. The display will include new AI earphone and AI eyewear series.",
-   "takes": [
-    "Qianwen is bringing new hardware to CES 2027 following the October N1 launch, but the real-world battery impact of continuous vital signs monitoring remains unproven.",
-    "Qianwen taking new AI glasses and headphones to CES 2027 just months after the N1 release feels rushed.",
-    "Quick hardware iterations rarely fix early firmware bugs. Qianwen is already heading to CES 2027 with new AI glasses and headphones after launching the N1 in October."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-28T04:45:55.845205+00:00"
-  },
   "8ff6ea51a07d36e8": {
    "headline": "Anthropic disables PC telemetry checks in Claude Desktop application",
    "url": "https://www.indiatoday.in/technology/news/story/anthropic-caught-secretly-checking-130-pc-details-on-claude-desktop-and-now-turns-it-off-3069816-2026-12-28?utm_source=rss",
@@ -23290,6 +23263,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-30T04:32:12.342063+00:00"
+  },
+  "037b52eb9a8648ea": {
+   "headline": "Huawei Noah's Ark Lab introduces YiMu avatar model",
+   "url": "https://arxiv.org/abs/2612.45409",
+   "post": "A Huawei Noah's Ark Lab paper introduces YiMu v1, a model for real-time audiovisual avatar generation. The system streams 768p video at 24 fps with a 900 millisecond time-to-first-token.",
+   "takes": [
+    "Researchers built YiMu v1 to generate 768p avatar video at 24 fps with 900 ms latency. The paper omits the exact GPU cluster and VRAM required to achieve those numbers in low precision.",
+    "While YiMu v1 achieves 24 fps output at 768p using causal distillation, keeping minute-long rollouts from drifting in live video generation usually requires trade-offs in visual fidelity that synthetic benchmarks miss.",
+    "YiMu v1 streams 768p interactive video at 24 fps from text and audio inputs. A 900 ms initial delay is acceptable for pre-recorded media, but interactive digital assistants need far faster response times to avoid jarring pauses in live conversation."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45409.png",
+   "ts": "2026-12-30T04:47:14.765176+00:00"
   }
  }
 }
