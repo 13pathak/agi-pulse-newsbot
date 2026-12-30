@@ -1,7 +1,5 @@
 {
  "seen": {
-  "2ba8183262aa3074": "2026-12-23T12:45:50.951146+00:00",
-  "b5a0d0255c59e92e": "2026-12-23T12:45:50.951146+00:00",
   "290c2135e55b460c": "2026-12-23T13:01:26.320171+00:00",
   "a7fc8d1922f3d858": "2026-12-23T13:16:17.672835+00:00",
   "9352e515fd314c0a": "2026-12-23T13:16:17.672835+00:00",
@@ -955,20 +953,10 @@
   "5a1682b3504b556c": "2026-12-30T12:16:17.635162+00:00",
   "1368b31723733ba3": "2026-12-30T12:16:17.635162+00:00",
   "1094be194da7e7ba": "2026-12-30T12:31:15.094600+00:00",
-  "f95e42efc7ae0ce6": "2026-12-30T12:31:15.094600+00:00"
+  "f95e42efc7ae0ce6": "2026-12-30T12:31:15.094600+00:00",
+  "ce69a988e4a84982": "2026-12-30T12:46:00.760256+00:00"
  },
  "covered": [
-  {
-   "headline": "India considers mandatory pre-release safety evaluations for frontier AI",
-   "ts": "2026-12-28T12:45:51.484038+00:00",
-   "importance": 8,
-   "decision": 2.74,
-   "support": 0.88,
-   "post": "India's IT ministry has opened a public consultation on requiring mandatory safety and security assessments for frontier AI models prior to release or deployment in the country.",
-   "source": "MediaNama",
-   "url": "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations/",
-   "category": "news"
-  },
   {
    "headline": "AI cyberattacks target Indian banks Axis Bank and Saraswat Co-op",
    "ts": "2026-12-28T13:01:24.004000+00:00",
@@ -1683,11 +1671,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/p/4134662244574726?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Broadcom AI chip packages to consume 3000 watts",
+   "ts": "2026-12-30T12:46:00.760256+00:00",
+   "importance": 7,
+   "decision": 1.3,
+   "support": 0.98,
+   "post": "Broadcom's upcoming AI chip packages will consume 3,000 watts and feature 6,000 square millimetres of stacked silicon with 12 HBM stacks. The design uses Frore's LiquidJet coldplates for hotspot cooling.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-30",
-  "count": 29
+  "count": 30
  },
  "pages": {
   "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": {
@@ -5150,44 +5149,15 @@
   "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6": "2026-12-30T11:45:53.362306+00:00",
   "https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing": "2026-12-30T12:01:22.991057+00:00",
   "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold": "2026-12-30T12:16:17.635162+00:00",
-  "https://36kr.com/p/4134662244574726?f=rss": "2026-12-30T12:31:15.094600+00:00"
+  "https://36kr.com/p/4134662244574726?f=rss": "2026-12-30T12:31:15.094600+00:00",
+  "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots": "2026-12-30T12:46:00.760256+00:00"
  },
  "details_daily": {
   "date": "2026-12-30",
   "count": 0,
-  "takes": 29
+  "takes": 30
  },
  "triage": {
-  "07e15b31fc95499b": {
-   "imp": 0.07,
-   "ai": 0.2,
-   "ts": "2026-12-22T12:45:55.389706+00:00"
-  },
-  "64a9e55dd3e216d2": {
-   "imp": 0.77,
-   "ai": 0.27,
-   "ts": "2026-12-22T12:45:55.389706+00:00"
-  },
-  "9916412c960acd40": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-22T12:45:55.389706+00:00"
-  },
-  "26edaa621784b32b": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-22T12:45:55.389706+00:00"
-  },
-  "a45c1facb39dcb55": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-22T12:45:55.389706+00:00"
-  },
-  "d44ad2eb4fe37347": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-22T12:45:55.389706+00:00"
-  },
   "f331b93233c28aea": {
    "imp": 0.87,
    "ai": 0.92,
@@ -21912,22 +21882,24 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-30T12:31:15.094600+00:00"
+  },
+  "ce69a988e4a84982": {
+   "imp": 1.3,
+   "ai": 0.95,
+   "ts": "2026-12-30T12:46:00.760256+00:00"
+  },
+  "05ec7e3e1094cb64": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-30T12:46:00.760256+00:00"
+  },
+  "98a301a422c7daed": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-30T12:46:00.760256+00:00"
   }
  },
  "x_drafts": {
-  "9c896697c774d0e3": {
-   "headline": "India considers mandatory pre-release safety evaluations for frontier AI",
-   "url": "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations/",
-   "post": "India's IT ministry has opened a public consultation on requiring mandatory safety and security assessments for frontier AI models prior to release or deployment in the country.",
-   "takes": [
-    "MeitY proposed mandatory safety evaluations and incident reporting for frontier AI models, though enforcement timelines remain vague.",
-    "Compliance burdens will hit open-weight model modifiers hardest once MeitY finalizes its provider-level obligations.",
-    "Who will pay for independent audits of frontier AI models under MeitY's proposed framework? The ministry issued a consultation paper on December 24 asking stakeholders for comment."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-28T12:45:51.484038+00:00"
-  },
   "53bcb5b4c193586e": {
    "headline": "Nvidia hardware consumption of EUV capacity",
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
@@ -22855,6 +22827,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-30T12:33:32.125206+00:00"
+  },
+  "ce69a988e4a84982": {
+   "headline": "Broadcom AI chip packages to consume 3000 watts",
+   "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+   "post": "Broadcom's upcoming AI chip packages will consume 3,000 watts and feature 6,000 square millimetres of stacked silicon with 12 HBM stacks. The design uses Frore's LiquidJet coldplates for hotspot cooling.",
+   "takes": [
+    "Coolant routing matters more than surface area now. Broadcom and Frore Systems designed direct-to-chip coldplates to hit 3,000W XPUs first.",
+    "How do data centers handle 216 kW per rack for accelerators alone? Broadcom and Frore Systems built multi-stage liquid cooling for 3,000W XPUs.",
+    "Broadcom pairing with Frore Systems to cool 3,000W chips with multistage LiquidJet coldplates makes sense when stacking 6,000 mm² of silicon."
+   ],
+   "lead": "take",
+   "photo": "https://cdn.mos.cms.futurecdn.net/m9raAhaFmnWrVLQd52pQLa-1920-80.jpg",
+   "ts": "2026-12-30T12:46:00.760256+00:00"
   }
  }
 }
