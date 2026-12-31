@@ -1,7 +1,5 @@
 {
  "seen": {
-  "fc87c0a7b9320d1b": "2026-12-24T06:16:00.769867+00:00",
-  "9e5660d7ae1e5b4a": "2026-12-24T06:16:00.769867+00:00",
   "6e6d2ee5b50908a9": "2026-12-24T06:31:25.490922+00:00",
   "17944c853d9a8797": "2026-12-24T06:31:25.490922+00:00",
   "b4b7f3f6c578bbbe": "2026-12-24T06:45:50.053742+00:00",
@@ -935,7 +933,9 @@
   "8ee663ac255301cf": "2026-12-31T06:15:53.698692+00:00",
   "a4fc558a2eb0090a": "2026-12-31T06:15:53.698692+00:00",
   "c7f37756c3fac92f": "2026-12-31T06:15:53.698692+00:00",
-  "371285b836a37639": "2026-12-31T06:15:53.698692+00:00"
+  "371285b836a37639": "2026-12-31T06:15:53.698692+00:00",
+  "5608a0fcfed95641": "2026-12-31T06:31:11.701377+00:00",
+  "4714fc9e728fe730": "2026-12-31T06:31:11.701377+00:00"
  },
  "covered": [
   {
@@ -1564,11 +1564,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4135676940133893?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "SpaceX deploys over one million Nvidia Blackwell GPUs",
+   "ts": "2026-12-31T06:31:11.701377+00:00",
+   "importance": 8,
+   "decision": 1.96,
+   "support": 0.59,
+   "post": "SpaceX has deployed over 1.2 million Nvidia Blackwell chips for its Colossus 2 project. Elon Musk confirmed that one million of the deployed units are GB300 processors.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4135744566683139?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-31",
-  "count": 5
+  "count": 6
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514331.html": {
@@ -4545,7 +4556,42 @@
    "published": ""
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "id": "a5dbd4e47825a4b6",
+   "item": {
+    "id": "a5dbd4e47825a4b6",
+    "title": "英伟达拟向三星电机投资67.45亿美元，扩大基板产能",
+    "url": "https://36kr.com/newsflashes/4135751855859206?f=rss",
+    "source": "36Kr",
+    "image": "",
+    "snippet": "据韩国经济日报报道，英伟达计划于明年投资扩大三星电机位于世宗市和釜山市的基板生产产能。英伟达计划向世宗工厂投资约7万亿韩元，向釜山工厂投资约2万亿韩元，合计约9万亿韩元（约合67.45亿美元），双方预计将于明年1月签署协议。距离双方去年11月达成共同投资建设基板工厂的协议仅过去两个月，相关投资规模及具体范围便已浮出水面。据报道，三星电机计划最早于今年第一季度启动新工厂建设，目标是在2029年投入运营。（新浪财经）",
+    "published": "2026-12-31T06:24:20+00:00",
+    "images": false,
+    "category": "news",
+    "language": "zh",
+    "source_cap": 3
+   },
+   "related": [],
+   "importance": 7,
+   "urgency": "routine",
+   "headline": "Nvidia plans investment in Samsung Electro-Mechanics substrate capacity",
+   "post": "Nvidia plans to invest approximately 6.74 billion dollars to expand Samsung Electro-Mechanics substrate production capacity at plants in Sejong and Busan. The companies expect to sign an agreement in January.",
+   "editor_note": "Check if the investment figure is finalized following the upcoming January agreement.",
+   "tag": [
+    "Nvidia",
+    "Samsung Electro-Mechanics"
+   ],
+   "region": "global",
+   "support": 0.81,
+   "published_at": "2026-12-31T06:24:20+00:00",
+   "first_seen_at": "2026-12-31T06:31:11.701377+00:00",
+   "expires_at": "2027-01-01T18:24:20+00:00",
+   "decision": 1.54,
+   "priority": 7.010157,
+   "selection_reason": "Editorial importance"
+  }
+ ],
  "details_queue": [],
  "details_done": {
   "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months": "2026-12-16T18:31:16.557521+00:00",
@@ -5039,64 +5085,15 @@
   "https://36kr.com/newsflashes/4135523608946180?f=rss": "2026-12-31T02:45:57.065378+00:00",
   "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece": "2026-12-31T05:01:38.047064+00:00",
   "https://36kr.com/newsflashes/4135656910628360?f=rss": "2026-12-31T05:16:04.296260+00:00",
-  "https://36kr.com/newsflashes/4135676940133893?f=rss": "2026-12-31T06:15:53.698692+00:00"
+  "https://36kr.com/newsflashes/4135676940133893?f=rss": "2026-12-31T06:15:53.698692+00:00",
+  "https://36kr.com/newsflashes/4135744566683139?f=rss": "2026-12-31T06:31:11.701377+00:00"
  },
  "details_daily": {
   "date": "2026-12-31",
   "count": 0,
-  "takes": 5
+  "takes": 6
  },
  "triage": {
-  "7b2dcbb0e885b5d3": {
-   "imp": 2.21,
-   "ai": 0.98,
-   "ts": "2026-12-23T06:31:10.040440+00:00"
-  },
-  "c6434db1f057254f": {
-   "imp": 0.59,
-   "ai": 0.31,
-   "ts": "2026-12-23T06:31:10.040440+00:00"
-  },
-  "451a28afcbcd041e": {
-   "imp": 1.99,
-   "ai": 0.99,
-   "ts": "2026-12-23T06:31:10.040440+00:00"
-  },
-  "59932644e503e6e7": {
-   "imp": 0.74,
-   "ai": 0.91,
-   "ts": "2026-12-23T06:31:10.040440+00:00"
-  },
-  "986458ab24d5dab8": {
-   "imp": 0.2,
-   "ai": 0.26,
-   "ts": "2026-12-23T06:31:10.040440+00:00"
-  },
-  "c763537e035e60a8": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-23T06:31:10.040440+00:00"
-  },
-  "aa3a9b4b59a5a1e2": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-23T06:31:10.040440+00:00"
-  },
-  "045fccdf3e9fd50b": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-23T06:31:10.040440+00:00"
-  },
-  "a0096da89ef9ab28": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-23T06:31:10.040440+00:00"
-  },
-  "d65b9694c31dbbce": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-23T06:31:10.040440+00:00"
-  },
   "3b3874280bb89a01": {
    "imp": 0.93,
    "ai": 0.74,
@@ -21416,6 +21413,31 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-31T06:15:53.698692+00:00"
+  },
+  "312163553d968747": {
+   "imp": 0.29,
+   "ai": 0.07,
+   "ts": "2026-12-31T06:31:11.701377+00:00"
+  },
+  "5608a0fcfed95641": {
+   "imp": 1.14,
+   "ai": 0.94,
+   "ts": "2026-12-31T06:31:11.701377+00:00"
+  },
+  "a5dbd4e47825a4b6": {
+   "imp": 1.54,
+   "ai": 0.5,
+   "ts": "2026-12-31T06:31:11.701377+00:00"
+  },
+  "4714fc9e728fe730": {
+   "imp": 1.96,
+   "ai": 0.95,
+   "ts": "2026-12-31T06:31:11.701377+00:00"
+  },
+  "d8d6ef9e00c603fd": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-31T06:31:11.701377+00:00"
   }
  },
  "x_drafts": {
@@ -22224,6 +22246,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-31T06:15:53.698692+00:00"
+  },
+  "4714fc9e728fe730": {
+   "headline": "SpaceX deploys over one million Nvidia Blackwell GPUs",
+   "url": "https://36kr.com/newsflashes/4135744566683139?f=rss",
+   "post": "SpaceX has deployed over 1.2 million Nvidia Blackwell chips for its Colossus 2 project. Elon Musk confirmed that one million of the deployed units are GB300 processors.",
+   "takes": [
+    "SpaceX deployed over 1.2 million Nvidia GPUs for Colossus 2. The report omits cooling methods and grid hookup details.",
+    "SpaceX runs over 1.2 million Nvidia chips, but independent verification of actual cluster utilization rates is lacking.",
+    "SpaceX deployed over 1.2 million Nvidia Blackwell chips for its Colossus 2 project. No details were shared on the power infrastructure required to run them."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-31T06:31:11.701377+00:00"
   }
  }
 }
