@@ -1,7 +1,5 @@
 {
  "seen": {
-  "7df7851e452fb685": "2026-12-24T02:01:36.723649+00:00",
-  "11af01232ac10b2f": "2026-12-24T02:15:53.471915+00:00",
   "a04a9f6c2c0a04a5": "2026-12-24T02:31:04.442913+00:00",
   "5563b26b3ceecaf6": "2026-12-24T02:31:04.442913+00:00",
   "05f92d369d6d7a43": "2026-12-24T03:01:21.820866+00:00",
@@ -947,7 +945,9 @@
   "d7aecfb989332f6e": "2026-12-31T01:15:51.119227+00:00",
   "005321210f5f5595": "2026-12-31T01:45:54.998667+00:00",
   "4527cf8829fc4e9e": "2026-12-31T02:01:24.140010+00:00",
-  "9368b1678be928fe": "2026-12-31T02:01:24.140010+00:00"
+  "9368b1678be928fe": "2026-12-31T02:01:24.140010+00:00",
+  "68220e24667e3d93": "2026-12-31T02:15:58.208308+00:00",
+  "b99c0c1a0bc907d7": "2026-12-31T02:15:58.208308+00:00"
  },
  "covered": [
   {
@@ -1587,11 +1587,22 @@
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
    "category": "news"
+  },
+  {
+   "headline": "NSA advises urgent transition away from vulnerable encryption",
+   "ts": "2026-12-31T02:15:58.208308+00:00",
+   "importance": 7,
+   "decision": 1.61,
+   "support": 0.9,
+   "post": "The National Security Agency urged companies to switch away from encryption methods vulnerable to frontier AI cryptographic analysis.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-31",
-  "count": 0
+  "count": 1
  },
  "pages": {
   "https://openai.com/index/openai-aws-reinvent-2026": {
@@ -5057,44 +5068,15 @@
   "https://36kr.com/p/4134662244574726?f=rss": "2026-12-30T12:31:15.094600+00:00",
   "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots": "2026-12-30T12:46:00.760256+00:00",
   "https://www.qbitai.com/2026/12/520127.html": "2026-12-30T13:45:53.166970+00:00",
-  "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt": "2026-12-30T17:01:36.515219+00:00"
+  "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt": "2026-12-30T17:01:36.515219+00:00",
+  "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai": "2026-12-31T02:15:58.208308+00:00"
  },
  "details_daily": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "count": 0,
-  "takes": 32
+  "takes": 1
  },
  "triage": {
-  "2375d2d3b394d728": {
-   "imp": 2.1,
-   "ai": 0.93,
-   "ts": "2026-12-23T02:15:52.666559+00:00"
-  },
-  "99889b7f5c666a7f": {
-   "imp": 1.0,
-   "ai": 0.46,
-   "ts": "2026-12-23T02:15:52.666559+00:00"
-  },
-  "a0b75c943da1f90c": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-23T02:15:52.666559+00:00"
-  },
-  "55dc8e831e13fbe9": {
-   "imp": 0.27,
-   "ai": 0.03,
-   "ts": "2026-12-23T02:15:52.666559+00:00"
-  },
-  "c25f3e01d38f75d8": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-23T02:15:52.666559+00:00"
-  },
-  "b09ea9cab67b653d": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-23T02:15:52.666559+00:00"
-  },
   "84d0518aa12a39a9": {
    "imp": 0.93,
    "ai": 0.84,
@@ -21594,6 +21576,21 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2026-12-31T02:01:24.140010+00:00"
+  },
+  "b99c0c1a0bc907d7": {
+   "imp": 1.61,
+   "ai": 0.83,
+   "ts": "2026-12-31T02:15:58.208308+00:00"
+  },
+  "68220e24667e3d93": {
+   "imp": 0.8,
+   "ai": 0.98,
+   "ts": "2026-12-31T02:15:58.208308+00:00"
+  },
+  "541aea265fa80415": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-31T02:15:58.208308+00:00"
   }
  },
  "x_drafts": {
@@ -22415,6 +22412,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-30T17:01:36.515219+00:00"
+  },
+  "b99c0c1a0bc907d7": {
+   "headline": "NSA advises urgent transition away from vulnerable encryption",
+   "url": "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
+   "post": "The National Security Agency urged companies to switch away from encryption methods vulnerable to frontier AI cryptographic analysis.",
+   "takes": [
+    "The NSA is right that AI poses a real risk to current encryption. Yet the agency left out which specific sectors face the highest exposure first.",
+    "The NSA urged companies to ditch encryption methods vulnerable to AI on Wednesday. It is hard to see how firms migrate large systems that fast.",
+    "The NSA warned companies to swap encryption methods vulnerable to AI. No timeline was given for the transition."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-31T02:15:58.208308+00:00"
   }
  }
 }
