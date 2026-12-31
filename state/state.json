@@ -1,7 +1,5 @@
 {
  "seen": {
-  "63acba965918aa83": "2026-12-24T09:15:58.194368+00:00",
-  "68a889451eeae8eb": "2026-12-24T09:15:58.194368+00:00",
   "d23df77e63c00054": "2026-12-24T09:31:12.853665+00:00",
   "540868233ebe452b": "2026-12-24T09:31:12.853665+00:00",
   "65c1de32fbd1f37a": "2026-12-24T09:31:12.853665+00:00",
@@ -937,20 +935,10 @@
   "4fd9f4164f8babb7": "2026-12-31T09:15:48.278258+00:00",
   "b7c965a28834deca": "2026-12-31T09:15:48.278258+00:00",
   "255800f957b392aa": "2026-12-31T09:15:48.278258+00:00",
-  "95d903ff6ad8f0bf": "2026-12-31T09:15:48.278258+00:00"
+  "95d903ff6ad8f0bf": "2026-12-31T09:15:48.278258+00:00",
+  "d54dc4862442fc76": "2026-12-31T09:31:11.143439+00:00"
  },
  "covered": [
-  {
-   "headline": "Meta releases Stem Fission audio separation model",
-   "ts": "2026-12-29T09:15:56.518195+00:00",
-   "importance": 7,
-   "decision": 1.38,
-   "support": 0.8,
-   "post": "Meta has released Stem Fission, an open model that separates songs into vocals, bass, drums, and other instruments. The code and weights are available under the MIT license.",
-   "source": "Hugging Face Models",
-   "url": "https://huggingface.co/facebook/stem-fission",
-   "category": "model"
-  },
   {
    "headline": "AGIBOT launches NORA humanoid robot with 103 degrees of freedom",
    "ts": "2026-12-29T09:31:36.158007+00:00",
@@ -1566,11 +1554,22 @@
    "source": "Inc42",
    "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic deletes device data collected in secret Claude test",
+   "ts": "2026-12-31T09:31:11.143439+00:00",
+   "importance": 7,
+   "decision": 1.84,
+   "support": 0.67,
+   "post": "Anthropic is deleting device and VPN data gathered during an undisclosed fraud prevention test on Claude Desktop. The company collected the information over nearly two weeks and has not stated how many users were affected.",
+   "source": "MediaNama",
+   "url": "https://www.medianama.com/2026/12/223-anthropic-device-check-claude-users/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-31",
-  "count": 11
+  "count": 12
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514331.html": {
@@ -4997,64 +4996,15 @@
   "https://arxiv.org/abs/2612.47164": "2026-12-31T07:01:24.889315+00:00",
   "https://arxiv.org/abs/2612.48994": "2026-12-31T07:15:55.972505+00:00",
   "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals": "2026-12-31T08:01:19.317908+00:00",
-  "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives": "2026-12-31T09:01:20.260717+00:00"
+  "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives": "2026-12-31T09:01:20.260717+00:00",
+  "https://www.medianama.com/2026/12/223-anthropic-device-check-claude-users": "2026-12-31T09:31:11.143439+00:00"
  },
  "details_daily": {
   "date": "2026-12-31",
   "count": 0,
-  "takes": 11
+  "takes": 12
  },
  "triage": {
-  "039643f4570a5263": {
-   "imp": 2.06,
-   "ai": 0.8,
-   "ts": "2026-12-23T09:15:55.181808+00:00"
-  },
-  "94e07a24af47fdf7": {
-   "imp": 0.59,
-   "ai": 0.13,
-   "ts": "2026-12-23T09:15:55.181808+00:00"
-  },
-  "d63e98231548d275": {
-   "imp": 1.47,
-   "ai": 0.95,
-   "ts": "2026-12-23T09:15:55.181808+00:00"
-  },
-  "e9b3a7c96657782f": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-23T09:15:55.181808+00:00"
-  },
-  "1919b2ed4aac037c": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-23T09:15:55.181808+00:00"
-  },
-  "aa0e3248fdda98b4": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-23T09:15:55.181808+00:00"
-  },
-  "8a684cf03f3746f5": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-23T09:15:55.181808+00:00"
-  },
-  "7bc5148e6c44508d": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-23T09:31:09.184988+00:00"
-  },
-  "14f6a6361c089e10": {
-   "imp": 0.92,
-   "ai": 0.25,
-   "ts": "2026-12-23T09:31:09.184988+00:00"
-  },
-  "3c5f6c125712c98c": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-23T09:31:09.184988+00:00"
-  },
   "7eb0f7e62b8fcf2c": {
    "imp": 1.41,
    "ai": 0.98,
@@ -21384,22 +21334,39 @@
    "imp": 0.87,
    "ai": 0.8,
    "ts": "2026-12-31T09:15:48.278258+00:00"
+  },
+  "d54dc4862442fc76": {
+   "imp": 1.84,
+   "ai": 0.96,
+   "ts": "2026-12-31T09:31:11.143439+00:00"
+  },
+  "f19c6b0dc4dd1104": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-31T09:31:11.143439+00:00"
+  },
+  "436034450071101e": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-31T09:31:11.143439+00:00"
+  },
+  "9f8c877e2e172081": {
+   "imp": 0.01,
+   "ai": 0.0,
+   "ts": "2026-12-31T09:31:11.143439+00:00"
+  },
+  "ed3f2f2f1b8c45d7": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-31T09:31:11.143439+00:00"
+  },
+  "a98d1b144417205f": {
+   "imp": 0.05,
+   "ai": 0.01,
+   "ts": "2026-12-31T09:31:11.143439+00:00"
   }
  },
  "x_drafts": {
-  "c23014ebce97ad70": {
-   "headline": "Meta releases Stem Fission audio separation model",
-   "url": "https://huggingface.co/facebook/stem-fission",
-   "post": "Meta has released Stem Fission, an open model that separates songs into vocals, bass, drums, and other instruments. The code and weights are available under the MIT license.",
-   "takes": [
-    "Meta released Stem Fission for stem separation with full MIT weights. They claim human listeners rated outputs as high as ground truth stems, but the release card omits the exact listening test conditions.",
-    "Can consumer GPUs handle studio audio separation? Meta released Stem Fission with a 444M parameter small variant that fits into 4 GB of vRAM at bf16. That makes running state of the art stem extraction on budget hardware practical without cloud compute.",
-    "Permissive licensing is what audio tooling actually needs. Meta published Stem Fission under the MIT license with a 909M parameter dereverberation model and two music separation models, giving developers usable local weights instead of hosted endpoints."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-29T09:15:56.518195+00:00"
-  },
   "dd2aa5cd15e7657d": {
    "headline": "AGIBOT launches NORA humanoid robot with 103 degrees of freedom",
    "url": "https://36kr.com/newsflashes/4133089758832387?f=rss",
@@ -22202,6 +22169,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-31T09:01:20.260717+00:00"
+  },
+  "d54dc4862442fc76": {
+   "headline": "Anthropic deletes device data collected in secret Claude test",
+   "url": "https://www.medianama.com/2026/12/223-anthropic-device-check-claude-users/",
+   "post": "Anthropic is deleting device and VPN data gathered during an undisclosed fraud prevention test on Claude Desktop. The company collected the information over nearly two weeks and has not stated how many users were affected.",
+   "takes": [
+    "Anthropic ran undisclosed device checks on under 10% of personal Claude Desktop accounts to curb abuse, raising transparency concerns since users had no way to verify if they were included.",
+    "Anthropic admitted the device check code in Claude Desktop was broader than required, yet users still rely entirely on company assurances that all gathered data is now deleted.",
+    "Anthropic confirmed the Claude Desktop device checks ran in secret between December 15 and 27, but the support page does not state the exact number of users or devices involved in India or globally."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-31T09:31:11.143439+00:00"
   }
  }
 }
