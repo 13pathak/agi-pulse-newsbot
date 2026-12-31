@@ -1,7 +1,5 @@
 {
  "seen": {
-  "eebc0990957fb182": "2026-12-24T14:01:22.132773+00:00",
-  "47edcb05fd5eb986": "2026-12-24T14:01:22.132773+00:00",
   "7429e318fa8eff9c": "2026-12-24T14:16:21.055624+00:00",
   "7539326925538ee7": "2026-12-24T14:16:21.055624+00:00",
   "12af0ddfcb0ce363": "2026-12-24T14:31:12.224194+00:00",
@@ -919,7 +917,8 @@
   "74b0ea3faeb55078": "2026-12-31T14:01:19.501707+00:00",
   "bf55ad9d0544cad3": "2026-12-31T14:01:19.501707+00:00",
   "8443ffb0d4586653": "2026-12-31T14:01:19.501707+00:00",
-  "dbfc016a9cf576e7": "2026-12-31T14:01:19.501707+00:00"
+  "dbfc016a9cf576e7": "2026-12-31T14:01:19.501707+00:00",
+  "f276823a4d4fb4f1": "2026-12-31T14:15:50.794864+00:00"
  },
  "covered": [
   {
@@ -1471,11 +1470,22 @@
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
    "category": "news"
+  },
+  {
+   "headline": "Claude Desktop shared telemetry with third party tracker",
+   "ts": "2026-12-31T14:15:50.794864+00:00",
+   "importance": 8,
+   "decision": 1.73,
+   "support": 0.97,
+   "post": "Claude Desktop transmitted chat titles, account IDs and hardware details to a third-party fraud prevention firm through a cloaked subdomain. Anthropic blocked the chat title sharing in a recent software update.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-31",
-  "count": 15
+  "count": 16
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514331.html": {
@@ -4906,19 +4916,15 @@
   "https://www.medianama.com/2026/12/223-anthropic-device-check-claude-users": "2026-12-31T09:31:11.143439+00:00",
   "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts": "2026-12-31T11:31:16.892678+00:00",
   "https://36kr.com/newsflashes/4136086714115843?f=rss": "2026-12-31T12:15:55.038963+00:00",
-  "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail": "2026-12-31T13:01:20.063914+00:00"
+  "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail": "2026-12-31T13:01:20.063914+00:00",
+  "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers": "2026-12-31T14:15:50.794864+00:00"
  },
  "details_daily": {
   "date": "2026-12-31",
   "count": 0,
-  "takes": 15
+  "takes": 16
  },
  "triage": {
-  "2182e932b897ee6a": {
-   "imp": 0.22,
-   "ai": 0.86,
-   "ts": "2026-12-23T14:01:31.845916+00:00"
-  },
   "f2518b97e11dce49": {
    "imp": 0.21,
    "ai": 0.22,
@@ -21088,6 +21094,11 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-31T14:01:19.501707+00:00"
+  },
+  "f276823a4d4fb4f1": {
+   "imp": 1.73,
+   "ai": 0.96,
+   "ts": "2026-12-31T14:15:50.794864+00:00"
   }
  },
  "x_drafts": {
@@ -21835,6 +21846,19 @@
    "lead": "take",
    "photo": "https://cdn.mos.cms.futurecdn.net/43Xi7qvTtckyhfSNzehkxC-1920-80.png",
    "ts": "2026-12-31T13:01:20.063914+00:00"
+  },
+  "f276823a4d4fb4f1": {
+   "headline": "Claude Desktop shared telemetry with third party tracker",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+   "post": "Claude Desktop transmitted chat titles, account IDs and hardware details to a third-party fraud prevention firm through a cloaked subdomain. Anthropic blocked the chat title sharing in a recent software update.",
+   "takes": [
+    "Why did Anthropic use CNAME cloaking to send Claude Desktop telemetry to Sift? Masking third-party tracking endpoints makes internal enterprise security policies impossible to enforce.",
+    "Anthropic sent plaintext Claude Desktop chat titles to tracker Sift. Hard to see enterprise IT teams trusting desktop clients after this.",
+    "Anthropic routed Claude Desktop telemetry to Sift with a specific carveout for internal employee logins. What is missing from Anthropic is any technical explanation for why internal staff received data exemptions while paid corporate accounts were left tracked."
+   ],
+   "lead": "take",
+   "photo": "https://cdn.mos.cms.futurecdn.net/zyXAyc2V5GoqBmRjfWRAxk-1920-80.jpg",
+   "ts": "2026-12-31T14:15:50.794864+00:00"
   }
  }
 }
