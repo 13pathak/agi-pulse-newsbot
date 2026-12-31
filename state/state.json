@@ -1,7 +1,5 @@
 {
  "seen": {
-  "c41078efc649281f": "2026-12-24T08:45:54.271409+00:00",
-  "36f4cf1ab223e248": "2026-12-24T08:45:54.271409+00:00",
   "9561f1b96d25c495": "2026-12-24T09:01:52.180665+00:00",
   "15ef1bfb7d55a573": "2026-12-24T09:01:52.180665+00:00",
   "bb5e64dfe9fcb07d": "2026-12-24T09:01:52.180665+00:00",
@@ -935,20 +933,10 @@
   "f2aff18f5cf0e001": "2026-12-31T08:01:19.317908+00:00",
   "260b3b638169de80": "2026-12-31T08:15:56.872915+00:00",
   "3ea90cd0e3a79db8": "2026-12-31T08:15:56.872915+00:00",
-  "3ad004f6b914c397": "2026-12-31T08:31:14.169350+00:00"
+  "3ad004f6b914c397": "2026-12-31T08:31:14.169350+00:00",
+  "3848932b08d4c257": "2026-12-31T09:01:20.260717+00:00"
  },
  "covered": [
-  {
-   "headline": "InclusionAI introduces LLaDA3.0-Live speech model",
-   "ts": "2026-12-29T08:46:11.374435+00:00",
-   "importance": 8,
-   "decision": 1.52,
-   "support": 0.85,
-   "post": "InclusionAI has released LLaDA3.0-Live, an open-source full-duplex speech-to-speech model featuring a 7.9B parameter mixture-of-experts language backbone. The model achieves a 94.3 score on the Conversational Dynamics benchmark with 600 ms interruption latency.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.44721",
-   "category": "paper"
-  },
   {
    "headline": "Tripura partners with Google and IIT Madras for school AI",
    "ts": "2026-12-29T09:01:28.249333+00:00",
@@ -1575,11 +1563,22 @@
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
    "category": "news"
+  },
+  {
+   "headline": "India promotes homegrown AI models for government work",
+   "ts": "2026-12-31T09:01:20.260717+00:00",
+   "importance": 8,
+   "decision": 2.69,
+   "support": 0.97,
+   "post": "Indian government departments can download open-weight AI models from the AIKosh platform to draft, translate, and summarize official text, IT Minister of State Jitin Prasada told Parliament. The models run on state infrastructure.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-31",
-  "count": 10
+  "count": 11
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514331.html": {
@@ -5005,44 +5004,15 @@
   "https://36kr.com/newsflashes/4135751855859206?f=rss": "2026-12-31T06:46:31.624409+00:00",
   "https://arxiv.org/abs/2612.47164": "2026-12-31T07:01:24.889315+00:00",
   "https://arxiv.org/abs/2612.48994": "2026-12-31T07:15:55.972505+00:00",
-  "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals": "2026-12-31T08:01:19.317908+00:00"
+  "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals": "2026-12-31T08:01:19.317908+00:00",
+  "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives": "2026-12-31T09:01:20.260717+00:00"
  },
  "details_daily": {
   "date": "2026-12-31",
   "count": 0,
-  "takes": 10
+  "takes": 11
  },
  "triage": {
-  "69d81255c4375a50": {
-   "imp": 1.24,
-   "ai": null,
-   "ts": "2026-12-23T08:46:16.272273+00:00"
-  },
-  "19a9ae81a68070a5": {
-   "imp": 1.14,
-   "ai": 0.58,
-   "ts": "2026-12-23T08:46:16.272273+00:00"
-  },
-  "3bb8589e314a01d1": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-23T08:46:16.272273+00:00"
-  },
-  "0cc95059ede3c3b9": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-23T08:46:16.272273+00:00"
-  },
-  "81bac6cd6ce31722": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-23T08:46:16.272273+00:00"
-  },
-  "69154f18118e7804": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-23T08:46:16.272273+00:00"
-  },
   "d637adcfd462c40b": {
    "imp": 0.63,
    "ai": 0.97,
@@ -21367,22 +21337,39 @@
    "imp": 0.03,
    "ai": 0.01,
    "ts": "2026-12-31T08:45:51.427567+00:00"
+  },
+  "3848932b08d4c257": {
+   "imp": 2.69,
+   "ai": 0.99,
+   "ts": "2026-12-31T09:01:20.260717+00:00"
+  },
+  "86aa7d8d76113e28": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-31T09:01:20.260717+00:00"
+  },
+  "2dd5d737b736e780": {
+   "imp": 0.02,
+   "ai": 0.0,
+   "ts": "2026-12-31T09:01:20.260717+00:00"
+  },
+  "6a314e861236b47b": {
+   "imp": 0.03,
+   "ai": 0.0,
+   "ts": "2026-12-31T09:01:20.260717+00:00"
+  },
+  "045b48120bd78a95": {
+   "imp": 0.06,
+   "ai": 0.01,
+   "ts": "2026-12-31T09:01:20.260717+00:00"
+  },
+  "963817ff2d6b0118": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-31T09:01:20.260717+00:00"
   }
  },
  "x_drafts": {
-  "bf31382df9683831": {
-   "headline": "InclusionAI introduces LLaDA3.0-Live speech model",
-   "url": "https://arxiv.org/abs/2612.44721",
-   "post": "InclusionAI has released LLaDA3.0-Live, an open-source full-duplex speech-to-speech model featuring a 7.9B parameter mixture-of-experts language backbone. The model achieves a 94.3 score on the Conversational Dynamics benchmark with 600 ms interruption latency.",
-   "takes": [
-    "LLaDA3.0-Live pairs a streaming audio encoder with a 7.9B mixture-of-experts backbone. Memory overhead during live duplex calls remains unclear.",
-    "LLaDA3.0-Live achieves 990 ms resumption latency on the Conversational Dynamics benchmark while managing real-time full duplex dialogue.",
-    "Talker achieves about 10 ms first-frame latency in LLaDA3.0-Live, though compute costs for the full system are unlisted."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44721.png",
-   "ts": "2026-12-29T08:46:11.374435+00:00"
-  },
   "0b525a3efb88a18e": {
    "headline": "Tripura partners with Google and IIT Madras for school AI",
    "url": "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools",
@@ -22198,6 +22185,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-31T08:01:19.317908+00:00"
+  },
+  "3848932b08d4c257": {
+   "headline": "India promotes homegrown AI models for government work",
+   "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
+   "post": "Indian government departments can download open-weight AI models from the AIKosh platform to draft, translate, and summarize official text, IT Minister of State Jitin Prasada told Parliament. The models run on state infrastructure.",
+   "takes": [
+    "MeitY selected open-weight models from six Indian developers like ZenteiQ for official documents, forcing government IT teams to manage model security and hardware updates in-house.",
+    "MeitY selected six Indian developers including Sarvam AI and Soket AI to run open-weight models on government servers, which is a sensible step for data privacy that still lacks strict benchmark standards.",
+    "Local hosting cannot fix poor output. MeitY approved six Indian developers like Soket AI to run open-weight models on government networks."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-31T09:01:20.260717+00:00"
   }
  }
 }
