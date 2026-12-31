@@ -912,7 +912,11 @@
   "ffeff0e4ff8206d6": "2026-12-31T18:31:30.090698+00:00",
   "22de9d3e45cd8bd4": "2026-12-31T18:31:30.090698+00:00",
   "afc811269d6ab3fc": "2026-12-31T18:31:30.090698+00:00",
-  "34c2f2b614409b1d": "2026-12-31T19:01:25.096836+00:00"
+  "34c2f2b614409b1d": "2026-12-31T19:01:25.096836+00:00",
+  "ef2550d04282d242": "2026-12-31T19:15:53.627923+00:00",
+  "c77e9a062024dd72": "2026-12-31T19:15:53.627923+00:00",
+  "e76163bb7d63ac26": "2026-12-31T19:15:53.627923+00:00",
+  "5ad9c8e16bd3f669": "2026-12-31T19:15:53.627923+00:00"
  },
  "covered": [
   {
@@ -1475,20 +1479,24 @@
    "source": "QbitAI",
    "url": "https://www.qbitai.com/2026/12/520317.html",
    "category": "news"
+  },
+  {
+   "headline": "Hugging Face introduces Agentic Resource Discovery 1.0 standard",
+   "ts": "2026-12-31T19:15:53.627923+00:00",
+   "importance": 7,
+   "decision": 1.14,
+   "support": 0.32,
+   "post": "Agentic Resource Discovery 1.0 and Banyan from Hugging Face give AI agents a standard protocol to search live public data. The tool indexes over 125,000 variables using Model Context Protocol standards.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2027-01-01",
-  "count": 1
+  "count": 2
  },
  "pages": {
-  "https://huggingface.co/blog/allenai/molmoweb2": {
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "desc": "A Blog post by Ai2 on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
-   "published": "2026-12-02T15:59:23+00:00",
-   "excerpt": "📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo Today, we’re introducing MolmoWeb 2, a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own. We’re releasing model weights and training data for three sizes, from a compact 4B model to our most capable 27B model. Developers can start with the released agents and adapt them to the websites or workflows they care about. MolmoWeb 2 works with the same pages and controls people do. You could ask it to find two Capitol Hill restaurants in Seattle on Resy with a table for four on Saturday at 7 p.m. and compare their cuisines, price ranges, and ratings. Or you could ask it to find an open-source LLM's capabilities, locate its codebase, and ide…"
-  },
   "https://openai.com/index/expanding-our-salesforce-partnership": {
    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
    "desc": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
@@ -4453,6 +4461,13 @@
    "desc": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give AWS customers new options for where Claude runs and who operates it.",
    "image": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws/opengraph-image/og",
    "published": "2026-12-02T00:00:00+00:00"
+  },
+  "https://huggingface.co/blog/agentic-resource-discovery": {
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+   "published": "2026-12-30T00:00:00.797000+00:00",
+   "excerpt": "TL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data. Banyan, a discovery service built on both, covers over 125,000 public variables from publishers like the SEC, the World Bank, Eurostat, and the US Census. It describes data sources in OKF rather than copying the underlying tables, so agents can find the exact variable they need and fetch live numbers straight from the publisher. The same protocol works across public and private catalogs. Try it now: Point your MCP client at https://huggingface-banyan-search.hf.space/mcp to search the Hugging Face-hosted catalog. No API key required. Back in June, we introduced Agentic Resource Discovery alongside hf discover, giving agents a standard way to search for MCP servers…"
   }
  },
  "pending": [],
@@ -4913,12 +4928,13 @@
   "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers": "2026-12-31T14:15:50.794864+00:00",
   "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years": "2026-12-31T16:15:52.975562+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27": "2026-12-31T17:51:13.422847+00:00",
-  "https://www.qbitai.com/2026/12/520317.html": "2026-12-31T18:31:30.090698+00:00"
+  "https://www.qbitai.com/2026/12/520317.html": "2026-12-31T18:31:30.090698+00:00",
+  "https://huggingface.co/blog/agentic-resource-discovery": "2026-12-31T19:15:53.627923+00:00"
  },
  "details_daily": {
   "date": "2027-01-01",
   "count": 0,
-  "takes": 1
+  "takes": 2
  },
  "triage": {
   "df208f251aef2f62": {
@@ -20935,6 +20951,26 @@
    "imp": 1.16,
    "ai": 0.92,
    "ts": "2026-12-31T19:01:25.096836+00:00"
+  },
+  "ef2550d04282d242": {
+   "imp": 1.22,
+   "ai": 0.8,
+   "ts": "2026-12-31T19:15:53.627923+00:00"
+  },
+  "e76163bb7d63ac26": {
+   "imp": 0.18,
+   "ai": 0.73,
+   "ts": "2026-12-31T19:15:53.627923+00:00"
+  },
+  "c77e9a062024dd72": {
+   "imp": 1.0,
+   "ai": 0.8,
+   "ts": "2026-12-31T19:15:53.627923+00:00"
+  },
+  "5ad9c8e16bd3f669": {
+   "imp": 1.14,
+   "ai": null,
+   "ts": "2026-12-31T19:15:53.627923+00:00"
   }
  },
  "x_drafts": {
@@ -21705,6 +21741,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-31T18:31:30.090698+00:00"
+  },
+  "5ad9c8e16bd3f669": {
+   "headline": "Hugging Face introduces Agentic Resource Discovery 1.0 standard",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "post": "Agentic Resource Discovery 1.0 and Banyan from Hugging Face give AI agents a standard protocol to search live public data. The tool indexes over 125,000 variables using Model Context Protocol standards.",
+   "takes": [
+    "Hugging Face released Banyan to let AI agents query 125,000 open data variables directly. The evaluation leaves out full test conditions for handling rate limits on live government APIs.",
+    "Hugging Face launched Banyan to give agents 125,000 open data variables. Government endpoints might not survive unthrottled agent traffic.",
+    "Indexing raw API descriptors makes more sense than retraining weights. Hugging Face released ARD 1.0 with a 125,000 variable index today."
+   ],
+   "lead": "take",
+   "photo": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+   "ts": "2026-12-31T19:15:53.627923+00:00"
   }
  }
 }
