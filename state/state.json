@@ -939,7 +939,10 @@
   "4d28e24258ba6597": "2026-12-31T07:01:24.889315+00:00",
   "2262a7905c9869c9": "2026-12-31T07:01:24.889315+00:00",
   "5d1dc3ccd859173a": "2026-12-31T07:01:24.889315+00:00",
-  "0e020039e2a62742": "2026-12-31T07:01:24.889315+00:00"
+  "0e020039e2a62742": "2026-12-31T07:01:24.889315+00:00",
+  "97cee3a1e159d0ba": "2026-12-31T07:15:55.972505+00:00",
+  "a8954f9f18502378": "2026-12-31T07:15:55.972505+00:00",
+  "0c3ae95cefd1bf2e": "2026-12-31T07:15:55.972505+00:00"
  },
  "covered": [
   {
@@ -1601,11 +1604,22 @@
    "source": "Hugging Face Papers",
    "url": "https://arxiv.org/abs/2612.47164",
    "category": "paper"
+  },
+  {
+   "headline": "New benchmark measures multimodal agents on audio-visual workflows",
+   "ts": "2026-12-31T07:15:55.972505+00:00",
+   "importance": 7,
+   "decision": 1.15,
+   "support": 0.79,
+   "post": "NJU-LINK Lab introduces Omni Agents' Last Exam, an 88-task benchmark evaluating multimodal agents on professional audio-visual workflows. Top frontier models averaged 62.34 out of 100 in evaluations.",
+   "source": "Hugging Face Papers",
+   "url": "https://arxiv.org/abs/2612.48994",
+   "category": "paper"
   }
  ],
  "daily": {
   "date": "2026-12-31",
-  "count": 8
+  "count": 9
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514331.html": {
@@ -4582,42 +4596,7 @@
    "published": ""
   }
  },
- "pending": [
-  {
-   "id": "0c3ae95cefd1bf2e",
-   "item": {
-    "id": "0c3ae95cefd1bf2e",
-    "title": "Omni Agents' Last Exam",
-    "url": "https://arxiv.org/abs/2612.48994",
-    "source": "Hugging Face Papers",
-    "kind": "paper",
-    "snippet": "Lab: NJU-LINK Lab. Authors: Jiahao Wang, Yize Zhang, Yukai Huang. Upvotes: 28. Abstract: While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores stem from missing deliverables or failed verification gates, while perception and understanding remain the leading error source.",
-    "published": "2026-12-31T00:00:00+00:00",
-    "upvotes": 28,
-    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
-    "images": true,
-    "category": "paper",
-    "source_cap": 4
-   },
-   "related": [],
-   "importance": 7,
-   "urgency": "routine",
-   "headline": "New benchmark measures multimodal agents on audio-visual workflows",
-   "post": "NJU-LINK Lab introduces Omni Agents' Last Exam, an 88-task benchmark evaluating multimodal agents on professional audio-visual workflows. Top frontier models averaged 62.34 out of 100 in evaluations.",
-   "editor_note": "Verify benchmark domain coverage and evaluation criteria in the paper text.",
-   "tag": [
-    "NJU-LINK Lab"
-   ],
-   "region": "global",
-   "support": 0.79,
-   "published_at": "2026-12-31T00:00:00+00:00",
-   "first_seen_at": "2026-12-31T06:45:54.998077+00:00",
-   "expires_at": "2027-01-04T00:00:00+00:00",
-   "decision": 1.15,
-   "priority": 6.826315,
-   "selection_reason": "Editorial importance"
-  }
- ],
+ "pending": [],
  "details_queue": [],
  "details_done": {
   "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify": "2026-12-17T18:31:09.566970+00:00",
@@ -5064,114 +5043,15 @@
   "https://36kr.com/newsflashes/4135676940133893?f=rss": "2026-12-31T06:15:53.698692+00:00",
   "https://36kr.com/newsflashes/4135744566683139?f=rss": "2026-12-31T06:31:11.701377+00:00",
   "https://36kr.com/newsflashes/4135751855859206?f=rss": "2026-12-31T06:46:31.624409+00:00",
-  "https://arxiv.org/abs/2612.47164": "2026-12-31T07:01:24.889315+00:00"
+  "https://arxiv.org/abs/2612.47164": "2026-12-31T07:01:24.889315+00:00",
+  "https://arxiv.org/abs/2612.48994": "2026-12-31T07:15:55.972505+00:00"
  },
  "details_daily": {
   "date": "2026-12-31",
   "count": 0,
-  "takes": 8
+  "takes": 9
  },
  "triage": {
-  "2ce2cbb5714b882c": {
-   "imp": 0.02,
-   "ai": null,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "75f2ed8ad444d99b": {
-   "imp": 1.31,
-   "ai": 0.95,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "dd092aa4d9dea93d": {
-   "imp": 0.23,
-   "ai": 0.95,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "75d97042098cc345": {
-   "imp": 1.51,
-   "ai": 0.79,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "3288e69057437b36": {
-   "imp": 1.15,
-   "ai": 0.83,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "0eb95005115e6113": {
-   "imp": 0.97,
-   "ai": 0.97,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "57931a90d34a5a68": {
-   "imp": 1.07,
-   "ai": 0.35,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "745a68fd432d2ac0": {
-   "imp": 0.2,
-   "ai": 0.05,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "9a77da573ee6c163": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "5256dc6a2dc9c285": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "289ff3a05357a2d1": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "221b855ba189ab27": {
-   "imp": 0.52,
-   "ai": 0.37,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "b9075acd8a80b4d2": {
-   "imp": 0.72,
-   "ai": 0.45,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "9890473b2cbf3dcf": {
-   "imp": 0.11,
-   "ai": 0.02,
-   "ts": "2026-12-23T07:01:28.209523+00:00"
-  },
-  "3c079a9dd219f6a9": {
-   "imp": 0.02,
-   "ai": null,
-   "ts": "2026-12-23T07:15:55.939975+00:00"
-  },
-  "c6319e64009b0c14": {
-   "imp": 0.23,
-   "ai": 0.84,
-   "ts": "2026-12-23T07:15:55.939975+00:00"
-  },
-  "e381d1019dcb4f07": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-23T07:15:55.939975+00:00"
-  },
-  "52a79ae8a97a761f": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-23T07:15:55.939975+00:00"
-  },
-  "b2b82ba505444e5f": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-23T07:15:55.939975+00:00"
-  },
-  "3c3ecfe8e8cbd9a6": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-23T07:15:55.939975+00:00"
-  },
   "ebb2337b113870d1": {
    "imp": 1.24,
    "ai": 0.98,
@@ -21511,6 +21391,31 @@
    "imp": 0.11,
    "ai": 0.01,
    "ts": "2026-12-31T07:01:24.889315+00:00"
+  },
+  "a8954f9f18502378": {
+   "imp": 0.14,
+   "ai": 0.83,
+   "ts": "2026-12-31T07:15:55.972505+00:00"
+  },
+  "b85932667fc891f5": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-31T07:15:55.972505+00:00"
+  },
+  "553b0a741fa14cee": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2026-12-31T07:15:55.972505+00:00"
+  },
+  "810f132cf98f397c": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-31T07:15:55.972505+00:00"
+  },
+  "3b3ef79eda3c3d95": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2026-12-31T07:15:55.972505+00:00"
   }
  },
  "x_drafts": {
@@ -22368,6 +22273,19 @@
    "lead": "take",
    "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47164.png",
    "ts": "2026-12-31T07:01:24.889315+00:00"
+  },
+  "0c3ae95cefd1bf2e": {
+   "headline": "New benchmark measures multimodal agents on audio-visual workflows",
+   "url": "https://arxiv.org/abs/2612.48994",
+   "post": "NJU-LINK Lab introduces Omni Agents' Last Exam, an 88-task benchmark evaluating multimodal agents on professional audio-visual workflows. Top frontier models averaged 62.34 out of 100 in evaluations.",
+   "takes": [
+    "Claude Opus 5.6 averaged 62.34 out of 100 on OmniALE, showing audio-visual tool use is far from plug and play.",
+    "Real media work needs stricter error handling than current benchmarks test. OmniALE showed Claude Opus 5.6 averaging 62.34 out of 100.",
+    "OmniALE tested Claude Opus 5.6 on 88 tasks with 24 local specialist models. No inference costs were shared."
+   ],
+   "lead": "take",
+   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
+   "ts": "2026-12-31T07:15:55.972505+00:00"
   }
  }
 }
