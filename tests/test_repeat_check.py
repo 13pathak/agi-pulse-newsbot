@@ -44,6 +44,29 @@ def test_the_same_launch_with_an_extra_detail_is_left_out(monkeypatch):
     assert rc.drop_repeats([again], [sent], "k", "m") == []
 
 
+# 31 Dec 2026: both went out, three hours apart, with only "Tencent" shared by the headlines.
+LETTER = {"headline": "Tencent letter outlines corporate AI strategy adjustments",
+          "post": "Tencent management outlined an internal strategy directing all core business units "
+                  "to operate at the forefront of AI development."}
+OVERHAUL = {"headline": "Tencent announces company-wide AI overhaul for core businesses",
+            "post": "Tencent plans to move all core businesses to AI operations in 2027. The Shenzhen-based "
+                    "company aims to remove internal operational silos to match industry developments."}
+
+
+@pytest.mark.parametrize("chance, kept", [(0.9, False), (0.7, True)])
+def test_a_repeat_with_another_headline_is_found_by_its_post(monkeypatch, chance, kept):
+    asked = answer(monkeypatch, chance)   # weaker evidence than a shared headline: 0.7 is not enough
+    assert rc.drop_repeats([OVERHAUL], [SENT, LETTER], "k", "m") == ([OVERHAUL] if kept else [])
+    assert len(asked) == 1 and LETTER["post"] in asked[0] and "SoftBank" not in asked[0]
+
+
+def test_words_most_stories_share_do_not_make_a_pair(monkeypatch):
+    asked = answer(monkeypatch, 1.0)
+    covered = [{"headline": f"Startup{n} raises funding", "post": "The startup raises million yuan."} for n in range(5)]
+    pick = {"headline": "Manifold secures Series A1", "post": "The startup raises million yuan."}
+    assert rc.drop_repeats([pick], covered, "k", "m") == [pick] and asked == []
+
+
 @pytest.mark.parametrize("chance", [0.3, nb.GeminiUnavailable("HTTP 503")])
 def test_a_new_development_or_a_failed_check_keeps_the_draft(monkeypatch, chance):
     answer(monkeypatch, chance)
