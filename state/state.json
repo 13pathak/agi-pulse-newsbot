@@ -1,8 +1,5 @@
 {
  "seen": {
-  "6e6d2ee5b50908a9": "2026-12-24T06:31:25.490922+00:00",
-  "17944c853d9a8797": "2026-12-24T06:31:25.490922+00:00",
-  "b4b7f3f6c578bbbe": "2026-12-24T06:45:50.053742+00:00",
   "a8d6bb4acd1f8842": "2026-12-24T07:01:21.498168+00:00",
   "ba47b5b46b294e19": "2026-12-24T07:01:21.498168+00:00",
   "8a297406ec656429": "2026-12-24T07:15:57.183285+00:00",
@@ -935,7 +932,9 @@
   "c7f37756c3fac92f": "2026-12-31T06:15:53.698692+00:00",
   "371285b836a37639": "2026-12-31T06:15:53.698692+00:00",
   "5608a0fcfed95641": "2026-12-31T06:31:11.701377+00:00",
-  "4714fc9e728fe730": "2026-12-31T06:31:11.701377+00:00"
+  "4714fc9e728fe730": "2026-12-31T06:31:11.701377+00:00",
+  "c638cae881e1cdb7": "2026-12-31T06:45:54.998077+00:00",
+  "a5dbd4e47825a4b6": "2026-12-31T06:45:54.998077+00:00"
  },
  "covered": [
   {
@@ -1575,11 +1574,22 @@
    "source": "36Kr",
    "url": "https://36kr.com/newsflashes/4135744566683139?f=rss",
    "category": "news"
+  },
+  {
+   "headline": "Nvidia plans investment in Samsung Electro-Mechanics substrate capacity",
+   "ts": "2026-12-31T06:45:54.998077+00:00",
+   "importance": 7,
+   "decision": 1.54,
+   "support": 0.81,
+   "post": "Nvidia plans to invest approximately 6.74 billion dollars to expand Samsung Electro-Mechanics substrate production capacity at plants in Sejong and Busan. The companies expect to sign an agreement in January.",
+   "source": "36Kr",
+   "url": "https://36kr.com/newsflashes/4135751855859206?f=rss",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2026-12-31",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514331.html": {
@@ -4558,92 +4568,42 @@
  },
  "pending": [
   {
-   "id": "a5dbd4e47825a4b6",
+   "id": "0c3ae95cefd1bf2e",
    "item": {
-    "id": "a5dbd4e47825a4b6",
-    "title": "英伟达拟向三星电机投资67.45亿美元，扩大基板产能",
-    "url": "https://36kr.com/newsflashes/4135751855859206?f=rss",
-    "source": "36Kr",
-    "image": "",
-    "snippet": "据韩国经济日报报道，英伟达计划于明年投资扩大三星电机位于世宗市和釜山市的基板生产产能。英伟达计划向世宗工厂投资约7万亿韩元，向釜山工厂投资约2万亿韩元，合计约9万亿韩元（约合67.45亿美元），双方预计将于明年1月签署协议。距离双方去年11月达成共同投资建设基板工厂的协议仅过去两个月，相关投资规模及具体范围便已浮出水面。据报道，三星电机计划最早于今年第一季度启动新工厂建设，目标是在2029年投入运营。（新浪财经）",
-    "published": "2026-12-31T06:24:20+00:00",
-    "images": false,
-    "category": "news",
-    "language": "zh",
-    "source_cap": 3
+    "id": "0c3ae95cefd1bf2e",
+    "title": "Omni Agents' Last Exam",
+    "url": "https://arxiv.org/abs/2612.48994",
+    "source": "Hugging Face Papers",
+    "kind": "paper",
+    "snippet": "Lab: NJU-LINK Lab. Authors: Jiahao Wang, Yize Zhang, Yukai Huang. Upvotes: 28. Abstract: While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores stem from missing deliverables or failed verification gates, while perception and understanding remain the leading error source.",
+    "published": "2026-12-31T00:00:00+00:00",
+    "upvotes": 28,
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
+    "images": true,
+    "category": "paper",
+    "source_cap": 4
    },
    "related": [],
    "importance": 7,
    "urgency": "routine",
-   "headline": "Nvidia plans investment in Samsung Electro-Mechanics substrate capacity",
-   "post": "Nvidia plans to invest approximately 6.74 billion dollars to expand Samsung Electro-Mechanics substrate production capacity at plants in Sejong and Busan. The companies expect to sign an agreement in January.",
-   "editor_note": "Check if the investment figure is finalized following the upcoming January agreement.",
+   "headline": "New benchmark measures multimodal agents on audio-visual workflows",
+   "post": "NJU-LINK Lab introduces Omni Agents' Last Exam, an 88-task benchmark evaluating multimodal agents on professional audio-visual workflows. Top frontier models averaged 62.34 out of 100 in evaluations.",
+   "editor_note": "Verify benchmark domain coverage and evaluation criteria in the paper text.",
    "tag": [
-    "Nvidia",
-    "Samsung Electro-Mechanics"
+    "NJU-LINK Lab"
    ],
    "region": "global",
-   "support": 0.81,
-   "published_at": "2026-12-31T06:24:20+00:00",
-   "first_seen_at": "2026-12-31T06:31:11.701377+00:00",
-   "expires_at": "2027-01-01T18:24:20+00:00",
-   "decision": 1.54,
-   "priority": 7.010157,
+   "support": 0.79,
+   "published_at": "2026-12-31T00:00:00+00:00",
+   "first_seen_at": "2026-12-31T06:45:54.998077+00:00",
+   "expires_at": "2027-01-04T00:00:00+00:00",
+   "decision": 1.15,
+   "priority": 6.812862,
    "selection_reason": "Editorial importance"
   }
  ],
  "details_queue": [],
  "details_done": {
-  "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months": "2026-12-16T18:31:16.557521+00:00",
-  "https://analyticsindiamag.com/ai-news/ai-can-handle-44-of-work-tasks-but-hasnt-cut-jobs-yet-says-anthropic": "2026-12-16T18:32:02.163685+00:00",
-  "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs": "2026-12-16T18:32:02.163685+00:00",
-  "https://www.livemint.com/technology/india-leads-global-ai-talent-pool-with-7-29-lakh-professionals-ahead-of-us-and-china-report-11797412061774.html": "2026-12-16T18:46:16.970677+00:00",
-  "https://analyticsindiamag.com/ai-news/96-of-enterprises-plan-to-increase-ai-spending-in-2027-wipro-survey": "2026-12-16T18:46:16.970677+00:00",
-  "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models": "2026-12-16T19:05:49.156378+00:00",
-  "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital": "2026-12-16T19:05:49.156378+00:00",
-  "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany": "2026-12-16T19:16:30.505207+00:00",
-  "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html": "2026-12-16T19:16:30.505207+00:00",
-  "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b": "2026-12-16T19:31:10.213746+00:00",
-  "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html": "2026-12-16T19:31:45.966615+00:00",
-  "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency": "2026-12-16T19:31:45.966615+00:00",
-  "https://www.bloomberg.com/news/videos/2026-12-16/ex-lux-partner-deena-shakir-launches-100m-ai-fund-video": "2026-12-16T19:45:49.567638+00:00",
-  "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology": "2026-12-16T19:46:29.048206+00:00",
-  "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html": "2026-12-16T19:46:29.048206+00:00",
-  "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety": "2026-12-16T20:02:02.121440+00:00",
-  "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1": "2026-12-16T20:16:06.711173+00:00",
-  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": "2026-12-16T20:16:06.711173+00:00",
-  "https://www.indiatoday.in/technology/news/story/mapmyindia-makes-google-earth-rival-mappls-world-with-3d-ai-powered-mapping-and-navigation-3062688-2026-12-16": "2026-12-16T20:17:40.149410+00:00",
-  "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week": "2026-12-16T20:17:40.149410+00:00",
-  "https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity": "2026-12-16T20:31:45.765997+00:00",
-  "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee": "2026-12-16T20:31:45.765997+00:00",
-  "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks": "2026-12-16T20:46:02.483602+00:00",
-  "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai": "2026-12-16T20:46:40.263274+00:00",
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": "2026-12-16T20:46:40.263274+00:00",
-  "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium": "2026-12-16T21:01:26.140328+00:00",
-  "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise": "2026-12-16T21:16:30.175791+00:00",
-  "https://www.anthropic.com/news/model-hardware-standard-arm": "2026-12-16T21:16:30.175791+00:00",
-  "https://huggingface.co/blog/tokenizers-v1-release": "2026-12-16T21:31:57.065275+00:00",
-  "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html": "2026-12-16T21:31:57.065275+00:00",
-  "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations": "2026-12-16T21:46:23.602129+00:00",
-  "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war": "2026-12-16T21:46:23.602129+00:00",
-  "https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom": "2026-12-16T22:15:52.349927+00:00",
-  "https://epoch.ai/publications/inference-scaling-research-mathematics": "2026-12-16T22:31:05.076398+00:00",
-  "https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work": "2026-12-16T22:46:05.786730+00:00",
-  "https://36kr.com/newsflashes/4115525084349952?f=rss": "2026-12-16T23:45:48.896049+00:00",
-  "https://36kr.com/newsflashes/4115546340476679?f=rss": "2026-12-17T00:01:30.091096+00:00",
-  "https://36kr.com/newsflashes/4115570740561667?f=rss": "2026-12-17T00:45:49.740268+00:00",
-  "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-strikes-combative-tone-ahead-of-hearing-video": "2026-12-17T01:01:19.480094+00:00",
-  "https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing": "2026-12-17T01:15:46.758740+00:00",
-  "https://36kr.com/newsflashes/4115580074952200?f=rss": "2026-12-17T01:31:04.611079+00:00",
-  "https://36kr.com/newsflashes/4115597154928385?f=rss": "2026-12-17T01:45:46.302850+00:00",
-  "https://36kr.com/newsflashes/4115606775351041?f=rss": "2026-12-17T02:03:38.310132+00:00",
-  "https://36kr.com/newsflashes/4115671095756294?f=rss": "2026-12-17T02:15:48.689896+00:00",
-  "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html": "2026-12-17T02:45:52.516460+00:00",
-  "https://36kr.com/newsflashes/4115728314812161?f=rss": "2026-12-17T03:01:19.325028+00:00",
-  "https://36kr.com/newsflashes/4115713474791169?f=rss": "2026-12-17T03:16:00.590649+00:00",
-  "https://36kr.com/newsflashes/4115724794480391?f=rss": "2026-12-17T03:31:07.934203+00:00",
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/character-ai-gets-court-approval-to-sell-its-business-for-25-million/articleshow/136807870.cms": "2026-12-17T03:45:46.271076+00:00",
-  "https://36kr.com/newsflashes/4115754297116167?f=rss": "2026-12-17T04:15:50.054653+00:00",
   "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify": "2026-12-17T18:31:09.566970+00:00",
   "https://36kr.com/newsflashes/4115890325128969?f=rss": "2026-12-17T18:32:49.110045+00:00",
   "https://huggingface.co/apple/FLiTo": "2026-12-17T18:32:49.110045+00:00",
@@ -5086,44 +5046,15 @@
   "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece": "2026-12-31T05:01:38.047064+00:00",
   "https://36kr.com/newsflashes/4135656910628360?f=rss": "2026-12-31T05:16:04.296260+00:00",
   "https://36kr.com/newsflashes/4135676940133893?f=rss": "2026-12-31T06:15:53.698692+00:00",
-  "https://36kr.com/newsflashes/4135744566683139?f=rss": "2026-12-31T06:31:11.701377+00:00"
+  "https://36kr.com/newsflashes/4135744566683139?f=rss": "2026-12-31T06:31:11.701377+00:00",
+  "https://36kr.com/newsflashes/4135751855859206?f=rss": "2026-12-31T06:46:31.624409+00:00"
  },
  "details_daily": {
   "date": "2026-12-31",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "3b3874280bb89a01": {
-   "imp": 0.93,
-   "ai": 0.74,
-   "ts": "2026-12-23T06:45:56.992545+00:00"
-  },
-  "aa222bd35a533940": {
-   "imp": 1.34,
-   "ai": 0.34,
-   "ts": "2026-12-23T06:45:56.992545+00:00"
-  },
-  "d8d41fec4fa0250c": {
-   "imp": 1.75,
-   "ai": 0.99,
-   "ts": "2026-12-23T06:45:56.992545+00:00"
-  },
-  "41b3ab61685673c8": {
-   "imp": 0.44,
-   "ai": 0.9,
-   "ts": "2026-12-23T06:45:56.992545+00:00"
-  },
-  "c97ab1d74c42bf74": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-23T06:45:56.992545+00:00"
-  },
-  "7142a28d4261d334": {
-   "imp": 0.07,
-   "ai": 0.01,
-   "ts": "2026-12-23T06:45:56.992545+00:00"
-  },
   "2ce2cbb5714b882c": {
    "imp": 0.02,
    "ai": null,
@@ -21438,6 +21369,21 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-31T06:31:11.701377+00:00"
+  },
+  "c638cae881e1cdb7": {
+   "imp": 2.0,
+   "ai": 0.99,
+   "ts": "2026-12-31T06:45:54.998077+00:00"
+  },
+  "0c3ae95cefd1bf2e": {
+   "imp": 1.15,
+   "ai": null,
+   "ts": "2026-12-31T06:45:54.998077+00:00"
+  },
+  "2b210809982ef284": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2026-12-31T06:45:54.998077+00:00"
   }
  },
  "x_drafts": {
@@ -22259,6 +22205,29 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-31T06:31:11.701377+00:00"
+  },
+  "a5dbd4e47825a4b6": {
+   "headline": "Nvidia plans investment in Samsung Electro-Mechanics substrate capacity",
+   "url": "https://36kr.com/newsflashes/4135751855859206?f=rss",
+   "post": "Nvidia plans to invest approximately 6.74 billion dollars to expand Samsung Electro-Mechanics substrate production capacity at plants in Sejong and Busan. The companies expect to sign an agreement in January.",
+   "takes": [],
+   "lead": "take",
+   "photo": "https://cdn.digitaltoday.co.kr/news/photo/202612/724960_672041_027.jpeg",
+   "ts": "2026-12-31T06:45:54.998077+00:00"
+  },
+  "020b3e69218ecfdf": {
+   "headline": "英伟达拟向三星电机投资67.45亿美元，扩大基板产能",
+   "url": "https://36kr.com/newsflashes/4135751855859206?f=rss",
+   "post": "",
+   "kind": "pack",
+   "takes": [
+    "Nvidia plans to invest 6.745 billion dollars in Samsung Electro Mechanics to boost substrate output. The 2029 target date for operations feels distant given how fast hardware needs shift.",
+    "Nvidia plans a 6.745 billion dollar investment in Samsung Electro Mechanics for substrates. The funds are real, but whether the new factories hit that 2029 target is unproven.",
+    "Will 6.745 billion dollars fix the supply chain? Nvidia plans to pour that sum into Samsung Electro Mechanics for substrates. New plants take years."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-31T06:46:31.624409+00:00"
   }
  }
 }
