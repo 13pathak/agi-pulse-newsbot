@@ -938,20 +938,11 @@
   "90f291cd7235408f": "2026-12-31T07:31:09.068671+00:00",
   "f0bb21cd7113d7df": "2026-12-31T07:31:09.068671+00:00",
   "e951c1d6ed19c8a8": "2026-12-31T08:01:19.317908+00:00",
-  "f2aff18f5cf0e001": "2026-12-31T08:01:19.317908+00:00"
+  "f2aff18f5cf0e001": "2026-12-31T08:01:19.317908+00:00",
+  "260b3b638169de80": "2026-12-31T08:15:56.872915+00:00",
+  "3ea90cd0e3a79db8": "2026-12-31T08:15:56.872915+00:00"
  },
  "covered": [
-  {
-   "headline": "SmartMore releases open-source AlphaBrain 2.0 model",
-   "ts": "2026-12-29T08:01:23.451200+00:00",
-   "importance": 8,
-   "decision": 1.61,
-   "support": 0.06,
-   "post": "SmartMore has released and open-sourced the AlphaBrain 2.0 brain-inspired embodied AI model. It features hourly task memory, millisecond-level response times, and self-evolution capabilities.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4132983757579782?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Reserve Bank of India flags AI agent accountability risks",
    "ts": "2026-12-29T08:16:02.988028+00:00",
@@ -5049,71 +5040,6 @@
   "takes": 10
  },
  "triage": {
-  "076d22fabf31d9d6": {
-   "imp": 1.77,
-   "ai": 0.96,
-   "ts": "2026-12-23T08:01:20.766381+00:00"
-  },
-  "142e9458b088e060": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-23T08:01:20.766381+00:00"
-  },
-  "e30a4ef3ae36f905": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-23T08:01:20.766381+00:00"
-  },
-  "e8ac53add6f831d6": {
-   "imp": 0.13,
-   "ai": 0.1,
-   "ts": "2026-12-23T08:01:20.766381+00:00"
-  },
-  "4cc4aece4ec9a4fc": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-23T08:01:20.766381+00:00"
-  },
-  "4bdb93908ca78dc4": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-23T08:01:20.766381+00:00"
-  },
-  "93e0192ec9146412": {
-   "imp": 0.07,
-   "ai": 0.04,
-   "ts": "2026-12-23T08:01:20.766381+00:00"
-  },
-  "079d99ae91183b56": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-23T08:01:20.766381+00:00"
-  },
-  "3e4335840508aa2a": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-23T08:01:20.766381+00:00"
-  },
-  "45e4ac17ef5562f1": {
-   "imp": 2.15,
-   "ai": 0.51,
-   "ts": "2026-12-23T08:15:51.517190+00:00"
-  },
-  "cbe8881bcce3a501": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-23T08:15:51.517190+00:00"
-  },
-  "2e6b1e78483670e8": {
-   "imp": 0.07,
-   "ai": 0.02,
-   "ts": "2026-12-23T08:15:51.517190+00:00"
-  },
-  "654814e62c7f7887": {
-   "imp": 0.26,
-   "ai": 0.05,
-   "ts": "2026-12-23T08:15:51.517190+00:00"
-  },
   "4a667edc745db13f": {
    "imp": 0.15,
    "ai": 0.16,
@@ -21433,22 +21359,29 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2026-12-31T08:01:19.317908+00:00"
+  },
+  "3ea90cd0e3a79db8": {
+   "imp": 1.89,
+   "ai": 0.97,
+   "ts": "2026-12-31T08:15:56.872915+00:00"
+  },
+  "260b3b638169de80": {
+   "imp": 1.05,
+   "ai": null,
+   "ts": "2026-12-31T08:15:56.872915+00:00"
+  },
+  "3d92aaffd22fc9a5": {
+   "imp": 0.07,
+   "ai": 0.01,
+   "ts": "2026-12-31T08:15:56.872915+00:00"
+  },
+  "68159fb4c2b3649d": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2026-12-31T08:15:56.872915+00:00"
   }
  },
  "x_drafts": {
-  "7d8b0ff70945fc59": {
-   "headline": "SmartMore releases open-source AlphaBrain 2.0 model",
-   "url": "https://36kr.com/newsflashes/4132983757579782?f=rss",
-   "post": "SmartMore has released and open-sourced the AlphaBrain 2.0 brain-inspired embodied AI model. It features hourly task memory, millisecond-level response times, and self-evolution capabilities.",
-   "takes": [
-    "智平方推出的AlphaBrain 2.0能联动GPT等通用大模型协同规划，这种双模型架构落地时很容易遇到通信延迟。",
-    "怎么保证端侧自我进化不偏离任务？智平方发布的AlphaBrain 2.0宣称具备这种能力，但缺少具体的边界控制说明。",
-    "智平方发布了开源的AlphaBrain 2.0。内生风险判断的实际拦截率没有公开数据支持。"
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-29T08:01:23.451200+00:00"
-  },
   "1ae6902bd9b7a2ae": {
    "headline": "Reserve Bank of India flags AI agent accountability risks",
    "url": "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
