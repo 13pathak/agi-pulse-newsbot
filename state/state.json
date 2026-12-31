@@ -917,7 +917,8 @@
   "c77e9a062024dd72": "2026-12-31T19:15:53.627923+00:00",
   "e76163bb7d63ac26": "2026-12-31T19:15:53.627923+00:00",
   "5ad9c8e16bd3f669": "2026-12-31T19:15:53.627923+00:00",
-  "c0d9030908fd4312": "2026-12-31T19:31:26.766792+00:00"
+  "c0d9030908fd4312": "2026-12-31T19:31:26.766792+00:00",
+  "d3a9620f6ec98473": "2026-12-31T20:01:16.848457+00:00"
  },
  "covered": [
   {
@@ -1491,11 +1492,22 @@
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/agentic-resource-discovery",
    "category": "primary"
+  },
+  {
+   "headline": "US agencies state AI exposes public-key cryptography weaknesses",
+   "ts": "2026-12-31T20:01:16.848457+00:00",
+   "importance": 8,
+   "decision": 2.24,
+   "support": 0.97,
+   "post": "Five US federal agencies stated that AI discoveries put specific public-key cryptography algorithms at risk. The agencies urged a rapid transition to post-quantum cryptography.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2027-01-01",
-  "count": 2
+  "count": 3
  },
  "pages": {
   "https://openai.com/index/expanding-our-salesforce-partnership": {
@@ -4930,12 +4942,13 @@
   "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years": "2026-12-31T16:15:52.975562+00:00",
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27": "2026-12-31T17:51:13.422847+00:00",
   "https://www.qbitai.com/2026/12/520317.html": "2026-12-31T18:31:30.090698+00:00",
-  "https://huggingface.co/blog/agentic-resource-discovery": "2026-12-31T19:15:53.627923+00:00"
+  "https://huggingface.co/blog/agentic-resource-discovery": "2026-12-31T19:15:53.627923+00:00",
+  "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027": "2026-12-31T20:01:16.848457+00:00"
  },
  "details_daily": {
   "date": "2027-01-01",
   "count": 0,
-  "takes": 2
+  "takes": 3
  },
  "triage": {
   "2515a258f0882cae": {
@@ -20962,6 +20975,16 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2026-12-31T19:31:26.766792+00:00"
+  },
+  "d3a9620f6ec98473": {
+   "imp": 2.24,
+   "ai": 0.92,
+   "ts": "2026-12-31T20:01:16.848457+00:00"
+  },
+  "9bd5090acfcb2232": {
+   "imp": 0.94,
+   "ai": 0.2,
+   "ts": "2026-12-31T20:01:16.848457+00:00"
   }
  },
  "x_drafts": {
@@ -21745,6 +21768,19 @@
    "lead": "take",
    "photo": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
    "ts": "2026-12-31T19:15:53.627923+00:00"
+  },
+  "d3a9620f6ec98473": {
+   "headline": "US agencies state AI exposes public-key cryptography weaknesses",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+   "post": "Five US federal agencies stated that AI discoveries put specific public-key cryptography algorithms at risk. The agencies urged a rapid transition to post-quantum cryptography.",
+   "takes": [
+    "NIST planned to drop P-256 by 2035, but major browsers pushed the deadline to March 2027 after US agencies warned of AI crypto flaws.",
+    "Browser makers dropping P-256 certificate trust by March 2027 shows how fast frontier AI discovery forces infrastructure changes, even if government officials insist the current threat to web security is not yet widespread.",
+    "Why did US agencies leave RSA off their encryption warning list? ODNI and CISA named P-256 as AI-vulnerable while skipping RSA, even though legacy systems like iCloud Private Relay still depend on it."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-31T20:01:16.848457+00:00"
   }
  }
 }
