@@ -1,6 +1,5 @@
 {
  "seen": {
-  "1409c53f0b377201": "2026-12-24T21:01:18.573576+00:00",
   "8309cc0a99becaa4": "2026-12-24T21:31:06.502966+00:00",
   "a6231a97974caba9": "2026-12-24T21:45:53.538089+00:00",
   "a401aef8ff16f63e": "2026-12-24T22:15:55.522427+00:00",
@@ -919,7 +918,8 @@
   "5ad9c8e16bd3f669": "2026-12-31T19:15:53.627923+00:00",
   "c0d9030908fd4312": "2026-12-31T19:31:26.766792+00:00",
   "d3a9620f6ec98473": "2026-12-31T20:01:16.848457+00:00",
-  "42a70d63982f3924": "2026-12-31T20:45:51.589887+00:00"
+  "42a70d63982f3924": "2026-12-31T20:45:51.589887+00:00",
+  "6e058d1e3a1edfed": "2026-12-31T21:01:19.025893+00:00"
  },
  "covered": [
   {
@@ -1515,20 +1515,24 @@
    "source": "xAI",
    "url": "https://x.ai/news/grok-5",
    "category": "primary"
+  },
+  {
+   "headline": "Grok 5 scores 60 on benchmark index",
+   "ts": "2026-12-31T21:01:19.025893+00:00",
+   "importance": 9,
+   "decision": 2.47,
+   "support": 0.92,
+   "post": "Grok 5 reaches a score of 60 on the Artificial Analysis Intelligence Index. The model gains 25 points over the previous version, with performance increases in coding and scientific reasoning.",
+   "source": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/grok-5",
+   "category": "research"
   }
  ],
  "daily": {
   "date": "2027-01-01",
-  "count": 4
+  "count": 5
  },
  "pages": {
-  "https://huggingface.co/blog/voice-code-bench": {
-   "title": "Voice Code Bench joins the Open ASR Leaderboard",
-   "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
-   "published": "2026-12-02T00:00:00.780000+00:00",
-   "excerpt": "What happens when a voice agent gets your email or member ID wrong? Word Error Rate (WER) measures transcript similarity, treating every word as equal. However, not every word is equal. For critical entities like email addresses, commands, account identifiers, URLs, dates, file paths, dollar amounts, product codes, and measurements, downstream systems need the exact value to act on. Besimple built Voice Code Bench to measure these errors. It’s now part of the English short-form results on Hugging Face’s Open ASR Leaderboard. The benchmark contains 300 human-recorded English workplace clips with 1,482 annotated values, including command-line flags, file paths, and phone numbers. The leaderboard reports Critical Token Entity Match alongside word error rate (WER), so you can see how often a t…"
-  },
   "https://openai.com/index/the-demand-for-frontier-intelligence": {
    "title": "The demand for frontier intelligence",
    "desc": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -4493,6 +4497,12 @@
    "desc": "Our new frontier model for coding and knowledge work.",
    "image": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
    "published": "2026-12-31T00:00:00+00:00"
+  },
+  "https://artificialanalysis.ai/articles/grok-5": {
+   "title": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind only Anthropic and OpenAI models",
+   "desc": "Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning",
+   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/daf3dbf2d2dd2c249e08830af3e0af4f017ae7be-1254x1254.png?w=1200&auto=format",
+   "published": "2026-12-31T00:00:00+00:00"
   }
  },
  "pending": [],
@@ -4956,19 +4966,15 @@
   "https://www.qbitai.com/2026/12/520317.html": "2026-12-31T18:31:30.090698+00:00",
   "https://huggingface.co/blog/agentic-resource-discovery": "2026-12-31T19:15:53.627923+00:00",
   "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027": "2026-12-31T20:01:16.848457+00:00",
-  "https://x.ai/news/grok-5": "2026-12-31T20:45:51.589887+00:00"
+  "https://x.ai/news/grok-5": "2026-12-31T20:45:51.589887+00:00",
+  "https://artificialanalysis.ai/articles/grok-5": "2026-12-31T21:01:19.025893+00:00"
  },
  "details_daily": {
   "date": "2027-01-01",
   "count": 0,
-  "takes": 4
+  "takes": 5
  },
  "triage": {
-  "5650a2532223f966": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-23T20:45:54.950891+00:00"
-  },
   "cf060582571d9722": {
    "imp": 0.02,
    "ai": 0.01,
@@ -20988,6 +20994,16 @@
    "imp": 2.82,
    "ai": null,
    "ts": "2026-12-31T20:45:51.589887+00:00"
+  },
+  "33c76fb20f6d1263": {
+   "imp": 0.13,
+   "ai": 0.05,
+   "ts": "2026-12-31T21:01:19.025893+00:00"
+  },
+  "6e058d1e3a1edfed": {
+   "imp": 2.47,
+   "ai": null,
+   "ts": "2026-12-31T21:01:19.025893+00:00"
   }
  },
  "x_drafts": {
@@ -21797,6 +21813,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-31T20:45:51.589887+00:00"
+  },
+  "6e058d1e3a1edfed": {
+   "headline": "Grok 5 scores 60 on benchmark index",
+   "url": "https://artificialanalysis.ai/articles/grok-5",
+   "post": "Grok 5 reaches a score of 60 on the Artificial Analysis Intelligence Index. The model gains 25 points over the previous version, with performance increases in coding and scientific reasoning.",
+   "takes": [
+    "Grok 5 scores 79 percent on Terminal-Bench-Science. That is a massive jump from the 13 percent Grok 4.7 managed on the same tasks.",
+    "Why does Grok 5 cost 52 to 89 percent less per task than Grok 4.7 while jumping 25 index points? xAI is absorbing massive compute costs.",
+    "Grok 5 is available upon request on the SpaceXSI platform, but pricing for long context jumps to four dollars per million input tokens."
+   ],
+   "lead": "take",
+   "photo": "https://cdn.sanity.io/images/6vfeftx9/articles/febf4dde41bbc12027e7bea0452079e143499cf6-2122x1036.png?w=1600&auto=format",
+   "ts": "2026-12-31T21:01:19.025893+00:00"
   }
  }
 }
