@@ -918,7 +918,8 @@
   "e76163bb7d63ac26": "2026-12-31T19:15:53.627923+00:00",
   "5ad9c8e16bd3f669": "2026-12-31T19:15:53.627923+00:00",
   "c0d9030908fd4312": "2026-12-31T19:31:26.766792+00:00",
-  "d3a9620f6ec98473": "2026-12-31T20:01:16.848457+00:00"
+  "d3a9620f6ec98473": "2026-12-31T20:01:16.848457+00:00",
+  "42a70d63982f3924": "2026-12-31T20:45:51.589887+00:00"
  },
  "covered": [
   {
@@ -1503,19 +1504,24 @@
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
    "category": "news"
+  },
+  {
+   "headline": "xAI announces Grok 5 frontier model",
+   "ts": "2026-12-31T20:45:51.589887+00:00",
+   "importance": 9,
+   "decision": 2.82,
+   "support": 0.95,
+   "post": "xAI announced Grok 5. The company positions the new frontier AI model for coding tasks and knowledge work.",
+   "source": "xAI",
+   "url": "https://x.ai/news/grok-5",
+   "category": "primary"
   }
  ],
  "daily": {
   "date": "2027-01-01",
-  "count": 3
+  "count": 4
  },
  "pages": {
-  "https://openai.com/index/expanding-our-salesforce-partnership": {
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "desc": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-12-01T16:30:00+00:00"
-  },
   "https://huggingface.co/blog/voice-code-bench": {
    "title": "Voice Code Bench joins the Open ASR Leaderboard",
    "desc": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
@@ -4481,6 +4487,12 @@
    "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
    "published": "2026-12-30T00:00:00.797000+00:00",
    "excerpt": "TL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data. Banyan, a discovery service built on both, covers over 125,000 public variables from publishers like the SEC, the World Bank, Eurostat, and the US Census. It describes data sources in OKF rather than copying the underlying tables, so agents can find the exact variable they need and fetch live numbers straight from the publisher. The same protocol works across public and private catalogs. Try it now: Point your MCP client at https://huggingface-banyan-search.hf.space/mcp to search the Hugging Face-hosted catalog. No API key required. Back in June, we introduced Agentic Resource Discovery alongside hf discover, giving agents a standard way to search for MCP servers…"
+  },
+  "https://x.ai/news/grok-5": {
+   "title": "Introducing Grok 5",
+   "desc": "Our new frontier model for coding and knowledge work.",
+   "image": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+   "published": "2026-12-31T00:00:00+00:00"
   }
  },
  "pending": [],
@@ -4943,19 +4955,15 @@
   "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27": "2026-12-31T17:51:13.422847+00:00",
   "https://www.qbitai.com/2026/12/520317.html": "2026-12-31T18:31:30.090698+00:00",
   "https://huggingface.co/blog/agentic-resource-discovery": "2026-12-31T19:15:53.627923+00:00",
-  "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027": "2026-12-31T20:01:16.848457+00:00"
+  "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027": "2026-12-31T20:01:16.848457+00:00",
+  "https://x.ai/news/grok-5": "2026-12-31T20:45:51.589887+00:00"
  },
  "details_daily": {
   "date": "2027-01-01",
   "count": 0,
-  "takes": 3
+  "takes": 4
  },
  "triage": {
-  "ed787b9694994ef7": {
-   "imp": 1.49,
-   "ai": null,
-   "ts": "2026-12-23T20:31:05.830945+00:00"
-  },
   "5650a2532223f966": {
    "imp": 0.05,
    "ai": 0.01,
@@ -20975,6 +20983,11 @@
    "imp": 0.01,
    "ai": 0.0,
    "ts": "2026-12-31T20:31:05.639785+00:00"
+  },
+  "42a70d63982f3924": {
+   "imp": 2.82,
+   "ai": null,
+   "ts": "2026-12-31T20:45:51.589887+00:00"
   }
  },
  "x_drafts": {
@@ -21771,6 +21784,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2026-12-31T20:01:16.848457+00:00"
+  },
+  "42a70d63982f3924": {
+   "headline": "xAI announces Grok 5 frontier model",
+   "url": "https://x.ai/news/grok-5",
+   "post": "xAI announced Grok 5. The company positions the new frontier AI model for coding tasks and knowledge work.",
+   "takes": [
+    "xAI launched Grok 5 in beta. Wonder if 220,000 GPUs for 11 days actually clears the compute wall for 1.8 trillion parameters.",
+    "xAI launched Grok 5 in beta with a 1.8 trillion parameter count, though real-world instruction tuning stability remains unproven.",
+    "xAI released Grok 5 at $2 per million input tokens, which undercuts older frontier pricing models significantly."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2026-12-31T20:45:51.589887+00:00"
   }
  }
 }
