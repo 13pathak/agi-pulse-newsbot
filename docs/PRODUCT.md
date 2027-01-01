@@ -6,7 +6,7 @@ It shows the owner what people are talking about in AI, and drafts posts about i
 
 - The bot sends no news drafts: they brought the account nothing. Don't bring them back.
 - What's hot comes from **Reddit and X only**, never from news feeds, Hacker News or press releases.
-- The owner wants **10 to 12 of these a day**, spread over the day.
+- The owner wants **20 of these a day**, spread over the day.
 
 ## Delivery
 

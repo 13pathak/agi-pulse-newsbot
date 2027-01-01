@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""What's hot: about 12 posts a day on what people are talking about in AI, from Reddit and X only.
+"""What's hot: about 20 posts a day on what people are talking about in AI, from Reddit and X only.
 
-Six times a day it looks at the hot posts of a dozen AI subreddits (Monid's free tier) and at
+Ten times a day it looks at the hot posts of a dozen AI subreddits (Monid's free tier) and at
 public X lists and trends through Monid (monid_x.py). Gemini
 picks the topics people care about, joining a Reddit thread and X posts on the same thing.
 Each topic's posts are then written from the discussion itself: the opening post, the
@@ -47,8 +47,8 @@ log = logging.getLogger("hot_posts")
 ROOT = Path(__file__).resolve().parent
 # {"date", "count", "slot", "tries", "noted", "seen": {key: iso time}, "topics": [{"topic", "ts"}]}
 MARKER_PATH = ROOT / "state" / "hot_posts.json"
-DEFAULTS = {"enabled": False, "per_day": 12,
-            "times_ist": ["07:00", "10:00", "13:00", "16:00", "19:00", "22:00"],
+DEFAULTS = {"enabled": False, "per_day": 20,
+            "times_ist": ["04:00", "06:00", "08:00", "10:00", "12:00", "14:00", "16:00", "18:00", "20:00", "22:00"],
             "reddit": True, "reddit_min_score": 100, "reddit_min_comments": 50, "reddit_max_age_hours": 30,
             "reddit_subreddits": ["LocalLLaMA", "ClaudeAI", "OpenAI", "ChatGPT", "singularity", "MachineLearning"],
             "x_signals": True, "x_max_age_hours": 20}
@@ -173,8 +173,14 @@ def load_reddit(now: datetime, cfg: dict) -> tuple[list[dict], str]:
         log.info("r/%s: %d hot threads", sub, len(found))
         return found
 
+    subs = cfg["reddit_subreddits"]
+    if len(subs) > 7:
+        clock = now.astimezone(nb.IST).strftime("%H:%M")
+        slot = max(0, sum(t <= clock for t in cfg["times_ist"]) - 1)
+        start = (slot * 7) % len(subs)
+        subs = (subs + subs)[start:start + 7]
     with ThreadPoolExecutor(3) as pool:   # a few at a time: the free endpoints are shared
-        items = [item for found in pool.map(read, cfg["reddit_subreddits"]) for item in found]
+        items = [item for found in pool.map(read, subs) for item in found]
     items = list({item["key"]: item for item in items}.values())
     if not items:
         return [], f"⚠️ Reddit gave nothing today: {stopped[0] if stopped else 'every subreddit failed or was quiet'}."

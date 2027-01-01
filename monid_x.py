@@ -26,15 +26,19 @@ AI_EXTRA = re.compile(r"\b(codex|ollama|vllm|artificial intelligence|langchain|o
 
 
 def plan(cfg, slot):
-    if slot in ("check", "live", "retry"):
-        return plan(cfg, 1) + plan(cfg, 2)
     ids = list(dict.fromkeys(str(x) for x in cfg.get("x_lists", []) if re.fullmatch(r"[0-9]{1,20}", str(x))))[:5]
-    if not ids or not cfg.get("monid_x") or slot < 1:
+    if not ids or not cfg.get("monid_x"):
         return []
-    # Split five lists over consecutive slots. Never paginate or use metered search.
-    chosen = ids[::2] if slot % 2 else ids[1::2] or ids[:1]
+    if slot in ("check", "live", "retry"):
+        return [(LIST, {"list_id": i}) for i in ids] + [(TRENDS, {"limit": 50})]
+    if slot < 1:
+        return []
+    # Each list appears three times in ten slots, with three trend checks.
+    pages = [(0, 1), (2,), (3, 4), (0, 1), (2,), (3,), (4, 0), (1, 2), (3,), (4,)]
+    indices = pages[(slot - 1) % len(pages)]
+    chosen = dict.fromkeys(ids[i % len(ids)] for i in indices)
     calls = [(LIST, {"list_id": value}) for value in chosen]
-    if not slot % 2:
+    if slot in (2, 6, 9):
         calls.append((TRENDS, {"limit": 50}))
     return calls
 

@@ -1,6 +1,6 @@
 # What's hot
 
-About 12 times a day the bot sends one thing people are talking about in AI, from **Reddit and
+About 20 times a day the bot sends one thing people are talking about in AI, from **Reddit and
 X only**, with three posts about it ready to use. It replaced the news drafts on 2 January 2027.
 
 ## What a message holds
@@ -41,7 +41,7 @@ What people say is a claim, not a fact, and some of it is wrong. Read the thread
 
 ## When they are sent
 
-`per_day` is spread over `times_ist`: two every three hours from 07:00 to 22:00 IST. The bot runs about every 15
+`per_day` is spread over `times_ist`: two every two hours from 04:00 to 22:00 IST. The bot runs about every 15
 minutes, so a batch arrives within that long of its time. Posts missed earlier are caught up, at
 most three a run. Two runs per time of day may try, so a bad hour can't use up the day's requests.
 
@@ -62,8 +62,7 @@ The five list IDs come from [AI Notes](https://github.com/swyxio/ai-notes),
 at least 30 engagement points (likes + 4 × replies + 3 × reposts). A trend needs
 a supporting post or thread. External article URLs from Monid are never fetched.
 
-The first, third and fifth slots each read three lists. The other slots each read
-two lists and one trends page. At $0.000556 per call, 18 calls/day cost about
+The ten scans share 15 list pages and three trends pages. At $0.000556 per call, 18 calls/day cost about
 $0.30 in 30 days. Each request specifies a maximum cost. The bot checks the
 [lists](https://api.monid.ai/odp/offerings/everyinfra--~twitter~list_posts) and
 [trends](https://api.monid.ai/odp/offerings/everyinfra--~twitter~trending) account
@@ -84,10 +83,10 @@ reads. If you previously installed the Windows reader, you can remove its task w
 
 ## Free limits
 
-- **Gemini:** one request to pick and one per topic, so about 18 a day. The two better models give
+- **Gemini:** one request to pick and one per topic, so about 30 a day. The two better models give
   20 each and reset at 13:30 IST (12:30 in summer). When both are used up a small backup model
   writes, and the message says so.
-- **Monid:** 72 calls a day for the subreddits and up to 48 for threads, of 200. These Reddit endpoints are free and share Monid's workspace limits.
+- **Monid:** 70 scheduled calls a day for the subreddits and up to 80 for threads, of 200. These Reddit endpoints are free and share Monid's workspace limits.
 
 Reddit is reported to close its public API in March 2027, which could stop Monid too. Then the
 posts come from X alone, and the bot tells you once a day.
@@ -108,8 +107,8 @@ from your timeline are never saved or logged.
 ```yaml
 hot_posts:
   enabled: true
-  per_day: 12
-  times_ist: ["07:00", "10:00", "13:00", "16:00", "19:00", "22:00"]
+  per_day: 20
+  times_ist: ["04:00", "06:00", "08:00", "10:00", "12:00", "14:00", "16:00", "18:00", "20:00", "22:00"]
   reddit: true
   reddit_min_score: 100
   reddit_min_comments: 50
@@ -120,7 +119,7 @@ hot_posts:
   x_signals: false
 ```
 
-Each extra subreddit costs six Monid calls a day.
+Seven subreddits rotate through each batch.
 
 ## Running locally
 

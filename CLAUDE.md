@@ -1,6 +1,6 @@
 # AGI Pulse NewsBot
 
-Finds what people are talking about in AI on Reddit and X, drafts posts about it with Gemini and sends them to Telegram, about 12 a day. The owner decides what gets posted. It sends no news, by the owner's decision. Read `docs/PRODUCT.md` before changing what a post says or how a message looks. `HOT_POSTS.md` explains how topics are found, written and sent.
+Finds what people are talking about in AI on Reddit and X, drafts posts about it with Gemini and sends them to Telegram, about 20 a day. The owner decides what gets posted. It sends no news, by the owner's decision. Read `docs/PRODUCT.md` before changing what a post says or how a message looks. `HOT_POSTS.md` explains how topics are found, written and sent.
 
 ## This repo is live
 

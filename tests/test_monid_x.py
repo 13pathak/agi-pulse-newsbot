@@ -26,8 +26,8 @@ def offline(monkeypatch, tmp_path):
 
 
 def test_schedule_and_monthly_ceiling():
-    calls = [mx.plan(CFG, n) for n in range(1, 7)]
-    assert [len(batch) for batch in calls] == [3] * 6
+    calls = [mx.plan(CFG, n) for n in range(1, 11)]
+    assert [len(batch) for batch in calls] == [2,2,2,2,1,2,2,2,2,1]
     for ident in CFG["x_lists"]:
         assert sum((mx.LIST, {"list_id": ident}) in batch for batch in calls) == 3
     assert sum((mx.TRENDS, {"limit": 50}) in batch for batch in calls) == 3
@@ -43,7 +43,7 @@ def test_ledger_counts_failures_and_cannot_repeat_or_exceed_cap(monkeypatch):
     assert not mx.reserve(CFG, 3, NOW, mx.LEDGER)
     assert not mx.reserve(CFG, 1, NOW + timedelta(days=1), mx.LEDGER)
     assert mx.reserve(CFG, 1, NOW.replace(month=2), mx.LEDGER)
-    assert json.loads(mx.LEDGER.read_text())["slots"] == {"2027-02-02/1": 1668}
+    assert json.loads(mx.LEDGER.read_text())["slots"] == {"2027-02-02/1": 1112}
     mx.LEDGER.write_text("invalid")
     with pytest.raises(ValueError):
         mx.reserve(CFG, 2, NOW.replace(month=2), mx.LEDGER)

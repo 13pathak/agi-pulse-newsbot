@@ -99,7 +99,7 @@ jobs:
 
       - name: What's hot
         id: hot
-        # About 12 posts a day from Reddit and X, a few at each time in hot_posts.times_ist in
+        # About 20 posts a day from Reddit and X, a few at each time in hot_posts.times_ist in
         # config.yaml (HOT_POSTS.md). Never fails the run or keeps its state from being saved.
         # "hot-now" sends a batch at once; "dry-run" prints one in the log and saves nothing.
         if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'hot-now' || github.event.inputs.mode == 'live-test' || github.event.inputs.mode == 'dry-run') }}

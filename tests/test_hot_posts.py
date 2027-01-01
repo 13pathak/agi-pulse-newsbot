@@ -27,10 +27,10 @@ NOW = ist("13:50")
 
 # ───────────────────────── when ─────────────────────────
 
-def test_two_posts_are_due_at_each_time_and_twelve_by_the_evening():
-    assert hp.settings(nb.load_config())["times_ist"] == CFG["times_ist"] == [f"{h:02}:00" for h in range(7, 23, 3)]
-    due = {clock: hp.posts_due(CFG, {}, ist(clock))[0] for clock in ("06:59", "07:00", "09:59", "10:00")}
-    assert due == {"06:59": 0, "07:00": 2, "09:59": 2, "10:00": 3}   # 4 by 10:00, at most 3 a run
+def test_two_posts_are_due_at_each_time_and_twenty_by_the_evening():
+    assert hp.settings(nb.load_config())["times_ist"] == CFG["times_ist"] == [f"{h:02}:00" for h in range(4, 23, 2)]
+    due = {clock: hp.posts_due(CFG, {}, ist(clock))[0] for clock in ("03:59", "04:00", "05:59", "06:00")}
+    assert due == {"03:59": 0, "04:00": 2, "05:59": 2, "06:00": 3}   # 4 by 06:00, at most 3 a run
     marker = {"date": "2027-01-02", "count": 0, "slot": 0, "tries": 0}
     total = 0
     for clock in CFG["times_ist"]:
@@ -38,16 +38,16 @@ def test_two_posts_are_due_at_each_time_and_twelve_by_the_evening():
         marker = {**hp.started(marker, slot, ist(clock)), "count": marker["count"] + count}
         total += count
         assert hp.posts_due(CFG, marker, ist(clock))[0] == 0   # nothing more until the next time
-    assert total == 12
+    assert total == 20
 
 
 def test_a_missed_time_is_caught_up_but_a_failing_one_is_tried_only_twice():
     marker = {"date": "2027-01-02", "count": 2, "slot": 1, "tries": 1}
-    assert hp.posts_due(CFG, marker, ist("16:05")) == (3, 4)   # 6 behind, 3 at a time
+    assert hp.posts_due(CFG, marker, ist("10:05")) == (3, 4)   # 6 behind, 3 at a time
     for _ in range(hp.MAX_TRIES):
-        assert hp.posts_due(CFG, marker, ist("16:05"))[0]
-        marker = hp.started(marker, 4, ist("16:05"))
-    assert hp.posts_due(CFG, marker, ist("16:20"))[0] == 0
+        assert hp.posts_due(CFG, marker, ist("10:05"))[0]
+        marker = hp.started(marker, 4, ist("10:05"))
+    assert hp.posts_due(CFG, marker, ist("10:20"))[0] == 0
     assert hp.posts_due(CFG, marker, ist("19:00"))[0] == 3
 
 
@@ -285,7 +285,7 @@ def marker():
 
 
 def test_a_due_run_sends_its_share_and_remembers_it(bot):
-    first = ist("08:31")
+    first = ist("04:01")
     assert hp.run(now=first) == 0
     assert len(bot) == 2 and [quiet for *_, quiet in bot] == [False, True]   # one sound per batch
     assert marker()["count"] == 2 and [t["topic"] for t in marker()["topics"]] == ["Opus edits code", "Grok 5 access"]
@@ -293,14 +293,14 @@ def test_a_due_run_sends_its_share_and_remembers_it(bot):
 
 
 def test_nothing_personal_is_saved_in_the_public_repo(bot, tmp_path):
-    hp.run(now=ist("08:31"))
+    hp.run(now=ist("04:01"))
     saved = "".join(path.read_text(encoding="utf-8") for path in tmp_path.glob("*.json"))
     for private in ("somedev", "@ann", "aaron", "x.com/ann", "Real detail", "pin the files it may edit", "can't get access"):
         assert private not in saved, private
 
 
 def test_a_queue_button_and_a_bare_letter_find_the_draft(bot):
-    hp.run(now=ist("08:31"))
+    hp.run(now=ist("04:01"))
     assert "slots left" in bot[0][0]   # the X poster's count for today
     key = bot[0][1][0][0]["callback_data"].split(":")[1]
     draft = xp.load_drafts(nb.STATE_PATH)[key]
@@ -313,7 +313,7 @@ def test_a_message_telegram_may_have_got_is_never_sent_again(bot, monkeypatch):
     def timeout(*args, **kwargs):
         raise nb.requests.ReadTimeout("slow")
     monkeypatch.setattr(db, "say", timeout)
-    hp.run(now=ist("08:31"))
+    hp.run(now=ist("04:01"))
     assert marker()["count"] == 2 and ITEMS[0]["key"] in marker()["seen"]
 
 
@@ -321,7 +321,7 @@ def test_a_message_that_surely_failed_is_offered_again(bot, monkeypatch):
     def refused(*args, **kwargs):
         raise nb.TelegramError(500, "Internal Server Error")
     monkeypatch.setattr(db, "say", refused)
-    hp.run(now=ist("08:31"))
+    hp.run(now=ist("04:01"))
     assert marker()["count"] == 0 and ITEMS[0]["key"] not in marker()["seen"] and marker()["topics"] == []
 
 
@@ -329,14 +329,14 @@ def test_gemini_being_down_counts_as_a_try_and_sends_nothing(bot, monkeypatch):
     def down(*args, **kwargs):
         raise nb.GeminiUnavailable("busy")
     monkeypatch.setattr(ad, "call_gemini", down)
-    assert hp.run(now=ist("08:31")) == 1
+    assert hp.run(now=ist("04:01")) == 1
     assert bot == [] and marker()["tries"] == 1 and marker()["count"] == 0
 
 
 def test_an_answer_with_no_usable_topic_is_asked_for_once_more(bot, monkeypatch):
     answers = [{"picks": []}, {"picks": [{"items": ["1"], "topic": "Opus edits code"}]}]
     monkeypatch.setattr(ad, "call_gemini", lambda *args, **kwargs: answers.pop(0))
-    hp.run(now=ist("08:31"))
+    hp.run(now=ist("04:01"))
     assert answers == [] and len(bot) == 1
 
 
@@ -348,7 +348,7 @@ def test_a_thread_used_for_a_debate_is_left_out(bot, monkeypatch):
 
 def test_a_broken_x_reader_is_mentioned_once_a_day(bot, monkeypatch):
     monkeypatch.setenv("X_SIGNALS", json.dumps({"at": NOW.isoformat(), "status": "logged_out"}))
-    hp.run(now=ist("08:31"))
+    hp.run(now=ist("04:01"))
     assert "logged out of X" in bot[0][0] and not any("logged out" in text for text, *_ in bot[1:])
     before = len(bot)
     hp.run(now=ist("11:01"))
@@ -362,11 +362,11 @@ def test_a_preview_sends_and_saves_nothing(bot, capsysbinary):
     assert "somedev" not in shown and "Real detail" not in shown   # the run log is public
 
 
-def test_the_live_settings_send_ten_to_twelve_a_day_from_reddit_and_x():
+def test_the_live_settings_send_twenty_a_day_from_reddit_and_x():
     cfg = hp.settings(nb.load_config())
-    assert cfg["enabled"] and 10 <= cfg["per_day"] <= 12 and cfg["reddit"] and cfg["monid_x"]
+    assert cfg["enabled"] and cfg["per_day"] == 20 and cfg["reddit"] and cfg["monid_x"]
     assert not cfg["x_signals"] and len(cfg["x_lists"]) == 5
-    calls = len(cfg["times_ist"]) * len(cfg["reddit_subreddits"]) + 2 * hp.MAX_THREADS * cfg["per_day"]
+    calls = len(cfg["times_ist"]) * min(7, len(cfg["reddit_subreddits"])) + 2 * hp.MAX_THREADS * cfg["per_day"]
     assert calls <= 150   # of Monid's 200 free calls a day; debates use about 20
 
 

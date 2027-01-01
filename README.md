@@ -1,6 +1,6 @@
 # AGI Pulse NewsBot
 
-It finds what people are talking about in AI on **Reddit and X**, drafts posts about it with Google Gemini, and sends them to Telegram, about 12 a day. You decide what gets posted. Despite the name, it no longer sends news: that was removed on 2 January 2027.
+It finds what people are talking about in AI on **Reddit and X**, drafts posts about it with Google Gemini, and sends them to Telegram, about 20 a day. You decide what gets posted. Despite the name, it no longer sends news: that was removed on 2 January 2027.
 
 ```
  AI subreddits (Monid)   ──►  Gemini picks the   ──►  posts written from   ──►  Telegram
@@ -10,7 +10,7 @@ It finds what people are talking about in AI on **Reddit and X**, drafts posts a
 
 ## What it sends
 
-- **What's hot:** about 12 topics a day from Reddit and X only, two at each of six times. Each is one message: what people are saying, three posts to copy, post or queue, and links to the threads ([details](HOT_POSTS.md)). Monid reads public X lists and trends in Actions. The reader needs no PC or X login.
+- **What's hot:** about 20 topics a day from Reddit and X only, two at each of ten times. Each is one message: what people are saying, three posts to copy, post or queue, and links to the threads ([details](HOT_POSTS.md)). Monid reads public X lists and trends in Actions. The reader needs no PC or X login.
 - **Debates (pilot):** once a day, up to three arguments people are having about AI on Hacker News and Reddit. Tap a side or reply with your own line, and three posts that argue it arrive ([details](DEBATES.md)).
 - **Launch demos:** when an AI lab or robot maker posts a video of something new working, the best 20–60 seconds arrive as a clip with a draft post ([details](LAUNCH_DEMOS.md)).
 - **Podcast clips:** new AI episodes from a channel watchlist, or any YouTube link you send, become 3–5 subtitled clips with draft posts ([details](PODCAST_MOMENTS.md)).

@@ -78,23 +78,23 @@ pc_downloads:
   enabled: true            # false = GitHub downloads by itself, with the YT_COOKIES secret
   wait_hours: 12           # PC off for longer: you get the post and a link instead of a clip
 
-# What's hot (HOT_POSTS.md): about 12 posts a day on what people are talking about in AI, from
+# What's hot (HOT_POSTS.md): about 20 posts a day on what people are talking about in AI, from
 # Reddit and X only. One topic is one Telegram message, with three posts written from what
 # people said. Monid reads both platforms with MONID_API_KEY (HOT_POSTS.md).
 hot_posts:
   enabled: true
-  per_day: 12
+  per_day: 20
   # A share of them goes out at each time (IST), here 2. Gemini's free daily limit resets at
   # 13:30 in winter and 12:30 in summer, so most are written soon after it, by the better models.
-  times_ist: ["07:00", "10:00", "13:00", "16:00", "19:00", "22:00"]
+  times_ist: ["04:00", "06:00", "08:00", "10:00", "12:00", "14:00", "16:00", "18:00", "20:00", "22:00"]
   reddit: true
   reddit_min_score: 100        # a thread counts with this many upvotes ...
   reddit_min_comments: 50      # ... or this many comments
   reddit_max_age_hours: 30
-  # One free call each, at every time above: 12 x 6 = 72 of Monid's 200 a day.
+  # One free call each, at every time above: 7 x 10 = 70 of Monid's 200 a day.
   reddit_subreddits: [LocalLLaMA, ClaudeAI, OpenAI, ChatGPT, singularity, MachineLearning,
                       artificial, GeminiAI, ChatGPTCoding, cursor, AI_Agents, StableDiffusion]
-  # Public X lists via Monid. Each batch reads one half of the list plus trends on even slots.
+  # Public X lists via Monid. Each batch reads one or two pages.
   monid_x: true
   x_lists:
     - "1585430245762441216"  # swyx AI Notes
