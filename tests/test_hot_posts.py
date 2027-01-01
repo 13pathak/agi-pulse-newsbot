@@ -80,7 +80,7 @@ SIGNALS = {"v": 1, "at": (NOW - timedelta(hours=1)).isoformat(), "status": "ok",
            "trends": [{"name": "Opus Alters Code Without Permission", "posts": "83,443 posts", "id": "77", "hook": ""}],
            "talk": [{"handle": "somedev", "snippet": "Opus changed three files I never mentioned. " + "Real detail. " * 20,
                      "likes": 6000, "post": "https://x.com/somedev/status/123"}],
-           "links": [{"url": "https://lab.test/grok", "handles": ["ann", "bob"], "shares": 2, "likes": 800,
+           "links": [{"url": "https://lab.test/grok", "handles": ["aaron", "ann"], "shares": 2, "likes": 800,
                       "snippet": "Grok 5 scores 60 on the index, and people can't get access to it yet. " * 3,
                       "post": "https://x.com/ann/status/456"}]}
 
@@ -97,6 +97,7 @@ def test_x_links_never_carry_a_handle():
     assert [i["url"] for i in items] == ["https://x.com/i/trending/77", "https://x.com/i/status/123",
                                          "https://x.com/i/status/456"]
     assert items[2]["link"] == "https://lab.test/grok" and "shared by 2 people" in items[2]["signal"]
+    assert [i["handle"] for i in items] == ["", "somedev", "ann"]   # the author, not whoever shared it first
     assert hp.x_items(None) == []
 
 
@@ -135,6 +136,12 @@ def test_a_topic_joins_reddit_and_x_and_never_rests_on_a_headline_alone():
     assert [p["topic"] for p in picks][0] == "Opus edits code nobody asked it to" and len(picks) == 2
     assert [i["from"] for i in picks[0]["items"]] == ["reddit", "x", "x"] and picks[0]["items"][-1]["trend"]
     assert picks[1]["topic"].startswith("Grok 5 scores 60") and picks[1]["why"] == ""   # invented numbers are dropped
+
+
+def test_sloppy_line_numbers_are_understood():
+    for raw in ({"items": ["1"]}, {"items": "[1]"}, {"item": 1}, {"n": "1."}, {"items": [1, "1", "#1", None, "one"]}):
+        assert hp.line_numbers(raw) == [1], raw
+    assert hp.line_numbers({"topic": "no lines"}) == []
 
 
 def test_reddit_and_x_take_turns():
@@ -287,7 +294,7 @@ def test_a_due_run_sends_its_share_and_remembers_it(bot):
 def test_nothing_personal_is_saved_in_the_public_repo(bot, tmp_path):
     hp.run(now=ist("08:31"))
     saved = "".join(path.read_text(encoding="utf-8") for path in tmp_path.glob("*.json"))
-    for private in ("somedev", "@ann", "x.com/ann", "Real detail", "pin the files it may edit", "can't get access"):
+    for private in ("somedev", "@ann", "aaron", "x.com/ann", "Real detail", "pin the files it may edit", "can't get access"):
         assert private not in saved, private
 
 
@@ -323,6 +330,13 @@ def test_gemini_being_down_counts_as_a_try_and_sends_nothing(bot, monkeypatch):
     monkeypatch.setattr(ad, "call_gemini", down)
     assert hp.run(now=ist("08:31")) == 1
     assert bot == [] and marker()["tries"] == 1 and marker()["count"] == 0
+
+
+def test_an_answer_with_no_usable_topic_is_asked_for_once_more(bot, monkeypatch):
+    answers = [{"picks": []}, {"picks": [{"items": ["1"], "topic": "Opus edits code"}]}]
+    monkeypatch.setattr(ad, "call_gemini", lambda *args, **kwargs: answers.pop(0))
+    hp.run(now=ist("08:31"))
+    assert answers == [] and len(bot) == 1
 
 
 def test_a_thread_used_for_a_debate_is_left_out(bot, monkeypatch):

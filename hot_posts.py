@@ -56,6 +56,7 @@ MAX_TRIES = 2              # runs per time of day that may spend Gemini requests
 SEEN_DAYS = 7              # a thread or post isn't offered again for this long
 TOPIC_DAYS = 3             # the topics sent in these days are named to Gemini, so it doesn't repeat them
 SPARE_PICKS = 2            # extra topics asked for, in case one can't be written
+PICK_TRIES = 2             # asked again once when no topic in the answer can be used
 REDDIT_SHOWN, X_SHOWN = 30, 40   # candidates in the pick prompt
 MAX_ITEMS = 4              # threads and posts joined into one topic
 MAX_THREADS = 2            # of those, Reddit threads read in full (two free calls each)
@@ -187,6 +188,13 @@ def post_link(url: str) -> str:
     return f"https://x.com/i/status/{match.group(1)}" if match else ""
 
 
+def author(url: str) -> str:
+    """Who wrote a post, from its link. (A link's `handles` are everyone who shared it, reposters
+    included: naming one of them would put words in the wrong mouth.)"""
+    match = re.search(r"x\.com/(\w+)/status/\d+", url)
+    return match.group(1) if match and match.group(1) != "i" else ""
+
+
 def x_items(signals: dict | None) -> list[dict]:
     """What the reader saw: X's AI trends, then the posts people reacted to most."""
     if not signals:
@@ -209,7 +217,7 @@ def x_items(signals: dict | None) -> list[dict]:
         likes, shares = tr.to_int(entry.get("likes")), tr.to_int(entry.get("shares"))
         posts.append({"from": "x", "trend": False, "place": "X", "title": nb.clean_text(text, 300), "url": url,
                       "key": db.card_key(url), "text": text, "link": entry.get("url") or "",
-                      "handle": str(entry.get("handle") or next(iter(entry.get("handles") or []), "")),
+                      "handle": author(str(entry.get("post") or "")),
                       "likes": likes, "signal": f"{tr.compact(likes)} likes on X"
                       + (f", shared by {shares} people you follow" if shares > 1 else "")})
     posts = sorted({post["key"]: post for post in posts}.values(), key=lambda post: -post["likes"])
@@ -240,7 +248,8 @@ with lines about the same thing, or leave it out.
 {mix}
 No two picks on the same topic, and nothing on a topic already sent:
 {sent}
-Fewer picks are better than weak ones. Write in English, whatever language a line is in.
+Return {count} picks: with this many lines there are always enough. Only a short list may give
+fewer. Write in English, whatever language a line is in.
 
 WHAT PEOPLE ARE TALKING ABOUT
 {lines}
@@ -262,15 +271,20 @@ def pick_prompt(items: list[dict], count: int, marker: dict, settings_: dict) ->
                               mix="Mix Reddit and X: among good topics, take some that start from each.\n" if both else "")
 
 
+def line_numbers(entry: dict) -> list[int]:
+    """The lines a pick names. A small model may write 3, "3", "[3]" or a single number."""
+    raw = entry.get("items", entry.get("item", entry.get("n")))
+    numbers = [re.fullmatch(r"\W*(\d{1,3})\W*", str(n)) for n in (raw if isinstance(raw, list) else [raw])]
+    return list(dict.fromkeys(int(match.group(1)) for match in numbers if match))
+
+
 def read_picks(raw: dict, items: list[dict]) -> list[dict]:
     """Gemini's picks as topics. Lines it made up, and lines used by an earlier pick, are left out."""
     topics, used = [], set()
-    for entry in raw.get("picks") if isinstance(raw.get("picks"), list) else []:
-        numbers = entry.get("items") if isinstance(entry, dict) else None
-        if type(numbers) is int:
-            numbers = [numbers]
-        numbers = [n for n in dict.fromkeys(numbers if isinstance(numbers, list) else [])
-                   if type(n) is int and 1 <= n <= len(items) and n not in used][:MAX_ITEMS]
+    offered = [entry for entry in raw.get("picks") or [] if isinstance(entry, dict)] if isinstance(
+        raw.get("picks"), list) else []
+    for entry in offered:
+        numbers = [n for n in line_numbers(entry) if 1 <= n <= len(items) and n not in used][:MAX_ITEMS]
         chosen = [items[n - 1] for n in numbers]
         if not chosen or all(item.get("trend") for item in chosen):
             continue
@@ -284,6 +298,7 @@ def read_picks(raw: dict, items: list[dict]) -> list[dict]:
             continue
         why = "" if ad.unsupported_numbers(why, known) or nb.HAN_RE.search(why) else why
         topics.append({"topic": topic, "why": why, "items": chosen})
+    log.info("topics: %d offered, %d usable", len(offered), len(topics))
     return topics
 
 
@@ -399,7 +414,7 @@ def read_material(topic: dict) -> str:
             continue
         said += 0 if item["trend"] else len(item["text"])
         blocks.append(f"TRENDING ON X: {item['text']} ({item['signal']})" if item["trend"]
-                      else f"POST BY @{item['handle']} ({item['signal']}): {item['text']}")
+                      else f"POST BY @{item['handle'] or 'someone'} ({item['signal']}): {item['text']}")
     link = next((item["link"] for item in topic["items"] if item.get("link")), "")
     article = db.attempt(ad.fetch_article, link) if link else None
     if article:
@@ -589,10 +604,13 @@ def gather(now: datetime, cfg: dict, seen: set[str]) -> tuple[list[dict], str]:
 def write_topics(items: list[dict], count: int, marker: dict, settings_: dict, api_key: str):
     """Yields (topic, pack) until `count` are written. Raises GeminiUnavailable if no topic could be picked."""
     begun = time.monotonic()
-    raw = ad.call_gemini(pick_prompt(items, count + SPARE_PICKS, marker, settings_), [], api_key,
-                         ad.gemini_models(settings_), list_key="picks")
-    topics = balanced(read_picks(raw, items))
-    log.info("picked %d topics for %d posts", len(topics), count)
+    prompt = pick_prompt(items, count + SPARE_PICKS, marker, settings_)
+    topics = []
+    for _ in range(PICK_TRIES):   # the small backup model sometimes answers with nothing usable
+        topics = balanced(read_picks(ad.call_gemini(prompt, [], api_key, ad.gemini_models(settings_),
+                                                    list_key="picks"), items))
+        if topics:
+            break
     written = 0
     for topic in topics:
         if written >= count:
