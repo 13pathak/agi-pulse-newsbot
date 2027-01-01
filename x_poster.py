@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """X poster: posts the threads you queue in Telegram to X, from GitHub Actions.
 
-Tap 🤖 Queue under a news draft. relay/worker.js starts the "X poster" workflow
+Tap 🤖 Queue under a draft. relay/worker.js starts the "X poster" workflow
 (.github/workflows/x_post.yml), which records the tap as one new file in
 state/x_approvals/. Every 30 minutes, and right after each tap, this script posts the
 oldest queued thread if enough time has passed since the last post (config.yaml,
@@ -51,13 +51,13 @@ EVENT_RE = re.compile(r"^([0-9a-f]{16})\.(\d{13})\.json$")
 
 DEFAULTS = {"enabled": False, "min_gap_minutes": 15, "max_gap_minutes": 40, "max_per_day": 12,
             "max_age_hours": 12, "reply": True, "attach_picture": True, "quiet_hours_ist": []}
-DRAFT_WAIT = timedelta(hours=2)      # a tap can arrive before the news run has saved its draft
+DRAFT_WAIT = timedelta(hours=2)      # a tap can arrive before the main run has saved its draft
 UNDO_GRACE = timedelta(minutes=5)    # a thread waits this long after its tap, so Undo has time to land
 LOGIN_PAUSE = timedelta(hours=6)     # after X refuses the login: one try per 6 hours, not every run
 LIMIT_PAUSE = timedelta(hours=3)     # after a rate limit
 KEEP_DONE = timedelta(days=3)        # tap files of finished threads are deleted after this
 KEEP_RECORDS = timedelta(days=7)
-KEEP_DRAFTS = timedelta(days=2)      # as newsbot.save_state keeps the news drafts
+KEEP_DRAFTS = timedelta(days=2)      # as newsbot.save_state keeps the other drafts
 PICTURE_MAX_BYTES = 5_000_000        # X's limit for an image
 PICTURE_TYPES = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp", "image/gif": ".gif"}
 
@@ -93,40 +93,35 @@ class NoDraft(Exception):
 
 
 def draft_letters(draft: dict) -> str:
-    """A news draft's Queue letters, as newsbot.queue_letters gives them."""
+    """A lettered draft's Queue letters, as newsbot.queue_letters gives them."""
     return "ABCDEFGH"[:len(draft["takes"])] if draft.get("takes") else "N"
 
 
 def find_draft(choice: str, sent_at: datetime, now: datetime, config_path: Path = newsbot.CONFIG_PATH,
                state_path: Path = newsbot.STATE_PATH, book_path: Path = POSTED_PATH) -> str:
-    """The news draft a bare reply means ("B", sent from the notification's Reply, which
-    quotes nothing): the newest one delivered before the reply. Only news drafts have
-    letters, so a What's hot message or a detail pack sent after it doesn't get in the
-    way. A post can't be taken back, so anything less than certain is refused."""
+    """The draft a bare reply means ("B", sent from the notification's Reply, which quotes
+    nothing): the newest What's hot topic delivered before the reply. Only those have letters, so
+    debate posts sent after it (numbered) don't get in the way. A post can't be taken back, so
+    anything less than certain is refused."""
     if not re.fullmatch(r"[A-HN]", choice):
         raise NoDraft("reply with a take's letter, like A (or N for a draft without takes).")
     drafts = load_drafts(state_path)
     news = {key: draft for key, draft in drafts.items()
             if not draft.get("kind") and datetime.fromisoformat(draft["ts"]) <= sent_at}
     if not news:
-        raise NoDraft("no news draft to queue. Open the chat and tap 🤖 Queue.")
+        raise NoDraft("no draft to queue. Open the chat and tap 🤖 Queue.")
     newest = max(datetime.fromisoformat(draft["ts"]) for draft in news.values())
     max_age = timedelta(hours=float(settings(newsbot.load_config(config_path))["max_age_hours"]))
     if now - newest > max_age:
-        raise NoDraft("the last news draft is too old to post.")
+        raise NoDraft("the last draft is too old to post.")
     keys = [key for key, draft in news.items() if datetime.fromisoformat(draft["ts"]) == newest]
-    if len(keys) > 1:   # one news run's drafts share its start time: no way to tell which was meant
+    if len(keys) > 1:   # one run's topics share its start time: no way to tell which was meant
         names = "\n".join(f"• <i>{html.escape(news[key]['headline'])}</i>" for key in keys)
         raise NoDraft(f"{len(keys)} drafts arrived together:\n{names}\n"
                       "In the chat, swipe the one you mean to reply to it, or tap its 🤖 Queue button.")
     key = keys[0]
     draft = news[key]
     headline = html.escape(draft["headline"])
-    # What's hot uses the same letters: after one arrives, a bare letter may mean its topics.
-    if any(other.get("kind") == "trending" and newest < datetime.fromisoformat(other["ts"]) <= sent_at
-           for other in drafts.values()):
-        raise NoDraft(f"What's hot arrived after <i>{headline}</i>, so a letter could mean either. "
-                      "In the chat, swipe the message you mean to reply to it, or tap its 🤖 Queue button.")
     letters = draft_letters(draft)
     if choice not in letters:
         has = "no takes: reply N" if letters == "N" else f"takes {letters[0]}–{letters[-1]}"
@@ -176,7 +171,7 @@ def latest_taps(events_dir: Path = EVENTS_DIR) -> dict[str, dict]:
 # ───────────────────────── drafts ─────────────────────────
 
 def debate_drafts(folder: Path) -> dict[str, dict]:
-    """The debate posts waiting to be queued, by key. They have a file each because the news run
+    """The debate posts waiting to be queued, by key. They have a file each because the main run
     owns state.json: a second writer would clash with it."""
     drafts = {}
     for path in folder.glob("*.json") if folder.exists() else []:
@@ -192,7 +187,7 @@ def debate_drafts(folder: Path) -> dict[str, dict]:
 
 
 def load_drafts(state_path: Path = newsbot.STATE_PATH) -> dict[str, dict]:
-    """Every draft with Queue buttons: the news run's, and the debate posts."""
+    """Every draft with Queue buttons: What's hot's, and the debate posts."""
     return {**debate_drafts(state_path.parent / DEBATE_DRAFTS), **newsbot.load_state(state_path).get("x_drafts", {})}
 
 
@@ -283,39 +278,6 @@ def manual_rows(draft: dict, status: list[dict]) -> list[list[dict]]:
     takes = {"posts": [{"text": t} for t in draft["takes"]]} if draft.get("takes") else None
     return [status, *newsbot.thread_buttons(draft["post"], takes, draft.get("lead", "take"), draft["url"],
                                              link_label=draft.get("link_label") or "📖 Read article")]
-
-
-# What a topic's row shows once the poster is done with it (labels as in run's finish calls).
-DONE_LABELS = {"unknown": "⚠️ Check X", "posting": "⚠️ Check X", "expired": "⌛ Not posted: too old",
-               "too_long": "✋ Not posted: over 280", "missing": "⚠️ Post it by hand"}
-
-
-def trending_rows(key: str, status: list[dict], drafts: dict, posts: dict, taps: dict) -> list[list[dict]]:
-    """All the buttons of a What's hot message (trending.py), which holds several topics,
-    each with its own key. Telegram swaps a message's whole keyboard, so every topic's
-    row is built again: `status` for this one, and for the others what they show now
-    (done, queued with Undo as relay/worker.js shows it, or still to choose)."""
-    import trending   # imported late: it imports newsbot, like this module
-    rows = []
-    for other in drafts[key].get("group") or [key]:
-        draft = drafts.get(other)
-        if not draft:
-            continue
-        letters = "ABC"[:len(draft["takes"])]
-        tap = taps.get(other)
-        if other == key:
-            rows.append(status)
-        elif other in posts and posts[other].get("status") == "posted":
-            rows.append([{"text": "✅ On X ↗", "url": post_link(posts[other]["id"])}])
-        elif other in posts:
-            rows.append([{"text": DONE_LABELS.get(posts[other]["status"], "⚠️ Check X"), "callback_data": "x-done"}])
-        elif tap and tap["action"] == "approve":   # keep in step with undoRow in relay/worker.js
-            rows.append([{"text": f"⏳ Queued {tap['choice']} for X · tap to undo",
-                          "callback_data": f"xc:{other}:{letters}"}])
-        else:
-            rows.append(newsbot.queue_row(other, letters))
-        rows.append(trending.post_row(draft["n"], draft["takes"]))
-    return rows
 
 
 # ───────────────────────── the thread ─────────────────────────
@@ -516,8 +478,7 @@ def run(now: datetime | None = None, config_path: Path = newsbot.CONFIG_PATH,
         draft = drafts.get(key)
         if draft and tap:
             status_row = [{"text": label, "callback_data": "x-done"}]
-            telegram.buttons(tap.get("message_id"), trending_rows(key, status_row, drafts, posts, taps)
-                             if draft.get("kind") == "trending" else manual_rows(draft, status_row))
+            telegram.buttons(tap.get("message_id"), manual_rows(draft, status_row))
         headline = esc(draft["headline"]) if draft else key
         telegram.say(f"{note}\n<i>{headline}</i>")
 
@@ -621,8 +582,7 @@ def run(now: datetime | None = None, config_path: Path = newsbot.CONFIG_PATH,
     save_book(book, book_path)
     pushed = push(f"x poster: posted {key}")
     on_x = [{"text": "✅ On X ↗", "url": post_link(tweet_id)}]
-    telegram.buttons(tap.get("message_id"), trending_rows(key, on_x, drafts, posts, taps)
-                     if draft.get("kind") == "trending" else
+    telegram.buttons(tap.get("message_id"),
                      [on_x, [{"text": draft.get("link_label") or "📖 Read article", "url": draft["url"]}]])
     telegram.say(f"✅ <b>Posted on X</b>: <i>{esc(draft['headline'])}</i>{reply_note}\n"
                  + today_line(today_counts(now, s, book_path, events_dir)),

@@ -51,7 +51,7 @@ jobs:
 
       - name: Podcast watchlist
         # New AI episodes from podcasts.yaml start the clip workflow (PODCAST_MOMENTS.md).
-        # Never fails the news run or keeps its state from being saved.
+        # Never fails the main run or keeps its state from being saved.
         if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'check-podcasts') }}
         continue-on-error: true
         timeout-minutes: 4
@@ -95,7 +95,7 @@ jobs:
 
       - name: Launch demos
         # New demo videos from the channels in config.yaml start a clip run (LAUNCH_DEMOS.md).
-        # Never fails the news run or keeps its state from being saved.
+        # Never fails the main run or keeps its state from being saved.
         if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'check-demos') }}
         continue-on-error: true
         timeout-minutes: 4
@@ -126,7 +126,7 @@ jobs:
 
       - name: Debates
         # Once a day, at or after debates.at_ist in config.yaml (DEBATES.md). Last before Save
-        # state, so a tap on a card soon finds it saved. Never fails the news run or keeps its
+        # state, so a tap on a card soon finds it saved. Never fails the main run or keeps its
         # state from being saved. "debates-now" sends new cards at once.
         if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'debates-now') }}
         continue-on-error: true

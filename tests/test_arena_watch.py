@@ -1,5 +1,4 @@
 """Arena leaderboards: a story when a model leads a board for the first time. Fake Hugging Face, fixed clock."""
-import json
 import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -7,9 +6,7 @@ from pathlib import Path
 import pytest
 import yaml
 
-from test_newsbot import NOW as FEEDS_DAY, env  # noqa: F401  (also puts the repo on the path)
 import arena_watch as aw
-import article_details as ad
 import newsbot as nb
 
 NOW = datetime(2026, 12, 25, 5, 0, tzinfo=timezone.utc)
@@ -210,76 +207,7 @@ def test_a_company_already_in_the_name_is_not_repeated():
     assert aw.owned(row("Mystery", "", 1)) == "Mystery"
 
 
-def test_the_longest_names_still_fit_a_post_without_warnings(hub):
-    seeded(hub)
-    first = row("Gemini 3.1 Flash Image Preview (nano-banana-2) [web-search]", "google", 1600, 90)
-    second = row("ChatGPT Image Latest High Fidelity (20251216)", "openai", 1590, 90)
-    hub.publish("2026-12-24", text_style_control=[first, second], webdev=[first, second], text_to_video=[first, second])
-    aw.run(now=NOW)
-    [pick] = pending()
-    assert nb.x_len(pick["post"]) <= 280 and not nb.news_tells(pick["post"])
-    assert len(pick["item"]["snippet"]) <= 1500   # what the takes are given (newsbot.followup_entry)
-
-
 # ───────────────────────── the message ─────────────────────────
-
-def test_the_story_is_one_normal_news_message_with_takes_and_buttons(hub, monkeypatch):
-    seeded(hub)
-    hub.publish("2026-12-24", text_style_control=[ASTRA, CARBON, ARGON])
-    aw.run(now=NOW)
-    [pick] = pending()
-
-    def no_page(url):
-        raise AssertionError("the story is its data: no page may be read")
-    monkeypatch.setattr(ad, "fetch_article", no_page)
-    prompts = []
-
-    def gemini(prompt, images, api_key, models, **kw):
-        prompts.append(prompt)
-        return {"posts": [{"text": f"GPT-6.3 Astra leads Gemini by 23 points. Does take {word} matter to anyone?"}
-                          for word in ("one", "two", "three")] + [{"text": "Astra is 99 points ahead."}]}
-    monkeypatch.setattr(ad, "call_gemini", gemini)
-    entry = nb.followup_entry(pick, {"takes_for_all_stories": True, "long_post_min_importance": 7}, NOW)
-    pack = ad.build_for_entry(entry, "key", {"takes_judge": False}, True)
-    assert len(prompts) == 1 and "2,000 comparisons" in prompts[0]
-    assert len(pack["posts"]) == 3 and not any("99" in post["text"] for post in pack["posts"])   # number check
-
-    text = nb.telegram_message(pick, pick["post"], takes=pack, handles={"OpenAI": "OpenAI"})
-    assert "summary only" not in text and "reword" not in text
-    assert nb.copyable(pick["post"]) in text and all(nb.copyable(post["text"]) in text for post in pack["posts"])
-    assert "📰 <b>Arena</b> · importance 8/10" in text and "@OpenAI" in text
-    buttons = nb.thread_buttons(pick["post"], pack, "take", pick["item"]["url"], pick["id"])
-    assert [len(line) for line in buttons] == [3, 3, 1]
-
-
-@pytest.mark.parametrize("other_news", [False, True])   # True: Gemini ranks other stories while this one waits
-def test_the_news_bot_sends_the_queued_story_once_and_remembers_it(env, monkeypatch, other_news):
-    config = yaml.safe_load(env["cfg"].read_text())
-    config["settings"].update(quiet_hours_ist=[], takes_for_all_stories=True, takes_judge=False, include_link=False,
-                              show_source=False)   # as in config.yaml
-    config.update(feeds=config["feeds"] if other_news else [], x_posting={"enabled": True})
-    env["cfg"].write_text(yaml.safe_dump(config))
-    top = [{**r, "leaderboard_publish_date": "2026-11-05"} for r in (ASTRA, CARBON, ARGON)]
-    event = {"board": "text_style_control", "top": top, "date": "2026-11-05", "previous": CARBON, "since": "2026-10-28"}
-    [pick] = aw.make_picks([event], BOARDS)
-    state = nb.load_state(env["state"])
-    nb.enqueue_picks(state, [pick], FEEDS_DAY, config["settings"])
-    nb.save_state(state, FEEDS_DAY, env["state"])
-    monkeypatch.setattr(ad, "call_gemini", lambda *a, **kw: {"posts": [
-        {"text": f"GPT-6.3 Astra leads Gemini by 23 points. Does take {word} matter?"} for word in ("one", "two", "three")]})
-
-    for minutes in (0, 15):   # the next run must not send it again
-        assert nb.run(now=FEEDS_DAY + timedelta(minutes=minutes), config_path=env["cfg"], state_path=env["state"]) == 0
-    [message] = [m for m in env["sent"] if "<b>Arena</b>" in m["text"]]
-    assert len(env["sent"]) == (3 if other_news else 1)
-    assert any("GPT-6.3 Astra (Max) takes first place" in prompt for prompt in env["prompts"]) == other_news
-    assert nb.copyable(pick["post"]) in message["text"] and message["text"].count("Does take") == 3
-    rows = message["reply_markup"]["inline_keyboard"]
-    assert [b["text"] for b in rows[0]] == ["🤖 Queue A", "🤖 Queue B", "🤖 Queue C"]
-    assert [b["text"] for b in rows[1]] == ["✅ Post A on X", "✅ Post B on X", "✅ Post C on X"]
-    saved = nb.load_state(env["state"])
-    assert saved["pending"] == [] and [c["source"] for c in saved["covered"]].count("Arena") == 1
-    assert saved["x_drafts"][nb.item_id(pick["item"]["url"], "")]["post"] == pick["post"]
 
 
 def test_every_story_has_its_own_link_so_each_gets_takes(hub):

@@ -1,5 +1,8 @@
 # Arena leaderboards
 
+> **Off since 2 January 2027.** It is made from the news the bot delivered, and the bot no longer
+> sends any. Its steps are out of `newsbot.yml`.
+
 [Arena](https://arena.ai/leaderboard) ranks AI models by people's votes. When a model takes
 first place on one of its boards for the first time, the bot writes a news story about it.
 The story arrives in Telegram like any other: the news draft, three takes and the usual

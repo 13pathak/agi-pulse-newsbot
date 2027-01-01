@@ -9,7 +9,7 @@ X only**, with three posts about it ready to use. It replaced the news drafts on
 - Two or three sentences on what set it off, what people say and where they disagree.
 - Posts A to C. Tap one to copy it, use its ✅ Post button, or tap 🤖 Queue to have the X poster
   post it ([X_POSTER.md](X_POSTER.md)). Swiping the message and replying `B` queues B too.
-- The claim most worth checking, and links to the threads and posts.
+- The claim most worth checking, links to the threads and posts, and the X poster's count for today.
 
 One topic is one message. Only the first message of a batch makes a sound.
 

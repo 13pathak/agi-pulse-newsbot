@@ -2,7 +2,7 @@ name: X poster
 
 # Posts the threads you queue in Telegram to X (X_POSTER.md). Started by:
 #   - relay/worker.js when you tap 🤖 Queue (approve) or Undo (cancel),
-#   - the news run every 30 minutes, and right after each Queue tap (post),
+#   - the main run every 30 minutes, and right after each Queue tap (post),
 #   - you, from the Actions tab: check-login after updating the X secrets, or dry-run.
 on:
   workflow_dispatch:
@@ -35,7 +35,7 @@ jobs:
   record:
     if: ${{ inputs.action == 'approve' || inputs.action == 'cancel' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 50   # a reply may wait up to 35 minutes for a news run (below)
+    timeout-minutes: 50   # a reply may wait up to 35 minutes for a main run (below)
     steps:
       - uses: actions/checkout@v4
 
@@ -46,10 +46,10 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      # A reply with just a letter (key "latest") means the newest news draft before it. A news
+      # A reply with just a letter (key "latest") means the newest What's hot topic before it. A main
       # run saves its drafts only when it ends, so wait for any run that started before the
       # reply, or the reply would pick the story before the one you meant.
-      - name: Wait for the news run
+      - name: Wait for the main run
         id: wait
         if: ${{ inputs.key == 'latest' }}
         env:
@@ -69,13 +69,13 @@ jobs:
               echo "ready=yes" >> "$GITHUB_OUTPUT"
               exit 0
             fi
-            echo "a news run from before the reply is still going; waiting"
+            echo "a main run from before the reply is still going; waiting"
             sleep 45
           done
           # Still going after 35 minutes: its draft isn't saved, so any pick now could be the wrong story.
           curl -sS -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
             --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
-            --data-urlencode "text=⚠️ Not queued: the news run that sent the draft is still going. Tap its 🤖 Queue button instead."
+            --data-urlencode "text=⚠️ Not queued: the main run that sent the draft is still going. Tap its 🤖 Queue button instead."
 
       - name: Save the tap
         id: save

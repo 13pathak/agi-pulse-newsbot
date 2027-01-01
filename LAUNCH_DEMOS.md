@@ -27,7 +27,7 @@ The footage belongs to the lab. Keep the credit line.
 
 ## How a clip is chosen
 
-1. **The watcher** (`launch_demos.py`, a step of every news run) gets each channel's latest
+1. **The watcher** (`launch_demos.py`, a step of every main run) gets each channel's latest
    uploads through the YouTube Data API. It keeps finished videos of up to `max_minutes` (15)
    from the last 48 hours. Each is judged once.
 2. **Gemini judges the titles and descriptions.** Labs mostly post customer stories, adverts,

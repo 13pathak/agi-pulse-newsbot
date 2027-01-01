@@ -1,6 +1,6 @@
 """Podcast watchlist (stage 3): new AI podcast episodes from chosen channels, clipped automatically.
 
-Runs as a step of the half-hourly news run. For each channel in podcasts.yaml it
+Runs as a step of the main run. For each channel in podcasts.yaml it
 asks the YouTube Data API for the latest uploads (YouTube's robots.txt disallows
 the public channel feeds), keeps long new videos, and has Gemini judge from the
 title and description whether each is an AI interview with a notable guest. A

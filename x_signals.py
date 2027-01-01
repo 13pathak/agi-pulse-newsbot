@@ -374,12 +374,12 @@ def scroll(page, times: int) -> None:
 
 
 def page_data(url: str) -> bool:
-    """Is this one of X's own data calls? X moved them from x.com/i/api/... to api.x.com by
+    """Is this one of X's own data calls (and not one that hands out a login token)? X moved them from x.com/i/api/... to api.x.com by
     12 December 2026, and the reader, which knew only the old address, found nothing for weeks."""
     parts = urlsplit(url)
     host = parts.netloc.casefold()
     ours = host in ("x.com", "twitter.com") or host.endswith((".x.com", ".twitter.com"))
-    return ours and ("/graphql/" in parts.path or "/i/api/" in parts.path)
+    return ours and ("/graphql/" in parts.path or "/i/api/" in parts.path) and "jwt" not in parts.path.casefold()
 
 
 def op_name(url: str) -> str:

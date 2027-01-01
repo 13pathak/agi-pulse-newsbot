@@ -1,6 +1,6 @@
 ---
 name: verify
-description: Prove a newsbot change works before it reaches the live bot. Runs the offline tests, previews real feeds without sending anything, and checks the next live run after a push. Use before every commit that touches code, config.yaml or a workflow.
+description: Prove a newsbot change works before it reaches the live bot. Runs the offline tests, previews a real batch without sending anything, and checks the next live run after a push. Use before every commit that touches code, config.yaml or a workflow.
 ---
 
 # Verify the newsbot
@@ -16,22 +16,31 @@ node --test tests/*.mjs
 
 Everything must pass. If you fixed a bug, add a test that fails without the fix.
 
-## 2. Preview with real feeds
+## 2. Preview with real data
 
 ```bash
-PYTHONUTF8=1 python newsbot.py --inspect-candidates
+PYTHONUTF8=1 python hot_posts.py --print
 ```
 
-It calls no Gemini, sends nothing and saves nothing. Expect a shortlist and a prompt size below `max_prompt_chars`. One broken feed is a warning; most feeds failing means you broke fetching. `git status` must show no change in `state/`.
+It calls no Gemini, sends nothing and saves nothing. On the owner's PC it lists X posts only (Reddit's key is in GitHub Actions). In Claude's own shell the X file can be an old copy: run it in the Terminal panel.
+
+For Reddit, the picks and the writing, push a branch and run it from there. Nothing is sent or saved:
+
+```bash
+gh workflow run newsbot.yml --ref <branch> -f mode=dry-run
+```
+
+Expect most subreddits to answer, "found: N Reddit threads, N from X" with neither at 0, and posts that fit `docs/PRODUCT.md`. Once is enough; it uses Gemini quota. "small backup model" means the better models are used up until 13:30 IST, so don't judge the prompt by those posts.
 
 ## 3. Check the behaviour you changed
 
 | You changed | Check |
 |---|---|
-| Message layout, buttons, takes | One story still gives exactly one Telegram message, every post in it can be copied, and the buttons are there. Assert it with the fake Telegram in `tests/test_thread.py` and `tests/test_telegram_post.py`. |
-| Sending or retries | A failed send leaves the story in the queue, and a retry can't send it twice (`tests/test_queue.py`). |
-| Prompt or draft wording | `gh workflow run newsbot.yml -f mode=dry-run`, then read the drafts in the log against `docs/PRODUCT.md`. Once is enough; it uses Gemini quota. |
-| Recap, What's hot, debates, podcasts | That feature's own test file, plus its `--print` or `--out` mode. |
+| Message layout, buttons, posts | One topic still gives exactly one Telegram message, every post in it can be copied, and the buttons are there (`tests/test_hot_posts.py`). |
+| Sending or retries | A message that surely failed is offered again, and one that may have arrived is never sent twice (`tests/test_hot_posts.py`, `tests/test_telegram_post.py`). |
+| Prompt or draft wording | The dry run above, read against `docs/PRODUCT.md`. |
+| X reader | `python x_signals.py --check` in the Terminal panel: posts, talk and trends must not be 0. |
+| Debates, podcasts, launch demos | That feature's own test file, plus its `--print` mode. |
 | A workflow file | The state is still saved when an earlier step fails. |
 
 ## 4. After pushing
@@ -40,7 +49,7 @@ Watch the next live run:
 
 ```bash
 gh run list --workflow newsbot.yml --limit 3
-gh run view <id> --log | grep -E "WARNING|ERROR|Telegram|Traceback"
+gh run view <id> --log | grep -E "WARNING|ERROR|sent|Traceback"
 ```
 
 Check that the run used your commit, finished green, and logged no Telegram error. If your change broke it, revert first and investigate second.

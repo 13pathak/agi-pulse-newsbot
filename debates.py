@@ -670,7 +670,7 @@ def rank(posts: list[dict], card: dict, chosen: str, material: str, settings_: d
 
 def ask_writer(prompt: str, models: list[str], api_key: str) -> tuple[dict, bool]:
     """Gemini's answer, and whether only a small ("lite") model was free to write it. The free
-    tier gives each better model 20 requests a day, shared with the news run."""
+    tier gives each better model 20 requests a day, shared with What's hot."""
     strong = [model for model in models if "lite" not in model]
     small = [model for model in models if "lite" in model]
     try:

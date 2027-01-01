@@ -2,7 +2,7 @@
 
 Two halves, both off until launch_demos.enabled in config.yaml:
 
-1. The watcher runs as a step of every news run. It asks the YouTube Data API for the latest
+1. The watcher runs as a step of every main run. It asks the YouTube Data API for the latest
    uploads of the channels in config.yaml, and Gemini judges from the titles which ones show
    something new working. The best one starts the "Telegram requests" workflow.
 2. That workflow has Gemini watch the video and choose the stretch that shows the thing

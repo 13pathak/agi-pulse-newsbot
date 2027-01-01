@@ -3,7 +3,7 @@ name: Debate drafts
 # Posts for the side you picked on a debate card (DEBATES.md). Started by relay/worker.js the
 # moment you tap a side or reply to a card. Sends one Telegram message, and first saves its
 # posts as one new file in state/debate_drafts/ for the Queue buttons (X_POSTER.md). It never
-# touches the other files in state/: those belong to the news run and the X poster.
+# touches the other files in state/: those belong to the main run and the X poster.
 on:
   workflow_dispatch:
     inputs:
@@ -44,7 +44,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Wait for the card to be saved
-        # The news run that sent the card saves it when it ends, a minute or two later.
+        # The main run that sent the card saves it when it ends, a minute or two later.
         run: |
           for attempt in $(seq 1 40); do
             python debates.py --known && exit 0

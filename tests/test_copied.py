@@ -17,24 +17,6 @@ def test_copied_run_counts_the_longest_shared_run():
     assert nb.copied_run("Most capable reasoning model yet, available to ALL paid", SOURCE) == 9
 
 
-def pick(title="Acme releases Model 5.2", snippet=SOURCE):
-    return {"item": {"source": "Acme", "title": title, "url": "https://acme.test/5-2", "snippet": snippet},
-            "related": [], "importance": 8, "headline": "Model 5.2"}
-
-
-def test_news_draft_warns_when_it_copies_the_source():
-    assert "reword" in nb.telegram_message(pick(), COPIED)
-    assert "reword" not in nb.telegram_message(pick(), OWN)
-    assert "reword" not in nb.telegram_message(pick(snippet=None), COPIED)
-
-
-def test_thread_flags_copied_takes_and_facts():
-    takes = {"posts": [{"text": OWN}, {"text": COPIED, "copied": 13}],
-             "details": [{"text": "A fact.", "unverified": False, "copied": 9}], "url": "https://acme.test/5-2"}
-    text = nb.telegram_message(pick(), "News.", takes=takes)
-    assert text.count("reword: ") == 2 and "13 words in a row" in text and "9 words in a row" in text
-
-
 def article(text=SOURCE):
     return {"url": "https://acme.test/5-2", "title": "Model 5.2", "desc": "", "text": text,
             "preview": "", "images": []}
@@ -78,17 +60,3 @@ def test_a_copying_long_version_is_a_last_resort_and_is_marked():
     assert ad.pick_long_post({"long_posts": [LONG_COPYING]}, LONG_SOURCE) == LONG_COPYING
     lines = nb.long_lines(LONG_COPYING, 13)
     assert "reword: 13 words" in lines[-1]
-
-
-def test_copied_flags_survive_build_pack(monkeypatch):
-    def gemini(prompt, imgs, key, models, first_tries=2):
-        return {"posts": [{"text": COPIED}, {"text": OWN}], "check": "", "long_posts": [LONG_COPYING],
-                "details": [{"text": COPIED}]}
-    monkeypatch.setattr(ad, "fetch_article", lambda url: {
-        "url": url, "title": "Model 5.2", "desc": "", "preview": "", "images": [], "text": LONG_SOURCE})
-    monkeypatch.setattr(ad, "call_gemini", gemini)
-    pack = ad.build_pack("https://acme.test/5-2", "k", {"takes_judge": False}, light=True, long=True)
-    assert [p.get("copied", 0) for p in pack["posts"]] == [0, 13]
-    assert pack["details"][0]["copied"] == 13 and pack["long_copied"] == 13
-    text = nb.telegram_message(pick(), OWN, takes=pack)
-    assert text.count("reword: 13 words") == 3

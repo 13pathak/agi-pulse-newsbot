@@ -158,7 +158,8 @@ WRITTEN = {"summary": "People say Opus edits files they didn't name. Some pin fi
                      {"text": "I tested Opus and it changed my files."},                          # made-up experience
                      {"text": "Opus got 75% worse at leaving code alone, say developers."},       # a number from nowhere
                      {"text": "Reddit is furious with Claude Opus over unwanted edits."},         # names the place
-                     {"text": "It rewrote my config and I only found out in review, says an Opus user."}],   # copied
+                     {"text": "It rewrote my config and I only found out in review, says an Opus user."},   # copied
+                     {"text": "Opus edits stray files. I'd give up some benchmark points for one that stays put."}],   # the prompt's
            "check": "Opus edits files that were not mentioned"}
 
 
@@ -257,6 +258,7 @@ def bot(monkeypatch, tmp_path, writer, reddit):
     monkeypatch.setattr(hp, "MARKER_PATH", tmp_path / "hot_posts.json")
     monkeypatch.setattr(db, "MARKER_PATH", tmp_path / "debates.json")
     monkeypatch.setattr(nb, "STATE_PATH", tmp_path / "state.json")
+    monkeypatch.setattr(xp, "today_counts", lambda now, s: {"posted": 1, "queued": 0, "cap": 30, "left": 29})
     monkeypatch.setattr(tr, "X_LOCAL_FILE", tmp_path / "none.json")   # never this PC's own X data
     monkeypatch.setenv("X_SIGNALS", json.dumps(SIGNALS))
     monkeypatch.setattr(nb, "load_config", lambda path=None: {
@@ -291,6 +293,7 @@ def test_nothing_personal_is_saved_in_the_public_repo(bot, tmp_path):
 
 def test_a_queue_button_and_a_bare_letter_find_the_draft(bot):
     hp.run(now=ist("08:31"))
+    assert "slots left" in bot[0][0]   # the X poster's count for today
     key = bot[0][1][0][0]["callback_data"].split(":")[1]
     draft = xp.load_drafts(nb.STATE_PATH)[key]
     assert xp.thread_for(draft, "A", False) == (GOOD, "")

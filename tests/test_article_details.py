@@ -1,6 +1,5 @@
 """Offline checks for detail packs: article reading, number checks, queue and rendering."""
 import sys
-from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
@@ -9,8 +8,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import article_details as ad
 import newsbot as nb
 
-NOW = datetime(2026, 11, 10, 6, 0, tzinfo=timezone.utc)  # 11:30 IST, outside quiet hours
-SETTINGS = {"quiet_hours_ist": ["23:00", "06:30"], "details_max_per_day": 2, "details_min_importance": 7}
 
 PAGE = """<html><head><title>Fallback title</title>
 <meta property="og:title" content="Model 5.2 launch"><meta property="og:image" content="https://x.test/hero.jpg">
@@ -146,110 +143,6 @@ def test_render_labels_chart_numbers_and_builds_buttons():
     assert keyboard[1][0]["url"].startswith("https://x.com/intent/tweet?text=The%20model")
 
 
-def pick(importance=8, category="primary", related=()):
-    item = {"id": "a", "url": "https://lab.test/news/x", "source": "Lab", "category": category}
-    return {"item": item, "related": list(related), "importance": importance}
-
-
-def test_newsbot_queues_only_important_official_stories():
-    state = {}
-    nb.queue_details(state, pick(), SETTINGS, NOW)
-    nb.queue_details(state, pick(importance=6), SETTINGS, NOW)
-    nb.queue_details(state, pick(category="news"), SETTINGS, NOW)
-    nb.queue_details(state, pick(), {}, NOW)  # setting absent: feature off
-    official = {"id": "b", "url": "https://lab.test/official", "source": "Lab", "category": "primary"}
-    nb.queue_details(state, pick(category="news", related=[official]), SETTINGS, NOW)
-    assert [e["url"] for e in state["details_queue"]] == ["https://lab.test/news/x", "https://lab.test/official"]
-    assert {e["kind"] for e in state["details_queue"]} == {"pack"}
-
-    state, everything = {}, {**SETTINGS, "takes_for_all_stories": True}
-    story = pick(importance=7, category="news")
-    story["item"].update(title="Chip maker posts loss", snippet="A long summary. " * 200)
-    nb.queue_details(state, story, everything, NOW)
-    nb.queue_details(state, pick(importance=6), everything, NOW)   # official but below the pack threshold
-    nb.queue_details(state, pick(importance=9), everything, NOW)
-    assert [e["kind"] for e in state["details_queue"]] == ["takes", "takes", "pack"]
-    assert state["details_queue"][0]["title"] == "Chip maker posts loss"
-    assert len(state["details_queue"][0]["summary"]) <= 1501
-
-
-def entry(url, hours_ago=0):
-    return {"url": url, "source": "Lab", "queued_at": (NOW - timedelta(hours=hours_ago)).isoformat()}
-
-
-def test_process_queue_sends_once_and_respects_limits():
-    sent = []
-    state = {"details_queue": [entry("https://a.test/1"), entry("https://a.test/old", 13),
-                               entry("https://a.test/2"), entry("https://a.test/3")],
-             "details_done": {"stale": (NOW - timedelta(days=20)).isoformat()}}
-    build = lambda item, key, settings, light: {"url": item["url"], "light": light}
-    send = lambda t, c, p: sent.append((p["url"], p["light"]))
-    count = ad.process_queue(state, SETTINGS, NOW, "t", "c", "k", build, send)
-    assert count == 2 and sent == [("https://a.test/1", False), ("https://a.test/2", False)]
-    assert [e["url"] for e in state["details_queue"]] == ["https://a.test/3"]   # two per run
-    assert "stale" not in state["details_done"] and state["details_daily"]["count"] == 2
-    state["details_queue"].append(entry("https://a.test/1"))                  # already done: dropped silently
-    assert ad.process_queue(state, SETTINGS, NOW, "t", "c", "k", build, send) == 1
-    assert sent[-1] == ("https://a.test/3", True)          # pack limit of 2 reached: lighter takes instead
-    assert state["details_queue"] == [] and state["details_daily"] == {
-        "date": "2026-11-10", "count": 2, "takes": 1}
-
-
-def test_takes_entries_are_light_and_capped():
-    sent = []
-    state = {"details_queue": [{**entry(f"https://a.test/{n}"), "kind": "takes"} for n in range(3)]}
-    settings = {**SETTINGS, "takes_max_per_day": 1}
-    build = lambda item, key, s, light: {"url": item["url"], "light": light}
-    assert ad.process_queue(state, settings, NOW, "t", "c", "k", build, lambda t, c, p: sent.append(p)) == 1
-    assert sent == [{"url": "https://a.test/0", "light": True}] and len(state["details_queue"]) == 2
-    assert state["details_daily"]["takes"] == 1 and state["details_daily"]["count"] == 0
-
-
-def test_light_pack_uses_summary_when_article_is_unreadable(monkeypatch):
-    seen = {}
-
-    def unreadable(url):
-        raise ad.DetailsError("paywall")
-
-    monkeypatch.setattr(ad, "fetch_article", unreadable)
-    monkeypatch.setattr(ad, "download_images", lambda c: pytest.fail("takes send no pictures"))
-    monkeypatch.setattr(ad, "call_gemini", lambda prompt, imgs, key, models, first_tries=2: seen.update(prompt=prompt) or raw())
-    item = {"url": "https://paywall.test/a", "source": "Paper", "title": "Model 5.2 launch",
-            "summary": "It costs $8 per million tokens, is 30% faster and scores 69.9% on Coding v2, the firm says."}
-    result = ad.build_for_entry(item, "k", {}, True)
-    assert result["summary_only"] and result["light"] and result["details"] == [] and len(result["posts"]) <= 3
-    assert "exactly 7 opinion takes; the best 3 are kept" in seen["prompt"]
-    text, _ = ad.render(result)
-    assert text.startswith("💭 <b>Takes</b> · Paper") and "Written from the summary only" in text
-    with pytest.raises(ad.DetailsError):                   # a full pack never falls back to a summary
-        ad.build_for_entry(item, "k", {}, False)
-    with pytest.raises(ad.DetailsError):                   # nor do takes when there is no real summary
-        ad.build_for_entry({**item, "summary": "", "title": "Short"}, "k", {}, True)
-
-
-def test_takes_are_written_from_the_first_outlet_that_can_be_read(monkeypatch):
-    tried = []
-
-    def fetch(url):
-        tried.append(url)
-        if "paywalled" in url:
-            raise ad.DetailsError("paywall")
-        return {**article(), "url": url, "images": []}
-
-    monkeypatch.setattr(ad, "fetch_article", fetch)
-    monkeypatch.setattr(ad, "call_gemini", lambda *a, **kw: {"posts": [{"text": "Model 5.2 costs $8. Is that enough?"}]})
-    item = {"url": "https://paywalled.test/a", "source": "Paper", "title": "Model 5.2 launch",
-            "summary": "Model 5.2 costs $8 per million tokens, the company says. " * 3,
-            "alternates": [{"url": "https://paywalled.test/b", "source": "Other paper"},
-                           {"url": "https://open.test/c", "source": "Open outlet"}]}
-    result = ad.build_for_entry(item, "k", {}, True)
-    assert tried == ["https://paywalled.test/a", "https://paywalled.test/b", "https://open.test/c"]
-    assert result["source"] == "Open outlet" and result["url"] == "https://open.test/c"
-    assert not result["summary_only"]
-    item["alternates"] = item["alternates"][:1]              # nobody readable: the summary, as before
-    assert ad.build_for_entry(item, "k", {}, True)["summary_only"]
-
-
 def test_pack_written_by_a_fallback_model_says_so(monkeypatch):
     calls = []
 
@@ -276,53 +169,6 @@ def test_render_shows_the_launch_checklist():
     text, _ = ad.render({**pack(), "checklist": ["✅ price stated", "❌ available now"]})
     assert "🧾 <b>In the article:</b> ✅ price stated · ❌ available now" in text
     assert "In the article" not in ad.render(pack())[0]
-
-
-def test_process_queue_failures_and_quiet_hours():
-    state = {"details_queue": [entry("https://a.test/unreadable"), entry("https://a.test/busy")]}
-
-    def build(item, key, settings, light):
-        url = item["url"]
-        if "unreadable" in url:
-            raise ad.DetailsError("no text")
-        raise nb.GeminiUnavailable("busy")
-
-    waits = []
-    for attempt in (1, 2):
-        assert ad.process_queue(state, SETTINGS, NOW, "t", "c", "k", build, None, sleep=waits.append) == 0
-        assert [e["url"] for e in state["details_queue"]] == ["https://a.test/busy"]
-        assert state["details_queue"][0]["attempts"] == attempt
-    assert waits == [*ad.RETRY_WAITS] * 2                  # each run waits and retries before postponing
-    ad.process_queue(state, SETTINGS, NOW, "t", "c", "k", build, None, sleep=waits.append)
-    assert state["details_queue"] == []                    # given up after three attempts
-
-    night = datetime(2026, 11, 10, 19, 0, tzinfo=timezone.utc)  # 00:30 IST
-    state = {"details_queue": [entry("https://a.test/1")]}
-    assert ad.process_queue(state, SETTINGS, night, "t", "c", "k", lambda *a: pytest.fail("quiet hours"), None) == 0
-    assert len(state["details_queue"]) == 1
-
-
-def test_process_queue_retries_a_busy_gemini_in_the_same_run(monkeypatch):
-    calls, waits, sent = [], [], []
-
-    def build(item, key, settings, light):
-        calls.append(item["url"])
-        if len(calls) == 1:
-            raise nb.GeminiUnavailable("busy")
-        return {"url": item["url"], "light": light}
-
-    state = {"details_queue": [{**entry("https://a.test/1"), "kind": "takes"}]}
-    assert ad.process_queue(state, SETTINGS, NOW, "t", "c", "k", build, lambda t, c, p: sent.append(p),
-                            sleep=waits.append) == 1
-    assert len(calls) == 2 and waits == [ad.RETRY_WAITS[0]] and len(sent) == 1
-    assert state["details_queue"] == []                    # sent in this run, not postponed to the next
-
-    # Out of time: no further wait, the entry is postponed as before.
-    monkeypatch.setattr(ad, "RETRY_BUDGET", 0)
-    calls.clear(), waits.clear()
-    state = {"details_queue": [{**entry("https://a.test/2"), "kind": "takes"}]}
-    assert ad.process_queue(state, SETTINGS, NOW, "t", "c", "k", build, None, sleep=waits.append) == 0
-    assert waits == [] and state["details_queue"][0]["attempts"] == 1
 
 
 def test_requested_pack_retries_once_then_reports_gemini_overload(monkeypatch):

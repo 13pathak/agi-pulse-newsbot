@@ -4,8 +4,6 @@ Self-contained companion to newsbot.py. For one article it fetches the page, pul
 out the text and the pictures inside the article body, asks Gemini (one call, text
 plus pictures) for concrete details and short X drafts, and sends them to Telegram.
 
-  python article_details.py --queue            follow-ups for official stories the
-                                               news bot just delivered (saves state)
   python article_details.py --url URL          one pack for any article, to Telegram
   python article_details.py --url URL --print  same, printed instead of sent
   python article_details.py --url URL --extract-only   show what was read; no Gemini
@@ -14,7 +12,6 @@ To remove the feature, see ARTICLE_DETAILS.md.
 """
 import argparse
 import base64
-import hashlib
 import html
 import json
 import logging
@@ -22,10 +19,8 @@ import os
 import random
 import re
 import sys
-import threading
 import time
 import urllib.parse
-from datetime import datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 from html.parser import HTMLParser
 
@@ -43,15 +38,7 @@ MIN_IMAGE_BYTES = 10_000       # smaller files are icons and spacers
 MAX_IMAGE_BYTES = 3_000_000
 MAX_IMAGES_TOTAL_BYTES = 12_000_000
 MAX_ALBUM = 4                  # pictures sent to Telegram
-QUEUE_TTL_HOURS = 12
-MAX_ATTEMPTS = 3
-PACKS_PER_RUN = 2
 RETRY_WAITS = (45, 60)         # seconds to wait before retrying a pack when Gemini is busy
-THREAD_TAKES_WAIT = 210        # seconds a news draft waits for its takes before going alone
-THREAD_RUN_BUDGET = 360        # total seconds one news run may wait on takes, over all its drafts
-THREAD_MIN_WAIT = 60           # with less of the budget left, the takes follow separately
-THREAD_ANSWER_TIME = 45        # a retry starts only if this long is left for Gemini to answer it
-RETRY_BUDGET = 300             # no new wait once the queue step has run this long (step limit: 9 min)
 TELEGRAM_LIMIT = 4096
 IMAGE_TYPES = {"image/jpeg": "jpg", "image/png": "png", "image/webp": "webp"}
 USEFUL_KINDS = ("chart", "table", "diagram", "screenshot", "photo")
@@ -900,7 +887,7 @@ def build_pack(url: str, api_key: str, settings: dict, source: str = "", light: 
                            shape_plan=shape_plan(wanted, rng or random.Random()),
                            long_section=LONG_SECTION if long else NO_LONG_SECTION)
     models = gemini_models(settings)
-    first_tries = int(settings.get("first_model_tries", 2))   # 1 inside a news run (thread_takes)
+    first_tries = int(settings.get("first_model_tries", 2))   # 1 moves on to a backup sooner
     raw = call_gemini(prompt, images, api_key, models, first_tries=first_tries)
     pack = validate(raw, article, images, keep=wanted, max_details=0 if summary_only else 3 if light else 6)
     if raw.get("written_by"):
@@ -921,23 +908,6 @@ def build_pack(url: str, api_key: str, settings: dict, source: str = "", light: 
     pack.update(url=article["url"], title=article["title"], source=source, preview=article["preview"],
                 light=light, summary_only=summary_only and not facts_only)
     return pack
-
-
-def build_for_entry(entry: dict, api_key: str, settings: dict, light: bool) -> dict:
-    summary = {"title": entry.get("title", ""),
-               "text": " ".join(filter(None, [entry.get("title"), entry.get("summary")]))}
-    if entry.get("facts_only"):
-        return build_pack(entry["url"], api_key, settings, entry.get("source", ""), light, summary, facts_only=True)
-    # Read the story from the first outlet whose page can be read; a paywalled or blocked
-    # page moves on to the next outlet that covered it. Only then fall back to the summary.
-    for choice in ([entry, *entry["alternates"]] if entry.get("alternates") else []):
-        try:
-            return build_pack(choice["url"], api_key, settings, choice.get("source", ""), light,
-                              long=bool(entry.get("long")))
-        except DetailsError as e:
-            log.info("could not read %s (%s)", choice.get("source") or choice["url"], e)
-    return build_pack(entry["url"], api_key, settings, entry.get("source", ""), light, summary,
-                      long=bool(entry.get("long")))
 
 
 # ───────────────────────── Telegram ─────────────────────────
@@ -994,18 +964,6 @@ def render(pack: dict) -> tuple[str, list[list[dict]]]:
     return "\n".join(head + facts + drafts + tail)[:TELEGRAM_LIMIT], keyboard
 
 
-def x_key(url: str) -> str:
-    """The X poster's key for a pack's drafts; never the same as the story's news draft key."""
-    return hashlib.sha1(("pack:" + nb.normalize_url(url)).encode()).hexdigest()[:16]
-
-
-def x_draft(pack: dict, now: datetime) -> dict:
-    """What the X poster needs to post one of a pack's drafts (x_poster.py)."""
-    return {"headline": pack.get("title") or pack["url"], "url": pack["url"], "post": "", "kind": "pack",
-            "takes": [post["text"] for post in pack["posts"]], "lead": "take",
-            "photo": pack.get("preview") or "", "ts": now.isoformat()}
-
-
 def send_album(token: str, chat_id: str, pack: dict) -> None:
     """Send the article's pictures. Never fatal: the text pack matters more."""
     api = f"https://api.telegram.org/bot{token}"
@@ -1042,132 +1000,11 @@ def send_pack(token: str, chat_id: str, pack: dict) -> None:
     nb.send_telegram(token, chat_id, text, keyboard)
 
 
-# ───────────────────────── follow-ups for delivered official stories ─────────────────────────
-
-def build_patiently(builder, entry: dict, api_key: str, settings: dict, light: bool, started: float,
-                    sleep=time.sleep, budget: float | None = None) -> dict:
-    """Build a pack, waiting out a brief Gemini overload inside this run. Without this
-    the follow-up would arrive with the next run, half an hour after its news draft.
-    No new wait starts once `budget` (default RETRY_BUDGET) seconds from `started` would be passed."""
-    for wait in (*RETRY_WAITS, None):
-        try:
-            return builder(entry, api_key, settings, light)
-        except nb.GeminiUnavailable as e:
-            if wait is None or time.monotonic() - started + wait > (RETRY_BUDGET if budget is None else budget):
-                raise
-            log.warning("Gemini unavailable (%s); retrying in %ds", e, wait)
-            sleep(wait)
-
-
-def daily_counts(state: dict, now: datetime) -> dict:
-    """Today's (IST) pack and takes counts, reset when the day changes."""
-    today = now.astimezone(nb.IST).date().isoformat()
-    daily = state.setdefault("details_daily", {"date": today, "count": 0})
-    if daily.get("date") != today:
-        daily.update(date=today, count=0, takes=0)
-    daily.setdefault("takes", 0)
-    return daily
-
-
-def thread_takes(entry: dict, state: dict, settings: dict, now: datetime, api_key: str,
-                 builder=None, wait: float = THREAD_TAKES_WAIT, sleep=time.sleep) -> dict | None:
-    """Takes for a news draft about to be sent, so both go out as one thread-ready
-    message, waited on for at most `wait` seconds: on any failure or delay the news bot
-    sends the draft on its own and queues the takes for the follow-up step, which
-    retries as before. A late build is abandoned (it runs in a daemon thread).
-    The first Gemini model gets one try, not two, so a slow reply (a 90s timeout) moves
-    on to a backup model while there is still time for it to answer. When every model
-    is busy at once (a per-minute quota, which clears within a minute), the build waits
-    45s, then 60s, and tries again, as long as that leaves Gemini time to answer."""
-    if nb.normalize_url(entry["url"]) in state.get("details_done", {}):
-        return None
-    if daily_counts(state, now)["takes"] >= settings.get("takes_max_per_day", 30):
-        return None
-    outcome = {}
-
-    def build():
-        try:
-            outcome["pack"] = build_patiently(builder or build_for_entry, entry, api_key,
-                                              {**settings, "first_model_tries": 1}, True, started,
-                                              sleep, budget=wait - THREAD_ANSWER_TIME)
-        except Exception as e:   # never hold up the news draft for its takes
-            outcome["error"] = e
-    started = time.monotonic()
-    worker = threading.Thread(target=build, daemon=True)
-    worker.start()
-    worker.join(wait)
-    if worker.is_alive():
-        log.warning("takes not ready after %ds; they follow separately", wait)
-        return None
-    if "error" in outcome:
-        log.warning("takes not ready for the thread (%s); they follow separately", outcome["error"])
-    return outcome.get("pack")
-
-
-def record_takes(state: dict, url: str, now: datetime) -> None:
-    """Count takes that went out inside a news message, so they are not sent again."""
-    state.setdefault("details_done", {})[nb.normalize_url(url)] = now.isoformat()
-    daily_counts(state, now)["takes"] += 1
-
-
-def process_queue(state: dict, settings: dict, now: datetime, token: str, chat_id: str, api_key: str,
-                  builder=build_for_entry, sender=send_pack, persist=lambda: None, sleep=time.sleep,
-                  x_posting: bool = False) -> int:
-    """Send follow-ups for delivered stories: detail packs for official ones, takes
-    for the rest. Returns how many were sent."""
-    started = time.monotonic()
-    queue = state.setdefault("details_queue", [])
-    done = state.setdefault("details_done", {})
-    for url, stamp in list(done.items()):
-        if datetime.fromisoformat(stamp) < now - timedelta(days=14):
-            del done[url]
-    daily = daily_counts(state, now)
-    if nb.in_quiet_hours(now.astimezone(nb.IST), settings.get("quiet_hours_ist")):
-        return 0
-    pack_limit = settings.get("details_max_per_day", 3)
-    takes_limit = settings.get("takes_max_per_day", 30)
-    sent = 0
-    for entry in list(queue):
-        key = nb.normalize_url(entry["url"])
-        if key in done or datetime.fromisoformat(entry["queued_at"]) < now - timedelta(hours=QUEUE_TTL_HOURS):
-            queue.remove(entry)
-            continue
-        # Past the daily pack limit, an official story still gets the lighter takes.
-        light = entry.get("kind") == "takes" or daily["count"] >= pack_limit
-        if sent >= PACKS_PER_RUN or (light and daily["takes"] >= takes_limit):
-            break
-        try:
-            pack = build_patiently(builder, entry, api_key, settings, light, started, sleep)
-            if x_posting and pack.get("posts"):
-                pack["x_key"] = x_key(pack.get("url") or entry["url"])
-            sender(token, chat_id, pack)
-        except DetailsError as e:
-            log.warning("no detail pack for %s: %s", entry["url"], e)
-            queue.remove(entry)   # the page itself is the problem; retrying will not help
-            continue
-        except (nb.GeminiUnavailable, nb.TelegramError, requests.RequestException) as e:
-            entry["attempts"] = entry.get("attempts", 0) + 1
-            log.warning("detail pack postponed (%s), attempt %d", e, entry["attempts"])
-            if entry["attempts"] >= MAX_ATTEMPTS:
-                queue.remove(entry)
-            break                 # the service is struggling; try again next run
-        queue.remove(entry)
-        if pack.get("x_key"):   # the X poster looks the drafts up here when Queue is pressed
-            state.setdefault("x_drafts", {})[pack["x_key"]] = x_draft(pack, now)
-        done[key] = now.isoformat()
-        daily["takes" if light else "count"] += 1
-        sent += 1
-        persist()  # a later timeout must not make this one go out twice
-        log.info("detail pack sent: %s", entry["url"])
-    return sent
-
-
 # ───────────────────────── command line ─────────────────────────
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--queue", action="store_true", help="send follow-ups for delivered official stories")
-    ap.add_argument("--url", help="make one pack for this article")
+    ap.add_argument("--url", required=True, help="make one pack for this article")
     ap.add_argument("--print", action="store_true", dest="print_only", help="print the pack; do not send it")
     ap.add_argument("--extract-only", action="store_true", help="show the text and pictures read; no Gemini")
     args = ap.parse_args(argv)
@@ -1177,24 +1014,6 @@ def main(argv=None) -> int:
     token, chat_id = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     api_key = os.environ.get("GEMINI_API_KEY")
 
-    if args.queue:
-        if not (token and chat_id and api_key):
-            log.error("Set GEMINI_API_KEY, TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID")
-            return 1
-        now = datetime.now(timezone.utc)
-        state = nb.load_state()
-        if not state.get("details_queue"):
-            return 0
-        try:
-            process_queue(state, settings, now, token, chat_id, api_key,
-                          persist=lambda: nb.save_state(state, now),
-                          x_posting=bool((config.get("x_posting") or {}).get("enabled")))
-        finally:
-            nb.save_state(state, now)
-        return 0
-
-    if not args.url:
-        ap.error("pass --queue or --url")
     try:
         if args.extract_only:
             article = fetch_article(args.url)

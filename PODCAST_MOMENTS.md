@@ -121,7 +121,7 @@ Without working cookies, the moments still arrive. Only the clips are skipped.
 
 New episodes from the channels in [`podcasts.yaml`](podcasts.yaml) are clipped
 automatically, with no link needed. The watchlist runs as a step of every
-half-hourly news run (`podcast_watch.py`):
+main run, about every 15 minutes (`podcast_watch.py`):
 
 1. **Find new uploads.** For each channel it gets the 5 latest uploads through the
    YouTube Data API (`YOUTUBE_API_KEY`). YouTube's robots.txt disallows the public

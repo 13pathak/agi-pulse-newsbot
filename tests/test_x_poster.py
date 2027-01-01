@@ -8,8 +8,7 @@ from datetime import timedelta
 import pytest
 import yaml
 
-from test_newsbot import NOW, env  # noqa: F401
-from test_thread import builder, run as news_run, takes_on
+from test_newsbot import NOW
 import newsbot
 import x_poster as xp
 
@@ -98,33 +97,6 @@ def test_a_queued_take_is_posted_with_the_news_as_its_reply(poster):
     message_id, rows = poster["telegram"].edits[-1]
     assert message_id == 42 and rows[0][0]["url"] == "https://x.com/i/status/101"
     assert "Posted on X" in poster["telegram"].sent[-1]
-
-
-def test_a_whats_hot_post_goes_out_alone_and_the_other_topics_keep_their_rows(poster):
-    third = "aaaaaaaaaaaaaaaa"
-    group = [KEY, OTHER, third]
-    topic = {"url": "https://hn.test", "post": "", "kind": "trending", "group": group, "lead": "take",
-             "photo": "", "ts": NOW.isoformat()}
-    poster["state"].write_text(json.dumps({"x_drafts": {
-        KEY: {**topic, "headline": "One", "n": 1, "takes": ["1A.", "1B.", "1C."]},
-        OTHER: {**topic, "headline": "Two", "n": 2, "takes": ["2A.", "2B."]},
-        third: {**topic, "headline": "Three", "n": 3, "takes": ["3A."]}}}))
-    poster["tap"]("approve", KEY, "B", when=NOW - timedelta(minutes=12))
-    poster["tap"]("approve", OTHER, "A", when=NOW - timedelta(minutes=10))
-    poster["run"]()
-    assert poster["client"].posts == [("1B.", None, None)]   # its post alone, no reply
-    message_id, rows = poster["telegram"].edits[-1]
-    assert message_id == 42 and len(rows) == 6
-    assert rows[0] == [{"text": "✅ On X ↗", "url": "https://x.com/i/status/101"}]
-    assert [b["text"] for b in rows[1]] == ["✅ Post 1A on X", "✅ Post 1B on X", "✅ Post 1C on X"]
-    assert rows[2] == [{"text": "⏳ Queued A for X · tap to undo", "callback_data": f"xc:{OTHER}:AB"}]
-    assert [b["callback_data"] for b in rows[4]] == [f"xa:{third}:A"]
-    assert [b["text"] for b in rows[5]] == ["✅ Post 3A on X"]
-    # The next topic's post later: topic one now shows as posted.
-    poster["run"](when=NOW + timedelta(minutes=61))
-    assert poster["client"].posts[1] == ("2A.", None, None)
-    rows = poster["telegram"].edits[-1][1]
-    assert rows[0][0]["url"] == "https://x.com/i/status/101" and rows[2][0]["url"] == "https://x.com/i/status/102"
 
 
 def test_reply_disabled_publishes_only_the_selected_take(poster):
@@ -254,35 +226,13 @@ def test_bad_taps_are_refused(tmp_path, args):
         xp.record(*args, NOW, tmp_path)
 
 
-def test_news_drafts_get_queue_buttons_and_are_saved_for_the_poster(env, monkeypatch):
-    takes_on(env)
-    config = yaml.safe_load(env["cfg"].read_text())
-    config["x_posting"] = {"enabled": True}
-    env["cfg"].write_text(yaml.safe_dump(config))
-    builder(monkeypatch)
-    assert news_run(env) == 0
-    keyboard = env["sent"][0]["reply_markup"]["inline_keyboard"]
-    key = keyboard[0][0]["callback_data"].split(":")[1]
-    assert [b["text"] for b in keyboard[0]] == ["🤖 Queue A", "🤖 Queue B", "🤖 Queue C"]
-    assert keyboard[0][1]["callback_data"] == f"xa:{key}:B"
-    assert keyboard[1][0]["text"] == "✅ Post A on X"           # posting by hand still works
-    saved = json.loads(env["state"].read_text())["x_drafts"][key]
-    assert saved["takes"][0] == "Take one about GPT-6." and saved["post"].startswith("OpenAI announced GPT-6.")
-
-
-def test_queue_buttons_stay_off_until_enabled(env, monkeypatch):
-    takes_on(env)
-    builder(monkeypatch)
-    news_run(env)
-    assert not any("callback_data" in b for row in env["sent"][0]["reply_markup"]["inline_keyboard"] for b in row)
-    assert "x_drafts" not in json.loads(env["state"].read_text())
-
-
 def test_saved_drafts_are_forgotten_after_two_days(tmp_path):
     state = newsbot.load_state(tmp_path / "s.json")
+    state["triage"] = {"x": {"imp": 2, "ts": NOW.isoformat()}}   # left by the old news run
     state["x_drafts"] = {"old": {"ts": (NOW - timedelta(hours=49)).isoformat()}, "new": {"ts": NOW.isoformat()}}
     newsbot.save_state(state, NOW, tmp_path / "s.json")
-    assert list(json.loads((tmp_path / "s.json").read_text())["x_drafts"]) == ["new"]
+    saved = json.loads((tmp_path / "s.json").read_text())
+    assert list(saved["x_drafts"]) == ["new"] and "triage" not in saved
 
 
 def test_an_unsigned_refusal_means_nothing_was_posted(poster):
@@ -384,34 +334,10 @@ def test_posted_message_and_taps_carry_the_count(poster):
     assert "1 of 12 posted · 0 queued · 11 slots left" in poster["telegram"].sent[-1]
 
 
-def test_drafts_show_the_count_when_the_poster_is_on(env, monkeypatch):
-    takes_on(env)
-    config = yaml.safe_load(env["cfg"].read_text())
-    config["x_posting"] = {"enabled": True}
-    env["cfg"].write_text(yaml.safe_dump(config))
-    builder(monkeypatch)
-    monkeypatch.setattr(xp, "today_counts", lambda now, s: {"posted": 11, "queued": 0, "cap": 12, "left": 1})
-    news_run(env)
-    assert env["sent"][0]["text"].endswith("11 of 12 posted · 0 queued · ⚠️ <b>1 slot left</b>")
-
-
 PACK = {"title": "Britain seeks AI accord", "url": "https://news.test/accord", "source": "Bloomberg",
         "light": True, "summary_only": True, "posts": [{"text": "Draft one.", "picture": None, "verify_chart": False},
                                                        {"text": "Draft two.", "picture": None, "verify_chart": False}],
         "details": [], "check": "", "album": [], "dropped": 0}
-
-
-def test_takes_messages_get_queue_buttons_and_are_saved(tmp_path):
-    import article_details as ad
-    state = {"details_queue": [{"url": PACK["url"], "kind": "takes", "queued_at": NOW.isoformat()}]}
-    sent = []
-    ad.process_queue(state, {}, NOW, "t", "c", "k", builder=lambda *a: dict(PACK),
-                     sender=lambda token, chat, pack: sent.append(ad.render(pack)[1]), x_posting=True)
-    key = ad.x_key(PACK["url"])
-    assert [b["text"] for b in sent[0][0]] == ["🤖 Queue 1", "🤖 Queue 2"]
-    assert sent[0][0][1]["callback_data"] == f"xa:{key}:2"
-    assert state["x_drafts"][key]["takes"] == ["Draft one.", "Draft two."]
-    assert key != newsbot.item_id(PACK["url"], "")             # never the news draft's key
 
 
 def test_takes_messages_have_no_queue_buttons_when_off():
@@ -460,7 +386,7 @@ def test_a_reply_picks_the_newest_news_draft_before_it(replies):
 
 def test_a_reply_never_picks_a_draft_saved_after_it(replies):
     find, _, _ = replies
-    with pytest.raises(xp.NoDraft, match="no news draft"):
+    with pytest.raises(xp.NoDraft, match="no draft"):
         find("A", NOW - timedelta(hours=2))
 
 
@@ -528,17 +454,6 @@ def test_record_latest_without_a_draft_saves_nothing_and_says_why(tmp_path, monk
     assert "Not queued" in last and not re.fullmatch(r"[0-9a-f]{16}", last)
     with pytest.raises(ValueError):
         xp.main(["--record", "approve", "--key", "latest", "--choice", "B", "--sent-at", "soon"])
-
-
-def test_a_reply_after_whats_hot_is_refused(replies):
-    find, state, _ = replies
-    drafts = json.loads(state.read_text())
-    drafts["x_drafts"]["bbbbbbbbbbbbbbbb"] = {**DRAFT, "kind": "trending", "group": ["bbbbbbbbbbbbbbbb"],
-                                              "ts": (NOW - timedelta(minutes=40)).isoformat()}
-    state.write_text(json.dumps(drafts))
-    with pytest.raises(xp.NoDraft, match="What's hot"):
-        find("A", NOW - timedelta(minutes=30))
-    assert find("A", NOW - timedelta(minutes=45)) == KEY   # sent before What's hot: still the news draft
 
 
 DEBATE_KEY = "00112233445566ff"

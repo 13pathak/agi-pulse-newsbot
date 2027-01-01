@@ -1,5 +1,8 @@
 # Daily recap video
 
+> **Off since 2 January 2027.** It is made from the news the bot delivered, and the bot no longer
+> sends any. Its steps are out of `newsbot.yml`.
+
 Once a day the bot turns the strongest stories it delivered into one short, silent video
 with captions, ready to upload to X. It arrives in Telegram with a ready-made X post.
 Nothing is posted automatically.

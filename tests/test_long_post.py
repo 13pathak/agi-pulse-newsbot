@@ -1,10 +1,8 @@
 """A longer single post for big stories, offered instead of the thread."""
-from datetime import datetime, timezone
 
 import article_details as ad
 import newsbot as nb
 
-NOW = datetime(2026, 11, 10, 6, 0, tzinfo=timezone.utc)
 SOURCE = "Model 5.2 launch. It costs $8 per million tokens, is 30% faster and scores 69.9% on Coding v2."
 GOOD = ("Model 5.2 costs $8 per million tokens and its maker says it is 30% faster. That is the headline "
         "number everyone will repeat today.\n\n"
@@ -42,39 +40,6 @@ def test_long_version_is_asked_for_only_on_big_stories(monkeypatch):
     assert pack["long_post"] == GOOD and ad.LONG_SECTION in prompts[-1]
     pack = ad.build_pack("https://x.test/a", "k", {"takes_judge": False}, light=True)
     assert "long_post" not in pack and ad.NO_LONG_SECTION in prompts[-1]
-
-
-def test_big_stories_are_flagged_for_a_long_version():
-    item = {"source": "The Verge", "title": "GPT-6", "url": "https://verge.test/gpt6", "category": "news"}
-    settings = {"takes_for_all_stories": True, "long_post_min_importance": 8}
-    story = {"item": item, "related": [], "importance": 8}
-    assert nb.followup_entry(story, settings, NOW)["long"] is True
-    assert "long" not in nb.followup_entry({**story, "importance": 7}, settings, NOW)
-    assert "long" not in nb.followup_entry(story, {"takes_for_all_stories": True}, NOW)   # off by default
-
-
-def takes(long_post=GOOD, details=None):
-    return {"posts": [{"text": "Take one."}, {"text": "Take two."}], "details": details or [],
-            "long_post": long_post, "url": "https://verge.test/gpt6"}
-
-
-def pick():
-    return {"item": {"source": "The Verge", "title": "GPT-6", "url": "https://verge.test/gpt6"},
-            "related": [], "importance": 9, "headline": "GPT-6"}
-
-
-def test_long_version_is_shown_and_dropped_after_the_facts_when_too_long():
-    text = nb.telegram_message(pick(), "News.", takes=takes(details=[{"text": "A fact."}]))
-    assert "📝 <b>Long version</b>" in text and "Model 5.2 costs $8 per million" in text
-    assert text.index("Facts for another reply") < text.index("Long version")
-    crowded = takes(details=[{"text": "x" * 1500}] * 2)
-    text = nb.telegram_message(pick(), "News. " * 100, takes=crowded)
-    assert len(text) <= nb.TELEGRAM_TEXT_LIMIT and "Facts for another reply" not in text
-    assert "Long version" in text                                    # facts go first
-    huge = takes(long_post="y" * 3000)
-    text = nb.telegram_message(pick(), "News. " * 100, takes=huge)
-    assert len(text) <= nb.TELEGRAM_TEXT_LIMIT and "Long version" not in text and "Take two." in text
-    assert "Long version" not in nb.telegram_message(pick(), "News.", takes=takes(long_post=""))
 
 
 def test_standalone_takes_message_shows_the_long_version():

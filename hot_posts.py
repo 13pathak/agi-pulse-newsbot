@@ -310,6 +310,14 @@ SHAPES = (
     ("view first", "Open with the view in one short sentence, then what prompted it."),
 )
 
+EXAMPLES = """- "Half the complaints about coding agents are the same one: they edit files nobody mentioned.
+  I'd give up some benchmark points for one that stays where you put it."
+- "People running models at home keep landing on the same setup. A small fast one for most
+  things, a paid API for the rest. Boring, and probably right."
+- "Cursor raised prices and the angriest people are the ones who recommended it at work. That's
+  an expensive group to annoy."
+"""
+
 WRITE_PROMPT = """You draft posts for the owner of an X (Twitter) account about AI. Below is what people are
 saying right now about one topic. Sum it up for the owner, then write posts that join in.
 Write in English, whatever language the material is in.
@@ -334,8 +342,8 @@ POSTS (exactly {count}; the best {keep} are kept)
   sentence names the product, company or practice and says what is going on with it. Never use
   "this", "it" or "they" before naming them.
 - One thing per post. Never pack in every figure: one number at most, and only if it is the point.
-- React like a person ("I'd take a slower model that leaves my files alone"), never with a
-  verdict ("completely undermines their branding") or a lesson about the industry.
+- React like a person would to a friend, never with a verdict ("completely undermines their
+  branding") or a lesson about the industry.
 - One point per post, a different one each time, made concrete: a named product, how something
   works, what it costs, what broke, a case someone described.
 - What someone says is a claim, not a fact. Say whose claim it is ("some developers say",
@@ -354,13 +362,8 @@ If the material is too thin to say anything true and specific, return "posts": [
 
 VOICE (this matters most)
 {voice}
-Examples of joining a conversation (different topics; never reuse their content):
-- "Half the complaints about coding agents are the same one: they edit files nobody mentioned.
-  I'd give up some benchmark points for one that stays where you put it."
-- "People running models at home keep landing on the same setup. A small fast one for most
-  things, a paid API for the rest. Boring, and probably right."
-- "Cursor raised prices and the angriest people are the ones who recommended it at work. That's
-  an expensive group to annoy."
+Examples of joining a conversation (different topics; never reuse their content or wording):
+{examples}
 
 {avoid}
 
@@ -461,9 +464,11 @@ def write(topic: dict, settings_: dict, api_key: str, rng: random.Random | None 
     prompt = WRITE_PROMPT.format(profile=profile, topic=topic["topic"], count=DRAFTS, keep=KEEP,
                                  shape_plan=shape_plan(DRAFTS, rng or random.Random()),
                                  voice=(settings_.get("takes_voice") or ad.DEFAULT_VOICE).strip(), avoid=ad.AVOID,
-                                 material=material)
+                                 examples=EXAMPLES.strip(), material=material)
     raw, small = db.ask_writer(prompt, models, api_key)
-    posts = [post for post in db.check_posts(raw, material, material, "") if not nb.HAN_RE.search(post["text"])]
+    # A small model sometimes hands back the prompt's own examples: they count as copied too.
+    posts = [post for post in db.check_posts(raw, material, f"{material}\n{EXAMPLES}", "")
+             if not nb.HAN_RE.search(post["text"])]
     if not posts:
         return None
     posts = rank(posts, material, settings_, api_key)
@@ -491,8 +496,18 @@ def link_row(topic: dict) -> list[dict]:
     return row[:3]
 
 
-def message(topic: dict, pack: dict, key: str = "", note: str = "") -> tuple[str, list[list[dict]]]:
-    """One topic's message. `key` adds the Queue buttons (X posting is on)."""
+def x_today_line(config: dict, now: datetime) -> str:
+    """Today's X poster count, shown under each topic; empty if unreadable."""
+    try:
+        import x_poster   # imported late: only needed with X posting on
+        return x_poster.today_line(x_poster.today_counts(now, x_poster.settings(config)))
+    except Exception as e:   # a count is a nicety: never let it stop a message
+        log.warning("X poster count unavailable: %s", type(e).__name__)
+        return ""
+
+
+def message(topic: dict, pack: dict, key: str = "", note: str = "", x_line: str = "") -> tuple[str, list[list[dict]]]:
+    """One topic's message. `key` adds the Queue buttons (X posting is on), `x_line` its count."""
     esc = html.escape
     lines = [f"🔥 <b>{esc(topic['topic'])}</b>",
              f"<i>{esc(' · '.join(item['signal'] for item in topic['items'][:3]))}</i>"]
@@ -509,8 +524,7 @@ def message(topic: dict, pack: dict, key: str = "", note: str = "") -> tuple[str
         lines.append(nb.fallback_note(pack["written_by"]))
     if pack["small"]:
         lines.append(f"✍️ Written by a small backup model, so read closely. {db.USED_UP}")
-    if note:
-        lines += ["", esc(note)]
+    lines += [line for extra in (esc(note), x_line) if extra for line in ("", extra)]
     texts = [post["text"] for post in pack["posts"]]
     buttons = [[{"text": f"✅ Post {letter} on X", "url": nb.intent_url(text)} for letter, text in zip("ABC", texts)],
                link_row(topic)]
@@ -531,7 +545,7 @@ def send(topic: dict, pack: dict, marker: dict, config: dict, token: str, chat_i
     """Sends one topic. It is saved as sent first, and forgotten only if Telegram surely didn't
     get it, so no topic can go out twice."""
     key = x_key(topic) if (config.get("x_posting") or {}).get("enabled") else ""
-    text, buttons = message(topic, pack, key, note)
+    text, buttons = message(topic, pack, key, note, x_today_line(config, now) if key else "")
     keys = [item["key"] for item in topic["items"]]
     marker["seen"].update({k: now.isoformat() for k in keys})
     marker["topics"].append({"topic": topic["topic"], "ts": now.isoformat()})

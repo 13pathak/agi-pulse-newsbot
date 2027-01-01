@@ -1,7 +1,6 @@
 # X poster
 
-Tap **🤖 Queue** under a news draft in Telegram to publish one post on X.
-With `reply: false`, the optional reply stays in Telegram.
+Tap **🤖 Queue** under a draft in Telegram to publish one post on X.
 
 ```
 Telegram draft  ──tap 🤖 Queue B──►  relay (Cloudflare)  ──►  GitHub "X poster"
@@ -12,15 +11,9 @@ Telegram draft  ──tap 🤖 Queue B──►  relay (Cloudflare)  ──►  
                                  take B (with the picture) ◄───┘
 ```
 
-- **Queue A / B / C** publishes the selected take with the current `thread_lead: take`
-  setting. Without takes, **Queue for X** publishes the news summary alone.
-- **Takes** and **detail pack** messages that arrive on their own get **🤖 Queue 1 / 2 / 3**:
-  the numbered draft is posted on its own, with no reply. (Packs you ask for by sending
-  the bot a link don't get Queue buttons.)
+- **Queue A / B / C** under a **What's hot** topic ([HOT_POSTS.md](HOT_POSTS.md)) publishes that post.
+- Detail packs you ask for by sending the bot a link don't get Queue buttons.
 - **Debate posts** (DEBATES.md) get **🤖 Queue 1 / 2 / 3** too: that post goes out on its own.
-- The daily **What's hot** message (TRENDING.md) gets a **🤖 Queue A / B / C** row above
-  each topic's ✅ Post row: that topic's post is posted on its own, with no reply. Each
-  topic is queued apart, so you can queue one post from each.
 - The row turns into **⏳ Queued B for X · tap to undo**. Tap it to take the thread back.
   A thread waits at least 5 minutes after its tap, so an Undo in that time always wins.
   After that, Undo still works unless the thread is already being posted.
@@ -35,28 +28,26 @@ Telegram draft  ──tap 🤖 Queue B──►  relay (Cloudflare)  ──►  
 ## Queue from the notification
 
 Telegram's notifications only offer **Reply** and **Mark as read**: a bot can't add its own
-buttons there. So the bot treats a reply of just a take's letter as a Queue tap:
+buttons there. So the bot treats a reply of just a post's letter as a Queue tap:
 
-- Tap **Reply** on the notification, send `B` (or `N` for a draft without takes). The relay
+- Tap **Reply** on the notification, send `B`. The relay
   answers **⏳ Queueing B for X** at once.
-- A reply from a notification quotes nothing, so the X poster takes the **newest news draft
-  sent before your reply**. If a news run is still going, it waits for that run to finish
-  first (up to 35 minutes), so it never picks the story before the one you meant.
+- A reply from a notification quotes nothing, so the X poster takes the **newest What's hot
+  topic sent before your reply**. If a main run is still going, it waits for that run to finish
+  first (up to 35 minutes), so it never picks the topic before the one you meant.
 - A message then names the story and the take, with **⏳ Queued B for X · tap to undo**.
   Check it: the usual 5 minutes for Undo apply.
-- It refuses rather than guess: when one run sent several drafts together (it lists their
-  headlines), when What's hot arrived after the draft (its topics use the same letters),
-  when the draft has no such letter, or when it is too old or already done.
+- It refuses rather than guess: when one run sent several topics together, which is usual (it
+  lists them), when the topic has no such letter, or when it is too old or already done.
   Then swipe the draft in the chat to reply to it with the letter (that names it exactly),
   or tap its 🤖 Queue button.
-- Numbered drafts (Takes and detail packs) and What's hot topics can't be picked from the
-  notification: swipe-reply to the message with the number, or tap the button.
+- Numbered drafts (debate posts) can't be picked from the notification: swipe-reply to the message with the number, or tap the button.
 
 ## How many are left today
 
 Telegram shows the day's count (IST) in three places:
 
-- under every new draft,
+- under every What's hot topic,
 - in the quiet message after each Queue or Undo tap,
 - in each "✅ Posted on X" message.
 
@@ -113,13 +104,13 @@ login cookies from your browser. There's no developer account and no per-post fe
 5. **Check the login from GitHub.** Open **Actions → X poster → Run workflow**, choose
    `check-login`, and run it. Telegram should say "logged in as @yourname from GitHub".
 6. **Turn it on.** Set `enabled: true` under `x_posting:` in `config.yaml`. From the next
-   news run, drafts arrive with Queue buttons.
+   run, drafts arrive with Queue buttons.
 
 ## Settings (`config.yaml`, `x_posting`)
 
 | Setting | Default | What it does |
 |---|---|---|
-| `enabled` | `false` | Queue buttons on news drafts, Takes, detail packs and What's hot, and the poster runs |
+| `enabled` | `false` | Queue buttons on What's hot topics and debate posts, and the poster runs |
 | `min_gap_minutes` | 15 | Shortest wait between two posts |
 | `max_gap_minutes` | 40 | Longest wait. Each wait is a random value in between |
 | `max_per_day` | 12 | The current configuration allows 30 threads per IST day. Extra threads wait or expire. |

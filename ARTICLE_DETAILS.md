@@ -23,95 +23,10 @@ Telegram and attach it to the post yourself. The pictures belong to the
 publisher: credit them (for example "Chart: Anthropic") and reuse them at your
 own judgement.
 
-## Takes for every other story, as a thread
-
-With `takes_for_all_stories: true`, each news draft that does not get a full pack
-arrives together with three opinion takes written from the full article, in **one
-Telegram message laid out as an X thread**:
-
-- **1/ Your post**: the three takes, A to C. Each carries the news, so it stands on
-  its own. Tap one to copy it, or tap **✅ Post A/B/C on X** to open X with it filled in.
-- **2/ Reply**: the straight news summary, if you want to add it, plus up to three
-  facts from the article for a further reply.
-- Every post and fact is tap-to-copy text (shown in monospace), so you can take any of
-  them in any order.
-- The editor note, the claim to check and the launch checklist, as before.
-- **📝 Long version** (stories with importance of at least `long_post_min_importance`,
-  7, which is every story): one post of 600–1,000 characters to post on its own instead of the thread. It
-  opens with the news and your view, since only the first lines show before "Show
-  more", then gives two or three details and what is missing. Posts over 280
-  characters need X Premium.
-
-Your take leads because X's open-source For You ranking
-([xai-org/x-algorithm](https://github.com/xai-org/x-algorithm), `home-mixer/params/param.rs`)
-weighs replies, quotes, DM shares and copied links far above likes, and also counts time
-spent reading. A point of view earns those; a headline mostly gets scrolled past.
-Set `thread_lead: news` in `config.yaml` to put the news summary first again.
-
-The long version exists for the same reason. Only the first post of a thread can reach
-people who don't follow you: X drops replies from accounts a reader doesn't follow
-before ranking, and shows one post per conversation. Time spent on a post counts, and
-since October 2026 X favours posts read all the way through. So one long post can earn
-more reach than a thread, if it holds attention to the end. Gemini writes two versions
-in the same request as the takes, and the first that passes keeps it: 500–1,100
-characters, only numbers from the article, and none of the machine-written patterns
-below. No extra Gemini request is made. Takes written from a summary get no long
-version.
-
-**Copied wording.** X labels groups of posts with near-identical text `COPYPASTA_SPAM`
-and ranks them lower (`botmaker-rules/scarecrow/bot/BBQDuplicateTextProd.bot` in the same
-repository). Copying a sentence from the press release is how many accounts end up
-posting the same words. So the prompts ask for the writer's own words, and the bot
-checks every draft for 8 or more words in a row taken from the article
-(`COPIED_RUN`). Words inside quotation marks don't count, so quoting someone or giving a
-paper's full title in quotes is fine.
-
-- a take that copies is dropped if at least two others are left; otherwise it is
-  shown last, marked **✏️ reword**;
-- a long version that copies is used only if the other one fails, and is marked
-  **✏️ reword**;
-- a fact that copies is shown with **✏️ reword**;
-- the news post gets the same note when it copies the story's title or summary.
-
-An X posting link can fill only one post, and a reply needs the ID of a published
-post, which the bot cannot know without the X API. So the thread is put together by
-hand: tap a post in Telegram to copy it, paste it into X, then tap **+** in X's
-composer for the next one.
-
-- The takes are written by the news run just before it sends the draft: one attempt,
-  waited on for at most 210 seconds (`THREAD_TAKES_WAIT`). Inside this attempt the
-  first Gemini model gets one try instead of two, so a slow reply (a 90-second
-  timeout) moves straight on to a backup model while there is still time for it to
-  answer. When every model refuses at once (a per-minute quota, which clears within a
-  minute), it waits 45 seconds, then 60, and tries again, as long as at least 45
-  seconds of the wait are left for Gemini to answer. One run waits at most 360 seconds in all (`THREAD_RUN_BUDGET`) over its
-  drafts, so several slow stories can't push the run past its time limit. If the
-  takes cannot be written in time (Gemini busy, an error), the news draft goes out on
-  its own as before and the takes follow as a separate **💭 Takes** message from the
-  next workflow step, which retries.
-- A story never waits on its takes and is never lost over them: if Telegram refuses
-  the combined message, the news draft is sent alone and its takes follow separately.
-- If the message would pass Telegram's 4,096-character limit, the facts are left
-  out; if it is still too long, the news draft goes alone.
-- With a picture, the message is too long for a photo caption (1,024 characters), so
-  the picture is shown as a large link preview at the top of the same message: each
-  story is one message. Tap the preview to open the picture full size and save it.
-  Telegram fetches the picture itself; if it refuses it, the text goes out without
-  it, and if Telegram can't load it, the message simply has no preview. Short drafts
-  still come as a photo with the draft as its caption.
-- Official stories below the pack threshold, or past the daily pack limit, get
-  takes in the thread instead of a pack. Stories that get a full pack still receive it as separate
-  messages after the news draft: a pack (pictures, 5–6 details and 5 drafts) is too
-  much for one message.
-- If the article cannot be read (paywall, login, browser-only page), the takes are
-  written from the feed's summary and the message says so. Treat those as thinner.
-- At most `takes_max_per_day` (50) per IST day. Each one is two extra Gemini
-  requests: one to write the drafts and one to pick the best.
-- Set `takes_for_all_stories: false` to turn this off and keep only the packs.
-
 ## The writing voice
 
-The aim is drafts that read as written by a person, and that do not all look alike.
+The aim is drafts that read as written by a person, and that do not all look alike. What's hot
+and debate posts use the same voice and filters.
 
 - **Tone.** Measured and critical (the obvious question a sensible reader would ask,
   or what is unproven, missing or hard) or plainly neutral. Never sarcastic, jokey
@@ -162,27 +77,13 @@ article is about a launch. If it is, the message ends with a line such as:
 `🧾 In the article: ✅ price stated · ❌ available now · ❔ independent test cited · ❌ benchmark method given`
 
 ✅ means the article says so (70% or more), ❌ that it does not (30% or less) and
-❔ that the model is unsure. It is left out for stories that are not launches and
-for takes written from a summary.
-
-## Paywalled and blocked pages
-
-Takes and packs are written from the full article. When several outlets covered
-the story and the first page cannot be read (a paywall, a login or a block), the
-next outlet's page is tried, up to three more. Only if none can be read are takes
-written from the feed summary, and the message says so.
+❔ that the model is unsure. It is left out for stories that are not launches.
 
 ## When a pack is made
 
-**Automatically (off by default).** With `details_min_importance` set in `config.yaml`,
-when the news bot delivers a draft that includes an official source (the
-`category: primary` feeds) and scored at least that much, a pack for that official
-article follows in the same run, as a separate message instead of the thread. At most `details_max_per_day` (6) per IST day, never during quiet hours (if any are set), and
-never twice for the same article.
-
 **On request, for any link.** Send the link to the bot in Telegram. The bot answers
 at once ("⏳ Reading the article") and the pack follows as soon as it is written,
-usually within a minute or two. This does not wait for the half-hourly news run:
+usually within a minute or two. This does not wait for the main run:
 each link starts its own run of the separate **Telegram requests** workflow. It
 needs the one-time relay setup below.
 
@@ -263,19 +164,8 @@ python -m pytest tests/test_article_details.py -q
 `--print` needs `GEMINI_API_KEY`. Without `--print`, the pack is sent to Telegram
 (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`).
 
-## State
+## Removing it
 
-The news bot's `state/state.json` gains three small entries: `details_queue`
-(official articles waiting for a pack), `details_done` (article links already
-handled, kept 14 days) and `details_daily` (today's count).
-
-## Turning it off or removing it
-
-Automatic packs are off unless `details_min_importance` is set in `config.yaml`.
-
-To remove the feature: delete `article_details.py`, `tests/test_article_details.py`
-and this file; remove the **Detail packs for official stories** step from
-`.github/workflows/newsbot.yml` and the `details` job from
-`.github/workflows/telegram.yml`; and remove `queue_details` (the function and its
-one call) from `newsbot.py`. The relay (`relay/worker.js`) only serves this
-feature: delete the webhook and the Worker as described above.
+`article_details.py` also holds the writing voice, the filters and the page reader that
+`hot_posts.py`, `debates.py` and `launch_demos.py` use, so the file stays. To stop packs, remove the
+`details` job from `.github/workflows/telegram.yml` and the link handling in `relay/worker.js`.

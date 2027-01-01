@@ -4,7 +4,7 @@ Once a day the bot looks for arguments people are having about AI and sends up t
 each as its own Telegram message: the question, both sides, and a button for each. You pick
 a side, and three posts that argue it arrive a minute or two later.
 
-News is what happened, and takes are Gemini's view of an article. Here the view is yours:
+[What's hot](HOT_POSTS.md) drafts posts on what people are saying. Here the view is yours:
 nothing is drafted until you choose it.
 
 ## Using a card
@@ -16,7 +16,7 @@ nothing is drafted until you choose it.
   poster post it for you, in the same queue as your other posts ([X_POSTER.md](X_POSTER.md)).
   One post per message can be queued, and Undo takes it back.
 
-The sides are numbers on purpose. A reply of just a letter queues a news take for X.
+The sides are numbers on purpose. A reply of just a letter queues a What's hot post for X.
 
 ## Where the debates come from
 
@@ -51,7 +51,7 @@ Comments are opinions, and some are wrong. Each message ends with the claim most
 
 ## Gemini's daily limit
 
-The free tier gives each of the two better models 20 requests a day, shared with the news run.
+The free tier gives each of the two better models 20 requests a day, shared with What's hot.
 They reset at midnight Pacific time (13:30 IST in winter, 12:30 in summer) and were both used
 up by about 18:30 IST when this was built. So the cards come at 14:00, and picking a side
 before the evening gets the better models. After that a small backup model writes: the message
@@ -100,7 +100,7 @@ debates:
 ## Judging the pilot
 
 It started on 27 December 2026. After two weeks, compare in X Analytics the posts that came
-from cards with news posts and takes, by replies and profile visits as well as views.
+from cards with What's hot posts, by replies and profile visits as well as views.
 
 ## Running locally
 
@@ -112,7 +112,8 @@ python debates.py --draft --print --key KEY --side own --line "your line"
 
 ## Removing it
 
-Delete `debates.py`, `tests/test_debates.py`, `.github/workflows/debates.yml`,
+`hot_posts.py` uses this file's comment reading and draft checks (`db.`): move those first. Then
+delete `debates.py`, `tests/test_debates.py`, `.github/workflows/debates.yml`,
 `state/debates.json`, `state/debate_drafts/` and this file; `debate_drafts` and its uses in
 `x_poster.py` (`load_drafts` can go back to reading only `state.json`); the **Debates** step, the `debates-now` mode and the
 `git add state/debates.json` line in `newsbot.yml`; the `debates:` block in `config.yaml`; the

@@ -1,4 +1,4 @@
-"""The X reader (x_signals.py) and how What's hot uses what it saw (trending.py).
+"""The X reader (x_signals.py) and how its summary is read (trending.py).
 
 The responses below are made up but copy the shapes of X's real page data, as checked
 against a live read in December 2026 (real data is never committed: the repo is public).
@@ -10,8 +10,6 @@ from datetime import datetime, timedelta, timezone
 
 import pytest
 
-import article_details as ad
-import newsbot as nb
 import trending as tr
 import x_signals as xs
 
@@ -264,6 +262,7 @@ def test_a_pinned_community_counts_as_your_timeline():
 @pytest.mark.parametrize("url, ours", [
     ("https://api.x.com/graphql/AbC-1_d/HomeTimeline?variables=%7B%7D", True),
     ("https://x.com/i/api/graphql/AbC/HomeTimeline", True),
+    ("https://api.x.com/graphql/AbC/grokAccountJwtQuery", False),
     ("https://api.x.com/1.1/hashflags.json", False),
     ("https://notx.com/graphql/AbC/HomeTimeline", False),
     ("https://grok.com/graphql/AbC/HomeTimeline", False)])
@@ -279,7 +278,7 @@ def signals(hours_ago=2, **extra):
     return {**data, **extra}
 
 
-CFG = {**tr.DEFAULTS}
+CFG = {"enabled": True, "at_ist": "18:00", "x_signals": True, "x_max_age_hours": 14}
 
 
 def test_urls_match_whatever_tracking_a_share_added():
@@ -312,79 +311,3 @@ def test_local_runs_read_the_pcs_file_but_actions_never_do(monkeypatch, tmp_path
     assert tr.load_x(NOW, CFG)[0]
     monkeypatch.setenv("GITHUB_ACTIONS", "true")
     assert tr.load_x(NOW, CFG) == (None, "")
-
-
-def test_x_marks_matching_items_and_adds_its_own_links():
-    items = [{"source": "Hacker News", "title": "OpenAI's new model", "url": "https://openai.test/blog/new-model",
-              "signal": "300 points", "score": 300},
-             {"source": "Hugging Face", "title": "google/gemini-open", "url": "https://huggingface.co/google/gemini-open",
-              "signal": "trending", "score": 10, "key": "gemini"}]
-    out = tr.apply_x(items, signals())
-    assert "shared by 3 accounts on your X timeline" in out[0]["signal"] and out[0]["score"] == 900
-    assert "talked about on your X timeline" in out[1]["signal"]
-    added = [i for i in out if i["source"] == "X"]
-    assert [i["url"] for i in added] == ["https://deepmind.test/inference", "https://dev.test/"]
-    assert added[0]["link_label"] == "deepmind.test" and added[0]["discussion"].startswith("https://x.com/jeffdean/")
-    assert added[0]["signal"].startswith("shared by @jeffdean on your X timeline")
-
-
-def test_a_hugging_face_item_finds_the_x_post_that_linked_it_among_other_links():
-    item = {"source": "Hugging Face", "title": "dev/qwen-phone", "url": "https://huggingface.co/dev/qwen-phone",
-            "signal": "trending", "score": 10, "key": "qwen-phone"}
-    out = tr.apply_x([item], signals())
-    assert "shared by 2 accounts on your X timeline" in out[0]["signal"]
-    assert "https://dev.test/" not in [i["url"] for i in out[1:]]   # not offered twice
-
-
-def test_the_pick_prompt_hears_about_x_only_when_there_is_x_data(monkeypatch):
-    prompts = []
-    monkeypatch.setattr(ad, "call_gemini", lambda prompt, imgs, key, models: prompts.append(prompt) or {"picks": []})
-    item = {"source": "X", "title": "t", "url": "u", "signal": "s", "text": "t"}
-    tr.pick_topics([item], [], CFG, {}, "k", signals())
-    tr.pick_topics([item], [], CFG, {}, "k")
-    assert "own X timeline" in prompts[0] and "GPT-6 (52.1K posts)" in prompts[0] and "@ylecun" in prompts[0]
-    assert "(3,497 posts): A developer built" in prompts[0]
-    assert "X timeline" not in prompts[1] and "Hacker News, Hugging Face trending)" in prompts[1]
-
-
-def test_an_unreadable_page_from_x_is_skipped(monkeypatch):
-    calls = []
-    monkeypatch.setattr(ad, "build_pack", lambda url, key, s, source, light, summary: calls.append(summary) or {"posts": [1]})
-    tr.write_posts({"source": "X", "title": "t", "url": "u", "text": "t"}, {}, "k")
-    assert calls == [None]
-
-
-def test_the_message_names_x_and_carries_the_readers_note():
-    pick = {"topic": "T", "why": "w", "source": "X", "url": "https://deepmind.test/inference",
-            "link_label": "deepmind.test", "discussion": "https://x.com/jeffdean/status/10",
-            "discussion_label": "post on X", "signal": "shared by @jeffdean on your X timeline, 2000 likes"}
-    text, _ = tr.message([(pick, {"posts": [{"text": "A."}], "check": ""})], NOW, x_used=True, note="⚠️ <logged out>")
-    assert "From your X timeline" in text and "not X's own trends" not in text
-    assert ">deepmind.test</a>" in text and ">post on X</a>" in text and "&lt;logged out&gt;" in text
-
-
-@pytest.fixture
-def run(monkeypatch, tmp_path):
-    sent = []
-    monkeypatch.setattr(tr, "MARKER_PATH", tmp_path / "trending.json")
-    monkeypatch.setattr(tr, "X_LOCAL_FILE", tmp_path / "none.json")
-    monkeypatch.setattr(tr, "gather", lambda now, cfg: [])
-    monkeypatch.setattr(nb, "load_config", lambda: {"settings": {}, "trending": {}})
-    monkeypatch.setattr(nb, "load_state", lambda path: {"covered": []})
-    monkeypatch.setattr(nb, "send_telegram", lambda token, chat, text, buttons: sent.append(text))
-    for name, value in (("TELEGRAM_BOT_TOKEN", "t"), ("TELEGRAM_CHAT_ID", "c"), ("GEMINI_API_KEY", "k")):
-        monkeypatch.setenv(name, value)
-    return sent
-
-
-def test_a_logged_out_reader_is_reported_even_on_a_day_with_nothing_to_send(run, monkeypatch):
-    monkeypatch.setenv("X_SIGNALS", json.dumps({"v": 1, "at": datetime.now(timezone.utc).isoformat(),
-                                                "status": "logged_out"}))
-    assert tr.main(["--force"]) == 0
-    assert len(run) == 1 and "logged out" in run[0]
-
-
-def test_stale_x_data_alone_sends_nothing(run, monkeypatch):
-    monkeypatch.setenv("X_SIGNALS", json.dumps(signals(hours_ago=24 * 30)))
-    assert tr.main(["--force"]) == 0
-    assert run == []
