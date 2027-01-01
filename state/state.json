@@ -1,8 +1,5 @@
 {
  "seen": {
-  "d77e0a42b1be645d": "2026-12-25T14:46:11.406704+00:00",
-  "206f623fc3554167": "2026-12-25T15:01:18.708482+00:00",
-  "f61830cceca65b26": "2026-12-25T15:01:18.708482+00:00",
   "fe22329a900c5aad": "2026-12-25T15:15:50.356669+00:00",
   "e0030dd62824cdaa": "2026-12-25T15:45:52.019266+00:00",
   "d3da0bbb2cbc5fd4": "2026-12-25T17:31:12.809930+00:00",
@@ -900,7 +897,10 @@
   "15a332e3dd97fc49": "2027-01-01T14:15:47.575523+00:00",
   "9b29e9cfd2be5db6": "2027-01-01T14:15:47.575523+00:00",
   "7c73aa7fe5f43715": "2027-01-01T14:31:07.080245+00:00",
-  "7bacd1fa4acef624": "2027-01-01T14:45:48.903259+00:00"
+  "7bacd1fa4acef624": "2027-01-01T14:45:48.903259+00:00",
+  "a757624a711ab849": "2027-01-01T15:01:20.328408+00:00",
+  "d78118109f334a6e": "2027-01-01T15:01:20.328408+00:00",
+  "c4373aa06eaec792": "2027-01-01T15:01:20.328408+00:00"
  },
  "covered": [
   {
@@ -1254,11 +1254,22 @@
    "source": "Financial Times",
    "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
    "category": "news"
+  },
+  {
+   "headline": "River AI introduces 2.66-trillion parameter model River-1",
+   "ts": "2027-01-01T15:01:20.328408+00:00",
+   "importance": 8,
+   "decision": 2.03,
+   "support": 0.44,
+   "post": "River AI released River-1, a 2.66-trillion-parameter model. CEO Igor Babuschkin said a team of four people trained the model in a few weeks using less than $8 million in hardware.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2027-01-01",
-  "count": 13
+  "count": 14
  },
  "pages": {
   "https://www.qbitai.com/2026/12/514545.html": {
@@ -4656,19 +4667,15 @@
   "https://www.qbitai.com/2027/01/520456.html": "2027-01-01T09:45:46.355893+00:00",
   "https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers": "2027-01-01T10:45:45.203532+00:00",
   "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html": "2027-01-01T11:15:46.373207+00:00",
-  "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1": "2027-01-01T13:01:14.150942+00:00"
+  "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1": "2027-01-01T13:01:14.150942+00:00",
+  "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training": "2027-01-01T15:01:20.328408+00:00"
  },
  "details_daily": {
   "date": "2027-01-01",
   "count": 0,
-  "takes": 13
+  "takes": 14
  },
  "triage": {
-  "70cc4410fdcf40e5": {
-   "imp": 0.29,
-   "ai": 0.06,
-   "ts": "2026-12-24T14:46:35.454259+00:00"
-  },
   "0cc66760e04fc10b": {
    "imp": 0.02,
    "ai": 0.01,
@@ -19048,6 +19055,26 @@
    "imp": 1.09,
    "ai": 0.21,
    "ts": "2027-01-01T14:45:48.903259+00:00"
+  },
+  "c4373aa06eaec792": {
+   "imp": 2.03,
+   "ai": null,
+   "ts": "2027-01-01T15:01:20.328408+00:00"
+  },
+  "d78118109f334a6e": {
+   "imp": 0.13,
+   "ai": null,
+   "ts": "2027-01-01T15:01:20.328408+00:00"
+  },
+  "a757624a711ab849": {
+   "imp": 0.87,
+   "ai": null,
+   "ts": "2027-01-01T15:01:20.328408+00:00"
+  },
+  "565d80ccfc7a163e": {
+   "imp": 0.18,
+   "ai": 0.11,
+   "ts": "2027-01-01T15:01:20.328408+00:00"
   }
  },
  "x_drafts": {
@@ -19534,6 +19561,19 @@
    "lead": "take",
    "photo": "",
    "ts": "2027-01-01T13:01:14.150942+00:00"
+  },
+  "c4373aa06eaec792": {
+   "headline": "River AI introduces 2.66-trillion parameter model River-1",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "post": "River AI released River-1, a 2.66-trillion-parameter model. CEO Igor Babuschkin said a team of four people trained the model in a few weeks using less than $8 million in hardware.",
+   "takes": [
+    "River AI trained River-1-Base with 2,304 Nvidia GB300 chips in weeks, but left out independent verification of their code loss scores.",
+    "River AI trained the 2.66 trillion parameter River-1-Base model in weeks using 2,304 Nvidia GB300 chips. Code loss claims lack independent audits.",
+    "River AI dropped River-1-Base with a million token context window built by just four engineers rewriting training software in Rust."
+   ],
+   "lead": "take",
+   "photo": "https://the-decoder.com/wp-content/uploads/2027/01/river_1_base_model_comparison.png",
+   "ts": "2027-01-01T15:01:20.328408+00:00"
   }
  }
 }
