@@ -3,7 +3,7 @@
 // Telegram calls this Worker the moment a message reaches the bot. The Worker
 // starts the "Telegram requests" workflow (.github/workflows/telegram.yml): a
 // message with a link gets a detail pack for that article. A 🤖 Queue button under a
-// news draft, or a reply of just its letter, starts the "X poster" workflow
+// draft, or a reply of just its letter, starts the "X poster" workflow
 // (.github/workflows/x_post.yml, X_POSTER.md). A side button on a debate card, or a reply
 // to the card with your own line, starts "Debate drafts" (.github/workflows/debates.yml, DEBATES.md).
 // It answers Telegram in the same response, so it never needs the bot token.
@@ -14,7 +14,7 @@
 
 const HELP = "Send me an article link and I'll reply with a detail pack: facts, figures and draft posts. "
   + "Send a YouTube podcast link and I'll pick its best clip-worthy moments. "
-  + "Reply to a news draft with a take's letter (like B) to queue it for X. "
+  + "Reply to a What's hot topic with a post's letter (like B) to queue it for X. "
   + "Swipe a debate card to reply to it with your own line, and I'll turn it into posts.";
 const YOUTUBE = /^https?:\/\/(?:[\w-]+\.)?(?:youtube\.com|youtu\.be)\//i;
 
@@ -126,7 +126,7 @@ async function onPick(message, choice, reply, env) {
   if (!draft && !/^[A-HN]$/.test(choice)) {
     return reply("To queue a numbered draft, swipe its message to reply to it, or tap its 🤖 Queue button.");
   }
-  // Without a quoted draft, the X poster takes the newest news draft sent before this reply,
+  // Without a quoted draft, the X poster takes the newest What's hot topic sent before this reply,
   // or before the quoted message (one that came without its buttons).
   const status = await startWorkflow(env, {
     action: "approve", key: draft ? draft.key : "latest", choice,

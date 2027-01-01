@@ -2,7 +2,7 @@ name: X poster
 
 # Posts the threads you queue in Telegram to X (X_POSTER.md). Started by:
 #   - relay/worker.js when you tap 🤖 Queue (approve) or Undo (cancel),
-#   - the main run every 30 minutes, and right after each Queue tap (post),
+#   - the main run about every 15 minutes, and right after each Queue tap (post),
 #   - you, from the Actions tab: check-login after updating the X secrets, or dry-run.
 on:
   workflow_dispatch:
@@ -200,7 +200,7 @@ jobs:
             dry-run)     python x_poster.py --dry-run; exit $? ;;
           esac
           # Post, then stay for the next queued thread: the random gap (15-40 min by default)
-          # is kept exactly, instead of waiting for the next half-hourly run. Up to 100 minutes.
+          # is kept exactly, instead of waiting for the next main run. Up to 100 minutes.
           started=$(date +%s)
           while true; do
             python x_poster.py || exit 1

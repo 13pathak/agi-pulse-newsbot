@@ -1,16 +1,13 @@
-"""Reading Reddit and X, and the once-a-day marker files: shared by hot_posts.py, debates.py
-and x_signals.py.
+"""Reading Reddit, and the once-a-day marker files: shared by hot_posts.py, debates.py and monid_x.py.
 
 Reddit is read through Monid's free tier (MONID_API_KEY): it often blocks GitHub's servers and
-the owner's PC. Scheduled X reads live in monid_x.py. The optional local X reader leaves a summary in the
-X_SIGNALS secret; `load_x` reads it and says what is wrong when it is missing or old. The name is
-from the daily What's hot message that hot_posts.py replaced in January 2027.
+the owner's PC. X is read in monid_x.py. The name is from the daily What's hot message that
+hot_posts.py replaced in January 2027.
 """
 from __future__ import annotations
 
 import json
 import logging
-import os
 import re
 import time
 import urllib.parse
@@ -26,9 +23,6 @@ log = logging.getLogger("trending")
 MAX_TRIES = 2          # runs per IST day that may try (and spend Gemini requests)
 HTTP_TIMEOUT = 20
 UA = {"User-Agent": "agi-pulse-newsbot"}
-# The X reader's last good read on the PC it runs on (x_signals.py). On GitHub Actions the
-# same data arrives in the X_SIGNALS secret instead.
-X_LOCAL_FILE = Path(os.environ.get("LOCALAPPDATA") or Path.home() / ".local" / "share") / "agi-pulse-newsbot" / "x_signals.json"
 
 # A Hacker News title must look like AI to be a candidate; Gemini judges the rest.
 AI_WORDS = re.compile(
@@ -97,8 +91,8 @@ def reddit_input(subreddit: str) -> dict:
 
 class MonidError(requests.RequestException):
     """Monid refused or failed a call. `stop` means the other subreddits would fail the same
-    way (a bad key, the free limit). `detail` is Monid's answer, shown only by --reddit-check:
-    the run logs of a public repo are public."""
+    way (a bad key, the free limit). `detail` is Monid's answer. Never
+    log it: the run logs of a public repo are public."""
 
     def __init__(self, message: str, stop: bool = False, detail: str = ""):
         super().__init__(message)
@@ -193,64 +187,6 @@ def age_hours(raw, now: datetime) -> float | None:
     except (ValueError, OverflowError, OSError):
         return None
     return (now - when).total_seconds() / 3600
-
-
-# ───────────────────────── X (from the reader on your PC) ─────────────────────────
-
-# Tracking and personal share tokens (a gift link's accessToken works for anyone who has it).
-TRACKING = re.compile(r"^(utm_\w+|ref|ref_src|s|t|fbclid|gclid|mc_cid|mc_eid|cmpid|smid|source|leadsource|srnd|"
-                      r"accesstoken|share_token|sharetoken|gift|giftcode|unlocked_article_code|sh|si|igshid)$", re.I)
-
-
-def normalize_url(url: str) -> str:
-    """The same page whatever tracking a share added: no fragment, tracking parameters,
-    "www." or trailing slash, and a lower-case host."""
-    try:
-        parts = urllib.parse.urlsplit(url.strip())
-    except ValueError:
-        return url
-    query = urllib.parse.urlencode([(k, v) for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
-                                    if not TRACKING.match(k)])
-    host = parts.netloc.lower().removeprefix("www.")
-    return urllib.parse.urlunsplit(("https" if parts.scheme in ("http", "https") else parts.scheme,
-                                    host, parts.path.rstrip("/") or "/", query, ""))
-
-
-def load_x(now: datetime, cfg: dict, raw: str | None = None) -> tuple[dict | None, str]:
-    """The X reader's signals if they are fresh, and a note for the message when
-    something is wrong with the reader. (None, "") when it isn't set up."""
-    if not cfg.get("x_signals", True):
-        return None, ""
-    if raw is None:
-        raw = os.environ.get("X_SIGNALS") or ""
-        if not raw and not os.environ.get("GITHUB_ACTIONS"):
-            try:
-                raw = X_LOCAL_FILE.read_text(encoding="utf-8")
-            except OSError:
-                raw = ""
-    if not raw.strip():
-        return None, ""
-    try:
-        signals = json.loads(raw)
-        age = now - datetime.fromisoformat(signals["at"])
-    except (ValueError, TypeError, KeyError):
-        return None, "⚠️ The X reader's data could not be read."
-    status = signals.get("status")
-    fix = "On your PC, run: python x_signals.py --login"
-    if status == "logged_out":
-        return None, f"⚠️ The X reader on your PC is logged out of X. {fix}"
-    if status == "locked":
-        return None, f"⚠️ X wants the X reader's account to prove it's a person. {fix} and follow X's steps."
-    if status != "ok":
-        return None, f"⚠️ X reader: {signals.get('note') or status}"
-    hours = age.total_seconds() / 3600
-    if hours > float(cfg.get("x_max_age_hours") or 14):
-        return None, f"ℹ️ No fresh X data: the X reader last read X {hours:.0f} hours ago. Is the PC on?"
-    if signals.get("warning"):   # an earlier good read, kept after the latest one failed
-        note = {"logged_out": f"⚠️ The X reader on your PC is logged out of X. {fix}",
-                "locked": f"⚠️ X wants the X reader's account to prove it's a person. {fix}"}
-        return signals, note.get(signals["warning"], f"⚠️ X reader: {signals.get('note') or signals['warning']}")
-    return signals, ""
 
 
 def compact(n: int) -> str:

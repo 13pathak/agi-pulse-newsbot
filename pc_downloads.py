@@ -248,7 +248,7 @@ def expire(config: dict, store: Store | None = None, now: datetime | None = None
 # ───────────────────────── the PC's side ─────────────────────────
 
 def home() -> Path:
-    """The X reader's folder: outside OneDrive, so nothing in it syncs."""
+    """The bot's folder on this PC: outside OneDrive, so nothing in it syncs."""
     folder = Path(os.environ.get("LOCALAPPDATA") or Path.home() / ".local" / "share") / "agi-pulse-newsbot"
     folder.mkdir(parents=True, exist_ok=True)
     return folder

@@ -1,4 +1,4 @@
-﻿"""What's hot: the daily message of AI topics from Hacker News and Hugging Face."""
+﻿"""Reading Reddit through Monid, and when a once-a-day message is due."""
 from datetime import datetime, timedelta, timezone
 
 import pytest
@@ -7,7 +7,7 @@ import newsbot as nb
 import trending as tr
 
 NOW = datetime(2026, 12, 5, 13, 0, tzinfo=timezone.utc)   # 18:30 IST
-CFG = {"enabled": True, "at_ist": "18:00", "x_signals": True, "x_max_age_hours": 14}
+CFG = {"enabled": True, "at_ist": "18:00"}
 
 
 def test_it_is_due_once_a_day_after_the_time_with_two_tries_at_most():

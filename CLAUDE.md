@@ -16,10 +16,10 @@ Finds what people are talking about in AI on Reddit and X, drafts posts about it
 pip install -r requirements.txt pytest
 python -m pytest -q                      # offline: fake Reddit, X, Gemini and Telegram
 node --test tests/*.mjs                  # relay and desktop helper
-python hot_posts.py --print              # real X data from this PC, no Gemini, no Telegram, nothing saved
+python hot_posts.py --print              # what could be picked now; no Gemini, no Telegram, nothing saved
 ```
 
-On Windows set `PYTHONUTF8=1` first, or printing emoji and Chinese posts crashes. Reddit needs `MONID_API_KEY`, which exists only in GitHub Actions: use the dry run for it.
+On Windows set `PYTHONUTF8=1` first, or printing emoji and Chinese posts crashes. `--print` needs `MONID_API_KEY` for Reddit, which exists only in GitHub Actions, so on the owner's PC it finds nothing: use the dry run. Neither reads X: paid X reads happen only in scheduled batches, `live-test` and `monid-check`.
 
 `gh workflow run newsbot.yml -f mode=dry-run` prints one real batch in the run log without sending or saving anything. It uses Gemini quota, so run it once, not in a loop. Add `--ref <branch>` to try a change before it is on `main`.
 
@@ -28,7 +28,8 @@ On Windows set `PYTHONUTF8=1` first, or printing emoji and Chinese posts crashes
 | File | What it does |
 |---|---|
 | `hot_posts.py` | What's hot: picks topics from Reddit and X, writes and sends the posts |
-| `trending.py` | reads Reddit (through Monid) and the X reader's summary; shared |
+| `trending.py` | reads Reddit through Monid's free tier; shared |
+| `monid_x.py` | reads public X lists and trends through Monid, within a monthly budget (`HOT_POSTS.md`) |
 | `newsbot.py` | shared helpers: settings, state, Gemini calls, Telegram sending |
 | `article_details.py` | detail packs for a link; the voice and the draft checks everything uses |
 | `podcast_watch.py`, `podcast_moments.py`, `podcast_clips.py` | podcast episodes to subtitled clips |
@@ -36,7 +37,6 @@ On Windows set `PYTHONUTF8=1` first, or printing emoji and Chinese posts crashes
 | `pc_downloads.py` | the owner's PC downloads videos for clips; hand-off through a private draft release |
 | `debates.py` | debate cards, and posts for the side the owner taps |
 | `x_poster.py` | posts what the owner queues |
-| `x_signals.py` | reads the owner's X timeline, on the owner's PC only (`X_READER.md`) |
 | `config.yaml` | every setting; change behaviour here before changing code |
 
 ## Rules for code

@@ -14,8 +14,8 @@ Nothing is posted to X unless you tap. See HOT_POSTS.md.
   python hot_posts.py --print     list what could be picked now; no Gemini, no Telegram
   python hot_posts.py --preview   print the posts Gemini would write; nothing sent or saved
 
-The repo and its run logs are public. People's posts, comments and handles, and anything from
-your X timeline, are never logged or saved. state/hot_posts.json holds hashed links and Gemini's
+The repo and its run logs are public. People's posts, comments and handles, and posts read
+from X, are never logged or saved. state/hot_posts.json holds hashed links and Gemini's
 short topic names, and state/state.json the drafts as sent to you, for the X poster.
 """
 from __future__ import annotations
@@ -51,7 +51,7 @@ DEFAULTS = {"enabled": False, "per_day": 20,
             "times_ist": ["04:00", "06:00", "08:00", "10:00", "12:00", "14:00", "16:00", "18:00", "20:00", "22:00"],
             "reddit": True, "reddit_min_score": 100, "reddit_min_comments": 50, "reddit_max_age_hours": 30,
             "reddit_subreddits": ["LocalLLaMA", "ClaudeAI", "OpenAI", "ChatGPT", "singularity", "MachineLearning"],
-            "x_signals": True, "x_max_age_hours": 20}
+            "monid_x": False}
 MAX_PER_RUN = 3            # missed posts are caught up this many at a time
 MAX_TRIES = 2              # runs per time of day that may spend Gemini requests
 SEEN_DAYS = 7              # a thread or post isn't offered again for this long
@@ -203,7 +203,7 @@ def author(url: str) -> str:
 
 
 def x_items(signals: dict | None) -> list[dict]:
-    """What the reader saw: X's AI trends, then the posts people reacted to most."""
+    """What monid_x.py read: X's AI trends, then the posts people reacted to most."""
     if not signals:
         return []
     items = []
@@ -606,10 +606,7 @@ def send(topic: dict, pack: dict, marker: dict, config: dict, token: str, chat_i
 def gather(now: datetime, cfg: dict, seen: set[str], paid_slot: int | str = 0) -> tuple[list[dict], str]:
     """What could be picked now, and a note when a source is missing."""
     reddit, reddit_note = load_reddit(now, cfg)
-    if cfg.get("monid_x"):
-        signals, x_note = monid_x.load(now, cfg, paid_slot) if paid_slot else (None, "")
-    else:
-        signals, x_note = tr.load_x(now, cfg)
+    signals, x_note = monid_x.load(now, cfg, paid_slot) if cfg["monid_x"] and paid_slot else (None, "")
     if paid_slot in ("live", "retry"):
         posts = len((signals or {}).get("talk", []))
         print(f"::notice::Found {len(reddit)} Reddit threads and {posts} X posts.")
@@ -723,7 +720,7 @@ def out(text: str) -> None:
 
 
 def show(topic: dict, pack: dict) -> None:
-    """A preview without people's words or your timeline: a run log is public."""
+    """A preview without people's words: a run log is public."""
     places = ", ".join(dict.fromkeys(item["place"] for item in topic["items"]))
     out(f"{'─' * 60}\n{topic['topic']}  [{places}]" + ("  (small backup model)" if pack["small"] else ""))
     for letter, post in zip("ABC", pack["posts"]):

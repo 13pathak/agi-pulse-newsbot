@@ -1,7 +1,7 @@
 name: Telegram requests
 
 # Started the moment a message reaches the Telegram bot, by the relay in
-# relay/worker.js (setup: ARTICLE_DETAILS.md). Independent of the half-hourly
+# relay/worker.js (setup: ARTICLE_DETAILS.md). Independent of the
 # main run: no shared concurrency group, so a request never waits behind it.
 on:
   workflow_dispatch:

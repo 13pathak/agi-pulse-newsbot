@@ -78,8 +78,7 @@ currency changes, other tools and the provider’s minimum deposit. Set
 Use **monid-check** on main for a live source test with no Telegram delivery or
 Gemini calls. It reserves six X calls ($0.003336) once per IST day within the
 same cap and logs counts only. Normal previews, `--print` and `hot-now` skip paid X
-reads. If you previously installed the Windows reader, you can remove its task with
-`powershell -ExecutionPolicy Bypass -File x_reader_task.ps1 -Remove` on that PC.
+reads.
 
 ## Free limits
 
@@ -99,8 +98,8 @@ The feed carries on with the other one. A short note says what is wrong, once a 
 
 This repository and its run logs are public. `state/hot_posts.json` holds hashed links and the
 short topic names. `state/state.json` holds the posts as sent to you, for two days, so the X poster
-can post one. X links are saved without the author's handle. Comments, usernames, and anything else
-from your timeline are never saved or logged.
+can post one. X links are saved without the author's handle. Comments, and usernames
+are never saved or logged.
 
 ## Settings (`config.yaml`)
 
@@ -116,7 +115,6 @@ hot_posts:
   reddit_subreddits: [LocalLLaMA, ClaudeAI, OpenAI, ChatGPT, ...]
   monid_x: true
   x_lists: ["1585430245762441216", "2054086475990684084"]  # up to five
-  x_signals: false
 ```
 
 Seven subreddits rotate through each batch.

@@ -3,7 +3,7 @@
 
 Tap 🤖 Queue under a draft. relay/worker.js starts the "X poster" workflow
 (.github/workflows/x_post.yml), which records the tap as one new file in
-state/x_approvals/. Every 30 minutes, and right after each tap, this script posts the
+state/x_approvals/. About every 15 minutes, and right after each tap, this script posts the
 oldest queued thread if enough time has passed since the last post (config.yaml,
 x_posting). It posts through your own X login with twitter-cli
 (github.com/public-clis/twitter-cli), not the paid X API. Setup and risks: X_POSTER.md.
@@ -430,7 +430,7 @@ def next_wait(now: datetime | None = None, config_path: Path = newsbot.CONFIG_PA
               state_path: Path = newsbot.STATE_PATH) -> int:
     """Seconds until the next queued thread is due, or -1 when nothing is queued (or the
     poster is paused or done for the day). The workflow sleeps this long and runs again,
-    so a 15-minute gap is 15 minutes, not the next half-hourly run."""
+    so a 15-minute gap is 15 minutes, not the next main run."""
     now = now or datetime.now(timezone.utc)
     s = settings(newsbot.load_config(config_path))
     book = load_book(book_path)

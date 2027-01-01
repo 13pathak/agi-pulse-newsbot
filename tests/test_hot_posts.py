@@ -267,10 +267,10 @@ def bot(monkeypatch, tmp_path, writer, reddit):
     monkeypatch.setattr(db, "MARKER_PATH", tmp_path / "debates.json")
     monkeypatch.setattr(nb, "STATE_PATH", tmp_path / "state.json")
     monkeypatch.setattr(xp, "today_counts", lambda now, s: {"posted": 1, "queued": 0, "cap": 30, "left": 29})
-    monkeypatch.setattr(tr, "X_LOCAL_FILE", tmp_path / "none.json")   # never this PC's own X data
-    monkeypatch.setenv("X_SIGNALS", json.dumps(SIGNALS))
+    monkeypatch.setattr(hp.monid_x, "load", lambda now, cfg, slot: (SIGNALS, ""))
     monkeypatch.setattr(nb, "load_config", lambda path=None: {
-        "settings": {}, "x_posting": {"enabled": True}, "hot_posts": {"enabled": True, "reddit_subreddits": ["ClaudeAI"]}})
+        "settings": {}, "x_posting": {"enabled": True}, "hot_posts": {"enabled": True, "monid_x": True,
+                                                                                  "reddit_subreddits": ["ClaudeAI"]}})
     monkeypatch.setattr(ad, "call_gemini", lambda *args, **kwargs: {"picks": [
         {"items": [1, 3], "topic": "Opus edits code", "why": "Annoying."}, {"items": [5], "topic": "Grok 5 access"},
         {"items": [4], "topic": "Third"}, {"items": [2], "topic": "Fourth"}]})
@@ -342,17 +342,18 @@ def test_an_answer_with_no_usable_topic_is_asked_for_once_more(bot, monkeypatch)
 
 def test_a_thread_used_for_a_debate_is_left_out(bot, monkeypatch):
     db.MARKER_PATH.write_text(json.dumps({"cards": {ITEMS[0]["key"]: {"ts": NOW.isoformat()}}}), encoding="utf-8")
-    items, _ = hp.gather(NOW, hp.settings(nb.load_config()), set(db.recent_cards(tr.load_marker(db.MARKER_PATH), NOW)))
+    items, _ = hp.gather(NOW, hp.settings(nb.load_config()), set(db.recent_cards(tr.load_marker(db.MARKER_PATH), NOW)),
+                         paid_slot=1)
     assert ITEMS[0]["key"] not in [item["key"] for item in items] and len(items) == 4
 
 
-def test_a_broken_x_reader_is_mentioned_once_a_day(bot, monkeypatch):
-    monkeypatch.setenv("X_SIGNALS", json.dumps({"at": NOW.isoformat(), "status": "logged_out"}))
+def test_x_giving_nothing_is_mentioned_once_a_day(bot, monkeypatch):
+    monkeypatch.setattr(hp.monid_x, "load", lambda now, cfg, slot: (None, "⚠️ No qualifying X posts."))
     hp.run(now=ist("04:01"))
-    assert "logged out of X" in bot[0][0] and not any("logged out" in text for text, *_ in bot[1:])
+    assert "No qualifying X posts" in bot[0][0] and not any("No qualifying" in text for text, *_ in bot[1:])
     before = len(bot)
     hp.run(now=ist("11:01"))
-    assert not any("logged out" in text for text, *_ in bot[before:])
+    assert not any("No qualifying" in text for text, *_ in bot[before:])
 
 
 def test_a_preview_sends_and_saves_nothing(bot, capsysbinary):
@@ -365,7 +366,7 @@ def test_a_preview_sends_and_saves_nothing(bot, capsysbinary):
 def test_the_live_settings_send_twenty_a_day_from_reddit_and_x():
     cfg = hp.settings(nb.load_config())
     assert cfg["enabled"] and cfg["per_day"] == 20 and cfg["reddit"] and cfg["monid_x"]
-    assert not cfg["x_signals"] and len(cfg["x_lists"]) == 5
+    assert len(cfg["x_lists"]) == 5
     calls = len(cfg["times_ist"]) * min(7, len(cfg["reddit_subreddits"])) + 2 * hp.MAX_THREADS * cfg["per_day"]
     assert calls <= 150   # of Monid's 200 free calls a day; debates use about 20
 
@@ -378,7 +379,6 @@ def test_the_workflow_sends_them_saves_their_state_and_sends_no_news():
     hot = steps["What's hot"]
     assert hot["continue-on-error"] is True and names.index("What's hot") < names.index("Save state")
     assert {"GEMINI_API_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "MONID_API_KEY", "MONID_X_RESERVED"} <= set(hot["env"])
-    assert "X_SIGNALS" not in hot["env"]
     save = steps["Save state"]
     assert "state/hot_posts.json" in save["run"] and "'hot-now'" in save["if"] and "'dry-run'" not in save["if"]
     assert sum(step.get("timeout-minutes", 0) for step in job["steps"]) < job["timeout-minutes"]
@@ -389,7 +389,6 @@ def test_the_workflow_sends_them_saves_their_state_and_sends_no_news():
 def test_live_batch_needs_reservation_and_counts_towards_today(bot, monkeypatch):
     assert hp.run(now=NOW, live=True) == 1 and not bot
     monkeypatch.setenv("MONID_X_RESERVED", f"{NOW.astimezone(nb.IST).date()}/live")
-    monkeypatch.setitem(hp.DEFAULTS, "monid_x", True)
     monkeypatch.setattr(hp.monid_x, "load", lambda now, cfg, slot: (SIGNALS if slot == "live" else None, ""))
     assert hp.run(now=NOW, live=True) == 0
     assert len(bot) == tr.load_marker(hp.MARKER_PATH)["count"] == 2

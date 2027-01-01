@@ -105,7 +105,6 @@ python hot_posts.py --print     # what could be picked now; no Gemini, nothing s
 hot_posts.py                  What's hot: topics from Reddit and X, and the posts about them (HOT_POSTS.md)
 monid_x.py                    public X lists and trends, with budget reservations
 trending.py                   Reddit and shared Monid helpers
-x_signals.py                  optional legacy reader for local use
 debates.py                    daily debate cards, and posts for the side you pick (DEBATES.md)
 article_details.py            detail packs, and the voice and checks every draft goes through
 launch_demos.py               clips of labs' demo videos (LAUNCH_DEMOS.md)
