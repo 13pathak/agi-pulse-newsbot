@@ -1,6 +1,5 @@
 {
  "seen": {
-  "9df0c3a7cd3a61cc": "2026-12-25T13:45:55.350596+00:00",
   "d77e0a42b1be645d": "2026-12-25T14:46:11.406704+00:00",
   "206f623fc3554167": "2026-12-25T15:01:18.708482+00:00",
   "f61830cceca65b26": "2026-12-25T15:01:18.708482+00:00",
@@ -897,17 +896,6 @@
   "ba52a75102842098": "2027-01-01T13:31:02.430718+00:00"
  },
  "covered": [
-  {
-   "headline": "Domestic GPU ecosystem reports over one million developers",
-   "ts": "2026-12-30T13:45:53.166970+00:00",
-   "importance": 7,
-   "decision": 1.36,
-   "support": 0.8,
-   "post": "QbitAI reports domestic GPU manufacturers released over ten new hardware products while developer adoption surpassed one million.",
-   "source": "QbitAI",
-   "url": "https://www.qbitai.com/2026/12/520127.html",
-   "category": "news"
-  },
   {
    "headline": "Anthropic revokes SpaceX and Tesla access over model training",
    "ts": "2026-12-30T17:01:36.515219+00:00",
@@ -4669,21 +4657,6 @@
   "takes": 13
  },
  "triage": {
-  "939df3b57f32d2d0": {
-   "imp": 0.26,
-   "ai": 0.84,
-   "ts": "2026-12-24T13:45:49.553372+00:00"
-  },
-  "d86157190df48184": {
-   "imp": 0.25,
-   "ai": 0.43,
-   "ts": "2026-12-24T13:45:49.553372+00:00"
-  },
-  "37e06c0172738026": {
-   "imp": 0.15,
-   "ai": 0.02,
-   "ts": "2026-12-24T13:45:49.553372+00:00"
-  },
   "eebc0990957fb182": {
    "imp": 0.97,
    "ai": 0.57,
@@ -19098,22 +19071,24 @@
    "imp": 0.09,
    "ai": 0.02,
    "ts": "2027-01-01T13:45:47.869397+00:00"
+  },
+  "9b29e9cfd2be5db6": {
+   "imp": 0.1,
+   "ai": null,
+   "ts": "2027-01-01T14:01:10.623754+00:00"
+  },
+  "276f2b6f0dbbcd1b": {
+   "imp": 1.56,
+   "ai": 0.91,
+   "ts": "2027-01-01T14:01:10.623754+00:00"
+  },
+  "fce52c280f4e9137": {
+   "imp": 0.08,
+   "ai": 0.01,
+   "ts": "2027-01-01T14:01:10.623754+00:00"
   }
  },
  "x_drafts": {
-  "5f9892eeb8a4df0a": {
-   "headline": "Domestic GPU ecosystem reports over one million developers",
-   "url": "https://www.qbitai.com/2026/12/520127.html",
-   "post": "QbitAI reports domestic GPU manufacturers released over ten new hardware products while developer adoption surpassed one million.",
-   "takes": [
-    "Moore Threads built a functional 256 GPU C256 supernode with liquid cooling, which shows hardware integration is progressing. However, running a 100,000 card cluster at a target 95% stability rate remains unverified under actual multi-tenant loads over several months.",
-    "Moore Threads launched the MTT S6000 GPU module. AI compute is listed at 3 times the previous S5000, while memory bandwidth increases 2.7 times to handle larger training runs.",
-    "Moore Threads launched the Gluon agent. For research teams, porting 100k lines of code in 10 minutes drops the software migration tax."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-30T13:45:53.166970+00:00"
-  },
   "b3b8da1f650cedd7": {
    "headline": "Anthropic revokes SpaceX and Tesla access over model training",
    "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
