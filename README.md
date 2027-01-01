@@ -18,8 +18,6 @@ It finds what people are talking about in AI on **Reddit and X**, drafts posts a
 
 Nothing is posted that you didn't pick. With the optional **X poster**, 🤖 Queue posts a draft for you through your own X login, spaced out over the day. It's against X's rules and the account can be restricted ([details and setup](X_POSTER.md)). The optional [Brave/Chrome/Edge helper](desktop/x-tab-reuse/README.md) reuses an open X tab when you post by hand.
 
-Switched off, because both are made from news: the [daily recap video](DAILY_RECAP.md) and [Arena leaderboards](ARENA.md).
-
 Reddit reads use Monid’s free endpoints. Public X reads cost about $0.30 for 30 days, with a $0.40 monthly application budget ([costs and checks](HOT_POSTS.md#monid-budget)).
 
 ## The decision model
@@ -115,7 +113,6 @@ podcast_*.py                  podcast episodes to subtitled clips (PODCAST_MOMEN
 pc_downloads.py               your PC downloads the videos for clips (PC_DOWNLOADS.md)
 x_poster.py                   posts the drafts you queue (X_POSTER.md)
 newsbot.py                    shared helpers: settings, state, Gemini, Telegram
-arena_watch.py, daily_recap.py, repeat_check.py   switched off with the news
 relay/worker.js               Telegram to GitHub, on Cloudflare
 config.yaml                   every setting
 state/                        what was sent and queued (committed by the workflows; don't edit)

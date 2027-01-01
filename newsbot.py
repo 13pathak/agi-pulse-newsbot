@@ -2,13 +2,11 @@
 
 This file used to be the news bot, and every feature still imports it under that name. News
 drafts were removed on 2 January 2027 (docs/PRODUCT.md): what goes out now is hot_posts.py,
-debates.py and the video features. The story queue at the end serves only arena_watch.py,
-which is off.
+debates.py and the video features.
 """
 from __future__ import annotations
 
 import base64
-import hashlib
 import html
 import json
 import logging
@@ -51,32 +49,22 @@ def load_state(path: Path = STATE_PATH) -> dict:
             data = {}
     else:
         data = {}
-    data.setdefault("seen", {})      # item_id -> ISO time first seen (Arena's stories)
-    data.setdefault("covered", [])   # [{"headline", "ts"}] stories already sent
-    data.setdefault("pending", [])   # Arena's queue
     return data
 
 
 # Left in the file by the news run that was removed in January 2027; dropped at the next save.
-NEWS_KEYS = ("pages", "triage", "daily", "details_queue", "details_done", "details_daily", "telegram_retry_at")
+NEWS_KEYS = ("seen", "covered", "pending", "pages", "triage", "daily", "details_queue", "details_done", "details_daily", "telegram_retry_at")
 
 
 def save_state(state: dict, now: datetime, path: Path = STATE_PATH) -> None:
-    week_ago = now - timedelta(days=7)
     two_days = now - timedelta(hours=48)
-    state["seen"] = {k: v for k, v in state["seen"].items()
-                     if datetime.fromisoformat(v) > week_ago}
-    state["covered"] = [c for c in state["covered"]
-                        if datetime.fromisoformat(c["ts"]) > two_days]
     for key in NEWS_KEYS:
         state.pop(key, None)
     if "x_drafts" in state:   # threads the X poster may still be asked to post (x_poster.py)
         state["x_drafts"] = {k: v for k, v in state["x_drafts"].items()
                              if datetime.fromisoformat(v["ts"]) > two_days}
     path.parent.mkdir(parents=True, exist_ok=True)
-    # Queued article dates are datetimes in memory and ISO strings on disk.
-    serialized = json.dumps(state, indent=1, ensure_ascii=False,
-                            default=lambda value: value.isoformat())
+    serialized = json.dumps(state, indent=1, ensure_ascii=False)
     temporary = path.with_suffix(".tmp")
     temporary.write_text(serialized, encoding="utf-8")
     temporary.replace(path)
@@ -102,11 +90,6 @@ def normalize_url(url: str) -> str:
     q = [(k, v) for k, v in urllib.parse.parse_qsl(p.query) if not TRACKING.match(k)]
     return urllib.parse.urlunsplit((p.scheme, p.netloc.lower(), p.path.rstrip("/"),
                                     urllib.parse.urlencode(q), ""))
-
-
-def item_id(url: str, title: str) -> str:
-    key = normalize_url(url) if url else title.lower().strip()
-    return hashlib.sha1(key.encode()).hexdigest()[:16]
 
 
 def clean_text(raw: str, limit: int = 400) -> str:
@@ -617,164 +600,3 @@ def send_text(api: str, chat_id: str, text: str, buttons: list[list[dict]], prev
     })
     if not r.ok:
         raise TelegramError.from_response(r)
-
-
-# ───────────────────────── story queue (arena_watch.py only) ─────────────────────────
-
-CATEGORY_ORDER = ("primary", "policy", "research", "model", "paper", "news")
-
-
-def candidate_category(item: dict) -> str:
-    category = item.get("category") or item.get("kind", "news")
-    return category if category in CATEGORY_ORDER else "news"
-
-
-DEFAULT_STORY_TTL = {"news": 36, "primary": 48, "research": 96,
-                     "policy": 72, "paper": 96, "model": 168}
-
-
-def article_date(value) -> datetime | None:
-    return value if isinstance(value, datetime) else parse_date(value or "")
-
-
-def date_string(value) -> str | None:
-    date = article_date(value)
-    return date.isoformat() if date else None
-
-
-def story_items(pick: dict) -> list[dict]:
-    return [pick["item"], *pick["related"]]
-
-
-def remember_story(state: dict, pick: dict, now: datetime) -> None:
-    for item in story_items(pick):
-        state["seen"][item["id"]] = now.isoformat()
-
-
-def decision_adjustment(pick: dict, settings: dict) -> float:
-    """The decision model's 0-3 rating as a nudge of up to +/- `decision_weight` (default
-    0.5), so drafts the writing model all rated 7 are not ordered by waiting time alone."""
-    rating = pick.get("decision")
-    if rating is None:
-        return 0.0
-    weight = max(0.0, float(settings.get("decision_weight", 0.5)))
-    return weight * (min(3.0, max(0.0, float(rating))) - 1.5) / 1.5
-
-
-def story_priority(pick: dict, now: datetime, settings: dict) -> tuple[float, str]:
-    """Importance dominates; urgency fades, waiting is capped, and stale stories expire."""
-    first_seen = article_date(pick["first_seen_at"])
-    published = article_date(pick["published_at"])
-    origin = min(published, first_seen) if published else first_seen
-    age = max(0, (now - origin).total_seconds() / 3600)
-    waiting = max(0, (now - first_seen).total_seconds() / 3600)
-    lifetime = max(1, (article_date(pick["expires_at"]) - origin).total_seconds() / 3600)
-    window = max(0, float(settings.get("breaking_window_hours", 6)))
-    # Missing/future dates cannot establish that an announcement is breaking.
-    dated = published is not None and published <= now
-    urgent = 2.0 if dated and pick["urgency"] == "breaking" and age < window else 0.0
-    if dated and not urgent and pick["urgency"] in ("timely", "breaking") and age < window * 2:
-        urgent = 0.5
-    wait_boost = 0.75 * min(1, waiting / max(1, float(settings.get("waiting_boost_hours", 12))))
-    # Few accounts cover these regions, so a post about them faces less competition
-    # from near-identical posts in readers' feeds (X spreads out similar posts).
-    niche = pick.get("region") in (settings.get("niche_regions") or [])
-    niche_boost = float(settings.get("niche_boost", 0)) if niche else 0.0
-    score = (pick["importance"] + decision_adjustment(pick, settings) + urgent + wait_boost
-             + niche_boost - min(1, age / lifetime))
-    reason = "Breaking development" if urgent == 2 else "Time-sensitive story" if urgent else "Editorial importance"
-    if niche_boost:
-        reason += f"; {pick['region'].title()} story, few accounts cover it"
-    if waiting >= 0.5:
-        reason += f"; waiting {waiting:.1f}h"
-    return round(score, 6), reason
-
-
-def rank_pending(pending: list[dict], now: datetime, settings: dict) -> list[dict]:
-    for pick in pending:
-        pick["priority"], pick["selection_reason"] = story_priority(pick, now, settings)
-    return sorted(pending, key=lambda p: (-p["priority"], -p["importance"],
-                                         p["first_seen_at"], p["id"]))
-
-
-def prune_pending(state: dict, now: datetime, settings: dict) -> None:
-    kept = []
-    verdicts = state.get("triage", {})
-    for pick in state.get("pending", []):
-        # The decision model's rating of the story: the highest among the outlets covering it.
-        ratings = [verdicts[i["id"]]["imp"] for i in story_items(pick) if i["id"] in verdicts]
-        if ratings:
-            pick["decision"] = max(ratings)
-        if article_date(pick["expires_at"]) <= now or pick["importance"] < settings["min_importance"]:
-            remember_story(state, pick, now)
-            log.info("queue retired: %s (expired or below threshold)", pick["headline"])
-        else:
-            kept.append(pick)
-    ranked = rank_pending(kept, now, settings)
-    maximum = max(1, int(settings.get("max_pending_stories", 40)))
-    for pick in ranked[maximum:]:
-        remember_story(state, pick, now)
-        log.info("queue retired: %s (capacity)", pick["headline"])
-    state["pending"] = ranked[:maximum]
-
-
-def enqueue_picks(state: dict, picks: list[dict], now: datetime, settings: dict) -> None:
-    """Cache drafts, merge aliases without renewing deadlines, replace explicit supersessions."""
-    pending = state.setdefault("pending", [])
-    known_pending_ids = {p["id"] for p in pending}
-    ttls = {**DEFAULT_STORY_TTL, **settings.get("story_ttl_hours", {})}
-    for pick in picks:
-        # Duplicates are already flattened into related; don't persist nested copies.
-        items = [{k: v for k, v in item.items() if k != "duplicates"} for item in story_items(pick)]
-        item, related = items[0], items[1:]
-        ids = {i["id"] for i in items}
-        matches = [p for p in pending if p["id"] == pick.get("pending_id")
-                   or ids.intersection(i["id"] for i in story_items(p))]
-        if matches:
-            existing = matches[0]
-            aliases = {i["id"]: i for p in matches for i in story_items(p)}
-            aliases.update({i["id"]: i for i in items})
-            existing["importance"] = max(p["importance"] for p in [pick, *matches])
-            existing["first_seen_at"] = min(p["first_seen_at"] for p in matches)
-            existing["expires_at"] = min(p["expires_at"] for p in matches)
-            dates = [article_date(p["published_at"]) for p in matches]
-            dates += [article_date(i.get("published")) for i in items]
-            existing["published_at"] = date_string(min(d for d in dates if d)) if any(dates) else None
-            origin = min(article_date(existing["published_at"]) or now,
-                         article_date(existing["first_seen_at"]))
-            deadline = origin + timedelta(hours=max(1, float(ttls[candidate_category(existing["item"])])))
-            existing["expires_at"] = min(article_date(existing["expires_at"]), deadline).isoformat()
-            # Prefer a newly discovered primary source, while retaining the original clock.
-            if candidate_category(item) == "primary" and candidate_category(existing["item"]) != "primary":
-                existing.update(item=item, headline=pick["headline"], post=pick["post"],
-                                editor_note=pick.get("editor_note", ""), tag=pick.get("tag", []),
-                                region=pick.get("region", "global"))
-                for key in ("support", "written_by"):   # these describe the replaced draft
-                    existing.pop(key, None)
-                    if key in pick:
-                        existing[key] = pick[key]
-            existing["related"] = [i for key, i in aliases.items() if key != existing["item"]["id"]]
-            for duplicate in matches[1:]:
-                pending.remove(duplicate)
-            continue
-        dates = [article_date(i.get("published")) for i in items]
-        published = min(d for d in dates if d) if any(dates) else None
-        origin = min(published, now) if published else now
-        expires = origin + timedelta(hours=max(1, float(ttls[candidate_category(item)])))
-        if expires <= now:
-            remember_story(state, pick, now)
-            continue
-        for superseded in list(pending):
-            if (superseded["id"] in known_pending_ids
-                    and superseded["id"] in pick.get("supersedes_pending_ids", [])):
-                remember_story(state, superseded, now)
-                pending.remove(superseded)
-                log.info("queue superseded: %s -> %s", superseded["headline"], pick["headline"])
-        pending.append({"id": item["id"], "item": item, "related": related, "importance": pick["importance"],
-                        "urgency": pick["urgency"], "headline": pick["headline"], "post": pick["post"],
-                        "editor_note": pick.get("editor_note", ""), "tag": pick.get("tag", []),
-                        "region": pick.get("region", "global"),
-                        **{key: pick[key] for key in ("support", "written_by") if key in pick},
-                        "published_at": date_string(published),
-                        "first_seen_at": now.isoformat(), "expires_at": expires.isoformat()})
-    prune_pending(state, now, settings)

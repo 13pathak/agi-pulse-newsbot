@@ -45,7 +45,7 @@ EVENTS_DIR = ROOT / "state" / "x_approvals"
 POSTED_PATH = ROOT / "state" / "x_posted.json"
 DEBATE_DRAFTS = "debate_drafts"              # folder next to state.json
 
-KEY_RE = re.compile(r"^[0-9a-f]{16}$")      # newsbot.item_id
+KEY_RE = re.compile(r"^[0-9a-f]{16}$")
 CHOICE_RE = re.compile(r"^[A-HN1-8]$")       # a take's letter, N for the news post alone, or a pack draft's number
 EVENT_RE = re.compile(r"^([0-9a-f]{16})\.(\d{13})\.json$")
 

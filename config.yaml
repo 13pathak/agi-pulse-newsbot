@@ -28,38 +28,6 @@ settings:
     and a clear, sceptical point of view. They ignore hype and vague commentary, and the same
     headline they have already seen from bigger accounts. They follow people with a view,
     and pass on posts that tell them something the press release does not.
-  # Only for arena_watch.py, which is off: its stories wait in the old news queue.
-  min_importance: 7
-  repeat_check: true
-
-# Daily recap video (DAILY_RECAP.md): the strongest stories delivered since the last recap,
-# as one silent, captioned video sent to Telegram with a ready-made X post.
-recap:
-  enabled: false           # off since 2 Jan 2027: it is made from delivered news, and the bot sends none
-  at_ist: "21:00"          # sent by the first run at or after this time (IST); 21:00 IST is US morning
-  stories: 5               # stories in the video, best first
-  min_stories: 3           # fewer delivered since the last recap: wait for more (retried each run that day)
-  width: 1080              # pixels; 1080 x 1350 is 4:5, 1080 x 1920 is full-screen vertical
-  height: 1350
-  brand: "AI NEWS TODAY"   # small label at the top of every card
-  handle: ""               # e.g. "@yourhandle": shown on the closing card
-
-# Arena leaderboards (ARENA.md): when a model takes first place on one of these boards for the
-# first time, a story joins the news queue. Arena publishes its rankings as free data.
-arena:
-  enabled: false           # off since 2 Jan 2027: its stories joined the news queue, and the bot sends no news
-  boards:                  # board: importance (1-10) of a new leader; below min_importance it is never sent
-    text_style_control: 8  # Arena's main text board
-    webdev: 8              # code
-    agent: 8
-    vision_style_control: 7
-    search: 7
-    document: 7
-    text_to_image: 7
-    image_edit: 7
-    text_to_video: 7
-    image_to_video: 7
-    video_edit: 7
 
 # Launch demos (LAUNCH_DEMOS.md): when a lab or robot maker below posts a video of something new
 # working, the best 20-60 seconds arrive in Telegram as a clip with a ready-made post.

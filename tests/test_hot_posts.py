@@ -381,5 +381,5 @@ def test_the_workflow_sends_them_saves_their_state_and_sends_no_news():
     save = steps["Save state"]
     assert "state/hot_posts.json" in save["run"] and "'hot-now'" in save["if"] and "'dry-run'" not in save["if"]
     assert sum(step.get("timeout-minutes", 0) for step in job["steps"]) < job["timeout-minutes"]
-    for news in ("newsbot.py", "article_details.py", "daily_recap.py", "trending.py"):
+    for news in ("newsbot.py", "article_details.py", "trending.py"):
         assert f"python {news}" not in path.read_text(encoding="utf-8"), news

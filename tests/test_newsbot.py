@@ -12,23 +12,6 @@ import newsbot  # noqa: E402
 NOW = datetime(2026, 11, 6, 6, 0, tzinfo=timezone.utc)  # 11:30 IST
 
 
-CONFIG = {
-    "settings": {"max_drafts_per_run": 3, "max_drafts_per_day": 10, "min_importance": 6,
-                 "lookback_hours": 18, "max_candidates": 50,
-                 "quiet_hours_ist": ["23:00", "06:30"], "include_link": True,
-                 "gemini_model": "gemini-flash-latest",
-                 "gemini_fallback_models": ["gemini-3.6-flash", "gemini-3.5-flash-lite"]},
-    "persona": "Factual AI news writer.",
-    "keywords": ["artificial intelligence", "OpenAI", "Sarvam"],
-    "feeds": [
-        {"name": "The Verge", "url": "https://verge.test/ai", "ai_only": True},
-        {"name": "TechCrunch", "url": "https://tc.test/ai", "ai_only": True},
-        {"name": "The Hindu", "url": "https://hindu.test/tech", "ai_only": False},
-        {"name": "Broken", "url": "https://broken.test/feed", "ai_only": True},
-    ],
-}
-
-
 class Resp:
     def __init__(self, status=200, content=b"", payload=None):
         self.status_code, self.content, self._payload = status, content, payload
@@ -91,9 +74,7 @@ def test_shipped_config_is_valid_and_has_no_news_feeds():
 
 
 def test_url_normalization_dedupes_tracking():
-    a = newsbot.item_id("https://Site.com/story/?utm_source=x", "t")
-    b = newsbot.item_id("https://site.com/story", "t")
-    assert a == b
+    assert newsbot.normalize_url("https://Site.com/story/?utm_source=x") == newsbot.normalize_url("https://site.com/story")
 
 
 def fake_gemini(monkeypatch, replies):
@@ -158,10 +139,3 @@ def test_picture_failure_falls_back_to_text(monkeypatch):
     monkeypatch.setattr(newsbot.requests, "post", post)
     newsbot.send_telegram("t", "1", "draft", [], photo="https://bad.test/x.png")
     assert calls == ["sendPhoto", "sendMessage"]
-
-
-def candidate(source, number, category="news", snippet="A factual description.", **extra):
-    url = f"https://example.test/{source}/{number}"
-    return {"id": newsbot.item_id(url, ""), "url": url, "source": source,
-            "title": f"{source} announces a distinct AI result {number}", "snippet": snippet,
-            "published": NOW, "category": category, **extra}

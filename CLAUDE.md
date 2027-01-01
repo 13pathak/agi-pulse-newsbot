@@ -37,7 +37,6 @@ On Windows set `PYTHONUTF8=1` first, or printing emoji and Chinese posts crashes
 | `debates.py` | debate cards, and posts for the side the owner taps |
 | `x_poster.py` | posts what the owner queues |
 | `x_signals.py` | reads the owner's X timeline, on the owner's PC only (`X_READER.md`) |
-| `arena_watch.py`, `daily_recap.py`, `repeat_check.py` | off: they need news |
 | `config.yaml` | every setting; change behaviour here before changing code |
 
 ## Rules for code
