@@ -363,7 +363,8 @@ def test_a_preview_sends_and_saves_nothing(bot, capsysbinary):
 
 def test_the_live_settings_send_ten_to_twelve_a_day_from_reddit_and_x():
     cfg = hp.settings(nb.load_config())
-    assert cfg["enabled"] and 10 <= cfg["per_day"] <= 12 and cfg["reddit"] and cfg["x_signals"]
+    assert cfg["enabled"] and 10 <= cfg["per_day"] <= 12 and cfg["reddit"] and cfg["monid_x"]
+    assert not cfg["x_signals"] and len(cfg["x_lists"]) == 5
     calls = len(cfg["times_ist"]) * len(cfg["reddit_subreddits"]) + 2 * hp.MAX_THREADS * cfg["per_day"]
     assert calls <= 150   # of Monid's 200 free calls a day; debates use about 20
 
@@ -375,7 +376,8 @@ def test_the_workflow_sends_them_saves_their_state_and_sends_no_news():
     names = list(steps)
     hot = steps["What's hot"]
     assert hot["continue-on-error"] is True and names.index("What's hot") < names.index("Save state")
-    assert {"GEMINI_API_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "MONID_API_KEY", "X_SIGNALS"} <= set(hot["env"])
+    assert {"GEMINI_API_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "MONID_API_KEY", "MONID_X_RESERVED"} <= set(hot["env"])
+    assert "X_SIGNALS" not in hot["env"]
     save = steps["Save state"]
     assert "state/hot_posts.json" in save["run"] and "'hot-now'" in save["if"] and "'dry-run'" not in save["if"]
     assert sum(step.get("timeout-minutes", 0) for step in job["steps"]) < job["timeout-minutes"]

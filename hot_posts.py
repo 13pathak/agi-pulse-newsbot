@@ -2,7 +2,7 @@
 """What's hot: about 12 posts a day on what people are talking about in AI, from Reddit and X only.
 
 Six times a day it looks at the hot posts of a dozen AI subreddits (Monid's free tier) and at
-what your own X timeline and X's trends showed the reader on your PC (x_signals.py). Gemini
+public X lists and trends through Monid (monid_x.py). Gemini
 picks the topics people care about, joining a Reddit thread and X posts on the same thing.
 Each topic's posts are then written from the discussion itself: the opening post, the
 comments and the posts on X. One topic is one Telegram message, with its own buttons.
@@ -38,6 +38,7 @@ import requests
 
 import article_details as ad
 import debates as db
+import monid_x
 import newsbot as nb
 import trending as tr
 
@@ -215,12 +216,15 @@ def x_items(signals: dict | None) -> list[dict]:
         if not text or not url or tr.BLOCKED.search(text):
             continue
         likes, shares = tr.to_int(entry.get("likes")), tr.to_int(entry.get("shares"))
+        engagement = f"{tr.compact(likes)} likes on X"
+        if "heat" in entry:
+            engagement += f", {entry['replies']} replies, {entry['reposts']} reposts"
         posts.append({"from": "x", "trend": False, "place": "X", "title": nb.clean_text(text, 300), "url": url,
                       "key": db.card_key(url), "text": text, "link": entry.get("url") or "",
                       "handle": author(str(entry.get("post") or "")),
-                      "likes": likes, "signal": f"{tr.compact(likes)} likes on X"
+                      "likes": likes, "heat": entry.get("heat", likes), "signal": engagement
                       + (f", shared by {shares} people you follow" if shares > 1 else "")})
-    posts = sorted({post["key"]: post for post in posts}.values(), key=lambda post: -post["likes"])
+    posts = sorted({post["key"]: post for post in posts}.values(), key=lambda post: -post["heat"])
     return [*items, *posts]
 
 
@@ -591,10 +595,13 @@ def send(topic: dict, pack: dict, marker: dict, config: dict, token: str, chat_i
 
 # ───────────────────────── one run ─────────────────────────
 
-def gather(now: datetime, cfg: dict, seen: set[str]) -> tuple[list[dict], str]:
+def gather(now: datetime, cfg: dict, seen: set[str], paid_slot: int = 0) -> tuple[list[dict], str]:
     """What could be picked now, and a note when a source is missing."""
     reddit, reddit_note = load_reddit(now, cfg)
-    signals, x_note = tr.load_x(now, cfg)
+    if cfg.get("monid_x"):
+        signals, x_note = monid_x.load(now, cfg, paid_slot) if paid_slot else (None, "")
+    else:
+        signals, x_note = tr.load_x(now, cfg)
     x = x_items(signals)
     log.info("found: %d Reddit threads, %d from X", len(reddit), len(x))   # counts only: public logs
     fresh = [[item for item in found if item["key"] not in seen] for found in (reddit, x)]
@@ -653,7 +660,8 @@ def run(force: bool = False, preview: bool = False, now: datetime | None = None)
     if not preview:
         tr.save_marker(marker, MARKER_PATH)   # count the try first, so a crash can't make every run retry
     debated = db.recent_cards(tr.load_marker(db.MARKER_PATH), now)
-    items, note = gather(now, cfg, set(marker["seen"]) | set(debated))
+    items, note = gather(now, cfg, set(marker["seen"]) | set(debated),
+                         paid_slot=0 if preview or force else slot)
     if note and marker["noted"] == marker["date"]:   # a missing source is mentioned once a day
         note = ""
     sent = 0

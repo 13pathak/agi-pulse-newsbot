@@ -112,7 +112,7 @@ pc_downloads:
 
 # What's hot (HOT_POSTS.md): about 12 posts a day on what people are talking about in AI, from
 # Reddit and X only. One topic is one Telegram message, with three posts written from what
-# people said. Reddit needs the MONID_API_KEY secret, X the reader on your PC (X_READER.md).
+# people said. Monid reads both platforms with MONID_API_KEY (HOT_POSTS.md).
 hot_posts:
   enabled: true
   per_day: 12
@@ -126,7 +126,15 @@ hot_posts:
   # One free call each, at every time above: 12 x 6 = 72 of Monid's 200 a day.
   reddit_subreddits: [LocalLLaMA, ClaudeAI, OpenAI, ChatGPT, singularity, MachineLearning,
                       artificial, GeminiAI, ChatGPTCoding, cursor, AI_Agents, StableDiffusion]
-  x_signals: true              # what the X reader on your PC saw; false = Reddit only
+  # Public X lists via Monid. Each batch reads one half of the list plus trends on even slots.
+  monid_x: true
+  x_lists:
+    - "1585430245762441216"  # swyx AI Notes
+    - "2054086475990684084"  # Awesome AI X
+    - "1711696042788577584"  # Rajesh AI
+    - "1713824630241202630"  # AI Notes community
+    - "1851171846994936249"  # Rajesh AI compute clusters
+  x_signals: false             # legacy PC reader, local use only
   x_max_age_hours: 20          # older X data is ignored, and a message says so once a day
 
 # Debates (DEBATES.md), a pilot since 27 Dec 2026: once a day, up to three arguments people are

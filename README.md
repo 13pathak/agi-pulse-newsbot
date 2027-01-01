@@ -4,13 +4,13 @@ It finds what people are talking about in AI on **Reddit and X**, drafts posts a
 
 ```
  AI subreddits (Monid)   ──►  Gemini picks the   ──►  posts written from   ──►  Telegram
- your X timeline and          topics people           what people said          [🤖 Queue A B C]
- trends (your PC)             care about                                        [✅ Post on X] [💬 Thread]
+ public X lists and           topics people           what people said          [🤖 Queue A B C]
+ trends (Monid)               care about                                        [✅ Post on X] [💬 Thread]
 ```
 
 ## What it sends
 
-- **What's hot:** about 12 topics a day from Reddit and X only, two at each of six times. Each is one message: what people are saying, three posts to copy, post or queue, and links to the threads ([details](HOT_POSTS.md)). X is read through your own browser on your PC, never through X's API ([X reader](X_READER.md)).
+- **What's hot:** about 12 topics a day from Reddit and X only, two at each of six times. Each is one message: what people are saying, three posts to copy, post or queue, and links to the threads ([details](HOT_POSTS.md)). Monid reads public X lists and trends in Actions. The reader needs no PC or X login.
 - **Debates (pilot):** once a day, up to three arguments people are having about AI on Hacker News and Reddit. Tap a side or reply with your own line, and three posts that argue it arrive ([details](DEBATES.md)).
 - **Launch demos:** when an AI lab or robot maker posts a video of something new working, the best 20–60 seconds arrive as a clip with a draft post ([details](LAUNCH_DEMOS.md)).
 - **Podcast clips:** new AI episodes from a channel watchlist, or any YouTube link you send, become 3–5 subtitled clips with draft posts ([details](PODCAST_MOMENTS.md)).
@@ -20,7 +20,7 @@ Nothing is posted that you didn't pick. With the optional **X poster**, 🤖 Que
 
 Switched off, because both are made from news: the [daily recap video](DAILY_RECAP.md) and [Arena leaderboards](ARENA.md).
 
-It runs free: GitHub Actions on a public repository, Gemini's free tier and Monid's free tier.
+Reddit reads use Monid’s free endpoints. Public X reads cost about $0.30 for 30 days, with a $0.40 monthly application budget ([costs and checks](HOT_POSTS.md#monid-budget)).
 
 ## The decision model
 
@@ -45,8 +45,7 @@ Create a key at [Google AI Studio](https://aistudio.google.com) (**Get API key �
 | `GEMINI_API_KEY` | Gemini API key |
 | `TELEGRAM_BOT_TOKEN` | Telegram bot token |
 | `TELEGRAM_CHAT_ID` | Telegram chat ID |
-| `MONID_API_KEY` | Free [Monid](https://app.monid.ai/access/api-keys) key: how the bot reads Reddit |
-| `X_SIGNALS` | Written by the [X reader](X_READER.md) on your PC; don't set it by hand |
+| `MONID_API_KEY` | [Monid](https://app.monid.ai/access/api-keys) key for free Reddit reads and funded X reads |
 | `CEREBRAS_API_KEY` | Optional. A [Cerebras](https://cloud.cerebras.ai) API key, used only when every Gemini model is busy. |
 
 Optionally, add a repository **variable** `GEMINI_MODEL` to override the model in `config.yaml`.
@@ -106,8 +105,9 @@ python hot_posts.py --print     # what could be picked now; no Gemini, nothing s
 
 ```
 hot_posts.py                  What's hot: topics from Reddit and X, and the posts about them (HOT_POSTS.md)
-trending.py                   reading Reddit (through Monid) and the X reader's summary; shared
-x_signals.py                  the X reader that runs on your PC (X_READER.md)
+monid_x.py                    public X lists and trends, with budget reservations
+trending.py                   Reddit and shared Monid helpers
+x_signals.py                  optional legacy reader for local use
 debates.py                    daily debate cards, and posts for the side you pick (DEBATES.md)
 article_details.py            detail packs, and the voice and checks every draft goes through
 launch_demos.py               clips of labs' demo videos (LAUNCH_DEMOS.md)
@@ -126,7 +126,7 @@ state/                        what was sent and queued (committed by the workflo
 | Symptom | Likely cause |
 |---|---|
 | Fewer topics than usual | Quiet day, or Gemini was busy. Later runs catch up, three at a time. |
-| Only Reddit topics | The PC was off, or the X reader is logged out. A message says so once a day. |
+| Only Reddit topics | Check the Monid wallet, X list activity and the budget reservation step. |
 | "Written by a small backup model" | Gemini's two better models used up their free requests. They reset at 13:30 IST (12:30 in summer). |
 | `r/… skipped` in the log | Monid sometimes answers 404 for a subreddit that exists. The others carry on. |
 | `model … not found` | Google retired a model. Update `gemini_fallback_models` from the [models page](https://aistudio.google.com/docs/models). |

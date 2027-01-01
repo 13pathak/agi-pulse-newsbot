@@ -7,10 +7,10 @@ on:
     inputs:
       # A detail pack for one link is its own workflow now: telegram.yml.
       mode:
-        description: "normal / dry-run (prints posts, sends nothing) / hot-now / debates-now / check-podcasts / check-demos"
+        description: "normal / dry-run (prints posts, sends nothing) / hot-now / debates-now / check-podcasts / check-demos / monid-check (paid X test)"
         default: normal
         type: choice
-        options: [normal, dry-run, hot-now, debates-now, check-podcasts, check-demos]
+        options: [normal, dry-run, hot-now, debates-now, check-podcasts, check-demos, monid-check]
 
 permissions:
   contents: write   # lets the bot save state/state.json back to the repo
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 32   # every step's own limit added up; a timeout here would skip Save state
+    timeout-minutes: 40   # every step's own limit added up; a timeout here would skip Save state
     steps:
       # The branch as it is now, not as it was when this run was queued: a run that waited
       # must see what the runs before it sent, or it sends a story twice and can't save.
@@ -69,23 +69,49 @@ jobs:
             python podcast_watch.py
           fi
 
+      # A paid scan is allowed only after the new slot has reached main. If this
+      # push loses a race, continue with Reddit and leave the next tick to catch up.
+      - name: Reserve Monid X budget
+        id: reserve_x
+        if: ${{ github.ref == 'refs/heads/main' && (inputs.mode == 'normal' || inputs.mode == '' || inputs.mode == 'monid-check') }}
+        timeout-minutes: 2
+        continue-on-error: true
+        env:
+          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          stamp=$(python monid_x.py)
+          if [ -z "$stamp" ]; then exit 0; fi
+          git config user.name "agi-pulse-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/monid_x.json
+          git commit --only -m "Reserve Monid X reads [skip ci]" -- state/monid_x.json
+          git push origin HEAD:refs/heads/main
+          echo "stamp=$stamp" >> "$GITHUB_OUTPUT"
+
+      - name: Check Monid sources without Telegram
+        if: ${{ inputs.mode == 'monid-check' }}
+        timeout-minutes: 4
+        env:
+          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
+          MONID_X_RESERVED: ${{ steps.reserve_x.outputs.stamp }}
+        run: python monid_x.py --check
+
       - name: What's hot
         # About 12 posts a day from Reddit and X, a few at each time in hot_posts.times_ist in
         # config.yaml (HOT_POSTS.md). Never fails the run or keeps its state from being saved.
         # "hot-now" sends a batch at once; "dry-run" prints one in the log and saves nothing.
         if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'hot-now' || github.event.inputs.mode == 'dry-run') }}
         continue-on-error: true
-        timeout-minutes: 10
+        timeout-minutes: 12
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}   # optional: fallback when Gemini is busy
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}         # Reddit, through Monid's free tier
-          # What the X reader on your PC saw on your timeline (X_READER.md). A secret, not a
-          # variable: variables are printed in the public run log, secrets are masked.
-          X_SIGNALS: ${{ secrets.X_SIGNALS }}
+          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
+          MONID_X_RESERVED: ${{ steps.reserve_x.outputs.stamp }}
         run: |
           case "${{ github.event.inputs.mode }}" in
             hot-now) python hot_posts.py --force ;;

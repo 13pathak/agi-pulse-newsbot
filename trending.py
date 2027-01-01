@@ -2,7 +2,7 @@
 and x_signals.py.
 
 Reddit is read through Monid's free tier (MONID_API_KEY): it often blocks GitHub's servers and
-the owner's PC. X is read by x_signals.py on the owner's PC, which leaves a summary in the
+the owner's PC. Scheduled X reads live in monid_x.py. The optional local X reader leaves a summary in the
 X_SIGNALS secret; `load_x` reads it and says what is wrong when it is missing or old. The name is
 from the daily What's hot message that hot_posts.py replaced in January 2027.
 """
@@ -82,8 +82,8 @@ def get_json(url: str, headers: dict | None = None):
 
 MONID_API = "https://api.monid.ai/v1"
 # Monid's free Reddit endpoint, run by its "Simple Free Tools" provider: up to 25 posts,
-# 50 calls an hour and 200 a day shared with its other free social tools. Only endpoints
-# under /free/ are ever called, so a wrong setting can never cost money.
+# 50 calls an hour and 200 a day shared with its other free social tools. This entry point
+# accepts only /free/ endpoints. Paid X reads have a separate budget and allowlist.
 MONID_PROVIDER = "sft"
 MONID_ENDPOINT = "/free/reddit/subreddit-posts"
 MONID_POLL = 3
@@ -116,6 +116,11 @@ def monid_run(provider: str, endpoint: str, input_: dict, key: str, deadline: fl
         raise MonidError(f"{endpoint} is not one of Monid's free endpoints", stop=True)
     response = requests.post(f"{MONID_API}/run", json={"provider": provider, "endpoint": endpoint, "input": input_},
                              headers=monid_headers(key), timeout=HTTP_TIMEOUT)
+    return monid_output(response, key, deadline)
+
+
+def monid_output(response, key: str, deadline: float):
+    """Poll an existing run only. A timeout must never resubmit the original request."""
     if response.status_code >= 400:
         hint = {401: "Monid refused the key (MONID_API_KEY)", 402: "Monid wants payment: is the free limit used up?",
                 429: "Monid's free limit is used up for now"}.get(response.status_code)
@@ -126,8 +131,8 @@ def monid_run(provider: str, endpoint: str, input_: dict, key: str, deadline: fl
         if time.monotonic() > deadline:
             raise MonidError("Monid took too long", stop=True)
         time.sleep(MONID_POLL)
-        response = requests.get(f"{MONID_API}/runs/{urllib.parse.quote(str(run['runId']))}",
-                                headers=monid_headers(key), timeout=HTTP_TIMEOUT)
+        response = requests.get(f"{MONID_API}/runs/{urllib.parse.quote(str(run['runId']), safe='')}",
+                                headers=monid_headers(key), timeout=HTTP_TIMEOUT, allow_redirects=False)
         response.raise_for_status()
         run = response.json()
     detail = json.dumps(run, ensure_ascii=False)[:1500]
@@ -135,7 +140,7 @@ def monid_run(provider: str, endpoint: str, input_: dict, key: str, deadline: fl
         raise MonidError(f"Monid's run ended {run.get('status')}", detail=detail)
     code = (run.get("providerResponse") or {}).get("httpStatus")
     if isinstance(code, int) and not 200 <= code < 300:
-        raise MonidError(f"Reddit's side answered {code}", detail=detail)
+        raise MonidError(f"Monid provider answered {code}", detail=detail)
     return run.get("output")
 
 

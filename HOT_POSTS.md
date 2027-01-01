@@ -18,7 +18,7 @@ One topic is one message. Only the first message of a batch makes a sound.
 | Source | What is read |
 |---|---|
 | Reddit | The hot posts of 12 AI subreddits with 100+ upvotes or 50+ comments, at most 30 hours old, through Monid's free tier |
-| X | What the reader on your PC saw: For you, Following, the lists or communities pinned to your Home, and X's own AI trends ([X_READER.md](X_READER.md)) |
+| X | Recent AI posts from five public lists plus worldwide trends through Monid. No PC, X session, or X developer account is needed. |
 
 Gemini gets the hottest 30 threads and 40 posts, and picks topics people have feelings about,
 not announcements or memes. It joins a Reddit thread and X posts on the same thing into one
@@ -48,21 +48,53 @@ most three a run. Two runs per time of day may try, so a bad hour can't use up t
 To send a batch now, run **AGI Pulse NewsBot** with mode `hot-now`. Mode `dry-run` prints one in
 the run log and sends nothing. The log is public, so it shows the posts but not their X sources.
 
+## Monid budget
+
+Set `MONID_API_KEY` in GitHub Actions secrets. The paid reader uses Monid's account
+balance. Use a dedicated low-balance key or workspace, keep automatic recharge off,
+and check the minimum top-up before adding funds. Reading X requires no X login.
+The separate X poster still uses your own login if you choose to queue a draft.
+
+The five list IDs come from [AI Notes](https://github.com/swyxio/ai-notes),
+[Awesome AI X](https://github.com/LichAmnesia/awesome-ai-x) and
+[Rajesh’s lists](https://github.com/rajeshb62/rajesh62-x-lists). Replace them under
+`hot_posts.x_lists` if a list goes quiet. Posts must be at most 24 hours old with
+at least 30 engagement points (likes + 4 × replies + 3 × reposts). A trend needs
+a supporting post or thread. External article URLs from Monid are never fetched.
+
+The first, third and fifth slots each read three lists. The other slots each read
+two lists and one trends page. At $0.000556 per call, 18 calls/day cost about
+$0.30 in 30 days. Each request specifies a maximum cost. The bot checks the
+[lists](https://api.monid.ai/odp/offerings/everyinfra--~twitter~list_posts) and
+[trends](https://api.monid.ai/odp/offerings/everyinfra--~twitter~trending) account
+prices before spending and skips any endpoint that exceeds the limit.
+
+Only the main branch can reserve paid reads. Before spending, Actions pushes the
+slot’s maximum cost in millionths of a US dollar to `state/monid_x.json`. Retrying
+the slot uses Reddit only. Failed reads stay reserved. The $0.40 cap resets each
+calendar month in India. That is ₹50 at ₹125/USD, excluding tax, payment fees,
+currency changes, other tools and the provider’s minimum deposit. Set
+`hot_posts.monid_x: false` to turn off paid calls. Leave the ledger intact.
+
+Use **monid-check** on main for a live source test with no Telegram delivery or
+Gemini calls. It reserves six X calls ($0.003336) once per IST day within the
+same cap and logs counts only. Normal previews, `--print` and `hot-now` skip paid X
+reads. If you previously installed the Windows reader, you can remove its task with
+`powershell -ExecutionPolicy Bypass -File x_reader_task.ps1 -Remove` on that PC.
+
 ## Free limits
 
 - **Gemini:** one request to pick and one per topic, so about 18 a day. The two better models give
   20 each and reset at 13:30 IST (12:30 in summer). When both are used up a small backup model
   writes, and the message says so.
-- **Monid:** 72 calls a day for the subreddits and up to 48 for threads, of 200. Only its `/free/`
-  endpoints are ever called.
+- **Monid:** 72 calls a day for the subreddits and up to 48 for threads, of 200. These Reddit endpoints are free and share Monid's workspace limits.
 
 Reddit is reported to close its public API in March 2027, which could stop Monid too. Then the
 posts come from X alone, and the bot tells you once a day.
 
 ## When a source is missing
 
-The feed carries on with the other one. A short note says what is wrong, once a day: the X reader
-is logged out, the PC was off for more than `x_max_age_hours`, or Reddit gave nothing.
+The feed carries on with the other one. A short note says what is wrong, once a day: Monid found no eligible X posts or Reddit returned no threads.
 
 ## What is public
 
@@ -83,8 +115,9 @@ hot_posts:
   reddit_min_comments: 50
   reddit_max_age_hours: 30
   reddit_subreddits: [LocalLLaMA, ClaudeAI, OpenAI, ChatGPT, ...]
-  x_signals: true
-  x_max_age_hours: 20
+  monid_x: true
+  x_lists: ["1585430245762441216", "2054086475990684084"]  # up to five
+  x_signals: false
 ```
 
 Each extra subreddit costs six Monid calls a day.
@@ -96,7 +129,7 @@ python hot_posts.py --print     # what could be picked now; no Gemini, nothing s
 python hot_posts.py --preview   # the posts Gemini would write (needs GEMINI_API_KEY); nothing sent
 ```
 
-Reddit needs `MONID_API_KEY` in the terminal. Without it you see X only.
+Local previews need `MONID_API_KEY` for Reddit. The default local preview does not spend on X.
 
 ## Removing it
 
