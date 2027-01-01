@@ -572,6 +572,8 @@ def send(topic: dict, pack: dict, marker: dict, config: dict, token: str, chat_i
     tr.save_marker(marker, MARKER_PATH)
     try:
         db.say(token, chat_id, text, buttons, quiet=quiet)
+        if os.getenv("GITHUB_ACTIONS"):
+            print("::notice::Telegram accepted one discussion message.")
     except (nb.TelegramError, requests.RequestException) as e:
         if isinstance(e, nb.TelegramError) or nb.never_sent(e):
             log.error("a topic was not sent: %s", e if isinstance(e, nb.TelegramError) else type(e).__name__)
@@ -595,13 +597,18 @@ def send(topic: dict, pack: dict, marker: dict, config: dict, token: str, chat_i
 
 # ───────────────────────── one run ─────────────────────────
 
-def gather(now: datetime, cfg: dict, seen: set[str], paid_slot: int = 0) -> tuple[list[dict], str]:
+def gather(now: datetime, cfg: dict, seen: set[str], paid_slot: int | str = 0) -> tuple[list[dict], str]:
     """What could be picked now, and a note when a source is missing."""
     reddit, reddit_note = load_reddit(now, cfg)
     if cfg.get("monid_x"):
         signals, x_note = monid_x.load(now, cfg, paid_slot) if paid_slot else (None, "")
     else:
         signals, x_note = tr.load_x(now, cfg)
+    if paid_slot == "live":
+        posts = len((signals or {}).get("talk", []))
+        print(f"::notice::Found {len(reddit)} Reddit threads and {posts} X posts.")
+        if not reddit or not posts:
+            return [], "Both sources are required for the live test."
     x = x_items(signals)
     log.info("found: %d Reddit threads, %d from X", len(reddit), len(x))   # counts only: public logs
     fresh = [[item for item in found if item["key"] not in seen] for found in (reddit, x)]
@@ -640,13 +647,20 @@ def write_topics(items: list[dict], count: int, marker: dict, settings_: dict, a
             marker["seen"].update({item["key"]: datetime.now(timezone.utc).isoformat() for item in topic["items"]})
 
 
-def run(force: bool = False, preview: bool = False, now: datetime | None = None) -> int:
+def run(force: bool = False, preview: bool = False, now: datetime | None = None, live=False) -> int:
     now = now or datetime.now(timezone.utc)
     config = nb.load_config()
     cfg, settings_ = settings(config), config.get("settings") or {}
     marker = tr.load_marker(MARKER_PATH)
     count, slot = posts_due(cfg, marker, now)
-    if force or preview:
+    if live:
+        if preview or os.getenv("MONID_X_RESERVED") != f"{now.astimezone(nb.IST).date()}/live":
+            print("::error::No fresh live test reservation. Nothing sent.")
+            return 1
+        today = now.astimezone(nb.IST).date().isoformat()
+        used = marker.get("count", 0) if marker.get("date") == today else 0
+        count = min(batch(cfg), max(0, cfg["per_day"] - used))
+    elif force or preview:
         count = batch(cfg)
     if not count:
         log.info("no posts due")
@@ -661,7 +675,10 @@ def run(force: bool = False, preview: bool = False, now: datetime | None = None)
         tr.save_marker(marker, MARKER_PATH)   # count the try first, so a crash can't make every run retry
     debated = db.recent_cards(tr.load_marker(db.MARKER_PATH), now)
     items, note = gather(now, cfg, set(marker["seen"]) | set(debated),
-                         paid_slot=0 if preview or force else slot)
+                         paid_slot="live" if live else 0 if preview or force else slot)
+    if live and not items:
+        print("::error::No eligible batch from both sources.")
+        return 1
     if note and marker["noted"] == marker["date"]:   # a missing source is mentioned once a day
         note = ""
     sent = 0
@@ -690,7 +707,7 @@ def run(force: bool = False, preview: bool = False, now: datetime | None = None)
         except (nb.TelegramError, requests.RequestException) as e:
             log.warning("source warning not sent: %s", type(e).__name__)
     log.info("sent %d of %d due; %d today", sent, count, marker["count"])
-    return 0
+    return int(live and sent < count)
 
 
 def out(text: str) -> None:
@@ -710,6 +727,7 @@ def show(topic: dict, pack: dict) -> None:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--due", action="store_true", help="exit 0 if posts are due now, else 1")
+    ap.add_argument("--live-test", action="store_true", help="send one reserved cloud batch")
     ap.add_argument("--force", action="store_true", help="send one batch now")
     ap.add_argument("--print", dest="print_only", action="store_true", help="list candidates; no Gemini, no Telegram")
     ap.add_argument("--preview", action="store_true", help="print the posts; nothing sent or saved")
@@ -724,7 +742,7 @@ def main(argv: list[str] | None = None) -> int:
             out(f"[{item['place']}] {item['title']} ({item['signal']})\n    {item['url']}")
         out(note)
         return 0
-    return run(args.force, args.preview, now)
+    return run(args.force, args.preview, now, live=args.live_test)
 
 
 if __name__ == "__main__":

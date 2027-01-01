@@ -10,7 +10,7 @@ on:
         description: "normal / dry-run (prints posts, sends nothing) / hot-now / debates-now / check-podcasts / check-demos / monid-check (paid X test)"
         default: normal
         type: choice
-        options: [normal, dry-run, hot-now, debates-now, check-podcasts, check-demos, monid-check]
+        options: [normal, dry-run, hot-now, live-test, debates-now, check-podcasts, check-demos, monid-check]
 
 permissions:
   contents: write   # lets the bot save state/state.json back to the repo
@@ -73,7 +73,7 @@ jobs:
       # push loses a race, continue with Reddit and leave the next tick to catch up.
       - name: Reserve Monid X budget
         id: reserve_x
-        if: ${{ github.ref == 'refs/heads/main' && (inputs.mode == 'normal' || inputs.mode == '' || inputs.mode == 'monid-check') }}
+        if: ${{ github.ref == 'refs/heads/main' && (inputs.mode == 'normal' || inputs.mode == '' || inputs.mode == 'live-test' || inputs.mode == 'monid-check') }}
         timeout-minutes: 2
         continue-on-error: true
         env:
@@ -98,10 +98,11 @@ jobs:
         run: python monid_x.py --check
 
       - name: What's hot
+        id: hot
         # About 12 posts a day from Reddit and X, a few at each time in hot_posts.times_ist in
         # config.yaml (HOT_POSTS.md). Never fails the run or keeps its state from being saved.
         # "hot-now" sends a batch at once; "dry-run" prints one in the log and saves nothing.
-        if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'hot-now' || github.event.inputs.mode == 'dry-run') }}
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'hot-now' || github.event.inputs.mode == 'live-test' || github.event.inputs.mode == 'dry-run') }}
         continue-on-error: true
         timeout-minutes: 12
         env:
@@ -114,6 +115,7 @@ jobs:
           MONID_X_RESERVED: ${{ steps.reserve_x.outputs.stamp }}
         run: |
           case "${{ github.event.inputs.mode }}" in
+            live-test) python hot_posts.py --live-test ;;
             hot-now) python hot_posts.py --force ;;
             dry-run) python hot_posts.py --preview ;;
             *)       if python hot_posts.py --due; then python hot_posts.py; fi ;;
@@ -173,7 +175,7 @@ jobs:
 
       - name: Save state
         # Keep queued drafts and successful deliveries even if a later send fails.
-        if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'hot-now' || github.event.inputs.mode == 'debates-now') }}
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'hot-now' || github.event.inputs.mode == 'live-test' || github.event.inputs.mode == 'debates-now') }}
         run: |
           git config user.name  "agi-pulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -194,3 +196,8 @@ jobs:
             done
             exit 1
           fi
+
+
+      - name: Surface live test failure after saving state
+        if: ${{ inputs.mode == 'live-test' && steps.hot.outcome != 'success' }}
+        run: exit 1

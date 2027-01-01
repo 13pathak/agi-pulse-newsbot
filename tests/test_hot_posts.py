@@ -383,3 +383,12 @@ def test_the_workflow_sends_them_saves_their_state_and_sends_no_news():
     assert sum(step.get("timeout-minutes", 0) for step in job["steps"]) < job["timeout-minutes"]
     for news in ("newsbot.py", "article_details.py", "trending.py"):
         assert f"python {news}" not in path.read_text(encoding="utf-8"), news
+
+
+def test_live_batch_needs_reservation_and_counts_towards_today(bot, monkeypatch):
+    assert hp.run(now=NOW, live=True) == 1 and not bot
+    monkeypatch.setenv("MONID_X_RESERVED", f"{NOW.astimezone(nb.IST).date()}/live")
+    monkeypatch.setitem(hp.DEFAULTS, "monid_x", True)
+    monkeypatch.setattr(hp.monid_x, "load", lambda now, cfg, slot: (SIGNALS if slot == "live" else None, ""))
+    assert hp.run(now=NOW, live=True) == 0
+    assert len(bot) == tr.load_marker(hp.MARKER_PATH)["count"] == 2

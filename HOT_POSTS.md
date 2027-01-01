@@ -137,3 +137,5 @@ Delete `hot_posts.py`, `tests/test_hot_posts.py`, `state/hot_posts.json` and thi
 **What's hot** step, the `hot-now` and `dry-run` modes and the `git add state/hot_posts.json` line
 in `newsbot.yml`, and the `hot_posts:` block in `config.yaml`. It borrows its comment reading and
 draft checks from `debates.py` and its source reading from `trending.py`; those stay.
+
+The **live-test** Actions mode on main reserves six X calls once per IST day. It requires both sources and sends one real Telegram batch that counts toward the daily target.
