@@ -220,6 +220,12 @@ def test_overclaiming_and_mutable_drafts_go_but_a_topic_never_loses_its_last_one
     assert len(hp.rank([{"text": "a"}, {"text": "b"}], "m", {"decision_model": "d"}, "k")) == 2
 
 
+def test_line_numbers_in_one_string_are_read_and_an_unusable_pick_logs_only_its_shape(caplog):
+    assert len(hp.read_picks({"picks": [{"items": "1, 2", "topic": "Opus edits code"}]}, ITEMS)[0]["items"]) == 2
+    assert hp.read_picks({"picks": [{"items": ["someone said this"], "topic": "Private words"}]}, ITEMS) == []
+    assert "items list, topic str" in caplog.text and "Private" not in caplog.text and "someone" not in caplog.text
+
+
 def test_untranslated_chinese_never_goes_out(writer, monkeypatch):
     mixed = {"summary": "大家都在说 Opus.", "check": "阿里", "posts": [{"text": "Opus 改了我的代码, users say."}, {"text": GOOD}]}
     monkeypatch.setattr(db, "ask_writer", lambda *args: (mixed, False))

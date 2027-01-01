@@ -522,8 +522,9 @@ def call_gemini(prompt: str, images: list[dict], api_key: str, models: list[str]
             candidate = r.json()["candidates"][0]
             text = "".join(p.get("text", "") for p in candidate["content"]["parts"] if not p.get("thought"))
             data = json.loads(re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip()))
-            if list_key and isinstance(data, list):
-                data = {list_key: data}
+            if list_key and isinstance(data, list):   # a small model may also wrap the whole answer: [{list_key: [...]}]
+                whole = len(data) == 1 and isinstance(data[0], dict) and isinstance(data[0].get(list_key), list)
+                data = data[0] if whole else {list_key: data}
             if isinstance(data, dict):
                 return data
             problems.append(f"{model}: unexpected JSON")

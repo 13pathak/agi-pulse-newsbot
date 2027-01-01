@@ -395,3 +395,13 @@ def test_a_bare_list_is_accepted_only_where_the_caller_names_it(monkeypatch):
     assert ad.call_gemini("p", [], "k", ["m"], list_key="debates") == {"debates": [{"n": 1}]}
     with pytest.raises(nb.GeminiUnavailable):
         ad.call_gemini("p", [], "k", ["m"])
+
+
+def test_a_whole_answer_inside_a_list_is_unwrapped(monkeypatch):
+    class Answer:
+        ok, status_code = True, 200
+
+        def json(self):
+            return {"candidates": [{"content": {"parts": [{"text": '[{"picks": [{"items": [1]}, {"items": [2]}]}]'}]}}]}
+    monkeypatch.setattr(nb, "_post_gemini", lambda *a, **k: Answer())
+    assert ad.call_gemini("p", [], "k", ["m"], list_key="picks") == {"picks": [{"items": [1]}, {"items": [2]}]}

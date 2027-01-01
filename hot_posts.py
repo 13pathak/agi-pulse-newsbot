@@ -282,8 +282,10 @@ def pick_prompt(items: list[dict], count: int, marker: dict, settings_: dict) ->
 
 
 def line_numbers(entry: dict) -> list[int]:
-    """The lines a pick names. A small model may write 3, "3", "[3]" or a single number."""
+    """The lines a pick names. A small model may write 3, "3", "[3]", "3, 17" or a single number."""
     raw = entry.get("items", entry.get("item", entry.get("n")))
+    if isinstance(raw, str):
+        raw = raw.split(",")
     numbers = [re.fullmatch(r"\W*(\d{1,3})\W*", str(n)) for n in (raw if isinstance(raw, list) else [raw])]
     return list(dict.fromkeys(int(match.group(1)) for match in numbers if match))
 
@@ -309,6 +311,10 @@ def read_picks(raw: dict, items: list[dict]) -> list[dict]:
         why = "" if ad.unsupported_numbers(why, known) or nb.HAN_RE.search(why) else why
         topics.append({"topic": topic, "why": why, "items": chosen})
     log.info("topics: %d offered, %d usable", len(offered), len(topics))
+    if offered and not topics:   # the shape only, never the text: public logs
+        log.warning("unusable pick: %s", ", ".join(
+            f"{key} {type(offered[0][key]).__name__}" for key in ("items", "item", "n", "topic", "picks")
+            if key in offered[0]) or "no known fields")
     return topics
 
 
