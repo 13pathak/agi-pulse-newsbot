@@ -41,7 +41,7 @@ What people say is a claim, not a fact, and some of it is wrong. Read the thread
 
 ## When they are sent
 
-`per_day` is spread over `times_ist`: two at each of six times. The bot runs about every 15
+`per_day` is spread over `times_ist`: two every three hours from 07:00 to 22:00 IST. The bot runs about every 15
 minutes, so a batch arrives within that long of its time. Posts missed earlier are caught up, at
 most three a run. Two runs per time of day may try, so a bad hour can't use up the day's requests.
 
@@ -109,7 +109,7 @@ from your timeline are never saved or logged.
 hot_posts:
   enabled: true
   per_day: 12
-  times_ist: ["08:30", "11:00", "13:45", "16:00", "18:30", "21:00"]
+  times_ist: ["07:00", "10:00", "13:00", "16:00", "19:00", "22:00"]
   reddit: true
   reddit_min_score: 100
   reddit_min_comments: 50

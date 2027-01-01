@@ -86,7 +86,7 @@ hot_posts:
   per_day: 12
   # A share of them goes out at each time (IST), here 2. Gemini's free daily limit resets at
   # 13:30 in winter and 12:30 in summer, so most are written soon after it, by the better models.
-  times_ist: ["08:30", "11:00", "13:45", "16:00", "18:30", "21:00"]
+  times_ist: ["07:00", "10:00", "13:00", "16:00", "19:00", "22:00"]
   reddit: true
   reddit_min_score: 100        # a thread counts with this many upvotes ...
   reddit_min_comments: 50      # ... or this many comments

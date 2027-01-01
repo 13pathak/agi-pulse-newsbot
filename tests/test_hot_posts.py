@@ -28,8 +28,9 @@ NOW = ist("13:50")
 # ───────────────────────── when ─────────────────────────
 
 def test_two_posts_are_due_at_each_time_and_twelve_by_the_evening():
-    due = {clock: hp.posts_due(CFG, {}, ist(clock))[0] for clock in ("08:00", "08:30", "10:59", "11:00")}
-    assert due == {"08:00": 0, "08:30": 2, "10:59": 2, "11:00": 3}   # 4 by 11:00, at most 3 a run
+    assert hp.settings(nb.load_config())["times_ist"] == CFG["times_ist"] == [f"{h:02}:00" for h in range(7, 23, 3)]
+    due = {clock: hp.posts_due(CFG, {}, ist(clock))[0] for clock in ("06:59", "07:00", "09:59", "10:00")}
+    assert due == {"06:59": 0, "07:00": 2, "09:59": 2, "10:00": 3}   # 4 by 10:00, at most 3 a run
     marker = {"date": "2027-01-02", "count": 0, "slot": 0, "tries": 0}
     total = 0
     for clock in CFG["times_ist"]:
@@ -47,7 +48,7 @@ def test_a_missed_time_is_caught_up_but_a_failing_one_is_tried_only_twice():
         assert hp.posts_due(CFG, marker, ist("16:05"))[0]
         marker = hp.started(marker, 4, ist("16:05"))
     assert hp.posts_due(CFG, marker, ist("16:20"))[0] == 0
-    assert hp.posts_due(CFG, marker, ist("18:30"))[0] == 3
+    assert hp.posts_due(CFG, marker, ist("19:00"))[0] == 3
 
 
 def test_a_new_day_starts_from_zero_and_old_entries_are_dropped():

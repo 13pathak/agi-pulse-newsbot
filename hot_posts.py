@@ -48,7 +48,7 @@ ROOT = Path(__file__).resolve().parent
 # {"date", "count", "slot", "tries", "noted", "seen": {key: iso time}, "topics": [{"topic", "ts"}]}
 MARKER_PATH = ROOT / "state" / "hot_posts.json"
 DEFAULTS = {"enabled": False, "per_day": 12,
-            "times_ist": ["08:30", "11:00", "13:45", "16:00", "18:30", "21:00"],
+            "times_ist": ["07:00", "10:00", "13:00", "16:00", "19:00", "22:00"],
             "reddit": True, "reddit_min_score": 100, "reddit_min_comments": 50, "reddit_max_age_hours": 30,
             "reddit_subreddits": ["LocalLLaMA", "ClaudeAI", "OpenAI", "ChatGPT", "singularity", "MachineLearning"],
             "x_signals": True, "x_max_age_hours": 20}
