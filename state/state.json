@@ -1,6 +1,5 @@
 {
  "seen": {
-  "df980f46537176a6": "2026-12-25T04:45:52.634791+00:00",
   "15b85c56db3fd5ae": "2026-12-25T05:01:20.549805+00:00",
   "0581f5f534d5e19b": "2026-12-25T05:01:20.549805+00:00",
   "3a3726aa0aaef0d8": "2026-12-25T05:01:20.549805+00:00",
@@ -906,20 +905,13 @@
   "829378fce389a0a7": "2027-01-01T02:46:03.910264+00:00",
   "5427d288da257233": "2027-01-01T03:01:35.705926+00:00",
   "6a035867088904d2": "2027-01-01T03:01:35.705926+00:00",
-  "243bffbad885cfca": "2027-01-01T04:01:19.335544+00:00"
+  "243bffbad885cfca": "2027-01-01T04:01:19.335544+00:00",
+  "bbdc3a39535e993f": "2027-01-01T05:01:20.163400+00:00",
+  "04bb3262a012a693": "2027-01-01T05:01:20.163400+00:00",
+  "6eaa1a446dd4d493": "2027-01-01T05:01:20.163400+00:00",
+  "1737ada5bd2df00a": "2027-01-01T05:01:20.163400+00:00"
  },
  "covered": [
-  {
-   "headline": "Huawei Noah's Ark Lab introduces YiMu avatar model",
-   "ts": "2026-12-30T04:47:14.765176+00:00",
-   "importance": 7,
-   "decision": 1.1,
-   "support": 0.98,
-   "post": "A Huawei Noah's Ark Lab paper introduces YiMu v1, a model for real-time audiovisual avatar generation. The system streams 768p video at 24 fps with a 900 millisecond time-to-first-token.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.45409",
-   "category": "paper"
-  },
   {
    "headline": "Dvar AI raises five million dollars in funding",
    "ts": "2026-12-30T05:01:46.075563+00:00",
@@ -1414,11 +1406,22 @@
    "source": "The Hindu",
    "url": "https://www.thehindu.com/sci-tech/technology/why-meta-ai-glasses-are-banned-in-the-netherlands-explained/article71875912.ece",
    "category": "news"
+  },
+  {
+   "headline": "Anthropic states user data was sent to outside firm",
+   "ts": "2027-01-01T05:01:20.163400+00:00",
+   "importance": 8,
+   "decision": 2.07,
+   "support": 0.95,
+   "post": "Anthropic stated that anti-fraud testing unintentionally sent two years of user data to an outside firm between 2024 and 2026. Chief Technology Officer Rahul Patil confirmed the incident following an internal investigation.",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+   "category": "news"
   }
  ],
  "daily": {
   "date": "2027-01-01",
-  "count": 6
+  "count": 7
  },
  "pages": {
   "https://openai.com/index/the-demand-for-frontier-intelligence": {
@@ -4810,39 +4813,15 @@
   "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027": "2026-12-31T20:01:16.848457+00:00",
   "https://x.ai/news/grok-5": "2026-12-31T20:45:51.589887+00:00",
   "https://artificialanalysis.ai/articles/grok-5": "2026-12-31T21:01:19.025893+00:00",
-  "https://www.thehindu.com/sci-tech/technology/why-meta-ai-glasses-are-banned-in-the-netherlands-explained/article71875912.ece": "2027-01-01T02:47:31.682506+00:00"
+  "https://www.thehindu.com/sci-tech/technology/why-meta-ai-glasses-are-banned-in-the-netherlands-explained/article71875912.ece": "2027-01-01T02:47:31.682506+00:00",
+  "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12": "2027-01-01T05:01:20.163400+00:00"
  },
  "details_daily": {
   "date": "2027-01-01",
   "count": 0,
-  "takes": 6
+  "takes": 7
  },
  "triage": {
-  "ee9dad6547873135": {
-   "imp": 1.16,
-   "ai": 0.6,
-   "ts": "2026-12-24T04:45:50.885570+00:00"
-  },
-  "f6574ba591d06a07": {
-   "imp": 0.2,
-   "ai": 0.03,
-   "ts": "2026-12-24T04:45:50.885570+00:00"
-  },
-  "89fd73f848f9bbf9": {
-   "imp": 2.5,
-   "ai": 0.99,
-   "ts": "2026-12-24T04:45:50.885570+00:00"
-  },
-  "6ac50bd02250fdab": {
-   "imp": 0.04,
-   "ai": 0.0,
-   "ts": "2026-12-24T04:45:50.885570+00:00"
-  },
-  "5ea0502327bbb924": {
-   "imp": 0.06,
-   "ai": 0.01,
-   "ts": "2026-12-24T04:45:50.885570+00:00"
-  },
   "a900512fed26ee14": {
    "imp": 1.53,
    "ai": 0.73,
@@ -20267,22 +20246,39 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2027-01-01T04:45:47.011864+00:00"
+  },
+  "04bb3262a012a693": {
+   "imp": 0.1,
+   "ai": null,
+   "ts": "2027-01-01T05:01:20.163400+00:00"
+  },
+  "6eaa1a446dd4d493": {
+   "imp": 0.07,
+   "ai": null,
+   "ts": "2027-01-01T05:01:20.163400+00:00"
+  },
+  "1737ada5bd2df00a": {
+   "imp": 2.07,
+   "ai": 0.98,
+   "ts": "2027-01-01T05:01:20.163400+00:00"
+  },
+  "bbdc3a39535e993f": {
+   "imp": 0.32,
+   "ai": 0.9,
+   "ts": "2027-01-01T05:01:20.163400+00:00"
+  },
+  "4bd0301338c81d55": {
+   "imp": 0.03,
+   "ai": 0.01,
+   "ts": "2027-01-01T05:01:20.163400+00:00"
+  },
+  "c81abfddea18292f": {
+   "imp": 0.13,
+   "ai": 0.01,
+   "ts": "2027-01-01T05:01:20.163400+00:00"
   }
  },
  "x_drafts": {
-  "037b52eb9a8648ea": {
-   "headline": "Huawei Noah's Ark Lab introduces YiMu avatar model",
-   "url": "https://arxiv.org/abs/2612.45409",
-   "post": "A Huawei Noah's Ark Lab paper introduces YiMu v1, a model for real-time audiovisual avatar generation. The system streams 768p video at 24 fps with a 900 millisecond time-to-first-token.",
-   "takes": [
-    "Researchers built YiMu v1 to generate 768p avatar video at 24 fps with 900 ms latency. The paper omits the exact GPU cluster and VRAM required to achieve those numbers in low precision.",
-    "While YiMu v1 achieves 24 fps output at 768p using causal distillation, keeping minute-long rollouts from drifting in live video generation usually requires trade-offs in visual fidelity that synthetic benchmarks miss.",
-    "YiMu v1 streams 768p interactive video at 24 fps from text and audio inputs. A 900 ms initial delay is acceptable for pre-recorded media, but interactive digital assistants need far faster response times to avoid jarring pauses in live conversation."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45409.png",
-   "ts": "2026-12-30T04:47:14.765176+00:00"
-  },
   "867b73e66596f482": {
    "headline": "Dvar AI raises five million dollars in funding",
    "url": "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614",
@@ -20982,6 +20978,19 @@
    "lead": "take",
    "photo": "https://th-i.thgim.com/public/sci-tech/technology/9wh66p/article71875897.ece/alternates/LANDSCAPE_1200/AFP__20220504__1395406305__v2__HighRes__MetaToOpenFirstPhysicalRetailStore.jpg",
    "ts": "2027-01-01T02:47:31.682506+00:00"
+  },
+  "1737ada5bd2df00a": {
+   "headline": "Anthropic states user data was sent to outside firm",
+   "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+   "post": "Anthropic stated that anti-fraud testing unintentionally sent two years of user data to an outside firm between 2024 and 2026. Chief Technology Officer Rahul Patil confirmed the incident following an internal investigation.",
+   "takes": [
+    "Anthropic sent two years of Claude user prompts and chat titles to Sift. No word yet on how many accounts were actually caught in the sweep.",
+    "Anthropic leaked two years of Claude user data to Sift. The apology from engineering misses how such a pipeline ran undetected so long.",
+    "Safety claims ring hollow when basic data hygiene fails. Anthropic leaked two years of Claude chats and prompt text to Sift."
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2027-01-01T05:01:20.163400+00:00"
   }
  }
 }
