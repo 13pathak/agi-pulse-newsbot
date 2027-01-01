@@ -1,8 +1,5 @@
 {
  "seen": {
-  "f3f703be8340c859": "2026-12-25T06:15:50.500069+00:00",
-  "2fd1348c2e1456e6": "2026-12-25T06:31:03.625760+00:00",
-  "12b7b0f08d9ee9ef": "2026-12-25T06:31:03.625760+00:00",
   "e2688dad19a53800": "2026-12-25T06:45:49.248045+00:00",
   "02209ff4855b6245": "2026-12-25T07:01:30.858767+00:00",
   "cd7745d49a1d4ec3": "2026-12-25T07:15:50.777875+00:00",
@@ -904,28 +901,6 @@
   "8c7d81125f5fdda0": "2027-01-01T06:15:49.436213+00:00"
  },
  "covered": [
-  {
-   "headline": "New paper examines agents rewriting model weights directly",
-   "ts": "2026-12-30T06:15:51.302024+00:00",
-   "importance": 7,
-   "decision": 1.12,
-   "support": 0.91,
-   "post": "A new research paper finds that gradient-free coding agents can improve model performance by directly editing model weights to control formats and repair training faults.",
-   "source": "Hugging Face Papers",
-   "url": "https://arxiv.org/abs/2612.44245",
-   "category": "paper"
-  },
-  {
-   "headline": "Xiaomi releases Xiaomi-Robotics-2 general robot base model",
-   "ts": "2026-12-30T06:31:12.689678+00:00",
-   "importance": 8,
-   "decision": 2.06,
-   "support": 0.97,
-   "post": "Xiaomi released the Xiaomi-Robotics-2 general robot base model. The system operates in unseen environments using natural language commands to complete over 200 open tasks.",
-   "source": "36Kr",
-   "url": "https://36kr.com/newsflashes/4134314944816648?f=rss",
-   "category": "news"
-  },
   {
    "headline": "WeTITech releases VT-TacGlove vision-tactile data collection glove",
    "ts": "2026-12-30T06:45:56.820971+00:00",
@@ -4759,36 +4734,6 @@
   "takes": 7
  },
  "triage": {
-  "fc87c0a7b9320d1b": {
-   "imp": 2.09,
-   "ai": 0.96,
-   "ts": "2026-12-24T06:16:00.769867+00:00"
-  },
-  "9e5660d7ae1e5b4a": {
-   "imp": 2.5,
-   "ai": 0.9,
-   "ts": "2026-12-24T06:16:00.769867+00:00"
-  },
-  "8abb46348c6b1ee0": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-24T06:16:00.769867+00:00"
-  },
-  "092ce9245de66d3a": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-24T06:16:00.769867+00:00"
-  },
-  "e03a07cf383f06b4": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-24T06:16:00.769867+00:00"
-  },
-  "b6e82a91c7d836a1": {
-   "imp": 0.04,
-   "ai": 0.01,
-   "ts": "2026-12-24T06:16:00.769867+00:00"
-  },
   "6e6d2ee5b50908a9": {
    "imp": 0.59,
    "ai": 0.91,
@@ -20058,35 +20003,19 @@
    "imp": 0.02,
    "ai": 0.01,
    "ts": "2027-01-01T06:15:49.436213+00:00"
+  },
+  "9a5925b2d2462f88": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2027-01-01T06:31:22.664007+00:00"
+  },
+  "3be21690677c408c": {
+   "imp": 0.02,
+   "ai": 0.01,
+   "ts": "2027-01-01T06:31:22.664007+00:00"
   }
  },
  "x_drafts": {
-  "0dcc0d3d604a05d8": {
-   "headline": "New paper examines agents rewriting model weights directly",
-   "url": "https://arxiv.org/abs/2612.44245",
-   "post": "A new research paper finds that gradient-free coding agents can improve model performance by directly editing model weights to control formats and repair training faults.",
-   "takes": [
-    "Agents editing Qwen3.5 checkpoints retain 96.6% of newly correct answers while curbing repetition on a single output row. That retention rate sounds solid until compared with the raw cost of running 48 matched editing sessions.",
-    "Four agents editing Qwen3.5 checkpoints enforce rules and curb repetition while keeping 96.6% of newly correct answers, though true reasoning skills do not follow.",
-    "Four agents tested on Qwen3.5 checkpoints show scores climbing from GPT-5.6 to GPT-6. No compute costs or runtime specs are provided."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44245.png",
-   "ts": "2026-12-30T06:15:51.302024+00:00"
-  },
-  "06944f7ac88bac3e": {
-   "headline": "Xiaomi releases Xiaomi-Robotics-2 general robot base model",
-   "url": "https://36kr.com/newsflashes/4134314944816648?f=rss",
-   "post": "Xiaomi released the Xiaomi-Robotics-2 general robot base model. The system operates in unseen environments using natural language commands to complete over 200 open tasks.",
-   "takes": [
-    "Xiaomi released its Xiaomi-Robotics-2 model claiming to handle over 200 tasks in unseen environments. Most industrial robotics models still fail when faced with a single unscripted variable in a room.",
-    "Xiaomi-Robotics-2 bringing zero-shot natural language execution to 200 tasks is a solid step for general robotics, but zero-shot claims rarely hold up when hardware tolerances drift.",
-    "Xiaomi released Xiaomi-Robotics-2 to process 200 tasks out of the box, though long autonomous runs usually collapse under edge cases."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-30T06:31:12.689678+00:00"
-  },
   "465b44a6b8770369": {
    "headline": "WeTITech releases VT-TacGlove vision-tactile data collection glove",
    "url": "https://36kr.com/newsflashes/4134355891267337?f=rss",
