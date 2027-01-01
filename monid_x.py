@@ -26,7 +26,7 @@ AI_EXTRA = re.compile(r"\b(codex|ollama|vllm|artificial intelligence|langchain|o
 
 
 def plan(cfg, slot):
-    if slot in ("check", "live"):
+    if slot in ("check", "live", "retry"):
         return plan(cfg, 1) + plan(cfg, 2)
     ids = list(dict.fromkeys(str(x) for x in cfg.get("x_lists", []) if re.fullmatch(r"[0-9]{1,20}", str(x))))[:5]
     if not ids or not cfg.get("monid_x") or slot < 1:
@@ -188,6 +188,10 @@ def prepare():
         return check(now, cfg)
     if os.getenv("MODE") == "live-test":
         count, slot = 1, "live"
+        day = now.astimezone(nb.IST).date().isoformat()
+        marker = tr.load_marker(hp.MARKER_PATH)
+        if f"{day}/live" in tr.load_marker(LEDGER).get("slots", {}) and marker.get("date") == day and marker.get("count") == 0:
+            slot = "retry"
     elif os.getenv("MODE") == "monid-check":
         count, slot = 1, "check"
     else:

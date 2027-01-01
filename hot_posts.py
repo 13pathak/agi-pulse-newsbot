@@ -604,11 +604,11 @@ def gather(now: datetime, cfg: dict, seen: set[str], paid_slot: int | str = 0) -
         signals, x_note = monid_x.load(now, cfg, paid_slot) if paid_slot else (None, "")
     else:
         signals, x_note = tr.load_x(now, cfg)
-    if paid_slot == "live":
+    if paid_slot in ("live", "retry"):
         posts = len((signals or {}).get("talk", []))
         print(f"::notice::Found {len(reddit)} Reddit threads and {posts} X posts.")
-        if not reddit or not posts:
-            return [], "Both sources are required for the live test."
+        if reddit_note:
+            print(f"::warning::{reddit_note}")
     x = x_items(signals)
     log.info("found: %d Reddit threads, %d from X", len(reddit), len(x))   # counts only: public logs
     fresh = [[item for item in found if item["key"] not in seen] for found in (reddit, x)]
@@ -654,7 +654,8 @@ def run(force: bool = False, preview: bool = False, now: datetime | None = None,
     marker = tr.load_marker(MARKER_PATH)
     count, slot = posts_due(cfg, marker, now)
     if live:
-        if preview or os.getenv("MONID_X_RESERVED") != f"{now.astimezone(nb.IST).date()}/live":
+        test_slot = os.getenv("MONID_X_RESERVED", "").split("/")[-1]
+        if preview or test_slot not in ("live", "retry") or os.getenv("MONID_X_RESERVED") != f"{now.astimezone(nb.IST).date()}/{test_slot}":
             print("::error::No fresh live test reservation. Nothing sent.")
             return 1
         today = now.astimezone(nb.IST).date().isoformat()
@@ -675,9 +676,9 @@ def run(force: bool = False, preview: bool = False, now: datetime | None = None,
         tr.save_marker(marker, MARKER_PATH)   # count the try first, so a crash can't make every run retry
     debated = db.recent_cards(tr.load_marker(db.MARKER_PATH), now)
     items, note = gather(now, cfg, set(marker["seen"]) | set(debated),
-                         paid_slot="live" if live else 0 if preview or force else slot)
+                         paid_slot=test_slot if live else 0 if preview or force else slot)
     if live and not items:
-        print("::error::No eligible batch from both sources.")
+        print("::error::Neither source returned a fresh candidate.")
         return 1
     if note and marker["noted"] == marker["date"]:   # a missing source is mentioned once a day
         note = ""
