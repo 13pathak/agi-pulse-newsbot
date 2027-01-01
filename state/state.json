@@ -904,20 +904,10 @@
   "fbe082c18bcc6e9f": "2027-01-01T16:31:04.602329+00:00",
   "916322e46c29fb64": "2027-01-01T16:31:04.602329+00:00",
   "953292800cf8febc": "2027-01-01T17:01:17.950973+00:00",
-  "99320bbb4101c813": "2027-01-01T17:01:17.950973+00:00"
+  "99320bbb4101c813": "2027-01-01T17:01:17.950973+00:00",
+  "876d8d407bebe6a0": "2027-01-01T17:15:51.202623+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic revokes SpaceX and Tesla access over model training",
-   "ts": "2026-12-30T17:01:36.515219+00:00",
-   "importance": 8,
-   "decision": 2.19,
-   "support": 0.9,
-   "post": "Anthropic revoked AI model access for SpaceX and Tesla after SpaceX staff covertly used its models to train competing products, according to The New York Times.",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
-   "category": "news"
-  },
   {
    "headline": "NSA advises urgent transition away from vulnerable encryption",
    "ts": "2026-12-31T02:15:58.208308+00:00",
@@ -4692,16 +4682,6 @@
   "takes": 15
  },
  "triage": {
-  "649b25d295bd1ba7": {
-   "imp": 0.19,
-   "ai": 0.31,
-   "ts": "2026-12-24T17:01:25.401279+00:00"
-  },
-  "8cc2e51c85ba6ede": {
-   "imp": 0.9,
-   "ai": 0.97,
-   "ts": "2026-12-24T17:01:25.401279+00:00"
-  },
   "a5389621ee4d406b": {
    "imp": 0.7,
    "ai": null,
@@ -19046,22 +19026,14 @@
    "imp": 0.04,
    "ai": 0.01,
    "ts": "2027-01-01T17:01:17.950973+00:00"
+  },
+  "876d8d407bebe6a0": {
+   "imp": 1.27,
+   "ai": null,
+   "ts": "2027-01-01T17:15:51.202623+00:00"
   }
  },
  "x_drafts": {
-  "b3b8da1f650cedd7": {
-   "headline": "Anthropic revokes SpaceX and Tesla access over model training",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
-   "post": "Anthropic revoked AI model access for SpaceX and Tesla after SpaceX staff covertly used its models to train competing products, according to The New York Times.",
-   "takes": [
-    "Anthropic cut off Claude API access for SpaceX staff over covert model distillation. Revoking API keys rarely stops a determined team once training datasets are already saved on local drives.",
-    "Anthropic revoked access after SpaceX staff used Claude outputs to train in-house models, which is a clear violation of API terms. What remains unproven is how much synthetic data SpaceX extracted before getting caught or whether any of it is still active.",
-    "How did Anthropic catch SpaceX staff using Claude to train competing AI models? Detecting subtle distillation queries across standard API accounts usually takes months of forensic log analysis."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-30T17:01:36.515219+00:00"
-  },
   "b99c0c1a0bc907d7": {
    "headline": "NSA advises urgent transition away from vulnerable encryption",
    "url": "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
