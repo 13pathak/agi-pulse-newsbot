@@ -1,7 +1,5 @@
 {
  "seen": {
-  "a47b7b6744a8a177": "2026-12-25T11:45:51.133165+00:00",
-  "1b5850d498be880a": "2026-12-25T11:45:51.133165+00:00",
   "c1091c55604d60f6": "2026-12-25T12:16:01.797477+00:00",
   "403d4bebf42bcbc2": "2026-12-25T12:31:23.361259+00:00",
   "d5444169b69de577": "2026-12-25T12:31:23.361259+00:00",
@@ -896,20 +894,12 @@
   "cdf2e25dcc0df3bc": "2027-01-01T11:15:46.373207+00:00",
   "a28f64f2a46b7b27": "2027-01-01T11:15:46.373207+00:00",
   "2a4c0f1be20f63cf": "2027-01-01T11:31:04.697732+00:00",
-  "ce2621cfdb8b98f0": "2027-01-01T11:45:44.959205+00:00"
+  "ce2621cfdb8b98f0": "2027-01-01T11:45:44.959205+00:00",
+  "dbca0d2dbeb0e050": "2027-01-01T12:01:12.430050+00:00",
+  "c425ecf7cb62b701": "2027-01-01T12:01:12.430050+00:00",
+  "88c8bc8318b43598": "2027-01-01T12:01:12.430050+00:00"
  },
  "covered": [
-  {
-   "headline": "Anthropic modifies Zero Data Retention policy for Claude Opus 5.6",
-   "ts": "2026-12-30T11:45:53.362306+00:00",
-   "importance": 8,
-   "decision": 1.94,
-   "support": 0.96,
-   "post": "Anthropic now stores Claude Opus 5.6 prompts and responses for 30 days by default despite Zero Data Retention agreements. The company states the retention is necessary to prevent targeted jailbreaks, espionage and data extortion.",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-   "category": "news"
-  },
   {
    "headline": "Alibaba launches Qwen-Image-3.5 combining generation and editing",
    "ts": "2026-12-30T12:01:22.991057+00:00",
@@ -4714,56 +4704,6 @@
   "takes": 12
  },
  "triage": {
-  "3968608b978d3657": {
-   "imp": 1.33,
-   "ai": 0.88,
-   "ts": "2026-12-24T11:45:52.222480+00:00"
-  },
-  "bae05d65c40f5a37": {
-   "imp": 0.37,
-   "ai": 0.4,
-   "ts": "2026-12-24T11:45:52.222480+00:00"
-  },
-  "d63861d855ba4888": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-24T11:45:52.222480+00:00"
-  },
-  "31360b52b1897200": {
-   "imp": 0.1,
-   "ai": 0.01,
-   "ts": "2026-12-24T11:45:52.222480+00:00"
-  },
-  "eaebf5fae610f51f": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-24T11:45:52.222480+00:00"
-  },
-  "3140288f287c6dd3": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-24T11:45:52.222480+00:00"
-  },
-  "063d29bf18e22098": {
-   "imp": 0.03,
-   "ai": 0.01,
-   "ts": "2026-12-24T11:45:52.222480+00:00"
-  },
-  "fbd0ec5828a1cac5": {
-   "imp": 0.02,
-   "ai": 0.01,
-   "ts": "2026-12-24T11:45:52.222480+00:00"
-  },
-  "6c8fab6f4e4ede57": {
-   "imp": 0.41,
-   "ai": 0.05,
-   "ts": "2026-12-24T11:45:52.222480+00:00"
-  },
-  "efab3b998240b258": {
-   "imp": 0.39,
-   "ai": 0.05,
-   "ts": "2026-12-24T11:45:52.222480+00:00"
-  },
   "ec3aab4dd015bcde": {
    "imp": 0.18,
    "ai": null,
@@ -19353,22 +19293,24 @@
    "imp": 0.02,
    "ai": 0.0,
    "ts": "2027-01-01T11:45:44.959205+00:00"
+  },
+  "dbca0d2dbeb0e050": {
+   "imp": 1.4,
+   "ai": null,
+   "ts": "2027-01-01T12:01:12.430050+00:00"
+  },
+  "c425ecf7cb62b701": {
+   "imp": 0.49,
+   "ai": null,
+   "ts": "2027-01-01T12:01:12.430050+00:00"
+  },
+  "88c8bc8318b43598": {
+   "imp": 0.4,
+   "ai": 0.71,
+   "ts": "2027-01-01T12:01:12.430050+00:00"
   }
  },
  "x_drafts": {
-  "124e8a9ddc1dcc52": {
-   "headline": "Anthropic modifies Zero Data Retention policy for Claude Opus 5.6",
-   "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-   "post": "Anthropic now stores Claude Opus 5.6 prompts and responses for 30 days by default despite Zero Data Retention agreements. The company states the retention is necessary to prevent targeted jailbreaks, espionage and data extortion.",
-   "takes": [
-    "Anthropic ending Zero Data Retention for Claude Opus 5.6 puts the new model under 30-day logging like Fable and Mythos, whereas Opus 5.5 keeps its exemption. That split makes upgrading a compliance headache for enterprise API users.",
-    "Anthropic extended default 30-day retention to Claude Opus 5.6 across cloud partners to stop jailbreaks, but hasn't shown who audits authorized employee access.",
-    "Anthropic rolling out 30-day data retention for Claude Opus 5.6 forces enterprise buyers handling regulated user data to restructure their applications or seek explicit policy exemptions."
-   ],
-   "lead": "take",
-   "photo": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_ZDR_opus56.png",
-   "ts": "2026-12-30T11:45:53.362306+00:00"
-  },
   "ca369f7b829cf52d": {
    "headline": "Alibaba launches Qwen-Image-3.5 combining generation and editing",
    "url": "https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing",
