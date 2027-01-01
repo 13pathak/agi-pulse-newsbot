@@ -1,19 +1,17 @@
 # X reader
 
-What's hot can also use **your own X timeline and the AI trends X shows you**. The X
-reader runs on your PC twice a day. It opens X in a browser window of its own, logged in
-to your account, reads Home and Explore like a person would, and keeps a short summary.
-The 18:00 What's hot run on GitHub Actions reads that summary:
+Half of [What's hot](HOT_POSTS.md) comes from **your own X timeline and the AI trends X shows
+you**. The X reader runs on your PC twice a day. It opens X in a browser window of its own,
+logged in to your account, reads Home and Explore like a person would, and keeps a short summary.
+What's hot, on GitHub Actions, reads that summary through the day:
 
-- **Links shared on your timeline** become candidates. A link shared by several accounts
-  you follow ranks higher.
-- **Hacker News and Hugging Face topics that are also on your timeline** are marked as
-  such, so Gemini knows people you follow are discussing them.
-- **What people are saying without a link**, and the **AI trends** X shows you, tell
-  Gemini what's hot on X today. They are context for the pick, not facts to post.
+- **Posts about AI** that people reacted to, with or without a link, become candidates. One shared
+  by several accounts you follow says so.
+- **The AI trends X shows you** are joined to the posts about them. A trend alone is only a
+  headline, so it is never a topic by itself.
 
-The posts themselves are still written from the linked page, never from a post alone. A
-link whose page can't be read is skipped, just like a Hacker News title.
+On Home it reads Following and For you, and up to two lists or communities you pinned there. To
+steer what you get, pin a good AI list to your Home on X.
 
 The reader is read-only: it never posts, likes, follows or sends messages.
 
@@ -35,8 +33,8 @@ changes things.
   fixed paths through the data. If X moves things around so that nothing is found, the
   run says so (see Troubleshooting) instead of quietly sending nothing.
 - **Little, like a person.**
-  - It reads twice a day at random minutes, scrolling a few screens of each Home tab and
-    two Explore pages, for about two minutes.
+  - It reads twice a day at random minutes, scrolling a few screens of Home's tabs and
+    two Explore pages, for one to two minutes.
   - The window is a normal one, placed off screen. A headless browser is easier for a
     site to tell apart from a person.
   - It doesn't announce itself as automated.
@@ -55,8 +53,8 @@ learn the topic.
 A summary of at most 40 KB. It holds:
 
 - up to 25 links, each with how many accounts shared it, their handles, like and repost
-  counts, and a 200-character snippet;
-- up to 10 snippets of AI posts without a link;
+  counts, and up to 700 characters of the post;
+- up to 30 AI posts without a link, cut the same way;
 - up to 15 AI trends.
 
 Posts from protected accounts and ads are left out. The summary is stored in two places:
@@ -64,8 +62,8 @@ Posts from protected accounts and ads are left out. The summary is stored in two
 - **On your PC:** `%LOCALAPPDATA%\agi-pulse-newsbot\x_signals.json`.
 - **On GitHub:** the repository secret **X_SIGNALS**. Secrets are encrypted, and GitHub
   masks them in the public run logs. What's hot logs only counts from it and never
-  writes it into `state/`. As with every topic, the link of a topic it sends is
-  remembered in the public `state/trending.json`.
+  writes it into `state/`. The link of a post behind a topic it sends is saved there without the
+  author's handle.
 
 The browser profile holds the X login. It lives in `%LOCALAPPDATA%\agi-pulse-newsbot\x-profile`,
 outside the OneDrive folder, so it never syncs to the cloud. It's never uploaded anywhere.
@@ -101,15 +99,22 @@ To read and upload now: `python x_signals.py`. To stop:
 
 ## When the PC is off
 
-X data older than `x_max_age_hours` (14) is ignored. What's hot is then made from Hacker
-News and Hugging Face as before, and the message says when the reader last read X.
+X data older than `x_max_age_hours` (20) is ignored. What's hot then comes from Reddit alone,
+and once a day a message says when the reader last read X.
 After a failed read, the last good read from the past day is kept and the problem is
 noted.
 
+## When X changes its pages
+
+It has happened once. Between 9 and 12 December 2026 X moved its data from `x.com/i/api/…` to
+`api.x.com/graphql/…` and changed a post's shape (text in `details`, counts in `counts`). The
+reader found nothing until 2 January 2027. `page_data` and `read_post` in `x_signals.py` are the
+two places to look: both the old and the new form are read.
+
 ## Troubleshooting
 
-What's hot shows the reader's problems at the top of its message. When there's nothing
-to send that day, they come as a short message of their own.
+What's hot mentions the reader's problems once a day, under a topic or as a short message of
+their own.
 
 | Message | What to do |
 |---|---|

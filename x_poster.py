@@ -281,7 +281,8 @@ def manual_rows(draft: dict, status: list[dict]) -> list[list[dict]]:
         return [status, *[posts[i:i + 2] for i in range(0, len(posts), 2)],
                 [{"text": "📖 Read article", "url": draft["url"]}]]
     takes = {"posts": [{"text": t} for t in draft["takes"]]} if draft.get("takes") else None
-    return [status, *newsbot.thread_buttons(draft["post"], takes, draft.get("lead", "take"), draft["url"])]
+    return [status, *newsbot.thread_buttons(draft["post"], takes, draft.get("lead", "take"), draft["url"],
+                                             link_label=draft.get("link_label") or "📖 Read article")]
 
 
 # What a topic's row shows once the poster is done with it (labels as in run's finish calls).
@@ -621,7 +622,8 @@ def run(now: datetime | None = None, config_path: Path = newsbot.CONFIG_PATH,
     pushed = push(f"x poster: posted {key}")
     on_x = [{"text": "✅ On X ↗", "url": post_link(tweet_id)}]
     telegram.buttons(tap.get("message_id"), trending_rows(key, on_x, drafts, posts, taps)
-                     if draft.get("kind") == "trending" else [on_x, [{"text": "📖 Read article", "url": draft["url"]}]])
+                     if draft.get("kind") == "trending" else
+                     [on_x, [{"text": draft.get("link_label") or "📖 Read article", "url": draft["url"]}]])
     telegram.say(f"✅ <b>Posted on X</b>: <i>{esc(draft['headline'])}</i>{reply_note}\n"
                  + today_line(today_counts(now, s, book_path, events_dir)),
                  [[{"text": "Open on X ↗", "url": post_link(tweet_id)}]], quiet=not reply_note)

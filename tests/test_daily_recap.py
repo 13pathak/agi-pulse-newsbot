@@ -95,7 +95,14 @@ def test_video_caption_and_draft_message_escape_html():
     assert "Today &amp; tomorrow" in message and 'href="https://x.test/?a=1&amp;b=2"' in message
 
 
-def test_due_flag_needs_enough_stories(tmp_path, monkeypatch):
+@pytest.fixture
+def switched_on(monkeypatch):
+    """The live settings have the recap off since the bot stopped sending news."""
+    config = nb.load_config()
+    monkeypatch.setattr(nb, "load_config", lambda: {**config, "recap": {**config["recap"], "enabled": True}})
+
+
+def test_due_flag_needs_enough_stories(tmp_path, monkeypatch, switched_on):
     state = tmp_path / "state.json"
     marker = tmp_path / "recap.json"
     monkeypatch.setattr(dr, "RECAP_PATH", marker)
@@ -111,7 +118,7 @@ def test_due_flag_needs_enough_stories(tmp_path, monkeypatch):
 
 
 @pytest.fixture
-def sending(tmp_path, monkeypatch):
+def sending(tmp_path, monkeypatch, switched_on):
     """main() with the clock fixed, rendering and Telegram faked."""
     import podcast_clips as pc
     state, marker = tmp_path / "state.json", tmp_path / "recap.json"

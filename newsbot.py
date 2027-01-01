@@ -1822,7 +1822,7 @@ def x_today_line(config: dict, now: datetime) -> str:
 
 
 def thread_buttons(post: str, takes: dict | None, lead: str, url: str,
-                   queue_key: str = "") -> list[list[dict]]:
+                   queue_key: str = "", link_label: str = "📖 Read article") -> list[list[dict]]:
     """Post buttons for whatever is post 1, then Read article. An X posting link opens a
     new post, so only post 1 gets buttons; replies are copied from the message.
     With `queue_key` (X posting is on, X_POSTER.md), a first row of Queue buttons hands
@@ -1832,7 +1832,7 @@ def thread_buttons(post: str, takes: dict | None, lead: str, url: str,
                  for letter, t in zip("ABCDEFGH", takes["posts"])]
     else:
         first = [{"text": "✅ Post 1/ on X" if takes else "✅ Post on X", "url": intent_url(post)}]
-    rows = [first, [{"text": "📖 Read article", "url": url}]]
+    rows = [first, [{"text": link_label, "url": url}]]
     if queue_key:
         rows.insert(0, queue_row(queue_key, queue_letters(takes)))
     return rows

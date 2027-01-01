@@ -85,7 +85,7 @@ settings:
 # Daily recap video (DAILY_RECAP.md): the strongest stories delivered since the last recap,
 # as one silent, captioned video sent to Telegram with a ready-made X post.
 recap:
-  enabled: true
+  enabled: false           # off since 2 Jan 2027: it is made from delivered news, and the bot sends none
   at_ist: "21:00"          # sent by the first news run at or after this time (IST); 21:00 IST is US morning
   stories: 5               # stories in the video, best first
   min_stories: 3           # fewer delivered since the last recap: wait for more (retried each run that day)
@@ -97,7 +97,7 @@ recap:
 # Arena leaderboards (ARENA.md): when a model takes first place on one of these boards for the
 # first time, a story joins the news queue. Arena publishes its rankings as free data.
 arena:
-  enabled: true
+  enabled: false           # off since 2 Jan 2027: its stories joined the news queue, and the bot sends no news
   boards:                  # board: importance (1-10) of a new leader; below min_importance it is never sent
     text_style_control: 8  # Arena's main text board
     webdev: 8              # code
@@ -160,21 +160,24 @@ pc_downloads:
   enabled: true            # false = GitHub downloads by itself, with the YT_COOKIES secret
   wait_hours: 12           # PC off for longer: you get the post and a link instead of a clip
 
-# What's hot (TRENDING.md): once a day, the AI topics tech people are discussing on
-# Hacker News and Hugging Face (and Reddit, with a Monid key), with posts written from
-# each topic's page.
-trending:
+# What's hot (HOT_POSTS.md): about 12 posts a day on what people are talking about in AI, from
+# Reddit and X only. One topic is one Telegram message, with three posts written from what
+# people said. Reddit needs the MONID_API_KEY secret, X the reader on your PC (X_READER.md).
+hot_posts:
   enabled: true
-  at_ist: "18:00"          # sent by the first news run at or after this time (IST)
-  topics: 3                # at most; Gemini may pick fewer, or none on a quiet day
-  hn_min_points: 60        # Hacker News stories need at least this many points
-  x_signals: true          # use what the X reader on your PC saw (X_READER.md); false = ignore it
-  x_max_age_hours: 14      # older X data is ignored and the message says so
-  # Reddit, through Monid's free tier: needs the MONID_API_KEY secret (TRENDING.md). One
-  # free call per subreddit a day; without the key, Reddit is simply left out.
+  per_day: 12
+  # A share of them goes out at each time (IST), here 2. Gemini's free daily limit resets at
+  # 13:30 in winter and 12:30 in summer, so most are written soon after it, by the better models.
+  times_ist: ["08:30", "11:00", "13:45", "16:00", "18:30", "21:00"]
   reddit: true
-  reddit_min_score: 100    # upvotes a hot post needs to count
-  reddit_subreddits: [LocalLLaMA, MachineLearning, OpenAI, ClaudeAI, singularity]
+  reddit_min_score: 100        # a thread counts with this many upvotes ...
+  reddit_min_comments: 50      # ... or this many comments
+  reddit_max_age_hours: 30
+  # One free call each, at every time above: 12 x 6 = 72 of Monid's 200 a day.
+  reddit_subreddits: [LocalLLaMA, ClaudeAI, OpenAI, ChatGPT, singularity, MachineLearning,
+                      artificial, GeminiAI, ChatGPTCoding, cursor, AI_Agents, StableDiffusion]
+  x_signals: true              # what the X reader on your PC saw; false = Reddit only
+  x_max_age_hours: 20          # older X data is ignored, and a message says so once a day
 
 # Debates (DEBATES.md), a pilot since 27 Dec 2026: once a day, up to three arguments people are
 # having about AI on Hacker News and Reddit, each its own Telegram message. Tap a side, or reply

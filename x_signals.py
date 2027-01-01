@@ -62,6 +62,8 @@ SECRET = "X_SIGNALS"
 VERSION = 1
 MAX_POST_AGE = timedelta(hours=36)      # older posts aren't "what people are talking about"
 MAX_BYTES = 40_000                      # GitHub secrets hold at most 48 KB
+TEXT_CHARS = 700                        # of a post's text: hot_posts.py writes from it
+TALK = 30                               # posts without a link that are kept
 LOGIN_WAIT = 600                        # seconds the login window waits for you
 NON_LINKS = re.compile(r"^(?:[\w-]+\.)*(?:x\.com|twitter\.com|t\.co|pic\.twitter\.com|pbs\.twimg\.com)$", re.I)
 TECH_CONTEXT = re.compile(r"\b(tech\w*|science|ai|artificial intelligence|computing|programming|software)\b", re.I)
@@ -91,8 +93,12 @@ def first(node, key: str):
     return None
 
 
+# A post's text, time and counts are in `legacy` in X's older page data, and since December 2026
+# in `details` and `counts` (X then renamed a few more keys). Both are read.
+
 def is_post(d: dict) -> bool:
-    return bool(d.get("rest_id")) and isinstance(d.get("legacy"), dict) and "full_text" in d["legacy"]
+    return bool(d.get("rest_id")) and any(isinstance(d.get(part), dict) and "full_text" in d[part]
+                                          for part in ("details", "legacy"))
 
 
 def to_int(value) -> int:
@@ -104,26 +110,32 @@ def to_int(value) -> int:
 
 def post_time(raw) -> str:
     try:
+        if isinstance(raw, (int, float)) and not isinstance(raw, bool):   # milliseconds
+            return datetime.fromtimestamp(raw / 1000, timezone.utc).isoformat()
+    except (ValueError, OverflowError, OSError):
+        return ""
+    try:
         return datetime.strptime(str(raw), "%a %b %d %H:%M:%S %z %Y").astimezone(timezone.utc).isoformat()
     except ValueError:
         return ""
 
 
 def read_post(d: dict) -> dict:
-    legacy, user_node = d["legacy"], d.get("core") or {}
+    legacy, details, user_node = d.get("legacy") or {}, d.get("details") or {}, d.get("core") or {}
+    counts = {**legacy, **(d.get("counts") or {})}
     user = next((u for u in walk(user_node) if u.get("screen_name")), {})
     note = d.get("note_tweet") or {}    # long posts keep their full text here
     text = first(note, "text") if note else None
-    links = [u["expanded_url"] for u in walk([legacy.get("entities"), note])
+    links = [u["expanded_url"] for u in walk([legacy.get("entities"), d.get("url_entities"), note])
              if isinstance(u.get("expanded_url"), str)]
     return {"id": str(d["rest_id"]), "handle": str(user.get("screen_name") or ""),
             "protected": first(user_node, "protected") is True,
-            "text": str(text if isinstance(text, str) else legacy.get("full_text") or ""),
+            "text": str(text if isinstance(text, str) else details.get("full_text") or legacy.get("full_text") or ""),
             "links": list(dict.fromkeys(links)),
-            "likes": to_int(legacy.get("favorite_count")), "reposts": to_int(legacy.get("retweet_count")),
-            "replies": to_int(legacy.get("reply_count")), "quotes": to_int(legacy.get("quote_count")),
+            "likes": to_int(counts.get("favorite_count")), "reposts": to_int(counts.get("retweet_count")),
+            "replies": to_int(counts.get("reply_count")), "quotes": to_int(counts.get("quote_count")),
             "views": to_int((d.get("views") or {}).get("count")),
-            "at": post_time(legacy.get("created_at")), "sharers": set()}
+            "at": post_time(details.get("created_at_ms") or legacy.get("created_at")), "sharers": set()}
 
 
 def is_trend(d: dict) -> bool:
@@ -137,7 +149,7 @@ def read_trend(d: dict) -> dict:
     meta = d.get("trend_metadata") or d.get("trendMetadata") or {}
     posts = meta.get("meta_description") or meta.get("metaDescription") or ""
     context = meta.get("domain_context") or meta.get("domainContext") or ""
-    return {"name": d["name"].strip(), "posts": str(posts), "context": str(context), "hook": ""}
+    return {"name": d["name"].strip(), "posts": str(posts), "context": str(context), "hook": "", "id": ""}
 
 
 def is_story(d: dict) -> bool:
@@ -150,7 +162,8 @@ def is_story(d: dict) -> bool:
 def read_story(d: dict) -> dict:
     core, count = d["core"], to_int(d.get("post_count"))
     return {"name": core["name"].strip(), "posts": f"{count:,} posts" if count else "",
-            "context": str(core.get("category") or ""), "hook": snippet(str(core.get("hook") or ""), 240)}
+            "context": str(core.get("category") or ""), "hook": snippet(str(core.get("hook") or ""), 240),
+            "id": str(d.get("rest_id") or "")}
 
 
 def add_trend(trends: dict, trend: dict) -> None:
@@ -166,10 +179,11 @@ def add_trend(trends: dict, trend: dict) -> None:
 
 def parse(responses: list[dict]) -> dict:
     """Posts and trends from captured responses ({"op": name, "data": json}). A post
-    seen on a Home timeline is marked `home`; reposts add the reposter as a sharer."""
+    seen on a Home timeline or a list or community pinned there is marked `home`; reposts add the reposter as a sharer."""
     posts, trends, ads = {}, {}, set()
     for response in responses:
-        home = "home" in str(response.get("op") or "").casefold()
+        op = str(response.get("op") or "").casefold()
+        home = "home" in op or ("timeline" in op and ("list" in op or "community" in op))
         for d in walk(response.get("data")):
             if "promotedMetadata" in d:        # an ad and everything inside it
                 ads.update(str(p["rest_id"]) for p in walk(d) if is_post(p))
@@ -180,7 +194,8 @@ def parse(responses: list[dict]) -> dict:
             if not is_post(d):
                 continue
             post = read_post(d)
-            repost_of = d["legacy"].get("retweeted_status_result")
+            legacy = d.get("legacy") or {}
+            repost_of = legacy.get("retweeted_status_results") or legacy.get("retweeted_status_result")
             if repost_of:                       # the original is walked on its own
                 original = next((p for p in walk(repost_of) if is_post(p)), None)
                 if original and post["handle"]:
@@ -258,7 +273,7 @@ def distil(parsed: dict, now: datetime) -> dict:
                        "likes": sum(p["likes"] for p in group["posts"]),
                        "reposts": sum(p["reposts"] for p in group["posts"]),
                        "replies": sum(p["replies"] for p in group["posts"]),
-                       "snippet": snippet(top["text"]), "post": f"https://x.com/{top['handle']}/status/{top['id']}",
+                       "snippet": snippet(top["text"], TEXT_CHARS), "post": f"https://x.com/{top['handle']}/status/{top['id']}",
                        "at": max((p["at"] for p in group["posts"]), default=""),
                        "score": sum(attention(p) for p in group["posts"]) + 300 * (shares - 1)})
     shared.sort(key=lambda item: -item["score"])
@@ -271,9 +286,10 @@ def distil(parsed: dict, now: datetime) -> dict:
     return {"v": VERSION, "at": now.isoformat(), "status": "ok" if posts else "empty",
             "note": note if posts else "X's pages loaded but no posts were found in them: X may have changed its page data.",
             "links": shared[:25],
-            "talk": [{"handle": p["handle"], "snippet": snippet(p["text"]), "likes": p["likes"],
-                      "reposts": p["reposts"], "post": f"https://x.com/{p['handle']}/status/{p['id']}"}
-                     for p in talk[:10]],
+            "talk": [{"handle": p["handle"], "snippet": snippet(p["text"], TEXT_CHARS), "likes": p["likes"],
+                      "reposts": p["reposts"], "replies": p["replies"], "at": p["at"],
+                      "post": f"https://x.com/{p['handle']}/status/{p['id']}"}
+                     for p in talk[:TALK]],
             "trends": trends[:15],
             "counts": {"posts": len(posts), "timeline": len(timeline), "trends_seen": len(parsed["trends"]),
                        "ads_left_out": parsed.get("ads", 0)}}
@@ -357,6 +373,15 @@ def scroll(page, times: int) -> None:
         pause(page, 1.2, 3.2)
 
 
+def page_data(url: str) -> bool:
+    """Is this one of X's own data calls? X moved them from x.com/i/api/... to api.x.com by
+    12 December 2026, and the reader, which knew only the old address, found nothing for weeks."""
+    parts = urlsplit(url)
+    host = parts.netloc.casefold()
+    ours = host in ("x.com", "twitter.com") or host.endswith((".x.com", ".twitter.com"))
+    return ours and ("/graphql/" in parts.path or "/i/api/" in parts.path)
+
+
 def op_name(url: str) -> str:
     """"HomeLatestTimeline" from .../graphql/<id>/HomeLatestTimeline?variables=..."""
     path = urlsplit(url).path
@@ -384,8 +409,18 @@ def click_tab(page, name: str) -> bool:
     return False
 
 
+def pinned_tabs(page) -> list[str]:
+    """The names of the lists (or communities) pinned next to For you and Following, at most two."""
+    try:
+        names = [name.strip() for name in page.get_by_role("tab").all_inner_texts()]
+    except Exception as e:
+        log.info("no tabs read: %s", type(e).__name__)
+        return []
+    return [name for name in names if name and name.casefold() not in ("for you", "following")][:2]
+
+
 def collect(visible: bool = False) -> tuple[str, list[dict]]:
-    """Reads Home (For you and Following) and Explore. Returns a status ("ok",
+    """Reads Home (For you, Following and pinned tabs) and Explore. Returns a status ("ok",
     "logged_out" or "locked") and the captured responses."""
     from playwright.sync_api import sync_playwright
 
@@ -393,7 +428,7 @@ def collect(visible: bool = False) -> tuple[str, list[dict]]:
 
     def keep(response):
         try:
-            if "/i/api/" in response.url and response.request.resource_type in ("xhr", "fetch"):
+            if page_data(response.url) and response.request.resource_type in ("xhr", "fetch"):
                 captured.append({"op": op_name(response.url), "data": response.json()})
         except Exception:     # not JSON, or the page moved on: nothing to keep
             pass
@@ -411,7 +446,8 @@ def collect(visible: bool = False) -> tuple[str, list[dict]]:
                 return status, []
             log.info("navigator.webdriver: %s", page.evaluate("navigator.webdriver"))
             scroll(page, random.randint(4, 6))
-            for tab in ("Following", "For you"):
+            # Following, then the lists or communities pinned to Home; without one, For you again.
+            for tab in ("Following", *(pinned_tabs(page) or ["For you"])):
                 if click_tab(page, tab):
                     pause(page, 3, 5)
                     scroll(page, random.randint(4, 6))

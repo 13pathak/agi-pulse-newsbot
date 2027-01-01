@@ -1,16 +1,16 @@
 name: AGI Pulse NewsBot
 
 on:
-  # Runs are started every 30 min (:07 and :37) by an outside timer on cron-job.org
+  # Runs are started about every 15 min by an outside timer on cron-job.org
   # through the API below; GitHub's own schedule skipped most runs.
   workflow_dispatch:          # cron-job.org timer + "Run workflow" button
     inputs:
       # A detail pack for one link is its own workflow now: telegram.yml.
       mode:
-        description: "normal / dry-run / check-feeds / inspect-candidates / check-podcasts / check-demos / recap-now / trending-now / debates-now"
+        description: "normal / dry-run (prints posts, sends nothing) / hot-now / debates-now / check-podcasts / check-demos"
         default: normal
         type: choice
-        options: [normal, dry-run, check-feeds, inspect-candidates, check-podcasts, check-demos, recap-now, trending-now, debates-now]
+        options: [normal, dry-run, hot-now, debates-now, check-podcasts, check-demos]
 
 permissions:
   contents: write   # lets the bot save state/state.json back to the repo
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 48   # 20 + the Arena, launch demos, PC downloads, daily recap, what's hot and debates steps; a timeout would skip Save state
+    timeout-minutes: 32   # every step's own limit added up; a timeout here would skip Save state
     steps:
       # The branch as it is now, not as it was when this run was queued: a run that waited
       # must see what the runs before it sent, or it sends a story twice and can't save.
@@ -36,11 +36,12 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      - run: pip install -r requirements.txt
+      - id: setup
+        run: pip install -r requirements.txt
 
       - name: Start the X poster
         # Posts the next thread you queued in Telegram, if one is due (X_POSTER.md). Its own
-        # workflow, so a slow news run never delays a post. Off until x_posting.enabled.
+        # workflow, so a slow run never delays a post. Off until x_posting.enabled.
         if: ${{ github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' }}
         continue-on-error: true
         env:
@@ -48,57 +49,10 @@ jobs:
         run: |
           if python x_poster.py --enabled; then gh workflow run x_post.yml -f action=post; fi
 
-      - name: Arena leaderboards
-        # A new number one on Arena joins the news queue, so "Run bot" can send it (ARENA.md).
-        # Never fails the news run or keeps its state from being saved.
-        if: ${{ github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' }}
-        continue-on-error: true
-        timeout-minutes: 4
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # only to compare a story with ones already sent
-        run: python arena_watch.py
-
-      - name: Run bot
-        id: run_bot
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}   # optional: fallback when Gemini is busy
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: |
-          case "${{ github.event.inputs.mode }}" in
-            check-podcasts) exit 0 ;;   # handled by the podcast watchlist step
-            check-demos) exit 0 ;;      # handled by the launch demos step
-            recap-now)   exit 0 ;;      # handled by the daily recap step
-            trending-now) exit 0 ;;     # handled by the what's hot step
-            debates-now) exit 0 ;;      # handled by the debates step
-            dry-run)     python newsbot.py --dry-run ;;
-            check-feeds) python newsbot.py --check-feeds ;;
-            inspect-candidates) python newsbot.py --inspect-candidates ;;
-            *)           python newsbot.py ;;
-          esac
-
-      - name: Detail packs for official stories
-        # Follow-ups for drafts just delivered from official sources (ARTICLE_DETAILS.md).
-        # A failure here must not stop the state from being saved or fail the news run.
-        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '') }}
-        continue-on-error: true
-        # Room to wait out a busy Gemini and retry in this run (article_details.py
-        # RETRY_WAITS), but never let a slow pack keep the state from being saved.
-        timeout-minutes: 9
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}   # optional: fallback when Gemini is busy
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: python article_details.py --queue
-
       - name: Podcast watchlist
         # New AI episodes from podcasts.yaml start the clip workflow (PODCAST_MOMENTS.md).
         # Never fails the news run or keeps its state from being saved.
-        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'check-podcasts') }}
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'check-podcasts') }}
         continue-on-error: true
         timeout-minutes: 4
         env:
@@ -115,54 +69,34 @@ jobs:
             python podcast_watch.py
           fi
 
-      - name: Daily recap video
-        # Once a day, at or after recap.at_ist in config.yaml (DAILY_RECAP.md). The video tools
-        # are installed only when a recap is due. Never fails the news run or keeps its state
-        # from being saved. "recap-now" sends one at once and remembers nothing.
-        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'recap-now') }}
-        continue-on-error: true
-        timeout-minutes: 6
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          if [ "${{ github.event.inputs.mode }}" = "recap-now" ]; then
-            force=--force
-          elif ! python daily_recap.py --due; then
-            exit 0
-          fi
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
-          pip install -r requirements-recap.txt
-          time python daily_recap.py ${force:-}
-
       - name: What's hot
-        # Once a day, at or after trending.at_ist in config.yaml (TRENDING.md). Never fails
-        # the news run or keeps its state from being saved. "trending-now" sends one at once.
-        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'trending-now') }}
+        # About 12 posts a day from Reddit and X, a few at each time in hot_posts.times_ist in
+        # config.yaml (HOT_POSTS.md). Never fails the run or keeps its state from being saved.
+        # "hot-now" sends a batch at once; "dry-run" prints one in the log and saves nothing.
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'hot-now' || github.event.inputs.mode == 'dry-run') }}
         continue-on-error: true
-        timeout-minutes: 6
+        timeout-minutes: 10
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}   # optional: fallback when Gemini is busy
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-          # Optional: what the X reader on your PC saw on your timeline (X_READER.md). A secret,
-          # not a variable: variables are printed in the public run log, secrets are masked.
+          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}         # Reddit, through Monid's free tier
+          # What the X reader on your PC saw on your timeline (X_READER.md). A secret, not a
+          # variable: variables are printed in the public run log, secrets are masked.
           X_SIGNALS: ${{ secrets.X_SIGNALS }}
-          # Optional: a Monid key for the top posts in AI subreddits (TRENDING.md).
-          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
         run: |
-          if [ "${{ github.event.inputs.mode }}" = "trending-now" ]; then
-            python trending.py --force
-          elif python trending.py --due; then
-            python trending.py
-          fi
+          case "${{ github.event.inputs.mode }}" in
+            hot-now) python hot_posts.py --force ;;
+            dry-run) python hot_posts.py --preview ;;
+            *)       if python hot_posts.py --due; then python hot_posts.py; fi ;;
+          esac
 
       - name: Launch demos
         # New demo videos from the channels in config.yaml start a clip run (LAUNCH_DEMOS.md).
         # Never fails the news run or keeps its state from being saved.
-        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'check-demos') }}
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'check-demos') }}
         continue-on-error: true
         timeout-minutes: 4
         env:
@@ -183,7 +117,7 @@ jobs:
 
       - name: PC downloads
         # Jobs your PC never got to are finished without a video (PC_DOWNLOADS.md).
-        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '') }}
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '') }}
         continue-on-error: true
         timeout-minutes: 2
         env:
@@ -194,7 +128,7 @@ jobs:
         # Once a day, at or after debates.at_ist in config.yaml (DEBATES.md). Last before Save
         # state, so a tap on a card soon finds it saved. Never fails the news run or keeps its
         # state from being saved. "debates-now" sends new cards at once.
-        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'debates-now') }}
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'debates-now') }}
         continue-on-error: true
         timeout-minutes: 6
         env:
@@ -213,7 +147,7 @@ jobs:
 
       - name: Save state
         # Keep queued drafts and successful deliveries even if a later send fails.
-        if: ${{ !cancelled() && steps.run_bot.outcome != 'skipped' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'trending-now' || github.event.inputs.mode == 'debates-now') }}
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' && (github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event.inputs.mode == 'hot-now' || github.event.inputs.mode == 'debates-now') }}
         run: |
           git config user.name  "agi-pulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -222,7 +156,7 @@ jobs:
           git add state/podcasts.json 2>/dev/null || true
           git add state/demos.json 2>/dev/null || true
           git add state/recap.json 2>/dev/null || true
-          git add state/trending.json 2>/dev/null || true
+          git add state/hot_posts.json 2>/dev/null || true
           git add state/debates.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "no state change"

@@ -402,11 +402,6 @@ def test_every_configured_board_has_a_name_and_can_reach_the_queue():
     assert all(config["settings"]["min_importance"] <= score <= 10 for score in boards.values())
 
 
-def test_the_workflow_runs_it_before_the_news_bot_and_saves_its_state():
-    steps = yaml.safe_load((ROOT / ".github/workflows/newsbot.yml").read_text(encoding="utf-8"))["jobs"]["run"]["steps"]
-    by_name = {step.get("name"): n for n, step in enumerate(steps)}
-    arena = steps[by_name["Arena leaderboards"]]
-    assert by_name["Arena leaderboards"] < by_name["Run bot"]
-    assert arena["continue-on-error"] is True and arena["timeout-minutes"] <= 5
-    assert "state/arena.json" in steps[by_name["Save state"]]["run"]
-    assert json.dumps(arena).count("TELEGRAM") == 0
+def test_it_is_off_and_not_run_while_the_bot_sends_no_news():
+    assert aw.settings(yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8")))["enabled"] is False
+    assert "arena_watch.py" not in (ROOT / ".github/workflows/newsbot.yml").read_text(encoding="utf-8")

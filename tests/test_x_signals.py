@@ -234,6 +234,43 @@ def test_check_prints_and_uploads_nothing(reader, monkeypatch, capsysbinary):
     assert reader == [] and b"openai.test" in capsysbinary.readouterr().out
 
 
+def post_2027(id_, handle, text, links=(), likes=0, **legacy):
+    """A post as X's pages load it since December 2026: text in `details`, counts in `counts`."""
+    return {"__typename": "Tweet", "rest_id": id_, "core": user(handle),
+            "details": {"full_text": text, "created_at_ms": int((NOW - timedelta(hours=3)).timestamp() * 1000)},
+            "counts": {"favorite_count": likes, "retweet_count": 12, "reply_count": 99, "quote_count": 3},
+            "url_entities": [{"__typename": "UrlsEntity", "expanded_url": link} for link in links],
+            "views": {"count": "43452"}, "legacy": {"lang": "en", "entities": {}, **legacy}}
+
+
+def test_posts_in_xs_new_data_shape_are_read():
+    original = post_2027("21", "maker", "Our new open LLM is out", ["https://lab.test/llm?utm_source=x"], likes=700)
+    parsed = xs.parse([{"op": "HomeTimeline", "data": home(
+        entry(original), entry(post_2027("22", "fan", "RT @maker", retweeted_status_results={"result": original})),
+        entry(post_2027("23", "brand", "Buy our AI"), promoted=True))}])
+    posts = {p["id"]: p for p in parsed["posts"]}
+    assert list(posts) == ["21"] and parsed["ads"] == 1
+    post_ = posts["21"]
+    assert (post_["likes"], post_["replies"], post_["views"]) == (700, 99, 43452) and post_["sharers"] == {"fan"}
+    assert post_["at"].startswith("2026-12-05T10:00") and post_["links"] == ["https://lab.test/llm?utm_source=x"]
+
+
+def test_a_pinned_community_counts_as_your_timeline():
+    talk = {"op": "communityTimelineRankedQuery", "data": home(entry(post_2027("31", "dev", "This LLM is slow", likes=5)))}
+    follow = {"op": "whoToFollowListQuery", "data": home(entry(post_2027("32", "ad", "An LLM for you", likes=5)))}
+    assert {p["id"]: p["home"] for p in xs.parse([talk, follow])["posts"]} == {"31": True, "32": False}
+
+
+@pytest.mark.parametrize("url, ours", [
+    ("https://api.x.com/graphql/AbC-1_d/HomeTimeline?variables=%7B%7D", True),
+    ("https://x.com/i/api/graphql/AbC/HomeTimeline", True),
+    ("https://api.x.com/1.1/hashflags.json", False),
+    ("https://notx.com/graphql/AbC/HomeTimeline", False),
+    ("https://grok.com/graphql/AbC/HomeTimeline", False)])
+def test_only_xs_own_data_calls_are_kept(url, ours):
+    assert xs.page_data(url) is ours
+
+
 # ───────────────────────── What's hot ─────────────────────────
 
 def signals(hours_ago=2, **extra):
