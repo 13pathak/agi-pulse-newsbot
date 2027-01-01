@@ -344,7 +344,7 @@ TOPIC
 {topic}
 
 Return one JSON object, in exactly this shape:
-{{"summary": "...", "posts": [{{"text": "draft post"}}], "check": "the claim in these posts most worth verifying, as a plain statement, max 200 chars"}}
+{{"summary": "...", "posts": [{{"text": "first post"}}, {{"text": "second post"}}, ... {count} in all], "check": "the claim in these posts most worth verifying, as a plain statement, max 200 chars"}}
 
 SUMMARY (for the owner only, at most 350 characters)
 - Two or three plain sentences: what set it off, what most people are saying, and where they
