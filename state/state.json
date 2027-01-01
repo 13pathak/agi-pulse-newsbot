@@ -1,8 +1,5 @@
 {
  "seen": {
-  "403d4bebf42bcbc2": "2026-12-25T12:31:23.361259+00:00",
-  "d5444169b69de577": "2026-12-25T12:31:23.361259+00:00",
-  "c201ae1a8c4e2caa": "2026-12-25T12:31:23.361259+00:00",
   "54b5490e5ea22f60": "2026-12-25T12:45:47.335543+00:00",
   "d0a4efe35006b2ed": "2026-12-25T12:45:47.335543+00:00",
   "d9fba0d607caf306": "2026-12-25T13:01:19.096560+00:00",
@@ -899,20 +896,10 @@
   "88c8bc8318b43598": "2027-01-01T12:01:12.430050+00:00",
   "5085c481458e89d5": "2027-01-01T12:15:46.421265+00:00",
   "04a734930822ee9a": "2027-01-01T12:31:03.586357+00:00",
-  "5086f69fb0e2f974": "2027-01-01T12:31:03.586357+00:00"
+  "5086f69fb0e2f974": "2027-01-01T12:31:03.586357+00:00",
+  "eac5cae47b34c90a": "2027-01-01T12:45:45.973426+00:00"
  },
  "covered": [
-  {
-   "headline": "RoboSense launches SC1 spatial camera for embodied AI",
-   "ts": "2026-12-30T12:31:15.094600+00:00",
-   "importance": 7,
-   "decision": 1.24,
-   "support": 0.98,
-   "post": "RoboSense released the SC1 native RGB-D spatial camera for embodied AI training and humanoid robots. The device integrates a self-developed SPAD-SoC chip to supply synchronized 30 Hz color and depth data at 5 mm accuracy.",
-   "source": "36Kr",
-   "url": "https://36kr.com/p/4134662244574726?f=rss",
-   "category": "news"
-  },
   {
    "headline": "Broadcom AI chip packages to consume 3000 watts",
    "ts": "2026-12-30T12:46:00.760256+00:00",
@@ -4684,41 +4671,6 @@
   "takes": 12
  },
  "triage": {
-  "97ce44f47002fa5c": {
-   "imp": 0.01,
-   "ai": 0.0,
-   "ts": "2026-12-24T12:31:34.589700+00:00"
-  },
-  "b4faef144456afbd": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-24T12:31:34.589700+00:00"
-  },
-  "12647fdc5db6abb7": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-24T12:31:34.589700+00:00"
-  },
-  "4a0ebd7f47daeeed": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-24T12:31:34.589700+00:00"
-  },
-  "0902cc7b0bdae619": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-24T12:31:34.589700+00:00"
-  },
-  "bcd70bb96c162a50": {
-   "imp": 0.22,
-   "ai": 0.04,
-   "ts": "2026-12-24T12:31:34.589700+00:00"
-  },
-  "33ec54ae391af997": {
-   "imp": 0.09,
-   "ai": 0.02,
-   "ts": "2026-12-24T12:31:34.589700+00:00"
-  },
   "6400f8993ae516c1": {
    "imp": 1.25,
    "ai": 0.97,
@@ -19253,60 +19205,19 @@
    "imp": 0.05,
    "ai": 0.01,
    "ts": "2027-01-01T12:31:03.586357+00:00"
+  },
+  "eac5cae47b34c90a": {
+   "imp": 0.76,
+   "ai": 0.86,
+   "ts": "2027-01-01T12:45:45.973426+00:00"
+  },
+  "d390cb6a257ede47": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2027-01-01T12:45:45.973426+00:00"
   }
  },
  "x_drafts": {
-  "f95e42efc7ae0ce6": {
-   "headline": "RoboSense launches SC1 spatial camera for embodied AI",
-   "url": "https://36kr.com/p/4134662244574726?f=rss",
-   "post": "RoboSense released the SC1 native RGB-D spatial camera for embodied AI training and humanoid robots. The device integrates a self-developed SPAD-SoC chip to supply synchronized 30 Hz color and depth data at 5 mm accuracy.",
-   "takes": [
-    "RoboSense launched its SC1 spatial camera with 5mm depth accuracy for embodied AI. Delivering raw RGB-D data at 30Hz directly from hardware sounds clean, but maintaining that 5mm precision in sunlight or reflective industrial floors usually breaks ToF sensors in practice.",
-    "RoboSense built the SC1 camera with custom SPAD-SoC chips. The announcement leaves out unit pricing and volume supply dates.",
-    "Can a single SPAD chip solve dynamic perception for humanoid robots? RoboSense claims its SC1 spatial camera delivers 30Hz ground-truth RGB-D data with 5mm precision, but field hardware failures almost always stem from lens fouling and heat in tight robot hulls."
-   ],
-   "lead": "take",
-   "photo": "http://www.bing.com/th?id=ONUT.QRmxek2lK6vCm1M4xu0BkQ&pid=News&w=1200&h=628&c=7",
-   "ts": "2026-12-30T12:31:15.094600+00:00"
-  },
-  "3c96f74307d1431d": {
-   "headline": "Marlin-4B model performance metrics",
-   "url": "https://github.com/simeronAI/marlin",
-   "post": "",
-   "kind": "trending",
-   "n": 1,
-   "group": [
-    "3c96f74307d1431d",
-    "4f8f9c6984f4d305"
-   ],
-   "takes": [
-    "Simeron Technologies claims Marlin-4B reaches 66.0% on six exams at 2.6 GB, but real-world prompt handling at 256K context remains untested.",
-    "Simeron Technologies introduced Marlin-4B, delivering a 66.0% six-exam average at 2.6 GB. The documentation omits exact details on how long generation takes across varying batch loads.",
-    "Simeron Technologies released Marlin-4B at 2.6 GB, hitting 114.9 tokens per second on an Apple M4 Max."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-30T12:33:32.125206+00:00"
-  },
-  "4f8f9c6984f4d305": {
-   "headline": "Qwen4-35B-A3B release on Hugging Face",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "post": "",
-   "kind": "trending",
-   "n": 2,
-   "group": [
-    "3c96f74307d1431d",
-    "4f8f9c6984f4d305"
-   ],
-   "takes": [
-    "Can a standard local setup run Qwen's new Qwen4-35B-A3B efficiently? Qwen released the 35B model with 3B active parameters, but it still requires extra VRAM overhead to load 20 billion n-gram embeddings and 2 billion prediction parameters.",
-    "Qwen released Qwen4-35B-A3B with a 1M context window. Linear attention might still struggle with retrieval accuracy at full sequence length.",
-    "Sparse active parameters are the only way local deployment scales. Qwen released Qwen4-35B-A3B, a 35-billion parameter model that activates just 3 billion parameters per token while offering a native 1M context window."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-30T12:33:32.125206+00:00"
-  },
   "ce69a988e4a84982": {
    "headline": "Broadcom AI chip packages to consume 3000 watts",
    "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
