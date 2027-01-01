@@ -1,6 +1,5 @@
 {
  "seen": {
-  "8f1b65260f1a3d48": "2026-12-25T09:45:51.954007+00:00",
   "b9f4778474ac45e7": "2026-12-25T10:01:25.181915+00:00",
   "14ac6ad654afc9f3": "2026-12-25T10:15:54.290895+00:00",
   "faf603bbfbc98909": "2026-12-25T10:15:54.290895+00:00",
@@ -896,20 +895,12 @@
   "1096715710e1349b": "2027-01-01T09:45:46.355893+00:00",
   "3a43b6eb319feac1": "2027-01-01T09:45:46.355893+00:00",
   "e2b62f6eeb7069cb": "2027-01-01T09:45:46.355893+00:00",
-  "ec72259a41ce02d8": "2027-01-01T09:45:46.355893+00:00"
+  "ec72259a41ce02d8": "2027-01-01T09:45:46.355893+00:00",
+  "4a539015f6b39baf": "2027-01-01T10:01:17.877278+00:00",
+  "3baba07858fc321e": "2027-01-01T10:01:17.877278+00:00",
+  "42156057a41ed904": "2027-01-01T10:01:17.877278+00:00"
  },
  "covered": [
-  {
-   "headline": "Alibaba's Amap releases ABot-Sim 0 embodied AI simulation platform",
-   "ts": "2026-12-30T09:45:56.387755+00:00",
-   "importance": 7,
-   "decision": 1.43,
-   "support": 0.94,
-   "post": "Alibaba's Amap released ABot-Sim 0, a simulation platform for training embodied AI models. The platform covers the full simulation pipeline, and physical robots achieved an item picking success rate over 90%.",
-   "source": "QbitAI",
-   "url": "https://www.qbitai.com/2026/12/520106.html",
-   "category": "news"
-  },
   {
    "headline": "MeitY restricts sensitive data uploads to unapproved AI platforms",
    "ts": "2026-12-30T10:01:24.391917+00:00",
@@ -1334,19 +1325,6 @@
   "count": 10
  },
  "pages": {
-  "https://huggingface.co/blog/qvac/visionpsy2-blog": {
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "desc": "A Blog post by QVAC on Hugging Face",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
-   "published": "2026-12-03T05:01:31.806000+00:00",
-   "excerpt": "Today, Tether AI Research is proud to announce VisionPsy2, the next generation of our lightweight, on-device multimodal model family. Until now, running vision-language models on edge devices meant choosing between poor quality or poor performance. Small models struggle with basic tasks and even 2B–4B parameter models overheat mobile chips, drain battery life, and introduce unacceptable multi-second response delays. VisionPsy2 solves these problems. VisionPsy2 introduces two state-of-the-art models engineered specifically for edge execution: our flagship VisionPsy2-850M and our newly compressed, ultra-compact VisionPsy2-490M. Built upon an extensively enhanced post-training and failure-analysis pipeline, coupled with principled geometric depth and vocabulary pruning, these models set a new…"
-  },
-  "https://www.qbitai.com/2026/12/514531.html": {
-   "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-   "desc": "跻身300B量级第一梯队",
-   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-   "published": ""
-  },
   "https://www.qbitai.com/2026/12/514545.html": {
    "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
    "desc": "AI数据行业的游戏规则变了",
@@ -4304,6 +4282,18 @@
    "desc": "16张卡单月抠出10万利润",
    "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
    "published": ""
+  },
+  "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "desc": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+   "published": "2026-12-02T00:00:00+00:00"
+  },
+  "https://www.qbitai.com/2027/01/520518.html": {
+   "title": "OpenAI也在偷偷回传用户隐私数据……",
+   "desc": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+   "image": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "published": ""
   }
  },
  "pending": [],
@@ -4735,31 +4725,6 @@
   "takes": 10
  },
  "triage": {
-  "35d787a08741bff5": {
-   "imp": 0.17,
-   "ai": 0.85,
-   "ts": "2026-12-24T09:45:54.777144+00:00"
-  },
-  "961513a0422ed648": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-24T09:45:54.777144+00:00"
-  },
-  "0a68b6dda7d7aff5": {
-   "imp": 0.03,
-   "ai": 0.0,
-   "ts": "2026-12-24T09:45:54.777144+00:00"
-  },
-  "a41295e1376cb05f": {
-   "imp": 0.02,
-   "ai": 0.0,
-   "ts": "2026-12-24T09:45:54.777144+00:00"
-  },
-  "b99041da4f643e16": {
-   "imp": 0.05,
-   "ai": 0.01,
-   "ts": "2026-12-24T09:45:54.777144+00:00"
-  },
   "5c932f931aa1d7f4": {
    "imp": 1.88,
    "ai": null,
@@ -19684,22 +19649,24 @@
    "imp": 0.06,
    "ai": 0.01,
    "ts": "2027-01-01T09:45:46.355893+00:00"
+  },
+  "42156057a41ed904": {
+   "imp": 0.16,
+   "ai": 0.93,
+   "ts": "2027-01-01T10:01:17.877278+00:00"
+  },
+  "59ada633e91bc3e7": {
+   "imp": 0.04,
+   "ai": 0.01,
+   "ts": "2027-01-01T10:01:17.877278+00:00"
+  },
+  "429f640c3bd4e9c7": {
+   "imp": 0.41,
+   "ai": 0.62,
+   "ts": "2027-01-01T10:01:17.877278+00:00"
   }
  },
  "x_drafts": {
-  "be43878f475d6974": {
-   "headline": "Alibaba's Amap releases ABot-Sim 0 embodied AI simulation platform",
-   "url": "https://www.qbitai.com/2026/12/520106.html",
-   "post": "Alibaba's Amap released ABot-Sim 0, a simulation platform for training embodied AI models. The platform covers the full simulation pipeline, and physical robots achieved an item picking success rate over 90%.",
-   "takes": [
-    "Amap launched ABot-Sim 0 to generate synthetic data for training physical robots. A 91.67% picking success rate using 1,000 synthetic runs sounds solid. I doubt clean simulated store shelves reflect real-world issues like crushed packaging or random clutter.",
-    "Amap launched ABot-Sim 0 and hit 72.7% success on breakfast prep using 354 synthetic runs, proving simulation helps dexterous hands. Still, handling chaotic real home environments remains unproven.",
-    "Synthetic training data works best alongside physical runs. Amap released ABot-Sim 0, showing that adding 1,000 synthetic runs to 200 real ones raised pen insertion success from 28.33% to 73.33%."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-30T09:45:56.387755+00:00"
-  },
   "f800d7fdf05487f9": {
    "headline": "MeitY restricts sensitive data uploads to unapproved AI platforms",
    "url": "https://www.livemint.com/technology/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity-11798623855278.html",
