@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "tries": 1,
  "done": true,
  "cards": {
@@ -282,6 +282,46 @@
    "score": 1025,
    "comments": 594,
    "ts": "2027-01-01T08:32:37.195535+00:00"
+  },
+  "b1e69941cd3f6443": {
+   "question": "Is AI vendor lock-in a real risk for developers?",
+   "context": "HN users discussed various tools and strategies to avoid vendor lock-in with AI model providers.",
+   "sides": [
+    {
+     "label": "Real operational risk",
+     "view": "Switching models, harnesses, and APIs introduces significant friction, broken workflows, and behavioral changes that make vendor lock-in a genuine business concern."
+    },
+    {
+     "label": "Non-issue or easily solved",
+     "view": "Migration between providers takes minutes, and AI agents can automate the config updates, meaning there is no real moat or lasting lock-in."
+    }
+   ],
+   "source": "Hacker News",
+   "url": "",
+   "discussion": "https://news.ycombinator.com/item?id=51147014",
+   "score": 505,
+   "comments": 456,
+   "ts": "2027-01-02T08:35:28.517300+00:00"
+  },
+  "ec8c25bf15c7880f": {
+   "question": "Are high-end AI subscriptions worth the $100 price tag?",
+   "context": "Users on r/OpenAI debated whether subscriptions like Astra 6.3 and Opus 5.6 justify their $100 cost.",
+   "sides": [
+    {
+     "label": "Worth the investment",
+     "view": "These models offer superior intent understanding, speed, and overall capability, making them valuable productivity drivers for serious professional tasks."
+    },
+    {
+     "label": "Poor value for money",
+     "view": "The low usage limits, frequent stopping, and high cost make these tiers not worth it compared to chaining cheaper models or running alternatives."
+    }
+   ],
+   "source": "r/OpenAI",
+   "url": "",
+   "discussion": "https://www.reddit.com/r/OpenAI/comments/1yyrm4u/astra_63_vs_opus_56_for_coding_which_one_is_worth/",
+   "score": 115,
+   "comments": 128,
+   "ts": "2027-01-02T08:35:28.517300+00:00"
   }
  }
 }
