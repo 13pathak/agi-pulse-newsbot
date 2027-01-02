@@ -145,11 +145,6 @@ def test_sloppy_line_numbers_are_understood():
     assert hp.line_numbers({"topic": "no lines"}) == []
 
 
-def test_reddit_and_x_take_turns():
-    topics = [{"n": n, "items": [{"from": where}]} for n, where in enumerate(["x", "x", "x", "reddit", "reddit"])]
-    assert [t["n"] for t in hp.balanced(topics)] == [0, 3, 1, 4, 2]
-
-
 def test_the_pick_prompt_names_what_was_already_sent():
     prompt = hp.pick_prompt(ITEMS, 4, {"topics": [{"topic": "Grok 5 access"}]}, {})
     assert "- Grok 5 access" in prompt and "1. [r/ClaudeAI] Opus keeps" in prompt and "Mix Reddit and X" in prompt
@@ -407,7 +402,7 @@ def test_discussion_fields_and_distinct_styles():
     assert not fields["divide"]
     text, rows = hp.message(topic(1), {**PACK, **fields, "feedback_key": "a"*16})
     assert "Experiment" in text and "Test the latency." in text and "The divide" not in text
-    assert rows[-1][-1]["callback_data"] == "hf:skip:" + "a"*16
+    assert [b["callback_data"] for row in rows[-2:] for b in row] == [f"hf:{a}:{'a' * 16}" for a in ("redo", "more", "skip", "weak")]
     posts = [{"text": t} for t in ("First", "Second", "Third?")]
     assert [p["text"] for p in hp.feedback.varied(posts, {})] == ["First", "Third?", "Second"]
 
@@ -426,6 +421,8 @@ def test_feedback_and_regeneration_keep_original_drafts(tmp_path, monkeypatch):
     for action, word in [("more", "Prefer"), ("skip", "Avoid")]:
         monkeypatch.setenv("ACTION", action)
         assert fb.main() == 0 and word in fb.preferences()
+    monkeypatch.setenv("ACTION", "weak")
+    assert fb.main() == 0 and fb.preferences() == ""   # weak drafts say nothing against the topic
     monkeypatch.setenv("ACTION", "redo")
     fresh = "How often do you review the files your coding assistant touched?"
     monkeypatch.setattr(db, "ask_writer", lambda *args: ({"posts": [{"text": fresh}]}, False))
@@ -436,3 +433,36 @@ def test_feedback_and_regeneration_keep_original_drafts(tmp_path, monkeypatch):
     saved = xp.debate_drafts(tmp_path / xp.DEBATE_DRAFTS)
     assert key not in saved and next(iter(saved.values()))["takes"] == [fresh]
     assert fresh in sent[0][2] and draft["takes"][0] == GOOD
+    new_key, redone = next(iter(saved.items()))
+    monkeypatch.setattr(xp, "load_drafts", lambda: {new_key: redone})
+    monkeypatch.setenv("CARD_KEY", new_key)
+    monkeypatch.setenv("ACTION", "more")
+    assert fb.main() == 0 and [p.stem for p in fb.FOLDER.glob("*.json")] == [key]   # counts for the topic itself
+
+
+def test_learning_is_on_and_a_run_remembers_what_it_sent(bot, tmp_path, monkeypatch):
+    assert hp.settings(yaml.safe_load((hp.ROOT / "config.yaml").read_text(encoding="utf-8")))["learning"] is True
+    monkeypatch.setattr(hp.learning, "PATH", tmp_path / "learning.json")
+    monkeypatch.setattr(hp.learning, "POSTED_PATH", tmp_path / "x_posted.json")
+    monkeypatch.setattr(hp.feedback, "FOLDER", tmp_path / "hot_feedback")
+    config = nb.load_config()
+    config["hot_posts"]["learning"] = True
+    monkeypatch.setattr(nb, "load_config", lambda path=None: config)
+    assert hp.run(preview=True, now=NOW) == 0 and not hp.learning.PATH.exists()
+    hp.run(now=ist("04:01"))
+    topics = json.loads(hp.learning.PATH.read_text(encoding="utf-8"))["topics"]
+    assert len(bot) == 2 and [t["topic"] for t in topics.values()] == ["Opus edits code", "Grok 5 access"]
+    assert set(topics) == set(nb.load_state(nb.STATE_PATH)["x_drafts"])   # the keys on the buttons
+
+
+def test_broken_learning_never_stops_a_batch(bot, monkeypatch):
+    config = nb.load_config()
+    config["hot_posts"]["learning"] = True
+    monkeypatch.setattr(nb, "load_config", lambda path=None: config)
+
+    def broken(*args):
+        raise OSError("disk")
+    monkeypatch.setattr(hp.learning, "update", broken)
+    monkeypatch.setattr(hp.learning, "remember", broken)
+    hp.run(now=ist("04:01"))
+    assert len(bot) == 2 and marker()["count"] == 2

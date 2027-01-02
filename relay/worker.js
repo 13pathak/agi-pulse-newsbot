@@ -190,12 +190,22 @@ async function onButton(callback, env) {
     method: "answerCallbackQuery", callback_query_id: callback.id, text, show_alert,
   });
   const data = callback.data ?? "";
-  const hot = /^hf:(redo|more|skip):([0-9a-f]{16})$/.exec(data);
+  const hot = /^hf:(redo|more|skip|weak):([0-9a-f]{16})$/.exec(data);
   if (hot) {
     const status = await startWorkflow(env, { action: hot[1], key: hot[2] }, "hot_feedback.yml").catch(() => 0);
     if (status !== 204) return toast("Could not start feedback workflow. Please retry.", true);
+    const rows = message.reply_markup?.inline_keyboard ?? [];
+    if (hot[1] !== "redo" && rows.flat().some((b) => b.callback_data === data)) {
+      // Tick the one that counts: a later tap on another button replaces it.
+      const label = (b) => (b.callback_data === data ? "✅ " : "") + b.text.replace(/^✅ /, "");
+      return answer({
+        method: "editMessageReplyMarkup", chat_id: message.chat.id, message_id: message.message_id,
+        reply_markup: { inline_keyboard: rows.map((row) => row.map((b) => (
+          /^hf:(more|skip|weak):/.test(b.callback_data ?? "") ? { ...b, text: label(b) } : b))) },
+      });
+    }
     return toast({ redo: "Requesting fresh drafts", more: "Requesting more like this",
-      skip: "Requesting fewer similar topics" }[hot[1]]);
+      skip: "Requesting fewer similar topics", weak: "Noted: good topic, weak drafts" }[hot[1]]);
   }
   const debate = DEBATE.exec(data);
   if (debate) return onDebateButton(callback, message, debate, toast, env);

@@ -19,10 +19,36 @@ to false to hide these buttons.
 
 On cards up to 48 hours old, Regenerate asks the writer for fresh options from the saved
 summary without another Monid scan. It leaves the original queue choices intact.
-More like this and Skip guide future selections toward or away from similar subjects.
-Neither changes the queue. The picker uses the latest 15 preferences from the last seven days.
+More like this and Skip topic say what you think of the subject. Weak drafts means a good topic,
+badly written. The last of the three you tap counts, and none of them changes the queue.
+The picker also sees the titles of your latest 15 taps from the last seven days.
 Card summaries and topic preferences are saved in Git under `state/` and visible to repo readers.
 The seven-day limit applies to selection, not Git history.
+
+## How it learns
+
+`learning.py` remembers what each sent topic was about: the company or tool, the category, the
+subreddit or X list, and the style of each draft. Two things score those:
+
+| You do this | It counts |
+|---|---|
+| tap More like this or Skip topic | once, for or against |
+| queue a post that then goes out | twice, for; its style is preferred over the other drafts' |
+
+A month-old choice counts half, one tap moves a score only a little, and a topic you ignore teaches
+nothing. Gemini offers about twice as many topics as are needed, in the same request, and the best
+scored are written. Nothing is scraped less: it is ranked lower. **One topic in five is a wildcard**,
+the one you have judged least, so the feed doesn't shrink to three subjects. Until you have tapped
+or queued something, the topics come in Gemini's own order.
+
+The ✅ Post buttons open X on your side, so the bot can't see those: only queued posts count.
+
+`python learning.py` prints what it has learned, and how learned picks did next to wildcards. The
+weights are constants at the top of the file; nothing changes them by itself. `state/learning.json`
+is public and holds topic names, subjects and sources, for 90 days if you reacted and 14 if not.
+
+To remove it: set `hot_posts.learning: false`, or delete `learning.py`, `tests/test_learning.py`,
+`state/learning.json`, its `git add` line in `newsbot.yml` and the calls in `hot_posts.py`.
 
 One topic is one message. Only the first message of a batch makes a sound.
 

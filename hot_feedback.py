@@ -46,14 +46,16 @@ def varied(posts, raw):
 
 
 def buttons(key):
-    return [{"text": label, "callback_data": f"hf:{action}:{key}"}
-            for action, label in (("redo", "🔄 Regenerate"), ("more", "🔥 More like this"), ("skip", "👎 Skip"))]
+    """Two rows. Skip is about the topic and Weak drafts about the writing: they need opposite fixes."""
+    return [[{"text": label, "callback_data": f"hf:{action}:{key}"} for action, label in row]
+            for row in ((("redo", "🔄 Regenerate"), ("more", "🔥 More like this")),
+                        (("skip", "👎 Skip topic"), ("weak", "✍️ Weak drafts")))]
 
 
 def snapshot(topic, pack):
     items = [{k: item[k] for k in ("from", "place", "url", "signal", "trend") if k in item}
              for item in topic["items"][:3]]
-    return {"items": items, **{k: pack[k] for k in ("summary", "check", "headline", "category", "angle", "divide")
+    return {"items": items, **{k: pack[k] for k in ("summary", "check", "headline", "category", "angle", "divide", "root")
                                if k in pack}}
 
 
@@ -63,7 +65,7 @@ def preferences():
     recent = [tr.load_marker(path) for path in FOLDER.glob("*.json")]
     lines = []
     for record in sorted(recent, key=lambda r: r.get("ts", ""), reverse=True):
-        if record.get("ts", "") >= cutoff:
+        if record.get("ts", "") >= cutoff and record.get("action") in ("more", "skip"):
             lines.append(("Prefer" if record["action"] == "more" else "Avoid") + " similar subjects: " + record["topic"])
     if not lines:
         return ""
@@ -95,7 +97,7 @@ def main():
     import hot_posts as hp
     import x_poster as xp
     key, action = os.environ["CARD_KEY"], os.environ["ACTION"]
-    if not re.fullmatch("[0-9a-f]{16}", key) or action not in ("more", "skip", "redo"):
+    if not re.fullmatch("[0-9a-f]{16}", key) or action not in ("more", "skip", "weak", "redo"):
         return 1
     now = datetime.now(timezone.utc)
     token, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
@@ -103,8 +105,9 @@ def main():
     if not draft or "card" not in draft or now - datetime.fromisoformat(draft["ts"]) > timedelta(hours=48):
         db.say(token, chat, "This card is unavailable. Try again after the batch finishes or use a newer card.")
         return 1
+    root = draft["card"].get("root") or key   # fresh drafts belong to the topic they were made from
     if action != "redo":
-        tr.save_marker({"topic": draft["headline"], "action": action, "ts": now.isoformat()}, FOLDER / f"{key}.json")
+        tr.save_marker({"topic": draft["headline"], "action": action, "ts": now.isoformat()}, FOLDER / f"{root}.json")
         return 0 if xp.git_push("Save discussion preference") else 1
     config = nb.load_config()
     try:
@@ -115,6 +118,7 @@ def main():
         db.say(token, chat, "No fresh drafts passed the checks. Your original options are still available.")
         return 1
     new_key = hashlib.sha256(f"{key}/{os.environ['GITHUB_RUN_ID']}".encode()).hexdigest()[:16]
+    pack["root"] = root
     topic = {"topic": draft["headline"], "items": pack["items"]}
     path = nb.STATE_PATH.parent / xp.DEBATE_DRAFTS / f"{new_key}.json"
     if path.exists():

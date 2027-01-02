@@ -29,6 +29,7 @@ On Windows set `PYTHONUTF8=1` first, or printing emoji and Chinese posts crashes
 |---|---|
 | `hot_posts.py` | What's hot: picks topics from Reddit and X, writes and sends the posts |
 | `trending.py` | reads Reddit through Monid's free tier; shared |
+| `hot_feedback.py`, `learning.py` | the feedback buttons under a topic, and what the bot learns from them and from queued posts |
 | `monid_x.py` | reads public X lists and trends through Monid, within a monthly budget (`HOT_POSTS.md`) |
 | `newsbot.py` | shared helpers: settings, state, Gemini calls, Telegram sending |
 | `article_details.py` | detail packs for a link; the voice and the draft checks everything uses |

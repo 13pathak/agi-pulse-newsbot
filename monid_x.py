@@ -140,7 +140,7 @@ def fetch(calls, key, now):
                 if endpoint == LIST:
                     post = parse_post(row, now)
                     if post:
-                        posts[post["post"]] = post
+                        posts[post["post"]] = {**post, "list": str(body["list_id"])}
                 else:
                     name = nb.clean_text(str(row.get("name") or ""), 100)
                     if (tr.AI_WORDS.search(name) or AI_EXTRA.search(name)) and not tr.BLOCKED.search(name):

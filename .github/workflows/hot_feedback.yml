@@ -5,7 +5,7 @@ on:
       action:
         required: true
         type: choice
-        options: [more, skip, redo]
+        options: [more, skip, weak, redo]
       key:
         required: true
         type: string

@@ -298,7 +298,7 @@ test("debate posts are queued by button or by replying with their number", async
 
 test("discussion feedback dispatches only validated card actions", async () => {
   const key = "abcd1234abcd1234";
-  for (const action of ["more", "skip", "redo"]) {
+  for (const action of ["more", "skip", "weak", "redo"]) {
     const { calls, reply } = await send(button(`hf:${action}:${key}`));
     assert.equal(calls.length, 1);
     assert.match(calls[0].url, /hot_feedback\.yml\/dispatches$/);
@@ -306,5 +306,15 @@ test("discussion feedback dispatches only validated card actions", async () => {
     assert.equal(reply.show_alert, false);
   }
   assert.equal((await send(button("hf:more:bad"))).calls.length, 0);
+  const tap = button(`hf:weak:${key}`);
+  tap.callback_query.message.reply_markup = { inline_keyboard: [
+    [{ text: "✅ Post A on X", url: "https://x.com" }],
+    [{ text: "🔄 Regenerate", callback_data: `hf:redo:${key}` }, { text: "🔥 More like this", callback_data: `hf:more:${key}` }],
+    [{ text: "✅ 👎 Skip topic", callback_data: `hf:skip:${key}` }, { text: "✍️ Weak drafts", callback_data: `hf:weak:${key}` }]] };
+  const ticked = (await send(tap)).reply;
+  assert.equal(ticked.method, "editMessageReplyMarkup");
+  assert.deepEqual(ticked.reply_markup.inline_keyboard.flat().map((b) => b.text),
+    ["✅ Post A on X", "🔄 Regenerate", "🔥 More like this", "👎 Skip topic", "✅ ✍️ Weak drafts"]);
+  assert.equal((await send(tap, { github: 403 })).reply.show_alert, true);   // not started: nothing is ticked
   assert.equal((await send(button(`hf:redo:${key}`), { github: 403 })).reply.show_alert, true);
 });

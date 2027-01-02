@@ -103,6 +103,7 @@ python hot_posts.py --print     # what could be picked now; no Gemini, nothing s
 
 ```
 hot_posts.py                  What's hot: topics from Reddit and X, and the posts about them (HOT_POSTS.md)
+learning.py, hot_feedback.py  the feedback buttons, and what the bot learns from your choices
 monid_x.py                    public X lists and trends, with budget reservations
 trending.py                   Reddit and shared Monid helpers
 debates.py                    daily debate cards, and posts for the side you pick (DEBATES.md)

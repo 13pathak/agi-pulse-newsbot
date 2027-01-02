@@ -184,6 +184,8 @@ jobs:
           git add state/demos.json 2>/dev/null || true
           git add state/hot_posts.json 2>/dev/null || true
           git add state/debates.json 2>/dev/null || true
+          git add state/learning.json 2>/dev/null || true
+          git add -A state/hot_feedback 2>/dev/null || true   # old taps are deleted once learned from
           if git diff --cached --quiet; then
             echo "no state change"
           else

@@ -7,6 +7,8 @@ It shows the owner what people are talking about in AI, and drafts posts about i
 - The bot sends no news drafts: they brought the account nothing. Don't bring them back.
 - What's hot comes from **Reddit and X only**, never from news feeds, Hacker News or press releases.
 - The owner wants **20 of these a day**, spread over the day.
+- The bot learns from the owner's taps and queued posts, but one topic in five stays a wildcard, and it never
+  changes its own rules: a change to how it scores is proposed to the owner first.
 
 ## Delivery
 
