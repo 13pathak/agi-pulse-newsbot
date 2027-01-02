@@ -1,69 +1,5 @@
 {
  "x_drafts": {
-  "2d7fc2cc2706f030": {
-   "headline": "Telegram releases open-source TinyASR model",
-   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-   "post": "",
-   "kind": "trending",
-   "n": 1,
-   "group": [
-    "2d7fc2cc2706f030",
-    "acd13d6c7e4ec192"
-   ],
-   "takes": [
-    "Telegram open-sourced tinyasr: on Hindi Common Voice, its 30.4 MiB model hit 10.8 WER, compared to 28.2 for MLKit and 29.6 for Apple Speech.",
-    "On-device models finally make sense for regional speech. Telegram published tinyasr, showing 10.8 WER on Common Voice Hindi in a 30.4 MiB download, whereas Apple Speech landed at 29.6.",
-    "Telegram open-sourced tinyasr with 30 MiB INT4 models for 75 languages. The test numbers look great, but models trained on YouTube audio often crumble against heavy background noise and poor phone mics."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-31T12:31:34.019770+00:00"
-  },
-  "acd13d6c7e4ec192": {
-   "headline": "Mistral releases NemoChonk 95B model preview",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "post": "",
-   "kind": "trending",
-   "n": 2,
-   "group": [
-    "2d7fc2cc2706f030",
-    "acd13d6c7e4ec192"
-   ],
-   "takes": [
-    "Mistral published benchmark scores for NemoChonk 95B showing 35.6 on the AA Intelligence Index. They didn't show latency or tokens per second at maximum reasoning effort on a single H100.",
-    "Mistral's NemoChonk 95B hit 64.4 on Cyber Index, beating GLM-5.3-Flash at 49.9 despite GLM using 18B active parameters to Mistral's 6.7B.",
-    "Mistral released NemoChonk 95B with a 1M token context window. Fitting that context in VRAM alongside model weights on a single H100 without severe speed drops seems doubtful."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-31T12:31:34.019770+00:00"
-  },
-  "8d0a46ea555fde5b": {
-   "headline": "Data center fire used to cover Nvidia AI chip smuggling to China",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
-   "post": "A smuggling operation set fire to a data center to erase paper trails while moving Nvidia AI chips into China at a 50% markup, according to Tom's Hardware.",
-   "takes": [
-    "A seller allegedly torched a South Korean facility to move Nvidia servers into China at a 50% markup over new hardware. That profit margin easily offsets high logistical friction, making new US rules taking effect in 2027 look late to the problem.",
-    "Smugglers moved Nvidia servers into China after a seller allegedly staged a data center fire in South Korea to erase paper records. The narrative relies heavily on smuggler claims, leaving out independent verification of the arson itself.",
-    "Smugglers brought Nvidia AI servers into China using a fake data center fire to wipe paper trails. For US regulators, it means physical auditing of overseas hosting centers is now mandatory."
-   ],
-   "lead": "take",
-   "photo": "https://cdn.mos.cms.futurecdn.net/43Xi7qvTtckyhfSNzehkxC-1920-80.png",
-   "ts": "2026-12-31T13:01:20.063914+00:00"
-  },
-  "f276823a4d4fb4f1": {
-   "headline": "Claude Desktop shared telemetry with third party tracker",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-   "post": "Claude Desktop transmitted chat titles, account IDs and hardware details to a third-party fraud prevention firm through a cloaked subdomain. Anthropic blocked the chat title sharing in a recent software update.",
-   "takes": [
-    "Why did Anthropic use CNAME cloaking to send Claude Desktop telemetry to Sift? Masking third-party tracking endpoints makes internal enterprise security policies impossible to enforce.",
-    "Anthropic sent plaintext Claude Desktop chat titles to tracker Sift. Hard to see enterprise IT teams trusting desktop clients after this.",
-    "Anthropic routed Claude Desktop telemetry to Sift with a specific carveout for internal employee logins. What is missing from Anthropic is any technical explanation for why internal staff received data exemptions while paid corporate accounts were left tracked."
-   ],
-   "lead": "take",
-   "photo": "https://cdn.mos.cms.futurecdn.net/zyXAyc2V5GoqBmRjfWRAxk-1920-80.jpg",
-   "ts": "2026-12-31T14:15:50.794864+00:00"
-  },
   "cb2b0aed7486ab06": {
    "headline": "Whistleblower alleges Supermicro CEO knew of AI GPU smuggling bribes",
    "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
@@ -798,6 +734,71 @@
    "lead": "take",
    "photo": "",
    "ts": "2027-01-02T12:31:04.692857+00:00"
+  },
+  "56763cebe911ce8a": {
+   "card": {
+    "items": [
+     {
+      "from": "reddit",
+      "place": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyzko9/how_to_tell_if_your_agent_sandbox_is_actually_a/",
+      "signal": "369 upvotes, 93 comments on r/LocalLLaMA, 21h old"
+     }
+    ],
+    "summary": "Developers are debating how to isolate coding agents safely without breaking their utility. Some rely on unprivileged local accounts and standard Linux permissions, while others argue that requires microvms and egress proxies to prevent API key leaks.",
+    "check": "An unprivileged local account with an immutable distro provides sufficient security for running coding agents without breaking their utility.",
+    "headline": "Is a local user account enough for agent sandboxing?",
+    "category": "Hot debate",
+    "angle": "What is the actual blast radius when an agent runs inside a container with root access?",
+    "divide": [
+     "Use unprivileged local accounts and immutable distros for simple isolation",
+     "Use microvms with egress proxies because standard accounts leak keys"
+    ]
+   },
+   "headline": "Practical methods for validating AI agent sandbox security",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyzko9/how_to_tell_if_your_agent_sandbox_is_actually_a/",
+   "link_label": "💬 r/LocalLLaMA",
+   "post": "",
+   "takes": [
+    "For developers shipping local agent workflows, managing secret injection proxies adds overhead that most teams skip until an api key leaks through an unintended http call."
+   ],
+   "styles": [
+    "Tradeoff"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2027-01-02T14:31:07.827420+00:00"
+  },
+  "99a672bf2773ff93": {
+   "card": {
+    "items": [
+     {
+      "from": "reddit",
+      "place": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yz92om/i_got_qwen435bs_512k_kv_cache_down_from_10_gib_to/",
+      "signal": "125 upvotes, 44 comments on r/LocalLLaMA, 14h old"
+     }
+    ],
+    "summary": "A developer implemented a shared-layer KV cache codec for Qwen4-35B, reducing 512K context cache overhead from 10 GB to 1.05 GB on an RTX 3060. While supporters welcome running long context on 12 GB consumer VRAM, skeptics point out that comprehensive perplexity and needle tests are still missing.",
+    "check": "A shared KV cache codec reduced Qwen4-35B 512K context cache memory from over 10 GiB to 1.05 GiB on an RTX 3060 while preserving output accuracy.",
+    "headline": "Can shared layer codecs make 512K context fit on 12GB GPUs without losing accuracy?",
+    "category": "Discovery",
+    "angle": "",
+    "divide": []
+   },
+   "headline": "Slashing Qwen4-35B KV cache footprint on consumer GPUs",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yz92om/i_got_qwen435bs_512k_kv_cache_down_from_10_gib_to/",
+   "link_label": "💬 r/LocalLLaMA",
+   "post": "",
+   "takes": [
+    "Does compressing the Qwen4-35B context cache break generation quality? Initial tests only checked basic next-token accuracy against F16, so proper perplexity benchmarks across full prompt lengths are still needed before swapping production engines."
+   ],
+   "styles": [
+    "Question"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2027-01-02T14:31:07.827420+00:00"
   }
  }
 }
