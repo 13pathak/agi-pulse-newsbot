@@ -40,6 +40,7 @@ import article_details as ad
 import debates as db
 import monid_x
 import newsbot as nb
+import hot_feedback as feedback
 import trending as tr
 
 log = logging.getLogger("hot_posts")
@@ -225,6 +226,8 @@ def x_items(signals: dict | None) -> list[dict]:
         engagement = f"{tr.compact(likes)} likes on X"
         if "heat" in entry:
             engagement += f", {entry['replies']} replies, {entry['reposts']} reposts"
+            if "age" in entry:
+                engagement += f", {entry['age']}"
         posts.append({"from": "x", "trend": False, "place": "X", "title": nb.clean_text(text, 300), "url": url,
                       "key": db.card_key(url), "text": text, "link": entry.get("url") or "",
                       "handle": author(str(entry.get("post") or "")),
@@ -265,7 +268,7 @@ WHAT PEOPLE ARE TALKING ABOUT
 {lines}
 
 Answer with one JSON object:
-{{"picks": [{{"items": [3, 17], "topic": "what people are saying, in at most 10 plain words, like 'Cursor users say the new pricing doubled their bill'", "why": "one plain sentence on why people are talking about it"}}]}}
+{{"picks": [{{"items": [3, 17], "topic": "a concrete open question or tension in at most 12 words", "why": "one plain sentence on why people are talking about it"}}]}}
 """
 
 
@@ -276,7 +279,8 @@ def pick_prompt(items: list[dict], count: int, marker: dict, settings_: dict) ->
         lines.append(f"{n}. [{item['place']}]{who} {item['title']} ({item['signal']})")
     sent = "\n".join(f"  - {t['topic']}" for t in marker["topics"]) or "  (nothing yet)"
     both = len({item["from"] for item in items}) == 2
-    return PICK_PROMPT.format(profile=(settings_.get("account_profile") or ad.DEFAULT_PROFILE).strip(), count=count,
+    preferences = feedback.preferences()
+    return preferences + PICK_PROMPT.format(profile=(settings_.get("account_profile") or ad.DEFAULT_PROFILE).strip(), count=count,
                               max_items=MAX_ITEMS, sent=sent, lines="\n".join(lines),
                               mix="Mix Reddit and X: among good topics, take some that start from each.\n" if both else "")
 
@@ -360,10 +364,18 @@ TOPIC
 {topic}
 
 Return one JSON object, in exactly this shape:
-{{"summary": "...", "posts": [{{"text": "first post"}}, {{"text": "second post"}}, ... {count} in all], "check": "the claim in these posts most worth verifying, as a plain statement, max 200 chars"}}
+{{"category":"Discovery", "headline":"...", "summary": "...", "divide":[], "angle":"...", "posts": [{{"text": "first post","style":"Observation"}}, {{"text": "second post"}}, ... {count} in all], "check": "the claim in these posts most worth verifying, as a plain statement, max 200 chars"}}
 
+CARD (English, no handles or links, paraphrase the material)
+- category: choose Hot debate, Discovery, Experiment, User frustration, Workflow, Emerging trend or Unpopular opinion.
+- headline: a specific question or tension someone could answer, at most 90 characters.
+- divide: two short opposing views only when BOTH are explicitly present in the material. Otherwise [].
+- angle: one useful overlooked question, test or implication for the owner to explore, max 150 characters.
+- Give each draft a style matching its actual intent: Observation, Counterpoint, Question,
+  Practical tip, Prediction, Experiment or Tradeoff. Vary them. An experiment benefits from a
+  test and a limitation, a workflow from a tip and tradeoff. Never manufacture controversy.
 SUMMARY (for the owner only, at most 350 characters)
-- Two or three plain sentences: what set it off, what most people are saying, and where they
+- Two or three plain sentences: what set it off, what participants say without assuming consensus, and where they
   disagree if they do.
 
 POSTS (exactly {count}; the best {keep} are kept)
@@ -502,12 +514,12 @@ def write(topic: dict, settings_: dict, api_key: str, rng: random.Random | None 
              if not nb.HAN_RE.search(post["text"])]
     if not posts:
         return None
-    posts = rank(posts, material, settings_, api_key)
+    posts = feedback.varied(rank(posts, material, settings_, api_key), raw)
     summary = nb.clean_text(str(raw.get("summary") or ""), 450)
     if not summary or ad.unsupported_numbers(summary, material) or nb.HAN_RE.search(summary):
         summary = topic["why"]
     check = nb.clean_text(str(raw.get("check") or ""), 220)
-    return {"posts": posts[:KEEP], "summary": summary, "check": "" if nb.HAN_RE.search(check) else check,
+    return {**feedback.fields(raw, material), "posts": posts[:KEEP], "summary": summary, "check": "" if nb.HAN_RE.search(check) else check,
             "written_by": raw.get("written_by") or "", "small": small}
 
 
@@ -540,17 +552,25 @@ def x_today_line(config: dict, now: datetime) -> str:
 def message(topic: dict, pack: dict, key: str = "", note: str = "", x_line: str = "") -> tuple[str, list[list[dict]]]:
     """One topic's message. `key` adds the Queue buttons (X posting is on), `x_line` its count."""
     esc = html.escape
-    lines = [f"🔥 <b>{esc(topic['topic'])}</b>",
-             f"<i>{esc(' · '.join(item['signal'] for item in topic['items'][:3]))}</i>"]
+    category = pack.get("category", "Discussion")
+    lines = [f"{feedback.CATEGORIES.get(category, '💬')} <b>{esc(category)}</b>",
+             f"<b>{esc(pack.get('headline') or topic['topic'])}</b>"]
+    for item in topic["items"][:3]:
+        icon = "🟠" if item["from"] == "reddit" else "𝕏"
+        lines.append(f"{icon} <i>{esc(item['signal'])}</i>")
     if pack["summary"]:
-        lines += ["", esc(pack["summary"])]
-    lines += ["", "<b>Your post</b> · tap one to copy it"]
+        lines += ["", "💬 <b>What people are saying</b>", esc(pack["summary"])]
+    if pack.get("divide"):
+        lines += ["", "⚖️ <b>The divide</b>"]
+        lines += ["• " + esc(view) for view in pack["divide"]]
+    if pack.get("angle"):
+        lines += ["", "🎯 <b>Your opportunity</b>", esc(pack["angle"])]
+    lines += ["", "<i>Tap a draft to copy</i>"]
     for letter, post in zip("ABC", pack["posts"]):
-        lines.append(f"{letter}. {nb.copyable(post['text'])} <i>({nb.x_len(post['text'])}/280)</i>")
-    lines.append("")
+        lines += [f"<b>{letter} · {esc(post.get('style', 'Draft'))}</b>", nb.copyable(post["text"]), ""]
     if pack["check"]:
         lines.append(f"🔎 <b>Check:</b> {esc(pack['check'])}")
-    lines.append("<i>People's claims, not checked facts. Read the thread before you post.</i>")
+
     if pack["written_by"]:
         lines.append(nb.fallback_note(pack["written_by"]))
     if pack["small"]:
@@ -561,13 +581,15 @@ def message(topic: dict, pack: dict, key: str = "", note: str = "", x_line: str 
                link_row(topic)]
     if key:
         buttons.insert(0, nb.queue_row(key, "ABC"[:len(texts)]))
+    if pack.get("feedback_key"):
+        buttons.append(feedback.buttons(pack["feedback_key"]))
     return "\n".join(lines), buttons
 
 
 def x_draft(topic: dict, pack: dict, now: datetime) -> dict:
     """What the X poster needs when a Queue button, or a reply of just a letter, picks a post."""
     first = topic["items"][0]
-    return {"headline": topic["topic"], "url": first["url"], "link_label": link_row(topic)[0]["text"], "post": "",
+    return {"card": feedback.snapshot(topic, pack), "headline": topic["topic"], "url": first["url"], "link_label": link_row(topic)[0]["text"], "post": "",
             "takes": [post["text"] for post in pack["posts"]], "lead": "take", "photo": "", "ts": now.isoformat()}
 
 
@@ -576,6 +598,8 @@ def send(topic: dict, pack: dict, marker: dict, config: dict, token: str, chat_i
     """Sends one topic. It is saved as sent first, and forgotten only if Telegram surely didn't
     get it, so no topic can go out twice."""
     key = x_key(topic) if (config.get("x_posting") or {}).get("enabled") else ""
+    if config.get("hot_posts", {}).get("feedback"):
+        pack = {**pack, "feedback_key": x_key(topic)}
     text, buttons = message(topic, pack, key, note, x_today_line(config, now) if key else "")
     keys = [item["key"] for item in topic["items"]]
     marker["seen"].update({k: now.isoformat() for k in keys})
@@ -597,10 +621,10 @@ def send(topic: dict, pack: dict, marker: dict, config: dict, token: str, chat_i
             tr.save_marker(marker, MARKER_PATH)
             return False
         log.warning("a topic may not have arrived (%s)", type(e).__name__)   # it may have: counted as sent
-    if key:
+    if key or pack.get("feedback_key"):
         try:   # after the marker: buttons that find nothing must never send a message twice
             state = nb.load_state(nb.STATE_PATH)
-            state.setdefault("x_drafts", {})[key] = x_draft(topic, pack, now)
+            state.setdefault("x_drafts", {})[key or pack["feedback_key"]] = x_draft(topic, pack, now)
             nb.save_state(state, now, nb.STATE_PATH)
         except Exception as e:
             log.warning("drafts not saved for the X poster: %s", type(e).__name__)

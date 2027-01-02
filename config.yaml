@@ -82,6 +82,7 @@ pc_downloads:
 # Reddit and X only. One topic is one Telegram message, with three posts written from what
 # people said. Monid reads both platforms with MONID_API_KEY (HOT_POSTS.md).
 hot_posts:
+  feedback: true  # requires the current relay/worker.js
   enabled: true
   per_day: 20
   # A share of them goes out at each time (IST), here 2. Gemini's free daily limit resets at

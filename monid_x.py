@@ -113,7 +113,8 @@ def parse_post(row, now):
     if score < 30:
         return None
     return {"snippet": text, "post": f"https://x.com/{handle}/status/{ident}", "likes": likes,
-            "replies": replies, "reposts": reposts, "heat": score / (age + 4) ** 0.6}
+            "replies": replies, "reposts": reposts, "age": f"{round(age)}h old" if age >= 1 else "under 1h old",
+            "heat": score / (age + 4) ** 0.6}
 
 
 def fetch(calls, key, now):

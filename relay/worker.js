@@ -190,6 +190,13 @@ async function onButton(callback, env) {
     method: "answerCallbackQuery", callback_query_id: callback.id, text, show_alert,
   });
   const data = callback.data ?? "";
+  const hot = /^hf:(redo|more|skip):([0-9a-f]{16})$/.exec(data);
+  if (hot) {
+    const status = await startWorkflow(env, { action: hot[1], key: hot[2] }, "hot_feedback.yml").catch(() => 0);
+    if (status !== 204) return toast("Could not start feedback workflow. Please retry.", true);
+    return toast({ redo: "Requesting fresh drafts", more: "Requesting more like this",
+      skip: "Requesting fewer similar topics" }[hot[1]]);
+  }
   const debate = DEBATE.exec(data);
   if (debate) return onDebateButton(callback, message, debate, toast, env);
   const queue = QUEUE.exec(data);

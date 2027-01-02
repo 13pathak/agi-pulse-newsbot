@@ -251,7 +251,7 @@ PACK = {"posts": [{"text": GOOD}, {"text": "B & <b>"}], "summary": "What people 
 
 def test_one_topic_is_one_message_with_copyable_posts_and_every_button():
     text, buttons = hp.message(topic(1, 4, 3), PACK, "a" * 16)
-    assert f"A. <code>{nb.html.escape(GOOD)}</code>" in text and "B. <code>B &amp; &lt;b&gt;</code>" in text
+    assert f"<b>A · Draft</b>\n<code>{nb.html.escape(GOOD)}</code>" in text and "<b>B · Draft</b>\n<code>B &amp; &lt;b&gt;</code>" in text
     assert "900 upvotes" in text and "What people say." in text and "somedev" not in text
     assert [b["callback_data"] for b in buttons[0]] == [f"xa:{'a' * 16}:A", f"xa:{'a' * 16}:B"]
     assert [b["text"] for b in buttons[1]] == ["✅ Post A on X", "✅ Post B on X"]

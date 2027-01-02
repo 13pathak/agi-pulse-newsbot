@@ -1,0 +1,48 @@
+name: Discussion feedback
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        required: true
+        type: choice
+        options: [more, skip, redo]
+      key:
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: hot-feedback-${{ inputs.key }}
+  cancel-in-progress: false
+jobs:
+  feedback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CARD_KEY: ${{ inputs.key }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Wait for the sending batch to save the card
+        run: |
+          git config user.name agi-pulse-bot
+          git config user.email agi-pulse-bot@users.noreply.github.com
+          for attempt in $(seq 1 20); do
+            python -c 'import os,x_poster; raise SystemExit(os.environ["CARD_KEY"] not in x_poster.load_drafts())' && break
+            sleep 10
+            git pull --ff-only --quiet
+          done
+      - run: python hot_feedback.py
+        env:
+          ACTION: ${{ inputs.action }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
