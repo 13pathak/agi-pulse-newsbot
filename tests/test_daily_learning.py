@@ -62,7 +62,7 @@ def test_specific_interest_and_related_slots():
     assert ln.order_topics([pick, hot], scores, 9)[0]["explore"] == "rising"
 
 
-def test_report_due_once_at_eight_ist_and_never_queues(isolated, monkeypatch):
+def test_report_due_once_at_four_ist_and_never_queues(isolated, monkeypatch):
     monkeypatch.setattr(
         nb, "load_config", lambda: {"hot_posts": {"enabled": True, "learning": True, "daily_report": True}}
     )
@@ -79,11 +79,12 @@ def test_report_due_once_at_eight_ist_and_never_queues(isolated, monkeypatch):
         },
         ln.PATH,
     )
-    daily.main(NOW - timedelta(minutes=1))
-    assert daily.due(NOW)
+    four = datetime(2027, 1, 20, 4, tzinfo=nb.IST).astimezone(UTC)
+    daily.main(four - timedelta(minutes=1))
+    assert daily.due(four)
     assert not sent
-    daily.main(NOW)
-    daily.main(NOW + timedelta(hours=1))
+    daily.main(four)
+    daily.main(four + timedelta(hours=1))
     assert len(sent) == 1 and sent[0][1] == "same"
     text = sent[0][2]
     assert "1 skipped" in text and "Down · A&amp;B" in text and "Waiting for two full weeks" in text

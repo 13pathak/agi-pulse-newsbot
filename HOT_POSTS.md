@@ -50,7 +50,7 @@ delivery rejection keeps the slot open for the next candidate within the run bud
 
 ## Daily report
 
-On the first normal run at or after 08:00 IST, the bot sends one quiet report to the usual
+On the first normal run at or after 04:00 IST, the bot sends one quiet report to the usual
 Telegram chat for the preceding IST day. It does not consume a discussion slot. It shows actual
 deliveries, published Queue choices, recent feedback, preference changes and publication rates.
 The two-week comparison uses two complete seven-day windows, excluding today and yesterday to

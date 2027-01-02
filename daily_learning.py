@@ -319,7 +319,7 @@ def due(now):
         cfg.get("enabled")
         and cfg.get("learning")
         and cfg.get("daily_report")
-        and local.hour >= 8
+        and local.hour >= 4
         and ln.load().get("reported") != str(local.date())
     )
 
