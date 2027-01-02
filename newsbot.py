@@ -15,7 +15,6 @@ import re
 import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -52,14 +51,8 @@ def load_state(path: Path = STATE_PATH) -> dict:
     return data
 
 
-# Left in the file by the news run that was removed in January 2027; dropped at the next save.
-NEWS_KEYS = ("seen", "covered", "pending", "pages", "triage", "daily", "details_queue", "details_done", "details_daily", "telegram_retry_at")
-
-
 def save_state(state: dict, now: datetime, path: Path = STATE_PATH) -> None:
     two_days = now - timedelta(hours=48)
-    for key in NEWS_KEYS:
-        state.pop(key, None)
     if "x_drafts" in state:   # threads the X poster may still be asked to post (x_poster.py)
         state["x_drafts"] = {k: v for k, v in state["x_drafts"].items()
                              if datetime.fromisoformat(v["ts"]) > two_days}
@@ -169,14 +162,12 @@ def copied_note(words: int) -> str:
 # ───────────────────────── reading a page ─────────────────────────
 
 
-class PageHTML(HTMLParser):
-    """Read public metadata and dated article cards, without executing scripts."""
+class PageMeta(HTMLParser):
+    """A page's public <meta> tags, read without executing scripts."""
 
     def __init__(self, page: str):
         super().__init__(convert_charrefs=True)
-        self.meta, self.links, self.link_dates = {}, [], {}
-        self.times, self.cards = [], []
-        self.time_parts = None
+        self.meta = {}
         self.feed(page)
 
     def handle_starttag(self, tag, attrs):
@@ -185,65 +176,13 @@ class PageHTML(HTMLParser):
             key = a.get("property") or a.get("name")
             if key and a.get("content"):
                 self.meta.setdefault(key.lower(), a["content"].strip())
-        elif tag == "article":
-            self.cards.append({"links": [], "dates": []})
-        elif tag == "a" and a.get("href"):
-            self.links.append(a["href"])
-            if self.cards:
-                self.cards[-1]["links"].append(a["href"])
-        elif tag == "time":
-            self.time_parts = [a.get("datetime", "")]
-
-    def handle_data(self, data):
-        if self.time_parts is not None:
-            self.time_parts.append(data)
-
-    def handle_endtag(self, tag):
-        if tag == "time" and self.time_parts is not None:
-            value = self.time_parts[0] or "".join(self.time_parts[1:]).strip()
-            self.times.append(value)
-            if self.cards:
-                self.cards[-1]["dates"].append(value)
-            self.time_parts = None
-        elif tag == "article" and self.cards:
-            card = self.cards.pop()
-            dates = set(card["dates"])
-            if len(dates) == 1:
-                for link in card["links"]:
-                    self.link_dates[link] = next(iter(dates))
-
-
-def parse_date(value: str) -> datetime | None:
-    value = value.strip()
-    if not value:
-        return None
-    try:
-        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
-    except ValueError:
-        try:
-            dt = parsedate_to_datetime(value)
-        except (ValueError, TypeError):
-            dt = None
-            for fmt in ("%b %d, %Y", "%B %d, %Y", "%d %B %Y"):
-                try:
-                    dt = datetime.strptime(value, fmt)
-                    break
-                except ValueError:
-                    pass
-            if dt is None:
-                return None
-    return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
 
 
 def article_metadata(page: str) -> dict:
-    parsed = PageHTML(page)
-    m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', page)
-    dates = ([m.group(1)] if m else []) + [parsed.meta.get("article:published_time", "")] + parsed.times
-    published = next((d for v in dates if (d := parse_date(v))), None)
-    return {"title": parsed.meta.get("og:title") or parsed.meta.get("twitter:title", ""),
-            "desc": parsed.meta.get("og:description") or parsed.meta.get("description", ""),
-            "image": parsed.meta.get("og:image") or parsed.meta.get("twitter:image", ""),
-            "published": published.isoformat() if published else ""}
+    meta = PageMeta(page).meta
+    return {"title": meta.get("og:title") or meta.get("twitter:title", ""),
+            "desc": meta.get("og:description") or meta.get("description", ""),
+            "image": meta.get("og:image") or meta.get("twitter:image", "")}
 
 
 # ───────────────────────── Gemini ─────────────────────────
@@ -413,9 +352,6 @@ def intent_url(text: str) -> str:
     return "https://x.com/intent/tweet?text=" + urllib.parse.quote(text, safe="")
 
 
-TELEGRAM_TEXT_LIMIT = 4096
-
-
 def copyable(text: str) -> str:
     """Text Telegram copies with one tap (monospace), escaped for its HTML."""
     return f"<code>{html.escape(text)}</code>"
@@ -460,10 +396,6 @@ def queue_row(key: str, letters: str) -> list[dict]:
              "callback_data": f"xa:{key}:{letter}"} for letter in letters]
 
 
-class PhotoTimeout(requests.ReadTimeout):
-    """sendPhoto timed out (often a slow image host); the outcome is unknown."""
-
-
 class TelegramError(RuntimeError):
     """Only known content errors justify retiring a draft; unknown errors retain it."""
 
@@ -487,11 +419,6 @@ class TelegramError(RuntimeError):
         return cls(response.status_code, detail, parameters if isinstance(parameters, dict) else {})
 
     @property
-    def retry_after(self) -> int | None:
-        delay = self.parameters.get("retry_after")
-        return delay if type(delay) is int and delay >= 0 else None
-
-    @property
     def destination_or_throttle(self) -> bool:
         return "migrate_to_chat_id" in self.parameters or "retry_after" in self.parameters
 
@@ -505,15 +432,6 @@ class TelegramError(RuntimeError):
             "can't parse entities", "can't find end of the entity", "message is too long",
             "message text is empty", "text must be non-empty", "reply markup is too long",
             "button_url_invalid", "inline keyboard button url", "can't parse inline keyboard button",
-        ))
-
-    @property
-    def photo_rejected(self) -> bool:
-        return not self.destination_or_throttle and self.status == 400 and self.detail.startswith((
-            "failed to get http url content", "wrong type of the web page content",
-            "wrong file identifier/http url specified", "wrong http url specified",
-            "file must be non-empty", "photo_invalid", "image_process_failed",
-            "can't upload file by url", "wrong remote file identifier specified",
         ))
 
 
@@ -550,52 +468,12 @@ def telegram_post(url: str, **kwargs) -> requests.Response:
             time.sleep(wait)
 
 
-def send_telegram(token: str, chat_id: str, text: str, buttons: list[list[dict]],
-                  photo: str = "") -> None:
-    """Send the draft. With `photo`, include a source image for editorial reference;
-    confirmed media rejections fall back to text.
-    A transport timeout has an unknown delivery outcome, so don't immediately send twice.
-    """
-    api = f"https://api.telegram.org/bot{token}"
-    if photo and len(text) > 1024:
-        # Too long for a caption (a thread message): the picture is shown as a large
-        # preview at the top of the same message, so each story is one message. Telegram
-        # fetches the picture itself; if it can't, the text arrives without it.
-        try:
-            send_text(api, chat_id, text, buttons, preview=photo)
-        except TelegramError as e:
-            # Any other refusal may be the picture (Telegram's preview errors vary): try once
-            # without it. If the text itself was the problem, that send fails the same way.
-            if e.destination_or_throttle or e.status != 400:
-                raise
-            log.warning("Telegram refused the picture preview (%s); sending text only", e)
-            send_text(api, chat_id, text, buttons)
-        return
-    if photo:
-        try:
-            r = telegram_post(f"{api}/sendPhoto", timeout=30, json={
-                "chat_id": chat_id, "photo": photo, "caption": text, "parse_mode": "HTML",
-                "reply_markup": {"inline_keyboard": buttons},
-            })
-        except requests.ReadTimeout as e:
-            raise PhotoTimeout(str(e)) from e
-        if r.ok:
-            return
-        error = TelegramError.from_response(r)
-        if not (error.photo_rejected or error.rejected):
-            raise error
-        log.warning("Telegram rejected the picture (%s); sending text only", error)
-    send_text(api, chat_id, text, buttons)
-
-
-def send_text(api: str, chat_id: str, text: str, buttons: list[list[dict]], preview: str = "") -> None:
-    """A text message. With `preview` (a picture's URL), that picture is shown large
-    above the text; otherwise link previews are off."""
-    options = ({"url": preview, "prefer_large_media": True, "show_above_text": True} if preview
-               else {"is_disabled": True})
-    r = telegram_post(f"{api}/sendMessage", timeout=20, json={
+def send_telegram(token: str, chat_id: str, text: str, buttons: list[list[dict]]) -> None:
+    """Send a text message, without link previews. A transport timeout has an unknown delivery
+    outcome, so it is raised and never sent again here."""
+    r = telegram_post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=20, json={
         "chat_id": chat_id, "text": text, "parse_mode": "HTML",
-        "link_preview_options": options,
+        "link_preview_options": {"is_disabled": True},
         "reply_markup": {"inline_keyboard": buttons},
     })
     if not r.ok:

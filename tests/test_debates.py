@@ -264,7 +264,7 @@ def test_cards_are_due_once_a_day_after_their_time_and_only_when_switched_on():
 def test_a_long_card_stays_within_telegrams_limit():
     big = {**CARD, "question": "q" * 140, "context": "&" * 260,
            "sides": [{"label": "l" * 32, "view": "<" * 260}] * 2}
-    assert len(db.card_text(big)) < nb.TELEGRAM_TEXT_LIMIT
+    assert len(db.card_text(big)) < db.ad.TELEGRAM_LIMIT
 
 
 # ───────── posts for your side ─────────

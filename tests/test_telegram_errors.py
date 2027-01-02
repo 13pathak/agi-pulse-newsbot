@@ -19,34 +19,31 @@ def test_unparseable_telegram_error_is_retained_conservatively():
     response = Resp(status=400, content=b"<html>Unknown proxy error</html>")
     response.json = lambda: (_ for _ in ()).throw(ValueError("not JSON"))
     error = newsbot.TelegramError.from_response(response)
-    assert not error.rejected and not error.photo_rejected
-
-
-def test_picture_timeout_does_not_immediately_send_a_second_message(monkeypatch):
-    calls = []
-
-    def post(url, json=None, **kw):
-        calls.append(url.rsplit("/", 1)[1])
-        if url.endswith("sendPhoto"):
-            raise newsbot.requests.ReadTimeout("slow image host")
-        return type("R", (), {"ok": True})()
-
-    monkeypatch.setattr(newsbot.requests, "post", post)
-    with pytest.raises(newsbot.requests.ReadTimeout):
-        newsbot.send_telegram("t", "1", "draft", [], photo="https://slow.test/x.png")
-    assert calls == ["sendPhoto"]
+    assert not error.rejected
 
 
 @pytest.mark.parametrize("status,detail", [
     (400, "Bad Request: chat not found"), (400, "Unknown rejection"),
     (401, "Unauthorized"), (429, "Too Many Requests"), (503, "Unavailable"),
 ])
-def test_photo_destination_and_service_errors_do_not_attempt_text(monkeypatch, status, detail):
+def test_a_refused_message_is_raised_and_sent_only_once(monkeypatch, status, detail):
     calls = []
     def post(url, **kw):
         calls.append(url)
         return Resp(status=status, payload={"description": detail})
     monkeypatch.setattr(newsbot.requests, "post", post)
     with pytest.raises(newsbot.TelegramError):
-        newsbot.send_telegram("t", "1", "draft", [], photo="https://example.test/x.png")
-    assert len(calls) == 1 and calls[0].endswith("/sendPhoto")
+        newsbot.send_telegram("t", "1", "draft", [])
+    assert len(calls) == 1 and calls[0].endswith("/sendMessage")
+
+
+def test_a_timeout_does_not_send_a_second_message(monkeypatch):
+    calls = []
+
+    def post(url, **kw):
+        calls.append(url)
+        raise newsbot.requests.ReadTimeout("slow")
+    monkeypatch.setattr(newsbot.requests, "post", post)
+    with pytest.raises(newsbot.requests.ReadTimeout):
+        newsbot.send_telegram("t", "1", "draft", [])
+    assert len(calls) == 1

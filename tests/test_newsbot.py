@@ -128,14 +128,17 @@ def test_a_reply_that_is_not_one_json_object_moves_on_to_the_next_model(monkeypa
         newsbot.call_gemini("p", "k", ["lister", "broken"])   # the run keeps its candidates for next time
 
 
-def test_picture_failure_falls_back_to_text(monkeypatch):
-    calls = []
+def test_a_pages_title_text_and_picture_come_from_its_meta_tags():
+    page = ('<meta property="og:title" content="T &amp; U"><meta name="description" content=" D ">'
+            '<meta name="twitter:image" content="https://x.test/a.png"><article><time>1 Jan 2027</time></article>')
+    assert newsbot.article_metadata(page) == {"title": "T & U", "desc": "D", "image": "https://x.test/a.png"}
+    assert newsbot.article_metadata("<p>Nothing</p>") == {"title": "", "desc": "", "image": ""}
 
-    def post(url, json=None, **kw):
-        calls.append(url.rsplit("/", 1)[1])
-        return Resp(status=400, payload={"description": "Bad Request: failed to get HTTP URL content"}) \
-            if url.endswith("sendPhoto") else Resp()
 
-    monkeypatch.setattr(newsbot.requests, "post", post)
-    newsbot.send_telegram("t", "1", "draft", [], photo="https://bad.test/x.png")
-    assert calls == ["sendPhoto", "sendMessage"]
+def test_messages_have_no_link_preview(monkeypatch):
+    sent = []
+    monkeypatch.setattr(newsbot.requests, "post", lambda url, json=None, **kw: sent.append((url, json)) or Resp())
+    newsbot.send_telegram("t", "1", "hi", [[{"text": "b", "url": "https://x.test"}]])
+    url, body = sent[0]
+    assert url.endswith("/sendMessage") and body["link_preview_options"] == {"is_disabled": True}
+    assert body["reply_markup"]["inline_keyboard"][0][0]["text"] == "b"

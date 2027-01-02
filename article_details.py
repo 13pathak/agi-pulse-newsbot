@@ -956,8 +956,6 @@ def render(pack: dict) -> tuple[str, list[list[dict]]]:
     keyboard = [shown[i:i + 3] for i in range(0, len(shown), 3)]
     keyboard += [buttons[i:i + 2] for i in range(0, len(buttons), 2)]
     keyboard.append([{"text": "📖 Read article", "url": pack["url"]}])
-    if pack.get("x_key"):   # X poster on: Queue 1, 2, 3 post that draft for you (X_POSTER.md)
-        keyboard.insert(0, nb.queue_row(pack["x_key"], "12345678"[:len(pack["posts"])]))
     return "\n".join(head + facts + drafts + tail)[:TELEGRAM_LIMIT], keyboard
 
 

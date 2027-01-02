@@ -261,7 +261,7 @@ def test_one_topic_is_one_message_with_copyable_posts_and_every_button():
 
 def test_the_longest_message_fits_telegram():
     long = {**PACK, "posts": [{"text": "p" * 280}] * 3, "summary": "s" * 450, "check": "c" * 220, "small": True}
-    assert len(hp.message(topic(1, 4, 3), long, "a" * 16, "n" * 300)[0]) <= nb.TELEGRAM_TEXT_LIMIT
+    assert len(hp.message(topic(1, 4, 3), long, "a" * 16, "n" * 300)[0]) <= ad.TELEGRAM_LIMIT
 
 
 # ───────────────────────── one run ─────────────────────────

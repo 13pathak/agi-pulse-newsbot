@@ -228,11 +228,10 @@ def test_bad_taps_are_refused(tmp_path, args):
 
 def test_saved_drafts_are_forgotten_after_two_days(tmp_path):
     state = newsbot.load_state(tmp_path / "s.json")
-    state["triage"] = {"x": {"imp": 2, "ts": NOW.isoformat()}}   # left by the old news run
     state["x_drafts"] = {"old": {"ts": (NOW - timedelta(hours=49)).isoformat()}, "new": {"ts": NOW.isoformat()}}
     newsbot.save_state(state, NOW, tmp_path / "s.json")
     saved = json.loads((tmp_path / "s.json").read_text())
-    assert list(saved["x_drafts"]) == ["new"] and "triage" not in saved
+    assert list(saved["x_drafts"]) == ["new"]
 
 
 def test_an_unsigned_refusal_means_nothing_was_posted(poster):
