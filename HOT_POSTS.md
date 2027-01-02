@@ -5,11 +5,24 @@ X only**, with three posts about it ready to use. It replaced the news drafts on
 
 ## What a message holds
 
-- The topic, and how much attention it has ("900 upvotes, 400 comments on r/ClaudeAI, 4h old").
-- Two or three sentences on what set it off, what people say and where they disagree.
-- Posts A to C. Tap one to copy it, use its ✅ Post button, or tap 🤖 Queue to have the X poster
-  post it ([X_POSTER.md](X_POSTER.md)). Swiping the message and replying `B` queues B too.
-- The claim most worth checking, links to the threads and posts, and the X poster's count for today.
+- A category and a short question or headline, followed by engagement and age when available.
+- What people are saying, opposing views when supported, and an angle you could explore.
+- Up to three copyable drafts labeled by approach. Tap Post to open X, tap Queue to use
+  the [X poster](X_POSTER.md), or swipe and reply with the letter.
+- A claim to verify, source links and the daily X count when available.
+
+## Feedback buttons
+
+Deploy the updated [relay/worker.js](relay/worker.js) to your existing Cloudflare Worker
+with its current settings. GitHub alone does not deploy the relay. Set `hot_posts.feedback`
+to false to hide these buttons.
+
+On cards up to 48 hours old, Regenerate asks the writer for fresh options from the saved
+summary without another Monid scan. It leaves the original queue choices intact.
+More like this and Skip guide future selections toward or away from similar subjects.
+Neither changes the queue. The picker uses the latest 15 preferences from the last seven days.
+Card summaries and topic preferences are saved in Git under `state/` and visible to repo readers.
+The seven-day limit applies to selection, not Git history.
 
 One topic is one message. Only the first message of a batch makes a sound.
 

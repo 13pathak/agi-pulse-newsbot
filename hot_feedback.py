@@ -1,9 +1,10 @@
 """Discussion card fields and Telegram feedback. Store paraphrases, never raw social posts."""
 import hashlib
-import json
 import os
 import re
 from datetime import datetime, timedelta, timezone
+
+import requests
 
 import article_details as ad
 import debates as db
@@ -128,4 +129,7 @@ def main():
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        raise SystemExit(main())
+    except (requests.RequestException, nb.TelegramError) as exc:
+        raise SystemExit(f"Feedback request failed ({type(exc).__name__})") from None

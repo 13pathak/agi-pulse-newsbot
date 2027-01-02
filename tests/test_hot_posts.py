@@ -398,3 +398,41 @@ def test_live_batch_needs_reservation_and_counts_towards_today(bot, monkeypatch)
     monkeypatch.setattr(hp.monid_x, "load", lambda now, cfg, slot: (SIGNALS if slot == "live" else None, ""))
     assert hp.run(now=NOW, live=True) == 0
     assert len(bot) == tr.load_marker(hp.MARKER_PATH)["count"] == 2
+
+
+def test_discussion_fields_and_distinct_styles():
+    raw = {"category": "Experiment", "headline": "Is it faster?",
+           "angle": "Test the latency.", "divide": ["Much faster", "It costs $9999"]}
+    fields = hp.feedback.fields(raw, "People reported shorter delays.")
+    assert not fields["divide"]
+    text, rows = hp.message(topic(1), {**PACK, **fields, "feedback_key": "a"*16})
+    assert "Experiment" in text and "Test the latency." in text and "The divide" not in text
+    assert rows[-1][-1]["callback_data"] == "hf:skip:" + "a"*16
+    posts = [{"text": t} for t in ("First", "Second", "Third?")]
+    assert [p["text"] for p in hp.feedback.varied(posts, {})] == ["First", "Third?", "Second"]
+
+
+def test_feedback_and_regeneration_keep_original_drafts(tmp_path, monkeypatch):
+    fb = hp.feedback
+    key = "a"*16
+    draft = hp.x_draft(topic(1, 4), PACK, datetime.now(timezone.utc))
+    monkeypatch.setattr(fb, "FOLDER", tmp_path / "feedback")
+    monkeypatch.setattr(nb, "STATE_PATH", tmp_path / "state.json")
+    monkeypatch.setattr(xp, "load_drafts", lambda: {key: draft})
+    monkeypatch.setattr(xp, "git_push", lambda msg: True)
+    for name in ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "GITHUB_RUN_ID", "GEMINI_API_KEY"]:
+        monkeypatch.setenv(name, "test")
+    monkeypatch.setenv("CARD_KEY", key)
+    for action, word in [("more", "Prefer"), ("skip", "Avoid")]:
+        monkeypatch.setenv("ACTION", action)
+        assert fb.main() == 0 and word in fb.preferences()
+    monkeypatch.setenv("ACTION", "redo")
+    fresh = "How often do you review the files your coding assistant touched?"
+    monkeypatch.setattr(db, "ask_writer", lambda *args: ({"posts": [{"text": fresh}]}, False))
+    monkeypatch.setattr(hp, "rank", lambda posts, *args: posts)
+    sent = []
+    monkeypatch.setattr(db, "say", lambda *args: sent.append(args))
+    assert fb.main() == 0
+    saved = xp.debate_drafts(tmp_path / xp.DEBATE_DRAFTS)
+    assert key not in saved and next(iter(saved.values()))["takes"] == [fresh]
+    assert fresh in sent[0][2] and draft["takes"][0] == GOOD

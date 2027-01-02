@@ -295,3 +295,16 @@ test("debate posts are queued by button or by replying with their number", async
   assert.match(replied.calls[0].url, /x_post\.yml/);
   assert.equal(replied.calls[0].body.inputs.choice, "2");
 });
+
+test("discussion feedback dispatches only validated card actions", async () => {
+  const key = "abcd1234abcd1234";
+  for (const action of ["more", "skip", "redo"]) {
+    const { calls, reply } = await send(button(`hf:${action}:${key}`));
+    assert.equal(calls.length, 1);
+    assert.match(calls[0].url, /hot_feedback\.yml\/dispatches$/);
+    assert.deepEqual(calls[0].body.inputs, { action, key });
+    assert.equal(reply.show_alert, false);
+  }
+  assert.equal((await send(button("hf:more:bad"))).calls.length, 0);
+  assert.equal((await send(button(`hf:redo:${key}`), { github: 403 })).reply.show_alert, true);
+});
