@@ -290,13 +290,31 @@ def pick_prompt(items: list[dict], count: int, marker: dict, settings_: dict, hi
                               mix="Mix Reddit and X: among good topics, take some that start from each.\n" if both else "")
 
 
-def line_numbers(entry: dict) -> list[int]:
-    """The lines a pick names. A small model may write 3, "3", "[3]", "3, 17" or a single number."""
+# 3, "3", "[3]", "line 3", 3.0, or the whole line copied back ("3. [r/ClaudeAI] …"). A number that
+# only starts some words ("3 reasons …") is not a line number.
+LINE_RE = re.compile(r"\W*(?:(?:line|item)\W*)?(\d{1,3})(?:\.0)?(?:\W*|[.):]?\s*\[(?:r/|X\b).*)", re.I | re.S)
+
+
+def line_numbers(entry: dict, items: list[dict] = ()) -> list[int]:
+    """The lines a pick names, in any of the ways a model writes them: see LINE_RE, "3, 17", a single
+    number, {"n": 3}, or the line's own title."""
     raw = entry.get("items", entry.get("item", entry.get("n")))
     if isinstance(raw, str):
-        raw = raw.split(",")
-    numbers = [re.fullmatch(r"\W*(\d{1,3})\W*", str(n)) for n in (raw if isinstance(raw, list) else [raw])]
-    return list(dict.fromkeys(int(match.group(1)) for match in numbers if match))
+        raw = [raw] if "[r/" in raw or "[X" in raw else raw.split(",")
+    titles = {item["title"].casefold(): n for n, item in reversed(list(enumerate(items, 1)))}
+    found = []
+    for value in raw if isinstance(raw, list) else [raw]:
+        if isinstance(value, dict):
+            value = next((value[k] for k in ("n", "line", "item", "number", "id", "title") if k in value), None)
+        match = LINE_RE.fullmatch(str(value))
+        found.append(int(match.group(1)) if match else titles.get(str(value).strip().casefold()))
+    return [n for n in dict.fromkeys(found) if n]
+
+
+def shape(value) -> str:
+    """How a value is written, without what it says: "12. [r/Abc] Hi" becomes "9. [a/a] a"."""
+    text = str(value[0] if isinstance(value, list) and value else value)[:60]
+    return re.sub(r"[^\W\d_]+(?:\s+[^\W\d_]+)*", "a", re.sub(r"\d+", "9", text))[:30]
 
 
 def read_picks(raw: dict, items: list[dict]) -> list[dict]:
@@ -305,7 +323,7 @@ def read_picks(raw: dict, items: list[dict]) -> list[dict]:
     offered = [entry for entry in raw.get("picks") or [] if isinstance(entry, dict)] if isinstance(
         raw.get("picks"), list) else []
     for entry in offered:
-        numbers = [n for n in line_numbers(entry) if 1 <= n <= len(items) and n not in used][:MAX_ITEMS]
+        numbers = [n for n in line_numbers(entry, items) if 1 <= n <= len(items) and n not in used][:MAX_ITEMS]
         chosen = [items[n - 1] for n in numbers]
         if not chosen or all(item.get("trend") for item in chosen):
             continue
@@ -330,6 +348,7 @@ def read_picks(raw: dict, items: list[dict]) -> list[dict]:
         log.warning("unusable pick: %s", ", ".join(
             f"{key} {type(offered[0][key]).__name__}" for key in ("items", "item", "n", "topic", "picks")
             if key in offered[0]) or "no known fields")
+        log.warning("its lines look like: %s", shape(offered[0].get("items")))
     return topics
 
 

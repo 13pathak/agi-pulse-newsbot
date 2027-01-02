@@ -143,6 +143,17 @@ def test_sloppy_line_numbers_are_understood():
     for raw in ({"items": ["1"]}, {"items": "[1]"}, {"item": 1}, {"n": "1."}, {"items": [1, "1", "#1", None, "one"]}):
         assert hp.line_numbers(raw) == [1], raw
     assert hp.line_numbers({"topic": "no lines"}) == []
+    for raw in (["line 3", 17.0], ["3. [r/ClaudeAI] Opus, again (900 upvotes)", "17. [X] @dev: Hi (5 likes)"],
+                [{"n": 3}, {"line": "17"}], "3, 17", ["Item 3", "#17"]):
+        assert hp.line_numbers({"items": raw}) == [3, 17], raw
+    assert hp.line_numbers({"items": "3. [r/ClaudeAI] Opus, 17 times (900 upvotes)"}) == [3]
+    assert hp.line_numbers({"items": ["3 reasons to switch", "2027 is the year", None]}) == []
+    assert hp.line_numbers({"items": [ITEMS[1]["title"].upper()]}, ITEMS) == [2]
+
+
+def test_the_log_shows_how_an_unusable_pick_is_written_but_not_what_it_says():
+    assert hp.shape(["12. [r/ClaudeAI] Secret words (900 upvotes)"]) == "9. [a/a] a (9 a)"
+    assert hp.shape([]) == "[]" and hp.shape(None) == "a"
 
 
 def test_the_pick_prompt_names_what_was_already_sent():
