@@ -1,31 +1,5 @@
 {
  "x_drafts": {
-  "3848932b08d4c257": {
-   "headline": "India promotes homegrown AI models for government work",
-   "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
-   "post": "Indian government departments can download open-weight AI models from the AIKosh platform to draft, translate, and summarize official text, IT Minister of State Jitin Prasada told Parliament. The models run on state infrastructure.",
-   "takes": [
-    "MeitY selected open-weight models from six Indian developers like ZenteiQ for official documents, forcing government IT teams to manage model security and hardware updates in-house.",
-    "MeitY selected six Indian developers including Sarvam AI and Soket AI to run open-weight models on government servers, which is a sensible step for data privacy that still lacks strict benchmark standards.",
-    "Local hosting cannot fix poor output. MeitY approved six Indian developers like Soket AI to run open-weight models on government networks."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-31T09:01:20.260717+00:00"
-  },
-  "d54dc4862442fc76": {
-   "headline": "Anthropic deletes device data collected in secret Claude test",
-   "url": "https://www.medianama.com/2026/12/223-anthropic-device-check-claude-users/",
-   "post": "Anthropic is deleting device and VPN data gathered during an undisclosed fraud prevention test on Claude Desktop. The company collected the information over nearly two weeks and has not stated how many users were affected.",
-   "takes": [
-    "Anthropic ran undisclosed device checks on under 10% of personal Claude Desktop accounts to curb abuse, raising transparency concerns since users had no way to verify if they were included.",
-    "Anthropic admitted the device check code in Claude Desktop was broader than required, yet users still rely entirely on company assurances that all gathered data is now deleted.",
-    "Anthropic confirmed the Claude Desktop device checks ran in secret between December 15 and 27, but the support page does not state the exact number of users or devices involved in India or globally."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-31T09:31:11.143439+00:00"
-  },
   "3e732881f6a52789": {
    "headline": "China issues alert over AI hackers targeting corporate bank accounts",
    "url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
@@ -706,6 +680,82 @@
    "lead": "take",
    "photo": "",
    "ts": "2027-01-02T08:45:50.297227+00:00"
+  },
+  "53f8354aa71d3fe3": {
+   "card": {
+    "items": [
+     {
+      "from": "reddit",
+      "place": "r/artificial",
+      "url": "https://www.reddit.com/r/artificial/comments/1yymzsj/anthropic_says_it_unintentionally_sent_2_years_of/",
+      "signal": "176 upvotes, 16 comments on r/artificial, 29h old"
+     },
+     {
+      "from": "reddit",
+      "place": "r/artificial",
+      "url": "https://www.reddit.com/r/artificial/comments/1yynwzs/claude_users_to_anthropic_well_see_you_in_court/",
+      "signal": "316 upvotes, 69 comments on r/artificial, 28h old"
+     }
+    ],
+    "summary": "Anthropic acknowledged sending two years of user data to an outside firm unintentionally, while facing a class action lawsuit over its Umber Finch device-scanning code. Users are furious about silent data collection, while others argue device fingerprinting is standard fraud prevention that rarely yields legal damages.",
+    "check": "Anthropic deployed device-scanning software called Umber Finch that exceeded stated test parameters and routed two years of user data externally.",
+    "headline": "Can Anthropic defend device scanning as standard fraud prevention?",
+    "category": "User frustration",
+    "angle": "Whether enterprise compliance teams will flag device-level fingerprinting in AI desktop tools.",
+    "divide": [
+     "Device scanning was undisclosed surveillance",
+     "Fingerprinting is standard anti-fraud practice"
+    ]
+   },
+   "headline": "Anthropic users react to massive data privacy leak",
+   "url": "https://www.reddit.com/r/artificial/comments/1yymzsj/anthropic_says_it_unintentionally_sent_2_years_of/",
+   "link_label": "💬 r/artificial",
+   "post": "",
+   "takes": [
+    "For enterprise developers handling sensitive IP, Claude desktop tests that scan hardware make compliance approvals much harder to clear.",
+    "Will Anthropic pay real damages for the Umber Finch scanner? Probably not, because plaintiffs rarely prove financial loss from system metadata, even when collection went beyond disclosed limits.",
+    "Critics are right that Anthropic mishandled user consent with device scanning. But thinking this lawsuit will shut them down ignores how routinely tech giants settle privacy claims for pocket change."
+   ],
+   "styles": [
+    "Practical tip",
+    "Question",
+    "Counterpoint"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2027-01-02T10:31:33.687989+00:00"
+  },
+  "8587aedd54184621": {
+   "card": {
+    "items": [
+     {
+      "from": "x",
+      "place": "X",
+      "url": "https://x.com/i/status/2139294362760810594",
+      "signal": "23 likes on X, 2 replies, 1 reposts, under 1h old",
+      "trend": false
+     }
+    ],
+    "summary": "Developers are questioning xAI's terms regarding inputs shared with Grok. The main worry is whether feeding entire codebases and proprietary assets gives xAI the legal right to release competing products. Clear distinction between data licensing for training and IP ownership remains the core issue.",
+    "check": "xAI terms of service claim ownership over user-submitted code and proprietary assets.",
+    "headline": "Does xAI own the code and assets you share with Grok?",
+    "category": "Hot debate",
+    "angle": "Whether xAI's data-use terms grant commercial ownership rights or merely permissions to train future models.",
+    "divide": []
+   },
+   "headline": "Legal concerns over xAI intellectual property rights on Grok user code",
+   "url": "https://x.com/i/status/2139294362760810594",
+   "link_label": "💬 Post on X",
+   "post": "",
+   "takes": [
+    "For software founders using Grok, the threat is not xAI publishing your codebase tomorrow. It is enterprise audits later where investors demand clean IP provenance and your team cannot prove where private data ended up."
+   ],
+   "styles": [
+    "Practical tip"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2027-01-02T10:31:33.687989+00:00"
   }
  }
 }
