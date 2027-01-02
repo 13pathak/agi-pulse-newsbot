@@ -1,31 +1,5 @@
 {
  "x_drafts": {
-  "3e732881f6a52789": {
-   "headline": "China issues alert over AI hackers targeting corporate bank accounts",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
-   "post": "China's technology regulator issued an urgent warning that attackers are using AI tools to drain corporate bank accounts. Exploiting flaws in corporate finance and payment systems, hackers forge automated payment instructions.",
-   "takes": [
-    "Direct bank links do let companies automate transfers fast, which China's tech regulator says hackers exploit. What remains unproven is if AI actually made forged payment scripts more effective.",
-    "China warned of AI hackers draining accounts via corporate bank links, but disclosed no details on which software was compromised.",
-    "China's tech regulator warning that AI hackers are draining corporate accounts via direct bank links proves weak API authentication is a bigger threat than core bank breaches."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-31T11:31:16.892678+00:00"
-  },
-  "d380c67b89a54531": {
-   "headline": "CoreWeave credit spread narrows after funding rounds",
-   "url": "https://36kr.com/newsflashes/4136086714115843?f=rss",
-   "post": "CoreWeave bond spreads dropped to 928 basis points from over 1200 basis points. The cloud provider recently raised three billion dollars in equity and warrants alongside a project loan backed by Meta.",
-   "takes": [
-    "CoreWeave信贷利差跌到928个基点，说明Meta支持的43.5亿美元贷款确实管用。",
-    "CoreWeave靠发行股票认股权证和Meta支持的贷款融到了钱，五日中位数债券利差也从1200多个基点降下来。但它现在的融资成本依然比大厂高出一截。",
-    "CoreWeave通过股票发行筹集约30亿美元。利差缩窄真能说明资本开支压力过去了吗。"
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-31T12:15:55.038963+00:00"
-  },
   "2d7fc2cc2706f030": {
    "headline": "Telegram releases open-source TinyASR model",
    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
@@ -756,6 +730,74 @@
    "lead": "take",
    "photo": "",
    "ts": "2027-01-02T10:31:33.687989+00:00"
+  },
+  "7925eb94c7f29e14": {
+   "card": {
+    "items": [
+     {
+      "from": "reddit",
+      "place": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yzb788/jp_morgan_the_next_69_months_are_set_to_see_the/",
+      "signal": "161 upvotes, 33 comments on r/singularity, 11h old"
+     }
+    ],
+    "summary": "JP Morgan predicts compute supply will jump 3x to 4x over the next 6 to 9 months as new chips and efficiency gains hit the market. To absorb the surge, adoption must spread beyond coding into areas like cybersecurity and drug research. Industry observers note power grid limits and agent loops will dictate real-world impact.",
+    "check": "JP Morgan predicts available compute supply will rise by 3x to 4x over the next 6 to 9 months.",
+    "headline": "Can software and corporate adoption absorb a 4x jump in compute supply?",
+    "category": "Emerging trend",
+    "angle": "Whether token prices for developers actually fall, or if big labs capture the new efficiency gains first.",
+    "divide": [
+     "Compute growth will be absorbed by heavier inference and agent loops",
+     "Compute supply is growing faster than actual corporate adoption"
+    ]
+   },
+   "headline": "JP Morgan predicts massive compute supply growth and efficiency gains",
+   "url": "https://www.reddit.com/r/singularity/comments/1yzb788/jp_morgan_the_next_69_months_are_set_to_see_the/",
+   "link_label": "💬 r/singularity",
+   "post": "",
+   "takes": [
+    "For software teams building on APIs, JP Morgan's forecast of a 4x compute increase in 9 months sounds promising. In practice, costs only decrease if provider pricing mirrors silicon efficiency instead of labs reserving capacity for internal model runs."
+   ],
+   "styles": [
+    "Practical tip"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2027-01-02T12:31:04.692857+00:00"
+  },
+  "7b799e1223929276": {
+   "card": {
+    "items": [
+     {
+      "from": "reddit",
+      "place": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yyyh8m/anthropic_voluntarily_delayed_pretraining_its/",
+      "signal": "507 upvotes, 289 comments on r/singularity, 20h old"
+     }
+    ],
+    "summary": "Anthropic delayed its pretraining schedule while Grok 5 training nears completion. Participants debate whether delays signal strategic caution, internal alignment, or a risky lag behind competitors like Musk's team, with some arguing internal labs are just pacing public releases.",
+    "check": "Anthropic voluntarily delayed pretraining from November to January while Grok 5 training is nearly complete.",
+    "headline": "Is slowing down pretraining a losing strategy against fast-paced rivals?",
+    "category": "Hot debate",
+    "angle": "How do internal R&D holds on model training actually impact the timeline of public releases versus internal capabilities?",
+    "divide": [
+     "Slowing down pretraining is a prudent safety measure that avoids rushing alignment.",
+     "Delays risk losing the frontier race to faster competitors pushing large clusters."
+    ]
+   },
+   "headline": "Anthropic delays pretraining while Grok 5 training approaches completion",
+   "url": "https://www.reddit.com/r/singularity/comments/1yyyh8m/anthropic_voluntarily_delayed_pretraining_its/",
+   "link_label": "💬 r/singularity",
+   "post": "",
+   "takes": [
+    "The detail everyone skips is that safety reports often dictate a multi-week hold between generation runs, which eats up more time than the actual cluster downtime."
+   ],
+   "styles": [
+    "Practical tip"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2027-01-02T12:31:04.692857+00:00"
   }
  }
 }
