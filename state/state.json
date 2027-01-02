@@ -1,67 +1,5 @@
 {
  "x_drafts": {
-  "a5dbd4e47825a4b6": {
-   "headline": "Nvidia plans investment in Samsung Electro-Mechanics substrate capacity",
-   "url": "https://36kr.com/newsflashes/4135751855859206?f=rss",
-   "post": "Nvidia plans to invest approximately 6.74 billion dollars to expand Samsung Electro-Mechanics substrate production capacity at plants in Sejong and Busan. The companies expect to sign an agreement in January.",
-   "takes": [],
-   "lead": "take",
-   "photo": "https://cdn.digitaltoday.co.kr/news/photo/202612/724960_672041_027.jpeg",
-   "ts": "2026-12-31T06:45:54.998077+00:00"
-  },
-  "020b3e69218ecfdf": {
-   "headline": "英伟达拟向三星电机投资67.45亿美元，扩大基板产能",
-   "url": "https://36kr.com/newsflashes/4135751855859206?f=rss",
-   "post": "",
-   "kind": "pack",
-   "takes": [
-    "Nvidia plans to invest 6.745 billion dollars in Samsung Electro Mechanics to boost substrate output. The 2029 target date for operations feels distant given how fast hardware needs shift.",
-    "Nvidia plans a 6.745 billion dollar investment in Samsung Electro Mechanics for substrates. The funds are real, but whether the new factories hit that 2029 target is unproven.",
-    "Will 6.745 billion dollars fix the supply chain? Nvidia plans to pour that sum into Samsung Electro Mechanics for substrates. New plants take years."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-31T06:46:31.624409+00:00"
-  },
-  "0e020039e2a62742": {
-   "headline": "Worv-ai introduces WoRV-0 robot control vision-language model",
-   "url": "https://arxiv.org/abs/2612.47164",
-   "post": "A new paper from worv-ai introduces WoRV-0, a 9 billion parameter vision-language model trained to control robots using simulated demonstrations. It reaches 93.1 percent success on the RoboMME benchmark.",
-   "takes": [
-    "WoRV-0 hits 93.1 percent on RoboMME after training in simulation, but real world transfer remains untested.",
-    "WoRV-0 reached 71.5 percent success on LIBERO-PRO using a 9B VLM. The authors left out hardware details for the deployment phase.",
-    "WoRV-0 achieved 93.1 percent on RoboMME after 401 H200 GPU-hours of training. No hardware cost figures were provided."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47164.png",
-   "ts": "2026-12-31T07:01:24.889315+00:00"
-  },
-  "0c3ae95cefd1bf2e": {
-   "headline": "New benchmark measures multimodal agents on audio-visual workflows",
-   "url": "https://arxiv.org/abs/2612.48994",
-   "post": "NJU-LINK Lab introduces Omni Agents' Last Exam, an 88-task benchmark evaluating multimodal agents on professional audio-visual workflows. Top frontier models averaged 62.34 out of 100 in evaluations.",
-   "takes": [
-    "Claude Opus 5.6 averaged 62.34 out of 100 on OmniALE, showing audio-visual tool use is far from plug and play.",
-    "Real media work needs stricter error handling than current benchmarks test. OmniALE showed Claude Opus 5.6 averaging 62.34 out of 100.",
-    "OmniALE tested Claude Opus 5.6 on 88 tasks with 24 local specialist models. No inference costs were shared."
-   ],
-   "lead": "take",
-   "photo": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
-   "ts": "2026-12-31T07:15:55.972505+00:00"
-  },
-  "f2aff18f5cf0e001": {
-   "headline": "Tencent announces company-wide AI overhaul for core businesses",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
-   "post": "Tencent plans to move all core businesses to AI operations in 2027. The Shenzhen-based company aims to remove internal operational silos to match industry developments.",
-   "takes": [
-    "Tencent leadership told staff every core business unit must integrate AI by 2027 to catch up with rivals. For product managers inside WeChat and gaming divisions, this means defending existing revenue targets while rewriting workflows for unproven tools.",
-    "Can internal memos fix corporate silos? Tencent CEO Pony Ma ordered a full AI overhaul of all core units by 2027. Top-down letters rarely force busy engineering teams to rethink products.",
-    "Tencent CEO Pony Ma wants an AI overhaul in all business units by 2027. Reorganizing legacy teams usually creates friction rather than fast software."
-   ],
-   "lead": "take",
-   "photo": "",
-   "ts": "2026-12-31T08:01:19.317908+00:00"
-  },
   "3848932b08d4c257": {
    "headline": "India promotes homegrown AI models for government work",
    "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
@@ -682,6 +620,92 @@
    "lead": "take",
    "photo": "",
    "ts": "2027-01-02T06:31:18.054537+00:00"
+  },
+  "cb6e6715dd459a1d": {
+   "card": {
+    "items": [
+     {
+      "from": "reddit",
+      "place": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yzea52/anthropic_now_requires_age_verification_through/",
+      "signal": "332 upvotes, 35 comments on r/singularity, 4h old"
+     },
+     {
+      "from": "reddit",
+      "place": "r/ClaudeAI",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yyw28o/why_are_we_holding_chinese_ai_models_and/",
+      "signal": "529 upvotes, 133 comments on r/ClaudeAI, 18h old"
+     }
+    ],
+    "summary": "Anthropic's new age verification requirements in certain US states using Persona have sparked fierce backlash over surveillance concerns. Meanwhile, users debate whether a double standard exists in how people judge data privacy for US versus Chinese AI models.",
+    "check": "Anthropic requires age verification via Persona in California, Colorado, and New York.",
+    "headline": "Should we hold domestic and foreign AI to the same privacy standards?",
+    "category": "User frustration",
+    "angle": "What is the actual cost of compliance for developers shifting from hosted APIs to local weights?",
+    "divide": [
+     "Users argue that domestic companies are given a free pass on privacy compared to foreign ones.",
+     "Others point out that open-weight models let you bypass cloud data collection entirely."
+    ]
+   },
+   "headline": "Anthropic age verification and privacy standards spark intense debate",
+   "url": "https://www.reddit.com/r/singularity/comments/1yzea52/anthropic_now_requires_age_verification_through/",
+   "link_label": "💬 r/singularity",
+   "post": "",
+   "takes": [
+    "Are we holding local and foreign AI to different privacy standards? DeepSeek lets you run open weights locally, while Claude locks you into hosted terms that require trusting the company's policy."
+   ],
+   "styles": [
+    "Question"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2027-01-02T08:45:50.297227+00:00"
+  },
+  "e43a505aa0661a6a": {
+   "card": {
+    "items": [
+     {
+      "from": "reddit",
+      "place": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yz4nq9/do_not_use_grok_5_if_you_care_about_privacy/",
+      "signal": "484 upvotes, 111 comments on r/singularity, 12h old"
+     },
+     {
+      "from": "reddit",
+      "place": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yz59v4/elon_musks_grok_explicitly_prohibits_users_from/",
+      "signal": "420 upvotes, 73 comments on r/singularity, 11h old"
+     },
+     {
+      "from": "reddit",
+      "place": "r/singularity",
+      "url": "https://www.reddit.com/r/singularity/comments/1yyt4pd/elon_musk_says_spacex_wont_limit_grok_5_for_rival/",
+      "signal": "405 upvotes, 127 comments on r/singularity, 21h old"
+     }
+    ],
+    "summary": "Users scrutinizing Grok 5 discovered terms of service prohibiting model distillation and claiming perpetual licenses to user inputs and code. Some argue these restrictions match standard AI industry contracts, while others point out that broad licensing terms put commercial developers at unique legal risk.",
+    "check": "SpaceXSI updated Grok terms on August 14 2026 to claim perpetual rights to user code and prohibit assisting indirect competitors.",
+    "headline": "Are Grok 5 terms of service standard protection or a trap for developers?",
+    "category": "Hot debate",
+    "angle": "Developers using Grok 5 to build commercial tools risk intellectual property claims if their output resembles competing products.",
+    "divide": [
+     "Grok 5 terms just copy standard industry clauses against model distillation.",
+     "Grok 5 claims broad perpetual licenses to user files that go beyond standard API terms."
+    ]
+   },
+   "headline": "Grok 5 privacy concerns and restrictions on competing models",
+   "url": "https://www.reddit.com/r/singularity/comments/1yz4nq9/do_not_use_grok_5_if_you_care_about_privacy/",
+   "link_label": "💬 r/singularity",
+   "post": "",
+   "takes": [
+    "Is Grok 5 actually unnerfed for developers? While the model might not refuse prompts, SpaceXSI terms prohibit using outputs to assist competing AI projects, meaning enforcement happens through contract terms rather than model guardrails."
+   ],
+   "styles": [
+    "Question"
+   ],
+   "lead": "take",
+   "photo": "",
+   "ts": "2027-01-02T08:45:50.297227+00:00"
   }
  }
 }
