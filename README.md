@@ -18,7 +18,7 @@ It finds what people are talking about in AI on **Reddit and X**, drafts posts a
 
 Nothing is posted that you didn't pick. With the optional **X poster**, 🤖 Queue posts a draft for you through your own X login, spaced out over the day. It's against X's rules and the account can be restricted ([details and setup](X_POSTER.md)). The optional [Brave/Chrome/Edge helper](desktop/x-tab-reuse/README.md) reuses an open X tab when you post by hand.
 
-Reddit reads use Monid’s free endpoints. Public X reads cost about $0.30 for 30 days, with a $0.40 monthly application budget ([costs and checks](HOT_POSTS.md#monid-budget)).
+Reddit reads use Monid’s free endpoints. X discovery costs about $0.30 for 30 days. Discovery and optional profile checks share a $0.40 monthly application budget ([costs and checks](HOT_POSTS.md#monid-budget)).
 
 ## The decision model
 
@@ -103,6 +103,7 @@ python hot_posts.py --print     # what could be picked now; no Gemini, nothing s
 
 ```
 hot_posts.py                  What's hot: topics from Reddit and X, and the posts about them (HOT_POSTS.md)
+daily_learning.py             daily Telegram report and audience feedback
 learning.py, hot_feedback.py  the feedback buttons, and what the bot learns from your choices
 monid_x.py                    public X lists and trends, with budget reservations
 trending.py                   Reddit and shared Monid helpers

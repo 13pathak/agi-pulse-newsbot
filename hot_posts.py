@@ -269,8 +269,10 @@ fewer. Write in English, whatever language a line is in.
 WHAT PEOPLE ARE TALKING ABOUT
 {lines}
 
+Tag each pick with up to two interests from {tags}.
+For leadership at Anthropic use subject Anthropic and interest corporate politics.
 Answer with one JSON object:
-{{"picks": [{{"items": [3, 17], "topic": "a concrete open question or tension in at most 12 words", "why": "one plain sentence on why people are talking about it", "subject": "the one company, product or tool it is mostly about, as the lines write it, never a person, or empty", "category": "Hot debate, Discovery, Experiment, User frustration, Workflow, Emerging trend or Unpopular opinion"}}]}}
+{{"picks": [{{"items": [3, 17], "topic": "a concrete open question or tension in at most 12 words", "why": "one plain sentence on why people are talking about it", "subject": "the one company, product or tool it is mostly about, as the lines write it, never a person, or empty", "interests": [], "category": "Hot debate, Discovery, Experiment, User frustration, Workflow, Emerging trend or Unpopular opinion"}}]}}
 """
 
 
@@ -282,7 +284,8 @@ def pick_prompt(items: list[dict], count: int, marker: dict, settings_: dict, hi
     sent = "\n".join(f"  - {t['topic']}" for t in marker["topics"]) or "  (nothing yet)"
     both = len({item["from"] for item in items}) == 2
     preferences = feedback.preferences()
-    return preferences + hint + PICK_PROMPT.format(profile=(settings_.get("account_profile") or ad.DEFAULT_PROFILE).strip(), count=count,
+    return preferences + hint + PICK_PROMPT.format(tags=", ".join(learning.INTERESTS),
+                              profile=(settings_.get("account_profile") or ad.DEFAULT_PROFILE).strip(), count=count,
                               max_items=MAX_ITEMS, sent=sent, lines="\n".join(lines),
                               mix="Mix Reddit and X: among good topics, take some that start from each.\n" if both else "")
 
@@ -317,7 +320,10 @@ def read_picks(raw: dict, items: list[dict]) -> list[dict]:
         why = "" if ad.unsupported_numbers(why, known) or nb.HAN_RE.search(why) else why
         about = learning.subject(entry.get("subject"), known, [item.get("handle") for item in chosen])
         category = str(entry.get("category"))
-        topics.append({"topic": topic, "why": why, "items": chosen, "subject": about,
+        tags = learning.interests(entry.get("interests"), topic)
+        if "corporate politics" in tags and re.search(r"\banthropic\b", known, re.I):
+            about = "anthropic"
+        topics.append({"topic": topic, "why": why, "items": chosen, "subject": about, "interests": tags,
                        "category": category if category in feedback.CATEGORIES else ""})
     log.info("topics: %d offered, %d usable", len(offered), len(topics))
     if offered and not topics:   # the shape only, never the text: public logs
@@ -516,7 +522,10 @@ def write(topic: dict, settings_: dict, api_key: str, rng: random.Random | None 
     if not summary or ad.unsupported_numbers(summary, material) or nb.HAN_RE.search(summary):
         summary = topic["why"]
     check = nb.clean_text(str(raw.get("check") or ""), 220)
-    return {**feedback.fields(raw, material), "posts": posts[:KEEP], "summary": summary, "check": "" if nb.HAN_RE.search(check) else check,
+    fields = feedback.fields(raw, material)
+    if topic.get("category"):
+        fields["category"] = topic["category"]
+    return {**fields, "posts": posts[:KEEP], "summary": summary, "check": "" if nb.HAN_RE.search(check) else check,
             "written_by": raw.get("written_by") or "", "small": small}
 
 
@@ -652,7 +661,7 @@ def gather(now: datetime, cfg: dict, seen: set[str], paid_slot: int | str = 0) -
 
 
 def write_topics(items: list[dict], count: int, marker: dict, settings_: dict, api_key: str,
-                 scores: dict | None = None):
+                 scores: dict | None = None, preview=False):
     """Yields (topic, pack) until `count` are written. `scores` is what has been learned (learning.py), None with
     it off. Raises GeminiUnavailable if no topic could be picked."""
     begun = time.monotonic()
@@ -660,15 +669,15 @@ def write_topics(items: list[dict], count: int, marker: dict, settings_: dict, a
     prompt = pick_prompt(items, wanted, marker, settings_, learning.hint(scores or {}))
     topics = []
     for _ in range(PICK_TRIES):   # the small backup model sometimes answers with nothing usable
-        topics = learning.order_topics(read_picks(ad.call_gemini(prompt, [], api_key, ad.gemini_models(settings_),
-                                                    list_key="picks"), items),
-                                       scores or {}, int(marker.get("count") or 0))
+        topics = read_picks(ad.call_gemini(prompt, [], api_key, ad.gemini_models(settings_),
+                                          list_key="picks"), items)
         if topics:
             break
-    written = 0
-    for topic in topics:
-        if written >= count:
-            return
+    left = list(enumerate(topics))
+    delivered, last = 0, ""
+    start = int(marker.get("count") or 0)
+    while left and delivered < count:
+        topic = learning.next_topic(left, scores or {}, start + delivered, last)
         if time.monotonic() - begun > RUN_BUDGET:
             log.warning("out of time: the rest waits for a later run")
             return
@@ -681,8 +690,11 @@ def write_topics(items: list[dict], count: int, marker: dict, settings_: dict, a
             log.warning("a topic failed: %s", type(e).__name__)
             pack = None
         if pack:
-            written += 1
+            before = marker.get("count", 0)
             yield topic, pack
+            if preview or marker.get("count", 0) > before:
+                delivered += 1
+                last = topic["items"][0]["from"]
         else:   # don't spend Gemini on it again
             marker["seen"].update({item["key"]: datetime.now(timezone.utc).isoformat() for item in topic["items"]})
 
@@ -717,7 +729,7 @@ def run(force: bool = False, preview: bool = False, now: datetime | None = None,
     scores = None
     if cfg["learning"]:
         try:
-            scores = learning.table(learning.load() if preview else learning.update(now), now)
+            scores = learning.ranking_scores(learning.load() if preview else learning.update(now), now)
         except Exception as e:   # without it the topics come in Gemini's own order
             log.warning("learning skipped: %s", type(e).__name__)
     debated = db.recent_cards(tr.load_marker(db.MARKER_PATH), now)
@@ -730,7 +742,7 @@ def run(force: bool = False, preview: bool = False, now: datetime | None = None,
         note = ""
     sent = 0
     try:
-        for topic, pack in write_topics(items, count, marker, settings_, api_key, scores) if items else ():
+        for topic, pack in write_topics(items, count, marker, settings_, api_key, scores, preview) if items else ():
             if preview:
                 show(topic, pack)
                 continue

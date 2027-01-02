@@ -140,7 +140,7 @@ def test_a_sent_topic_is_remembered_without_links_or_handles(state):
                             "handle": "somedev", "signal": "90 likes", "url": "https://x.com/i/status/1"}])
     ln.remember(picks[0], pack(), "a", NOW)
     saved = ln.PATH.read_text(encoding="utf-8")
-    assert json.loads(saved)["topics"]["a"]["about"] == [["subject", "cursor"], ["category", "Discovery"], ["source", "X list 7"]]
+    assert json.loads(saved)["topics"]["a"]["about"] == [["subject", "cursor"], ["category", "Workflow"], ["source", "X list 7"]]
     assert "somedev" not in saved and "x.com" not in saved
 
 

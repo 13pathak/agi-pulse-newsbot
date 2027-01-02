@@ -20,6 +20,8 @@ log = logging.getLogger("monid_x")
 LEDGER = Path(__file__).resolve().parent / "state" / "monid_x.json"
 CALL_MICROS = 556         # USD millionths. No floating-point budget arithmetic.
 MONTH_MICROS = 400_000    # $0.40, equivalent to ₹50 at ₹125/USD
+POST = "/twitter/post"
+PROFILE = "/twitter/user_posts"
 LIST = "/twitter/list_posts"
 TRENDS = "/twitter/trending"
 AI_EXTRA = re.compile(r"\b(codex|ollama|vllm|artificial intelligence|langchain|openrouter)\b", re.I)
@@ -46,7 +48,11 @@ def plan(cfg, slot):
 def reserve(cfg, slot, now, path):
     """Charge the whole slot to the local budget even when a later call times out."""
     calls = plan(cfg, slot)
-    if not calls:
+    return reserve_reads(slot, len(calls), now, path)
+
+
+def reserve_reads(slot, count, now, path):
+    if count <= 0:
         return False
     day = now.astimezone(nb.IST).date().isoformat()
     month, stamp = day[:7], f"{day}/{slot}"
@@ -56,7 +62,7 @@ def reserve(cfg, slot, now, path):
     if ledger["month"] != month or stamp in ledger["slots"]:
         return False
     used = sum(ledger["slots"].values())
-    charge = len(calls) * CALL_MICROS
+    charge = count * CALL_MICROS
     if used + charge > MONTH_MICROS:
         log.warning("Monid X monthly budget reached")
         return False
@@ -66,15 +72,17 @@ def reserve(cfg, slot, now, path):
 
 
 def price_ok(endpoint):
-    if endpoint not in (LIST, TRENDS):
+    if endpoint not in (LIST, TRENDS, POST, PROFILE):
         return False
     offering = "everyinfra--" + endpoint.replace("/", "~")
     r = requests.get(f"https://api.monid.ai/odp/offerings/{offering}", timeout=10)
     r.raise_for_status()
     attrs = r.json()["attributes"]
     price = attrs["account_price"]
+    shape_ok = (price["type"] == "metered" and price.get("unit") == "result"
+                if endpoint == PROFILE else price["type"] == "fixed")
     return (attrs["provider"] == "everyinfra" and attrs["endpoint"] == endpoint
-            and price["type"] == "fixed" and price["currency"] == "USD"
+            and shape_ok and price["currency"] == "USD"
             and 0 <= Decimal(price["amount"]) * 1_000_000 <= CALL_MICROS)
 
 
@@ -88,7 +96,7 @@ def rows(value):
         if "text" in value or ("name" in value and not any(k in value for k in ("posts", "data", "trends", "items"))):
             yield value
             return
-        for key in ("data", "posts", "tweets", "trends", "results", "items", "result", "output"):
+        for key in ("data", "post", "posts", "tweets", "trends", "results", "items", "result", "output"):
             if key in value:
                 yield from rows(value[key])
 
@@ -117,6 +125,15 @@ def parse_post(row, now):
             "heat": score / (age + 4) ** 0.6}
 
 
+def read(endpoint, body, key, deadline, count=1):
+    """Submit one reserved, price-checked read. Polling never submits a second order."""
+    response = requests.post(f"{tr.MONID_API}/run", headers=tr.monid_headers(key),
+                             json={"provider": "everyinfra", "endpoint": endpoint,
+                                   "input": {"body": body}, "maxCost": count * CALL_MICROS / 1_000_000},
+                             timeout=tr.HTTP_TIMEOUT, allow_redirects=False)
+    return tr.monid_output(response, key, deadline)
+
+
 def fetch(calls, key, now):
     """One request per reserved page. Never forward X credentials, log responses or retry a POST."""
     deadline = time.monotonic() + 75
@@ -131,11 +148,7 @@ def fetch(calls, key, now):
             if not checked[endpoint]:
                 log.warning("Monid X price or endpoint changed, skipping %s", endpoint)
                 continue
-            response = requests.post(f"{tr.MONID_API}/run", headers=tr.monid_headers(key),
-                                     json={"provider": "everyinfra", "endpoint": endpoint,
-                                           "input": {"body": body}, "maxCost": CALL_MICROS / 1_000_000},
-                                     timeout=tr.HTTP_TIMEOUT, allow_redirects=False)
-            output = tr.monid_output(response, key, deadline)
+            output = read(endpoint, body, key, deadline)
             for row in rows(output):
                 if endpoint == LIST:
                     post = parse_post(row, now)

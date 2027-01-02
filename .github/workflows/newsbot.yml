@@ -97,6 +97,30 @@ jobs:
           MONID_X_RESERVED: ${{ steps.reserve_x.outputs.stamp }}
         run: python monid_x.py --check
 
+      - name: Daily recommendation report
+        if: ${{ github.ref == 'refs/heads/main' && (inputs.mode == 'normal' || inputs.mode == '') }}
+        timeout-minutes: 3
+        continue-on-error: true
+        env:
+          PROFILE_USER: ${{ secrets.PROFILE_USER }}
+          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          # Only a freshly pushed reservation authorizes paid engagement reads.
+          stamp=$(python daily_learning.py --reserve)
+          if [ -n "$stamp" ]; then
+            git config user.name agi-pulse-bot
+            git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+            git add state/monid_x.json
+            if git commit --only -m "Reserve X engagement checks [skip ci]" -- state/monid_x.json &&
+               git push origin HEAD:refs/heads/main; then
+              export ENGAGEMENT_RESERVED="$stamp"
+            fi
+          fi
+          python daily_learning.py
+          git add state/monid_x.json 2>/dev/null || true
+
       - name: What's hot
         id: hot
         # About 20 posts a day from Reddit and X, a few at each time in hot_posts.times_ist in

@@ -27,28 +27,47 @@ The seven-day limit applies to selection, not Git history.
 
 ## How it learns
 
-`learning.py` remembers what each sent topic was about: the company or tool, the category, the
-subreddit or X list, and the style of each draft. Two things score those:
+Each topic has a company or tool, a category, sources, draft styles and up to two interest
+tags. The bot learns both the tag and the combination with the subject. Pricing for one model
+can rank differently from its benchmarks. The picker supplies the category used for scoring,
+display and feedback. If it omits one, the writer can supply it.
 
-| You do this | It counts |
-|---|---|
-| tap More like this or Skip topic | once, for or against |
-| queue a post that then goes out | twice, for; its style is preferred over the other drafts' |
+A More tap counts +1 and a Skip tap counts −1. A confirmed Queue publication counts +2 and
+favors the chosen draft style. Ignoring a card is neutral. Older choices lose half their weight
+every 30 days. Scores influence order and never specify a percentage change in delivery.
+Anthropic corporate politics starts with a positive preference worth two More taps. It stays
+separate from measured outcomes.
 
-A month-old choice counts half, one tap moves a score only a little, and a topic you ignore teaches
-nothing. Gemini offers about twice as many topics as are needed, in the same request, and the best
-scored are written. Nothing is scraped less: it is ranked lower. **One topic in five is a wildcard**,
-the one you have judged least, so the feed doesn't shrink to three subjects. Until you have tapped
-or queued something, the topics come in Gemini's own order.
+At startup the bot matches existing drafts to discussion deliveries by exact heading and time,
+then joins confirmed posts by draft key. It leaves missing style labels unknown. A direct
+Post link opens X and gives the bot no confirmation of which option the owner used.
 
-The ✅ Post buttons open X on your side, so the bot can't see those: only queued posts count.
+Each group of five deliveries aims for three personalized choices, one related but untried
+combination and one wildcard. Wildcards alternate between unfamiliar topics and high recent
+engagement on one platform. Engagement is a freshness-weighted snapshot, not measured growth.
+If there is no related candidate, a regular pick takes its place. A failed draft or definitive
+delivery rejection keeps the slot open for the next candidate within the run budget.
 
-`python learning.py` prints what it has learned, and how learned picks did next to wildcards. The
-weights are constants at the top of the file; nothing changes them by itself. `state/learning.json`
-is public and holds topic names, subjects and sources, for 90 days if you reacted and 14 if not.
+## Daily report
 
-To remove it: set `hot_posts.learning: false`, or delete `learning.py`, `tests/test_learning.py`,
-`state/learning.json`, its `git add` line in `newsbot.yml` and the calls in `hot_posts.py`.
+On the first normal run at or after 08:00 IST, the bot sends one quiet report to the usual
+Telegram chat for the preceding IST day. It does not consume a discussion slot. It shows actual
+deliveries, published Queue choices, recent feedback, preference changes and publication rates.
+The two-week comparison uses two complete seven-day windows, excluding today and yesterday to
+allow for the queue. Differences describe observed behavior and cannot prove the ranking caused
+a change. Personalized and wildcard counts are shown separately.
+
+The audience signal compares reactions per view against the account average after at least
+eight complete measurements. Likes, replies and reposts each count once. Adding 100 to the
+view denominator reduces the influence of tiny samples. At most half a tap per post and 1.5
+taps per feature per day can affect ranking, with time decay. Posts without usable views do
+not change the score. The report marks known coverage gaps.
+
+Run `python learning.py` for a local summary. The public `state/learning.json` holds topic
+metadata for 90 days after a judged delivery and 14 days for ignored cards. Grouped engagement
+totals cover 30 days. Git history can outlast these windows. The bot keeps profile text and
+handles out of the report data. Set `hot_posts.daily_report` to false to disable the report
+and profile checks, or `hot_posts.learning` to false to disable learned ranking as well.
 
 One topic is one message. Only the first message of a batch makes a sound.
 
@@ -106,6 +125,21 @@ $0.30 in 30 days. Each request specifies a maximum cost. The bot checks the
 [lists](https://api.monid.ai/odp/offerings/everyinfra--~twitter~list_posts) and
 [trends](https://api.monid.ai/odp/offerings/everyinfra--~twitter~trending) account
 prices before spending and skips any endpoint that exceeds the limit.
+
+The report looks up the author of a confirmed queue post via
+[post details](https://api.monid.ai/odp/offerings/everyinfra--~twitter~post), or uses the
+optional GitHub secret `PROFILE_USER`. The handle stays in memory. It walks
+[profile pages](https://api.monid.ai/odp/offerings/everyinfra--~twitter~user_posts) until
+it reaches older posts. It counts each ID once, checks authorship and excludes reposts.
+Monid may omit replies or posts. The report flags incomplete scans. Queue matches inherit
+the card's topics. Other posts contribute only to audience statistics through recognized tags.
+
+Monid bills $0.000556 per result including current-day and older rows. A maximum of three
+20-result pages plus an optional author lookup can be reserved per day. Each page has its own
+request ceiling. Unrequested pages are released on reaching older posts. The reader protects
+the scheduled discovery budget first. The $0.40 cap cannot cover full daily profile checks
+all month. When no page fits, Telegram still gets the learning report without X metrics.
+Set `hot_posts.profile_engagement` to false to disable this part.
 
 Only the main branch can reserve paid reads. Before spending, Actions pushes the
 slot’s maximum cost in millionths of a US dollar to `state/monid_x.json`. Retrying

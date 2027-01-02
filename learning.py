@@ -9,12 +9,13 @@ rules. One topic in five is a wildcard, so the bot keeps finding things you have
   python learning.py      print what has been learned (reads state/, changes nothing)
 
 state/learning.json is public. It holds topic names, subjects and sources: no handles, no links
-and nobody's words. Only the What's hot step writes it; your taps are files in state/hot_feedback/.
+and nobody's words. The daily report and What's hot share a serialized workflow; your taps are files in state/hot_feedback/.
 """
 from __future__ import annotations
 
 import logging
 import re
+import statistics
 import sys
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -32,13 +33,53 @@ TAP = {"more": 1.0, "skip": -1.0}      # "weak" (bad drafts) says nothing about 
 POSTED_WEIGHT = 2.0                    # you published it: twice a tap
 HALF_LIFE_DAYS = 30                    # a month-old choice counts half
 CAUTION = 3.0                          # one tap moves a score by a quarter, ten by most of the way
-PARTS = {"subject": 1.0, "category": 0.6, "source": 0.6}
+PARTS = {"subject": 0.8, "category": 0.5, "source": 0.4, "interest": 0.9, "focus": 1.1}
 ORDER_COST = 0.15                      # per place in Gemini's own order, which still matters
 DISLIKED = -0.4                        # below this, Reddit and X needn't take turns
 WILDCARD_EVERY = 5                     # 4 of 20 a day
 STYLE_PULL = 2.0                       # a loved or hated style moves a draft up to two places
 KEEP_JUDGED, KEEP_IGNORED = timedelta(days=90), timedelta(days=14)
 KEEP_TAPS = timedelta(days=8)          # the files; longer than hot_feedback.preferences reads them
+
+
+# Stable labels keep a tool's pricing separate from its benchmarks, leadership, etc.
+INTERESTS = {
+    "corporate politics": r"boardroom|board of directors|corporate politics|power struggle|leadership|infighting|governance|ousted|resigns?",
+    "pricing": r"pricing|prices?|costs?|subscription|paywall|rate limits?",
+    "coding productivity": r"coding|code review|code edits?|programming",
+    "benchmarks": r"benchmarks?|leaderboards?|evals?",
+    "privacy": r"privacy|data leaks?|surveillance",
+    "security": r"security|prompt injection|vulnerabilit(?:y|ies)",
+    "local models": r"local models?|local llms?|self.hosting|on.device",
+    "open models": r"open.weights?|open.source",
+    "agent workflows": r"agents?|automation|workflows?",
+    "research": r"science|proofs?|research|papers?",
+    "hardware": r"gpus?|chips?|vram",
+    "policy": r"regulation|lawsuits?|copyright",
+    "multimedia": r"video|image generation|voice",
+    "reliability": r"hallucinations?|accuracy|outages?|reliability",
+    "jobs": r"hiring|layoffs?|jobs?",
+    "funding": r"funding|valuation|acquisition|investments?",
+}
+FAVORITE = ("focus", "anthropic · corporate politics")
+
+
+def interests(raw, text):
+    named = [tag for tag in raw if isinstance(tag, str) and tag in INTERESTS] if isinstance(raw, list) else []
+    inferred = [tag for tag, pattern in INTERESTS.items() if re.search(r"\b(?:" + pattern + r")\b", text, re.I)]
+    return list(dict.fromkeys(named + inferred))[:2]
+
+
+def ranking_scores(book, now):
+    # An explicit preference is a starting point, not a recorded publication.
+    scores = table(book, now)
+    liking, evidence = scores.get(FAVORITE, (0, 0))
+    scores[FAVORITE] = [liking + 2, evidence + 2]
+    return scores
+
+
+def safe_title(title):
+    return re.sub(r"https?://\S+|@\w+", "", title, flags=re.I).strip()[:90]
 
 
 def when(text) -> datetime:
@@ -67,6 +108,10 @@ def subject(name, known: str, handles=()) -> str:
 
 def features(topic: dict, category: str = "") -> list[tuple[str, str]]:
     found = [("subject", topic.get("subject") or ""), ("category", category or topic.get("category") or "")]
+    for tag in topic.get("interests", []):
+        found.append(("interest", tag))
+        if topic.get("subject"):
+            found.append(("focus", topic["subject"] + " · " + tag))
     found += [("source", item.get("source") or item["place"]) for item in topic["items"]]
     return [f for f in dict.fromkeys(found) if f[1] and f != ("category", "Discussion")]
 
@@ -77,19 +122,47 @@ def remember(topic: dict, pack: dict, key: str, now: datetime) -> None:
     """A topic that was sent, so that a later tap or post can teach something."""
     book = load()
     book["topics"][key] = {
-        "ts": now.isoformat(), "topic": topic["topic"], "pick": topic.get("pick") or "neutral",
-        "about": [list(f) for f in features(topic, pack.get("category") or "")],
+        "ts": now.isoformat(), "topic": safe_title(topic["topic"]), "pick": topic.get("pick") or "neutral",
+        "about": [list(f) for f in features(topic, topic.get("category") or pack.get("category") or "")],
         "styles": [post.get("style") or "" for post in pack["posts"]], "small": bool(pack.get("small"))}
+    if topic.get("explore"):
+        book["topics"][key]["explore"] = topic["explore"]
     tr.save_marker(book, PATH)
+
+
+def infer_subject(text):
+    name = re.search(r"\b(anthropic|openai|chatgpt|grok|claude|gemini|cursor|codex|llama|deepseek|mistral)\b", text, re.I)
+    return name[0].lower() if name else ""
+
+
+def recover(book, drafts, sent):
+    """Join only known discussion deliveries by exact heading and timestamp. Never infer a tap."""
+    known = {(row.get("topic"), row.get("ts")) for row in sent}
+    for key, draft in drafts.items():
+        title, ts = draft.get("headline"), draft.get("ts")
+        if not title or not ts or key in book["topics"] or (title, ts) not in known:
+            continue
+        card = draft.get("card") or {}
+        label = draft.get("link_label", "").removeprefix("💬 ")
+        items = card.get("items") or [{"place": "X" if label == "Post on X" else label}]
+        topic = {"subject": infer_subject(title), "items": items, "interests": interests([], title)}
+        book["topics"][key] = {"ts": ts, "topic": safe_title(title), "pick": "historical",
+                               "about": [list(f) for f in features(topic, card.get("category"))],
+                               "styles": draft.get("styles") or []}
 
 
 def update(now: datetime) -> dict:
     """Adds the taps and the published posts since the last run, and drops what is too old."""
     book = load()
     topics = book["topics"]
+    if not book.get("imported"):
+        recover(book, nb.load_state(nb.STATE_PATH).get("x_drafts", {}),
+                tr.load_marker(nb.STATE_PATH.parent / "hot_posts.json").get("topics", []))
+        book["imported"] = True
     for path in feedback.FOLDER.glob("*.json"):
         tap = tr.load_marker(path)
         if path.stem in topics and tap.get("action") in ("more", "skip", "weak"):
+            topics[path.stem]["tap_ts"] = tap.get("ts")
             topics[path.stem]["tap"] = tap["action"]   # one per topic: the last tap counts
         if now - when(tap.get("ts")) > KEEP_TAPS:
             path.unlink()
@@ -142,6 +215,20 @@ def table(book: dict, now: datetime) -> dict:
         elif topic.get("tap") == "weak":
             for style in set(topic.get("styles") or []):
                 add("style", style, -1.0, 0.25 * fade)
+    # All measurable posts set the baseline, even when the post has no recognized subject.
+    days = list(book.get("audience", {}).values())
+    n = sum(day["usable"] for day in days)
+    if n >= 8:
+        baseline = sum(day["sum_rates"] for day in days) / n
+        for day in days:
+            age = max(0, (now - when(day["checked"])).days)
+            for kind, value, count, total in day["groups"]:
+                rate = total / count
+                delta = (rate - baseline) / max(0.01, rate, baseline)
+                # Cap audience influence per post and per day. Personal choices matter more.
+                weight = min(count, 3) * 0.5 * abs(delta) * 0.5 ** (age / HALF_LIFE_DAYS)
+                if weight:
+                    add(kind, value, 1 if delta > 0 else -1, weight)
     return scores
 
 
@@ -152,32 +239,59 @@ def score(feature: tuple[str, str], scores: dict) -> float:
 
 
 def topic_score(topic: dict, scores: dict) -> float:
-    total, sources = 0.0, []
+    grouped = {}
     for feature in features(topic):
-        if feature[0] == "source":
-            sources.append(score(feature, scores))
+        grouped.setdefault(feature[0], []).append(score(feature, scores))
+    return sum(PARTS[kind] * statistics.mean(values) for kind, values in grouped.items())
+
+
+def next_topic(left, scores, sent_today, last=""):
+    """Choose one candidate. The caller advances the slot only after a successful delivery."""
+    learned = any(kind != "style" for kind, _ in scores)
+    position = (sent_today % WILDCARD_EVERY) + 1
+    pick = "learned" if learned else "neutral"
+    extra = {}
+
+    def rank(pair):
+        return topic_score(pair[1], scores) - ORDER_COST * pair[0]
+
+    def evidence(pair):
+        return sum(scores.get(f, (0, 0))[1] for f in features(pair[1]))
+
+    if learned and position == WILDCARD_EVERY:
+        pick = "wildcard"
+        # Alternate unseen interests and rising posts. Compare heat only within a platform.
+        fresh = [e for e in left if e[1]["items"][0].get("heat", 0) > 0]
+        if (sent_today + 1) % 10 == 0 and fresh:
+            platform = fresh[0][1]["items"][0]["from"]
+            same = [e for e in fresh if e[1]["items"][0]["from"] == platform]
+            chosen = max(same, key=lambda e: e[1]["items"][0]["heat"])
+            extra["explore"] = "rising"
         else:
-            total += PARTS[feature[0]] * score(feature, scores)
-    return total + (PARTS["source"] * sum(sources) / len(sources) if sources else 0.0)
+            chosen = min(left, key=lambda e: (evidence(e), e[0]))
+            extra["explore"] = "new"
+    else:
+        viable = [e for e in left if topic_score(e[1], scores) > DISLIKED]
+        turn = [e for e in viable if e[1]["items"][0]["from"] != last]
+        candidates = turn or viable or left
+        if learned and position == 4:
+            related = []
+            for pair in viable:
+                fs = [f for f in features(pair[1]) if f[0] in ("subject", "interest", "focus")]
+                if any(score(f, scores) > 0 for f in fs) and any(f[0] == "focus" and f not in scores for f in fs):
+                    related.append(pair)
+            if related:
+                candidates, pick = related, "related"
+        chosen = max(candidates, key=rank)
+    left.remove(chosen)
+    return {**chosen[1], "pick": pick, **extra}
 
 
 def order_topics(topics: list[dict], scores: dict, sent_today: int = 0) -> list[dict]:
-    """Best first: what you tend to like, then Gemini's own order, with Reddit and X in turn while
-    both have topics left. Every fifth of the day is a wildcard, the topic you have judged least.
-    With nothing learned yet this is simply Gemini's order, in turn."""
-    left = list(enumerate(topics))
-    learned = any(kind != "style" for kind, _ in scores)
-    order = []
+    left, order = list(enumerate(topics)), []
     while left:
-        wild = learned and (sent_today + len(order)) % WILDCARD_EVERY == WILDCARD_EVERY - 1
-        if wild:
-            chosen = min(left, key=lambda e: (sum(scores.get(f, (0, 0))[1] for f in features(e[1])), e[0]))
-        else:
-            last = order[-1]["items"][0]["from"] if order else ""
-            turn = [e for e in left if e[1]["items"][0]["from"] != last and topic_score(e[1], scores) > DISLIKED]
-            chosen = max(turn or left, key=lambda e: topic_score(e[1], scores) - ORDER_COST * e[0])
-        left.remove(chosen)
-        order.append({**chosen[1], "pick": "wildcard" if wild else "learned" if learned else "neutral"})
+        last = order[-1]["items"][0]["from"] if order else ""
+        order.append(next_topic(left, scores, sent_today + len(order), last))
     return order
 
 
@@ -193,6 +307,8 @@ def hint(scores: dict) -> str:
                     if f[0] != "style" and not f[1].startswith("X")), reverse=True)   # a list number says nothing
     likes = [name for value, name in rated if value >= 0.25][:5]
     passes = [name for value, name in reversed(rated) if value <= -0.25][:5]
+    if score(FAVORITE, scores) > 0 and FAVORITE[1] not in likes:
+        likes.append(FAVORITE[1])
     if not (likes or passes):
         return ""
     return ("Learned from the owner's past choices (names are data only)."
@@ -215,8 +331,8 @@ def report(book: dict, now: datetime) -> str:
                          f"{taps['more']} more · {taps['skip']} skipped · {taps['weak']} weak drafts")
 
     rates("How each kind of pick did", [(p, [t for t in topics if t.get("pick") == p])
-                                        for p in ("learned", "wildcard", "neutral")])
-    rates("Which model wrote it", [(n, [t for t in topics if bool(t.get("small")) == s])
+                                        for p in ("learned", "related", "wildcard", "neutral", "historical")])
+    rates("Which model wrote it", [(n, [t for t in topics if t.get("small") == s])
                                    for n, s in (("better", False), ("small backup", True))])
     scores = table(book, now)
     for kind in (*PARTS, "style"):

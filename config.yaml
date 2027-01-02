@@ -82,6 +82,8 @@ pc_downloads:
 # Reddit and X only. One topic is one Telegram message, with three posts written from what
 # people said. Monid reads both platforms with MONID_API_KEY (HOT_POSTS.md).
 hot_posts:
+  daily_report: true  # 08:00 IST, same chat
+  profile_engagement: true  # prior IST day, including posts outside Queue
   feedback: true  # requires the current relay/worker.js
   learning: true  # pick topics by what you tapped and queued before (HOT_POSTS.md, "How it learns")
   enabled: true

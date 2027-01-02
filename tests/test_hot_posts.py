@@ -466,3 +466,23 @@ def test_broken_learning_never_stops_a_batch(bot, monkeypatch):
     monkeypatch.setattr(hp.learning, "remember", broken)
     hp.run(now=ist("04:01"))
     assert len(bot) == 2 and marker()["count"] == 2
+
+
+def test_writer_keeps_pickers_category(writer):
+    assert hp.write({**topic(1), "category": "Workflow"}, {}, "k")["category"] == "Workflow"
+
+
+def test_wildcard_replaced_on_write_and_delivery_failure(monkeypatch):
+    marker = {"topics": [], "count": 4, "seen": {}}
+    monkeypatch.setattr(ad, "call_gemini", lambda *a, **kw: {"picks": [
+        {"items": [n], "topic": "Experiment"} for n in (1, 2, 4, 5)]})
+    packs = iter([None, PACK, PACK, PACK])
+    monkeypatch.setattr(hp, "write", lambda *a, **kw: next(packs))
+    stream = hp.write_topics(ITEMS, 2, marker, {}, "k", {("subject", "cursor"): [2, 2]})
+    assert next(stream)[0]["pick"] == "wildcard"
+    # Rejected delivery leaves the persisted count unchanged.
+    assert next(stream)[0]["pick"] == "wildcard"
+    marker["count"] += 1
+    assert next(stream)[0]["pick"] == "learned"
+    marker["count"] += 1
+    assert list(stream) == []
